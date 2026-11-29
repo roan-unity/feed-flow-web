@@ -108,28 +108,31 @@
   function draw(metric, sex, dot) {
     var key = metric + "-" + sex, t = data.t[key], W = Math.max(280, chart.clientWidth || 320), H = W < 560 ? 300 : 360;
     var pl = 42, pr = 48, pt = 28, pb = 32, iw = W - pl - pr, ih = H - pt - pb;
-    var curves = ZS.map(function (z) { return N.map(function (d) { return toDisplay(metric, valAt(z, lms(t, N, d))); }); });
-    var lo = curves[0][0], hi = curves[4][N.length - 1];
+    // Under 6 months (corrected) the chart shows birth to 6 months, so the dot is not crowded against the left axis.
+    var maxDay = dot && dot.day < 6 * MONTH ? Math.round(6 * MONTH) : LAST, maxM = maxDay === LAST ? 24 : 6;
+    var DAYS = N.filter(function (d) { return d < maxDay; }).concat([maxDay]);
+    var curves = ZS.map(function (z) { return DAYS.map(function (d) { return toDisplay(metric, valAt(z, lms(t, N, d))); }); });
+    var lo = curves[0][0], hi = curves[4][DAYS.length - 1];
     if (dot) { lo = Math.min(lo, dot.y); hi = Math.max(hi, dot.y); }
     var span = hi - lo, steps = [0.5, 1, 2, 2.5, 5, 10, 20], step = steps.filter(function (s) { return span / s <= 7; })[0] || 20;
     lo = Math.floor((lo - span * 0.03) / step) * step; hi = Math.ceil((hi + span * 0.03) / step) * step;
-    function X(d) { return pl + d / LAST * iw; }
+    function X(d) { return pl + d / maxDay * iw; }
     function Y(v) { return pt + (hi - v) / (hi - lo) * ih; }
     var s = [];
     for (var v = lo; v <= hi + 1e-9; v += step) s.push('<line class="gp-gl" x1="' + pl + '" x2="' + (pl + iw) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/><text class="gp-tick" x="' + (pl - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">' + fmt(v, step < 1 ? 1 : 0) + "</text>");
     var unitLabel = metric === "weight" ? (units === "metric" ? "kg" : "lb") : (units === "metric" ? "cm" : "in");
     s.push('<text class="gp-tick gp-unit-lab" x="' + (pl - 7) + '" y="' + (pt - 14) + '" text-anchor="end">' + unitLabel + "</text>");
-    var every = W < 480 ? 6 : 3;
-    for (var m = 0; m <= 24; m += 3) {
-      var x = X(Math.min(LAST, m * MONTH));
+    var tickStep = maxM === 24 ? 3 : 1, every = maxM === 24 ? (W < 480 ? 6 : 3) : (W < 480 ? 2 : 1);
+    for (var m = 0; m <= maxM; m += tickStep) {
+      var x = X(Math.min(maxDay, m * MONTH));
       s.push('<line class="gp-xt" x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + (pt + ih) + '" y2="' + (pt + ih + 5) + '"/>');
       if (m % every === 0) s.push('<text class="gp-tick" x="' + x.toFixed(1) + '" y="' + (pt + ih + 20) + '" text-anchor="' + (m === 0 ? "start" : "middle") + '">' + (m === 0 ? u.axisBirth : fill(u.axisMo, { m: m })) + "</text>");
     }
-    var band = curves[4].map(function (v, i) { return X(N[i]).toFixed(1) + "," + Y(v).toFixed(1); }).concat(curves[0].map(function (v, i) { return X(N[i]).toFixed(1) + "," + Y(v).toFixed(1); }).reverse());
+    var band = curves[4].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).concat(curves[0].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).reverse());
     s.push('<polygon class="gp-band" points="' + band.join(" ") + '"/>');
     var ends = [];
     curves.forEach(function (c, i) {
-      s.push('<polyline class="gp-pl' + (i === 2 ? " is-mid" : "") + '" points="' + c.map(function (v, j) { return X(N[j]).toFixed(1) + "," + Y(v).toFixed(1); }).join(" ") + '"/>');
+      s.push('<polyline class="gp-pl' + (i === 2 ? " is-mid" : "") + '" points="' + c.map(function (v, j) { return X(DAYS[j]).toFixed(1) + "," + Y(v).toFixed(1); }).join(" ") + '"/>');
       ends.push({ y: Y(c[c.length - 1]), label: u.lines[i] });
     });
     var gap = 15; // keep end labels apart: push down from the top, then back up from the bottom
@@ -138,10 +141,26 @@
     for (var k = order.length - 1; k >= 0; k--) order[k].ly = Math.min(order[k].ly, k === order.length - 1 ? pt + ih : order[k + 1].ly - gap);
     ends.forEach(function (e) { s.push('<text class="gp-end" x="' + (pl + iw + 6) + '" y="' + (e.ly + 4).toFixed(1) + '">' + e.label + "</text>"); });
     if (dot) {
-      var dx = X(dot.day), dy = Y(dot.y), txt = dot.label, tw = txt.length * 7.4 + 16, above = dy - pt > 44;
-      var bx = Math.max(pl + 2, Math.min(pl + iw - tw - 2, dx - tw / 2)), by = above ? dy - 40 : dy + 14;
-      s.push('<line class="gp-stem" x1="' + dx.toFixed(1) + '" x2="' + dx.toFixed(1) + '" y1="' + (above ? by + 26 : by).toFixed(1) + '" y2="' + (above ? dy - 8 : dy + 8).toFixed(1) + '"/>');
-      s.push('<g class="gp-call"><rect x="' + bx.toFixed(1) + '" y="' + by.toFixed(1) + '" width="' + tw.toFixed(1) + '" height="26" rx="8"/><text x="' + (bx + tw / 2).toFixed(1) + '" y="' + (by + 17.5).toFixed(1) + '" text-anchor="middle">' + esc(txt) + "</text></g>");
+      // The label sits in clear space beside the dot, joined by a short leader, and never crosses a curve or the plot edge.
+      var dx = X(dot.day), dy = Y(dot.y), parts = dot.label.split(" \u00b7 "), lw = 0;
+      parts.forEach(function (p) { lw = Math.max(lw, p.length); });
+      var tw = lw * 7.6 + 18, th = parts.length * 17 + 12, hit = [];
+      curves.forEach(function (c) { for (var j = 0; j < c.length - 1; j++) {
+        var x1 = X(DAYS[j]), y1 = Y(c[j]), x2 = X(DAYS[j + 1]), y2 = Y(c[j + 1]), n = Math.max(1, Math.ceil(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1)) / 2));
+        for (var q = 0; q <= n; q++) hit.push([x1 + (x2 - x1) * q / n, y1 + (y2 - y1) * q / n]);
+      } });
+      function clear(bx, by) { return !hit.some(function (h) { return h[0] > bx - 4 && h[0] < bx + tw + 4 && h[1] > by - 4 && h[1] < by + th + 4; }); }
+      var best = null;
+      for (var rad = 26; rad <= 190 && !best; rad += 8) for (var ang = 0; ang < 360 && !best; ang += 15) {
+        var cx = dx + Math.cos(ang * Math.PI / 180) * (rad + tw / 2 * Math.abs(Math.cos(ang * Math.PI / 180))), cy = dy - Math.sin(ang * Math.PI / 180) * (rad + th / 2 * Math.abs(Math.sin(ang * Math.PI / 180)));
+        var bx0 = cx - tw / 2, by0 = cy - th / 2;
+        if (bx0 < pl + 2 || bx0 + tw > pl + iw - 2 || by0 < pt - 18 || by0 + th > pt + ih - 2) continue;
+        if (clear(bx0, by0)) best = { x: bx0, y: by0 };
+      }
+      if (!best) best = { x: Math.max(pl + 2, Math.min(pl + iw - tw - 2, dx - tw / 2)), y: dy - 14 > pt + th + 4 ? dy - th - 14 : dy + 14 };
+      var nx = Math.max(best.x, Math.min(best.x + tw, dx)), ny = Math.max(best.y, Math.min(best.y + th, dy));
+      s.push('<line class="gp-stem" x1="' + dx.toFixed(1) + '" x2="' + nx.toFixed(1) + '" y1="' + dy.toFixed(1) + '" y2="' + ny.toFixed(1) + '"/>');
+      s.push('<g class="gp-call"><rect x="' + best.x.toFixed(1) + '" y="' + best.y.toFixed(1) + '" width="' + tw.toFixed(1) + '" height="' + th + '" rx="8"/>' + parts.map(function (p, i) { return '<text x="' + (best.x + tw / 2).toFixed(1) + '" y="' + (best.y + 19 + i * 17).toFixed(1) + '" text-anchor="middle">' + esc(p) + "</text>"; }).join("") + "</g>");
       s.push('<circle class="gp-dot" cx="' + dx.toFixed(1) + '" cy="' + dy.toFixed(1) + '" r="6.5"/>');
     }
     var label = u.aria + (dot ? ". " + dot.aria : "");

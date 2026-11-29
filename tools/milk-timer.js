@@ -28,12 +28,23 @@
     return d;
   }
   function long(r) { return r.u === "days" || r.u === "weeks" || r.u === "months"; }
-  function left(ms) {
-    var m = Math.round(ms / 6e4), h = Math.floor(m / 60), dd = Math.floor(ms / 864e5);
-    if (dd >= 60) return u.monthsLeft.replace("{n}", Math.floor(dd / 30.44));
-    if (dd >= 2) return u.daysLeft.replace("{n}", dd);
-    if (h >= 1) return u.hLeft.replace("{h}", h).replace("{m}", m % 60);
-    return u.mLeft.replace("{m}", Math.max(m, 1));
+  function unit(n, k) { return n + " " + u.unit[k][n === 1 ? 0 : 1]; }
+  function left(e, now) { // under 14 days: days and hours; from 14 days: months and weeks (weeks and days before the first month)
+    var ms = e - now, m = Math.floor(ms / 6e4), h = Math.floor(m / 60), dd = Math.floor(ms / 864e5), t;
+    if (dd >= 14) {
+      var mo = (e.getFullYear() - now.getFullYear()) * 12 + e.getMonth() - now.getMonth(), at = new Date(now);
+      at.setMonth(at.getMonth() + mo);
+      if (at > e) { mo--; at = new Date(now); at.setMonth(at.getMonth() + mo); }
+      var rest = Math.floor((e - at) / 864e5), parts = [];
+      if (mo > 0) { parts.push(unit(mo, "mo")); if (Math.floor(rest / 7)) parts.push(unit(Math.floor(rest / 7), "w")); }
+      else { parts.push(unit(Math.floor(rest / 7), "w")); if (rest % 7) parts.push(unit(rest % 7, "d")); }
+      t = parts.join(" ");
+    } else if (dd >= 1) {
+      t = unit(dd, "d") + (h % 24 ? " " + (h % 24) + " h" : "");
+    } else if (h >= 1) {
+      return u.hLeft.replace("{h}", h).replace("{m}", m % 60);
+    } else return u.mLeft.replace("{m}", Math.max(m, 1));
+    return u.tLeft.replace("{t}", t);
   }
   function when(r, now) {
     if (r.k === "none") return "";
@@ -85,8 +96,8 @@
       var big = h.u === "months" ? longDate(e) : clock(e), dd = h.u === "months" ? "" : day(e, now);
       html += '<p class="mt-hero"><span class="mt-verb">' + esc(u.verb[h.k]) + '</span> <strong class="mt-time' + (h.u === "months" ? " is-date" : "") + '">' + esc(big) + "</strong>" + (dd ? ' <span class="mt-day">' + esc(dd) + "</span>" : "") + "</p>";
       html += '<p class="mt-who">' + who(h) + ": " + esc(h.l) + "</p>";
-      var pct = (gone * 100).toFixed(2) + "%", status = past ? u.past[h.a] : left(e - now);
-      html += '<div class="mt-bar' + (past ? " is-past" : "") + '" role="img" aria-label="' + esc(status) + '"><span class="mt-fill" style="left:' + pct + '"></span><span class="mt-now' + (gone < .1 ? " is-start" : gone > .9 ? " is-end" : "") + '" style="left:' + pct + '"><span>' + esc(u.now) + "</span></span></div>";
+      var pct = (gone * 100).toFixed(2) + "%", status = past ? u.past[h.a] : left(e, now);
+      html += '<div class="mt-bar' + (past ? " is-past" : "") + '" role="img" aria-label="' + esc(status) + '"><span class="mt-fill" style="left:' + pct + '">' + (past || gone > .75 ? "" : "<span>" + esc(u.timeLeft) + "</span>") + '</span><span class="mt-now' + (gone < .1 ? " is-start" : gone > .9 ? " is-end" : "") + '" style="left:' + pct + '"><span>' + esc(u.now) + "</span></span></div>";
       html += '<div class="mt-ends"><span>' + esc(u.from) + " " + esc(long(h) ? d2(made) : clock(made)) + "</span><span>" + esc(long(h) && h.u !== "months" ? d2(e) : big) + "</span></div>";
       html += '<p class="mt-left">' + esc(status) + "</p>";
     }
@@ -97,7 +108,7 @@
     order.forEach(function (r) {
       html += '<li><p class="mt-row-top"><span>' + who(r) + " <span class=\"mt-reg\">(" + esc(u.regions[r.r]) + ")</span>: " + esc(r.l) + "</span>" +
         (r.k === "none" ? "" : '<strong>' + esc(when(r, now)) + "</strong>") + "</p>" +
-        (r.q ? '<p class="mt-quote"><q lang="en">' + esc(r.q) + "</q></p>" : "") + "</li>";
+        (r.q ? '<p class="mt-quote"><q lang="en">' + esc(r.q) + "</q>" + (u.quoteNote ? " <span>" + esc(u.quoteNote) + "</span>" : "") + "</p>" : "") + "</li>";
     });
     out.innerHTML = html + "</ul>";
   }
