@@ -136,12 +136,13 @@
       var x = X(Math.min(maxDay, m * MONTH));
       s.push('<line class="gp-xt" x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + (pt + ih) + '" y2="' + (pt + ih + 5) + '"/>');
       if (m % every !== 0) continue;
-      // A label that would run into the one before it is left out (French "Naissance" is much wider than "Birth").
-      var lab = m === 0 ? u.axisBirth : fill(u.axisMo, { m: m }), lw0 = lab.length * 7, x0 = m === 0 ? x : x - lw0 / 2;
-      if (x0 < tickEnd + 6 || x0 + lw0 > pl + iw + pr) continue;
+      // A label that would run into the one before it is left out. The unit is written once, after the last number.
+      var lab = String(m), lw0 = lab.length * 8, x0 = x - lw0 / 2;
+      if (x0 < tickEnd + 8 || x0 + lw0 > pl + iw + 10) continue;
       tickEnd = x0 + lw0;
-      s.push('<text class="gp-tick" x="' + x.toFixed(1) + '" y="' + (pt + ih + 20) + '" text-anchor="' + (m === 0 ? "start" : "middle") + '">' + lab + "</text>");
+      s.push('<text class="gp-tick" x="' + x.toFixed(1) + '" y="' + (pt + ih + 20) + '" text-anchor="middle">' + lab + "</text>");
     }
+    s.push('<text class="gp-tick gp-unit-lab" x="' + (pl + iw + 12) + '" y="' + (pt + ih + 20) + '">' + u.axisUnit + "</text>");
     var band = curves[4].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).concat(curves[0].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).reverse());
     s.push('<polygon class="gp-band" points="' + band.join(" ") + '"/>');
     var ends = [];
@@ -164,12 +165,25 @@
         for (var q = 0; q <= n; q++) hit.push([x1 + (x2 - x1) * q / n, y1 + (y2 - y1) * q / n]);
       } });
       function clear(bx, by) { return !hit.some(function (h) { return h[0] > bx - 4 && h[0] < bx + tw + 4 && h[1] > by - 4 && h[1] < by + th + 4; }); }
-      var best = null;
-      for (var rad = 26; rad <= 190 && !best; rad += 8) for (var ang = 0; ang < 360 && !best; ang += 15) {
+      function cross(ax, ay, bx, by) { // how many curve segments the leader line from the dot to the label crosses
+        var n = 0;
+        curves.forEach(function (c) { for (var j = 0; j < c.length - 1; j++) {
+          var x1 = X(DAYS[j]), y1 = Y(c[j]), x2 = X(DAYS[j + 1]), y2 = Y(c[j + 1]);
+          var d = (bx - ax) * (y2 - y1) - (by - ay) * (x2 - x1);
+          if (Math.abs(d) < 1e-9) continue;
+          var tt = ((x1 - ax) * (y2 - y1) - (y1 - ay) * (x2 - x1)) / d, uu = ((x1 - ax) * (by - ay) - (y1 - ay) * (bx - ax)) / d;
+          if (tt > 0 && tt < 1 && uu >= 0 && uu <= 1) n++;
+        } });
+        return n;
+      }
+      var best = null, bestCross = 1e9;
+      for (var rad = 26; rad <= 190 && bestCross > 0; rad += 8) for (var ang = 0; ang < 360 && bestCross > 0; ang += 15) {
         var cx = dx + Math.cos(ang * Math.PI / 180) * (rad + tw / 2 * Math.abs(Math.cos(ang * Math.PI / 180))), cy = dy - Math.sin(ang * Math.PI / 180) * (rad + th / 2 * Math.abs(Math.sin(ang * Math.PI / 180)));
         var bx0 = cx - tw / 2, by0 = cy - th / 2;
         if (bx0 < pl + 2 || bx0 + tw > pl + iw - 2 || by0 < pt - 18 || by0 + th > pt + ih - 2) continue;
-        if (clear(bx0, by0)) best = { x: bx0, y: by0 };
+        if (!clear(bx0, by0)) continue;
+        var kc = cross(dx, dy, Math.max(bx0, Math.min(bx0 + tw, dx)), Math.max(by0, Math.min(by0 + th, dy)));
+        if (kc < bestCross) { bestCross = kc; best = { x: bx0, y: by0 }; }
       }
       if (!best) best = { x: Math.max(pl + 2, Math.min(pl + iw - tw - 2, dx - tw / 2)), y: dy - 14 > pt + th + 4 ? dy - th - 14 : dy + 14 };
       var nx = Math.max(best.x, Math.min(best.x + tw, dx)), ny = Math.max(best.y, Math.min(best.y + th, dy));
@@ -230,7 +244,7 @@
           }
           html.push('<p class="gp-says' + (m === active ? " is-active" : "") + '">' + words + "</p>");
           if (m === active) {
-            var a = ageText(cAge.day, false) + (cAge.corrected ? " " + u.corrShort : ""), v = shown(m, values[m]);
+            var a = ageText(cAge.day, false), v = shown(m, values[m]);
             dot = { day: cAge.day, y: toDisplay(m, values[m]), label: a + " · " + v, aria: fill(u.dotAria, { v: v, a: ageText(cAge.day, true), p: out3 ? u.outLow : out97 ? u.outHigh : fill(u.pctWord, { ord: ord(r.shown), n: r.shown }) }) };
           }
         });

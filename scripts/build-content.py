@@ -360,7 +360,7 @@ def header(active, lang="en", en_twin="/"):
     nb = lang == "nb"
     es = lang == "es"
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
-    items = DESKTOP_NAV_NB if nb else [(k, u.replace("{en}", en_twin), l) for k, u, l in DESKTOP_NAV_ES] if es else NAV[lang] if lang in NAV else DESKTOP_NAV
+    items = DESKTOP_NAV_NB if nb else [(k, u.replace("{en}", en_twin), l) for k, u, l in DESKTOP_NAV_ES] if es else [(k, en_twin if k == "en" else u, l) for k, u, l in NAV[lang]] if lang in NAV else DESKTOP_NAV
     desktop = "".join(f'<a href="{url}"{(" aria-current=\"page\"" if key == active else "")}>{label}</a>' for key, url, label in items)
     if lang in NAV and not nb and not es:
         mobile = "".join(f'<a href="{url}">{label}<span aria-hidden="true">→</span></a>' for _, url, label in items)
@@ -497,7 +497,7 @@ def render(page):
     t = L[lang]
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
     url = "https://tryfeedflow.app/" + page["slug"]
-    en_twin = "/" + page["translation_of"] if html_lang == "es" and page.get("translation_of") else "/"
+    en_twin = "/" + page["translation_of"] if html_lang in ("es", "fr") and page.get("translation_of") else "/"
     twins = page.get("twins") or ({"en": en_twin, "es": "/" + page["slug"]} if en_twin != "/" else {"es": page["es_twin"]} if page.get("es_twin") else None)
     hreflang = "".join(f'<link rel="alternate" hreflang="{code}" href="{href}">' for code, href in page.get("hreflang", []))
     faqs = ""
@@ -513,7 +513,7 @@ def render(page):
         home_url = page.get("home") or ("/no" if html_lang == "nb" else "/es" if html_lang == "es" else "/")
     hero = page.get("hero")
     og_image, og_height = ("https://tryfeedflow.app" + hero, 670) if hero else ("https://tryfeedflow.app/og.png", 630)
-    og_alt = escape(page.get("hero_alt", ""), quote=True) if hero else ("Cuatro pantallas reales de Feed Flow: cuenta regresiva del biberón, FlowCast, vitamina D y un informe de alimentación y crecimiento" if html_lang == "es" else t["og_alt"] if "og_alt" in t else "Four real Feed Flow screens: bottle countdown, FlowCast, vitamin D tracking and a feeding and growth report")
+    og_alt = escape(page["og_alt"], quote=True) if page.get("og_alt") else escape(page.get("hero_alt", ""), quote=True) if hero else ("Cuatro pantallas reales de Feed Flow: cuenta regresiva del biberón, FlowCast, vitamina D y un informe de alimentación y crecimiento" if html_lang == "es" else t["og_alt"] if "og_alt" in t else "Four real Feed Flow screens: bottle countdown, FlowCast, vitamin D tracking and a feeding and growth report")
     hero_figure = ""
     if hero:
         small = hero[: -len("-1200.webp")] + "-800.webp"
@@ -552,7 +552,7 @@ def render(page):
 <script type="application/ld+json">{schema(page)}</script></head><body><a class="skip-link" href="#main">{t['skip']}</a>{header(page['active'], lang, en_twin)}
 <main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page['eyebrow'].replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p>{"" if page.get("tool") else hero_cta + f'<p class="meta">{t["meta"]}</p>'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
 <div class="wrap content-layout"><article class="article-body">{body_html}{faqs}</article><aside class="article-aside" aria-label="{t.get('related_info', 'Related information')}"><div class="aside-card"><h2>{t['aside1']}</h2><p>{t['aside1p']}</p><div class="aside-links">{aside_links}</div></div><div class="aside-card"><h2>{t['aside2']}</h2><p>{t['aside2p']}</p></div></aside></div>
-<section class="related-section"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
+<section class="related-section{" related-compact" if page.get("tool") and html_lang == "fr" else ""}"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
 <section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{"" if page.get("no_tiers") else f'<p class="tiers">{t["tiers"]}</p>'}{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
 
 

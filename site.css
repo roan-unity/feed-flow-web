@@ -322,6 +322,7 @@ footer.ft { border-top: 1px solid var(--border-2); padding: 48px 0 28px; }
 .article-body ul { list-style: disc; }
 .article-body ol { list-style: decimal; }
 .article-body li::marker { color: var(--accent); font-weight: 700; }
+.article-body ul + p { margin-top: 18px; }
 .article-body a:not(.btn):not(.text-link) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .article-body strong { color: var(--ink); }
 .article-body .text-link { margin-top: 20px; }
@@ -357,6 +358,9 @@ footer.ft { border-top: 1px solid var(--border-2); padding: 48px 0 28px; }
 .faq-list details > div { padding: 0 20px 20px; color: var(--ink-2); }
 .related-section { padding: 56px 0; background: var(--bg-soft); }
 .related-section h2 { margin-bottom: 24px; font-size: 30px; }
+.related-compact .resource-card { min-height: 0; gap: 10px; }
+.related-compact .resource-card h3 { margin-top: 10px; }
+.related-compact .resource-card .icon { margin-top: 4px; }
 /* Ambassador application */
 .amb-hero { padding: 64px 0; }
 .amb-hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
@@ -891,6 +895,7 @@ html[data-theme="dark"] { --bar-track: #5a7d89; --gp-line: #9fb6bc; --gp-band: r
 .gp-app-text > p:not(.gp-app-h) { max-width: 58ch; margin-top: 8px; font-size: 17px; line-height: 1.55; color: var(--ink); }
 .gp-app .hero-cta { margin-top: 18px; }
 .gp-shot { margin: 0; }
+.gp-shot figcaption { margin-top: 10px; font-size: 14px; line-height: 1.4; text-align: center; color: var(--ink-2); }
 .gp-shot img { display: block; width: 240px; height: auto; border-radius: 28px; box-shadow: var(--shadow-lg); }
 @media (max-width: 900px) {
   .gp-grid { grid-template-columns: 1fr; gap: 16px; }
