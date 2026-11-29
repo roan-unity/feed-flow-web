@@ -1159,6 +1159,42 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
+      "title": "Baby Growth Percentile Calculator (WHO, Birth to 24 Months) | Feed Flow",
+      "intent": "Growth percentile calculator",
+      "role": "guide",
+      "primaryQueries": [
+        "baby growth percentile calculator",
+        "baby weight percentile calculator",
+        "WHO growth chart calculator",
+        "baby head circumference percentile",
+        "baby length percentile calculator",
+        "corrected age percentile calculator"
+      ],
+      "relatedLinks": [
+        "/guides/who-growth-percentiles",
+        "/growth-development",
+        "/baby-report"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe",
+      "title": "Calculadora de percentiles del bebé (OMS, 0 a 24 meses) | Feed Flow",
+      "intent": "Calculadora de percentiles",
+      "role": "guide",
+      "primaryQueries": [
+        "calculadora de percentiles bebé",
+        "percentil de peso del bebé",
+        "curvas de crecimiento OMS calculadora",
+        "percentil perímetro cefálico bebé"
+      ],
+      "relatedLinks": [
+        "/es/crecimiento-y-desarrollo",
+        "/es/informe-del-bebe",
+        "/es"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/tools/milk-timer",
       "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
       "intent": "Milk timer",

@@ -402,7 +402,7 @@ def footer(lang="en", twins=None):
     elif "footer_links" in L.get(lang, {}):
         u = L[lang]
         blurb, privacy, terms, pdf = u["blurb"], u["privacy"], u["terms"], (u["footer_links"][1][0], u["footer_links"][1][1])
-    learn = [("/resources", "Guides"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/bottle-countdown", "Bottle countdown"), ("/tools/milk-timer", "Milk timer"), ("/combo-feeding", "Combo feeding"), ("/printable-feeding-log", "Printable feeding log"), ("/compare", "Compare apps"), ("/free-baby-feeding-tracker", "Free tracker"), ("/faq", "FAQ")]
+    learn = [("/resources", "Guides"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/bottle-countdown", "Bottle countdown"), ("/tools/baby-growth-percentile-calculator", "Growth percentile calculator"), ("/combo-feeding", "Combo feeding"), ("/printable-feeding-log", "Printable feeding log"), ("/compare", "Compare apps"), ("/free-baby-feeding-tracker", "Free tracker"), ("/faq", "FAQ")]
     if lang == "nb":
         learn.insert(0, ("/no/matingslogg", "Matingslogg for amming og flaske"))
     if pdf:
@@ -537,7 +537,7 @@ def render(page):
 <main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page['eyebrow'].replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p>{"" if page.get("tool") else hero_cta + f'<p class="meta">{t["meta"]}</p>'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
 <div class="wrap content-layout"><article class="article-body">{body_html}{faqs}</article><aside class="article-aside" aria-label="{t.get('related_info', 'Related information')}"><div class="aside-card"><h2>{t['aside1']}</h2><p>{t['aside1p']}</p><div class="aside-links">{aside_links}</div></div><div class="aside-card"><h2>{t['aside2']}</h2><p>{t['aside2p']}</p></div></aside></div>
 <section class="related-section"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
-<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p><p class="tiers">{t['tiers']}</p>{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
+<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{"" if page.get("no_tiers") else f'<p class="tiers">{t["tiers"]}</p>'}{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
 
 
 import sys as _sys
@@ -548,6 +548,10 @@ from nordic_pages import NORDIC, NORDIC_QUERIES
 from intl_pages import INTL, INTL_QUERIES, INTL_UI, INTL_NAV, LANGS
 from article_pages import ARTICLES, ES_ARTICLES, ES_INDEX, ARTICLE_QUERIES, ARTICLE_CITATIONS, inject_article_links, resource_cards
 from tool_pages import TOOLS, TOOL_QUERIES, TOOL_CITATIONS, qr_block, tool_card, inject_tool_links
+from percentile_pages import PERCENTILE_TOOLS, PERCENTILE_QUERIES, inject_percentile_links, percentile_card
+TOOLS = PERCENTILE_TOOLS + TOOLS
+TOOL_QUERIES.update(PERCENTILE_QUERIES)
+TOOL_CITATIONS.update({_p["slug"]: _p["citations"] for _p in PERCENTILE_TOOLS})
 L.update(INTL_UI)
 NAV.update(INTL_NAV)
 PAGES += COMPARE + QUESTION + NORDIC + INTL + ARTICLES + ES_ARTICLES + ES_INDEX
@@ -565,13 +569,14 @@ for _page in PAGES:
         _page["related"] = [_page["related"][0], ("/es/guias", "Guías para alimentar a tu bebé"), ("/", "In English")]
 PAGES += ES_PAGES + TOOLS
 inject_tool_links(PAGES)
+inject_percentile_links(PAGES)
 for _page in PAGES:
     if _page["slug"] == "resources" and ARTICLES:
         _marker = '</div></section>'
         _head, _sep, _tail = _page["body"].partition(_marker)
-        _page["body"] = _head + tool_card("en") + resource_cards() + _sep + _tail
+        _page["body"] = _head + percentile_card("en") + tool_card("en") + resource_cards() + _sep + _tail
     if _page["slug"] == "es/guias":
-        _page["body"] = _page["body"].replace('<div class="resource-grid">', '<div class="resource-grid">' + tool_card("es"), 1)
+        _page["body"] = _page["body"].replace('<div class="resource-grid">', '<div class="resource-grid">' + percentile_card("es") + tool_card("es"), 1)
 
 import re as _re
 
