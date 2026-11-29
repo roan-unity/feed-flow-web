@@ -372,6 +372,10 @@ for slug, c in C.items():
     u["footer_links"] = [("/", "English"), (pdf_path(slug), u["pdf"]), ("/support", "Support"), ("/privacy", u["privacy"]), ("/terms", u["terms"])]
     if slug == "es":
         u.update(breadcrumb="Ruta de navegación", related_info="Información relacionada")
+    if slug == "fr":
+        u.update(breadcrumb="Fil d'Ariane", related_info="Informations associées", nav_label="Navigation principale", mobile_label="Menu mobile",
+                 theme_dark="Utiliser le thème sombre", theme_light="Utiliser le thème clair", menu_close="Fermer le menu",
+                 og_alt="Quatre vrais écrans de Feed Flow\u00a0: compte à rebours du biberon, FlowCast, vitamine D et un rapport d'alimentation et de croissance")
     INTL_UI[slug] = u
     f, cd, pr, fq = u["nav"]
     INTL_NAV[slug] = [("feeding", f"/{slug}#feeding", f), ("countdown", f"/{slug}#countdown", cd), ("print", f"/{slug}#printable", pr), ("faq", f"/{slug}#faq", fq), ("en", "/", "English")]

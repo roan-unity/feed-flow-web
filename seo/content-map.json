@@ -1195,6 +1195,24 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe",
+      "title": "Calculateur de percentiles bébé (OMS, de 0 à 24 mois) | Feed Flow",
+      "intent": "Calculateur de percentiles",
+      "role": "guide",
+      "primaryQueries": [
+        "calculateur percentile bébé",
+        "courbe de poids bébé OMS",
+        "percentile poids bébé",
+        "périmètre crânien bébé percentile",
+        "âge corrigé prématuré courbe"
+      ],
+      "relatedLinks": [
+        "/fr",
+        "/growth-development",
+        "/guides/who-growth-percentiles"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/tools/milk-timer",
       "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
       "intent": "Milk timer",

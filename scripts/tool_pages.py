@@ -28,11 +28,11 @@ _QR_CACHE = {}
 
 def qr_block(ct, lang="en"):
     """A small static QR code for the App Store link tagged ct, shown only at 900 px and wider (site.css)."""
-    if ct not in _QR_CACHE:
-        label = "Código QR de Feed Flow en el App Store" if lang == "es" else "QR code for Feed Flow on the App Store"
-        _QR_CACHE[ct] = qr_svg(store(ct), label)
-    caption = "Escanea con tu iPhone" if lang == "es" else "Scan with your iPhone"
-    return f'<div class="store-qr">{_QR_CACHE[ct]}<p>{caption}</p></div>'
+    label, caption = {"es": ("Código QR de Feed Flow en el App Store", "Escanea con tu iPhone"),
+                      "fr": ("Code QR de Feed Flow dans l'App Store", "Scannez avec votre iPhone")}.get(lang, ("QR code for Feed Flow on the App Store", "Scan with your iPhone"))
+    if (ct, lang) not in _QR_CACHE:
+        _QR_CACHE[(ct, lang)] = qr_svg(store(ct), label)
+    return f'<div class="store-qr">{_QR_CACHE[(ct, lang)]}<p>{caption}</p></div>'
 
 
 MILKS = {

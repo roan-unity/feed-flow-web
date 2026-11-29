@@ -46,7 +46,7 @@
 
   var doc = root.document, el = doc && doc.getElementById("gpData");
   if (!el) return;
-  var data = JSON.parse(el.textContent), u = data.ui, N = data.d;
+  var data = JSON.parse(el.textContent), u = data.ui, N = data.d, U = u.units;
   var form = doc.getElementById("gpForm"), out = doc.getElementById("gpResult"), chart = doc.getElementById("gpChart"), tabs = doc.getElementById("gpTabs");
   var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
   var loc = langs.filter(function (l) { return l.slice(0, 2) === u.lang; })[0] || u.locale;
@@ -56,10 +56,19 @@
 
   function $(id) { return doc.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return o[k] != null ? o[k] : m; }); }
+  // {n} is a value; {n|day|days} is the word for that value, singular or plural (French: under 2 is singular).
+  function fill(s, o) {
+    return s.replace(/\{(\w+)(?:\|([^|}]*)\|([^}]*))?\}/g, function (m, k, one, many) {
+      if (o[k] == null) return m;
+      if (one == null) return o[k];
+      var n = Math.abs(+o[k]);
+      return (u.lang === "fr" ? n < 2 : n === 1) ? one : many;
+    });
+  }
   function num(id) { var v = $(id).value.trim().replace(",", "."); return v === "" || isNaN(+v) ? null : +v; }
   function fmt(v, d) { return v.toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d }); }
   function ord(n) {
+    if (u.ord === "fr") return n === 1 ? "1er" : n + "e";
     if (u.ord !== "en") return String(n);
     var s = n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th";
     return n + s;
@@ -76,11 +85,11 @@
   }
   function shown(metric, kg) { // a value in the chosen units, as text
     if (metric === "weight") {
-      if (units === "metric") return fmt(kg, kg < 10 ? 2 : 1) + " kg";
+      if (units === "metric") return fmt(kg, kg < 10 ? 2 : 1) + " " + U.kg;
       var oz = kg / KG_LB * 16, lb = Math.floor(oz / 16 + 1e-9);
-      return lb + " lb " + fmt(oz - lb * 16, 1).replace(/[.,]0$/, "") + " oz";
+      return lb + " " + U.lb + " " + fmt(oz - lb * 16, 1).replace(/[.,]0$/, "") + " " + U.oz;
     }
-    return units === "metric" ? fmt(kg, 1) + " cm" : fmt(kg / IN, 1) + " in";
+    return units === "metric" ? fmt(kg, 1) + " " + U.cm : fmt(kg / IN, 1) + " " + U["in"];
   }
   function toDisplay(metric, v) { return metric === "weight" ? (units === "metric" ? v : v / KG_LB) : (units === "metric" ? v : v / IN); }
 
@@ -120,13 +129,18 @@
     function Y(v) { return pt + (hi - v) / (hi - lo) * ih; }
     var s = [];
     for (var v = lo; v <= hi + 1e-9; v += step) s.push('<line class="gp-gl" x1="' + pl + '" x2="' + (pl + iw) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/><text class="gp-tick" x="' + (pl - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">' + fmt(v, step < 1 ? 1 : 0) + "</text>");
-    var unitLabel = metric === "weight" ? (units === "metric" ? "kg" : "lb") : (units === "metric" ? "cm" : "in");
+    var unitLabel = metric === "weight" ? (units === "metric" ? U.kg : U.lb) : (units === "metric" ? U.cm : U["in"]);
     s.push('<text class="gp-tick gp-unit-lab" x="' + (pl - 7) + '" y="' + (pt - 14) + '" text-anchor="end">' + unitLabel + "</text>");
-    var tickStep = maxM === 24 ? 3 : 1, every = maxM === 24 ? (W < 480 ? 6 : 3) : (W < 480 ? 2 : 1);
+    var tickEnd = -1e9, tickStep = maxM === 24 ? 3 : 1, every = maxM === 24 ? (W < 480 ? 6 : 3) : (W < 480 ? 2 : 1);
     for (var m = 0; m <= maxM; m += tickStep) {
       var x = X(Math.min(maxDay, m * MONTH));
       s.push('<line class="gp-xt" x1="' + x.toFixed(1) + '" x2="' + x.toFixed(1) + '" y1="' + (pt + ih) + '" y2="' + (pt + ih + 5) + '"/>');
-      if (m % every === 0) s.push('<text class="gp-tick" x="' + x.toFixed(1) + '" y="' + (pt + ih + 20) + '" text-anchor="' + (m === 0 ? "start" : "middle") + '">' + (m === 0 ? u.axisBirth : fill(u.axisMo, { m: m })) + "</text>");
+      if (m % every !== 0) continue;
+      // A label that would run into the one before it is left out (French "Naissance" is much wider than "Birth").
+      var lab = m === 0 ? u.axisBirth : fill(u.axisMo, { m: m }), lw0 = lab.length * 7, x0 = m === 0 ? x : x - lw0 / 2;
+      if (x0 < tickEnd + 6 || x0 + lw0 > pl + iw + pr) continue;
+      tickEnd = x0 + lw0;
+      s.push('<text class="gp-tick" x="' + x.toFixed(1) + '" y="' + (pt + ih + 20) + '" text-anchor="' + (m === 0 ? "start" : "middle") + '">' + lab + "</text>");
     }
     var band = curves[4].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).concat(curves[0].map(function (v, i) { return X(DAYS[i]).toFixed(1) + "," + Y(v).toFixed(1); }).reverse());
     s.push('<polygon class="gp-band" points="' + band.join(" ") + '"/>');
@@ -175,7 +189,7 @@
     $("gpDates").hidden = mode !== "dates"; $("gpAge").hidden = mode !== "age";
     $("gpGa").hidden = !$("gpEarly").checked;
     form.querySelectorAll(".gp-oz").forEach(function (e) { e.hidden = units !== "us"; });
-    form.querySelectorAll("[data-unit]").forEach(function (e) { e.textContent = e.getAttribute("data-unit") === "weight" ? (units === "us" ? "lb" : "kg") : (units === "us" ? "in" : "cm"); });
+    form.querySelectorAll("[data-unit]").forEach(function (e) { e.textContent = e.getAttribute("data-unit") === "weight" ? (units === "us" ? U.lb : U.kg) : (units === "us" ? U["in"] : U.cm); });
     var ga = $("gpEarly").checked ? +$("gpGaW").value * 7 + +$("gpGaD").value : null;
     var age = readAge(), values = {}, entered = [];
     ["weight", "length", "head"].forEach(function (m) { var v = readValue(m); if (v != null) { values[m] = v; entered.push(m); } });
@@ -208,16 +222,16 @@
             html.push('<div class="gp-check"><p><strong>' + u.check + "</strong> " + fill(u.checkWhy, { v: esc(shown(m, values[m])) }) + '</p><button type="button" class="gp-anyway" data-allow="' + id + '">' + u.showAnyway + "</button></div>");
             return;
           }
-          var M = u.metric[m], out3 = r.shown < 3, out97 = r.shown > 97, words;
+          var M = u.metric[m], Mcap = u.metricCap ? u.metricCap[m] : M.charAt(0).toUpperCase() + M.slice(1), out3 = r.shown < 3, out97 = r.shown > 97, words;
           if (out3 || out97) {
-            words = "<strong>" + fill(out3 ? u.below : u.above, { M: M.charAt(0).toUpperCase() + M.slice(1) }) + "</strong> " + (out3 ? u.belowWhy : u.aboveWhy);
+            words = "<strong>" + fill(out3 ? u.below : u.above, { M: Mcap }) + "</strong> " + (out3 ? u.belowWhy : u.aboveWhy);
           } else {
-            words = "<strong>" + fill(u.pctFor, { ord: ord(r.shown), n: r.shown, m: M }) + "</strong> " + fill(u.inside[m], { sex: u.sexWord[sex], p: r.shown, q: 100 - r.shown });
+            words = "<strong>" + fill(u.pctFor, { ord: ord(r.shown), n: r.shown, m: M, M: Mcap }) + "</strong> " + fill(u.inside[m], { sex: u.sexWord[sex], p: r.shown, q: 100 - r.shown });
           }
           html.push('<p class="gp-says' + (m === active ? " is-active" : "") + '">' + words + "</p>");
           if (m === active) {
             var a = ageText(cAge.day, false) + (cAge.corrected ? " " + u.corrShort : ""), v = shown(m, values[m]);
-            dot = { day: cAge.day, y: toDisplay(m, values[m]), label: a + " · " + v, aria: fill(u.dotAria, { v: v, a: ageText(cAge.day, true), p: out3 ? u.outLow : out97 ? u.outHigh : (u.ord === "en" ? ord(r.shown) + " percentile" : "percentil " + r.shown) }) };
+            dot = { day: cAge.day, y: toDisplay(m, values[m]), label: a + " · " + v, aria: fill(u.dotAria, { v: v, a: ageText(cAge.day, true), p: out3 ? u.outLow : out97 ? u.outHigh : fill(u.pctWord, { ord: ord(r.shown), n: r.shown }) }) };
           }
         });
         if (cAge.corrected && cAge.toTerm) html.push('<p class="gp-note">' + fill(u.atBirth, { e: earlyText, t: ageText(cAge.toTerm, true) }) + "</p>");

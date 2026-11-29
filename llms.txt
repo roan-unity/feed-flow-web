@@ -140,6 +140,9 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Salud del bebé: medicamentos, vacunas y reacciones: https://tryfeedflow.app/es/salud-del-bebe
 - Registro de sólidos, alérgenos y reacciones del bebé: https://tryfeedflow.app/es/solidos-y-alergenos
 
+## Pages en français
+- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+
 ## Languages
 
 The app is fully translated, including Norwegian (bokmål), Swedish, Danish, Finnish, German, Spanish, French, Italian, Dutch, Polish and Portuguese, and follows the iPhone's language. The website is in English, with a page in each app language: /no /sv /da /de /es /fi /fr /it /nl /pl /pt. Spanish also has the feature pages, the FAQ, the compare pages and ten guides under /es/ (listed above). Each links a free printable feeding log in that language.

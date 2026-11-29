@@ -19,11 +19,18 @@ HERE = Path(__file__).resolve().parent
 WHO = json.loads((HERE / "tools" / "who-growth.json").read_text(encoding="utf-8"))
 DATE = "2026-11-29"
 EN_SLUG, ES_SLUG = "tools/baby-growth-percentile-calculator", "es/herramientas/calculadora-de-percentiles-del-bebe"
+FR_SLUG = "fr/outils/calculateur-de-percentiles-bebe"
 STANDARDS = WHO["standards_page"]
 INSTRUCTIONS = "https://cdn.who.int/media/docs/default-source/child-growth/child-growth-standards/indicators/instructions-en.pdf"
 CDC_WHO_CHARTS = "https://www.cdc.gov/growthcharts/who-charts.html"
 RCPCH_UK_WHO = "https://www.rcpch.ac.uk/resources/uk-who-growth-charts-0-4-years"
 GUIDE = "/guides/who-growth-percentiles"
+# France: the carnet de santé has carried French reference curves (AFPA-Inserm/CRESS-CompuGroup Medical 2018) since
+# 1 April 2018 (Inserm press release, 6 March 2018). Canada: the CPS and three other national bodies recommend the WHO
+# charts (2010 collaborative statement, still current). 125 countries had adopted the WHO standards by April 2011.
+INSERM_FR_2018 = "https://presse.inserm.fr/de-nouvelles-courbes-de-croissance-de-reference-francaises/30775/"
+CPS_WHO_FR = "https://cps.ca/fr/media/courbes-de-croissance-oms"
+WHO_ADOPTION = "https://pubmed.ncbi.nlm.nih.gov/22717390/"
 NODES = list(range(0, 56)) + list(range(56, 730, 7)) + [730]
 
 
@@ -40,7 +47,21 @@ def _client_tables():
 TABLE_NAMES = {
     "en": {"weight": "Weight for age", "length": "Length for age", "head": "Head circumference for age", "boys": "boys", "girls": "girls"},
     "es": {"weight": "Peso para la edad", "length": "Longitud para la edad", "head": "Perímetro cefálico para la edad", "boys": "niños", "girls": "niñas"},
+    "fr": {"weight": "Poids selon l'âge", "length": "Taille selon l'âge", "head": "Périmètre crânien selon l'âge", "boys": "garçons", "girls": "filles"},
 }
+
+
+def _fr(v):
+    """French typography for every French string: a non-breaking space before : ; ? ! and inside « »."""
+    if isinstance(v, dict):
+        return {k: _fr(x) for k, x in v.items()}
+    if isinstance(v, (list, tuple)):
+        return type(v)(_fr(x) for x in v)
+    if not isinstance(v, str):
+        return v
+    for a in (" :", " ;", " ?", " !"):
+        v = v.replace(a, "\u00a0" + a[1])
+    return v.replace("« ", "«\u00a0").replace(" »", "\u00a0»")
 
 UI = {
     "en": {
@@ -58,8 +79,9 @@ UI = {
         "aboveWhy": "The line is drawn so that 3 in 100 babies in the WHO's reference fall above it. A measurement out here is one to show your health professional.",
         "chartTitle": "{t}, {sex}", "chartTitleEmpty": "{t}, girls (the boys' table shows when you choose Boy)",
         "units": {"kg": "kg", "lb": "lb", "cm": "cm", "in": "in", "oz": "oz"},
-        "age": {"d": "{n} days", "w": "{w} wk", "wd": "{w} wk {d} d", "m": "{m} mo"},
-        "ageLong": {"w": "{w} weeks", "wd": "{w} weeks {d} days", "d": "{d} days"},
+        "age": {"d": "{n} {n|day|days}", "w": "{w} wk", "wd": "{w} wk {d} d", "m": "{m} mo"},
+        "ageLong": {"w": "{w} {w|week|weeks}", "wd": "{w} {w|week|weeks} {d} {d|day|days}", "d": "{d} {d|day|days}"},
+        "pctWord": "{ord} percentile",
         "axisBirth": "Birth", "axisMo": "{m} mo",
         "need": "Choose boy or girl, add the age and one measurement, and the dot appears on the curve.",
         "needSex": "Choose boy or girl to see a percentile.", "needAge": "Add the age to see a percentile.",
@@ -94,8 +116,9 @@ UI = {
         "aboveWhy": "La línea está trazada para que 3 de cada 100 bebés de la referencia de la OMS queden por encima. Una medida aquí es una para enseñar a tu profesional de salud.",
         "chartTitle": "{t}, {sex}", "chartTitleEmpty": "{t}, niñas (la tabla de niños aparece al elegir Niño)",
         "units": {"kg": "kg", "lb": "lb", "cm": "cm", "in": "in", "oz": "oz"},
-        "age": {"d": "{n} días", "w": "{w} sem", "wd": "{w} sem {d} d", "m": "{m} m"},
-        "ageLong": {"w": "{w} semanas", "wd": "{w} semanas y {d} días", "d": "{d} días"},
+        "age": {"d": "{n} {n|día|días}", "w": "{w} sem", "wd": "{w} sem {d} d", "m": "{m} m"},
+        "ageLong": {"w": "{w} {w|semana|semanas}", "wd": "{w} {w|semana|semanas} y {d} {d|día|días}", "d": "{d} {d|día|días}"},
+        "pctWord": "percentil {n}",
         "axisBirth": "Nacer", "axisMo": "{m} m",
         "need": "Elige niño o niña, añade la edad y una medida, y el punto aparece en la curva.",
         "needSex": "Elige niño o niña para ver un percentil.", "needAge": "Añade la edad para ver un percentil.",
@@ -115,6 +138,44 @@ UI = {
         "dotAria": "Tu bebé: {v} a los {a}, {p}.",
         "outLow": "por debajo de la línea del percentil 3", "outHigh": "por encima de la línea del percentil 97",
     },
+    "fr": _fr({
+        "lang": "fr", "locale": "fr-FR", "imperial": ["US", "LR", "MM"],
+        "ord": "fr", "lines": ["3e", "15e", "50e", "85e", "97e"],
+        "metric": {"weight": "poids", "length": "taille", "head": "périmètre crânien"},
+        "metricCap": {"weight": "Poids", "length": "Taille", "head": "Périmètre crânien"},
+        "tab": {"weight": "Poids", "length": "Taille", "head": "Tête"},
+        "sexWord": {"girls": "filles", "boys": "garçons"},
+        "inside": {"weight": "Sur 100 {sex} de cet âge, environ {p} pèsent moins et environ {q} pèsent plus.",
+                   "length": "Sur 100 {sex} de cet âge, environ {p} mesurent moins et environ {q} mesurent plus.",
+                   "head": "Sur 100 {sex} de cet âge, environ {p} ont une tête plus petite et environ {q} une tête plus grande."},
+        "pctFor": "{M} au {ord} percentile.",
+        "below": "{M} : sous la ligne du 3e percentile.", "above": "{M} : au-dessus de la ligne du 97e percentile.",
+        "belowWhy": "Cette ligne est tracée pour que 3 bébés sur 100 de la référence de l'OMS se trouvent en dessous. Une mesure à cet endroit est à montrer à votre médecin ou à votre pédiatre.",
+        "aboveWhy": "Cette ligne est tracée pour que 3 bébés sur 100 de la référence de l'OMS se trouvent au-dessus. Une mesure à cet endroit est à montrer à votre médecin ou à votre pédiatre.",
+        "chartTitle": "{t}, {sex}", "chartTitleEmpty": "{t}, filles (la courbe des garçons s'affiche si vous choisissez Garçon)",
+        "units": {"kg": "kg", "lb": "lb", "cm": "cm", "in": "po", "oz": "oz"},
+        "age": {"d": "{n} {n|jour|jours}", "w": "{w} sem", "wd": "{w} sem {d} j", "m": "{m} mois"},
+        "ageLong": {"w": "{w} {w|semaine|semaines}", "wd": "{w} {w|semaine|semaines} et {d} {d|jour|jours}", "d": "{d} {d|jour|jours}"},
+        "pctWord": "{ord} percentile",
+        "axisBirth": "Naissance", "axisMo": "{m} mois",
+        "need": "Choisissez fille ou garçon, indiquez l'âge et une mesure : le point apparaît sur la courbe.",
+        "needSex": "Choisissez fille ou garçon pour voir un percentile.", "needAge": "Indiquez l'âge pour voir un percentile.",
+        "needValue": "Indiquez un poids, une taille ou un périmètre crânien.",
+        "badDates": "La date de la mesure est avant la date de naissance. Vérifiez les deux dates.",
+        "past": "Ce calculateur s'arrête à 24 mois. Après 2 ans, l'OMS mesure la taille debout, et ces tables ne s'appliquent plus.",
+        "pastLink": "Comment l'OMS indique d'utiliser ses tables de croissance (PDF, en anglais)",
+        "corrected": "Comparaison à l'âge corrigé : {c} depuis la date prévue d'accouchement, et non {k} depuis la naissance. Votre bébé est né {e} avant la date prévue, et l'âge corrigé s'applique jusqu'à 24 mois après la naissance.",
+        "atBirth": "Votre bébé est né {e} avant la date prévue, et la mesure a été prise {t} avant cette date : elle est donc comparée à la naissance, au jour 0 de la courbe.",
+        "corrShort": "d'âge corrigé",
+        "beforeTerm": "Votre bébé est né {e} avant la date prévue, qui arrive dans {t}. Les courbes commencent au jour 0, qui correspond en âge corrigé à la date prévue : il n'y a donc pas encore de percentile à tracer.",
+        "notCorrected": "Votre bébé est né {e} avant la date prévue : moins de 3 semaines, donc le calculateur utilise l'âge depuis la naissance, comme Feed Flow.",
+        "check": "Vérifier cette mesure ?",
+        "checkWhy": "{v} est très loin des valeurs habituelles à cet âge. C'est peut-être une erreur d'unité, par exemple des livres au lieu de kilos, ou des grammes au lieu de kilos.",
+        "showAnyway": "L'afficher quand même",
+        "aria": "Courbe de croissance avec les lignes des 3e, 15e, 50e, 85e et 97e percentiles de l'OMS",
+        "dotAria": "Votre bébé : {v} à {a}, {p}.",
+        "outLow": "sous la ligne du 3e percentile", "outHigh": "au-dessus de la ligne du 97e percentile",
+    }),
 }
 
 COPY = {
@@ -160,7 +221,30 @@ COPY = {
         "noscript": "Esta calculadora necesita JavaScript. Las tablas de la OMS que usa están enlazadas en Fuentes.",
         "aria": "Calculadora de percentiles de crecimiento",
     },
+    "fr": _fr({
+        "q1": "Fille ou garçon", "girl": "Fille", "boy": "Garçon",
+        "sexWhy": "L'OMS publie une courbe pour les filles et une pour les garçons : il faut choisir l'une des deux pour obtenir un percentile.",
+        "q2": "Âge", "byDates": "Dates", "byAge": "Âge", "born": "Date de naissance", "measured": "Date de la mesure", "ageN": "Âge", "weeks": "semaines", "months": "mois",
+        "q3": "Né avant terme ?", "early": "Né 3 semaines ou plus avant la date prévue", "gaLabel": "Semaines d'aménorrhée (SA) à la naissance", "gaW": "SA", "gaD": "jours",
+        "earlyHint": "L'âge corrigé se compte à partir de la date prévue d'accouchement, comme dans Feed Flow.",
+        "q4": "Mesures", "unitsLabel": "Unités", "metricUnits": "kg · cm", "usUnits": "lb · po",
+        "weight": "Poids", "length": "Taille", "head": "Périmètre crânien", "optional": "facultatif",
+        "privacy": "Rien de ce que vous saisissez ne quitte cette page : rien n'est envoyé, rien n'est enregistré, rien n'apparaît dans l'adresse.",
+        "orient": "Un percentile, c'est une place parmi 100 bébés, pas une note.",
+        "source": "Source", "standards": "Normes de croissance de l'enfant de l'OMS", "tableUsed": "Table utilisée :",
+        "tableNote": "la table détaillée de l'OMS, jour par jour (en anglais).",
+        "localNote": f'En France, le carnet de santé utilise depuis 2018 des <a href="{INSERM_FR_2018}" target="_blank" rel="noopener">courbes françaises</a> : le percentile affiché ici peut donc différer un peu de celui du carnet. Au Canada, comme dans la plupart des pays, ce sont les <a href="{CPS_WHO_FR}" target="_blank" rel="noopener">courbes de l\'OMS</a> qui servent de référence.',
+        "info": "Comment c'est calculé",
+        "resp": "Ce calcul compare une mesure aux tables de référence de l'OMS. Ce n'est pas une évaluation de votre bébé. Vérifiez la mesure et parlez-en avec votre médecin ou votre pédiatre.",
+        "leadH": "Une mesure, c'est un point.",
+        "lead": "Feed Flow garde chaque pesée sur la même courbe, à côté de ce que mange votre bébé et de sa croissance semaine après semaine. Vous voyez la ligne, pas seulement le point, et vous pouvez la montrer à votre médecin sous forme de rapport.",
+        "download": "Télécharger dans l'App Store",
+        "shotAlt": "L'onglet Croissance de Feed Flow : le poids de Theo au 63e percentile, une ligne de cinq pesées entre les lignes des 3e et 97e percentiles de l'OMS, de la naissance à 3 mois.",
+        "noscript": "Ce calculateur a besoin de JavaScript. Les tables de l'OMS qu'il utilise sont en lien dans la partie Sources.",
+        "aria": "Calculateur de percentiles de croissance",
+    }),
 }
+STORE_TAG = {"en": "website_tool_percentile", "es": "website_tool_percentile", "fr": "website_tool_percentile_fr"}
 
 INFO = {
     "en": f'''<p>For each day from birth to 24 months, the WHO's tables give three numbers: L, M and S. The calculator takes the row for your baby's age in days and turns the measurement into a z-score with them, then into a percentile. It uses the WHO's <a href="{STANDARDS}" target="_blank" rel="noopener">expanded tables</a>, the precise ones it publishes for <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproducing its charts</a>.</p>
@@ -177,6 +261,12 @@ INFO = {
 <p><strong>En casa y en la consulta.</strong> Una báscula de casa, la ropa o una toma justo antes pueden cambiar un peso. Medir siempre de la misma forma hace que dos medidas se comparen mejor.</p>
 <p><strong>La gráfica de tu consulta.</strong> En Estados Unidos, los CDC publican las <a href="{CDC_WHO_CHARTS}" target="_blank" rel="noopener">gráficas de crecimiento de la OMS del nacimiento a los 24 meses</a> (en inglés). En el Reino Unido, el RCPCH publica <a href="{RCPCH_UK_WHO}" target="_blank" rel="noopener">gráficas UK-WHO para bebés y niños hasta los 4 años</a> (en inglés), y dice que sirven también para bebés moderadamente prematuros, nacidos entre las 32 y las 36 semanas. Una gráfica en papel puede leerse un poco distinta a esta página.</p>
 <p><a class="text-link" href="{GUIDE}">Qué significa un percentil, en palabras sencillas (en inglés) {_arrow()}</a></p>''',
+    "fr": _fr(f'''<p>Pour chaque jour de la naissance à 24 mois, les tables de l'OMS donnent trois nombres : L, M et S. Le calculateur prend la ligne qui correspond à l'âge de votre bébé en jours, transforme la mesure en score z avec ces trois nombres, puis en percentile. Il utilise les <a href="{STANDARDS}" target="_blank" rel="noopener">tables détaillées</a> de l'OMS (en anglais), celles qu'elle publie pour <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproduire ses courbes</a>.</p>
+<p><strong>L'âge.</strong> Avec deux dates, l'âge se compte en jours. Un âge saisi en mois compte 30,4375 jours par mois, la conversion donnée dans les instructions de l'OMS.</p>
+<p><strong>Si votre bébé est né avant terme.</strong> S'il est né 3 semaines ou plus avant la date prévue (37 SA et 0 jour ou moins, en comptant une date prévue à 40 SA), le calculateur utilise l'âge corrigé, compté à partir de la date prévue, jusqu'à 24 mois après la naissance. Pour une mesure prise plus de 3 semaines avant la date prévue, il ne trace aucun percentile, car les courbes commencent au jour 0 et votre bébé n'y est pas encore arrivé. Une mesure prise dans les 3 dernières semaines avant la date prévue est lue au jour 0. C'est la règle qu'utilise Feed Flow.</p>
+<p><strong>Le nombre.</strong> Il est arrondi au percentile entier. Sous la ligne du 3e, il n'affiche jamais plus de 2, et au-dessus de celle du 97e, jamais moins de 98 : le nombre et la ligne près de laquelle il se trouve disent toujours la même chose.</p>
+<p><strong>À la maison et chez le médecin.</strong> Un pèse-bébé à la maison, les vêtements ou un repas juste avant peuvent changer un poids. Mesurer toujours de la même façon permet de mieux comparer deux mesures.</p>
+<p><a class="text-link" href="{GUIDE}">Ce que veut dire un percentile, en mots simples (en anglais) {_arrow()}</a></p>'''),
 }
 
 
@@ -202,7 +292,9 @@ def _field(key, label, unit, c, optional=False):
 
 def _tool_html(lang):
     c = COPY[lang]
+    colon = "\u00a0:" if lang == "fr" else ":"
     data = _client_data(lang)
+    local = f'<p class="gp-source">{c["localNote"]}</p>' if c.get("localNote") else ""
     ga = _select("gpGaW", list(range(22, 38)), 34, c["gaLabel"] + ", " + c["gaW"])
     gad = _select("gpGaD", list(range(0, 7)), 0, c["gaLabel"] + ", " + c["gaD"])
     shot = ('<figure class="gp-shot"><img src="/screens/how/growth-360.webp" srcset="/screens/how/growth-360.webp 1x, /screens/how/growth-720.webp 2x" '
@@ -222,12 +314,18 @@ def _tool_html(lang):
 <div class="gp-answer"><div class="gp-tabs" id="gpTabs" role="tablist" hidden></div><p class="gp-chart-title" id="gpChartTitle"></p><div class="gp-chart" id="gpChart"></div>
 <div class="gp-result" id="gpResult" aria-live="polite"><noscript><p class="mt-empty">{c["noscript"]}</p></noscript></div>
 <p class="gp-orient">{c["orient"]}</p>
-<p class="gp-source">{c["source"]}: <a href="{STANDARDS}" target="_blank" rel="noopener">{c["standards"]}</a>. {c["tableUsed"]} <a id="gpTableLink" href="{WHO["tables"]["weight-girls"]["page"]}" target="_blank" rel="noopener"><span id="gpTableName"></span></a>, {c["tableNote"]}</p>
+<p class="gp-source">{c["source"]}{colon} <a href="{STANDARDS}" target="_blank" rel="noopener">{c["standards"]}</a>. {c["tableUsed"]} <a id="gpTableLink" href="{WHO["tables"]["weight-girls"]["page"]}" target="_blank" rel="noopener"><span id="gpTableName"></span></a>, {c["tableNote"]}</p>{local}
 <details class="gp-info"><summary><span class="gp-i" aria-hidden="true">i</span>{c["info"]}</summary><div>{INFO[lang]}</div></details>
 <p class="mt-resp">{c["resp"]}</p></div>
 </div>
-<div class="gp-app"><div class="gp-app-text"><p class="gp-app-h">{c["leadH"]}</p><p>{c["lead"]}</p><div class="hero-cta"><a class="btn btn-primary" href="{escape(store("website_tool_percentile"))}"><svg class="apple" aria-hidden="true"><use href="/assets/icons.svg#apple"/></svg>{c["download"]}</a>{qr_block("website_qr_tool", lang)}</div></div>{shot}</div>
+<div class="gp-app"><div class="gp-app-text"><p class="gp-app-h">{c["leadH"]}</p><p>{c["lead"]}</p><div class="hero-cta"><a class="btn btn-primary" href="{escape(store(STORE_TAG[lang]))}"><svg class="apple" aria-hidden="true"><use href="/assets/icons.svg#apple"/></svg>{c["download"]}</a>{qr_block("website_qr_tool", lang)}</div></div>{shot}</div>
 </div><script type="application/json" id="gpData">{data}</script><script defer src="/tools/growth-percentile.js"></script></section>'''
+
+
+def _fr_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    months = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+    return f"{'1er' if d == 1 else d} {months[m - 1]} {y}"
 
 
 def _sources(lang):
@@ -235,9 +333,15 @@ def _sources(lang):
     for key, t in WHO["tables"].items():
         metric, sex = key.split("-")
         name = f'{TABLE_NAMES[lang][metric]}, {TABLE_NAMES[lang][sex]}'
-        rows.append(f'<li>{escape(name)}: <a href="{t["url"]}" target="_blank" rel="noopener">{t["file"]}</a>'
-                    + (f', descargada el {t["fetched"]}.' if lang == "es" else f', downloaded {t["fetched"]}.') + '</li>')
-    if lang == "es":
+        fetched = {"es": f', descargada el {t["fetched"]}.', "fr": f', téléchargée le {_fr_date(t["fetched"])}.'}.get(lang, f', downloaded {t["fetched"]}.')
+        rows.append(f'<li>{escape(name)}{"\u00a0:" if lang == "fr" else ":"} <a href="{t["url"]}" target="_blank" rel="noopener">{t["file"]}</a>' + fetched + '</li>')
+    if lang == "fr":
+        head = f'<p>Toutes les tables viennent des <a href="{STANDARDS}" target="_blank" rel="noopener">Normes de croissance de l\'enfant de l\'OMS</a> (en anglais), de la naissance à 730 jours.</p>'
+        tail = _fr(f'''<p>Passer des jours aux mois : <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">les instructions de l'OMS pour les tables détaillées</a> (en anglais, PDF).</p>
+<p>Courbes du carnet de santé en France : <a href="{INSERM_FR_2018}" target="_blank" rel="noopener">Inserm, « De nouvelles courbes de croissance de référence françaises »</a>, communiqué du 6 mars 2018 (carnets distribués à partir du 1er avril 2018).</p>
+<p>Courbes utilisées au Canada : <a href="{CPS_WHO_FR}" target="_blank" rel="noopener">Société canadienne de pédiatrie, « L'utilisation des courbes de croissance de l'OMS pour surveiller la croissance des enfants »</a>.</p>
+<p>Pays qui utilisent les normes de l'OMS : <a href="{WHO_ADOPTION}" target="_blank" rel="noopener">de Onis et coll., « Worldwide implementation of the WHO Child Growth Standards », Public Health Nutrition, 2012</a> (en anglais) : 125 pays les avaient adoptées en avril 2011.</p>''')
+    elif lang == "es":
         head = f'<p>Todas las tablas son de los <a href="{STANDARDS}" target="_blank" rel="noopener">Patrones de crecimiento infantil de la OMS</a> (en inglés), del nacimiento a los 730 días.</p>'
         tail = f'<p>Cómo pasar de días a meses: <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">instrucciones de la OMS para las tablas ampliadas</a> (en inglés, PDF).</p>'
     else:
@@ -259,6 +363,12 @@ BODY = {
 <section id="lo-que-no-hace"><h2>Lo que la calculadora no hace</h2>
 <ul><li>No dice si una medida es buena o mala, ni da un peso objetivo.</li><li>No predice cómo crecerá tu bebé.</li><li>No guarda nada. Cierra la página y los números desaparecen.</li></ul></section>
 <section id="sources"><h2>Fuentes</h2>{_sources("es")}</section>''',
+    "fr": lambda: _fr(f'''<section id="lire-la-courbe"><h2>Comment lire la courbe</h2>
+<p>Chaque ligne est un percentile de la table de l'OMS pour les filles ou pour les garçons. La ligne du milieu est le 50e percentile : à cet âge, la moitié des bébés de la référence de l'OMS mesurent moins, l'autre moitié plus. Le point, c'est votre mesure, à l'âge de votre bébé. La ligne la plus proche du point est le percentile dont il est le plus près.</p>
+<p>Un point, c'est un moment. La croissance se lit comme une suite de points au fil des semaines et des mois, et c'est cette suite que regarde votre médecin.</p></section>
+<section id="ce-quil-ne-fait-pas"><h2>Ce que le calculateur ne fait pas</h2>
+<ul><li>Il ne dit pas si une mesure est bonne ou mauvaise, et ne donne aucun poids à atteindre.</li><li>Il ne prédit pas la croissance de votre bébé.</li><li>Il ne garde rien. Fermez la page, et les chiffres disparaissent.</li></ul></section>
+<section id="sources"><h2>Sources</h2>{_sources("fr")}</section>'''),
 }
 
 FAQS = {
@@ -274,9 +384,18 @@ FAQS = {
         ("¿Se guarda o se envía algo de lo que escribo?", "No. El cálculo se hace en tu teléfono o tu ordenador. No se envía nada, no se guarda nada y nada aparece en la dirección."),
         ("¿Por qué llega solo hasta los 24 meses?", "A los 2 años la tabla de longitud de la OMS pasa de la longitud acostado a la talla de pie, y las curvas de crecimiento de Feed Flow también cubren del nacimiento a los 24 meses."),
     ],
+    "fr": _fr([
+        ("Que veut dire le 50e percentile ?", "Sur 100 bébés du même âge et du même sexe dans la référence de l'OMS, environ 50 mesurent moins et environ 50 mesurent plus. C'est une place parmi les autres, pas un objectif."),
+        ("Pourquoi le percentile n'est-il pas le même que dans le carnet de santé ?", "En France, le carnet de santé utilise depuis 2018 des courbes françaises, et ce calculateur utilise celles de l'OMS. Les deux références ne sont pas construites sur les mêmes enfants, donc un même poids peut tomber sur un percentile un peu différent. Pour le suivi de votre bébé, fiez-vous à votre médecin et à la courbe qu'il utilise."),
+        ("Le calculateur tient-il compte de l'âge corrigé pour un bébé né avant terme ?", "Oui, quand le bébé est né 3 semaines ou plus avant la date prévue, jusqu'à 24 mois après la naissance. Plus de 3 semaines avant la date prévue, il ne trace aucun percentile. C'est la même règle que dans Feed Flow."),
+        ("Ce que je saisis est-il enregistré ou envoyé ?", "Non. Le calcul se fait sur votre téléphone ou votre ordinateur. Rien n'est envoyé, rien n'est enregistré et rien n'apparaît dans l'adresse."),
+        ("Pourquoi s'arrête-t-il à 24 mois ?", "À 2 ans, la table de l'OMS passe de la taille mesurée couché à la taille mesurée debout, et les courbes de croissance de Feed Flow couvrent elles aussi la naissance à 24 mois."),
+    ]),
 }
 
-_PAIR = [("en", f"{SITE}/{EN_SLUG}"), ("es", f"{SITE}/{ES_SLUG}"), ("x-default", f"{SITE}/{EN_SLUG}")]
+_PAIR = [("en", f"{SITE}/{EN_SLUG}"), ("es", f"{SITE}/{ES_SLUG}"), ("fr", f"{SITE}/{FR_SLUG}"), ("x-default", f"{SITE}/{EN_SLUG}")]
+# The footer's language list: the three calculators point at each other; every other language keeps its home page.
+_TWINS = {"en": "/" + EN_SLUG, "es": "/" + ES_SLUG, "fr": "/" + FR_SLUG}
 _IMAGE = {"image": "/screens/how/growth-360.webp", "srcset": "/screens/how/growth-360.webp 1x, /screens/how/growth-720.webp 2x", "width": 360, "height": 783}
 _CITES = [STANDARDS] + [WHO["tables"][k]["page"] for k in ("weight-girls", "length-girls", "head-girls")] + [INSTRUCTIONS, CDC_WHO_CHARTS, RCPCH_UK_WHO]
 
@@ -290,7 +409,7 @@ PERCENTILE_TOOLS = [
         **_IMAGE, "alt": COPY["en"]["shotAlt"],
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
         "related": [(GUIDE, "What a growth percentile means"), ("/growth-development", "Growth & development in Feed Flow"), ("/baby-report", "Baby Reports")],
-        "hreflang": _PAIR, "es_twin": "/" + ES_SLUG, "citations": _CITES,
+        "hreflang": _PAIR, "es_twin": "/" + ES_SLUG, "twins": _TWINS, "citations": _CITES,
     },
     {
         "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "growth", "lang": "es", "ui": "es", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
@@ -301,13 +420,26 @@ PERCENTILE_TOOLS = [
         **_IMAGE, "alt": COPY["es"]["shotAlt"],
         "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
         "related": [("/es/crecimiento-y-desarrollo", "Crecimiento y desarrollo en Feed Flow"), ("/es/informe-del-bebe", "Informe del bebé"), ("/es", "Feed Flow en español")],
-        "hreflang": _PAIR, "translation_of": EN_SLUG, "citations": _CITES,
+        "hreflang": _PAIR, "translation_of": EN_SLUG, "twins": _TWINS, "citations": _CITES,
+    },
+    {
+        "slug": FR_SLUG, "file": FR_SLUG + ".html", "active": "growth", "lang": "fr", "ui": "fr", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
+        "title": "Calculateur de percentiles bébé (OMS, de 0 à 24 mois) | Feed Flow",
+        "description": _fr("Indiquez le poids, la taille ou le périmètre crânien et l'âge de votre bébé : le percentile de l'OMS s'affiche en point sur la courbe. Âge corrigé pour les bébés prématurés. Rien ne quitte la page."),
+        "eyebrow": "Calculateur de percentiles", "h1": _fr("Où se situe cette mesure sur la courbe de l'OMS ?"),
+        "intro": "Le poids, la taille et le périmètre crânien de votre bébé comparés aux normes de croissance de l'OMS, de la naissance à 24 mois.",
+        **_IMAGE, "alt": COPY["fr"]["shotAlt"],
+        "tool_html": _tool_html("fr"), "body": BODY["fr"](), "faqs": FAQS["fr"],
+        "related": [("/fr", "Feed Flow en français"), ("/growth-development", "Croissance et développement dans Feed Flow (en anglais)"), (GUIDE, "Les percentiles de l'OMS expliqués (en anglais)")],
+        "hreflang": _PAIR, "translation_of": EN_SLUG, "twins": _TWINS, "citations": [STANDARDS] + [WHO["tables"][k]["page"] for k in ("weight-girls", "length-girls", "head-girls")] + [INSTRUCTIONS, INSERM_FR_2018, CPS_WHO_FR, WHO_ADOPTION],
+        "home": "/fr", "browser_req": "Nécessite JavaScript",
     },
 ]
 
 PERCENTILE_QUERIES = {
     EN_SLUG: ["baby growth percentile calculator", "baby weight percentile calculator", "WHO growth chart calculator", "baby head circumference percentile", "baby length percentile calculator", "corrected age percentile calculator"],
     ES_SLUG: ["calculadora de percentiles bebé", "percentil de peso del bebé", "curvas de crecimiento OMS calculadora", "percentil perímetro cefálico bebé"],
+    FR_SLUG: ["calculateur percentile bébé", "courbe de poids bébé OMS", "percentile poids bébé", "périmètre crânien bébé percentile", "âge corrigé prématuré courbe"],
 }
 
 # Short paragraphs that lead to the calculator, placed after the first paragraph of each page's body.

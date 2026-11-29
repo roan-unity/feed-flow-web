@@ -6,7 +6,7 @@
     themeButton.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
-      themeButton.setAttribute('aria-label', next === 'dark' ? 'Use light theme' : 'Use dark theme');
+      themeButton.setAttribute('aria-label', next === 'dark' ? (themeButton.getAttribute('data-label-light') || 'Use light theme') : (themeButton.getAttribute('data-label-dark') || 'Use dark theme'));
       try { localStorage.setItem('ff-web-theme', next); } catch (e) {}
     });
   }
@@ -16,7 +16,7 @@
   if (menuButton && mobileNav) {
     function setMenu(open) {
       menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      menuButton.setAttribute('aria-label', open ? (menuButton.getAttribute('data-label-close') || 'Close menu') : (menuButton.getAttribute('data-label-open') || 'Open menu'));
       mobileNav.hidden = !open;
       var use = menuButton.querySelector('use');
       if (use) use.setAttribute('href', (open ? '/assets/icons.svg#close' : '/assets/icons.svg#menu'));
