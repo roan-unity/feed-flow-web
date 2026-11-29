@@ -225,7 +225,7 @@ COPY = {
         "q1": "Fille ou garçon", "girl": "Fille", "boy": "Garçon",
         "sexWhy": "L'OMS publie une courbe pour les filles et une pour les garçons : il faut choisir l'une des deux pour obtenir un percentile.",
         "q2": "Âge", "byDates": "Dates", "byAge": "Âge", "born": "Date de naissance", "measured": "Date de la mesure", "ageN": "Âge", "weeks": "semaines", "months": "mois",
-        "q3": "Né avant terme ?", "early": "Né avant 37\u00a0SA", "gaLabel": "Semaines d'aménorrhée (SA) à la naissance", "gaW": "SA", "gaD": "jours",
+        "q3": "Né avant terme ?", "early": "Né à 37\u00a0SA ou avant", "gaLabel": "Semaines d'aménorrhée (SA) à la naissance", "gaW": "SA", "gaD": "jours",
         "earlyHint": "L'âge corrigé est compté ici à partir de 40\u00a0SA, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA (<a href=\"https://www.sante.fr/node/1068443\" target=\"_blank\" rel=\"noopener\">source</a>) : votre équipe médicale peut donc compter une semaine de moins.",
         "q4": "Mesures", "unitsLabel": "Unités", "metricUnits": "kg · cm", "usUnits": "lb · po",
         "weight": "Poids", "length": "Taille", "head": "Périmètre crânien", "optional": "facultatif",
