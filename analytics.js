@@ -83,6 +83,13 @@
     // install is done with an App Store Connect campaign link — see ANALYTICS.md.
     if (/apps\.apple\.com/.test(href)) {
       window.plausible("AppStore Click", { props: { source: source(), campaign: campaign() } });
+      // Count the press per page and button placement (functions/tap.js). Stores date, path, button: nothing personal.
+      try {
+        var placement = ((href.match(/[?&]ct=([^&#]*)/) || [])[1] || (/write-review/.test(href) ? "review" : "appstore"))
+          .toLowerCase().replace(/[^a-z0-9_]/g, "_").slice(0, 60);
+        var page = location.pathname.toLowerCase().replace(/\.html$/, "").replace(/[^a-z0-9\/_-]/g, "").slice(0, 120) || "/";
+        if (navigator.sendBeacon) navigator.sendBeacon("/tap", JSON.stringify({ path: page, button: placement }));
+      } catch (e) { /* never delay or block the tap */ }
       // Downloads (not reviews) carry the visitor's origin into App Store Connect's campaign report.
       if (/[?&]ct=/.test(href) && !/write-review/.test(href)) {
         a.setAttribute("href", href.replace(/([?&]ct=)[^&]*/, "$1" + storeToken()));

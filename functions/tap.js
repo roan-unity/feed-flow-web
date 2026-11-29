@@ -2,7 +2,7 @@
 // Body: {"path": "/tools/milk-timer", "button": "website_tool_milk_timer"}.
 // Stores only "date|path|button -> count". No IP address, no user agent, no cookie, no identifier.
 // Needs a KV namespace bound as TAP_COUNTS. Without that binding it does nothing and answers 204.
-// Not wired to any page yet: nothing calls it until a sendBeacon line is added.
+// Called from analytics.js with sendBeacon on every App Store button press.
 
 const PATH = /^\/[a-z0-9\/_-]{0,120}$/;
 const BUTTON = /^[a-z0-9_]{1,60}$/;
