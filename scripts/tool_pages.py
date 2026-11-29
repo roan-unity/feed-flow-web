@@ -1,0 +1,279 @@
+"""Website tools (2026-11-29, spec feedflow-318-uke/specs/WEBSITE_TOOLS.md): the milk timer, plus the QR codes
+that sit beside App Store buttons on wide screens.
+
+The milk timer's numbers live in ONE file, scripts/tools/milk-times.json. Every row names the line of the
+sources file (or the guide section) it came from. A milk and place with no row is not offered. The page,
+the table under it and the script's data are all built from that file, so they cannot drift apart.
+"""
+from html import escape
+from pathlib import Path
+import json
+
+from qr import svg as qr_svg
+
+HERE = Path(__file__).resolve().parent
+SITE = "https://tryfeedflow.app"
+APP_STORE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045&ct={ct}&mt=8"
+DATE = "2026-11-29"
+DATA = json.loads((HERE / "tools" / "milk-times.json").read_text(encoding="utf-8"))
+EN_SLUG, ES_SLUG = "tools/milk-timer", "es/herramientas/cuanto-dura-la-leche"
+
+
+def store(ct):
+    return APP_STORE.format(ct=ct)
+
+
+_QR_CACHE = {}
+
+
+def qr_block(ct, lang="en"):
+    """A small static QR code for the App Store link tagged ct, shown only at 900 px and wider (site.css)."""
+    if ct not in _QR_CACHE:
+        label = "Código QR de Feed Flow en el App Store" if lang == "es" else "QR code for Feed Flow on the App Store"
+        _QR_CACHE[ct] = qr_svg(store(ct), label)
+    caption = "Escanea con tu iPhone" if lang == "es" else "Scan with your iPhone"
+    return f'<div class="store-qr">{_QR_CACHE[ct]}<p>{caption}</p></div>'
+
+
+MILKS = {
+    "en": [("fresh", "Fresh breast milk"), ("thawed", "Thawed breast milk"), ("formula", "Formula you prepared"), ("started", "A bottle the baby has started")],
+    "es": [("fresh", "Leche materna recién extraída"), ("thawed", "Leche materna descongelada"), ("formula", "Fórmula que preparaste"), ("started", "Un biberón que el bebé ya empezó")],
+}
+PLACES = {
+    "en": [("counter", "On the counter"), ("fridge", "In the fridge"), ("freezer", "In the freezer"), ("cooler", "In a cooler with ice packs"), ("breast", "Breast milk"), ("formula", "Formula")],
+    "es": [("counter", "A temperatura ambiente"), ("fridge", "En el refrigerador"), ("freezer", "En el congelador"), ("cooler", "En una hielera con bolsas de hielo"), ("breast", "Leche materna"), ("formula", "Fórmula")],
+}
+
+UI = {
+    "en": {
+        "lang": "en", "locale": "en-US",
+        "where": "Where is it?", "whatIn": "What is in the bottle?", "when": "When?",
+        "whenQ": {"fresh": "When was it pumped?", "thawed": "When was it thawed?", "thawed-fridge": "When was it fully thawed?",
+                  "thawed-counter": "When did it reach room temperature or get warmed?", "formula": "When did you make it?",
+                  "started": "When did your baby start drinking from it?"},
+        "whenNote": {"thawed-fridge": "The CDC counts the 24 hours from when the milk is completely thawed, not from when you took it out of the freezer.",
+                     "fresh-freezer": "The CDC says freezing keeps food safe almost indefinitely, and that freezer times are about quality."},
+        "placeNote": {"thawed": "Thawed milk does not go back in the freezer. The CDC and the NHS both say never to refreeze it."},
+        "fallback": {"fresh-counter": "The NHS page gives no room temperature time, so the CDC time leads here.",
+                     "formula": "Our sources have no NHS time for formula, so the CDC time leads here.",
+                     "started-formula": "Our sources have no NHS time for formula, so the CDC time leads here.",
+                     "other": "The other authority gives no time for this, so this one leads here."},
+        "verb": {"use": "Use by", "best": "Best by", "acceptable": "Acceptable until"},
+        "past": {"CDC": "Past the time the CDC gives", "NHS": "Past the time the NHS gives"},
+        "straightAway": "Use straight away", "now": "now", "from": "From",
+        "hLeft": "{h} h {m} min left", "mLeft": "{m} min left", "daysLeft": "About {n} days left", "monthsLeft": "About {n} months left",
+        "tomorrow": "tomorrow", "yesterday": "yesterday",
+        "regions": {"US": "United States", "UK": "United Kingdom"},
+        "allTimes": "What each authority says", "oneTime": "Where this time comes from",
+        "empty": "Answer the three questions and the time shows here, with the authority that gives it.",
+        "pickTime": "Tap Now, or set the time.",
+    },
+    "es": {
+        "lang": "es", "locale": "es",
+        "where": "¿Dónde está?", "whatIn": "¿Qué tiene el biberón?", "when": "¿Cuándo?",
+        "whenQ": {"fresh": "¿Cuándo se extrajo?", "thawed": "¿Cuándo se descongeló?", "thawed-fridge": "¿Cuándo terminó de descongelarse?",
+                  "thawed-counter": "¿Cuándo llegó a temperatura ambiente o se calentó?", "formula": "¿Cuándo la preparaste?",
+                  "started": "¿Cuándo empezó a tomar el bebé?"},
+        "whenNote": {"thawed-fridge": "Los CDC cuentan las 24 horas desde que la leche está descongelada por completo, no desde que la sacaste del congelador.",
+                     "fresh-freezer": "Los CDC dicen que congelar mantiene los alimentos seguros casi indefinidamente, y que los tiempos del congelador son de calidad."},
+        "placeNote": {"thawed": "La leche descongelada no vuelve al congelador. Los CDC y el NHS dicen que nunca se vuelve a congelar."},
+        "fallback": {"fresh-counter": "La página del NHS no da un tiempo a temperatura ambiente, así que aquí manda el tiempo de los CDC.",
+                     "formula": "Nuestras fuentes no tienen un tiempo del NHS para la fórmula, así que aquí manda el tiempo de los CDC.",
+                     "started-formula": "Nuestras fuentes no tienen un tiempo del NHS para la fórmula, así que aquí manda el tiempo de los CDC.",
+                     "other": "La otra autoridad no da un tiempo para esto, así que aquí manda esta."},
+        "verb": {"use": "Úsala antes de", "best": "Lo ideal, antes de", "acceptable": "Aceptable hasta"},
+        "past": {"CDC": "Ya pasó el tiempo que dan los CDC", "NHS": "Ya pasó el tiempo que da el NHS"},
+        "straightAway": "Úsala de inmediato", "now": "ahora", "from": "Desde",
+        "hLeft": "Quedan {h} h {m} min", "mLeft": "Quedan {m} min", "daysLeft": "Quedan unos {n} días", "monthsLeft": "Quedan unos {n} meses",
+        "tomorrow": "mañana", "yesterday": "ayer",
+        "regions": {"US": "Estados Unidos", "UK": "Reino Unido"},
+        "allTimes": "Lo que dice cada autoridad", "oneTime": "De dónde viene este tiempo",
+        "empty": "Responde las tres preguntas y aquí verás la hora, con la autoridad que la da.",
+        "pickTime": "Toca Ahora o elige la hora.",
+    },
+}
+
+COPY = {
+    "en": {
+        "q1": "What is it?", "q2": "Where is it?", "q3": "When?", "pick_first": "Choose what it is first.", "now": "Now", "or_at": "or at",
+        "region": "Show times for", "resp": "These are the times the named authority publishes. Check them against the source and with your own health professional. Your room, your fridge and your baby may differ.",
+        "app": "This page does not remind you, and it keeps nothing. Feed Flow starts this countdown by itself when you make a bottle, and shows it on the Lock Screen.",
+        "download": "Download on the App Store",
+        "guides": [("/guides/breast-milk-storage", "Full guide: how long breast milk keeps"), ("/guides/formula-safety", "Full guide: formula preparation and storage")],
+        "noscript": "This tool needs JavaScript. Every time it uses is in the table below.",
+        "aria": "Milk timer",
+    },
+    "es": {
+        "q1": "¿Qué es?", "q2": "¿Dónde está?", "q3": "¿Cuándo?", "pick_first": "Primero elige qué es.", "now": "Ahora", "or_at": "o a las",
+        "region": "Mostrar los tiempos de", "resp": "Estos son los tiempos que publica la autoridad nombrada. Compruébalos en la fuente y con tu profesional de salud. Tu habitación, tu refrigerador y tu bebé pueden ser distintos.",
+        "app": "Esta página no te avisa y no guarda nada. Feed Flow empieza esta cuenta regresiva por sí sola cuando preparas un biberón, y la muestra en la pantalla bloqueada.",
+        "download": "Descargar en el App Store",
+        "guides": [("/es/guias/cuanto-dura-la-leche-materna", "Guía completa: cuánto dura la leche materna"), ("/guides/formula-safety", "Guía completa: preparar y guardar la fórmula (en inglés)")],
+        "noscript": "Esta herramienta necesita JavaScript. Todos los tiempos que usa están en la tabla de abajo.",
+        "aria": "Calculadora de la leche",
+    },
+}
+
+
+def _arrow():
+    return '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>'
+
+
+def _client_data(lang):
+    rows = [{"m": r["milk"], "p": r["place"], "a": r["authority"], "r": r["region"], "n": r["amount"], "u": r["unit"], "k": r["kind"],
+             "l": r["label"][lang], "q": r["quote"], "url": DATA["sources"][r["source"]]["url"]} for r in DATA["rows"]]
+    return json.dumps({"rows": rows, "ui": UI[lang]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+
+def _tool_html(lang):
+    c = COPY[lang]
+    offered = {}
+    for row in DATA["rows"]:
+        offered.setdefault(row["place"], set()).add(row["milk"])
+    milks = "".join(f'<label class="mt-chip"><input type="radio" name="milk" value="{key}"><span>{escape(label)}</span></label>' for key, label in MILKS[lang])
+    places = "".join(f'<label class="mt-chip" data-for="{" ".join(sorted(offered[key]))}" hidden><input type="radio" name="place" value="{key}"><span>{escape(label)}</span></label>'
+                     for key, label in PLACES[lang] if key in offered)
+    regions = "".join(f'<button type="button" value="{key}" aria-pressed="{str(key == "US").lower()}">{UI[lang]["regions"][key]}</button>' for key in ("US", "UK"))
+    guides = "".join(f'<a class="text-link" href="{href}">{escape(label)} {_arrow()}</a>' for href, label in c["guides"])
+    return f'''<section class="mt" id="tool" aria-label="{c["aria"]}"><div class="wrap"><div class="mt-grid">
+<form class="mt-ask" id="mtForm" action="#" onsubmit="return false">
+<fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">1</span>{c["q1"]}</legend><div class="mt-chips">{milks}</div></fieldset>
+<fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">2</span><span id="mtPlaceLegend">{c["q2"]}</span></legend><p class="mt-hint" id="mtPlaceHint">{c["pick_first"]}</p><div class="mt-chips">{places}</div><p class="mt-note" id="mtPlaceNote" hidden></p></fieldset>
+<fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">3</span><span id="mtWhenLegend">{c["q3"]}</span></legend><div class="mt-when"><button type="button" class="mt-now-btn" id="mtNow" aria-pressed="false">{c["now"]}</button><label class="mt-at"><span>{c["or_at"]}</span><input type="time" id="mtTime"></label></div><p class="mt-note" id="mtWhenNote" hidden></p></fieldset>
+</form>
+<div class="mt-answer"><div class="mt-region" role="group" aria-label="{c["region"]}">{regions}</div><div class="mt-result" id="mtResult" aria-live="polite"><noscript><p class="mt-empty">{c["noscript"]}</p></noscript></div><p class="mt-resp">{c["resp"]}</p></div>
+</div>
+<div class="mt-app"><p>{c["app"]}</p><div class="hero-cta"><a class="btn btn-primary" href="{escape(store("website_tool_milk_timer"))}"><svg class="apple" aria-hidden="true"><use href="/assets/icons.svg#apple"/></svg>{c["download"]}</a>{qr_block("website_qr_tool", lang)}</div><div class="mt-guides">{guides}</div></div>
+</div><script type="application/json" id="mtData">{_client_data(lang)}</script><script defer src="/tools/milk-timer.js"></script></section>'''
+
+
+def _table(lang):
+    milk_names = dict(MILKS[lang])
+    place_names = dict(PLACES[lang])
+    if lang == "es":
+        milk_names["started"] = "Biberón empezado"
+        head = ("Leche", "Dónde", "CDC (EE. UU.)", "NHS (Reino Unido)")
+        none = "Sin tiempo en nuestras fuentes"
+    else:
+        milk_names["started"] = "Started bottle"
+        head = ("Milk", "Where", "CDC (US)", "NHS (UK)")
+        none = "No time in our sources"
+    combos = []
+    for row in DATA["rows"]:
+        if (row["milk"], row["place"]) not in combos:
+            combos.append((row["milk"], row["place"]))
+    body = []
+    for milk, place in combos:
+        cells = []
+        for authority in ("CDC", "NHS"):
+            labels = [r["label"][lang] for r in DATA["rows"] if r["milk"] == milk and r["place"] == place and r["authority"] == authority]
+            text = "; ".join(labels) if labels else none
+            cells.append(escape(text[:1].upper() + text[1:]))
+        body.append(f"<tr><td>{escape(milk_names[milk])}</td><td>{escape(place_names[place])}</td><td>{cells[0]}</td><td>{cells[1]}</td></tr>")
+    return f'<table class="data-table"><thead><tr>{"".join(f"<th>{h}</th>" for h in head)}</tr></thead><tbody>{"".join(body)}</tbody></table>'
+
+
+def _sources(lang):
+    s = DATA["sources"]
+    if lang == "es":
+        return (f'<ul><li>Centros para el Control y la Prevención de Enfermedades (CDC): <a href="{s["cdc_bm"]["url"]}" target="_blank" rel="noopener">{s["cdc_bm"]["title"]}</a> (en inglés), revisada en noviembre de 2026.</li>'
+                f'<li>NHS: <a href="{s["nhs_bm"]["url"]}" target="_blank" rel="noopener">{s["nhs_bm"]["title"]}</a> (en inglés), revisada en noviembre de 2026.</li>'
+                f'<li>CDC, preparar y guardar la fórmula: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">la página que cita nuestra guía de fórmula</a> (en inglés).</li></ul>')
+    return (f'<ul><li>Centers for Disease Control and Prevention (CDC): <a href="{s["cdc_bm"]["url"]}" target="_blank" rel="noopener">{s["cdc_bm"]["title"]}</a>, checked November 2026.</li>'
+            f'<li>NHS: <a href="{s["nhs_bm"]["url"]}" target="_blank" rel="noopener">{s["nhs_bm"]["title"]}</a>, checked November 2026.</li>'
+            f'<li>CDC on formula preparation and storage: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">the page our formula safety guide cites</a>.</li></ul>')
+
+
+BODY = {
+    "en": lambda: f'''<section id="how-it-counts"><h2>How the timer counts</h2>
+<p>You tell it what the milk is, where it is and when it was made. It adds the time the authority gives and shows you the clock time, not a number of hours to work out.</p>
+<ul><li><strong>Thawed milk in the fridge</strong> counts from when it is fully thawed, as the CDC says.</li><li><strong>Freezer times</strong> are months, so you get a date with the month. The CDC says those times are about quality.</li><li><strong>Where the CDC and the NHS differ</strong>, you see both. The switch only decides which one leads.</li></ul>
+<p>The page picks no winner and adds no advice of its own. It does not know how warm your room is or how cold your fridge runs.</p></section>
+<section id="all-times"><h2>Every time this tool uses</h2><p>Each time comes from a page listed under Sources, and for breast milk the tool shows that page's own words beside it. If a place is missing for a milk, the sources give no time for it, so the tool does not offer it.</p>{_table("en")}</section>
+<section id="left-out"><h2>What the tool leaves out, and why</h2><ul><li><strong>Thawed milk back in the freezer.</strong> The CDC and the NHS both say never to refreeze thawed breast milk.</li><li><strong>Formula in the freezer or a cooler.</strong> Our formula safety guide gives no time for either.</li><li><strong>A started bottle in the fridge.</strong> Our formula safety guide says not to save a bottle your baby has drunk from, and the breast milk sources give a leftover time only.</li><li><strong>NHS times for formula.</strong> We have no NHS formula page in our sources yet, so formula shows the CDC time.</li></ul><p>The Academy of Breastfeeding Medicine gives its own times too. They are in the <a href="/guides/breast-milk-storage">breast milk storage guide</a>.</p></section>
+<section id="sources"><h2>Sources</h2>{_sources("en")}</section>''',
+    "es": lambda: f'''<section id="como-cuenta"><h2>Cómo cuenta la calculadora</h2>
+<p>Le dices qué leche es, dónde está y cuándo se preparó. Suma el tiempo que da la autoridad y te muestra la hora, no un número de horas que tengas que calcular.</p>
+<ul><li><strong>La leche descongelada en el refrigerador</strong> cuenta desde que está descongelada por completo, como dicen los CDC.</li><li><strong>Los tiempos del congelador</strong> son meses, así que ves una fecha con el mes. Los CDC dicen que esos tiempos son de calidad.</li><li><strong>Cuando los CDC y el NHS no coinciden</strong>, ves los dos. El selector solo decide cuál va primero.</li></ul>
+<p>La página no elige un ganador ni da consejos propios. No sabe qué tan caliente está tu habitación ni qué tan frío está tu refrigerador.</p></section>
+<section id="todos-los-tiempos"><h2>Todos los tiempos que usa</h2><p>Cada tiempo sale de una página que aparece en Fuentes, y para la leche materna la calculadora muestra al lado las palabras de esa página, en inglés. Si falta un lugar para una leche, las fuentes no dan un tiempo para ese caso y la calculadora no lo ofrece.</p>{_table("es")}</section>
+<section id="lo-que-no-incluye"><h2>Lo que no incluye, y por qué</h2><ul><li><strong>Volver a congelar la leche descongelada.</strong> Los CDC y el NHS dicen que nunca se vuelve a congelar.</li><li><strong>Fórmula en el congelador o en una hielera.</strong> Nuestra guía de fórmula no da un tiempo para ninguno de los dos.</li><li><strong>Un biberón empezado en el refrigerador.</strong> Nuestra guía de fórmula dice que no guardes un biberón del que el bebé ya tomó, y las fuentes de leche materna solo dan un tiempo para lo que sobra.</li><li><strong>Tiempos del NHS para la fórmula.</strong> Todavía no tenemos una página del NHS sobre fórmula en nuestras fuentes, así que para la fórmula ves el tiempo de los CDC.</li></ul><p>La Academia de Medicina de la Lactancia Materna también da sus propios tiempos. Están en la <a href="/es/guias/cuanto-dura-la-leche-materna">guía sobre cuánto dura la leche materna</a>.</p></section>
+<section id="sources"><h2>Fuentes</h2>{_sources("es")}</section>''',
+}
+
+FAQS = {
+    "en": [
+        ("How long can breast milk sit out?", "The CDC says freshly pumped breast milk can stay at room temperature, 77°F (25°C) or colder, for up to 4 hours. The NHS page gives no room temperature time."),
+        ("How long is a bottle good for once my baby has drunk from it?", "For breast milk, the CDC says to use what is left within 2 hours, and the NHS says within 1 hour. For formula, the CDC says to use the bottle within 1 hour from when the feed begins, then throw away what is left."),
+        ("How long does thawed breast milk last in the fridge?", "The CDC says to use it within 24 hours, counted from when it is completely thawed. The NHS says to use defrosted milk straight away."),
+        ("Does this page save my times or remind me?", "No. What you choose stays on your phone and nothing is saved. The page sets no reminder. Feed Flow starts a countdown when you make a bottle and shows it on the Lock Screen."),
+    ],
+    "es": [
+        ("¿Cuánto tiempo puede estar fuera la leche materna?", "Según los CDC, la leche materna recién extraída puede estar a temperatura ambiente, a 77°F (25°C) o menos, hasta 4 horas. La página del NHS no da un tiempo a temperatura ambiente."),
+        ("¿Cuánto dura un biberón del que el bebé ya tomó?", "Para la leche materna, los CDC dicen que uses lo que sobra en 2 horas, y el NHS dice que en 1 hora. Para la fórmula, los CDC dicen que uses el biberón en 1 hora desde que empieza la toma y tires lo que sobre."),
+        ("¿Cuánto dura la leche materna descongelada en el refrigerador?", "Los CDC dicen que la uses en 24 horas, contando desde que está descongelada por completo. El NHS dice que uses la leche descongelada de inmediato."),
+        ("¿Esta página guarda mis horas o me avisa?", "No. Lo que eliges se queda en tu teléfono y no se guarda nada. La página no pone recordatorios. Feed Flow empieza una cuenta regresiva cuando preparas un biberón y la muestra en la pantalla bloqueada."),
+    ],
+}
+
+_PAIR = [("en", f"{SITE}/{EN_SLUG}"), ("es", f"{SITE}/{ES_SLUG}"), ("x-default", f"{SITE}/{EN_SLUG}")]
+_IMAGE = {"image": "/screens/formula/02-lock-screen-360.webp", "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x", "width": 360, "height": 780}
+
+TOOLS = [
+    {
+        "slug": EN_SLUG, "file": EN_SLUG + ".html", "active": "resources", "guide": True, "tool": True, "date": DATE,
+        "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
+        "description": "Three taps give you a use-by clock time for breast milk or formula, with the CDC and NHS times side by side and a link to each source page.",
+        "eyebrow": "Milk timer", "h1": "How long is this milk good for?",
+        "intro": "Three taps, and you get a clock time from the CDC or the NHS, with a link to the page it comes from.",
+        **_IMAGE, "alt": "An iPhone Lock Screen showing Feed Flow's bottle countdown with 49:48 left, a 6.5 oz bottle, 4.5 oz taken and 2 oz left.",
+        "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
+        "related": [("/guides/breast-milk-storage", "How long breast milk keeps"), ("/guides/formula-safety", "Formula preparation & storage"), ("/bottle-countdown", "Bottle countdown on the Lock Screen")],
+        "hreflang": _PAIR, "es_twin": "/" + ES_SLUG,
+        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula")],
+    },
+    {
+        "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "resources", "lang": "es", "ui": "es", "guide": True, "tool": True, "date": DATE,
+        "title": "Cuánto dura la leche: calcula la hora límite | Feed Flow",
+        "description": "En tres toques ves hasta qué hora usar la leche materna o la fórmula, con los tiempos de los CDC y del NHS lado a lado y el enlace a cada fuente.",
+        "eyebrow": "Cuánto dura la leche", "h1": "¿Cuánto dura esta leche?",
+        "intro": "Tres toques y tienes una hora límite de los CDC o del NHS, con el enlace a la página de donde sale.",
+        **_IMAGE, "alt": "La pantalla bloqueada de un iPhone con la cuenta regresiva del biberón de Feed Flow: quedan 49:48, biberón de 6.5 oz, 4.5 oz tomadas y 2 oz restantes.",
+        "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
+        "related": [("/es/guias/cuanto-dura-la-leche-materna", "Cuánto dura la leche materna"), ("/es/guias/lactancia-mixta", "Lactancia mixta"), ("/es", "Feed Flow en español")],
+        "hreflang": _PAIR, "translation_of": EN_SLUG,
+        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula")],
+    },
+]
+
+TOOL_QUERIES = {
+    EN_SLUG: ["how long is breast milk good for", "breast milk timer", "how long can formula sit out", "how long is a bottle good for after baby drinks from it", "thawed breast milk how long in fridge"],
+    ES_SLUG: ["cuánto dura la leche materna", "cuánto dura la fórmula preparada", "cuánto dura un biberón empezado", "cuánto dura la leche materna descongelada"],
+}
+TOOL_CITATIONS = {page["slug"]: page["citations"] for page in TOOLS}
+
+
+def tool_card(lang="en"):
+    """A card for /resources (en) or /es/guias (es), same markup as the guide cards."""
+    page = TOOLS[0] if lang == "en" else TOOLS[1]
+    tag = "Tool" if lang == "en" else "Herramienta"
+    title = page["title"].rsplit(" | ", 1)[0]
+    return f'<a class="resource-card" href="/{page["slug"]}"><span class="tag">{tag}</span><h3>{escape(title)}</h3><p>{escape(page["description"])}</p>{_arrow()}</a>'
+
+
+# Pages that link to the tool: slug -> link text. Appended once as a text link to the page's last section.
+TOOL_LINKS = {
+    "bottle-countdown": ("/" + EN_SLUG, "Work out when a bottle has to go: the milk timer"),
+}
+
+
+def inject_tool_links(pages):
+    for page in pages:
+        if page["slug"] not in TOOL_LINKS:
+            continue
+        href, label = TOOL_LINKS[page["slug"]]
+        if f'href="{href}"' in page["body"]:
+            continue
+        link = f'<a class="text-link" href="{href}">{label} {_arrow()}</a>'
+        head, sep, tail = page["body"].rpartition("</section>")
+        page["body"] = head + link + sep + tail if sep else page["body"] + link

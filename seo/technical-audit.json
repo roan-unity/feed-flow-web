@@ -1,18 +1,22 @@
 {
   "workflow": "OpenSEO seo-audit local technical checks",
   "liveKeywordData": "Not connected; no volume, ranking or traffic claims are included",
-  "sitemapUrls": 81,
-  "pagesChecked": 81,
+  "sitemapUrls": 83,
+  "pagesChecked": 83,
   "errors": [],
   "warnings": [
-    "founding-families.html: title is 70 characters"
+    "index.html: title is 69 characters",
+    "index.html: meta description is 179 characters",
+    "founding-families.html: title is 70 characters",
+    "de.html: title is 67 characters",
+    "es.html: title is 69 characters"
   ],
   "checked": [
     {
       "url": "https://tryfeedflow.app/",
       "file": "index.html",
-      "titleLength": 62,
-      "descriptionLength": 161
+      "titleLength": 69,
+      "descriptionLength": 179
     },
     {
       "url": "https://tryfeedflow.app/formula-feeding",
@@ -165,6 +169,12 @@
       "descriptionLength": 158
     },
     {
+      "url": "https://tryfeedflow.app/tools/milk-timer",
+      "file": "tools/milk-timer.html",
+      "titleLength": 55,
+      "descriptionLength": 139
+    },
+    {
       "url": "https://tryfeedflow.app/ambassador",
       "file": "ambassador.html",
       "titleLength": 60,
@@ -281,7 +291,7 @@
     {
       "url": "https://tryfeedflow.app/no",
       "file": "no.html",
-      "titleLength": 52,
+      "titleLength": 54,
       "descriptionLength": 146
     },
     {
@@ -299,8 +309,8 @@
     {
       "url": "https://tryfeedflow.app/sv",
       "file": "sv.html",
-      "titleLength": 62,
-      "descriptionLength": 158
+      "titleLength": 60,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/da",
@@ -311,14 +321,14 @@
     {
       "url": "https://tryfeedflow.app/de",
       "file": "de.html",
-      "titleLength": 58,
-      "descriptionLength": 154
+      "titleLength": 67,
+      "descriptionLength": 145
     },
     {
       "url": "https://tryfeedflow.app/es",
       "file": "es.html",
-      "titleLength": 59,
-      "descriptionLength": 141
+      "titleLength": 69,
+      "descriptionLength": 162
     },
     {
       "url": "https://tryfeedflow.app/es/guias",
@@ -429,6 +439,12 @@
       "descriptionLength": 156
     },
     {
+      "url": "https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche",
+      "file": "es/herramientas/cuanto-dura-la-leche.html",
+      "titleLength": 56,
+      "descriptionLength": 145
+    },
+    {
       "url": "https://tryfeedflow.app/es/informe-del-bebe",
       "file": "es/informe-del-bebe.html",
       "titleLength": 44,
@@ -467,8 +483,8 @@
     {
       "url": "https://tryfeedflow.app/fr",
       "file": "fr.html",
-      "titleLength": 60,
-      "descriptionLength": 165
+      "titleLength": 64,
+      "descriptionLength": 161
     },
     {
       "url": "https://tryfeedflow.app/it",

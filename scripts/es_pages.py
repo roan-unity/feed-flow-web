@@ -39,6 +39,7 @@ FT_ES = {
     "/baby-report": ("/es/informe-del-bebe", "Informe del bebé"),
     "/compare": ("/es/comparar", "Comparar apps"),
     "/faq": ("/es/preguntas-frecuentes", "Preguntas frecuentes"),
+    "/tools/milk-timer": ("/es/herramientas/cuanto-dura-la-leche", "Cuánto dura la leche"),
 }
 _SVG = '<svg class="icon"'
 
@@ -60,6 +61,7 @@ def build(pages_en, es_articles):
     url_map = {"/" + d["translation_of"]: "/" + d["slug"] for d in items}
     url_map["/" + FAQ_EN] = "/" + FAQ_ES
     url_map["/resources"] = "/es/guias"
+    url_map["/tools/milk-timer"] = "/es/herramientas/cuanto-dura-la-leche"
     for article in es_articles:
         if article.get("translation_of"):
             url_map["/" + article["translation_of"]] = "/" + article["slug"]

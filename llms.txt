@@ -97,6 +97,7 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - When Can Babies Start Solid Foods? (The CDC, AAP, WHO and NHS all say about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.): https://tryfeedflow.app/guides/starting-solids
 - How to Switch Baby Formula Safely (The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms matter, and shortage rules.): https://tryfeedflow.app/guides/switching-formula
 - When Can Babies Drink Water? (The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz (about 120 to 240 ml) of water a day.): https://tryfeedflow.app/guides/water-for-babies
+- Milk Timer: How Long Is This Milk Good For? (Three taps give you a use-by clock time for breast milk or formula, with the CDC and NHS times side by side and a link to each source page.): https://tryfeedflow.app/tools/milk-timer
 
 ## Ambassador program
 
@@ -130,6 +131,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - ¿Feed Flow o Huckleberry? Diferencias principales: https://tryfeedflow.app/es/comparar/huckleberry
 - ¿Feed Flow o Nara Baby? Diferencias principales: https://tryfeedflow.app/es/comparar/nara-baby
 - Crecimiento del bebé: percentiles de peso de la OMS: https://tryfeedflow.app/es/crecimiento-y-desarrollo
+- Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
 - Informe del bebé en PDF: tomas y crecimiento: https://tryfeedflow.app/es/informe-del-bebe
 - Registro de lactancia, extracción y lactancia mixta: https://tryfeedflow.app/es/lactancia-y-extraccion
 - Preguntas frecuentes sobre Feed Flow: https://tryfeedflow.app/es/preguntas-frecuentes

@@ -211,7 +211,7 @@ PAGES = [
         "image": "/screens/formula/02-lock-screen-360.webp", "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x", "width": 360, "height": 780,
         "alt": "A real iPhone lock screen showing Feed Flow's bottle countdown.",
         "body": """
-<section id="windows"><h2>The three time windows to keep distinct</h2><p>According to the <a href="https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html" target="_blank" rel="noopener">US Centers for Disease Control and Prevention</a>, prepared infant formula should be used <strong>within 2 hours of preparation</strong> and <strong>within 1 hour from when feeding begins</strong>.</p><ol><li><strong>After preparation:</strong> if you will not start using the formula within 2 hours, refrigerate it immediately.</li><li><strong>After feeding starts:</strong> use the bottle within 1 hour, then discard what remains.</li><li><strong>In the refrigerator:</strong> use refrigerated prepared formula within 24 hours.</li></ol><p>These are US CDC storage guidelines, not a universal rule for every product or country. Always check the formula label and your local health authority. Some children need additional precautions.</p><div class="note"><strong>Leftovers are different</strong><p>Do not refrigerate a bottle your baby has already drunk from to save for later. CDC guidance says to discard leftover formula because saliva can allow germs to grow.</p></div></section>
+<section id="windows"><h2>The three time windows to keep distinct</h2><p>According to the <a href="https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html" target="_blank" rel="noopener">US Centers for Disease Control and Prevention</a>, prepared infant formula should be used <strong>within 2 hours of preparation</strong> and <strong>within 1 hour from when feeding begins</strong>.</p><ol><li><strong>After preparation:</strong> if you will not start using the formula within 2 hours, refrigerate it immediately.</li><li><strong>After feeding starts:</strong> use the bottle within 1 hour, then discard what remains.</li><li><strong>In the refrigerator:</strong> use refrigerated prepared formula within 24 hours.</li></ol><p>To turn these windows into a clock time for the bottle in front of you, use the <a href="/tools/milk-timer">milk timer</a>.</p><p>These are US CDC storage guidelines, not a universal rule for every product or country. Always check the formula label and your local health authority. Some children need additional precautions.</p><div class="note"><strong>Leftovers are different</strong><p>Do not refrigerate a bottle your baby has already drunk from to save for later. CDC guidance says to discard leftover formula because saliva can allow germs to grow.</p></div></section>
 <section id="preparation"><h2>Preparation details matter as much as time</h2><p>Use safe water, clean feeding equipment and the exact water-to-formula ratio on the container. Do not dilute formula or add extra powder to change the concentration. Check the container's use-by date and its instructions for storage after opening.</p><p>Powdered infant formula is not sterile. Babies who are very young, were born prematurely or have weakened immune systems may need extra precautions; discuss ready-to-feed options and preparation with a qualified professional.</p></section>
 <section id="timer"><h2>Where Feed Flow helps, and where it cannot</h2><p>The countdown runs from when you make the bottle. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It stays on the lock screen. That removes the need to remember the start time during a tired night feed.</p><ul><li>The app records the time you enter; it does not sense the room or refrigerator temperature.</li><li>A timer cannot tell whether a bottle was prepared correctly or previously touched.</li><li>The default one-hour countdown is not a replacement for the separate preparation and refrigeration windows.</li><li>If timing is uncertain, follow local safety guidance rather than relying on a recollection or an app screen.</li></ul><p>Think of Feed Flow as the notebook and clock, not the safety authority.</p></section>
 <section id="less-waste"><h2>Reduce waste without stretching safety windows</h2><p>Preparing closer to your baby's usual amount can reduce leftovers without trying to extend a bottle's life. After a few bottles, Feed Flow offers the amounts you usually pour as one-tap buttons, and you can turn this off in Settings.</p><p>Never pressure a baby to finish to avoid waste, and never reuse a leftover bottle outside official guidance. A little leftover milk can be the safer outcome.</p></section>
@@ -402,11 +402,11 @@ def footer(lang="en", twins=None):
     elif "footer_links" in L.get(lang, {}):
         u = L[lang]
         blurb, privacy, terms, pdf = u["blurb"], u["privacy"], u["terms"], (u["footer_links"][1][0], u["footer_links"][1][1])
-    learn = [("/resources", "Guides"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/bottle-countdown", "Bottle countdown"), ("/combo-feeding", "Combo feeding"), ("/printable-feeding-log", "Printable feeding log"), ("/compare", "Compare apps"), ("/free-baby-feeding-tracker", "Free tracker"), ("/faq", "FAQ")]
+    learn = [("/resources", "Guides"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/bottle-countdown", "Bottle countdown"), ("/tools/milk-timer", "Milk timer"), ("/combo-feeding", "Combo feeding"), ("/printable-feeding-log", "Printable feeding log"), ("/compare", "Compare apps"), ("/free-baby-feeding-tracker", "Free tracker"), ("/faq", "FAQ")]
     if lang == "nb":
         learn.insert(0, ("/no/matingslogg", "Matingslogg for amming og flaske"))
     if pdf:
-        learn.insert(5, pdf)
+        learn.insert(6, pdf)
     if lang == "es" and ES_INDEX:
         learn.insert(0, ("/es/guias", "Guías"))
     columns = [
@@ -444,10 +444,11 @@ def schema(page):
         "guides/should-you-use-a-feeding-tracker": ["https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding", "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx", "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html", "https://www.cdc.gov/breastfeeding-data/about/index.html", "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html", "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html", "https://www.who.int/tools/child-growth-standards/standards", "https://pubmed.ncbi.nlm.nih.gov/31793799/", "https://pubmed.ncbi.nlm.nih.gov/37887451/"]
     }
     citations.update(ARTICLE_CITATIONS)
+    citations.update(TOOL_CITATIONS)
     if page["slug"] in citations:
         webpage["citation"] = citations[page["slug"]]
     if page.get("guide"):
-        webpage["lastReviewed"] = page["date"] if page.get("article") else "2026-11-12"
+        webpage["lastReviewed"] = page["date"] if page.get("article") or page.get("tool") else "2026-11-12"
     if page.get("lang") == "es" and (page.get("guide") or page.get("es_index")):
         crumbs = [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app/es"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tryfeedflow.app/es/guias"}]
         if page.get("guide"):
@@ -465,6 +466,8 @@ def schema(page):
         graph = [webpage, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app/"}] + ([{"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://tryfeedflow.app/resources"}, {"@type": "ListItem", "position": 3, "name": page["eyebrow"].replace(" guide", ""), "item": url}] if page.get("guide") else [{"@type": "ListItem", "position": 2, "name": page["eyebrow"], "item": url}])}]
     if page.get("article"):
         graph.append({"@type": "Article", "@id": url + "#article", "headline": page["h1"], "description": page["description"], "datePublished": page["date"], "dateModified": page["date"], "image": "https://tryfeedflow.app" + page.get("hero", page["image"]), "mainEntityOfPage": {"@id": url + "#page"}, "author": {"@id": "https://tryfeedflow.app/#org"}, "publisher": {"@id": "https://tryfeedflow.app/#org"}, "inLanguage": page.get("lang", "en")})
+    if page.get("tool"):
+        graph.append({"@type": "WebApplication", "@id": url + "#tool", "name": page["h1"], "url": url, "description": page["description"], "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://tryfeedflow.app/#org"}, "inLanguage": page.get("lang", "en")})
     if page["slug"] == "resources":
         graph.append({"@type": "ItemList", "name": "Feed Flow feature and guide library", "itemListElement": [{"@type": "ListItem", "position": index, "name": item["title"], "url": "https://tryfeedflow.app/" + item["slug"]} for index, item in enumerate([entry for entry in PAGES if entry["slug"] != "resources"], start=1)]})
     if page["faqs"]:
@@ -517,6 +520,10 @@ def render(page):
                       else f'<p class="guide-meta"><span>Updated November 2026</span><span>{minutes} min read</span><span>Every figure links to its source</span></p>')
     else:
         lead_figure = shot_figure.replace("{prio}", 'fetchpriority="high"')
+    hero_cta = f'<div class="hero-cta"><a class="btn btn-primary" href="{store}">{icon('apple','apple')}{t['download']}</a>{qr_block("website_qr_guide", html_lang) if page.get("guide") else ""}</div>'
+    closing_btn = f'<a class="btn btn-primary" href="{store.replace('website_content','website_closing')}">{icon('apple','apple')}{t['download']}</a>'
+    if page.get("guide"):
+        closing_btn = f'<div class="cta-actions">{closing_btn}{qr_block("website_qr_tool" if page.get("tool") else "website_qr_guide", html_lang)}</div>'
     guide_crumb = guide_crumb if (html_lang == "es" and (page.get("guide") or page.get("es_index"))) else '<a href="/resources">Guides</a><span>/</span>' if page.get("guide") else ('<a href="/es/comparar">Comparar apps</a><span>/</span>' if page.get("es_page") and page.get("compare") and page["slug"] != "es/comparar" else '<a href="/compare">Compare apps</a><span>/</span>' if page.get("compare") and not page.get("es_page") and page["slug"] != "compare" else '')
     return f'''<!DOCTYPE html>
 <html lang="{html_lang}" data-theme="light"><head>
@@ -527,10 +534,10 @@ def render(page):
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%232F7886'/%3E%3Crect x='27' y='28' width='7' height='40' rx='3' fill='%23fff'/%3E%3Crect x='27' y='28' width='22' height='7' rx='3' fill='%23fff'/%3E%3Ccircle cx='63.5' cy='55' r='12' fill='%23E87352'/%3E%3C/svg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="{og_height}"><meta property="og:image:alt" content="{og_alt}"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{t['locale']}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_image}"><meta name="twitter:image:alt" content="{og_alt}">
 <script type="application/ld+json">{schema(page)}</script></head><body><a class="skip-link" href="#main">{t['skip']}</a>{header(page['active'], lang, en_twin)}
-<main id="main"><section class="content-hero{" guide-lead" if hero else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page['eyebrow'].replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p><div class="hero-cta"><a class="btn btn-primary" href="{store}">{icon('apple','apple')}{t['download']}</a></div><p class="meta">{t['meta']}</p>{guide_meta}</div>{lead_figure}</div></div></section>
+<main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page['eyebrow'].replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p>{"" if page.get("tool") else hero_cta + f'<p class="meta">{t["meta"]}</p>'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
 <div class="wrap content-layout"><article class="article-body">{body_html}{faqs}</article><aside class="article-aside" aria-label="{t.get('related_info', 'Related information')}"><div class="aside-card"><h2>{t['aside1']}</h2><p>{t['aside1p']}</p><div class="aside-links">{aside_links}</div></div><div class="aside-card"><h2>{t['aside2']}</h2><p>{t['aside2p']}</p></div></aside></div>
 <section class="related-section"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
-<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p><p class="tiers">{t['tiers']}</p><a class="btn btn-primary" href="{store.replace('website_content','website_closing')}">{icon('apple','apple')}{t['download']}</a></div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
+<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p><p class="tiers">{t['tiers']}</p>{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
 
 
 import sys as _sys
@@ -540,6 +547,7 @@ from question_pages import QUESTION, QUESTION_QUERIES
 from nordic_pages import NORDIC, NORDIC_QUERIES
 from intl_pages import INTL, INTL_QUERIES, INTL_UI, INTL_NAV, LANGS
 from article_pages import ARTICLES, ES_ARTICLES, ES_INDEX, ARTICLE_QUERIES, ARTICLE_CITATIONS, inject_article_links, resource_cards
+from tool_pages import TOOLS, TOOL_QUERIES, TOOL_CITATIONS, qr_block, tool_card, inject_tool_links
 L.update(INTL_UI)
 NAV.update(INTL_NAV)
 PAGES += COMPARE + QUESTION + NORDIC + INTL + ARTICLES + ES_ARTICLES + ES_INDEX
@@ -555,12 +563,15 @@ for _page in PAGES:
     if _page["slug"] == "es":
         _page["body"] += _es_home_section(ES_PAGES)
         _page["related"] = [_page["related"][0], ("/es/guias", "Guías para alimentar a tu bebé"), ("/", "In English")]
-PAGES += ES_PAGES
+PAGES += ES_PAGES + TOOLS
+inject_tool_links(PAGES)
 for _page in PAGES:
     if _page["slug"] == "resources" and ARTICLES:
         _marker = '</div></section>'
         _head, _sep, _tail = _page["body"].partition(_marker)
-        _page["body"] = _head + resource_cards() + _sep + _tail
+        _page["body"] = _head + tool_card("en") + resource_cards() + _sep + _tail
+    if _page["slug"] == "es/guias":
+        _page["body"] = _page["body"].replace('<div class="resource-grid">', '<div class="resource-grid">' + tool_card("es"), 1)
 
 import re as _re
 
@@ -585,6 +596,9 @@ def sync_static_pages():
             text = _re.sub(r'<footer class="ft".*?</footer>', lambda m: block("footer", m.group(0)), text, count=1, flags=_re.S)
         for part, html in (("header", header(active, ui, en_twin)), ("footer", footer(ui, twins))):
             text = _re.sub(rf"<!--ff:{part}-->.*?<!--/ff:{part}-->", lambda m: block(part, html), text, flags=_re.S)
+        for slot in ("hero", "closing"):
+            # A QR code beside an App Store button, wide screens only (site.css .store-qr). Opt-in per page via the marker.
+            text = _re.sub(rf"<!--ff:qr-{slot}-->.*?<!--/ff:qr-{slot}-->", lambda m: block(f"qr-{slot}", qr_block(f"website_qr_{slot}")), text, flags=_re.S)
         path.write_text(text, encoding="utf-8")
         print(f"Synced {path.relative_to(ROOT)}")
 
@@ -615,6 +629,7 @@ query_map = {
     **INTL_QUERIES,
     **ARTICLE_QUERIES,
     **ES_QUERIES,
+    **TOOL_QUERIES,
     "es/guias": ["guías para alimentar a tu bebé", "guías de lactancia y fórmula", "alimentación del bebé guía"],
     "guides/vitamin-d-for-babies": ["vitamin D for babies", "baby vitamin D drops and formula", "infant vitamin D supplement guide"]
 }
@@ -636,10 +651,12 @@ def sync_article_discovery():
         return
     sitemap = ROOT / "sitemap.xml"
     llms = ROOT / "llms.txt"
-    urls = {"https://tryfeedflow.app/" + a["slug"] for a in ARTICLES}
+    en_tools = [p for p in TOOLS if p.get("lang", "en") == "en"]
+    es_more = es_more + [p for p in TOOLS if p.get("lang") == "es"]
+    urls = {"https://tryfeedflow.app/" + a["slug"] for a in ARTICLES + en_tools}
     lines = [l for l in sitemap.read_text(encoding="utf-8").split("\n") if not any(f"<loc>{u}</loc>" in l for u in urls) and "<loc>https://tryfeedflow.app/es/" not in l]
     if ARTICLES:
-        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for a in ARTICLES]
+        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for a in ARTICLES + en_tools]
         at = max(i for i, l in enumerate(lines) if "/guides/" in l) + 1
         lines[at:at] = new
     if es_pages:
@@ -652,7 +669,7 @@ def sync_article_discovery():
     text = _re.sub(r"## Páginas en español\n(?:- .*\n)*\n?", "", text)
     lines = [l for l in text.split("\n") if not any(l.endswith(u) for u in urls)]
     if ARTICLES:
-        new = [f'- {a["title"].rsplit(" | ", 1)[0]} ({a["description"]}): https://tryfeedflow.app/{a["slug"]}' for a in ARTICLES]
+        new = [f'- {a["title"].rsplit(" | ", 1)[0]} ({a["description"]}): https://tryfeedflow.app/{a["slug"]}' for a in ARTICLES + en_tools]
         at = max(i for i, l in enumerate(lines) if "tryfeedflow.app/guides/" in l) + 1
         lines[at:at] = new
     if es_pages:

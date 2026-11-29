@@ -1157,6 +1157,41 @@
         "/es/salud-del-bebe",
         "/es/crecimiento-y-desarrollo"
       ]
+    },
+    {
+      "url": "https://tryfeedflow.app/tools/milk-timer",
+      "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
+      "intent": "Milk timer",
+      "role": "guide",
+      "primaryQueries": [
+        "how long is breast milk good for",
+        "breast milk timer",
+        "how long can formula sit out",
+        "how long is a bottle good for after baby drinks from it",
+        "thawed breast milk how long in fridge"
+      ],
+      "relatedLinks": [
+        "/guides/breast-milk-storage",
+        "/guides/formula-safety",
+        "/bottle-countdown"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche",
+      "title": "Cuánto dura la leche: calcula la hora límite | Feed Flow",
+      "intent": "Cuánto dura la leche",
+      "role": "guide",
+      "primaryQueries": [
+        "cuánto dura la leche materna",
+        "cuánto dura la fórmula preparada",
+        "cuánto dura un biberón empezado",
+        "cuánto dura la leche materna descongelada"
+      ],
+      "relatedLinks": [
+        "/es/guias/cuanto-dura-la-leche-materna",
+        "/es/guias/lactancia-mixta",
+        "/es"
+      ]
     }
   ]
 }
