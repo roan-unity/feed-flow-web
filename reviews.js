@@ -79,6 +79,12 @@ window.FF_REVIEWS = {
    "name": "Hansu87",
    "country": "Finland",
    "language": "en"
+  },
+  {
+   "text": "Una excelente app para lactancia e inicio de la alimentación complementaria. Muy completa y fácil de usar. \nAyuda muchísimo a llevar el registro y tener un orden en la alimentación de los bebés. 👶🏻",
+   "name": "NutriPauQuiroz",
+   "country": "Mexico",
+   "language": "es"
   }
  ],
  "translations": {
@@ -95,6 +101,7 @@ window.FF_REVIEWS = {
    "A well-made app with good features for when you want to keep track of how much your baby eats. It is easy to lose count otherwise 😅",
    null,
    "Superb. It gives you the full picture, this one is really good",
+   null,
    null
   ],
   "da": [
@@ -109,6 +116,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
+   null,
    null,
    null
   ],
@@ -125,6 +133,7 @@ window.FF_REVIEWS = {
    null,
    "Ik ben er erg blij mee; ik gebruik het pas een paar dagen. Het helpt enorm bij het structureren en in kaart brengen van de voedingen, waardoor we altijd goed overzicht houden.",
    null,
+   null,
    null
   ],
   "fi": [
@@ -139,6 +148,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
+   null,
    null,
    null
   ],
@@ -155,6 +165,7 @@ window.FF_REVIEWS = {
    null,
    "J’adore ! Je l’utilise depuis quelques jours seulement. Elle aide vraiment à structurer et à suivre les repas, ce qui nous permet de garder une bonne maîtrise de la situation.",
    null,
+   null,
    null
   ],
   "de": [
@@ -169,6 +180,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
+   null,
    null,
    null
   ],
@@ -185,6 +197,7 @@ window.FF_REVIEWS = {
    null,
    "Mi piace moltissimo; ho iniziato a usarla solo pochi giorni fa. È davvero utile per organizzare e monitorare le poppate, così abbiamo sempre tutto sotto controllo.",
    null,
+   null,
    null
   ],
   "nb": [
@@ -200,7 +213,8 @@ window.FF_REVIEWS = {
    null,
    "Jeg liker den veldig godt – begynte å bruke den for bare noen dager siden. Den er til stor hjelp for å strukturere og holde oversikt over matingen, slik at vi alltid har god kontroll.",
    null,
-   "Veldig nyttig og enkel å bruke! 💯"
+   "Veldig nyttig og enkel å bruke! 💯",
+   null
   ],
   "pl": [
    null,
@@ -214,6 +228,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
+   null,
    null,
    null
   ],
@@ -230,6 +245,7 @@ window.FF_REVIEWS = {
    null,
    "Gosto muito; comecei a usar há poucos dias. Ele ajuda bastante a organizar e registrar as mamadas, assim mantemos tudo sob controle.",
    null,
+   null,
    null
   ],
   "es": [
@@ -245,6 +261,7 @@ window.FF_REVIEWS = {
    "Una app bien hecha y con buenas funciones para llevar el control de cuánto come el bebé. Si no, es fácil hacerse un lío 😅",
    "Me gusta mucho; empecé a usarla hace solo unos días. Es de gran ayuda para organizar y registrar las tomas, así que siempre tenemos todo bien controlado.",
    "Excelente. Te da el control completo, es realmente buena",
+   null,
    null
   ],
   "sv": [
@@ -259,6 +276,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Gillar den verkligen – började använda den för bara några dagar sedan. Den är till stor hjälp för att strukturera och hålla koll på matningarna, så att vi alltid har bra kontroll.",
+   null,
    null,
    null
   ]
