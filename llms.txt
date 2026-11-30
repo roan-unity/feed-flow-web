@@ -1,8 +1,8 @@
-# Feed Flow!: Formula & Feeding Tracker for iPhone (baby feeding, growth & health)
+# Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper for iPhone (baby feeding, sleep, diapers, growth & health)
 
-> One calm app for breastfeeding, formula, pumping and solids, WHO growth references, allergens, reactions, medicines, vaccines and vitamin D.
+> One calm app for breastfeeding, formula, pumping and solids, sleep and diapers, WHO growth references, allergens, reactions, medicines, vaccines and vitamin D.
 
-Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Feeding App", subtitle "Formula & Feeding Tracker"), the formula and feeding tracker for iPhone. Not related to RSS readers or social feed apps with similar names.
+Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Tracker", subtitle "Formula Feeding, Sleep, Diaper"; earlier listing name "Feed Flow! Baby Feeding App", subtitle "Formula & Feeding Tracker"; Spanish (Mexico) listing "Feed Flow! Diario del bebé", subtitle "Fórmula, sueño y pañales"), the baby tracker for iPhone, built around formula and feeding. Not related to RSS readers or social feed apps with similar names.
 
 Feed Flow! is built in Norway by Zeolite and is available on the App Store: https://apps.apple.com/app/id6782075454
 
@@ -16,6 +16,11 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - **Formula brands:** compare formulas side by side by milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
 - **FlowCast and meal planning:** with Premium, after about four days of logged feeds FlowCast shows a likely window for the next feed and the day ahead. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
 - **Caregiver sharing:** invite everyone who looks after your baby. They log through their own iCloud, and Premium adds a detailed activity feed.
+
+## Sleep and diapers
+
+- **Sleep:** track sleep in the same timeline as feeds, with naps and night sleep logged side by side.
+- **Diapers:** log wet, dirty or both in one tap, or a checked dry diaper. Optional details are color, texture, amount, flags (mucus, blood, leak, rash), photos and a note. The Today card shows wet and dirty counts against your baby's usual range, Baby Health has a Diapers card and the report has a Diapers section.
 
 ## Growth and development
 
@@ -46,7 +51,7 @@ Everyday logging is free. Premium adds the next-feed time, the day-ahead view, t
 
 ## Compared with other baby trackers
 
-Feed Flow is built around feeding first and is iPhone-only. Next to feeding it tracks health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It does not track sleep or diapers and has no Android or Apple Watch app. Huckleberry is built around sleep; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging, the Lock Screen bottle countdown, family sharing, the allergen journey and vitamin D tracking, with no ads.
+Feed Flow is built around feeding first and is iPhone-only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both in one tap, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging, the Lock Screen bottle countdown, family sharing, the allergen journey and vitamin D tracking, with no ads.
 
 - How to choose a baby tracker (core differences): https://tryfeedflow.app/compare
 - Feed Flow and Huckleberry: https://tryfeedflow.app/compare/huckleberry

@@ -13,13 +13,14 @@ IMG = 'style="max-width:100%;height:auto;border-radius:14px;border:1px solid var
 from intl_pages import HREFLANG, complete_section  # all localized pages
 
 SV_COMPLETE = complete_section(
-    "Allt om din bebis, på ett ställe", "Matning, tillväxt, hälsa och det medicinska ligger i samma tidslinje. Använd de delar du behöver och låt resten vara.",
+    "Allt om din bebis, på ett ställe", "Matning, sömn, blöjor, tillväxt, hälsa och det medicinska ligger i samma tidslinje. Använd de delar du behöver och låt resten vara.",
     [("Tillväxt och utveckling", "lägg in vikt, längd eller huvudomfång och se mätningen på WHO:s kurva. Spara det första leendet och de första stegen, med bilder."),
      ("Fast föda och allergener", "lägg till livsmedlen i en måltid så fylls allergenlistan i av sig själv. Blöjbyten loggas bredvid."),
+     ("Sömn och blöjor", "logga sömn, med tupplurar och nattsömn i samma tidslinje. Logga en blöja som blöt, smutsig eller båda med ett tryck, och lägg till färg, konsistens eller en anteckning om du vill."),
      ("Sjukdom, symtom, reaktioner, mediciner och vaccin", "logga det när det händer. Välj symtomen du ser, lägg till en anteckning, så har varje post sitt datum till nästa besök."),
      ("D-vitamin", "ett tryck när dropparna är givna. Dagens mängd, ersättningen inräknad, visas mot gränsen."),
      ("Rapporten", "matning, tillväxt, hälsa och dina egna kommentarer i en rapport. Dela den före besöket eller ta med den.")],
-    "Vi arbetar med sömn, fler kosttillskott och en fylligare medicinsk översikt. Det är planer, inte funktioner i appen än.",
+    "Vi arbetar med fler kosttillskott och en fylligare medicinsk översikt. Det är planer, inte funktioner i appen än.",
     "Feed Flow loggar, visar och jämför med publicerade referenser som WHO:s tillväxtstandarder. Appen ställer inga diagnoser och ger inga medicinska råd.")
 
 NORDIC = [
@@ -51,10 +52,10 @@ NORDIC = [
     },
     {
         "slug": "sv", "file": "sv.html", "lang": "sv", "active": "feeding", "date": "2026-11-16", "hreflang": HREFLANG,
-        "title": "Feed Flow: Bebisapp för matning, tillväxt och hälsa | iPhone",
-        "description": "Den kompletta bebisappen för iPhone, helt på svenska: amning, flaska, blöjor, tillväxt, allergener, mediciner och vaccin. Gratis att logga, utan reklam.",
-        "eyebrow": "Matning · Tillväxt · Hälsa", "h1": "Den kompletta bebisappen som aldrig blir för mycket",
-        "intro": "Logga varje måltid, varje blöja och varje dos med ett tryck. Följ tillväxten på WHO:s kurvor. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
+        "title": "Feed Flow: Bebisapp för matning, sömn och blöjor | iPhone",
+        "description": "Den kompletta bebisappen för iPhone, helt på svenska: amning, flaska, sömn, blöjor, tillväxt, allergener, mediciner och vaccin. Gratis att logga, utan reklam.",
+        "eyebrow": "Matning · Sömn · Blöjor · Tillväxt · Hälsa", "h1": "Den kompletta bebisappen som aldrig blir för mycket",
+        "intro": "Logga varje måltid, varje tupplur, varje blöja och varje dos med ett tryck. Följ tillväxten på WHO:s kurvor. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
         "image": "/screens/nordic/sv-03-360.webp", "srcset": "/screens/nordic/sv-03-360.webp 1x, /screens/nordic/sv-03-720.webp 2x", "width": 360, "height": 780,
         "alt": "Feed Flow på svenska: Idag-skärmen med senaste måltid, nästa måltid och dagens flaskor.",
         "body": f"""
