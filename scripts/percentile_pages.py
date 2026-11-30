@@ -93,7 +93,7 @@ UI = {
         "atBirth": "Born {e} early and {t} before the due date, so this is compared at birth, day 0 on the curve.",
         "corrShort": "corrected",
         "beforeTerm": "Born {e} early, so the due date is still {t} away. The curves start at day 0, which in corrected age is the due date, so there is no percentile to draw until then.",
-        "notCorrected": "Born {e} early: under 3 weeks, so the calculator uses age from birth, as Feed Flow does.",
+        "notCorrected": "Born {e} early: 3 weeks or less, so the calculator uses age from birth, as Feed Flow does.",
         "check": "Double-check this measurement?",
         "checkWhy": "{v} is far outside the usual range for this age. It might be a units slip, like pounds instead of kilograms, or grams instead of kilograms.",
         "showAnyway": "Show it anyway",
@@ -130,7 +130,7 @@ UI = {
         "atBirth": "Nació {e} antes y faltan {t} para la fecha prevista de parto, así que se compara con el nacimiento, el día 0 de la curva.",
         "corrShort": "corregida",
         "beforeTerm": "Nació {e} antes y faltan {t} para la fecha prevista de parto. Las curvas empiezan en el día 0, que en edad corregida es la fecha prevista, así que hasta entonces no hay percentil que dibujar.",
-        "notCorrected": "Nació {e} antes: menos de 3 semanas, así que la calculadora usa la edad desde el nacimiento, como Feed Flow.",
+        "notCorrected": "Nació {e} antes: 3 semanas o menos, así que la calculadora usa la edad desde el nacimiento, como Feed Flow.",
         "check": "¿Revisas esta medida?",
         "checkWhy": "{v} está muy fuera de lo habitual para esta edad. Puede ser un error de unidades, como libras en vez de kilos, o gramos en vez de kilos.",
         "showAnyway": "Mostrarla igualmente",
@@ -168,7 +168,7 @@ UI = {
         "atBirth": "Votre bébé est né {e} avant 40\u00a0SA, et la mesure a été prise {t} avant 40\u00a0SA : elle est donc comparée à la naissance, au jour 0 de la courbe.",
         "corrShort": "d'âge corrigé",
         "beforeTerm": "Votre bébé est né {e} avant 40\u00a0SA, et ces 40\u00a0SA n'arrivent que dans {t}. Les courbes commencent au jour 0, qui correspond en âge corrigé à 40\u00a0SA : il n'y a donc pas encore de percentile à tracer.",
-        "notCorrected": "Votre bébé est né {e} avant 40\u00a0SA : moins de 3 semaines, donc le calculateur utilise l'âge depuis la naissance, comme Feed Flow.",
+        "notCorrected": "Votre bébé est né {e} avant 40\u00a0SA : 3 semaines ou moins, donc le calculateur utilise l'âge depuis la naissance, comme Feed Flow.",
         "check": "Vérifier cette mesure ?",
         "checkWhy": "{v} est très loin des valeurs habituelles à cet âge. C'est peut-être une erreur d'unité, par exemple des lb (livres anglaises) au lieu de kg, ou des grammes au lieu de kilos.",
         "showAnyway": "L'afficher quand même",
@@ -183,7 +183,7 @@ COPY = {
         "q1": "Boy or girl", "girl": "Girl", "boy": "Boy",
         "sexWhy": "The WHO publishes one table for boys and one for girls, so a percentile needs one of the two.",
         "q2": "Age", "byDates": "Dates", "byAge": "Age", "born": "Born", "measured": "Measured", "ageN": "Age", "weeks": "weeks", "months": "months",
-        "q3": "Born early?", "early": "Born 3 weeks or more before the due date", "gaLabel": "Weeks of pregnancy at birth", "gaW": "weeks", "gaD": "days",
+        "q3": "Born early?", "early": "Born more than 3 weeks before the due date", "gaLabel": "Weeks of pregnancy at birth", "gaW": "weeks", "gaD": "days",
         "earlyHint": "Corrected age counts from the due date, as Feed Flow does.",
         "q4": "Measurements", "unitsLabel": "Units", "metricUnits": "kg · cm", "usUnits": "lb · in",
         "weight": "Weight", "length": "Length", "head": "Head circumference", "optional": "optional",
@@ -204,7 +204,7 @@ COPY = {
         "q1": "Niño o niña", "girl": "Niña", "boy": "Niño",
         "sexWhy": "La OMS publica una tabla para niños y otra para niñas, así que un percentil necesita una de las dos.",
         "q2": "Edad", "byDates": "Fechas", "byAge": "Edad", "born": "Fecha de nacimiento", "measured": "Fecha de la medida", "ageN": "Edad", "weeks": "semanas", "months": "meses",
-        "q3": "¿Nació antes de tiempo?", "early": "Nació 3 semanas o más antes de la fecha prevista", "gaLabel": "Semanas de embarazo al nacer", "gaW": "semanas", "gaD": "días",
+        "q3": "¿Nació antes de tiempo?", "early": "Nació más de 3 semanas antes de la fecha prevista", "gaLabel": "Semanas de embarazo al nacer", "gaW": "semanas", "gaD": "días",
         "earlyHint": "La edad corregida cuenta desde la fecha prevista de parto, como en Feed Flow.",
         "q4": "Medidas", "unitsLabel": "Unidades", "metricUnits": "kg · cm", "usUnits": "lb · in",
         "weight": "Peso", "length": "Longitud", "head": "Perímetro cefálico", "optional": "opcional",
@@ -225,7 +225,7 @@ COPY = {
         "q1": "Fille ou garçon", "girl": "Fille", "boy": "Garçon",
         "sexWhy": "L'OMS publie une courbe pour les filles et une pour les garçons : il faut choisir l'une des deux pour obtenir un percentile.",
         "q2": "Âge", "byDates": "Dates", "byAge": "Âge", "born": "Date de naissance", "measured": "Date de la mesure", "ageN": "Âge", "weeks": "semaines", "months": "mois",
-        "q3": "Né avant terme ?", "early": "Né à 37\u00a0SA ou avant", "gaLabel": "Semaines d'aménorrhée (SA) à la naissance", "gaW": "SA", "gaD": "jours",
+        "q3": "Né avant terme ?", "early": "Né avant 37\u00a0SA", "gaLabel": "Semaines d'aménorrhée (SA) à la naissance", "gaW": "SA", "gaD": "jours",
         "earlyHint": "L'âge corrigé est compté ici à partir de 40\u00a0SA, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA (<a href=\"https://www.sante.fr/node/1068443\" target=\"_blank\" rel=\"noopener\">source</a>) : votre équipe médicale peut donc compter une semaine de moins.",
         "q4": "Mesures", "unitsLabel": "Unités", "metricUnits": "kg · cm", "usUnits": "lb · po",
         "weight": "Poids", "length": "Taille", "head": "Périmètre crânien", "optional": "facultatif",
@@ -250,21 +250,21 @@ STORE_TAG = {"en": "website_tool_percentile", "es": "website_tool_percentile", "
 INFO = {
     "en": f'''<p>For each day from birth to 24 months, the WHO's tables give three numbers: L, M and S. The calculator takes the row for your baby's age in days and turns the measurement into a z-score with them, then into a percentile. It uses the WHO's <a href="{STANDARDS}" target="_blank" rel="noopener">expanded tables</a>, the precise ones it publishes for <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproducing its charts</a>.</p>
 <p><strong>Age.</strong> From two dates, the age is counted in days. An age typed in months counts 30.4375 days a month, the conversion the WHO's instructions give.</p>
-<p><strong>Born early.</strong> If your baby came 3 weeks or more before the due date (37 weeks and 0 days of pregnancy or earlier, counting from a due date at 40 weeks), the calculator uses corrected age, counted from the due date, until 24 months from birth. For a measurement taken more than 3 weeks before the due date it draws no percentile, because the curves begin at day 0 and the baby has not reached it yet. One taken in the last 3 weeks before the due date is read at day 0. This is the rule Feed Flow uses.</p>
+<p><strong>Born early.</strong> If your baby came more than 3 weeks before the due date (before 37 weeks of pregnancy, counting from a due date at 40 weeks), the calculator uses corrected age, counted from the due date, until 24 months from birth. For a measurement taken more than 3 weeks before the due date it draws no percentile, because the curves begin at day 0 and the baby has not reached it yet. One taken in the last 3 weeks before the due date is read at day 0. This is the rule Feed Flow uses.</p>
 <p><strong>The number.</strong> It is rounded to a whole percentile. Below the 3rd line it never shows more than 2, and above the 97th never less than 98, so a number and the line it sits beside always agree.</p>
 <p><strong>Home and clinic.</strong> A home scale, clothes or a feed just before can change a weight. Measuring the same way each time makes two measurements easier to compare.</p>
 <p><strong>Your clinic's chart.</strong> In the US, the CDC publishes the <a href="{CDC_WHO_CHARTS}" target="_blank" rel="noopener">WHO growth charts for birth to 24 months</a>. In the UK, the RCPCH publishes <a href="{RCPCH_UK_WHO}" target="_blank" rel="noopener">UK-WHO charts for babies and children up to age 4</a>, which it says also suit moderately preterm babies born at 32 to 36 weeks. A chart on paper can read slightly differently from this page.</p>
 <p><a class="text-link" href="{GUIDE}">What a percentile means, in plain words {_arrow()}</a></p>''',
     "es": f'''<p>Para cada día desde el nacimiento hasta los 24 meses, las tablas de la OMS dan tres números: L, M y S. La calculadora toma la fila de la edad de tu bebé en días, convierte la medida en una puntuación z con esos números y después en un percentil. Usa las <a href="{STANDARDS}" target="_blank" rel="noopener">tablas ampliadas</a> de la OMS (en inglés), las precisas que publica para <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproducir sus gráficas</a>.</p>
 <p><strong>Edad.</strong> Con dos fechas, la edad se cuenta en días. Una edad escrita en meses cuenta 30.4375 días por mes, la conversión que dan las instrucciones de la OMS.</p>
-<p><strong>Si nació antes de tiempo.</strong> Si tu bebé nació 3 semanas o más antes de la fecha prevista (37 semanas y 0 días de embarazo o antes, contando la fecha prevista a las 40 semanas), la calculadora usa la edad corregida, contada desde la fecha prevista, hasta los 24 meses desde el nacimiento. Para una medida tomada más de 3 semanas antes de la fecha prevista no dibuja ningún percentil, porque las curvas empiezan en el día 0 y el bebé aún no ha llegado. Una medida tomada en las 3 últimas semanas antes de la fecha prevista se lee en el día 0. Es la misma regla que usa Feed Flow.</p>
+<p><strong>Si nació antes de tiempo.</strong> Si tu bebé nació más de 3 semanas antes de la fecha prevista (antes de las 37 semanas de embarazo, contando la fecha prevista a las 40 semanas), la calculadora usa la edad corregida, contada desde la fecha prevista, hasta los 24 meses desde el nacimiento. Para una medida tomada más de 3 semanas antes de la fecha prevista no dibuja ningún percentil, porque las curvas empiezan en el día 0 y el bebé aún no ha llegado. Una medida tomada en las 3 últimas semanas antes de la fecha prevista se lee en el día 0. Es la misma regla que usa Feed Flow.</p>
 <p><strong>El número.</strong> Se redondea a un percentil entero. Por debajo de la línea del 3 nunca muestra más de 2, y por encima de la del 97 nunca menos de 98, así el número y la línea junto a la que queda siempre coinciden.</p>
 <p><strong>En casa y en la consulta.</strong> Una báscula de casa, la ropa o una toma justo antes pueden cambiar un peso. Medir siempre de la misma forma hace que dos medidas se comparen mejor.</p>
 <p><strong>La gráfica de tu consulta.</strong> En Estados Unidos, los CDC publican las <a href="{CDC_WHO_CHARTS}" target="_blank" rel="noopener">gráficas de crecimiento de la OMS del nacimiento a los 24 meses</a> (en inglés). En el Reino Unido, el RCPCH publica <a href="{RCPCH_UK_WHO}" target="_blank" rel="noopener">gráficas UK-WHO para bebés y niños hasta los 4 años</a> (en inglés), y dice que sirven también para bebés moderadamente prematuros, nacidos entre las 32 y las 36 semanas. Una gráfica en papel puede leerse un poco distinta a esta página.</p>
 <p><a class="text-link" href="{GUIDE}">Qué significa un percentil, en palabras sencillas (en inglés) {_arrow()}</a></p>''',
     "fr": _fr(f'''<p>Pour chaque jour de la naissance à 24 mois, les tables de l'OMS donnent trois nombres : L, M et S. Le calculateur prend la ligne qui correspond à l'âge de votre bébé en jours, transforme la mesure en score z avec ces trois nombres, puis en percentile. Il utilise les <a href="{STANDARDS}" target="_blank" rel="noopener">tables détaillées</a> de l'OMS (en anglais), celles qu'elle publie pour <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproduire ses courbes</a>.</p>
 <p><strong>L'âge.</strong> Avec deux dates, l'âge se compte en jours. Un âge saisi en mois compte 30,4375 jours par mois, la conversion donnée dans les instructions de l'OMS.</p>
-<p><strong>Si votre bébé est né avant terme.</strong> S'il est né 3 semaines ou plus avant 40\u00a0SA, le calculateur utilise l'âge corrigé, compté à partir de 40\u00a0SA, jusqu'à 24 mois après la naissance. Pour une mesure prise plus de 3 semaines avant 40\u00a0SA, il ne trace aucun percentile, car les courbes commencent au jour 0 et votre bébé n'y est pas encore arrivé. Une mesure prise dans les 3 dernières semaines avant 40\u00a0SA est lue au jour 0. C'est la règle qu'utilise Feed Flow, avec 40\u00a0SA comme référence, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA : votre équipe médicale peut donc compter une semaine de moins.</p>
+<p><strong>Si votre bébé est né avant terme.</strong> S'il est né avant 37\u00a0SA (plus de 3 semaines avant 40\u00a0SA), le calculateur utilise l'âge corrigé, compté à partir de 40\u00a0SA, jusqu'à 24 mois après la naissance. Pour une mesure prise plus de 3 semaines avant 40\u00a0SA, il ne trace aucun percentile, car les courbes commencent au jour 0 et votre bébé n'y est pas encore arrivé. Une mesure prise dans les 3 dernières semaines avant 40\u00a0SA est lue au jour 0. C'est la règle qu'utilise Feed Flow, avec 40\u00a0SA comme référence, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA : votre équipe médicale peut donc compter une semaine de moins.</p>
 <p><strong>Le nombre.</strong> Il est arrondi au percentile entier. Sous la ligne du 3e, il n'affiche jamais plus de 2, et au-dessus de celle du 97e, jamais moins de 98 : le nombre et la ligne près de laquelle il se trouve disent toujours la même chose.</p>
 <p><strong>À la maison et chez le médecin.</strong> Un pèse-bébé à la maison, les vêtements ou un repas juste avant peuvent changer un poids. Toujours mesurer de la même façon permet de mieux comparer deux mesures.</p>
 <p><a class="text-link" href="{GUIDE}">Ce que veut dire un percentile, en mots simples (en anglais) {_arrow()}</a></p>'''),
@@ -375,20 +375,20 @@ BODY = {
 FAQS = {
     "en": [
         ("What does the 50th percentile mean?", "Of 100 babies of the same age and sex in the WHO's reference, about 50 measure less and about 50 measure more. It is a place in the line, not a target."),
-        ("Does the calculator use corrected age for a baby born early?", "Yes, when the baby came 3 weeks or more before the due date, until 24 months from birth. More than 3 weeks before the due date it draws no percentile. This is the same rule Feed Flow uses."),
+        ("Does the calculator use corrected age for a baby born early?", "Yes, when the baby came more than 3 weeks before the due date (before 37 weeks of pregnancy), until 24 months from birth. More than 3 weeks before the due date it draws no percentile. This is the same rule Feed Flow uses."),
         ("Is anything I enter saved or sent?", "No. The calculation happens on your phone or computer. Nothing is sent, saved or put in the address bar."),
         ("Why does it stop at 24 months?", "At 2 years the WHO's length table changes from lying length to standing height, and Feed Flow's growth curves also cover birth to 24 months."),
     ],
     "es": [
         ("¿Qué significa el percentil 50?", "De 100 bebés de la misma edad y sexo en la referencia de la OMS, unos 50 miden menos y unos 50 miden más. Es un lugar en la fila, no un objetivo."),
-        ("¿La calculadora usa la edad corregida si nació antes de tiempo?", "Sí, cuando el bebé nació 3 semanas o más antes de la fecha prevista, hasta los 24 meses desde el nacimiento. Si faltan más de 3 semanas para la fecha prevista no dibuja ningún percentil. Es la misma regla que usa Feed Flow."),
+        ("¿La calculadora usa la edad corregida si nació antes de tiempo?", "Sí, cuando el bebé nació más de 3 semanas antes de la fecha prevista (antes de las 37 semanas de embarazo), hasta los 24 meses desde el nacimiento. Si faltan más de 3 semanas para la fecha prevista no dibuja ningún percentil. Es la misma regla que usa Feed Flow."),
         ("¿Se guarda o se envía algo de lo que escribo?", "No. El cálculo se hace en tu teléfono o tu ordenador. No se envía nada, no se guarda nada y nada aparece en la dirección."),
         ("¿Por qué llega solo hasta los 24 meses?", "A los 2 años la tabla de longitud de la OMS pasa de la longitud acostado a la talla de pie, y las curvas de crecimiento de Feed Flow también cubren del nacimiento a los 24 meses."),
     ],
     "fr": _fr([
         ("Que veut dire le 50e percentile ?", "Sur 100 bébés du même âge et du même sexe dans la référence de l'OMS, environ 50 ont une mesure plus basse et environ 50 une mesure plus haute. C'est une place parmi les autres, pas un objectif."),
         ("Pourquoi le percentile n'est-il pas le même que dans le carnet de santé ?", "En France, le carnet de santé utilise depuis 2018 des courbes françaises, et ce calculateur utilise celles de l'OMS. Les deux références ne sont pas construites sur les mêmes enfants, donc un même poids peut tomber sur un percentile différent. Pour le suivi de votre bébé, fiez-vous à votre médecin et à la courbe qu'il utilise."),
-        ("Le calculateur tient-il compte de l'âge corrigé pour un bébé né avant terme ?", "Oui, quand le bébé est né 3 semaines ou plus avant 40\u00a0SA, jusqu'à 24 mois après la naissance. Pour une mesure prise plus de 3 semaines avant 40\u00a0SA, il ne trace aucun percentile. C'est la même règle que dans Feed Flow. L'âge corrigé est compté ici à partir de 40\u00a0SA, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA : votre équipe médicale peut donc compter une semaine de moins."),
+        ("Le calculateur tient-il compte de l'âge corrigé pour un bébé né avant terme ?", "Oui, quand le bébé est né avant 37\u00a0SA, jusqu'à 24 mois après la naissance. Pour une mesure prise plus de 3 semaines avant 40\u00a0SA, il ne trace aucun percentile. C'est la même règle que dans Feed Flow. L'âge corrigé est compté ici à partir de 40\u00a0SA, comme dans les courbes de l'OMS. En France, la date prévue d'accouchement est fixée à 41\u00a0SA : votre équipe médicale peut donc compter une semaine de moins."),
         ("Ce que je saisis est-il enregistré ou envoyé ?", "Non. Le calcul se fait sur votre téléphone ou votre ordinateur. Rien n'est envoyé, rien n'est enregistré et rien n'apparaît dans l'adresse."),
         ("Pourquoi s'arrête-t-il à 24 mois ?", "À 2 ans, la table de l'OMS passe de la taille mesurée couché à la taille mesurée debout, et les courbes de croissance de Feed Flow couvrent elles aussi la naissance à 24 mois."),
     ]),

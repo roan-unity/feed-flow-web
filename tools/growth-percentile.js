@@ -4,7 +4,7 @@
  * no cookie, no storage, no request, nothing in the address bar. */
 (function (root) {
   "use strict";
-  var LAST = 730, MONTH = 30.4375, TERM = 280, EARLY = 21, ZS = [-1.880794, -1.036433, 0, 1.036433, 1.880794];
+  var LAST = 730, MONTH = 30.4375, TERM = 280, EARLY = 21, PRETERM = 22, ZS = [-1.880794, -1.036433, 0, 1.036433, 1.880794];
 
   function lms(t, nodes, day) {
     var lo = 0, hi = nodes.length - 1;
@@ -30,7 +30,7 @@
   // The age the WHO curve reads, as CorrectedAge.growthCurveWeeks: {day} or {day: null} before term.
   function curveAge(chrono, gaDays) {
     var early = gaDays == null ? 0 : Math.max(0, TERM - gaDays);
-    if (early >= EARLY && chrono <= LAST) {
+    if (early >= PRETERM && chrono <= LAST) {
       var c = chrono - early;
       if (c >= 0) return { day: c, corrected: true, early: early };
       return { day: -c <= EARLY ? 0 : null, corrected: true, early: early, toTerm: -c };
@@ -251,7 +251,7 @@
         if (cAge.corrected && cAge.toTerm) html.push('<p class="gp-note">' + fill(u.atBirth, { e: earlyText, t: ageText(cAge.toTerm, true) }) + "</p>");
         else if (cAge.corrected) html.push('<p class="gp-note">' + fill(u.corrected, { c: ageText(cAge.day, true), k: ageText(age.chrono, true), e: earlyText }) + "</p>");
       }
-      if (!cAge.corrected && cAge.early > 0 && cAge.early < EARLY) html.push('<p class="gp-note">' + fill(u.notCorrected, { e: ageText(cAge.early, true) }) + "</p>");
+      if (!cAge.corrected && cAge.early > 0 && cAge.early < PRETERM) html.push('<p class="gp-note">' + fill(u.notCorrected, { e: ageText(cAge.early, true) }) + "</p>");
     }
     out.innerHTML = html.join("");
     draw(active, sex || "girls", dot);
