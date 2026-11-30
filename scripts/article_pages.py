@@ -168,7 +168,7 @@ def _es_index():
         "eyebrow": "Guías en español", "h1": "Guías para alimentar a tu bebé",
         "intro": "Respuestas cortas a las dudas de cada toma, con la fuente oficial al lado de cada cifra.",
         "image": "/screens/nordic/es-03-360.webp", "srcset": "/screens/nordic/es-03-360.webp 1x, /screens/nordic/es-03-720.webp 2x", "width": 360, "height": 780,
-        "alt": "Feed Flow en español: la pantalla de hoy con la última toma, la próxima toma y los biberones del día.",
+        "alt": "Feed Flow en español: Tomas, sueño, pañales y salud, desde un solo menú.",
         "body": f'<section id="guias"><div class="resource-grid">{cards}</div></section>',
         "faqs": [], "related": [("/es", "Feed Flow en español")],
     }]
