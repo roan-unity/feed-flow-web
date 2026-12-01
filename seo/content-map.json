@@ -422,8 +422,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv",
-      "title": "Feed Flow: Bebisapp för matning, tillväxt och hälsa | iPhone",
-      "intent": "Matning · Tillväxt · Hälsa",
+      "title": "Feed Flow: Bebisapp för matning, sömn och blöjor | iPhone",
+      "intent": "Matning · Sömn · Blöjor · Tillväxt · Hälsa",
       "role": "hub",
       "primaryQueries": [
         "amningsapp",
@@ -459,8 +459,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de",
-      "title": "Feed Flow: Baby-App für Ernährung, Wachstum und Gesundheit | iPhone",
-      "intent": "Ernährung · Wachstum · Gesundheit",
+      "title": "Feed Flow: Baby-App für Ernährung, Schlaf und Windeln | iPhone",
+      "intent": "Ernährung · Schlaf · Windeln · Wachstum · Gesundheit",
       "role": "hub",
       "primaryQueries": [
         "Still-App",
@@ -477,8 +477,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es",
-      "title": "Feed Flow: app para bebés, alimentación, crecimiento y salud | iPhone",
-      "intent": "Alimentación · Crecimiento · Salud",
+      "title": "Feed Flow! Diario del bebé: fórmula, sueño y pañales | iPhone",
+      "intent": "Alimentación · Sueño · Pañales · Crecimiento · Salud",
       "role": "hub",
       "primaryQueries": [
         "app de lactancia",
@@ -513,8 +513,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr",
-      "title": "Feed Flow : appli bébé, alimentation, croissance, santé | iPhone",
-      "intent": "Alimentation · Croissance · Santé",
+      "title": "Feed Flow : appli bébé, alimentation, sommeil et couches | iPhone",
+      "intent": "Alimentation · Sommeil · Couches · Croissance · Santé",
       "role": "hub",
       "primaryQueries": [
         "application allaitement",

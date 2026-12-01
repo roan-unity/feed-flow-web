@@ -1,8 +1,8 @@
 {
  "source": "App Store Connect",
- "updated": "2026-11-27T20:12:29+01:00",
+ "updated": "2026-11-30T08:30:01+01:00",
  "average": 4.94,
- "count": 16,
+ "count": 17,
  "reviews": [
   {
    "id": "00000194-3e42-3e03-72ca-b3fc00000000",
@@ -107,6 +107,14 @@
    "country": "FIN",
    "date": "2026-11-08",
    "text": "Really useful and easy to use! 💯"
+  },
+  {
+   "id": "00000194-3e42-3e03-74b9-556500000000",
+   "rating": 5,
+   "nickname": "NutriPauQuiroz",
+   "country": "MEX",
+   "date": "2026-11-27",
+   "text": "Una excelente app para lactancia e inicio de la alimentación complementaria. Muy completa y fácil de usar. \nAyuda muchísimo a llevar el registro y tener un orden en la alimentación de los bebés. 👶🏻"
   }
  ]
 }

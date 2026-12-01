@@ -69,10 +69,10 @@ ARIA = {
  "A real recording of Feed Flow: the amount is chosen, the bottle fills, and the big round button is pressed, which opens the bottle screen.": "Et ekte opptak fra Feed Flow: mengden velges, flasken fylles, og den store runde knappen trykkes, som åpner flaskeskjermen.",
 }
 HEAD = {
- "title": "Feed Flow: Babyapp for mating, vekst og helse | iPhone",
- "description": "Den komplette babyappen for iPhone: mating, bleier, vekst på WHO-kurvene, allergener, sykdom, medisiner og vaksiner, og én rapport til kontrollen.",
- "og_description": "Den komplette babyappen for iPhone: hvert måltid, bleier, WHOs vekstkurver, allergener, medisiner og vaksiner. Gratis å logge.",
- "tw_description": "Den komplette babyappen for iPhone: mating, vekst og helse i én oversikt. Gratis å logge.",
+ "title": "Feed Flow! Babyapp: mating, søvn og bleier | iPhone",
+ "description": "Den komplette babyappen for iPhone: mating, søvn, bleier, vekst på WHO-kurvene, allergener, sykdom, medisiner og vaksiner, og én rapport til kontrollen.",
+ "og_description": "Den komplette babyappen for iPhone: hvert måltid, søvn, bleier, WHOs vekstkurver, allergener, medisiner og vaksiner. Gratis å logge.",
+ "tw_description": "Den komplette babyappen for iPhone: mating, søvn, bleier, vekst og helse i én oversikt. Gratis å logge.",
  "og_image_alt": "Fire ekte skjermbilder fra Feed Flow: nedtelling for flasken, FlowCast, D-vitamin og en rapport om mating og vekst",
 }
 SCREENSHOT_CAPTIONS = [
@@ -85,6 +85,8 @@ SCREENSHOT_CAPTIONS = [
 ]
 FEATURES = [
  "Logging av amming, morsmelkerstatning, pumping, vann og fast føde",
+ "Søvnlogg, med lurer og nattesøvn på samme tidslinje",
+ "Bleielogg: våt, skitten eller begge med ett trykk, med valgfri farge, konsistens, merker, bilder og notat",
  "Nedtelling for ferdig laget flaske, også på låseskjermen",
  "FlowCast: forslag til neste måltid og valgfrie varsler",
  "Smart måltidsplanlegging og vanlige flaskestørrelser",
@@ -96,12 +98,12 @@ FEATURES = [
  "Deling med flere omsorgspersoner og private rapporter om mating og vekst",
 ]
 LD = {
- "site_description": "Logg mating, vekst og helse for babyen på iPhone, med praktiske guider for foreldre og fagfolk.",
- "app_description": "Feed Flow! er en matingslogg for iPhone: en babyapp for flaske, amming, morsmelkerstatning, pumping og fast føde, med forslag til og varsler om neste måltid, WHOs persentiler for vekt, lengde og hodeomkrets, allergener, reaksjoner, medisiner, vaksiner og D-vitamin. Appen kombinerer næringsinnholdet på etiketten til morsmelkerstatningen med loggede dråper og lager private rapporter om mating og vekst.",
+ "site_description": "Logg mating, søvn, bleier, vekst og helse for babyen på iPhone, med praktiske guider for foreldre og fagfolk.",
+ "app_description": "Feed Flow! er en matingslogg for iPhone: en babyapp for flaske, amming, morsmelkerstatning, pumping og fast føde, med forslag til og varsler om neste måltid, WHOs persentiler for vekt, lengde og hodeomkrets, allergener, reaksjoner, medisiner, vaksiner og D-vitamin. Du kan også logge søvn og bleier. Appen kombinerer næringsinnholdet på etiketten til morsmelkerstatningen med loggede dråper og lager private rapporter om mating og vekst.",
  "offer": "Gratis å laste ned. Logging er gratis, for alltid. Valgfrie kjøp finnes i App Store.",
- "org_description": "Feed Flow! er en app for mating, vekst og babyens helse på iPhone, laget i Norge av Zeolite, med personvern først.",
+ "org_description": "Feed Flow! er en app for mating, søvn, bleier, vekst og babyens helse på iPhone, laget i Norge av Zeolite, med personvern først.",
  "org_slogan": "Den komplette babyappen",
- "page_name": "Feed Flow: Babyapp for mating, vekst og helse",
+ "page_name": "Feed Flow! Babyapp: mating, søvn og bleier",
  "howto_name": "Slik logger du et måltid i Feed Flow",
  "howto_description": "Velg hva du vil logge, trykk på knappen, logg mengden og se måltidet på tidslinjen for dagen i Feed Flow for iPhone.",
 }

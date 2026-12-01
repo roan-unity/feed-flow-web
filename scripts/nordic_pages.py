@@ -13,13 +13,14 @@ IMG = 'style="max-width:100%;height:auto;border-radius:14px;border:1px solid var
 from intl_pages import HREFLANG, complete_section  # all localized pages
 
 SV_COMPLETE = complete_section(
-    "Allt om din bebis, på ett ställe", "Matning, tillväxt, hälsa och det medicinska ligger i samma tidslinje. Använd de delar du behöver och låt resten vara.",
+    "Allt om din bebis, på ett ställe", "Matning, sömn, blöjor, tillväxt, hälsa och det medicinska ligger i samma tidslinje. Använd de delar du behöver och låt resten vara.",
     [("Tillväxt och utveckling", "lägg in vikt, längd eller huvudomfång och se mätningen på WHO:s kurva. Spara det första leendet och de första stegen, med bilder."),
      ("Fast föda och allergener", "lägg till livsmedlen i en måltid så fylls allergenlistan i av sig själv. Blöjbyten loggas bredvid."),
+     ("Sömn och blöjor", "logga sömn, med tupplurar och nattsömn i samma tidslinje. Logga en blöja som blöt, smutsig eller båda med ett tryck, och lägg till färg, konsistens eller en anteckning om du vill."),
      ("Sjukdom, symtom, reaktioner, mediciner och vaccin", "logga det när det händer. Välj symtomen du ser, lägg till en anteckning, så har varje post sitt datum till nästa besök."),
      ("D-vitamin", "ett tryck när dropparna är givna. Dagens mängd, ersättningen inräknad, visas mot gränsen."),
      ("Rapporten", "matning, tillväxt, hälsa och dina egna kommentarer i en rapport. Dela den före besöket eller ta med den.")],
-    "Vi arbetar med sömn, fler kosttillskott och en fylligare medicinsk översikt. Det är planer, inte funktioner i appen än.",
+    "Vi arbetar med fler kosttillskott och en fylligare medicinsk översikt. Det är planer, inte funktioner i appen än.",
     "Feed Flow loggar, visar och jämför med publicerade referenser som WHO:s tillväxtstandarder. Appen ställer inga diagnoser och ger inga medicinska råd.")
 
 NORDIC = [
@@ -30,7 +31,7 @@ NORDIC = [
         "eyebrow": "Babyapp på norsk", "h1": "Matingslogg for amming, pumping og flaske, laget i Norge",
         "intro": "Feed Flow er appen for alt babyen spiser: amming, pumping, morsmelk på flaske, morsmelkerstatning og fast føde, på én tidslinje. Appen er helt på norsk, laget i Norge, og det er gratis å logge. Ingen reklame, og dataene ligger i din egen iCloud.",
         "image": "/screens/nordic/no-03-360.webp", "srcset": "/screens/nordic/no-03-360.webp 1x, /screens/nordic/no-03-720.webp 2x", "width": 360, "height": 780,
-        "alt": "Feed Flow på norsk: I dag-skjermen med siste måltid, neste måltid og dagens flasker.",
+        "alt": "Feed Flow på norsk: Måltider, søvn, bleier og helse, fra én meny.",
         "body": f"""
 <section id="mating"><h2>Alt babyen spiser, på én tidslinje</h2><p>Mange begynner med notater på telefonen, en lapp på kjøleskapet og en egen app for pumping. Feed Flow samler alt i samme dag.</p><ul><li><strong>Amming:</strong> logg en amming med noen få trykk.</li><li><strong>Pumping:</strong> logg hvor mye du pumpet, ved siden av det babyen faktisk drakk.</li><li><strong>Flaske:</strong> morsmelk eller MME, laget og drukket mengde i ml.</li><li><strong>Fast føde og vann:</strong> i samme tidslinje, holdt utenfor melkesummen.</li></ul><p>Dagens melkesum teller MME, pumpet melk og amming (amming som et anslag, siden ingen kan se hvor mye babyen drikker ved brystet). Du får ett tall for døgnet i stedet for å legge sammen lister om kvelden.</p></section>
 <section id="nedtelling"><h2>Nedtelling fra flasken ble laget</h2><p>Når du logger en flaske, starter en nedtelling fra tidspunktet den ble laget, og den vises på låseskjermen. Da ser du hvor lenge flasken har stått uten å låse opp telefonen. Standard er én time for MME og to timer for pumpet morsmelk, og du kan endre begge i Innstillinger.</p><img src="/screens/nordic/no-01-360.webp" srcset="/screens/nordic/no-01-360.webp 1x, /screens/nordic/no-01-720.webp 2x" width="300" height="650" loading="lazy" decoding="async" alt="Feed Flow viser nedtelling for en flaske med morsmelkerstatning." {IMG}><div class="note"><strong>En hukommelseshjelp, ikke en sikkerhetssensor</strong><p>Nedtellingen måler bare tid. Den vet ikke hvordan flasken er oppbevart eller hvor varmt det er i rommet. Følg det som står på pakningen og rådene fra helsestasjonen, og lag en ny flaske hvis du er usikker.</p></div></section>
@@ -51,12 +52,12 @@ NORDIC = [
     },
     {
         "slug": "sv", "file": "sv.html", "lang": "sv", "active": "feeding", "date": "2026-11-16", "hreflang": HREFLANG,
-        "title": "Feed Flow: Bebisapp för matning, tillväxt och hälsa | iPhone",
-        "description": "Den kompletta bebisappen för iPhone, helt på svenska: amning, flaska, blöjor, tillväxt, allergener, mediciner och vaccin. Gratis att logga, utan reklam.",
-        "eyebrow": "Matning · Tillväxt · Hälsa", "h1": "Den kompletta bebisappen som aldrig blir för mycket",
-        "intro": "Logga varje måltid, varje blöja och varje dos med ett tryck. Följ tillväxten på WHO:s kurvor. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
+        "title": "Feed Flow: Bebisapp för matning, sömn och blöjor | iPhone",
+        "description": "Den kompletta bebisappen för iPhone, helt på svenska: amning, flaska, sömn, blöjor, tillväxt, allergener, mediciner och vaccin. Gratis att logga, utan reklam.",
+        "eyebrow": "Matning · Sömn · Blöjor · Tillväxt · Hälsa", "h1": "Den kompletta bebisappen som aldrig blir för mycket",
+        "intro": "Logga varje måltid, varje tupplur, varje blöja och varje dos med ett tryck. Följ tillväxten på WHO:s kurvor. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
         "image": "/screens/nordic/sv-03-360.webp", "srcset": "/screens/nordic/sv-03-360.webp 1x, /screens/nordic/sv-03-720.webp 2x", "width": 360, "height": 780,
-        "alt": "Feed Flow på svenska: Idag-skärmen med senaste måltid, nästa måltid och dagens flaskor.",
+        "alt": "Feed Flow på svenska: Måltider, sömn, blöjor och hälsa, från en meny.",
         "body": f"""
 <section id="matning"><h2>Allt din bebis äter, i en tidslinje</h2><p>Många börjar med anteckningar i mobilen, en lapp på kylskåpet och en separat app för pumpning. Feed Flow samlar allt på samma dag.</p><ul><li><strong>Amning:</strong> logga en amning med några få tryck.</li><li><strong>Pumpning:</strong> logga hur mycket du pumpade, bredvid det bebisen faktiskt drack.</li><li><strong>Flaska:</strong> bröstmjölk eller ersättning, gjord och drucken mängd i ml.</li><li><strong>Fast föda och vatten:</strong> i samma tidslinje, utanför mjölksumman.</li></ul><p>Dagens mjölksumma räknar ersättning, pumpad mjölk och amning (amning som en uppskattning, eftersom ingen kan se hur mycket bebisen dricker vid bröstet). Du får en siffra för dygnet i stället för att lägga ihop listor på kvällen.</p></section>
 <section id="nedrakning"><h2>Nedräkning från att flaskan gjordes</h2><p>När du loggar en flaska startar en nedräkning från tiden den gjordes, och den syns på låsskärmen. Då ser du hur länge flaskan har stått utan att låsa upp telefonen. Standard är en timme för ersättning och två timmar för pumpad bröstmjölk, och du kan ändra båda i Inställningar.</p><img src="/screens/nordic/sv-01-360.webp" srcset="/screens/nordic/sv-01-360.webp 1x, /screens/nordic/sv-01-720.webp 2x" width="300" height="650" loading="lazy" decoding="async" alt="Feed Flow visar nedräkning för en flaska med ersättning." {IMG}><div class="note"><strong>Ett minnesstöd, inte en säkerhetssensor</strong><p>Nedräkningen mäter bara tid. Den vet inte hur flaskan har förvarats eller hur varmt det är i rummet. Följ det som står på förpackningen och BVC:s råd, och gör en ny flaska om du är osäker.</p></div></section>
