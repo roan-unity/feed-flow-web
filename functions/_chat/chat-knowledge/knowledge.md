@@ -1,18 +1,32 @@
 # Feed Flow! knowledge (facts only, condensed from the website: llms.txt, faq, support)
 
 ## What it is
-Feed Flow! is an iPhone app for keeping feeding, growth and baby health records in one place. It is built in Norway by Zeolite. Download: https://apps.apple.com/app/id6782075454
+Feed Flow! is an iPhone app for keeping feeding, sleep, diaper, growth and baby health records in one place. It is built in Norway by Zeolite. Download: https://apps.apple.com/app/id6782075454
 It is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses, give medical or nutrition advice, or replace a pediatrician, pharmacist, midwife, health nurse or lactation professional.
 It has no ads and no cross-app tracking.
 
 ## Logging feeds
 - Press and hold the button on the home screen to pick a type (formula, breast, pumped, water or solids), slide to the amount, and tap to log. It works one-handed.
 - You can start a live timer, adjust the start time before or during a feed, and edit or delete any feed later from the history.
-- Today at a glance: bottles, breastfeeding, pumping, solids and water appear in one timeline. Bottle totals show in ml or oz.
+- Today at a glance: bottles, breastfeeding, pumping, solids, water, sleep and diapers appear in one timeline. Bottle totals show in ml or oz.
 - Breastfeeding and pumping: you can log nursing, pumping, expressed milk and formula together, without judgement.
 - Breastfeeding amounts are honest estimates, because nobody can measure milk from the breast. Where nursing is part of the day, the app leans on feeds a day and rhythm, not a precise millilitre count.
 - "Smart sizes": instead of asking you to set up bottle sizes, the app quietly learns the amounts you usually pour and offers them as one-tap buttons above the slider. No setup. You can turn it off in Settings.
 - It works fully offline. When you are back online it syncs to your own iCloud so your own devices stay in step.
+
+## Sleep
+- Sleep tracking is in the app. Choose Sleep when you log, tap Start when the baby goes down and Awake when they wake. A sleep can also be ended from the Lock Screen.
+- A sleep can be added afterwards with its start and end times, and any sleep can be edited or deleted later.
+- The app tells naps and night sleep apart by itself. Nobody has to choose.
+- Home and Today show how long the baby has slept today. Baby Health, Insights and the Baby Report show the last days side by side.
+- A feed and a sleep can run at the same time.
+- It keeps a record of sleep. It does not predict naps, suggest wake windows, build sleep plans or nap schedules, or give sleep training advice.
+
+## Diapers
+- Diaper tracking is in the app. Choose Diaper when you log, then tap Wet, Dirty or Both. A checked dry diaper can be logged too.
+- Optional details: color, consistency, amount, flags (mucus, blood, leak, rash), photos and a note.
+- Today shows the wet and dirty counts for the day. Baby Health has a Diapers card and the Baby Report has a Diapers section.
+- It is a record, not a diagnosis. For anything that worries a parent, they should follow their pediatrician or midwife.
 
 ## Bottle countdown (safe window)
 - Prepared formula and expressed milk are only good for a limited time. The app shows a calm countdown on each prepared bottle, so you can see at a glance whether it is still good and bin less by accident.
