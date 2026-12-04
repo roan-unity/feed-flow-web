@@ -12,12 +12,12 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(root, 'functions/_chat/knowledge.js');
 const SOURCE_DIR = path.join(root, 'functions/_chat/chat-knowledge');
 const SITE = 'https://tryfeedflow.app';
-export const MAX_CHARS = 126_000;
+export const MAX_CHARS = 140_000; // raised from 126_000 on 2026-12-04 so the questions hub and the roadmap fit without dropping the compare pages
 
 const FIXED_PAGES = [
   'index', 'faq', 'support', 'flowcast', 'bottle-countdown', 'formula-feeding', 'breastfeeding-pumping',
   'combo-feeding', 'baby-health', 'baby-report', 'growth-development', 'free-baby-feeding-tracker',
-  'compare', 'resources', 'privacy',
+  'compare', 'resources', 'privacy', 'questions', 'roadmap',
 ];
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: ',', ndash: ',', hellip: '...', rsquo: "'", lsquo: "'", rdquo: '"', ldquo: '"', middot: '·', copy: '©', rarr: '→', larr: '←', times: '×' };

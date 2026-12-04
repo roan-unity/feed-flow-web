@@ -1,22 +1,25 @@
 {
   "workflow": "OpenSEO seo-audit local technical checks",
   "liveKeywordData": "Not connected; no volume, ranking or traffic claims are included",
-  "sitemapUrls": 83,
-  "pagesChecked": 83,
+  "sitemapUrls": 91,
+  "pagesChecked": 91,
   "errors": [],
   "warnings": [
-    "index.html: title is 69 characters",
-    "index.html: meta description is 179 characters",
+    "index.html: title is 73 characters",
+    "index.html: meta description is 186 characters",
+    "tools/baby-growth-percentile-calculator.html: title is 71 characters",
+    "tools/baby-growth-percentile-calculator.html: meta description is 180 characters",
     "founding-families.html: title is 70 characters",
-    "de.html: title is 67 characters",
-    "es.html: title is 69 characters"
+    "es/herramientas/calculadora-de-percentiles-del-bebe.html: title is 67 characters",
+    "es/herramientas/calculadora-de-percentiles-del-bebe.html: meta description is 194 characters",
+    "fr/outils/calculateur-de-percentiles-bebe.html: meta description is 223 characters"
   ],
   "checked": [
     {
       "url": "https://tryfeedflow.app/",
       "file": "index.html",
-      "titleLength": 69,
-      "descriptionLength": 179
+      "titleLength": 73,
+      "descriptionLength": 186
     },
     {
       "url": "https://tryfeedflow.app/formula-feeding",
@@ -45,8 +48,8 @@
     {
       "url": "https://tryfeedflow.app/baby-health",
       "file": "baby-health.html",
-      "titleLength": 56,
-      "descriptionLength": 155
+      "titleLength": 62,
+      "descriptionLength": 166
     },
     {
       "url": "https://tryfeedflow.app/flowcast",
@@ -61,10 +64,40 @@
       "descriptionLength": 151
     },
     {
+      "url": "https://tryfeedflow.app/sleep-tracker",
+      "file": "sleep-tracker.html",
+      "titleLength": 65,
+      "descriptionLength": 138
+    },
+    {
+      "url": "https://tryfeedflow.app/diaper-tracker",
+      "file": "diaper-tracker.html",
+      "titleLength": 60,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/questions",
+      "file": "questions.html",
+      "titleLength": 52,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/roadmap",
+      "file": "roadmap.html",
+      "titleLength": 57,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/for-professionals",
+      "file": "for-professionals.html",
+      "titleLength": 53,
+      "descriptionLength": 145
+    },
+    {
       "url": "https://tryfeedflow.app/baby-report",
       "file": "baby-report.html",
       "titleLength": 48,
-      "descriptionLength": 173
+      "descriptionLength": 144
     },
     {
       "url": "https://tryfeedflow.app/resources",
@@ -169,6 +202,12 @@
       "descriptionLength": 158
     },
     {
+      "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
+      "file": "tools/baby-growth-percentile-calculator.html",
+      "titleLength": 71,
+      "descriptionLength": 180
+    },
+    {
       "url": "https://tryfeedflow.app/tools/milk-timer",
       "file": "tools/milk-timer.html",
       "titleLength": 55,
@@ -219,13 +258,13 @@
     {
       "url": "https://tryfeedflow.app/faq",
       "file": "faq.html",
-      "titleLength": 33,
+      "titleLength": 29,
       "descriptionLength": 155
     },
     {
       "url": "https://tryfeedflow.app/support",
       "file": "support.html",
-      "titleLength": 37,
+      "titleLength": 33,
       "descriptionLength": 169
     },
     {
@@ -249,13 +288,13 @@
     {
       "url": "https://tryfeedflow.app/privacy",
       "file": "privacy.html",
-      "titleLength": 44,
+      "titleLength": 40,
       "descriptionLength": 172
     },
     {
       "url": "https://tryfeedflow.app/terms",
       "file": "terms.html",
-      "titleLength": 42,
+      "titleLength": 38,
       "descriptionLength": 164
     },
     {
@@ -291,8 +330,8 @@
     {
       "url": "https://tryfeedflow.app/no",
       "file": "no.html",
-      "titleLength": 54,
-      "descriptionLength": 146
+      "titleLength": 51,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/no/matingslogg",
@@ -309,8 +348,8 @@
     {
       "url": "https://tryfeedflow.app/sv",
       "file": "sv.html",
-      "titleLength": 60,
-      "descriptionLength": 152
+      "titleLength": 57,
+      "descriptionLength": 158
     },
     {
       "url": "https://tryfeedflow.app/da",
@@ -321,14 +360,14 @@
     {
       "url": "https://tryfeedflow.app/de",
       "file": "de.html",
-      "titleLength": 67,
-      "descriptionLength": 145
+      "titleLength": 62,
+      "descriptionLength": 153
     },
     {
       "url": "https://tryfeedflow.app/es",
       "file": "es.html",
-      "titleLength": 69,
-      "descriptionLength": 162
+      "titleLength": 61,
+      "descriptionLength": 169
     },
     {
       "url": "https://tryfeedflow.app/es/guias",
@@ -439,6 +478,12 @@
       "descriptionLength": 156
     },
     {
+      "url": "https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe",
+      "file": "es/herramientas/calculadora-de-percentiles-del-bebe.html",
+      "titleLength": 67,
+      "descriptionLength": 194
+    },
+    {
       "url": "https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche",
       "file": "es/herramientas/cuanto-dura-la-leche.html",
       "titleLength": 56,
@@ -483,8 +528,14 @@
     {
       "url": "https://tryfeedflow.app/fr",
       "file": "fr.html",
-      "titleLength": 64,
-      "descriptionLength": 161
+      "titleLength": 65,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe",
+      "file": "fr/outils/calculateur-de-percentiles-bebe.html",
+      "titleLength": 65,
+      "descriptionLength": 223
     },
     {
       "url": "https://tryfeedflow.app/it",

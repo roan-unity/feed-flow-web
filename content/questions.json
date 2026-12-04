@@ -1,0 +1,464 @@
+{
+ "meta": {
+  "what": "Questions and answers shown on tryfeedflow.app/questions and used when replying. One entry per question people really ask. Edit with bin/site_qa.py; publish by exporting to the website repo and running its build.",
+  "updated": "2026-12-04"
+ },
+ "questions": [
+  {
+   "id": "android",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Is Feed Flow on Android?",
+   "a": "Not yet. Feed Flow is an iPhone app today. We started on iPhone because of its privacy and security: a baby's feeding and health record can be sensitive, and on iPhone it stays on the phone and in the family's own iCloud. Android is planned. We do not have a date, and we would rather say that plainly than promise one.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "no-iphone-professional",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "professional"
+   ],
+   "q": "I am a professional without an iPhone. Can I still use it with families?",
+   "a": "Yes. You are not the one who logs. A family with an iPhone logs, and they show or send you the report as a PDF. If you want to look inside the app yourself, borrowing an iPhone for an afternoon is enough: Settings has example babies with weeks of history.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "free",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent"
+   ],
+   "q": "Is Feed Flow free?",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers, solids, health and growth entries, and sharing with the other caregivers. Premium adds the deeper views, such as the next-feed time, full history, growth curves and the baby report. Current prices are shown in the App Store for your country.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "real-app",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "professional",
+    "parent"
+   ],
+   "q": "Is this a finished app or a prototype?",
+   "a": "It is a live app in the App Store and it is updated often. You can see what came recently and what is planned on the roadmap page.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "ipad-watch",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent"
+   ],
+   "q": "Does it work on iPad or Apple Watch?",
+   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet; widgets and a Watch app are on the roadmap, without a date.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "languages",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Which languages is the app in?",
+   "a": "English, Norwegian, Swedish, Danish, Finnish, German, Spanish, French, Italian, Dutch, Polish and Portuguese. The app follows your iPhone's language and you can switch it inside the app.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "units",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent"
+   ],
+   "q": "Does it support ounces and millilitres?",
+   "a": "Yes. Choose ounces or millilitres, and a 12-hour or 24-hour clock, in Settings. Energy is shown in kcal today; kJ as a choice is planned.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "code-country",
+   "group": "platform",
+   "group_name": "Platform and price",
+   "audience": [
+    "parent"
+   ],
+   "q": "My gift code says it is not valid. What is wrong?",
+   "a": "Almost always the country. An App Store code only works in the country your App Store account is set to. Tell us which country that is and we send a code that matches.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "numbers-stress",
+   "group": "anxiety",
+   "group_name": "Does tracking make parents anxious?",
+   "audience": [
+    "professional",
+    "parent"
+   ],
+   "q": "Doesn't counting every millilitre make feeding stressful?",
+   "a": "It can, and we take that seriously. Some families do better with no tracking at all, and a good app should be easy to put down. In Feed Flow nursing has no amount, just a timer. Solids can be logged in words like a taste, a little or a lot. You choose what to track, and the app never tells you your baby has had enough or too little. It keeps the record so your head does not have to.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "will-parents-log",
+   "group": "anxiety",
+   "group_name": "Does tracking make parents anxious?",
+   "audience": [
+    "professional"
+   ],
+   "q": "Will tired parents really keep logging?",
+   "a": "Only if it takes seconds. A feed is one tap to start, a diaper is one tap, and Awake can be tapped from the Lock Screen. When two people care for the baby, both log into the same record, so nobody has to remember for the other.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "outgrow",
+   "group": "anxiety",
+   "group_name": "Does tracking make parents anxious?",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Do we have to keep tracking forever?",
+   "a": "No. Many families track closely in the first weeks, during a worry, or when solids and allergens start, and stop when things are settled. Your record stays, and you can come back to it.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "nursing-amount",
+   "group": "anxiety",
+   "group_name": "Does tracking make parents anxious?",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Why does the app show an amount for nursing when nobody can measure it?",
+   "a": "The milk total includes nursing as a rough, clearly marked estimate so the day adds up for families who combine breast and bottle. Minutes are never converted into ounces. Parents and lactation consultants have told us the number can worry more than it helps, and we are listening closely to that.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "just-another",
+   "group": "compare",
+   "group_name": "Compared with other apps",
+   "audience": [
+    "professional",
+    "parent"
+   ],
+   "q": "Isn't this just another feeding app?",
+   "a": "Feeding is where it started, and it is still the part we care most about getting right. But the record now holds sleep, diapers, solids with allergens and reactions, medicines, vaccines, vitamin D, growth on the WHO curves and milestones, and it all meets in one report. The idea is one calm place instead of three apps and a notes file.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "vs-others",
+   "group": "compare",
+   "group_name": "Compared with other apps",
+   "audience": [
+    "parent"
+   ],
+   "q": "How is it different from Huckleberry, Nara or Baby Tracker?",
+   "a": "Those are good apps. Huckleberry is built around sleep plans and nap timing. Feed Flow is built around feeding, with the health record and the report beside it, and it does not build sleep schedules. If sleep coaching is what you need, choose a sleep app. If you want to see how eating, diapers, growth and reactions fit together, that is what we built. The compare pages go through each app fairly.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "already-notes",
+   "group": "compare",
+   "group_name": "Compared with other apps",
+   "audience": [
+    "professional"
+   ],
+   "q": "Families already use the notes app. Why change?",
+   "a": "Notes work, until someone asks how the last five days went. Then you scroll. Feed Flow is as quick as a note to write, and it adds up the days for you: feeds, wet and dirty diapers, weight, and a report you can hand over in a visit.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "where-data",
+   "group": "privacy",
+   "group_name": "Privacy and data",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Where is my baby's data stored?",
+   "a": "On your iPhone and in your own iCloud. There are no ads and no advertising trackers in the app, and we do not run a server that holds your baby's record. You decide who you invite and what you share.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "who-sees",
+   "group": "privacy",
+   "group_name": "Privacy and data",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can Feed Flow or a professional see my baby's record?",
+   "a": "No. We cannot see it, and a professional only sees what you choose to show them, for example the report PDF. A comment can also be marked so only you see it.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "export",
+   "group": "privacy",
+   "group_name": "Privacy and data",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can I get my data out?",
+   "a": "Yes. Premium includes an export of your data as files you can open elsewhere, and the baby report as a PDF.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "both-parents",
+   "group": "feeding",
+   "group_name": "Feeding",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can both parents and a nanny log the same baby?",
+   "a": "Yes. Invite everyone who looks after your baby. Each person logs from their own iPhone, and sharing is free.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "sync-problem",
+   "group": "feeding",
+   "group_name": "Feeding",
+   "audience": [
+    "parent"
+   ],
+   "q": "My partner's logs do not show on my phone. What do I do?",
+   "a": "It is nearly always iCloud catching up or one phone being signed out of iCloud. The app has a Troubleshooting page in Settings, and our sync help article walks through it step by step. If that does not solve it, write to support and we will help you.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "nursing-sides",
+   "group": "feeding",
+   "group_name": "Feeding",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can I time each breast separately?",
+   "a": "Yes. Turn on Track each side separately in Settings, under Logging and then Nursing. The nursing timer then has Left, Right and Both.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "twins",
+   "group": "feeding",
+   "group_name": "Feeding",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can I track twins?",
+   "a": "Yes, each baby has their own record and you switch between them. Logging one nursing session for both babies at once is not there yet; we have noted it as a wish.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "formula-promo",
+   "group": "feeding",
+   "group_name": "Feeding",
+   "audience": [
+    "professional",
+    "parent"
+   ],
+   "q": "Does Feed Flow promote formula?",
+   "a": "No. There are no ads, no sponsored placements and no paid ranking, and we have no commercial agreement with any maker of formula, bottles or teats. Breastfeeding, pumped milk, formula and solids are treated the same. The product list exists so you can record what your own baby has and so the app can count nutrients such as vitamin D from that product.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "allergens",
+   "group": "solids",
+   "group_name": "Solids and allergens",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "How does allergen tracking work?",
+   "a": "When you log a food, the app recognises the major allergens in it and adds them to your baby's allergen journey by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "texture",
+   "group": "solids",
+   "group_name": "Solids and allergens",
+   "audience": [
+    "professional"
+   ],
+   "q": "Can I log texture, like purée, mashed or soft pieces?",
+   "a": "Not yet. Feeding therapists and nutritionists have asked for it and it is on our list. We give no date for things that are not in the app.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "sleep",
+   "group": "sleep-diapers",
+   "group_name": "Sleep and diapers",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Does Feed Flow track sleep?",
+   "a": "Yes. Tap Start when your baby goes down and Awake when they wake, also from the Lock Screen. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "diapers",
+   "group": "sleep-diapers",
+   "group_name": "Sleep and diapers",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Does Feed Flow track diapers?",
+   "a": "Yes. Wet, Dirty, Both or Dry in one tap, with colour, consistency and a photo when you want. Today shows wet and dirty counts, and the report shows the daily counts for the person who follows up your baby.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "enough",
+   "group": "sleep-diapers",
+   "group_name": "Sleep and diapers",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can the app tell me if my baby is getting enough?",
+   "a": "No, and we think that is the honest answer. The app shows what you logged: feeds, wet and dirty diapers, weight on the WHO curve. Whether it is enough is a judgement for your midwife, health nurse, lactation consultant or pediatrician, and the record makes that conversation easier.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "report-share",
+   "group": "report",
+   "group_name": "The report and sharing with a professional",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Can I share the record with my doctor or lactation consultant?",
+   "a": "Yes. The baby report gathers feeding, sleep, diapers, growth, solids, allergens, reactions and your own comments into one PDF that you can send or show in the visit. The report is part of Premium.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "medical-advice",
+   "group": "report",
+   "group_name": "The report and sharing with a professional",
+   "audience": [
+    "parent",
+    "professional"
+   ],
+   "q": "Is Feed Flow medical advice?",
+   "a": "No. Feed Flow is a record, not a medical device. Reference ranges are shown with their source, and every health value is something to check with your own professional. The app never diagnoses, recommends a dose or tells you what to do.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "see-first",
+   "group": "professionals",
+   "group_name": "For professionals",
+   "audience": [
+    "professional"
+   ],
+   "q": "Can I look at the app before I recommend it?",
+   "a": "Yes. In Settings there are example babies with weeks of history, so you can open the report and every screen without logging anything. Write to us and you get a free full license.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "pro-edition",
+   "group": "professionals",
+   "group_name": "For professionals",
+   "audience": [
+    "professional"
+   ],
+   "q": "Is there a professional edition?",
+   "a": "Not yet. We are working toward one and are close to defining it, together with the lactation consultants, pediatricians and feeding therapists who are testing the app. Today families share their report with you as a PDF. See the page for professionals for what exists now and what is planned.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "clinic-data",
+   "group": "professionals",
+   "group_name": "For professionals",
+   "audience": [
+    "professional"
+   ],
+   "q": "Can my clinic collect data from many families?",
+   "a": "Not today. Each family owns its record and shares the report with you by choice. An overview for a professional who follows several families is part of what we are planning, and privacy rules such as GDPR and HIPAA are a reason we are taking our time.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  },
+  {
+   "id": "licenses",
+   "group": "professionals",
+   "group_name": "For professionals",
+   "audience": [
+    "professional"
+   ],
+   "q": "Can I give the app to the families I work with?",
+   "a": "Yes. Professionals who use Feed Flow with their families can get free licenses to hand out. Write to support@tryfeedflow.app and tell us a little about your work.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
+   "status": "live"
+  }
+ ]
+}

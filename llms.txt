@@ -22,6 +22,24 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - **Sleep:** track sleep in the same timeline as feeds, with naps and night sleep logged side by side.
 - **Diapers:** log wet, dirty or both in one tap, or a checked dry diaper. Optional details are color, texture, amount, flags (mucus, blood, leak, rash), photos and a note. The Today card shows wet and dirty counts against your baby's usual range, Baby Health has a Diapers card and the report has a Diapers section.
 
+- How sleep tracking works: https://tryfeedflow.app/sleep-tracker
+- How diaper tracking works: https://tryfeedflow.app/diaper-tracker
+- Feed Flow records sleep. It does not predict sleep, give wake windows, set schedules or offer sleep training.
+
+## What is new, what is coming, and questions
+
+- Roadmap (what the app does today, what arrived in each version, what is being built, no dates for unreleased features): https://tryfeedflow.app/roadmap
+- Questions and answers (real questions from parents and professionals: Android, price, privacy, tracking anxiety, sleep, diapers, allergens, sharing a report): https://tryfeedflow.app/questions
+- Android: planned, no date. Feed Flow began on iPhone for the privacy and security of a record that can be sensitive.
+- Latest version: 1.67.3 (December 2026) added sleep tracking, diaper tracking, a one-handed log menu, private notes on a shared baby, and sync of vitamin D and health records between family phones.
+
+## For professionals
+
+- Lactation consultants, midwives, pediatricians, dietitians and feeding therapists use the family's baby report (PDF: feeds, diapers, sleep, growth, solids, allergens, reactions, comments). The family logs; the professional reads the report.
+- Example babies in Settings let a professional see the app and a full report without logging anything.
+- A professional edition is planned (a deeper report, and an overview of families who choose to share). It does not exist yet and has no date or price.
+- Page: https://tryfeedflow.app/for-professionals
+
 ## Growth and development
 
 - Track weight, height and head circumference against WHO growth references.

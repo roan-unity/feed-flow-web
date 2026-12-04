@@ -73,7 +73,7 @@
     },
     {
       "url": "https://tryfeedflow.app/baby-health",
-      "title": "Baby Health Tracker: Medicines, Vaccines & Reactions",
+      "title": "Baby Health Tracker: Sleep, Diapers, Medicines & Reactions",
       "intent": "Baby health records",
       "role": "hub",
       "primaryQueries": [
@@ -83,9 +83,9 @@
         "baby reaction and symptom log"
       ],
       "relatedLinks": [
-        "/guides/vitamin-d-for-babies",
-        "/guides/allergen-reaction-diary",
-        "/growth-development"
+        "/sleep-tracker",
+        "/diaper-tracker",
+        "/guides/vitamin-d-for-babies"
       ]
     },
     {
@@ -136,7 +136,7 @@
       "relatedLinks": [
         "/growth-development",
         "/baby-health",
-        "/flowcast"
+        "/for-professionals"
       ]
     },
     {
@@ -399,6 +399,91 @@
         "/combo-feeding",
         "/bottle-countdown",
         "/share-feeding-log"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sleep-tracker",
+      "title": "Baby Sleep Tracker: Naps and Nights Beside Every Feed | Feed Flow",
+      "intent": "Sleep tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "baby sleep tracker app",
+        "baby feeding and sleep tracker",
+        "nap tracker app iPhone",
+        "track baby sleep and feeds together"
+      ],
+      "relatedLinks": [
+        "/diaper-tracker",
+        "/share-feeding-log",
+        "/roadmap"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/diaper-tracker",
+      "title": "Diaper Tracker: Wet and Dirty Diapers in One Tap | Feed Flow",
+      "intent": "Diaper tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "diaper tracker app",
+        "wet diaper count newborn app",
+        "baby diaper log",
+        "track wet and dirty diapers breastfeeding"
+      ],
+      "relatedLinks": [
+        "/sleep-tracker",
+        "/baby-health",
+        "/breastfeeding-pumping"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/roadmap",
+      "title": "Feed Flow Roadmap: What's New and What's Coming",
+      "intent": "Roadmap",
+      "role": "hub",
+      "primaryQueries": [
+        "Feed Flow roadmap",
+        "Feed Flow what's new",
+        "Feed Flow Android",
+        "baby tracker app updates"
+      ],
+      "relatedLinks": [
+        "/for-professionals",
+        "/questions",
+        "/sleep-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/for-professionals",
+      "title": "Feed Flow for Lactation Consultants and Pediatricians",
+      "intent": "For professionals",
+      "role": "hub",
+      "primaryQueries": [
+        "baby tracker app for lactation consultants",
+        "feeding log app for IBCLC clients",
+        "app to share baby feeding report with pediatrician",
+        "infant feeding tracker for dietitians"
+      ],
+      "relatedLinks": [
+        "/baby-report",
+        "/roadmap",
+        "/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/questions",
+      "title": "Feed Flow Questions and Answers for Parents and Pros",
+      "intent": "Questions and answers",
+      "role": "hub",
+      "primaryQueries": [
+        "Feed Flow app questions",
+        "is Feed Flow free",
+        "is baby tracking app stressful",
+        "is Feed Flow on Android"
+      ],
+      "relatedLinks": [
+        "/faq",
+        "/roadmap",
+        "/for-professionals"
       ]
     },
     {
