@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers, solids, health and growth entries, and sharing with the other caregivers. Premium adds the deeper views, such as the next-feed time, full history, growth curves and the baby report. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next-feed time, full history, the full health record, height and head charts and the baby report. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -66,7 +66,7 @@
     "parent"
    ],
    "q": "Does it work on iPad or Apple Watch?",
-   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet; widgets and a Watch app are on the roadmap, without a date.",
+   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet. Widgets and a Watch app are ideas we are exploring, without a date.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -120,7 +120,7 @@
     "parent"
    ],
    "q": "Doesn't counting every millilitre make feeding stressful?",
-   "a": "It can, and we take that seriously. Some families do better with no tracking at all, and a good app should be easy to put down. In Feed Flow nursing has no amount, just a timer. Solids can be logged in words like a taste, a little or a lot. You choose what to track, and the app never tells you your baby has had enough or too little. It keeps the record so your head does not have to.",
+   "a": "It can, and we take that seriously. Some families do better with no tracking at all, and a good app should be easy to put down. In Feed Flow nursing is a timer, with no amount to enter. You choose what to track, and the app never tells you your baby has had enough or too little.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -161,7 +161,7 @@
     "professional"
    ],
    "q": "Why does the app show an amount for nursing when nobody can measure it?",
-   "a": "The milk total includes nursing as a rough, clearly marked estimate so the day adds up for families who combine breast and bottle. Minutes are never converted into ounces. Parents and lactation consultants have told us the number can worry more than it helps, and we are listening closely to that.",
+   "a": "You are right that nobody can measure it. When you nurse, you log time only. Where the day's milk total includes nursing, each session counts as one typical amount for your baby, never converted from minutes, and it is marked as an estimate. It is there so the day adds up for families who combine breast and bottle. If that number worries more than it helps, you can leave nursing out of what you track, and we are still working on how this is shown.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -175,7 +175,7 @@
     "parent"
    ],
    "q": "Isn't this just another feeding app?",
-   "a": "Feeding is where it started, and it is still the part we care most about getting right. But the record now holds sleep, diapers, solids with allergens and reactions, medicines, vaccines, vitamin D, growth on the WHO curves and milestones, and it all meets in one report. The idea is one calm place instead of three apps and a notes file.",
+   "a": "It tracks much more than feeds. The record holds feeding, sleep, diapers, solids with allergens and reactions, medicines, vaccines, vitamin D, growth on the WHO curves and milestones, and it all meets in one report. Feeding is where it started and what we know best, and the rest was added because parents asked for one app in place of several.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -293,7 +293,7 @@
     "parent"
    ],
    "q": "Can I track twins?",
-   "a": "Yes, each baby has their own record and you switch between them. Logging one nursing session for both babies at once is not there yet; we have noted it as a wish.",
+   "a": "Yes, each baby has their own record and you switch between them. A second baby of your own needs Premium. Logging one nursing session for both babies at once is not there yet; we have noted it as a wish.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -403,7 +403,7 @@
     "professional"
    ],
    "q": "Is Feed Flow medical advice?",
-   "a": "No. Feed Flow is a record, not a medical device. Reference ranges are shown with their source, and every health value is something to check with your own professional. The app never diagnoses, recommends a dose or tells you what to do.",
+   "a": "No. Feed Flow is a record. Reference ranges are shown with their source, and every health value is something to check with your own professional. The app never diagnoses, recommends a dose or tells you what to do.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -442,7 +442,7 @@
     "professional"
    ],
    "q": "Can my clinic collect data from many families?",
-   "a": "Not today. Each family owns its record and shares the report with you by choice. An overview for a professional who follows several families is part of what we are planning, and privacy rules such as GDPR and HIPAA are a reason we are taking our time.",
+   "a": "Not today. Each family owns its record and shares the report with you by choice. An overview for a professional who follows several families is part of what we are planning. Getting consent and data protection right is why we are taking our time.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
