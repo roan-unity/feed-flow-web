@@ -112,20 +112,6 @@
    "status": "live"
   },
   {
-   "id": "how-many-users",
-   "group": "platform",
-   "group_name": "Platform and price",
-   "audience": [
-    "parent",
-    "professional"
-   ],
-   "q": "How many families use Feed Flow?",
-   "a": "Feed Flow! came out at the end of August 2026. By early December close to 300 families had downloaded it, with three to four new ones every day, and each month has been bigger than the one before.",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "status": "live"
-  },
-  {
    "id": "numbers-stress",
    "group": "anxiety",
    "group_name": "Does tracking make parents anxious?",
