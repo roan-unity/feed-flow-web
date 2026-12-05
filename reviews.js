@@ -3,6 +3,18 @@
 window.FF_REVIEWS = {
  "originals": [
   {
+   "text": "This is the best feeding app I’ve used. It’s great for a quick food log, but it especially rewards poking around to play with features and look at trends. I was able to bring data to the pediatrician, who suggested a change in my diet to help my baby digest breast milk. Unfortunate that it’s right before the holidays, but my daughter is already eating better and fussing less! Very excited for the upcoming update to add diaper tracking, too.",
+   "name": "InamorataPaz",
+   "country": "United States",
+   "language": "en"
+  },
+  {
+   "text": "Absolutely love this app! I’ve been using it for a couple of weeks now, and I wish I had discovered it when my daughter was a newborn. It’s so easy to track bottles, milk intake and solid meals, and I love how simple and convenient everything is. It makes keeping track of my baby’s feeding so much easier.\n\nI honestly wish I had started using it from day one. Can’t wait to use it with baby number two from the very beginning! Highly recommend!",
+   "name": "Hanne.G",
+   "country": "Norway",
+   "language": "en"
+  },
+  {
    "text": "I’ve been tracking feeds in another app for two months. Then I switch over to this, and I’m so glad I did! The graphs are so awesome. You can track a lot of different ways and the app is user friendly. I love that you can export a PDF of all the important information for doctor visits. I also get notifications when my husband has finished a feed! Would recommend!",
    "name": "Actorctg",
    "country": "United States",
@@ -94,6 +106,8 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
    "The app is very useful and easy to use! It's an excellent tool for keeping track of your baby's feeding and growth.",
    "Super simple app, it’s helped me keep track of my breastfeeding. I don’t have to worry about my baby going hungry! Great! ⭐️",
    "Very good, the app has helped me a lot to keep my baby's feeding in order. Super useful, I'm no longer lost.",
@@ -105,6 +119,8 @@ window.FF_REVIEWS = {
    null
   ],
   "da": [
+   "Det er den bedste madningsapp, jeg har brugt. Den er god til en hurtig madlog, men den belønner især, at man går på opdagelse i funktionerne og ser på tendenserne. Jeg kunne tage data med til børnelægen, som foreslog en ændring i min kost for at hjælpe min baby med at fordøje modermælken. Ærgerligt, at det er lige før højtiden, men min datter spiser allerede bedre og er mindre urolig! Glæder mig meget til den kommende opdatering med blelog.",
+   "Jeg er helt vild med denne app! Jeg har brugt den i et par uger nu og ville ønske, jeg havde opdaget den, da min datter var nyfødt. Det er så nemt at holde styr på flasker, mælkemængde og faste måltider, og jeg elsker, hvor enkelt og praktisk det hele er. Det gør det meget nemmere at følge med i, hvad min baby spiser. Jeg ville virkelig ønske, jeg havde brugt den fra dag ét. Glæder mig til at bruge den med baby nummer to helt fra starten! Kan varmt anbefales!",
    null,
    null,
    null,
@@ -121,6 +137,8 @@ window.FF_REVIEWS = {
    null
   ],
   "nl": [
+   "Dit is de beste voedingsapp die ik heb gebruikt. Hij is fijn voor een snelle voedingslog, maar hij beloont het vooral als je de functies verkent en naar trends kijkt. Ik kon gegevens meenemen naar de kinderarts, die een aanpassing in mijn dieet voorstelde om mijn baby te helpen de borstvoeding te verteren. Jammer dat het net voor de feestdagen is, maar mijn dochter eet nu al beter en is minder onrustig! Ik kijk ook erg uit naar de komende update met luiers bijhouden.",
+   "Ik ben dol op deze app! Ik gebruik hem nu een paar weken en had hem graag ontdekt toen mijn dochter pasgeboren was. Het is zo makkelijk om flesjes, melkinname en vaste maaltijden bij te houden, en ik vind het heerlijk hoe eenvoudig en handig alles is. Het maakt het bijhouden van de voeding van mijn baby zoveel makkelijker. Ik had echt graag vanaf dag één willen beginnen. Ik kijk ernaar uit om hem bij baby nummer twee vanaf het begin te gebruiken! Echt een aanrader!",
    null,
    null,
    null,
@@ -137,6 +155,8 @@ window.FF_REVIEWS = {
    null
   ],
   "fi": [
+   "Tämä on paras käyttämäni syöttösovellus. Se sopii hyvin nopeaan ruokakirjaukseen, mutta palkitsee erityisesti, kun tutkii ominaisuuksia ja katsoo trendejä. Pystyin viemään tiedot lastenlääkärille, joka ehdotti muutosta ruokavaliooni, jotta vauvani sulattaisi rintamaidon paremmin. Harmi, että se osuu juuri ennen juhlapyhiä, mutta tyttäreni syö jo paremmin ja itkeskelee vähemmän! Odotan innolla myös tulevaa päivitystä, joka tuo vaippaseurannan.",
+   "Rakastan tätä sovellusta! Olen käyttänyt sitä nyt pari viikkoa ja toivon, että olisin löytänyt sen, kun tyttäreni oli vastasyntynyt. Pullojen, maitomäärän ja kiinteiden aterioiden seuraaminen on todella helppoa, ja pidän siitä, miten yksinkertaista ja kätevää kaikki on. Vauvan syömisten seuraaminen on paljon helpompaa. Toivon todella, että olisin aloittanut ensimmäisestä päivästä. Odotan innolla, että saan käyttää sitä toisen vauvan kanssa alusta asti! Suosittelen lämpimästi!",
    null,
    null,
    null,
@@ -153,6 +173,8 @@ window.FF_REVIEWS = {
    null
   ],
   "fr": [
+   "C'est la meilleure appli d'alimentation que j'ai utilisée. Elle est très bien pour noter un repas rapidement, mais elle récompense surtout quand on explore les fonctions et qu'on regarde les tendances. J'ai pu apporter des données au pédiatre, qui a suggéré un changement dans mon alimentation pour aider mon bébé à digérer le lait maternel. Dommage que ce soit juste avant les fêtes, mais ma fille mange déjà mieux et pleure moins ! J'ai aussi très hâte de la prochaine mise à jour avec le suivi des couches.",
+   "J'adore cette appli ! Je l'utilise depuis deux semaines et j'aurais aimé la découvrir quand ma fille était nouveau-née. C'est si facile de suivre les biberons, la quantité de lait et les repas solides, et j'aime à quel point tout est simple et pratique. Suivre l'alimentation de mon bébé est tellement plus facile. J'aurais vraiment aimé commencer dès le premier jour. J'ai hâte de l'utiliser avec bébé numéro deux dès le début ! Je recommande vivement !",
    null,
    null,
    null,
@@ -169,6 +191,8 @@ window.FF_REVIEWS = {
    null
   ],
   "de": [
+   "Das ist die beste Fütter-App, die ich benutzt habe. Sie ist toll für ein schnelles Essensprotokoll, aber sie belohnt es besonders, wenn man die Funktionen ausprobiert und sich die Trends ansieht. Ich konnte Daten zur Kinderärztin mitbringen, die eine Änderung meiner Ernährung vorschlug, damit mein Baby die Muttermilch besser verdaut. Schade, dass es kurz vor den Feiertagen ist, aber meine Tochter trinkt schon besser und quengelt weniger! Ich freue mich auch sehr auf das kommende Update mit Windel-Tracking.",
+   "Ich liebe diese App! Ich nutze sie jetzt seit ein paar Wochen und wünschte, ich hätte sie entdeckt, als meine Tochter ein Neugeborenes war. Fläschchen, Milchmenge und Beikost-Mahlzeiten lassen sich so leicht festhalten, und ich liebe, wie einfach und praktisch alles ist. Es macht es so viel leichter, den Überblick über das Essen meines Babys zu behalten. Ich wünschte wirklich, ich hätte vom ersten Tag an damit angefangen. Ich freue mich darauf, sie bei Baby Nummer zwei von Anfang an zu nutzen! Sehr zu empfehlen!",
    null,
    null,
    null,
@@ -185,6 +209,8 @@ window.FF_REVIEWS = {
    null
   ],
   "it": [
+   "È la migliore app per l'alimentazione che abbia usato. È ottima per registrare un pasto al volo, ma premia soprattutto chi esplora le funzioni e guarda le tendenze. Ho potuto portare i dati al pediatra, che ha suggerito un cambiamento nella mia dieta per aiutare la mia bambina a digerire il latte materno. Peccato che sia proprio prima delle feste, ma mia figlia mangia già meglio e si lamenta meno! Non vedo l'ora anche del prossimo aggiornamento con il monitoraggio dei pannolini.",
+   "Adoro questa app! La uso da un paio di settimane e vorrei averla scoperta quando mia figlia era appena nata. È facilissimo tenere traccia di biberon, quantità di latte e pasti solidi, e mi piace quanto tutto sia semplice e comodo. Seguire l'alimentazione della mia bambina è molto più facile. Vorrei davvero aver iniziato dal primo giorno. Non vedo l'ora di usarla con il secondo figlio fin dall'inizio! Consigliatissima!",
    null,
    null,
    null,
@@ -201,6 +227,8 @@ window.FF_REVIEWS = {
    null
   ],
   "nb": [
+   "Dette er den beste mateappen jeg har brukt. Den er flott for en rask matlogg, men den lønner seg særlig når du utforsker funksjonene og ser på trendene. Jeg kunne ta med data til barnelegen, som foreslo en endring i kostholdet mitt for å hjelpe babyen med å fordøye morsmelken. Uheldig at det er rett før jul, men datteren min spiser allerede bedre og er mindre urolig! Gleder meg veldig til den kommende oppdateringen med bleielogging også.",
+   "Elsker denne appen! Jeg har brukt den i et par uker nå, og jeg skulle ønske jeg hadde oppdaget den da datteren min var nyfødt. Det er så enkelt å holde oversikt over flasker, melkemengde og faste måltider, og jeg elsker hvor enkelt og praktisk alt er. Det gjør det så mye lettere å følge med på hva babyen spiser. Jeg skulle virkelig ønske jeg hadde brukt den fra dag én. Gleder meg til å bruke den med baby nummer to helt fra starten! Anbefales på det varmeste!",
    "Jeg har fulgt matingen i en annen app i to måneder. Så byttet jeg til denne, og jeg er så glad for det! Grafene er helt fantastiske. Du kan følge opp på mange forskjellige måter, og appen er brukervennlig. Jeg elsker at du kan eksportere en PDF med all viktig informasjon til legebesøk. Jeg får også varsler når mannen min er ferdig med en mating! Anbefales!",
    "Jeg tror dette er den mest grundige og detaljerte appen jeg har brukt til mating, og jeg har nå brukt tre ulike apper i løpet av babyens liv. Utvikleren har virkelig tenkt på alt, og jeg setter pris på at de er så åpne for forslag og tilbakemeldinger. Jeg har bare brukt appen i én dag så langt, men gleder meg spesielt til å se hva den kommer opp med av trender og prediksjoner snart!",
    "Dette er en av de beste matappene jeg har prøvd. Oppsettet er bedre enn Talli og alle de andre jeg har prøvd så langt. Anbefales på det varmeste. Utvikleren er veldig grei også!",
@@ -217,6 +245,8 @@ window.FF_REVIEWS = {
    null
   ],
   "pl": [
+   "To najlepsza aplikacja do karmienia, jakiej używałam. Świetnie nadaje się do szybkiego zapisu posiłku, ale szczególnie nagradza, gdy zagląda się w funkcje i patrzy na trendy. Mogłam zabrać dane do pediatry, który zasugerował zmianę w mojej diecie, żeby pomóc dziecku trawić mleko z piersi. Szkoda, że to tuż przed świętami, ale moja córka już je lepiej i mniej marudzi! Bardzo czekam też na nadchodzącą aktualizację ze śledzeniem pieluch.",
+   "Uwielbiam tę aplikację! Używam jej od paru tygodni i żałuję, że nie odkryłam jej, gdy moja córka była noworodkiem. Tak łatwo zapisuje się butelki, ilość mleka i posiłki stałe, a ja uwielbiam to, jak wszystko jest proste i wygodne. Śledzenie karmienia mojego dziecka jest o wiele łatwiejsze. Naprawdę żałuję, że nie zaczęłam od pierwszego dnia. Nie mogę się doczekać, żeby używać jej przy drugim dziecku od samego początku! Gorąco polecam!",
    null,
    null,
    null,
@@ -233,6 +263,8 @@ window.FF_REVIEWS = {
    null
   ],
   "pt": [
+   "Esta é a melhor aplicação de alimentação que já usei. É ótima para um registo rápido, mas recompensa sobretudo quem explora as funções e olha para as tendências. Pude levar dados ao pediatra, que sugeriu uma mudança na minha alimentação para ajudar a minha bebé a digerir o leite materno. É pena ser mesmo antes das festas, mas a minha filha já come melhor e chora menos! Também estou muito entusiasmada com a próxima atualização, que traz o registo de fraldas.",
+   "Adoro esta aplicação! Uso-a há umas semanas e gostava de a ter descoberto quando a minha filha era recém-nascida. É tão fácil registar biberões, quantidade de leite e refeições sólidas, e adoro como tudo é simples e prático. Torna muito mais fácil acompanhar a alimentação da minha bebé. Gostava mesmo de ter começado no primeiro dia. Mal posso esperar para a usar com o bebé número dois desde o início! Recomendo vivamente!",
    null,
    null,
    null,
@@ -249,6 +281,8 @@ window.FF_REVIEWS = {
    null
   ],
   "es": [
+   "Es la mejor app de alimentación que he usado. Es genial para un registro rápido, pero recompensa sobre todo cuando exploras las funciones y miras las tendencias. Pude llevar datos al pediatra, que sugirió un cambio en mi dieta para ayudar a mi bebé a digerir la leche materna. Lástima que sea justo antes de las fiestas, ¡pero mi hija ya come mejor y está menos inquieta! También me hace mucha ilusión la próxima actualización con el registro de pañales.",
+   "¡Me encanta esta app! La uso desde hace un par de semanas y ojalá la hubiera descubierto cuando mi hija era recién nacida. Es muy fácil registrar biberones, cantidad de leche y comidas sólidas, y me encanta lo simple y práctico que es todo. Hace mucho más fácil llevar el control de la alimentación de mi bebé. De verdad, ojalá hubiera empezado desde el primer día. ¡Tengo muchas ganas de usarla con el bebé número dos desde el principio! ¡Muy recomendable!",
    null,
    null,
    null,
@@ -265,6 +299,8 @@ window.FF_REVIEWS = {
    null
   ],
   "sv": [
+   "Det här är den bästa matningsappen jag har använt. Den är utmärkt för en snabb matlogg, men den lönar sig särskilt när man utforskar funktionerna och tittar på trenderna. Jag kunde ta med data till barnläkaren, som föreslog en ändring i min kost för att hjälpa min bebis att smälta bröstmjölken. Synd att det är precis före helgerna, men min dotter äter redan bättre och är mindre gnällig! Ser mycket fram emot den kommande uppdateringen med blöjloggning också.",
+   "Älskar verkligen den här appen! Jag har använt den i ett par veckor nu och önskar att jag hade hittat den när min dotter var nyfödd. Det är så lätt att hålla koll på flaskor, mjölkmängd och fasta måltider, och jag älskar hur enkelt och smidigt allt är. Det gör det så mycket lättare att hålla reda på vad min bebis äter. Jag önskar verkligen att jag hade börjat från dag ett. Ser fram emot att använda den med bebis nummer två redan från början! Rekommenderas varmt!",
    null,
    null,
    null,

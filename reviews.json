@@ -1,9 +1,25 @@
 {
  "source": "App Store Connect",
- "updated": "2026-11-30T08:30:01+01:00",
- "average": 4.94,
- "count": 17,
+ "updated": "2026-12-05T18:32:39+01:00",
+ "average": 4.95,
+ "count": 19,
  "reviews": [
+  {
+   "id": "00000194-3e42-3e03-75d7-b14400000000",
+   "rating": 5,
+   "nickname": "InamorataPaz",
+   "country": "USA",
+   "date": "2026-12-02",
+   "text": "This is the best feeding app I’ve used. It’s great for a quick food log, but it especially rewards poking around to play with features and look at trends. I was able to bring data to the pediatrician, who suggested a change in my diet to help my baby digest breast milk. Unfortunate that it’s right before the holidays, but my daughter is already eating better and fussing less! Very excited for the upcoming update to add diaper tracking, too."
+  },
+  {
+   "id": "00000194-3e42-3e03-754e-5e1d00000000",
+   "rating": 5,
+   "nickname": "Hanne.G",
+   "country": "NOR",
+   "date": "2026-11-30",
+   "text": "Absolutely love this app! I’ve been using it for a couple of weeks now, and I wish I had discovered it when my daughter was a newborn. It’s so easy to track bottles, milk intake and solid meals, and I love how simple and convenient everything is. It makes keeping track of my baby’s feeding so much easier.\n\nI honestly wish I had started using it from day one. Can’t wait to use it with baby number two from the very beginning! Highly recommend!"
+  },
   {
    "id": "00000194-3e42-3e03-72ca-b3fc00000000",
    "rating": 5,
