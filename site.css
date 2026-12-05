@@ -257,6 +257,7 @@ html[data-theme="dark"] .stars { color: #f0b75b; }
 .support-card p { margin-top: 10px; color: var(--ink-2); font-size: 15px; }
 .support-card .text-link { margin-top: 12px; font-size: 14px; }
 .resource-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+p + .resource-grid { margin-top: 18px; }
 .resource-card { display: flex; flex-direction: column; min-height: 210px; padding: 23px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--surface); }
 .resource-card .tag { color: var(--accent); font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
 .resource-card h3 { margin-top: 16px; font-size: 20px; }
