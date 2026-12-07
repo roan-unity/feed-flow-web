@@ -93,6 +93,12 @@ window.FF_REVIEWS = {
    "language": "en"
   },
   {
+   "text": "Jeg liker at mating, søvn og bleieskift er samlet på ett sted. Det er lett å se når babyen sist fikk mat, og hvor lenge den har sovet i dag. Ekstra praktisk at alt kan registreres med én hånd når man har babyen på armen 🙂",
+   "name": "Ivan Tarai",
+   "country": "Norway",
+   "language": "nb"
+  },
+  {
    "text": "Una excelente app para lactancia e inicio de la alimentación complementaria. Muy completa y fácil de usar. \nAyuda muchísimo a llevar el registro y tener un orden en la alimentación de los bebés. 👶🏻",
    "name": "NutriPauQuiroz",
    "country": "Mexico",
@@ -116,6 +122,7 @@ window.FF_REVIEWS = {
    null,
    "Superb. It gives you the full picture, this one is really good",
    null,
+   null,
    null
   ],
   "da": [
@@ -132,6 +139,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
+   null,
    null,
    null,
    null
@@ -152,6 +160,7 @@ window.FF_REVIEWS = {
    "Ik ben er erg blij mee; ik gebruik het pas een paar dagen. Het helpt enorm bij het structureren en in kaart brengen van de voedingen, waardoor we altijd goed overzicht houden.",
    null,
    null,
+   null,
    null
   ],
   "fi": [
@@ -168,6 +177,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
+   null,
    null,
    null,
    null
@@ -188,6 +198,7 @@ window.FF_REVIEWS = {
    "J’adore ! Je l’utilise depuis quelques jours seulement. Elle aide vraiment à structurer et à suivre les repas, ce qui nous permet de garder une bonne maîtrise de la situation.",
    null,
    null,
+   null,
    null
   ],
   "de": [
@@ -204,6 +215,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
+   null,
    null,
    null,
    null
@@ -224,6 +236,7 @@ window.FF_REVIEWS = {
    "Mi piace moltissimo; ho iniziato a usarla solo pochi giorni fa. È davvero utile per organizzare e monitorare le poppate, così abbiamo sempre tutto sotto controllo.",
    null,
    null,
+   null,
    null
   ],
   "nb": [
@@ -242,6 +255,7 @@ window.FF_REVIEWS = {
    "Jeg liker den veldig godt – begynte å bruke den for bare noen dager siden. Den er til stor hjelp for å strukturere og holde oversikt over matingen, slik at vi alltid har god kontroll.",
    null,
    "Veldig nyttig og enkel å bruke! 💯",
+   null,
    null
   ],
   "pl": [
@@ -258,6 +272,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
+   null,
    null,
    null,
    null
@@ -278,6 +293,7 @@ window.FF_REVIEWS = {
    "Gosto muito; comecei a usar há poucos dias. Ele ajuda bastante a organizar e registrar as mamadas, assim mantemos tudo sob controle.",
    null,
    null,
+   null,
    null
   ],
   "es": [
@@ -296,6 +312,7 @@ window.FF_REVIEWS = {
    "Me gusta mucho; empecé a usarla hace solo unos días. Es de gran ayuda para organizar y registrar las tomas, así que siempre tenemos todo bien controlado.",
    "Excelente. Te da el control completo, es realmente buena",
    null,
+   null,
    null
   ],
   "sv": [
@@ -312,6 +329,7 @@ window.FF_REVIEWS = {
    null,
    null,
    "Gillar den verkligen – började använda den för bara några dagar sedan. Den är till stor hjälp för att strukturera och hålla koll på matningarna, så att vi alltid har bra kontroll.",
+   null,
    null,
    null,
    null

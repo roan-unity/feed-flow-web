@@ -1,8 +1,8 @@
 {
  "source": "App Store Connect",
- "updated": "2026-12-05T18:32:39+01:00",
+ "updated": "2026-12-07T08:30:07+01:00",
  "average": 4.95,
- "count": 19,
+ "count": 20,
  "reviews": [
   {
    "id": "00000194-3e42-3e03-75d7-b14400000000",
@@ -123,6 +123,14 @@
    "country": "FIN",
    "date": "2026-11-08",
    "text": "Really useful and easy to use! 💯"
+  },
+  {
+   "id": "00000194-3e42-3e03-766a-b82000000000",
+   "rating": 5,
+   "nickname": "Ivan Tarai",
+   "country": "NOR",
+   "date": "2026-12-04",
+   "text": "Jeg liker at mating, søvn og bleieskift er samlet på ett sted. Det er lett å se når babyen sist fikk mat, og hvor lenge den har sovet i dag. Ekstra praktisk at alt kan registreres med én hånd når man har babyen på armen 🙂"
   },
   {
    "id": "00000194-3e42-3e03-74b9-556500000000",
