@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feed Flow diaper card demo</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:-apple-system,"SF Pro Rounded","SF Pro Text","Segoe UI",Helvetica,Arial,sans-serif;color:#fff;background:#10161a;display:flex;align-items:center;justify-content:center}
+#phone{width:100%;max-width:430px;height:100%;max-height:900px;position:relative;overflow:hidden;background:linear-gradient(170deg,var(--bg1),var(--bg2))}
+@media(min-width:500px){#phone{border-radius:38px;box-shadow:0 20px 60px rgba(0,0,0,.6);height:860px}}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.bar{position:absolute;top:0;left:0;right:0;height:46px;display:flex;align-items:center;gap:8px;padding:0 12px;z-index:30;font-size:12px}
+.bar .sp{flex:1}
+.tg{background:rgba(0,0,0,.35);border-radius:999px;padding:5px 10px;font-weight:700;font-size:12px}
+.tg.on{background:#fff;color:#0b2a33}
+.dot{width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.55)}
+.dot.on{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.page{position:absolute;inset:46px 0 0 0;overflow-y:auto;padding:6px 16px 28px}
+.dim{position:absolute;inset:0;background:rgba(3,14,18,.55);z-index:10}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - 40px);overflow-y:auto;background:linear-gradient(180deg,var(--s1),var(--s2));border-radius:28px 28px 0 0;padding:10px 16px 22px;box-shadow:0 -10px 40px rgba(0,0,0,.4);z-index:20}
+.grab{width:38px;height:5px;border-radius:3px;background:rgba(255,255,255,.35);margin:0 auto 9px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+h1{font-size:20px;font-weight:700}h2{font-size:17px;font-weight:700;margin:2px 0 6px}
+.sub{font-size:12.5px;color:rgba(255,255,255,.8)}
+.kinds{display:flex;gap:6px;margin:9px 0}
+.kind{flex:1;text-align:center;padding:9px 0;border-radius:13px;background:rgba(255,255,255,.12);font-weight:600;font-size:13.5px}
+.kind.on{background:rgba(255,255,255,.3)}
+.lab{font-size:12.5px;font-weight:700;color:rgba(255,255,255,.88);margin:10px 0 6px;display:flex;justify-content:space-between;align-items:center}
+.pill{font-weight:600;font-size:12px;background:rgba(255,255,255,.16);padding:5px 11px;border-radius:999px}
+.tri{width:0;height:0;border-left:5.5px solid transparent;border-right:5.5px solid transparent;border-bottom:9.5px solid #F3CF63;display:inline-block;flex:none}
+.ok{width:8px;height:8px;border-radius:50%;background:#fff;display:inline-block;flex:none}
+.gh{font-size:10.5px;font-weight:800;letter-spacing:.3px;text-transform:uppercase;display:flex;align-items:center;gap:4px;white-space:nowrap}
+.gh small{font-weight:600;text-transform:none;letter-spacing:0;color:rgba(255,255,255,.86);font-size:10.5px}
+.strip{display:flex;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:8px 6px 7px}
+.g1{flex:1;min-width:0}.vr{width:1px;background:rgba(255,255,255,.28);margin:4px 5px}
+.g1 .gh{margin:0 3px 7px}.g1r{display:flex;gap:2px}
+.b1{flex:1;min-width:0;padding:3px 0 2px;border-radius:12px}
+.sw{display:block;margin:0 auto;border-radius:50%;border:3.5px solid #F6F4EC;box-shadow:0 0 0 1px rgba(0,0,0,.28),0 2px 5px rgba(0,0,0,.25)}
+.b1 .sw{width:42px;height:42px}
+.on>.sw{outline:2.5px solid #fff;outline-offset:3px}
+.nm{font-size:10px;line-height:1.1;font-weight:600;margin-top:8px;text-align:center}
+.on>.nm{font-weight:800}
+.oth{display:flex;gap:6px;margin-top:8px;align-items:center}.oth>b{font-size:11.5px;width:44px}
+.oc{flex:1;display:flex;gap:6px;align-items:center;font-size:10.5px;font-weight:600;background:rgba(255,255,255,.08);border-radius:999px;padding:4px 6px 4px 4px;text-align:left;line-height:1.05}
+.oc .sw{width:22px;height:22px;border-width:2.5px;margin:0;flex:none}
+.oc.on{background:rgba(255,255,255,.26)}.oc.on>.sw{outline:2px solid #fff;outline-offset:1.5px}
+.lg{display:flex;gap:9px;align-items:flex-start;margin-top:8px;background:rgba(0,0,0,.2);border-radius:13px;padding:9px 10px;font-size:13px;line-height:1.3;width:100%;text-align:left;min-height:58px}
+.lg .sw{width:18px;height:18px;border-width:2.5px;flex:none;margin:1px 0 0}
+.lg small{display:block;font-size:11px;color:rgba(255,255,255,.82);margin-top:3px}
+.lg.empty{color:rgba(255,255,255,.82);align-items:center}
+.tex{display:flex;gap:6px}.tx{flex:1;text-align:center;background:rgba(255,255,255,.09);border-radius:12px;padding:6px 2px 5px;font-size:10.5px;font-weight:600}
+.tx svg{display:block;margin:0 auto 2px}.tx.on{background:rgba(255,255,255,.28)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.1);font-size:12px;font-weight:600}.chip.on{background:rgba(255,255,255,.3)}.pill.on{background:#fff;color:#0b2a33}
+.med{display:flex;gap:7px}.th{width:54px;height:54px;border-radius:11px;background:radial-gradient(circle at 55% 60%,#E7E4A6 0 34%,#f1efe6 36% 100%);flex:none;border:1px solid rgba(255,255,255,.5)}
+.addm{flex:1;border:1.5px dashed rgba(255,255,255,.45);border-radius:11px;display:flex;align-items:center;justify-content:center;gap:7px;font-size:12px;font-weight:600;min-height:54px}
+.cm{background:rgba(0,0,0,.2);border-radius:12px;padding:9px 11px;font-size:13px;line-height:1.3;display:flex;gap:8px}
+.cm span{flex:1}.cm em{font-style:normal;font-size:11px;font-weight:600;background:rgba(255,255,255,.14);padding:3px 8px;border-radius:999px;white-space:nowrap;align-self:flex-start}
+svg.ic{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:block;width:100%;margin-top:12px;background:var(--acc);color:#06303a;text-align:center;font-weight:700;font-size:16px;padding:13px;border-radius:15px}
+.btn.g{background:rgba(255,255,255,.14);color:#fff;margin-top:8px}
+.credit{font-size:11px;color:rgba(255,255,255,.82);margin-top:8px}
+p.body{font-size:14.5px;line-height:1.4;color:rgba(255,255,255,.95);margin:6px 0 8px}
+.row{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;line-height:1.3}
+.row:first-of-type{border-top:0}.row .sw{width:26px;height:26px;border-width:3px;flex:none;margin:0}
+.row b{display:block}.row em{font-style:normal;margin-left:auto;font-size:12px;color:rgba(255,255,255,.8);white-space:nowrap}
+.card{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07);border-radius:16px;padding:12px;margin-bottom:10px}
+.ch{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:15px}
+.big{font-size:19px;font-weight:700;margin-top:8px}
+.note{font-size:12.5px;line-height:1.35;color:rgba(255,255,255,.9);background:rgba(0,0,0,.2);border-radius:12px;padding:9px 10px;margin-top:9px}
+.q{border-left:3px solid rgba(255,255,255,.5);padding:2px 0 2px 10px;margin:8px 0;font-size:14px;line-height:1.35;font-style:italic}
+a{color:#fff}
+ol.why{margin:6px 0 0 18px;font-size:14px;line-height:1.4}ol.why li{margin-bottom:7px}
+.x{position:absolute;right:14px;top:12px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.16);font-size:16px;font-weight:700}
+</style></head><body><div id="phone"></div>
+<script>
+const TH={ocean:['#1d5562','#0a2f3a','#1c5360','#103c48','#57C7DA'],forest:['#3c7a52','#173d29','#2c6443','#16392a','#8ED6A0'],lavender:['#6a56ad','#2c2160','#54448f','#2f2466','#C3ACF2'],midnight:['#1c3d55','#070e1a','#16314a','#091524','#7FB6DA']};
+const C=['#E5E56C','#B0B158','#9BC262','#E7E4A6','#E3CC99','#DFDFCE'],OC=['#3D4A23','#8A5A2B','#A8322A','#231F1C'];
+const TXS=['<circle cx="9" cy="14" r="4"/><circle cx="19" cy="9" r="4"/><circle cx="27" cy="16" r="4"/>','<rect x="5" y="8" width="26" height="10" rx="5"/>','<path d="M5 17c0-5 5-9 13-9s13 4 13 9c0 3-26 3-26 0z"/>','<path d="M4 10c4-4 6 4 10 0s6 4 10 0 6 4 8 2M4 17c4-4 6 4 10 0s6 4 10 0 6 4 8 2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'];
+const CAM='<svg class="ic" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>',LIB='<svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 5"/></svg>';
+const L={en:{diaper:'Diaper',when:'Lila · today 08:10',kinds:['Wet','Dirty','Both','Dry'],colour:'Colour',guide:'Colour guide',bright:'Bright',brightS:'usual',pale:'Pale',paleS:'show a doctor',
+N:['Golden yellow','Ochre','Green','Pale yellow','Beige','Putty white'],other:'Other',ON:['Dark green','Brown','Red','Black'],
+brightL:'A usual colour for a milk-fed baby.',paleL:'A pale stool is worth showing to a doctor without waiting. Bring the diaper.',
+OL:['Within the usual range.','Usual with formula and after solids start.','Red can mean blood. Worth showing to a doctor.','Black after the first days is worth showing to a doctor.'],
+srcA:'From the Alerte Jaune card, AMFE',srcO:'From the American Academy of Pediatrics',tap:'Tap a colour to read what the card says about it.',
+texture:'Texture',TX:['Hard','Formed','Loose','Watery'],also:'Also',F:['Mucus','Blood','Leak','Rash'],photo:'Photo',take:'Take',choose:'Choose',comment:'Comment',note:'Paler than yesterday, after the morning feed.',me:'Only me',flag:'Flag concern',flagged:'Flagged by you',
+credit:'Colour card: Alerte Jaune, AMFE',save:'Save',
+ft:'Poop colour is worth a look',fb:"A milk-fed baby's poop is a bright colour. A pale one is worth showing to a doctor without waiting.",hint:'Dark urine can tint a pale poop. Look at the inside.',more:'Read more',got:'Got it',
+health:'Health',baby:'Lila · 3 weeks',dia:'Diapers',log:'+ Log',counts:'6 wet · 3 dirty',today:'today',recent:'Logged colours',always:'A pale stool is worth showing to a doctor without waiting. Bring the diaper.',
+facts:[['#B0B158','Ochre','yesterday 21:40'],['#E5E56C','Golden yellow','yesterday 16:05']],now:'today 08:10',
+gT:'The colour card',gHow:'How to look',gHowL:['In daylight if you can.','Dark urine can tint a pale poop. Open it and look at the inside.','If you are unsure, treat it as pale and ask.','Bring the diaper to the doctor. A photo shifts the colours.'],
+resp:'Feed Flow shows what its sources say. It does not check your baby\'s log for you. You decide when to contact a doctor.',close:'Close',
+sT:'Where this comes from',sQ:'« consultez votre médecin sans attendre »',sQs:'Alerte Jaune leaflet, AMFE, on colours 1, 2 and 3: see your doctor without waiting.',sLink:'amfe.fr · Alerte Jaune',
+aBtn:'About this demo',aT:'How this stays educational',A:['The app shows the card\'s own words. It writes no health sentence of its own.','Every colour has its line, and every parent sees the same lines. Nothing appears because of one baby\'s history.','The app does not analyse the log, and it sends no alert, note or notification about a colour.','The source is named on every line, with a link.','Health lists what was logged as plain facts, for the parent and the doctor to read.','A parent can flag any entry, of any kind, as a concern. The flag is the parent\'s own mark. The app never sets it and never suggests it.'],aN:'All sentences here are drafts for AMFE to agree. The colours are sampled from the printed card and would be replaced by AMFE\'s own values. This is a demo, not the app.'},
+fr:{diaper:'Couche',when:"Lila · aujourd'hui 08:10",kinds:['Mouillée','Selles','Les deux','Sèche'],colour:'Couleur',guide:'Guide des couleurs',bright:'Vives',brightS:'habituelles',pale:'Pâles',paleS:'à montrer',
+N:["Jaune d'or",'Ocre bronze','Vert','Jaune pâle','Beige','Blanc mastic'],other:'Autres',ON:['Vert foncé','Marron','Rouge','Noir'],
+brightL:'Une couleur habituelle chez un bébé nourri au lait.',paleL:'Des selles pâles sont à montrer à un médecin sans attendre. Apportez la couche.',
+OL:['Dans les couleurs habituelles.','Habituel avec le lait infantile et après la diversification.','Le rouge peut être du sang. À montrer à un médecin.','Des selles noires après les premiers jours sont à montrer à un médecin.'],
+srcA:"D'après la carte de l'Alerte Jaune, AMFE",srcO:"D'après l'Académie américaine de pédiatrie",tap:'Touchez une couleur pour lire ce que la carte en dit.',
+texture:'Texture',TX:['Dures','Moulées','Molles','Liquides'],also:'Aussi',F:['Glaires','Sang','Fuite','Rougeurs'],photo:'Photo',take:'Prendre',choose:'Choisir',comment:'Commentaire',note:"Plus pâles qu'hier, après la tétée du matin.",me:'Moi seulement',flag:'Signaler une inquiétude',flagged:'Marqué par vous',
+credit:"Carte colorimétrique : l'Alerte Jaune, AMFE",save:'Enregistrer',
+ft:'La couleur des selles compte',fb:"Les selles d'un bébé nourri au lait sont de couleur vive. Des selles pâles sont à montrer à un médecin sans attendre.",hint:"Des urines foncées peuvent colorer des selles pâles. Regardez l'intérieur.",more:'En savoir plus',got:'Compris',
+health:'Santé',baby:'Lila · 3 semaines',dia:'Couches',log:'+ Ajouter',counts:'6 mouillées · 3 selles',today:"aujourd'hui",recent:'Couleurs notées',always:'Des selles pâles sont à montrer à un médecin sans attendre. Apportez la couche.',
+facts:[['#B0B158','Ocre bronze','hier 21:40'],['#E5E56C',"Jaune d'or",'hier 16:05']],now:"aujourd'hui 08:10",
+gT:'La carte des couleurs',gHow:'Comment regarder',gHowL:['À la lumière du jour si possible.',"Des urines foncées peuvent colorer des selles pâles. Ouvrez-les et regardez l'intérieur.",'En cas de doute, considérez-les comme pâles et demandez.','Apportez la couche au médecin. Une photo modifie les couleurs.'],
+resp:"Feed Flow montre ce que disent ses sources. L'application ne surveille pas le suivi de votre bébé à votre place. C'est vous qui décidez de consulter.",close:'Fermer',
+sT:"D'où vient cette phrase",sQ:'« consultez votre médecin sans attendre »',sQs:"Dépliant de l'Alerte Jaune, AMFE, à propos des couleurs 1, 2 et 3.",sLink:'amfe.fr · Alerte Jaune',
+aBtn:'À propos de cette démo',aT:"Comment l'application reste informative",A:["L'application affiche les mots de la carte. Elle n'écrit aucune phrase de santé elle-même.","Chaque couleur a sa phrase, et tous les parents voient les mêmes. Rien n'apparaît à cause du suivi d'un bébé en particulier.","L'application n'analyse pas le suivi et n'envoie ni alerte, ni note, ni notification à propos d'une couleur.",'La source est nommée sur chaque phrase, avec un lien.','Santé liste ce qui a été noté, tel quel, pour les parents et le médecin.',"Un parent peut marquer n'importe quelle entrée comme une inquiétude. La marque est celle du parent. L'application ne la pose jamais et ne la suggère jamais."],aN:"Toutes les phrases sont des brouillons à valider avec l'AMFE. Les couleurs sont relevées sur la carte imprimée et seraient remplacées par celles de l'AMFE. Ceci est une démo, pas l'application."}};
+const S={lang:'en',theme:'ocean',screen:'sheet',over:null,kind:1,sel:null,tex:null,flags:{},saved:[],flag:false,firstShown:false};
+const hk=(location.hash||'').replace('#','');
+if(hk.includes('fr'))S.lang='fr';
+if(hk.includes('pale'))S.sel=3;if(hk.includes('bright'))S.sel=0;if(hk.includes('red'))S.sel=8;
+if(hk.includes('guide'))S.over='guide';if(hk.includes('source'))S.over='source';if(hk.includes('about'))S.over='about';if(hk.includes('first'))S.over='first';
+if(hk.includes('health')){S.screen='health';S.saved=[{i:3,f:true}];}
+for(const t in TH)if(hk.includes(t))S.theme=t;
+const col=i=>i<6?C[i]:OC[i-6];
+function render(){const T=L[S.lang],th=TH[S.theme];document.documentElement.lang=S.lang;
+document.getElementById('phone').style.cssText=`--bg1:${th[0]};--bg2:${th[1]};--s1:${th[2]};--s2:${th[3]};--acc:${th[4]}`;
+const name=i=>i<6?T.N[i]:T.ON[i-6],leg=i=>i<3?T.brightL:i<6?T.paleL:T.OL[i-6],src=i=>i<6?T.srcA:T.srcO;
+const gh=p=>p?`<div class="gh"><span class="tri"></span>${T.pale}<small>· ${T.paleS}</small></div>`:`<div class="gh"><span class="ok"></span>${T.bright}<small>· ${T.brightS}</small></div>`;
+const grp=(ids,p)=>`<div class="g1">${gh(p)}<div class="g1r">${ids.map(i=>`<button class="b1 ${S.sel===i?'on':''}" data-a="sel" data-v="${i}"><span class="sw" style="background:${C[i]}"></span><div class="nm">${T.N[i]}</div></button>`).join('')}</div></div>`;
+const strip=`<div class="strip">${grp([0,1,2],0)}<div class="vr"></div>${grp([3,4,5],1)}</div>`;
+const legend=S.sel===null?`<div class="lg empty">${T.tap}</div>`:`<button class="lg" data-a="over" data-v="source"><span class="sw" style="background:${col(S.sel)}"></span><div><b>${name(S.sel)}</b> ${leg(S.sel)}<small>${src(S.sel)} · ⓘ</small></div></button>`;
+const bar=`<div class="bar"><button class="tg ${S.lang=='en'?'on':''}" data-a="lang" data-v="en">EN</button><button class="tg ${S.lang=='fr'?'on':''}" data-a="lang" data-v="fr">FR</button>${Object.keys(TH).map(t=>`<button class="dot ${S.theme==t?'on':''}" style="background:${TH[t][0]}" data-a="theme" data-v="${t}" aria-label="${t}"></button>`).join('')}<span class="sp"></span><button class="tg" data-a="over" data-v="about">ⓘ ${T.aBtn}</button></div>`;
+const sheet=`<div class="dim"></div><div class="sheet"><div class="grab"></div><div class="hd"><h1>${T.diaper}</h1><span class="sub">${T.when}</span></div>
+<div class="kinds">${T.kinds.map((k,i)=>`<button class="kind ${S.kind==i?'on':''}" data-a="kind" data-v="${i}">${k}</button>`).join('')}</div>
+<div class="lab">${T.colour}<button class="pill" data-a="over" data-v="guide">${T.guide}</button></div>${strip}${legend}
+<div class="oth"><b>${T.other}</b>${OC.map((c,i)=>`<button class="oc ${S.sel===i+6?'on':''}" data-a="sel" data-v="${i+6}"><span class="sw" style="background:${c}"></span>${T.ON[i]}</button>`).join('')}</div>
+<div class="lab">${T.texture}</div><div class="tex">${T.TX.map((n,i)=>`<button class="tx ${S.tex===i?'on':''}" data-a="tex" data-v="${i}"><svg width="32" height="21" viewBox="0 0 36 24" fill="#fff">${TXS[i]}</svg>${n}</button>`).join('')}</div>
+<div class="lab">${T.also}</div><div class="chips">${T.F.map((f,i)=>`<button class="chip ${S.flags[i]?'on':''}" data-a="flag" data-v="${i}">${f}</button>`).join('')}</div>
+<div class="lab">${T.photo}</div><div class="med"><div class="th"></div><div class="addm">${CAM}${T.take}</div><div class="addm">${LIB}${T.choose}</div></div>
+<div class="lab">${T.comment}<button class="pill ${S.flag?'on':''}" data-a="flagc">⚑ ${T.flag}</button></div><div class="cm"><span>${T.note}</span><em>${T.me}</em></div>
+<div class="credit">${T.credit}</div><button class="btn" data-a="save">${T.save}</button></div>`;
+const facts=S.saved.map(o=>[col(o.i),name(o.i),T.now,o.f]).concat(T.facts);
+const health=`<div class="page"><h1 style="margin:4px 0 2px">${T.health}</h1><div class="sub" style="margin-bottom:12px">${T.baby}</div>
+<div class="card"><div class="ch"><span>${T.dia}</span><button class="pill" data-a="log">${T.log}</button></div><div class="big">${T.counts}</div><div class="sub">${T.today}</div>
+<div class="lab" style="margin-top:14px">${T.recent}<button class="pill" data-a="over" data-v="guide">${T.guide}</button></div>
+${facts.map(f=>`<div class="row"><span class="sw" style="background:${f[0]}"></span><div><b>${f[1]}</b>${f[3]?`<span style="font-size:12px;opacity:.9">⚑ ${T.flagged}</span>`:''}</div><em>${f[2]}</em></div>`).join('')}
+<div class="note">${T.always}<br><span style="opacity:.85">${T.srcA}</span></div></div></div>`;
+const cardRows=[0,1,2,3,4,5].map(i=>`<div class="row"><span class="sw" style="background:${C[i]}"></span><div><b>${T.N[i]}</b>${i<3?T.brightL:T.paleL}</div></div>`).join('');
+const O={guide:`<h2>${T.gT}</h2>${gh(0)}${cardRows.split('</div></div>').slice(0,3).join('</div></div>')}</div></div><div style="height:8px"></div>${gh(1)}${cardRows.split('</div></div>').slice(3,6).join('</div></div>')}</div></div>
+<div class="lab">${T.gHow}</div><ol class="why">${T.gHowL.map(x=>`<li>${x}</li>`).join('')}</ol>
+<div class="note"><a href="https://amfe.fr/missions-nos-combats/depistage/alerte-jaune/">${T.sLink}</a><br>${T.resp}</div><button class="btn g" data-a="close">${T.close}</button>`,
+source:`<h2>${T.sT}</h2>${S.sel!==null&&S.sel<6?`<div class="q">${T.sQ}</div><p class="body">${T.sQs}</p><p class="body"><a href="https://amfe.fr/missions-nos-combats/depistage/alerte-jaune/">${T.sLink}</a></p>`:`<p class="body">${T.srcO}: <a href="https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx">The Many Colors of Baby Poop</a></p>`}<div class="note">${T.resp}</div><button class="btn g" data-a="close">${T.close}</button>`,
+first:`<h2>${T.ft}</h2><p class="body">${T.fb}</p>${strip}<p class="body" style="font-size:13px;margin-top:9px">${T.hint}</p><div class="credit">${T.credit}. <a href="https://amfe.fr/missions-nos-combats/depistage/alerte-jaune/">${T.more}</a></div><button class="btn" data-a="got">${T.got}</button>`,
+about:`<h2>${T.aT}</h2><ol class="why">${T.A.map(x=>`<li>${x}</li>`).join('')}</ol><div class="note">${T.aN}</div><button class="btn g" data-a="close">${T.close}</button>`};
+const over=S.over?`<div class="dim" style="z-index:40" data-a="close"></div><div class="sheet" style="z-index:50"><div class="grab"></div>${S.over!='first'?'<button class="x" data-a="close" aria-label="close">×</button>':''}${O[S.over]}</div>`:'';
+document.getElementById('phone').innerHTML=bar+(S.screen=='health'?health:health+sheet)+over;}
+document.getElementById('phone').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;
+if(a=='lang')S.lang=v;else if(a=='theme')S.theme=v;else if(a=='kind')S.kind=+v;else if(a=='sel')S.sel=S.sel===+v?null:+v;else if(a=='tex')S.tex=S.tex===+v?null:+v;
+else if(a=='flagc')S.flag=!S.flag;else if(a=='flag')S.flags[v]=!S.flags[v];else if(a=='over'){if(b.closest('.sheet')&&S.over&&v=='guide')S.over='guide';else S.over=v;}
+else if(a=='close')S.over=null;else if(a=='save'){if(S.sel!==null)S.saved.unshift({i:S.sel,f:S.flag});S.screen='health';S.over=S.firstShown?null:'first';S.firstShown=true;}
+else if(a=='got')S.over=null;else if(a=='log'){S.screen='sheet';S.sel=null;S.tex=null;S.flags={};S.flag=false;}
+render();});
+render();
+</script></body></html>
