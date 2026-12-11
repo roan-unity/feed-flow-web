@@ -1,0 +1,341 @@
+{
+  "name": "Feed Flow! release log",
+  "purpose": "Source of truth for what is public. Read this before answering what is live or new.",
+  "checked": "2026-12-11",
+  "app_store_id": "6782075454",
+  "current_live_version": "1.67.3",
+  "live_date_rule": "live_date is the start of the phased release recorded in App Store Connect. live_date_status \"unverified\" means no such record exists for that version; version_created is only the day the version was created.",
+  "releases": [
+    {
+      "version": "1.68.0",
+      "build": "391",
+      "state": "approved_not_released",
+      "state_label": "Approved by Apple, not released yet (not public)",
+      "app_store_state": "PENDING_DEVELOPER_RELEASE",
+      "live_date": null,
+      "live_date_status": "not_applicable",
+      "version_created": "2026-12-07",
+      "headline": "A new Home, and the whole night as one sleep.",
+      "changes": [
+        "A new Home. Today’s counts sit around your baby’s picture, with the last and next meal in the corners.",
+        "One night, with its wakings. Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it.",
+        "See the night as it happens. The night is drawn as an arc with its wakings and feeds, and you can open any night afterwards.",
+        "Pause nursing and pumping. Take a break and carry on. Each side keeps its own time.",
+        "Tags in comments. Type #rash in a comment and pick your tags again later.",
+        "Your own values for a formula. Change the figures of a listed formula and keep them as your own.",
+        "More formulas and foods, energy in kJ, and steadier sharing between phones."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record ef1a858d"
+    },
+    {
+      "version": "1.67.3",
+      "build": "388",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-12-03",
+      "live_date_status": "verified",
+      "version_created": "2026-11-21",
+      "headline": "Now with sleep and diaper tracking.",
+      "changes": [
+        "Log everything with one hand. Feeds, sleep, diapers and health, all from one menu.",
+        "Sleep. Start a sleep when your baby goes down and tap Awake when they wake, or add a sleep afterwards. See how long your baby slept today.",
+        "Diapers. Log wet, dirty, both or dry in one tap, and add details when you want to.",
+        "Today at a glance. Small counters beside your baby's name show today's feeds, diapers and sleep.",
+        "Tap to edit and comment. Tap any entry in your day to change it or add a comment. A comment can be private."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record c56a9127"
+    },
+    {
+      "version": "1.67.1",
+      "build": "373",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-11-20",
+      "live_date_status": "verified",
+      "version_created": "2026-11-19",
+      "headline": "Sharing that keeps up.",
+      "changes": [
+        "Shared babies stay in sync. A feed logged on one phone shows up on the other by itself. Settings has a new Troubleshooting page for when it does not.",
+        "A new report. Milk, feeds, growth and your own comments, ready to show your doctor or nurse.",
+        "New backgrounds. Deeper theme backgrounds and controls for how Home moves, in Settings."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 7c34854a"
+    },
+    {
+      "version": "1.67.0",
+      "build": "359",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-11-16",
+      "live_date_status": "verified",
+      "version_created": "2026-11-15",
+      "headline": "A new Home.",
+      "changes": [
+        "Home at a glance. Each feed is a segment on the ring; the bar below fills with the day's milk.",
+        "Pick what to log. Tap the type to choose. The plus opens vitamin D, pumping and more types.",
+        "Solid meals, timed. Start the timer, add foods as you go, finish with how much."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 63605490"
+    },
+    {
+      "version": "1.65.9",
+      "build": "355",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-11-03",
+      "live_date_status": "verified",
+      "version_created": "2026-11-01",
+      "headline": "The day's milk, in one look.",
+      "changes": [
+        "Milk today is one meter: formula, pumped milk and nursing against your baby's usual by now, and a tap on any block shows those feeds.",
+        "FlowCast now leads with the next feed: the time, the kind of feed and how soon, with the rest of the day as one timeline.",
+        "The vitamin D card counts what formula gave from the can's label, shows how many drops are still to give, and names the source of its guidance.",
+        "Unlock Feed Flow Premium and Gift Feed Flow now sit at the top of Settings.",
+        "Tap anywhere on a locked card to open Premium."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 0172d18c"
+    },
+    {
+      "version": "1.65.8",
+      "build": "354",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-10-25",
+      "live_date_status": "verified",
+      "version_created": "2026-10-24",
+      "headline": "Easier to find, easier to see.",
+      "changes": [
+        "Settings are rebuilt: same choices, same data, sorted so you find things in one look.",
+        "The bottle slider handle is always visible now, not hidden until you tap plus.",
+        "A started bottle of pumped milk counts down its own, shorter window. Change it under Settings › Safe window.",
+        "The report's average bottle now matches the total and count printed beside it.",
+        "Small fixes across Home and the activity feed."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 661b97b5"
+    },
+    {
+      "version": "1.65.7",
+      "build": "353",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-10-23",
+      "live_date_status": "verified",
+      "version_created": "2026-10-18",
+      "headline": "Health in one place, and a day you can read.",
+      "changes": [
+        "Medicine and vaccines now sit on the Health card, and the whole timeline can be shared with your clinic.",
+        "Yesterday's check and the steadiness card are redrawn: a clock rail shows each expected window and what landed in it.",
+        "Busy days fold into one pill with the count, the span and the total. Tap to open it.",
+        "Follow Feed Flow on TikTok, YouTube, Instagram and Facebook from Settings.",
+        "Switch language inside the app, instantly. English (US) added, with imperial units and a 12-hour clock preset. Imperial bottles now move in half ounces."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record b476f842"
+    },
+    {
+      "version": "1.65.3",
+      "build": "332",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-10-15",
+      "live_date_status": "verified",
+      "version_created": "2026-10-14",
+      "headline": "Smoother Home and sturdier sharing.",
+      "changes": [
+        "The Home header now fits in every language, with no overlapping text.",
+        "Sharing a baby with another parent is more reliable, and if an invite ends you'll see what to do next.",
+        "More of the app is now translated, and the first screens are easier to read.",
+        "New in Settings → Data & privacy: Re-download from iCloud."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 6ecd46d1"
+    },
+    {
+      "version": "1.65.2",
+      "build": "324",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-10-14",
+      "live_date_status": "verified",
+      "version_created": "2026-10-10",
+      "headline": "Steadier logging and many small fixes.",
+      "changes": [
+        "The amount you set on a bottle no longer jumps back when your phone syncs, and a feed lands under the right baby even if a sync happens mid-feed.",
+        "Tap the amount to type it in.",
+        "Home's daily meter now carries its own words, and the next-meal time never shows a time that has already passed.",
+        "Small-phone and long-language fixes throughout."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 11d91bbc"
+    },
+    {
+      "version": "1.65.1",
+      "build": "320",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-10-03",
+      "live_date_status": "verified",
+      "version_created": "2026-10-02",
+      "headline": "A clearer picture of your baby's rhythm.",
+      "changes": [
+        "Analytics: the last 7 days by default, then one week at a time or any range you choose. A day you haven't finished is never drawn as a zero.",
+        "New: \"Feeds a day\": how many feeds are usual for your baby, over time.",
+        "Feed Flow! now follows your phone's language, and your baby's name reads naturally in every sentence.",
+        "A calmer Premium page.",
+        "Many small fixes and polish throughout."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 4c56dfa1"
+    },
+    {
+      "version": "1.64.0",
+      "build": "310",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-09-15",
+      "headline": "A round of refinements across Feed Flow: clearer charts and easier-to-read labels, smoother everyday logging, and small fixes throughout.",
+      "changes": [
+        "A round of refinements across Feed Flow: clearer charts and easier-to-read labels, smoother everyday logging, and small fixes throughout."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record c39024a5"
+    },
+    {
+      "version": "1.63.0",
+      "build": "300",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-09-09",
+      "headline": "Feed Flow just got a big, calm upgrade.",
+      "changes": [
+        "Today, redrawn: one glance shows how much your baby has eaten, how many feeds, and whether that's usual for your baby, learned from your own logs.",
+        "FlowCast: see the day ahead: roughly when each feed is likely due, learned from your rhythm.",
+        "At-a-glance gauges for each feed type, each against your baby's own normal range.",
+        "Calmer one-handed logging: bottle, breast, pumping and solids: day or night.",
+        "Keepsake reports to share with your health nurse. No ads, no hidden fees. Thank you for feeding with us."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 75b2feee"
+    },
+    {
+      "version": "1.2.0",
+      "build": "280",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-09-03",
+      "headline": "Feed Flow now speaks eleven languages: new this release: Swedish, Danish, Finnish, Dutch and Polish. Plus new localized App Store screenshots and many localization fixes.",
+      "changes": [
+        "Feed Flow now speaks eleven languages: new this release: Swedish, Danish, Finnish, Dutch and Polish. Plus new localized App Store screenshots and many localization fixes."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record e58c9733"
+    },
+    {
+      "version": "1.0.2",
+      "build": "278",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-09-03",
+      "headline": "Small refinements to keep Feed Flow running smoothly. Thanks for using the app!",
+      "changes": [
+        "Small refinements to keep Feed Flow running smoothly. Thanks for using the app!"
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record ccca9737"
+    },
+    {
+      "version": "1.0.1",
+      "build": "277",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-08-29",
+      "headline": "",
+      "changes": [
+        "Rate Feed Flow! straight from Settings",
+        "Small fixes and polish"
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 0d15d849"
+    },
+    {
+      "version": "1.0",
+      "build": "276",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": null,
+      "live_date_status": "unverified",
+      "version_created": "2026-06-19",
+      "headline": "",
+      "changes": [],
+      "source": "App Store Connect API, en-US What's New text, version record ef59a59b"
+    }
+  ],
+  "coming_next": [
+    {
+      "title": "Pause the nursing timer",
+      "note": "Built in version 1.68.0, which is approved but not released yet."
+    },
+    {
+      "title": "Energy in kJ as well as kcal",
+      "note": "Built in version 1.68.0, which is approved but not released yet."
+    },
+    {
+      "title": "Choose or change your formula from every place you log",
+      "note": "In progress."
+    },
+    {
+      "title": "A clearer view of a feed that happens during a sleep",
+      "note": "In progress."
+    },
+    {
+      "title": "A clearer vitamin D entry for drops, spray or your own amount",
+      "note": "In progress."
+    },
+    {
+      "title": "Medicine reminders after you log a dose",
+      "note": "In progress. The app gives no dosing advice."
+    },
+    {
+      "title": "Food texture for solids",
+      "note": "Exploring. Not in the app. No date."
+    },
+    {
+      "title": "An allergen timeline",
+      "note": "Exploring. No date."
+    },
+    {
+      "title": "Widgets and Apple Watch",
+      "note": "Exploring. No date."
+    },
+    {
+      "title": "Growth after two years",
+      "note": "Exploring. No date."
+    },
+    {
+      "title": "Android",
+      "note": "Planned. No date."
+    },
+    {
+      "title": "A professional edition",
+      "note": "Being defined with professionals. No date, no price."
+    }
+  ],
+  "coming_next_source": "https://tryfeedflow.app/roadmap (plans only, no dates)",
+  "features_overview_status": "https://tryfeedflow.app/features exists but is not public yet"
+}
