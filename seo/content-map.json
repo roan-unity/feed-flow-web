@@ -775,6 +775,24 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/guides/baby-tracking-without-anxiety",
+      "title": "Tracking Your Baby Without the Anxiety | Feed Flow",
+      "intent": "Calm tracking guide",
+      "role": "guide",
+      "primaryQueries": [
+        "does tracking baby feeds cause anxiety",
+        "baby tracker app anxiety",
+        "is tracking my baby too much",
+        "baby tracking without stress",
+        "should i stop tracking my baby's feeds"
+      ],
+      "relatedLinks": [
+        "/guides/should-you-use-a-feeding-tracker",
+        "/free-baby-feeding-tracker",
+        "/questions"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/guides/breast-milk-storage",
       "title": "How Long Can Breast Milk Sit Out? | Feed Flow",
       "intent": "Breast milk storage guide",
@@ -1007,6 +1025,24 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/guides/share-baby-log-with-partner",
+      "title": "Sharing a Baby Log With Your Partner or Caregiver",
+      "intent": "Sharing guide",
+      "role": "guide",
+      "primaryQueries": [
+        "share baby feeding log with partner",
+        "baby tracker app for two parents",
+        "baby tracker shared with nanny",
+        "baby feeding log for multiple caregivers",
+        "did she eat baby tracker"
+      ],
+      "relatedLinks": [
+        "/share-feeding-log",
+        "/help/sharing-sync",
+        "/bottle-countdown"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed",
       "title": "Should You Wake a Sleeping Baby to Feed? | Feed Flow",
       "intent": "Night feeding guide",
@@ -1076,6 +1112,78 @@
         "/guides/starting-solids",
         "/guides/formula-safety",
         "/breastfeeding-pumping"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/what-to-bring-to-pediatrician-visit",
+      "title": "What to Bring to Your Baby's Pediatrician Visit",
+      "intent": "Doctor visit guide",
+      "role": "guide",
+      "primaryQueries": [
+        "what to bring to baby's doctor appointment",
+        "newborn pediatrician visit what to bring",
+        "baby doctor visit checklist",
+        "questions to ask pediatrician newborn",
+        "baby feeding log to show doctor"
+      ],
+      "relatedLinks": [
+        "/baby-report",
+        "/guides/is-my-baby-eating-enough",
+        "/printable-feeding-log"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks",
+      "title": "What to Track in Your Newborn's First Weeks (and What to Skip)",
+      "intent": "Newborn tracking guide",
+      "role": "guide",
+      "primaryQueries": [
+        "what to track for newborn",
+        "newborn log what to write down",
+        "what to track first weeks baby",
+        "newborn feeding and diaper log",
+        "baby tracker for newborn first weeks"
+      ],
+      "relatedLinks": [
+        "/guides/why-track-baby-diapers",
+        "/guides/is-my-baby-eating-enough",
+        "/free-baby-feeding-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/why-track-baby-diapers",
+      "title": "Why Track Baby Diapers? What Counts and Colors Tell You",
+      "intent": "Diaper logging guide",
+      "role": "guide",
+      "primaryQueries": [
+        "why track baby diapers",
+        "should i track my baby's diapers",
+        "baby diaper log",
+        "track wet and dirty diapers newborn",
+        "why log baby poop color"
+      ],
+      "relatedLinks": [
+        "/diaper-tracker",
+        "/guides/baby-poop-color-chart",
+        "/guides/how-many-wet-and-dirty-diapers"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/why-track-baby-sleep",
+      "title": "Should You Track Your Baby's Sleep? What a Log Shows",
+      "intent": "Sleep logging guide",
+      "role": "guide",
+      "primaryQueries": [
+        "should i track my baby's sleep",
+        "baby sleep log",
+        "baby sleep tracker app naps and nights",
+        "how to track newborn sleep",
+        "baby sleep tracker without schedule"
+      ],
+      "relatedLinks": [
+        "/sleep-tracker",
+        "/guides/how-much-do-babies-sleep",
+        "/guides/should-you-wake-a-sleeping-baby-to-feed"
       ]
     },
     {
@@ -1924,6 +2032,114 @@
         "/es/guias/cuantas-horas-duermen-los-bebes",
         "/es/guias/horario-de-alimentacion-del-recien-nacido",
         "/es/guias/mi-bebe-come-lo-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/por-que-registrar-los-panales-del-bebe",
+      "title": "¿Por qué registrar los pañales del bebé? Qué dicen los conteos y los colores | Feed Flow",
+      "intent": "Guía del registro de pañales",
+      "role": "guide",
+      "primaryQueries": [
+        "por qué registrar los pañales del bebé",
+        "debo anotar los pañales de mi bebé",
+        "registro de pañales del bebé",
+        "cómo llevar la cuenta de pañales mojados y sucios del recién nacido",
+        "por qué anotar el color de la caca del bebé"
+      ],
+      "relatedLinks": [
+        "/es/registro-de-panales",
+        "/es/guias/color-de-la-caca-del-bebe",
+        "/es/guias/cuantos-panales-mojados-y-sucios"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/conviene-registrar-el-sueno-del-bebe",
+      "title": "¿Conviene registrar el sueño del bebé? Qué muestra un registro | Feed Flow",
+      "intent": "Guía del registro de sueño",
+      "role": "guide",
+      "primaryQueries": [
+        "debo registrar el sueño de mi bebé",
+        "registro de sueño del bebé",
+        "app para registrar siestas y noches del bebé",
+        "cómo registrar el sueño del recién nacido",
+        "registro de sueño del bebé sin horarios"
+      ],
+      "relatedLinks": [
+        "/es/sueno-del-bebe",
+        "/es/guias/cuantas-horas-duermen-los-bebes",
+        "/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/que-llevar-a-la-cita-con-el-pediatra",
+      "title": "Qué llevar a la cita del bebé con el pediatra | Feed Flow",
+      "intent": "Guía de la cita con el médico",
+      "role": "guide",
+      "primaryQueries": [
+        "qué llevar a la cita del bebé con el pediatra",
+        "qué llevar a la consulta del recién nacido",
+        "lista para la cita del bebé con el médico",
+        "preguntas para el pediatra del recién nacido",
+        "registro de tomas del bebé para enseñar al médico"
+      ],
+      "relatedLinks": [
+        "/es/informe-del-bebe",
+        "/es/guias/mi-bebe-come-lo-suficiente",
+        "/es/registro-de-tomas-para-imprimir"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/compartir-el-registro-del-bebe-con-tu-pareja",
+      "title": "Cómo compartir el registro del bebé con tu pareja o cuidador | Feed Flow",
+      "intent": "Guía para compartir",
+      "role": "guide",
+      "primaryQueries": [
+        "compartir registro de tomas del bebé con mi pareja",
+        "app de bebé para dos padres",
+        "app de bebé compartida con la niñera",
+        "registro de tomas del bebé para varios cuidadores",
+        "app para saber si ya comió el bebé"
+      ],
+      "relatedLinks": [
+        "/es/compartir-registro-de-tomas",
+        "/help/sharing-sync",
+        "/es/cuenta-regresiva-del-biberon"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/registrar-al-bebe-sin-ansiedad",
+      "title": "Cómo registrar a tu bebé sin ansiedad | Feed Flow",
+      "intent": "Guía del registro tranquilo",
+      "role": "guide",
+      "primaryQueries": [
+        "registrar las tomas del bebé causa ansiedad",
+        "app para registrar al bebé y ansiedad",
+        "es demasiado registrar todo del bebé",
+        "registrar al bebé sin estrés",
+        "debo dejar de registrar las tomas de mi bebé"
+      ],
+      "relatedLinks": [
+        "/es/guias/necesito-una-app-para-registrar-tomas",
+        "/es/app-gratis-para-registrar-tomas",
+        "/es/preguntas-frecuentes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/que-registrar-del-recien-nacido-primeras-semanas",
+      "title": "Qué registrar de tu recién nacido las primeras semanas (y qué dejar) | Feed Flow",
+      "intent": "Guía del registro del recién nacido",
+      "role": "guide",
+      "primaryQueries": [
+        "qué registrar de un recién nacido",
+        "qué anotar de un recién nacido",
+        "qué registrar las primeras semanas del bebé",
+        "registro de tomas y pañales del recién nacido",
+        "app para registrar al recién nacido las primeras semanas"
+      ],
+      "relatedLinks": [
+        "/es/guias/por-que-registrar-los-panales-del-bebe",
+        "/es/guias/mi-bebe-come-lo-suficiente",
+        "/es/app-gratis-para-registrar-tomas"
       ]
     },
     {
@@ -2820,6 +3036,114 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum",
+      "title": "Warum Windeln erfassen? Was Zahlen und Farben verraten",
+      "intent": "Ratgeber Windeln erfassen",
+      "role": "guide",
+      "primaryQueries": [
+        "warum windeln des babys aufschreiben",
+        "soll ich die windeln meines babys notieren",
+        "baby windel protokoll",
+        "nasse und schmutzige windeln neugeborenes erfassen",
+        "warum stuhlfarbe baby aufschreiben"
+      ],
+      "relatedLinks": [
+        "/de/windel-tracker",
+        "/de/ratgeber/stuhlfarbe-baby",
+        "/de/ratgeber/wie-viele-windeln-neugeborenes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-schlaf-aufschreiben",
+      "title": "Baby-Schlaf aufschreiben? Was ein Protokoll zeigt",
+      "intent": "Ratgeber Schlaf erfassen",
+      "role": "guide",
+      "primaryQueries": [
+        "soll ich den schlaf meines babys aufschreiben",
+        "baby schlafprotokoll",
+        "baby schlaf tracker app nickerchen und nächte",
+        "wie schlaf des neugeborenen erfassen",
+        "baby schlaf tracker ohne zeitplan"
+      ],
+      "relatedLinks": [
+        "/de/baby-schlaf-tracker",
+        "/de/ratgeber/wie-viel-schlafen-babys",
+        "/de/ratgeber/baby-zum-trinken-wecken"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/was-zum-kinderarzt-mitbringen",
+      "title": "Was du zum Termin beim Kinderarzt mitbringen solltest",
+      "intent": "Ratgeber Arzttermin",
+      "role": "guide",
+      "primaryQueries": [
+        "was zum kinderarzt termin baby mitbringen",
+        "u-untersuchung baby was mitnehmen",
+        "baby arzttermin checkliste",
+        "fragen an den kinderarzt neugeborenes",
+        "baby trinkprotokoll für den arzt"
+      ],
+      "relatedLinks": [
+        "/de/baby-bericht",
+        "/de/ratgeber/isst-mein-baby-genug",
+        "/de/trinkprotokoll-zum-ausdrucken"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/babyprotokoll-mit-partner-teilen",
+      "title": "Ein Baby-Protokoll mit Partner oder Betreuungsperson teilen",
+      "intent": "Ratgeber Teilen",
+      "role": "guide",
+      "primaryQueries": [
+        "babyprotokoll mit partner teilen",
+        "baby tracker app für zwei eltern",
+        "baby tracker mit nanny teilen",
+        "trinkprotokoll für mehrere betreuungspersonen",
+        "hat sie schon gegessen baby tracker"
+      ],
+      "relatedLinks": [
+        "/de/babyprotokoll-teilen",
+        "/help/sharing-sync",
+        "/de/flaschen-countdown"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-tracking-ohne-stress",
+      "title": "Dein Baby erfassen, ohne dass es dich ängstlich macht | Feed Flow",
+      "intent": "Ratgeber ruhig erfassen",
+      "role": "guide",
+      "primaryQueries": [
+        "macht baby tracking ängstlich",
+        "baby tracker app angst",
+        "ist es zu viel mein baby zu tracken",
+        "baby tracking ohne stress",
+        "soll ich aufhören die mahlzeiten meines babys aufzuschreiben"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/fuetter-tracker-sinnvoll",
+        "/de/kostenloser-baby-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/was-notieren-erste-wochen-neugeborenes",
+      "title": "Was du in den ersten Wochen mit deinem Neugeborenen erfassen solltest (und was nicht)",
+      "intent": "Ratgeber Neugeborenes erfassen",
+      "role": "guide",
+      "primaryQueries": [
+        "was bei neugeborenem notieren",
+        "neugeborenes protokoll was aufschreiben",
+        "was erfassen erste wochen baby",
+        "neugeborenes trink- und windelprotokoll",
+        "baby tracker für die ersten wochen"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/windeln-erfassen-warum",
+        "/de/ratgeber/isst-mein-baby-genug",
+        "/de/kostenloser-baby-tracker"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/de/ratgeber",
       "title": "Ratgeber für die Ernährung deines Babys | Feed Flow",
       "intent": "Ratgeber auf Deutsch",
@@ -3676,6 +4000,114 @@
         "/fr/guides/debuter-la-diversification",
         "/fr/guides/securite-lait-infantile",
         "/fr/allaitement-et-tirage"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/pourquoi-noter-les-couches-de-bebe",
+      "title": "Pourquoi noter les couches de bébé ? Ce que disent les nombres et les couleurs | Feed Flow",
+      "intent": "Guide du suivi des couches",
+      "role": "guide",
+      "primaryQueries": [
+        "pourquoi noter les couches de bébé",
+        "faut-il noter les couches de mon bébé",
+        "journal des couches de bébé",
+        "comment compter les couches mouillées et sales du nouveau-né",
+        "pourquoi noter la couleur des selles de bébé"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-des-couches",
+        "/fr/guides/couleur-des-selles-de-bebe",
+        "/fr/guides/couches-mouillees-et-sales-nouveau-ne"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/faut-il-suivre-le-sommeil-de-bebe",
+      "title": "Faut-il suivre le sommeil de bébé ? Ce que montre un journal | Feed Flow",
+      "intent": "Guide du suivi du sommeil",
+      "role": "guide",
+      "primaryQueries": [
+        "faut-il suivre le sommeil de mon bébé",
+        "journal du sommeil de bébé",
+        "appli sommeil bébé siestes et nuits",
+        "comment suivre le sommeil d’un nouveau-né",
+        "suivi du sommeil de bébé sans horaires"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-du-sommeil",
+        "/fr/guides/heures-de-sommeil-bebe",
+        "/fr/guides/reveiller-bebe-endormi-pour-manger"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/quoi-apporter-au-rendez-vous-chez-le-pediatre",
+      "title": "Qu’apporter au rendez-vous de bébé chez le pédiatre | Feed Flow",
+      "intent": "Guide de la consultation",
+      "role": "guide",
+      "primaryQueries": [
+        "qu’apporter au rendez-vous de bébé chez le pédiatre",
+        "qu’apporter à la consultation du nouveau-né",
+        "liste pour le rendez-vous de bébé chez le médecin",
+        "questions à poser au pédiatre pour un nouveau-né",
+        "journal des repas de bébé à montrer au médecin"
+      ],
+      "relatedLinks": [
+        "/fr/rapport-de-bebe",
+        "/fr/guides/mon-bebe-mange-t-il-assez",
+        "/fr/journal-repas-imprimable"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/partager-le-journal-de-bebe-avec-son-partenaire",
+      "title": "Partager le journal de bébé avec votre partenaire ou un autre aidant | Feed Flow",
+      "intent": "Guide du partage",
+      "role": "guide",
+      "primaryQueries": [
+        "partager le journal des repas de bébé avec mon partenaire",
+        "appli bébé pour deux parents",
+        "appli bébé partagée avec la nounou",
+        "journal des repas de bébé pour plusieurs personnes",
+        "appli pour savoir si bébé a déjà mangé"
+      ],
+      "relatedLinks": [
+        "/fr/partager-le-suivi-des-repas",
+        "/help/sharing-sync",
+        "/fr/compte-a-rebours-biberon"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/suivre-bebe-sans-angoisse",
+      "title": "Suivre votre bébé sans angoisse | Feed Flow",
+      "intent": "Guide du suivi serein",
+      "role": "guide",
+      "primaryQueries": [
+        "suivre les repas de bébé rend anxieux",
+        "appli de suivi bébé et anxiété",
+        "est-ce trop de tout noter pour bébé",
+        "suivre bébé sans stress",
+        "dois-je arrêter de noter les repas de mon bébé"
+      ],
+      "relatedLinks": [
+        "/fr/guides/faut-il-un-suivi-des-repas",
+        "/fr/suivi-repas-bebe-gratuit",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne",
+      "title": "Que noter les premières semaines du nouveau-né (et que laisser de côté) | Feed Flow",
+      "intent": "Guide du suivi du nouveau-né",
+      "role": "guide",
+      "primaryQueries": [
+        "que noter pour un nouveau-né",
+        "que noter dans le journal d’un nouveau-né",
+        "que suivre les premières semaines de bébé",
+        "journal des repas et couches du nouveau-né",
+        "appli de suivi pour nouveau-né premières semaines"
+      ],
+      "relatedLinks": [
+        "/fr/guides/pourquoi-noter-les-couches-de-bebe",
+        "/fr/guides/mon-bebe-mange-t-il-assez",
+        "/fr/suivi-repas-bebe-gratuit"
       ]
     },
     {
@@ -4537,6 +4969,114 @@
         "/pl/poradniki/rozszerzanie-diety",
         "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
         "/pl/karmienie-piersia-i-odciaganie"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/po-co-zapisywac-pieluszki",
+      "title": "Po co zapisywać pieluszki dziecka? Co mówią liczby i kolory",
+      "intent": "Poradnik o zapisywaniu pieluszek",
+      "role": "guide",
+      "primaryQueries": [
+        "po co zapisywać pieluszki dziecka",
+        "czy zapisywać pieluszki niemowlaka",
+        "dziennik pieluszek niemowlaka",
+        "zapisywanie mokrych i brudnych pieluszek noworodka",
+        "po co zapisywać kolor kupki dziecka"
+      ],
+      "relatedLinks": [
+        "/pl/dziennik-pieluszek",
+        "/pl/poradniki/kolor-kupki-niemowlaka",
+        "/pl/poradniki/ile-pieluszek-mokrych-i-brudnych"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-sledzic-sen-dziecka",
+      "title": "Czy zapisywać sen dziecka? Co pokazuje dziennik snu",
+      "intent": "Poradnik o zapisywaniu snu",
+      "role": "guide",
+      "primaryQueries": [
+        "czy zapisywać sen niemowlaka",
+        "dziennik snu niemowlaka",
+        "aplikacja do zapisywania drzemek i nocy dziecka",
+        "jak zapisywać sen noworodka",
+        "zapisywanie snu dziecka bez planu dnia"
+      ],
+      "relatedLinks": [
+        "/pl/sen-dziecka",
+        "/pl/poradniki/ile-spia-niemowleta",
+        "/pl/poradniki/budzic-spiace-dziecko-do-karmienia"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/co-zabrac-na-wizyte-u-pediatry",
+      "title": "Co zabrać na wizytę dziecka u pediatry",
+      "intent": "Poradnik o wizycie u lekarza",
+      "role": "guide",
+      "primaryQueries": [
+        "co zabrać na wizytę niemowlaka u pediatry",
+        "wizyta u pediatry noworodek co zabrać",
+        "lista na wizytę dziecka u lekarza",
+        "pytania do pediatry noworodek",
+        "dziennik karmienia dla lekarza"
+      ],
+      "relatedLinks": [
+        "/pl/raport-dziecka",
+        "/pl/poradniki/czy-dziecko-sie-najada",
+        "/pl/dziennik-karmienia-do-druku"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/wspolny-dziennik-dziecka-z-partnerem",
+      "title": "Wspólny dziennik dziecka z partnerem lub opiekunem",
+      "intent": "Poradnik o udostępnianiu",
+      "role": "guide",
+      "primaryQueries": [
+        "wspólny dziennik karmienia dla rodziców",
+        "aplikacja dla niemowlaka dla dwojga rodziców",
+        "aplikacja do karmienia z nianią",
+        "dziennik karmienia dla wielu opiekunów",
+        "czy dziecko jadło aplikacja"
+      ],
+      "relatedLinks": [
+        "/pl/wspolny-dziennik-karmien",
+        "/help/sharing-sync",
+        "/pl/odliczanie-butelki"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/zapisywanie-dziecka-bez-leku",
+      "title": "Zapisywanie dziecka bez lęku | Feed Flow",
+      "intent": "Poradnik o spokojnym zapisywaniu",
+      "role": "guide",
+      "primaryQueries": [
+        "czy zapisywanie karmień dziecka powoduje lęk",
+        "aplikacja dla niemowlaka a niepokój",
+        "czy za dużo zapisuję dziecko",
+        "zapisywanie dziecka bez stresu",
+        "czy przestać zapisywać karmienia dziecka"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/czy-warto-zapisywac-karmienia",
+        "/pl/bezplatny-dziennik-karmienia",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka",
+      "title": "Co zapisywać w pierwszych tygodniach noworodka (a co pominąć)",
+      "intent": "Poradnik o zapisywaniu u noworodka",
+      "role": "guide",
+      "primaryQueries": [
+        "co zapisywać u noworodka",
+        "dziennik noworodka co zapisywać",
+        "co zapisywać w pierwszych tygodniach życia dziecka",
+        "dziennik karmień i pieluszek noworodka",
+        "aplikacja dla noworodka pierwsze tygodnie"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/po-co-zapisywac-pieluszki",
+        "/pl/poradniki/czy-dziecko-sie-najada",
+        "/pl/bezplatny-dziennik-karmienia"
       ]
     },
     {
@@ -5450,6 +5990,114 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/pt/guias/por-que-registrar-as-fraldas-do-bebe",
+      "title": "Por que registrar as fraldas do bebê? O que contagens e cores dizem | Feed Flow",
+      "intent": "Guia do registro de fraldas",
+      "role": "guide",
+      "primaryQueries": [
+        "por que registrar as fraldas do bebê",
+        "devo anotar as fraldas do meu bebê",
+        "registro de fraldas do bebê",
+        "como anotar fraldas molhadas e sujas do recém-nascido",
+        "por que anotar a cor do cocô do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/controle-de-fraldas",
+        "/pt/guias/cor-do-coco-do-bebe",
+        "/pt/guias/quantas-fraldas-molhadas-e-sujas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-registrar-o-sono-do-bebe",
+      "title": "Vale a pena registrar o sono do bebê? O que um registro mostra | Feed Flow",
+      "intent": "Guia do registro de sono",
+      "role": "guide",
+      "primaryQueries": [
+        "devo registrar o sono do meu bebê",
+        "registro de sono do bebê",
+        "app de sono do bebê com sonecas e noites",
+        "como registrar o sono do recém-nascido",
+        "app de sono do bebê sem rotina"
+      ],
+      "relatedLinks": [
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/guias/quantas-horas-bebe-dorme",
+        "/pt/guias/acordar-bebe-dormindo-para-mamar"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/o-que-levar-na-consulta-do-pediatra",
+      "title": "O que levar na consulta do bebê com o pediatra | Feed Flow",
+      "intent": "Guia da consulta médica",
+      "role": "guide",
+      "primaryQueries": [
+        "o que levar na consulta do bebê com o pediatra",
+        "o que levar na consulta do recém-nascido",
+        "lista para consulta do bebê com o médico",
+        "perguntas para fazer ao pediatra do recém-nascido",
+        "registro de mamadas do bebê para mostrar ao médico"
+      ],
+      "relatedLinks": [
+        "/pt/relatorio-do-bebe",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+        "/pt/diario-alimentar-para-imprimir"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/compartilhar-registro-do-bebe-com-parceiro",
+      "title": "Como compartilhar o registro do bebê com o parceiro ou cuidador | Feed Flow",
+      "intent": "Guia de compartilhamento",
+      "role": "guide",
+      "primaryQueries": [
+        "compartilhar registro de mamadas do bebê com o parceiro",
+        "app de bebê para os dois pais",
+        "app de bebê compartilhado com a babá",
+        "registro de mamadas do bebê para vários cuidadores",
+        "app para saber se o bebê já comeu"
+      ],
+      "relatedLinks": [
+        "/pt/compartilhar-registro-bebe",
+        "/help/sharing-sync",
+        "/pt/contagem-regressiva-mamadeira"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/acompanhar-o-bebe-sem-ansiedade",
+      "title": "Como acompanhar o seu bebê sem ansiedade | Feed Flow",
+      "intent": "Guia do registro tranquilo",
+      "role": "guide",
+      "primaryQueries": [
+        "registrar mamadas do bebê causa ansiedade",
+        "app de bebê e ansiedade",
+        "é demais registrar tudo do bebê",
+        "acompanhar o bebê sem estresse",
+        "devo parar de registrar as mamadas do meu bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/vale-a-pena-usar-app-de-mamadas",
+        "/pt/app-gratis-alimentacao-bebe",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido",
+      "title": "O que registrar nas primeiras semanas do recém-nascido (e o que deixar de lado) | Feed Flow",
+      "intent": "Guia do registro do recém-nascido",
+      "role": "guide",
+      "primaryQueries": [
+        "o que registrar de um recém-nascido",
+        "o que anotar do recém-nascido",
+        "o que registrar nas primeiras semanas do bebê",
+        "registro de mamadas e fraldas do recém-nascido",
+        "app para registrar o recém-nascido nas primeiras semanas"
+      ],
+      "relatedLinks": [
+        "/pt/guias/por-que-registrar-as-fraldas-do-bebe",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+        "/pt/app-gratis-alimentacao-bebe"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/pt/guias",
       "title": "Guias para alimentar seu bebê | Feed Flow",
       "intent": "Guias em português",
@@ -6358,6 +7006,114 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/it/guide/perche-registrare-i-pannolini",
+      "title": "Perché registrare i pannolini? Cosa dicono conteggi e colori",
+      "intent": "Guida alla registrazione dei pannolini",
+      "role": "guide",
+      "primaryQueries": [
+        "perché registrare i pannolini del neonato",
+        "devo annotare i pannolini del mio bambino",
+        "registro pannolini neonato",
+        "annotare pannolini bagnati e sporchi neonato",
+        "perché annotare il colore della cacca del neonato"
+      ],
+      "relatedLinks": [
+        "/it/tracker-pannolini",
+        "/it/guide/colore-cacca-neonato",
+        "/it/guide/quanti-pannolini-bagnati-e-sporchi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/registrare-il-sonno-del-neonato",
+      "title": "Conviene registrare il sonno del neonato? Cosa mostra un registro",
+      "intent": "Guida alla registrazione del sonno",
+      "role": "guide",
+      "primaryQueries": [
+        "devo registrare il sonno del mio bambino",
+        "registro del sonno neonato",
+        "app sonno neonato pisolini e notti",
+        "come registrare il sonno del neonato",
+        "registro del sonno bambino senza orari"
+      ],
+      "relatedLinks": [
+        "/it/registro-del-sonno",
+        "/it/guide/quanto-dormono-i-neonati",
+        "/it/guide/svegliare-neonato-che-dorme-per-poppata"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cosa-portare-alla-visita-dal-pediatra",
+      "title": "Cosa portare alla visita dal pediatra del tuo bambino",
+      "intent": "Guida alla visita dal medico",
+      "role": "guide",
+      "primaryQueries": [
+        "cosa portare alla visita dal pediatra neonato",
+        "visita pediatrica neonato cosa portare",
+        "lista visita dal pediatra bambino",
+        "domande da fare al pediatra neonato",
+        "diario poppate da mostrare al pediatra"
+      ],
+      "relatedLinks": [
+        "/it/report-del-bambino",
+        "/it/guide/il-mio-bambino-mangia-abbastanza",
+        "/it/diario-poppate-stampabile"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/condividere-il-diario-del-bambino",
+      "title": "Condividere il diario del bambino con il partner o chi lo accudisce",
+      "intent": "Guida alla condivisione",
+      "role": "guide",
+      "primaryQueries": [
+        "condividere diario poppate con il partner",
+        "app neonato per due genitori",
+        "app neonato condivisa con la tata",
+        "diario poppate per più persone",
+        "ha mangiato app neonato"
+      ],
+      "relatedLinks": [
+        "/it/condividere-diario-poppate",
+        "/help/sharing-sync",
+        "/it/conto-alla-rovescia-biberon"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/monitorare-il-bambino-senza-ansia",
+      "title": "Registrare i dati del tuo bambino senza ansia | Feed Flow",
+      "intent": "Guida alla registrazione serena",
+      "role": "guide",
+      "primaryQueries": [
+        "registrare le poppate del neonato causa ansia",
+        "app neonato ansia",
+        "registrare troppo il mio bambino",
+        "monitorare il bambino senza stress",
+        "devo smettere di registrare le poppate del mio bambino"
+      ],
+      "relatedLinks": [
+        "/it/guide/serve-un-tracker-delle-poppate",
+        "/it/app-poppate-neonato-gratis",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cosa-registrare-prime-settimane-neonato",
+      "title": "Cosa registrare nelle prime settimane del neonato (e cosa saltare)",
+      "intent": "Guida alla registrazione del neonato",
+      "role": "guide",
+      "primaryQueries": [
+        "cosa registrare per un neonato",
+        "registro neonato cosa scrivere",
+        "cosa annotare prime settimane bambino",
+        "registro poppate e pannolini neonato",
+        "app per le prime settimane del neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/perche-registrare-i-pannolini",
+        "/it/guide/il-mio-bambino-mangia-abbastanza",
+        "/it/app-poppate-neonato-gratis"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/it/guide",
       "title": "Guide per alimentare il tuo bambino | Feed Flow",
       "intent": "Guide in italiano",
@@ -7214,6 +7970,114 @@
         "/sv/guider/borja-med-fast-foda",
         "/sv/guider/sakerhet-med-ersattning",
         "/sv/amning-och-pumpning"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/varfor-logga-bebisens-blojor",
+      "title": "Varför logga bebisens blöjor? Vad antal och färger säger",
+      "intent": "Guide om blöjloggning",
+      "role": "guide",
+      "primaryQueries": [
+        "varför logga bebisens blöjor",
+        "ska jag skriva ner bebisens blöjor",
+        "blöjlogg bebis",
+        "logga blöta och bajsblöjor nyfödd",
+        "varför skriva ner färgen på bebisens bajs"
+      ],
+      "relatedLinks": [
+        "/sv/blojloggning",
+        "/sv/guider/bebisbajs-farg",
+        "/sv/guider/hur-manga-blojor-nyfodd"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/ska-man-logga-bebisens-somn",
+      "title": "Ska du logga bebisens sömn? Vad en logg visar",
+      "intent": "Guide om sömnloggning",
+      "role": "guide",
+      "primaryQueries": [
+        "ska jag logga bebisens sömn",
+        "sömnlogg bebis",
+        "app för bebisens tupplurar och nätter",
+        "hur loggar man nyföddas sömn",
+        "bebisens sömn utan schema"
+      ],
+      "relatedLinks": [
+        "/sv/somnloggning",
+        "/sv/guider/hur-mycket-sover-bebisar",
+        "/sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/vad-ta-med-till-barnlakaren",
+      "title": "Vad du ska ta med till bebisens besök hos barnläkaren",
+      "intent": "Guide om läkarbesök",
+      "role": "guide",
+      "primaryQueries": [
+        "vad ska man ta med till barnläkaren bebis",
+        "nyfödd besök barnläkare vad ta med",
+        "checklista läkarbesök bebis",
+        "frågor att ställa barnläkaren nyfödd",
+        "matningslogg att visa läkaren"
+      ],
+      "relatedLinks": [
+        "/sv/bebisrapport",
+        "/sv/guider/ater-bebisen-tillrackligt",
+        "/sv/utskrivbar-matningslogg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/dela-bebisloggen-med-partner",
+      "title": "Dela bebisloggen med din partner eller omsorgsperson",
+      "intent": "Guide om delning",
+      "role": "guide",
+      "primaryQueries": [
+        "dela bebisens matningslogg med partner",
+        "bebisapp för två föräldrar",
+        "bebisapp delad med barnvakt",
+        "matningslogg för flera omsorgspersoner",
+        "har hon ätit bebisapp"
+      ],
+      "relatedLinks": [
+        "/sv/dela-matningsloggen",
+        "/help/sharing-sync",
+        "/sv/nedrakning-for-flaskor"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/logga-bebisen-utan-oro",
+      "title": "Logga bebisen utan oro | Feed Flow",
+      "intent": "Guide om lugn loggning",
+      "role": "guide",
+      "primaryQueries": [
+        "orsakar loggning av bebisens matning oro",
+        "bebisapp oro",
+        "loggar jag min bebis för mycket",
+        "logga bebisen utan stress",
+        "ska jag sluta logga bebisens måltider"
+      ],
+      "relatedLinks": [
+        "/sv/guider/behover-du-en-matningslogg",
+        "/sv/gratis-matningslogg-for-bebis",
+        "/sv/vanliga-fragor"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/vad-logga-nyfodd-forsta-veckorna",
+      "title": "Vad du ska logga de första veckorna med en nyfödd (och vad du kan hoppa över)",
+      "intent": "Guide om loggning av nyfödda",
+      "role": "guide",
+      "primaryQueries": [
+        "vad ska man logga för en nyfödd",
+        "nyfödd logg vad ska jag skriva ner",
+        "vad logga första veckorna bebis",
+        "logg för nyföddas måltider och blöjor",
+        "bebisapp för nyfödd första veckorna"
+      ],
+      "relatedLinks": [
+        "/sv/guider/varfor-logga-bebisens-blojor",
+        "/sv/guider/ater-bebisen-tillrackligt",
+        "/sv/gratis-matningslogg-for-bebis"
       ]
     },
     {
@@ -8127,6 +8991,114 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/nl/gidsen/waarom-luiers-bijhouden",
+      "title": "Waarom luiers bijhouden? Wat aantallen en kleuren je vertellen",
+      "intent": "Gids luiers bijhouden",
+      "role": "guide",
+      "primaryQueries": [
+        "waarom luiers van baby bijhouden",
+        "moet ik de luiers van mijn baby bijhouden",
+        "luierlogboek baby",
+        "natte en vieze luiers pasgeborene bijhouden",
+        "waarom kleur babypoep noteren"
+      ],
+      "relatedLinks": [
+        "/nl/luiertracker",
+        "/nl/gidsen/babypoep-kleuren",
+        "/nl/gidsen/natte-en-vieze-luiers-baby"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/slaap-baby-bijhouden",
+      "title": "Moet je de slaap van je baby bijhouden? Wat een logboek laat zien",
+      "intent": "Gids slaap bijhouden",
+      "role": "guide",
+      "primaryQueries": [
+        "moet ik de slaap van mijn baby bijhouden",
+        "baby slaaplogboek",
+        "baby slaaptracker app dutjes en nachten",
+        "slaap pasgeborene bijhouden",
+        "slaaptracker baby zonder schema"
+      ],
+      "relatedLinks": [
+        "/nl/slaap-bijhouden",
+        "/nl/gidsen/hoeveel-uur-slaapt-een-baby",
+        "/nl/gidsen/baby-wakker-maken-voor-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wat-meenemen-naar-de-kinderarts",
+      "title": "Wat neem je mee naar het bezoek aan de kinderarts van je baby?",
+      "intent": "Gids doktersbezoek",
+      "role": "guide",
+      "primaryQueries": [
+        "wat meenemen naar de kinderarts baby",
+        "consultatiebureau pasgeborene wat meenemen",
+        "baby doktersbezoek checklist",
+        "vragen aan de kinderarts pasgeborene",
+        "voedingslogboek baby voor de arts"
+      ],
+      "relatedLinks": [
+        "/nl/babyrapport",
+        "/nl/gidsen/eet-mijn-baby-genoeg",
+        "/nl/voedingslogboek-printen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/babylogboek-delen-met-partner",
+      "title": "Een babylogboek delen met je partner of verzorger",
+      "intent": "Gids delen",
+      "role": "guide",
+      "primaryQueries": [
+        "babylogboek delen met partner",
+        "babytracker app voor twee ouders",
+        "babytracker delen met nanny",
+        "voedingslogboek voor meerdere verzorgers",
+        "heeft ze gegeten babytracker"
+      ],
+      "relatedLinks": [
+        "/nl/voedingslogboek-delen",
+        "/help/sharing-sync",
+        "/nl/flesaftelling"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-bijhouden-zonder-stress",
+      "title": "Je baby bijhouden zonder angst | Feed Flow",
+      "intent": "Gids rustig bijhouden",
+      "role": "guide",
+      "primaryQueries": [
+        "maakt baby bijhouden onrustig",
+        "babytracker app angst",
+        "is mijn baby bijhouden te veel",
+        "baby bijhouden zonder stress",
+        "moet ik stoppen met de voedingen van mijn baby bijhouden"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/voedingstracker-baby-nodig",
+        "/nl/gratis-babytracker-voeding",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene",
+      "title": "Wat houd je bij in de eerste weken van je pasgeborene (en wat sla je over)",
+      "intent": "Gids pasgeborene bijhouden",
+      "role": "guide",
+      "primaryQueries": [
+        "wat bijhouden pasgeborene",
+        "pasgeborene logboek wat opschrijven",
+        "wat bijhouden eerste weken baby",
+        "voedings- en luierlogboek pasgeborene",
+        "babytracker voor de eerste weken"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/waarom-luiers-bijhouden",
+        "/nl/gidsen/eet-mijn-baby-genoeg",
+        "/nl/gratis-babytracker-voeding"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/nl/gidsen",
       "title": "Gidsen over het voeden van je baby | Feed Flow",
       "intent": "Gidsen in het Nederlands",
@@ -8988,6 +9960,114 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/no/guider/hvorfor-logge-babyens-bleier",
+      "title": "Hvorfor logge babyens bleier? Hva antall og farger forteller",
+      "intent": "Guide: bleielogging",
+      "role": "guide",
+      "primaryQueries": [
+        "hvorfor logge babyens bleier",
+        "bør jeg skrive ned bleiene til babyen",
+        "bleielogg baby",
+        "logge våte og skitne bleier nyfødt",
+        "hvorfor skrive ned farge på babybæsj"
+      ],
+      "relatedLinks": [
+        "/no/bleielogg",
+        "/no/guider/farger-pa-babybaesj",
+        "/no/guider/vate-og-skitne-bleier"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/bor-du-logge-babyens-sovn",
+      "title": "Bør du logge babyens søvn? Hva en logg viser",
+      "intent": "Guide: søvnlogging",
+      "role": "guide",
+      "primaryQueries": [
+        "bør jeg logge babyens søvn",
+        "søvnlogg baby",
+        "app for babyens lurer og netter",
+        "hvordan logge nyfødtes søvn",
+        "babysøvn uten tidsplan"
+      ],
+      "relatedLinks": [
+        "/no/sovnlogg",
+        "/no/guider/hvor-mye-sover-babyer",
+        "/no/guider/vekke-sovende-nyfodt-for-mating"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hva-ta-med-til-barnelegen",
+      "title": "Hva du bør ta med til babyens time hos barnelegen",
+      "intent": "Guide: legetime",
+      "role": "guide",
+      "primaryQueries": [
+        "hva ta med til barnelegen baby",
+        "nyfødt time hos barnelegen hva ta med",
+        "sjekkliste legetime baby",
+        "spørsmål å stille barnelegen nyfødt",
+        "matlogg å vise legen"
+      ],
+      "relatedLinks": [
+        "/no/babyrapport",
+        "/no/guider/spiser-babyen-nok",
+        "/no/utskrivbart-skjema-nyfodt"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/dele-babyloggen-med-partner",
+      "title": "Dele babyloggen med partneren eller omsorgspersonen din",
+      "intent": "Guide: deling",
+      "role": "guide",
+      "primaryQueries": [
+        "dele babyens matlogg med partner",
+        "babytracker for to foreldre",
+        "babytracker delt med barnevakt",
+        "matlogg for flere omsorgspersoner",
+        "har hun spist babytracker"
+      ],
+      "relatedLinks": [
+        "/no/del-loggen",
+        "/help/sharing-sync",
+        "/no/flaskenedtelling"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/logge-baby-uten-bekymring",
+      "title": "Logge babyen uten bekymring | Feed Flow",
+      "intent": "Guide: rolig logging",
+      "role": "guide",
+      "primaryQueries": [
+        "gir logging av babyens mating bekymring",
+        "babytracker angst",
+        "logger jeg babyen for mye",
+        "logge baby uten stress",
+        "bør jeg slutte å logge babyens måltider"
+      ],
+      "relatedLinks": [
+        "/no/guider/trenger-du-babyapp-for-mating",
+        "/no/gratis-babytracker",
+        "/no/sporsmal-og-svar"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hva-logge-nyfodt-forste-ukene",
+      "title": "Hva du bør logge de første ukene med en nyfødt (og hva du kan hoppe over)",
+      "intent": "Guide: logging av nyfødte",
+      "role": "guide",
+      "primaryQueries": [
+        "hva bør man logge for en nyfødt",
+        "nyfødt logg hva skrive ned",
+        "hva logge første ukene baby",
+        "logg for nyfødtes måltider og bleier",
+        "babytracker for nyfødt første ukene"
+      ],
+      "relatedLinks": [
+        "/no/guider/hvorfor-logge-babyens-bleier",
+        "/no/guider/spiser-babyen-nok",
+        "/no/gratis-babytracker"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/no/guider",
       "title": "Guider om å gi babyen mat | Feed Flow",
       "intent": "Guider på norsk",
@@ -9846,6 +10926,114 @@
         "/da/guider/start-med-fast-foede",
         "/da/guider/modermaelkserstatning-sikkerhed",
         "/da/amning-og-pumpning"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvorfor-logge-babys-bleer",
+      "title": "Hvorfor logge din babys bleer? Hvad antal og farver fortæller",
+      "intent": "Guide til blelogning",
+      "role": "guide",
+      "primaryQueries": [
+        "hvorfor logge babys bleer",
+        "skal jeg registrere min babys bleer",
+        "baby blelog",
+        "registrer våde og beskidte bleer nyfødt",
+        "hvorfor skrive babys afføring ned"
+      ],
+      "relatedLinks": [
+        "/da/blesporing",
+        "/da/guider/babys-afforing-farver",
+        "/da/guider/vaade-og-beskidte-bleer"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/skal-du-logge-babys-soevn",
+      "title": "Skal du logge din babys søvn? Hvad en log viser",
+      "intent": "Guide til søvnlogning",
+      "role": "guide",
+      "primaryQueries": [
+        "skal jeg logge min babys søvn",
+        "baby søvnlog",
+        "babytracker app lure og nætter",
+        "hvordan logger man en nyfødts søvn",
+        "søvnregistrering baby uden rytme"
+      ],
+      "relatedLinks": [
+        "/da/sovnsporing",
+        "/da/guider/hvor-meget-sover-babyer",
+        "/da/guider/skal-man-vaekke-en-sovende-baby-for-at-give-mad"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-have-med-til-boernelaegen",
+      "title": "Hvad du skal have med til din babys besøg hos børnelægen",
+      "intent": "Guide til lægebesøget",
+      "role": "guide",
+      "primaryQueries": [
+        "hvad skal jeg have med til babys lægebesøg",
+        "nyfødt børnelæge hvad skal jeg have med",
+        "tjekliste til baby lægebesøg",
+        "spørgsmål til børnelægen nyfødt",
+        "baby måltidslog til lægen"
+      ],
+      "relatedLinks": [
+        "/da/babyrapport",
+        "/da/guider/spiser-min-baby-nok",
+        "/da/printbar-maaltidslog"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/del-babyens-log-med-din-partner",
+      "title": "Del babyens log med din partner eller omsorgsperson",
+      "intent": "Guide til deling",
+      "role": "guide",
+      "primaryQueries": [
+        "del baby måltidslog med partner",
+        "babytracker app til to forældre",
+        "babytracker delt med barnepige",
+        "baby måltidslog til flere omsorgspersoner",
+        "har hun spist babytracker"
+      ],
+      "relatedLinks": [
+        "/da/delt-maaltidslog",
+        "/help/sharing-sync",
+        "/da/flaske-nedtaelling"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/babytracking-uden-uro",
+      "title": "Log din babys dag uden uro | Feed Flow",
+      "intent": "Guide til roligt at logge",
+      "role": "guide",
+      "primaryQueries": [
+        "giver det angst at logge babys måltider",
+        "babytracker app angst",
+        "er det for meget at logge min baby",
+        "babytracking uden stress",
+        "skal jeg holde op med at logge babys måltider"
+      ],
+      "relatedLinks": [
+        "/da/guider/skal-du-bruge-en-fodringstracker",
+        "/da/gratis-maaltidstracker",
+        "/da/sporgsmal-og-svar"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-logge-de-foerste-uger",
+      "title": "Hvad du skal logge de første uger med en nyfødt (og hvad du kan springe over)",
+      "intent": "Guide til logning af nyfødte",
+      "role": "guide",
+      "primaryQueries": [
+        "hvad skal jeg logge for en nyfødt",
+        "nyfødt log hvad skal man skrive ned",
+        "hvad skal man registrere de første uger baby",
+        "nyfødt måltids- og blelog",
+        "babytracker til nyfødt de første uger"
+      ],
+      "relatedLinks": [
+        "/da/guider/hvorfor-logge-babys-bleer",
+        "/da/guider/spiser-min-baby-nok",
+        "/da/gratis-maaltidstracker"
       ]
     },
     {
@@ -10751,6 +11939,114 @@
         "/fi/oppaat/d-vitamiini-vauvalle",
         "/fi/korvikeruokinta",
         "/fi/vauvan-terveys"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/miksi-seurata-vauvan-vaippoja",
+      "title": "Miksi seurata vauvan vaippoja? Mitä määrät ja värit kertovat",
+      "intent": "Vaippakirjauksen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "miksi seurata vauvan vaippoja",
+        "pitäisikö vauvan vaippoja kirjata",
+        "vauvan vaippaloki",
+        "märkien ja kakkavaippojen kirjaus vastasyntyneellä",
+        "miksi kirjata vauvan kakan väri"
+      ],
+      "relatedLinks": [
+        "/fi/vaippaseuranta",
+        "/fi/oppaat/vauvan-kakan-vari",
+        "/fi/oppaat/vastasyntyneen-vaippojen-maara"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-vauvan-unta",
+      "title": "Kannattaako vauvan unta seurata? Mitä kirjaus näyttää",
+      "intent": "Unikirjauksen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "kannattaako vauvan unta seurata",
+        "vauvan unipäiväkirja",
+        "vauvasovellus päiväunet ja yöt",
+        "miten seurata vastasyntyneen unta",
+        "vauvan unen seuranta ilman aikataulua"
+      ],
+      "relatedLinks": [
+        "/fi/unenseuranta",
+        "/fi/oppaat/paljonko-vauva-nukkuu",
+        "/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/mita-ottaa-mukaan-lastenlaakarille",
+      "title": "Mitä ottaa mukaan vauvan käynnille lastenlääkärillä",
+      "intent": "Lääkärikäynnin opas",
+      "role": "guide",
+      "primaryQueries": [
+        "mitä ottaa mukaan vauvan lääkärikäynnille",
+        "vastasyntyneen lastenlääkärikäynti mitä ottaa mukaan",
+        "vauvan lääkärikäynnin tarkistuslista",
+        "kysymyksiä lastenlääkärille vastasyntyneestä",
+        "vauvan syöttöloki lääkärille näytettäväksi"
+      ],
+      "relatedLinks": [
+        "/fi/vauvaraportti",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi",
+        "/fi/tulostettava-syottoloki"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa",
+      "title": "Vauvan lokin jakaminen kumppanin tai hoitajan kanssa",
+      "intent": "Jakamisen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "jaa vauvan syöttöloki kumppanin kanssa",
+        "vauvasovellus kahdelle vanhemmalle",
+        "vauvaseuranta jaettuna lapsenvahdin kanssa",
+        "vauvan syöttöloki usealle hoitajalle",
+        "söikö hän vauvasovellus"
+      ],
+      "relatedLinks": [
+        "/fi/jaa-syottoloki-kumppanin-kanssa",
+        "/help/sharing-sync",
+        "/fi/pullon-ajastin"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauvan-seuranta-ilman-ahdistusta",
+      "title": "Vauvan seuranta ilman ahdistusta | Feed Flow",
+      "intent": "Rauhallisen seurannan opas",
+      "role": "guide",
+      "primaryQueries": [
+        "aiheuttaako vauvan syöttöjen seuranta ahdistusta",
+        "vauvasovellus ahdistus",
+        "onko vauvan seuraaminen liikaa",
+        "vauvan seuranta ilman stressiä",
+        "pitäisikö lopettaa vauvan syöttöjen seuranta"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/kannattaako-seurata-syottoja",
+        "/fi/ilmainen-vauvan-syottoseuranta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina",
+      "title": "Mitä seurata vastasyntyneen ensimmäisinä viikkoina (ja mitä jättää väliin)",
+      "intent": "Vastasyntyneen seurannan opas",
+      "role": "guide",
+      "primaryQueries": [
+        "mitä seurata vastasyntyneestä",
+        "vastasyntyneen loki mitä kirjata ylös",
+        "mitä seurata vauvan ensimmäisinä viikkoina",
+        "vastasyntyneen syöttö- ja vaippaloki",
+        "vauvasovellus vastasyntyneen ensimmäisille viikoille"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/miksi-seurata-vauvan-vaippoja",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi",
+        "/fi/ilmainen-vauvan-syottoseuranta"
       ]
     },
     {
