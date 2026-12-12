@@ -239,80 +239,131 @@
     },
     {
       "url": "https://tryfeedflow.app/compare",
-      "title": "Choosing a Baby Feeding Tracker App: Core Differences",
+      "title": "Best Baby Tracker App for iPhone: Honest Comparison",
       "intent": "Choosing a baby tracker",
       "role": "hub",
       "primaryQueries": [
+        "best baby tracker app",
         "best baby feeding tracker app",
-        "best baby tracker app 2026",
+        "best baby tracker app iPhone 2026",
         "baby tracker app comparison",
         "combo feeding app"
       ],
       "relatedLinks": [
         "/compare/huckleberry",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/formula-feeding",
-        "/breastfeeding-pumping"
+        "/questions"
       ]
     },
     {
       "url": "https://tryfeedflow.app/compare/huckleberry",
-      "title": "Feed Flow or Huckleberry? Core Differences",
+      "title": "Huckleberry Alternative? Feed Flow vs Huckleberry",
       "intent": "Feed Flow and Huckleberry",
       "role": "hub",
       "primaryQueries": [
         "Huckleberry alternative",
         "Feed Flow vs Huckleberry",
-        "Huckleberry vs baby tracker"
+        "Huckleberry vs baby tracker",
+        "apps like Huckleberry"
       ],
       "relatedLinks": [
         "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/formula-feeding",
-        "/breastfeeding-pumping"
+        "/questions"
       ]
     },
     {
       "url": "https://tryfeedflow.app/compare/baby-tracker-nighp",
-      "title": "Feed Flow or Baby Tracker (Nighp)? Core Differences",
+      "title": "Baby Tracker Alternative? Feed Flow vs Baby Tracker (Nighp)",
       "intent": "Feed Flow and Baby Tracker (Nighp)",
       "role": "hub",
       "primaryQueries": [
         "Baby Tracker Nighp alternative",
+        "Baby Tracker newborn log alternative",
         "baby tracker app without ads"
       ],
       "relatedLinks": [
         "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/formula-feeding",
-        "/breastfeeding-pumping"
+        "/questions"
       ]
     },
     {
       "url": "https://tryfeedflow.app/compare/nara-baby",
-      "title": "Feed Flow or Nara Baby? Core Differences",
+      "title": "Nara Baby Alternative? Feed Flow vs Nara Baby",
       "intent": "Feed Flow and Nara Baby",
       "role": "hub",
       "primaryQueries": [
         "Nara Baby alternative",
-        "Nara vs Feed Flow"
+        "Nara vs Feed Flow",
+        "apps like Nara Baby"
       ],
       "relatedLinks": [
         "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/formula-feeding",
-        "/breastfeeding-pumping"
+        "/questions"
       ]
     },
     {
       "url": "https://tryfeedflow.app/compare/baby-daybook",
-      "title": "Feed Flow or Baby Daybook? Core Differences",
+      "title": "Baby Daybook Alternative? Feed Flow vs Baby Daybook",
       "intent": "Feed Flow and Baby Daybook",
       "role": "hub",
       "primaryQueries": [
         "Baby Daybook alternative",
-        "Baby Daybook vs Feed Flow"
+        "Baby Daybook vs Feed Flow",
+        "apps like Baby Daybook"
       ],
       "relatedLinks": [
         "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/formula-feeding",
-        "/breastfeeding-pumping"
+        "/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/compare/glow-baby",
+      "title": "Glow Baby Alternative? Feed Flow vs Glow Baby",
+      "intent": "Feed Flow and Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "Glow Baby alternative",
+        "Glow Baby vs Feed Flow",
+        "apps like Glow Baby"
+      ],
+      "relatedLinks": [
+        "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
+        "/formula-feeding",
+        "/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/compare/sprout-baby",
+      "title": "Sprout Baby Alternative? Feed Flow vs Sprout Baby",
+      "intent": "Feed Flow and Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "Sprout Baby alternative",
+        "Sprout Baby vs Feed Flow",
+        "apps like Sprout Baby"
+      ],
+      "relatedLinks": [
+        "/compare",
+        "/sleep-tracker",
+        "/diaper-tracker",
+        "/formula-feeding",
+        "/questions"
       ]
     },
     {
@@ -1079,83 +1130,129 @@
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/baby-daybook",
-      "title": "¿Feed Flow o Baby Daybook? Diferencias principales",
+      "title": "¿Alternativa a Baby Daybook? Feed Flow frente a Baby Daybook",
       "intent": "Feed Flow y Baby Daybook",
       "role": "hub",
       "primaryQueries": [
         "alternativa a Baby Daybook",
         "Baby Daybook vs Feed Flow",
-        "Baby Daybook o Feed Flow"
+        "apps como Baby Daybook"
       ],
       "relatedLinks": [
         "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/preguntas-frecuentes"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/baby-tracker-nighp",
-      "title": "¿Feed Flow o Baby Tracker (Nighp)? Diferencias",
+      "title": "¿Alternativa a Baby Tracker? Feed Flow frente a Baby Tracker (Nighp)",
       "intent": "Feed Flow y Baby Tracker (Nighp)",
       "role": "hub",
       "primaryQueries": [
         "alternativa a Baby Tracker Nighp",
-        "app de registro para bebés sin anuncios",
-        "Baby Tracker o Feed Flow"
+        "alternativa a Baby Tracker newborn log",
+        "app de registro para bebés sin anuncios"
       ],
       "relatedLinks": [
         "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/preguntas-frecuentes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/comparar/glow-baby",
+      "title": "¿Alternativa a Glow Baby? Feed Flow frente a Glow Baby",
+      "intent": "Feed Flow y Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a Glow Baby",
+        "Glow Baby vs Feed Flow",
+        "apps como Glow Baby"
+      ],
+      "relatedLinks": [
+        "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
+        "/es/alimentacion-con-formula",
+        "/es/preguntas-frecuentes"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/huckleberry",
-      "title": "¿Feed Flow o Huckleberry? Diferencias principales",
+      "title": "¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry",
       "intent": "Feed Flow y Huckleberry",
       "role": "hub",
       "primaryQueries": [
         "alternativa a Huckleberry",
         "Feed Flow vs Huckleberry",
-        "Huckleberry o app de registro para bebés"
+        "apps como Huckleberry"
       ],
       "relatedLinks": [
         "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/preguntas-frecuentes"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/nara-baby",
-      "title": "¿Feed Flow o Nara Baby? Diferencias principales",
+      "title": "¿Alternativa a Nara Baby? Feed Flow frente a Nara Baby",
       "intent": "Feed Flow y Nara Baby",
       "role": "hub",
       "primaryQueries": [
         "alternativa a Nara Baby",
         "Nara vs Feed Flow",
-        "Nara Baby o Feed Flow"
+        "apps como Nara Baby"
       ],
       "relatedLinks": [
         "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/preguntas-frecuentes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/comparar/sprout-baby",
+      "title": "¿Alternativa a Sprout Baby? Feed Flow frente a Sprout Baby",
+      "intent": "Feed Flow y Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a Sprout Baby",
+        "Sprout Baby vs Feed Flow",
+        "apps como Sprout Baby"
+      ],
+      "relatedLinks": [
+        "/es/comparar",
+        "/sleep-tracker",
+        "/diaper-tracker",
+        "/es/alimentacion-con-formula",
+        "/es/preguntas-frecuentes"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/comparar",
-      "title": "Cómo elegir una app para registrar tomas del bebé",
+      "title": "La mejor app de registro para bebés en iPhone: comparación honesta",
       "intent": "Cómo elegir una app de registro para bebés",
       "role": "hub",
       "primaryQueries": [
-        "mejor app para registrar tomas del bebé",
-        "mejor app de registro para bebés 2026",
+        "mejor app para registrar al bebé",
+        "mejor app de registro para bebés iPhone 2026",
         "comparar apps de registro para bebés",
         "app para lactancia mixta"
       ],
       "relatedLinks": [
         "/es/comparar/huckleberry",
+        "/sleep-tracker",
+        "/diaper-tracker",
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/preguntas-frecuentes"
       ]
     },
     {

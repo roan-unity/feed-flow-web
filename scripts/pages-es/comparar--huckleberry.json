@@ -1,20 +1,28 @@
 {
   "translation_of": "compare/huckleberry",
   "slug": "es/comparar/huckleberry",
-  "title": "¿Feed Flow o Huckleberry? Diferencias principales",
-  "description": "¿Feed Flow o Huckleberry? Huckleberry está hecha en torno al sueño, Feed Flow en torno a la alimentación. Las diferencias principales, con honestidad.",
+  "title": "¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry",
+  "description": "¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry: Huckleberry está hecha en torno al sueño y Feed Flow en torno a la alimentación, con sueño y pañales también. Diferencias honestas.",
   "eyebrow": "Feed Flow y Huckleberry",
-  "h1": "¿Feed Flow o Huckleberry?",
-  "intro": "Huckleberry es una app muy querida, conocida por el sueño. Feed Flow está hecha primero en torno a la alimentación.",
+  "h1": "¿Alternativa a Huckleberry? Feed Flow o Huckleberry",
+  "intro": "Huckleberry es una app muy querida, conocida por el sueño. Feed Flow está hecha primero en torno a la alimentación y también registra el sueño.",
   "alt": "Una pantalla bloqueada real de iPhone con la cuenta regresiva del biberón de Feed Flow.",
   "faqs": [
     [
       "¿Feed Flow es una alternativa a Huckleberry?",
-      "Para la alimentación, puede serlo. Feed Flow está hecha primero en torno a la alimentación y también registra sueño y pañales, pero no crea planes de sueño ni horarios de siestas, así que si usas Huckleberry por eso, quédate con Huckleberry."
+      "Para la alimentación, y para registrar el sueño y los pañales a su lado, puede serlo. Feed Flow no predice siestas ni crea planes de sueño, así que si usas Huckleberry por eso, quédate con Huckleberry."
+    ],
+    [
+      "¿Feed Flow tiene app para Android o Apple Watch como Huckleberry?",
+      "No. Feed Flow es una app para iPhone hoy. Android está planeada y una app para Apple Watch se está explorando, ambas sin fecha. Si alguien en tu familia necesita Android o un reloj, mira la ficha de la otra app y tenlo en cuenta."
     ],
     [
       "¿Puedo usar Feed Flow y Huckleberry a la vez?",
-      "Sí. Algunos padres usan Huckleberry para los planes de sueño y Feed Flow para los biberones y la alimentación."
+      "Sí. Algunos padres usan Huckleberry para los horarios de sueño y Feed Flow para los biberones y la alimentación."
+    ],
+    [
+      "Feed Flow o Huckleberry: ¿cuál registra mejor el sueño?",
+      "Huckleberry está hecha en torno al sueño y sugiere horarios. Feed Flow registra el sueño de forma simple: Empezar y Despierto, también desde la pantalla bloqueada, con la noche como un solo sueño y sus despertares. Elige según si quieres guía o un registro."
     ]
   ],
   "related": [
@@ -23,17 +31,25 @@
       "Cómo elegir una app de registro para bebés"
     ],
     [
+      "/sleep-tracker",
+      "Registro de sueño"
+    ],
+    [
+      "/diaper-tracker",
+      "Registro de pañales"
+    ],
+    [
       "/formula-feeding",
       "Fórmula y biberones"
     ],
     [
-      "/breastfeeding-pumping",
-      "Lactancia y extracción"
+      "/questions",
+      "Preguntas y respuestas"
     ]
   ],
   "queries": [
     "alternativa a Huckleberry",
     "Feed Flow vs Huckleberry",
-    "Huckleberry o app de registro para bebés"
+    "apps como Huckleberry"
   ]
 }

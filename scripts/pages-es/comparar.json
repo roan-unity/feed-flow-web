@@ -1,28 +1,36 @@
 {
   "translation_of": "compare",
   "slug": "es/comparar",
-  "title": "Cómo elegir una app para registrar tomas del bebé",
-  "description": "En qué se diferencia Feed Flow de Huckleberry, Baby Tracker, Nara y Baby Daybook: en torno a qué está hecha cada app, el sueño, Android y cuándo conviene otra.",
+  "title": "La mejor app de registro para bebés en iPhone: comparación honesta",
+  "description": "Feed Flow frente a Huckleberry, Baby Tracker, Nara Baby, Baby Daybook, Glow Baby y Sprout Baby: en torno a qué está hecha cada app y cuándo te conviene otra.",
   "eyebrow": "Cómo elegir una app de registro para bebés",
   "h1": "¿Qué app de registro para bebés va con tu familia?",
-  "intro": "La mayoría de las apps de registro para bebés anotan lo básico. La diferencia real está en en torno a qué está hecha cada app. Aquí tienes una guía honesta, que también te dice cuándo otra app te conviene más.",
+  "intro": "La mayoría de las apps registran tomas, sueño y pañales. La diferencia real está en en torno a qué está hecha cada app y en qué te ayuda los días difíciles. Aquí tienes una guía honesta, que también te dice cuándo otra app te conviene más.",
   "alt": "Una pantalla bloqueada real de iPhone con la cuenta regresiva del biberón de Feed Flow.",
   "faqs": [
     [
-      "¿Cuál es la mejor app para registrar las tomas del bebé en iPhone?",
-      "Depende de lo que más necesites. Para los planes de sueño y los horarios de siestas, Huckleberry. Para la app más amplia todo en uno, una como Baby Tracker, Nara o Baby Daybook. Si lo difícil es la alimentación en sí (fórmula, biberones, extracción o lactancia mixta), Feed Flow está hecha primero en torno a eso, y también registra sueño y pañales, con una cuenta regresiva del biberón en la pantalla bloqueada gratis, compartir gratis y sin anuncios."
+      "¿Cuál es la mejor app de registro para bebés en iPhone?",
+      "Depende de lo que más necesites. Para planes de sueño y horarios de siestas, Huckleberry. Para una app amplia todo en uno con Android, Apple Watch o widgets, una como Baby Tracker, Nara, Baby Daybook o Sprout. Si lo difícil es la alimentación en sí (fórmula, biberones, extracción o lactancia mixta), Feed Flow está hecha primero en torno a eso, con sueño, pañales, crecimiento y salud en la misma línea de tiempo, una cuenta regresiva gratis del biberón en la pantalla bloqueada, compartir y sin anuncios."
     ],
     [
       "¿Qué app sirve para la lactancia mixta (pecho y fórmula)?",
       "Feed Flow reúne lactancia, extracción, leche materna extraída y fórmula en una sola línea de tiempo y un solo total de leche, con una cuenta regresiva en cada biberón preparado. Es solo para iPhone."
     ],
     [
-      "¿Hay una app gratis para registrar las tomas del bebé y sin anuncios?",
-      "Feed Flow es gratis para registrar, sin anuncios y sin rastreo. Premium añade curvas de crecimiento, un informe para el pediatra y la previsión de la próxima toma."
+      "¿Hay una app gratis para registrar al bebé y sin anuncios?",
+      "Feed Flow es gratis para registrar tomas, sueño y pañales, sin anuncios y sin marcas de fórmula patrocinadas. Premium añade vistas más detalladas del mismo registro, y el App Store muestra los precios actuales de tu país."
     ],
     [
-      "¿Feed Flow registra el sueño o los pañales?",
-      "Sí. El sueño se registra como una sesión en vivo, con inicio y final, y las siestas y el sueño nocturno quedan en la misma línea de tiempo que las tomas. Para los pañales registras mojado, sucio o ambos con un toque, o un pañal seco comprobado, y puedes agregar color, textura, cantidad, señales, fotos y una nota. Feed Flow sigue estando hecha primero en torno a la alimentación y no crea planes de sueño ni horarios de siestas. Si los quieres, te conviene más Huckleberry, y algunos padres la usan junto con Feed Flow."
+      "¿Feed Flow registra el sueño y los pañales?",
+      "Sí. Para el sueño tocas Empezar cuando tu bebé se acuesta y Despierto cuando despierta, también desde la pantalla bloqueada. Una noche con despertares sigue siendo un solo sueño, dibujada como un arco con las tomas entre medio. Para los pañales tocas Mojado, Sucio, Ambos o Seco, y puedes agregar color de las heces, consistencia, cantidad, señales, una foto y una nota. Feed Flow sigue estando hecha primero en torno a la alimentación y el sueño es un registro: no predice siestas ni crea horarios de sueño. Si quieres eso, Huckleberry te conviene más, y algunos padres la usan junto con Feed Flow."
+    ],
+    [
+      "¿Hay una app de registro para bebés con app para Apple Watch o Android?",
+      "Varias de las apps de esta guía mencionan una app para Apple Watch o para Android en sus propias fichas. Feed Flow es solo para iPhone hoy. Android está planeada y una app para Apple Watch se está explorando, ambas sin fecha."
+    ],
+    [
+      "¿Puedo pasar mi historial de otra app a Feed Flow?",
+      "Hoy no. Feed Flow no importa datos de otras apps, así que empiezas de cero y dejas la otra app para lo pasado."
     ]
   ],
   "related": [
@@ -31,17 +39,25 @@
       "Feed Flow y Huckleberry"
     ],
     [
+      "/sleep-tracker",
+      "Registro de sueño"
+    ],
+    [
+      "/diaper-tracker",
+      "Registro de pañales"
+    ],
+    [
       "/formula-feeding",
       "Fórmula y biberones"
     ],
     [
-      "/breastfeeding-pumping",
-      "Lactancia y extracción"
+      "/questions",
+      "Preguntas y respuestas"
     ]
   ],
   "queries": [
-    "mejor app para registrar tomas del bebé",
-    "mejor app de registro para bebés 2026",
+    "mejor app para registrar al bebé",
+    "mejor app de registro para bebés iPhone 2026",
     "comparar apps de registro para bebés",
     "app para lactancia mixta"
   ]

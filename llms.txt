@@ -76,6 +76,8 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - Feed Flow and Baby Tracker (Nighp): https://tryfeedflow.app/compare/baby-tracker-nighp
 - Feed Flow and Nara Baby: https://tryfeedflow.app/compare/nara-baby
 - Feed Flow and Baby Daybook: https://tryfeedflow.app/compare/baby-daybook
+- Feed Flow and Glow Baby: https://tryfeedflow.app/compare/glow-baby
+- Feed Flow and Sprout Baby: https://tryfeedflow.app/compare/sprout-baby
 
 ## Feature and guide pages
 
@@ -149,11 +151,13 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Páginas en español
 - Registro de fórmula y temporizador de biberón: https://tryfeedflow.app/es/alimentacion-con-formula
-- Cómo elegir una app para registrar tomas del bebé: https://tryfeedflow.app/es/comparar
-- ¿Feed Flow o Baby Daybook? Diferencias principales: https://tryfeedflow.app/es/comparar/baby-daybook
-- ¿Feed Flow o Baby Tracker (Nighp)? Diferencias: https://tryfeedflow.app/es/comparar/baby-tracker-nighp
-- ¿Feed Flow o Huckleberry? Diferencias principales: https://tryfeedflow.app/es/comparar/huckleberry
-- ¿Feed Flow o Nara Baby? Diferencias principales: https://tryfeedflow.app/es/comparar/nara-baby
+- La mejor app de registro para bebés en iPhone: comparación honesta: https://tryfeedflow.app/es/comparar
+- ¿Alternativa a Baby Daybook? Feed Flow frente a Baby Daybook: https://tryfeedflow.app/es/comparar/baby-daybook
+- ¿Alternativa a Baby Tracker? Feed Flow frente a Baby Tracker (Nighp): https://tryfeedflow.app/es/comparar/baby-tracker-nighp
+- ¿Alternativa a Glow Baby? Feed Flow frente a Glow Baby: https://tryfeedflow.app/es/comparar/glow-baby
+- ¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry: https://tryfeedflow.app/es/comparar/huckleberry
+- ¿Alternativa a Nara Baby? Feed Flow frente a Nara Baby: https://tryfeedflow.app/es/comparar/nara-baby
+- ¿Alternativa a Sprout Baby? Feed Flow frente a Sprout Baby: https://tryfeedflow.app/es/comparar/sprout-baby
 - Crecimiento del bebé: percentiles de peso de la OMS: https://tryfeedflow.app/es/crecimiento-y-desarrollo
 - Calculadora de percentiles del bebé (OMS, 0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
 - Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
