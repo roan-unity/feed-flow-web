@@ -501,6 +501,26 @@ CONFIG = {
      'discovery': ('Gidsen in het Nederlands', "Pagina's in het Nederlands"),
      'home_more': ('meer', 'Leer Feed Flow beter kennen'),
      'faq_title': 'Veelgestelde vragen over Feed Flow'},
+    "nb": {
+        "hreflang": "nb", "html": "nb", "ui": "nb", "home": "/no", "name": "Norsk", "en_mark": " (på engelsk)",
+        "aria": ["Hovednavigasjon", "Mobilmeny", "Bruk mørkt tema"],
+        "nav": [["feeding", "/no/morsmelkerstatning", "Mating"], ["growth", "/no/vekst-og-utvikling", "Vekst"], ["health", "/no/babyhelse", "Helse"], ["resources", "/no/guider", "Guider"], ["faq", "/no/sporsmal-og-svar", "Spørsmål"], ["en", "{en}", "English"]],
+        "menu_groups": [["Mating", [["/no/matingslogg", "Matingslogg for amming og flaske"], ["/no/morsmelkerstatning", "Morsmelkerstatning og flaske"], ["/no/amming-og-pumping", "Amming og pumping"], ["/no/fast-fode-og-allergener", "Fast føde og allergener"]]], ["Vekst og helse", [["/no/vekst-og-utvikling", "Vekst og utvikling"], ["/no/babyhelse", "Babyhelse"], ["/no/babyrapport", "Babyrapport"]]], ["Søvn, bleier og mer", [["/no/sovnlogg", "Søvnlogg"], ["/no/bleielogg", "Bleielogg"], ["/no/flowcast", "FlowCast"], ["/no/d-vitamin", "D-vitamin"], ["/no/flaskenedtelling", "Flaskenedtelling"]]], ["Guider og hjelp", [["/no/guider", "Guider"], ["/no/sammenlign", "Sammenlign apper"], ["/no/sporsmal-og-svar", "Spørsmål og svar"], ["/no/veikart", "Nytt og på vei"], ["/no/for-fagpersoner", "For fagpersoner"], ["/no/hjelp/deling-synkronisering", "Hjelp med synkronisering"]]], ["Språk", [["/no", "Forside på norsk"], ["{en}", "English"]]]],
+        "footer_headings": {"product": "Produkt", "learn": "Lær mer", "company": "Feed Flow", "languages": "Språk"},
+        "footer_map": {"/formula-feeding": ["/no/morsmelkerstatning", "Morsmelkerstatning og flaske"], "/breastfeeding-pumping": ["/no/amming-og-pumping", "Amming og pumping"], "/solids-allergens": ["/no/fast-fode-og-allergener", "Fast føde og allergener"], "/growth-development": ["/no/vekst-og-utvikling", "Vekst og utvikling"], "/baby-health": ["/no/babyhelse", "Babyhelse"], "/baby-report": ["/no/babyrapport", "Babyrapport"], "/compare": ["/no/sammenlign", "Sammenlign apper"], "/questions": ["/no/sporsmal-og-svar", "Spørsmål og svar"]},
+        "footer_labels": {},
+        "footer_social": ["Feed Flow i sosiale medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
+        "guide_meta": ["Oppdatert i november 2026", "{n} min lesing", "Hvert tall lenker til kilden"],
+        "crumb_guides": "Guider", "crumb_compare": "Sammenlign apper",
+        "date": "{day}. {month} {year}",
+        "guides": {"slug": "no/guider", "label": "Guider", "title": "Guider om å gi babyen mat | Feed Flow", "description": "Tydelige guider om amming, morsmelkerstatning, flaske, fast føde og allergener, med lenker til helsekildene og tallene forklart steg for steg.", "eyebrow": "Guider på norsk", "h1": "Guider om å gi babyen mat", "intro": "Korte svar på spørsmålene ved hvert måltid, med den offisielle kilden ved siden av hvert tall.", "image": "/screens/nordic/no-03-360.webp", "srcset": "/screens/nordic/no-03-360.webp 1x, /screens/nordic/no-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på norsk: måltider, søvn, bleier og helse, fra én meny.", "related": [["/no", "Feed Flow på norsk"]], "card_tag": "Guider", "card_title": "Guider om å gi babyen mat", "card_text": "Korte svar på spørsmålene ved hvert måltid, med den offisielle kilden ved siden av hvert tall.", "tool_label": "Verktøy", "queries": ["guider om babymating", "guide amming og morsmelkerstatning", "mating av baby guide"]},
+        "compare_slug": "no/sammenlign",
+        "url_extra": {},
+        "og_alt": "Fire ekte skjermer fra Feed Flow: flaskenedtelling, FlowCast, D-vitamin og en rapport om mating og vekst",
+        "discovery": ["Guider på norsk", "Sider på norsk"],
+        "home_more": ["mer", "Bli kjent med Feed Flow"],
+        "faq_title": "Vanlige spørsmål om Feed Flow",
+    },
 }
 
 

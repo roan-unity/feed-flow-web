@@ -370,8 +370,8 @@ MENU_GROUPS_NB = [
 
 def header(active, lang="en", en_twin="/"):
     t = L[lang]
-    nb = lang == "nb"
     conf = CONFIG.get(lang)  # languages built by the translation engine (scripts/lang_config.py)
+    nb = lang == "nb" and not conf  # legacy Norwegian header only while Norwegian has no engine config
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
     items = DESKTOP_NAV_NB if nb else [(k, u.replace("{en}", en_twin), l) for k, u, l in conf["nav"]] if conf else [(k, en_twin if k == "en" else u, l) for k, u, l in NAV[lang]] if lang in NAV else DESKTOP_NAV
     desktop = "".join(f'<a href="{url}"{(" aria-current=\"page\"" if key == active else "")}>{label}</a>' for key, url, label in items)
@@ -382,7 +382,7 @@ def header(active, lang="en", en_twin="/"):
         groups = "".join(f'<div class="menu-group"><p class="menu-h">{title}</p>' + "".join(f'<a href="{url}">{label.replace("&", "&amp;")}</a>' for url, label in links) + "</div>" for title, links in menu_groups)
         note = f'<p class="menu-note">{NB_NOTE}</p>' if nb else ""
         mobile = f'<div class="menu-groups">{groups}</div>{note}'
-    if nb:
+    if lang == "nb":
         store_header, store_menu = (APP_STORE.replace("ct=website_content", f"ct=website_no_{slot}") for slot in ("header", "mobile_menu"))
     else:
         store_header, store_menu = store.replace("website_content", "website_header"), store.replace("website_content", "website_mobile_menu")
@@ -623,6 +623,15 @@ for _lang in _i18n.LANGS:
         if _page["slug"] == CONFIG[_lang]["home"].lstrip("/"):
             _page["body"] += _lang_pages.home_section(_lang, _pages)
             _page["related"] = [_page["related"][0], ("/" + _guides["slug"], _guides["card_title"]), ("/", "In English")]
+    if _lang == "nb":  # no.html is derived from index.html (make-no-home.py), not an engine page: keep a marked grid of the Norwegian pages in it
+        _grid = f'<!--ff:engine-grid--><div class="wrap" style="padding-block:56px">{_lang_pages.home_section(_lang, _pages)}</div><!--/ff:engine-grid-->'
+        _no_home = ROOT / "no.html"
+        _txt = _no_home.read_text(encoding="utf-8")
+        if "<!--ff:engine-grid-->" in _txt:
+            _txt = re.sub(r"<!--ff:engine-grid-->.*?<!--/ff:engine-grid-->", lambda m: _grid, _txt, flags=re.S)
+        else:
+            _txt = _txt.replace("</main>", _grid + "</main>", 1)
+        _no_home.write_text(_txt, encoding="utf-8")
     LANG_BUILDS[_lang] = _pages
     LANG_QUERIES.update(_queries)
 _lang_pages.link_versions(PAGES, LANG_BUILDS)

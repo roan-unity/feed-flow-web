@@ -59,3 +59,10 @@ English page and every translation, with no code change. Alt text: `images/guide
 
 Facts, numbers and named sources stay exactly as in English. No Free/Premium tier lists in feature copy, no user counts, no features the app does not have
 (`releases.json`, `not_in_app`). No em dash, no "3 a.m.", plain warm language in the reader's own register. Spanish is Mexican, with tú.
+
+## Norwegian (nb, path /no) and the older landing pages
+
+Norwegian runs on the engine like the others (config key `nb`, pages `/no/...`, ui `nb`). The older hand-made pages keep their URLs and are not engine pages:
+`no.html` (derived from index.html by `scripts/make-no-home.py`), `/no/matingslogg` (nordic_pages.py), `/no/hjelp/...`; the landing pages `/fr /pl /sv /da` come from intl_pages.py / nordic_pages.py. They get the engine's header and footer
+and a grid of the translated pages (`home_section`). `no.html` is not in PAGES, so build-content.py writes that grid into it between `<!--ff:engine-grid-->` markers; re-run the build after `make-no-home.py`.
+Accessibility labels for engine languages that have no UI block of their own live in `EXTRA_UI` (intl_pages.py).

@@ -580,6 +580,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Gratis voedingslogboek pasgeborene printen (PDF): https://tryfeedflow.app/nl/voedingslogboek-printen
 - Feed Flow voor lactatiekundigen en kinderartsen: https://tryfeedflow.app/nl/voor-professionals
 
+## Guider på norsk
+- Guider om å gi babyen mat: https://tryfeedflow.app/no/guider
+- Allergendagbok for baby: hva du bør notere: https://tryfeedflow.app/no/guider/allergendagbok
+- Slik bytter du morsmelkerstatning trygt: https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning
+- D-vitamin til babyer: logg dråper og morsmelkerstatning: https://tryfeedflow.app/no/guider/d-vitamin-til-babyer
+- Farger på babybæsj: hva hver farge betyr: https://tryfeedflow.app/no/guider/farger-pa-babybaesj
+- Hvor lenge bør en nyfødt die på hver side?: https://tryfeedflow.app/no/guider/hvor-lenge-skal-babyen-die
+- Hvor mye sover babyer? Timer etter alder: https://tryfeedflow.app/no/guider/hvor-mye-sover-babyer
+- Hvor ofte bør jeg pumpe? Det sier CDC, NHS og AAP: https://tryfeedflow.app/no/guider/hvor-ofte-pumpe
+- Hvor ofte skal en nyfødt spise? Mating etter alder: https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise
+- Hvor treffsikker er FlowCast? Hva gjør en prognose pålitelig: https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast
+- Når bør du gi allergener som peanøtt og egg?: https://tryfeedflow.app/no/guider/introdusere-allergener
+- Hva er klyngemating? Hvor lenge varer det?: https://tryfeedflow.app/no/guider/klyngemating
+- Kombinere amming og morsmelkerstatning: https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning
+- Hvor mye morsmelkerstatning trenger en baby?: https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder
+- Hvor lenge kan morsmelk stå framme?: https://tryfeedflow.app/no/guider/oppbevaring-av-morsmelk
+- Får babyen min nok mat? Tegn du kan se etter: https://tryfeedflow.app/no/guider/spiser-babyen-nok
+- Er det normalt at babyen spytter opp?: https://tryfeedflow.app/no/guider/spytting-eller-refluks
+- Når kan babyer begynne med fast føde?: https://tryfeedflow.app/no/guider/starte-med-fast-fode
+- Hva er tempostyrt flaskemating? Slik gjør du det: https://tryfeedflow.app/no/guider/tempostyrt-flaskemating
+- Bør du bruke en app til å logge babyens mating?: https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating
+- Trygg morsmelkerstatning: tilberedning og oppbevaring: https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning
+- Når kan babyer drikke vann?: https://tryfeedflow.app/no/guider/vann-til-babyer
+- Hvor mange våte bleier bør en nyfødt ha?: https://tryfeedflow.app/no/guider/vate-og-skitne-bleier
+- Skal du vekke en baby som sover for å mate?: https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating
+- WHO-persentiler for baby: vekt, høyde og hode: https://tryfeedflow.app/no/guider/vekstpersentiler-who
+
+## Sider på norsk
+- Logg for amming, pumping og kombinert mating: https://tryfeedflow.app/no/amming-og-pumping
+- Helselogg for baby: søvn, bleier, medisin og reaksjoner: https://tryfeedflow.app/no/babyhelse
+- Babyrapport som PDF om mating og vekst: https://tryfeedflow.app/no/babyrapport
+- Bleielogg: våte og skitne bleier med ett trykk: https://tryfeedflow.app/no/bleielogg
+- Logg for D-vitamin: dråper og morsmelkerstatning: https://tryfeedflow.app/no/d-vitamin
+- Babytracker dere begge kan logge i: https://tryfeedflow.app/no/del-loggen
+- Logg for fast føde, allergener og reaksjoner: https://tryfeedflow.app/no/fast-fode-og-allergener
+- Flaskenedtelling: når ble flasken laget?: https://tryfeedflow.app/no/flaskenedtelling
+- FlowCast: anslag for neste måltid og måltidsplanlegging: https://tryfeedflow.app/no/flowcast
+- Feed Flow for ammekonsulenter og barneleger: https://tryfeedflow.app/no/for-fagpersoner
+- Gratis babytracker for iPhone, uten reklame: https://tryfeedflow.app/no/gratis-babytracker
+- Tracker for kombinert mating: amming og flaske: https://tryfeedflow.app/no/kombinert-mating
+- Logg for morsmelkerstatning, flaskenedtelling og merker: https://tryfeedflow.app/no/morsmelkerstatning
+- Beste babyapp for iPhone: ærlig sammenligning: https://tryfeedflow.app/no/sammenlign
+- Alternativ til Baby Daybook? Feed Flow mot Baby Daybook: https://tryfeedflow.app/no/sammenlign/baby-daybook
+- Alternativ til Baby Tracker? Feed Flow mot Baby Tracker: https://tryfeedflow.app/no/sammenlign/baby-tracker-nighp
+- Alternativ til Glow Baby? Feed Flow mot Glow Baby: https://tryfeedflow.app/no/sammenlign/glow-baby
+- Alternativ til Huckleberry? Feed Flow mot Huckleberry: https://tryfeedflow.app/no/sammenlign/huckleberry
+- Alternativ til Nara Baby? Feed Flow mot Nara Baby: https://tryfeedflow.app/no/sammenlign/nara-baby
+- Alternativ til Sprout Baby? Feed Flow mot Sprout Baby: https://tryfeedflow.app/no/sammenlign/sprout-baby
+- Søvnlogg for baby: lur og natt ved siden av måltidene: https://tryfeedflow.app/no/sovnlogg
+- Spørsmål og svar om Feed Flow for foreldre og fagfolk: https://tryfeedflow.app/no/sporsmal-og-svar
+- Gratis utskrivbart skjema for nyfødt (PDF): https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt
+- Feed Flow veikart: nytt og det som kommer: https://tryfeedflow.app/no/veikart
+- Vekstlogg for baby med WHO-persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 

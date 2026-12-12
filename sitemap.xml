@@ -62,8 +62,56 @@
   <url><loc>https://tryfeedflow.app/free-baby-feeding-tracker</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://tryfeedflow.app/printable-feeding-log</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/no</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://tryfeedflow.app/no/matingslogg</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://tryfeedflow.app/no/hjelp/deling-synkronisering</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://tryfeedflow.app/no/guider</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/allergendagbok</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/d-vitamin-til-babyer</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/farger-pa-babybaesj</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/hvor-lenge-skal-babyen-die</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/hvor-mye-sover-babyer</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/hvor-ofte-pumpe</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/introdusere-allergener</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/klyngemating</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/oppbevaring-av-morsmelk</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/spiser-babyen-nok</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/spytting-eller-refluks</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/starte-med-fast-fode</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/tempostyrt-flaskemating</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/vann-til-babyer</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/vate-og-skitne-bleier</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/guider/vekstpersentiler-who</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/amming-og-pumping</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/babyhelse</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/babyrapport</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/bleielogg</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/d-vitamin</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/del-loggen</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/fast-fode-og-allergener</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/flaskenedtelling</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/flowcast</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/for-fagpersoner</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/gratis-babytracker</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/kombinert-mating</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/morsmelkerstatning</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/baby-daybook</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/baby-tracker-nighp</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/glow-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/huckleberry</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/nara-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sammenlign/sprout-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sovnlogg</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/sporsmal-og-svar</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/veikart</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/no/vekst-og-utvikling</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/sv</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/sv/guider</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
