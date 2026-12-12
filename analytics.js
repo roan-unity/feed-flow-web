@@ -10,11 +10,12 @@
   };
 
   // 1) Remember where this visit came from (?utm_source=reddit&utm_campaign=formula-savings).
+  var ffArrived = false;
   try {
     var params = new URLSearchParams(location.search);
     var s = params.get("utm_source") || params.get("ref");
     var c = params.get("utm_campaign");
-    if (s) sessionStorage.setItem("ff_src", s);
+    if (s && s !== sessionStorage.getItem("ff_src")) { sessionStorage.setItem("ff_src", s); ffArrived = true; }
     if (c) sessionStorage.setItem("ff_camp", c);
   } catch (e) { /* private mode / no storage — degrade quietly */ }
 
@@ -34,9 +35,24 @@
       if (host && host !== location.hostname.replace(/^www\./, "")) {
         var hit = REFERRERS.filter(function (r) { return r[0].test(host); })[0];
         sessionStorage.setItem("ff_src", hit ? hit[1] : "ref-" + host.split(".").slice(-2, -1)[0]);
+        ffArrived = true;
       }
     }
   } catch (e) { /* no storage or bad referrer: stay "direct" */ }
+
+  function pagePath() {
+    return location.pathname.toLowerCase().replace(/\.html$/, "").replace(/[^a-z0-9\/_-]/g, "").slice(0, 120) || "/";
+  }
+  function sourceKey() {
+    return source().toLowerCase().replace(/[^a-z0-9_.-]/g, "").slice(0, 60) || "direct";
+  }
+  // 1b) Count the arrival once per visit, by source (partner ?ref=, utm_source or referring site): functions/tap.js.
+  //     Only date, landing page and source name are stored. Direct visits are not sent.
+  try {
+    if (ffArrived && navigator.sendBeacon) {
+      navigator.sendBeacon("/tap", JSON.stringify({ path: pagePath(), button: "visit", source: sourceKey() }));
+    }
+  } catch (e) { /* never block the page */ }
 
   function source() {
     try { return sessionStorage.getItem("ff_src") || "direct"; } catch (e) { return "direct"; }
@@ -87,8 +103,7 @@
       try {
         var placement = ((href.match(/[?&]ct=([^&#]*)/) || [])[1] || (/write-review/.test(href) ? "review" : "appstore"))
           .toLowerCase().replace(/[^a-z0-9_]/g, "_").slice(0, 60);
-        var page = location.pathname.toLowerCase().replace(/\.html$/, "").replace(/[^a-z0-9\/_-]/g, "").slice(0, 120) || "/";
-        if (navigator.sendBeacon) navigator.sendBeacon("/tap", JSON.stringify({ path: page, button: placement }));
+        if (navigator.sendBeacon) navigator.sendBeacon("/tap", JSON.stringify({ path: pagePath(), button: placement, source: sourceKey() }));
       } catch (e) { /* never delay or block the tap */ }
       // Downloads (not reviews) carry the visitor's origin into App Store Connect's campaign report.
       if (/[?&]ct=/.test(href) && !/write-review/.test(href)) {
