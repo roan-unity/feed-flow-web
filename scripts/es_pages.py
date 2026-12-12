@@ -16,7 +16,7 @@ SITE = "https://tryfeedflow.app"
 DATE = "2026-11-27"
 
 # The hand-written FAQ (faq.html) and its Spanish twin (es/preguntas-frecuentes.html, also hand-written).
-FAQ_EN, FAQ_ES = "faq", "es/preguntas-frecuentes"
+FAQ_EN, FAQ_ES = "questions", "es/preguntas-frecuentes"
 FAQ_TITLE = "Preguntas frecuentes sobre Feed Flow"
 
 # Header and menu for every Spanish page. "{en}" is replaced by the English twin of the page being built.
@@ -38,7 +38,7 @@ FT_ES = {
     "/baby-health": ("/es/salud-del-bebe", "Salud del bebé"),
     "/baby-report": ("/es/informe-del-bebe", "Informe del bebé"),
     "/compare": ("/es/comparar", "Comparar apps"),
-    "/faq": ("/es/preguntas-frecuentes", "Preguntas frecuentes"),
+    "/questions": ("/es/preguntas-frecuentes", "Preguntas frecuentes"),
     "/tools/milk-timer": ("/es/herramientas/cuanto-dura-la-leche", "Cuánto dura la leche"),
     "/tools/baby-growth-percentile-calculator": ("/es/herramientas/calculadora-de-percentiles-del-bebe", "Calculadora de percentiles"),
 }

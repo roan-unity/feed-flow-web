@@ -4,7 +4,13 @@
 Needs the App Store Connect helper in ~/.appstoreconnect (module `asc`).
 Run from the repo root:  python3 scripts/build_releases.py
 Live date = start of the phased release recorded in App Store Connect. Versions without
-that record say "unverified". The "coming next" list is copied by hand from roadmap.html.
+that record say "unverified".
+
+Sources: App Store Connect (versions and What's New), roadmap.json (coming next and what the app does not
+have, one source for the roadmap page too) and content/features.json (the version each feature first
+appears in). History is kept forever: a version already in releases.json is never dropped, even if
+App Store Connect stops returning it. The file is only rewritten when something changed (the checked
+date alone is not a change), so a daily run makes no commit on a quiet day.
 """
 import json, sys, os, re, html, urllib.request, urllib.error, datetime
 
@@ -22,21 +28,6 @@ def get(path):
         return json.load(urllib.request.urlopen(req))
     except urllib.error.HTTPError:
         return {}
-
-COMING = [
-    {"title": "Pause the nursing timer", "note": "Built in version 1.68.0, which is approved but not released yet."},
-    {"title": "Energy in kJ as well as kcal", "note": "Built in version 1.68.0, which is approved but not released yet."},
-    {"title": "Choose or change your formula from every place you log", "note": "In progress."},
-    {"title": "A clearer view of a feed that happens during a sleep", "note": "In progress."},
-    {"title": "A clearer vitamin D entry for drops, spray or your own amount", "note": "In progress."},
-    {"title": "Medicine reminders after you log a dose", "note": "In progress. The app gives no dosing advice."},
-    {"title": "Food texture for solids", "note": "Exploring. Not in the app. No date."},
-    {"title": "An allergen timeline", "note": "Exploring. No date."},
-    {"title": "Widgets and Apple Watch", "note": "Exploring. No date."},
-    {"title": "Growth after two years", "note": "Exploring. No date."},
-    {"title": "Android", "note": "Planned. No date."},
-    {"title": "A professional edition", "note": "Being defined with professionals. No date, no price."},
-]
 
 STATE = {
     'READY_FOR_SALE': ('live', 'On the App Store'),
@@ -58,7 +49,13 @@ def split_notes(text):
             changes.append(l)
     return headline, changes
 
-versions = get('/v1/apps/%s/appStoreVersions?limit=50' % APP_ID)['data']
+listing = get('/v1/apps/%s/appStoreVersions?limit=50' % APP_ID)
+versions = listing.get('data') or []
+if not versions:
+    sys.exit('App Store Connect returned no versions: leaving releases.json untouched')
+OLD_PATH = os.path.join(ROOT, 'releases.json')
+old = json.load(open(OLD_PATH, encoding='utf-8')) if os.path.exists(OLD_PATH) else {}
+old_by_version = {r['version']: r for r in old.get('releases', [])}
 releases = []
 for v in versions:
     a = v['attributes']; vid = v['id']
@@ -82,23 +79,56 @@ for v in versions:
         'source': 'App Store Connect API, en-US What\'s New text, version record %s' % vid[:8],
     })
 
+# History is forever: keep any version App Store Connect no longer lists, and any verified live date it lost.
+seen = {r['version'] for r in releases}
+for r in releases:
+    prev = old_by_version.get(r['version'])
+    if prev and prev.get('live_date_status') == 'verified' and r['live_date_status'] != 'verified' and r['state'] == 'live':
+        r['live_date'], r['live_date_status'] = prev['live_date'], 'verified'
+releases += [r for v, r in old_by_version.items() if v not in seen]
+
 def vkey(r): return tuple(int(x) for x in r['version'].split('.'))
 releases.sort(key=vkey, reverse=True)
 current = next(r['version'] for r in releases if r['state'] == 'live')
 today = datetime.date.today().isoformat()
+live_versions = {r['version'] for r in releases if r['state'] == 'live'}
+
+def vnum(v): return tuple(int(x) for x in v.split('.'))
+
+roadmap = json.load(open(os.path.join(ROOT, 'roadmap.json'), encoding='utf-8'))
+features = json.load(open(os.path.join(ROOT, 'content', 'features.json'), encoding='utf-8'))['features']
+# One source for "coming": roadmap.json. An item that names the version it ships in leaves the list once that version is live.
+COMING = [c for c in roadmap['coming'] if c.get('ships_in') not in live_versions]
+by_version = {r['version']: r for r in releases}
+for f in features:
+    r = by_version.get(f['first_in'])
+    f['first_in_live_date'] = r['live_date'] if r else None
+    f['live'] = f['first_in'] in live_versions
 
 data = {
     'name': 'Feed Flow! release log',
-    'purpose': 'Source of truth for what is public. Read this before answering what is live or new.',
+    'purpose': 'Source of truth for what is public. Read this before answering what is live or new, and before claiming any feature.',
     'checked': today,
     'app_store_id': APP_ID,
     'current_live_version': current,
     'live_date_rule': 'live_date is the start of the phased release recorded in App Store Connect. live_date_status "unverified" means no such record exists for that version; version_created is only the day the version was created.',
+    'history_rule': 'Every version stays here forever with its What\'s New text. features[].first_in is the first version whose What\'s New text names the feature (it can be older than that mention, never newer). A feature with live false is not public yet.',
     'releases': releases,
-    'coming_next': COMING,
-    'coming_next_source': 'https://tryfeedflow.app/roadmap (plans only, no dates)',
+    'features': features,
+    'coming_next': [{k: c[k] for k in ('title', 'note', 'status') if k in c} for c in COMING],
+    'coming_next_source': 'roadmap.json (shown on https://tryfeedflow.app/roadmap). Plans only, never give a date.',
+    'not_in_app': roadmap['not_in_app'],
+    'not_in_app_rule': roadmap['not_in_app_rule'],
     'features_overview_status': 'https://tryfeedflow.app/features exists but is not public yet',
 }
+
+def comparable(d):
+    return {k: v for k, v in d.items() if k != 'checked'}
+
+if old and comparable(old) == comparable(data):
+    print('unchanged: releases.json and releases.html left as they are (current live version %s)' % current)
+    sys.exit(0)
+
 json.dump(data, open(os.path.join(ROOT, 'releases.json'), 'w'), indent=2, ensure_ascii=False)
 open(os.path.join(ROOT, 'releases.json'), 'a').write('\n')
 
@@ -131,6 +161,8 @@ for r in releases:
         '<p class="rl-when">%s</p>%s<ul>%s</ul></article>' % (
             r['state'], r['version'].replace('.', '-'), E(r['version']), E(str(r['build'] or 'unknown')), badge, when,
             ('<p class="rl-head">%s</p>' % E(r['headline'])) if r['headline'] else '', items))
+feat_rows = ''.join('<li><strong>%s</strong> <span>first in %s%s</span></li>' % (E(f['name']), E(f['first_in']), '' if f['live'] else ' (not public yet)') for f in sorted(features, key=lambda f: vnum(f['first_in']), reverse=True))
+notin = ''.join('<li><strong>%s</strong> <span>%s. %s</span></li>' % (E(n['name']), E(n['status'].replace('_', ' ')), E(n['say'])) for n in roadmap['not_in_app'])
 coming = ''.join('<li><strong>%s</strong> <span>%s</span></li>' % (E(c['title']), E(c['note'])) for c in COMING)
 
 page = '''<!DOCTYPE html>
@@ -178,10 +210,12 @@ html[data-theme="dark"] .rl-unv{color:#f2a870}
 <p class="eyebrow">Internal. Not linked from the site.</p>
 <h1>Release log</h1>
 <p class="rl-intro">What is public, what is not, and what changed for parents in each App Store release, newest first. Read this before you answer what is live or new. The same data is in <a href="/releases.json">releases.json</a>.</p>
-<p class="rl-stamp">Current App Store version: <strong>''' + E(current) + '''</strong>. Checked ''' + fmt(today) + ''' against App Store Connect. Feature list: <a href="/roadmap">roadmap</a>.</p>
+<p class="rl-stamp">Current App Store version: <strong>''' + E(current) + '''</strong>. Last updated ''' + fmt(today) + ''' from App Store Connect. Feature list: <a href="/roadmap">roadmap</a>.</p>
 <div class="rl-list">''' + ''.join(cards) + '''</div>
-<section class="rl-sec" id="coming"><h2>Coming next</h2><p>Plans only, from the <a href="/roadmap">roadmap</a>. Not in the app today. Never give a date.</p><ul>''' + coming + '''</ul></section>
-<p class="rl-small">How the dates work: "Live since" is the start of the phased release recorded in App Store Connect. Where there is no such record the date says unverified, and the day the version was created is shown instead. The change lists are the What's New text published with each version. To refresh this page, run scripts/build_releases.py in the website repo and push.</p>
+<section class="rl-sec" id="features"><h2>Features and the version each first appears in</h2><p>From the What's New text. A feature can be older than its first mention, never newer.</p><ul>''' + feat_rows + '''</ul></section>
+<section class="rl-sec" id="not-in-app"><h2>What the app does not have</h2><p>Say "not yet" or "no", never a date. Source: <a href="/roadmap.json">roadmap.json</a>.</p><ul>''' + notin + '''</ul></section>
+<section class="rl-sec" id="coming"><h2>Coming next</h2><p>Plans only, from <a href="/roadmap.json">roadmap.json</a> (also on the <a href="/roadmap">roadmap</a>). Not in the app today. Never give a date.</p><ul>''' + coming + '''</ul></section>
+<p class="rl-small">How the dates work: "Live since" is the start of the phased release recorded in App Store Connect. Where there is no such record the date says unverified, and the day the version was created is shown instead. The change lists are the What's New text published with each version. A daily job runs scripts/build_releases.py and pushes when something changed; the full history stays here.</p>
 </div></main>
 ''' + footer
 

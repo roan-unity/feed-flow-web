@@ -152,7 +152,7 @@
       ],
       "relatedLinks": [
         "/baby-health",
-        "/faq",
+        "/questions",
         "/support"
       ]
     },
@@ -380,7 +380,7 @@
       "relatedLinks": [
         "/combo-feeding",
         "/compare",
-        "/faq"
+        "/questions"
       ]
     },
     {
@@ -481,7 +481,7 @@
         "is Feed Flow on Android"
       ],
       "relatedLinks": [
-        "/faq",
+        "/questions",
         "/roadmap",
         "/for-professionals"
       ]

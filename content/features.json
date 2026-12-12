@@ -1,0 +1,244 @@
+{
+  "name": "Feed Flow! features and the version each first appears in",
+  "basis": "first_in is the first version whose App Store What's New text names the feature. A feature can be older than its first mention (the text of the early versions is short), never newer. Add a row here whenever a version brings a feature.",
+  "features": [
+    {
+      "id": "languages-eleven",
+      "name": "Eleven app languages (Swedish, Danish, Finnish, Dutch and Polish added)",
+      "first_in": "1.2.0",
+      "aliases": [
+        "eleven languages",
+        "languages"
+      ]
+    },
+    {
+      "id": "today-flowcast-reports",
+      "name": "Redrawn Today, FlowCast day ahead, gauges per feed type, keepsake reports",
+      "first_in": "1.63.0",
+      "aliases": [
+        "flowcast",
+        "day ahead",
+        "keepsake report",
+        "gauge"
+      ]
+    },
+    {
+      "id": "analytics-feeds-a-day",
+      "name": "Analytics by week or range, and the Feeds a day view",
+      "first_in": "1.65.1",
+      "aliases": [
+        "feeds a day",
+        "analytics"
+      ]
+    },
+    {
+      "id": "follows-phone-language",
+      "name": "App follows the phone's language",
+      "first_in": "1.65.1",
+      "aliases": [
+        "phone language"
+      ]
+    },
+    {
+      "id": "redownload-icloud",
+      "name": "Re-download from iCloud in Settings",
+      "first_in": "1.65.3",
+      "aliases": [
+        "re-download",
+        "redownload"
+      ]
+    },
+    {
+      "id": "medicine-vaccines-health-card",
+      "name": "Medicine and vaccines on the Health card, timeline shared with a clinic",
+      "first_in": "1.65.7",
+      "aliases": [
+        "medicine",
+        "vaccine",
+        "vaccines"
+      ]
+    },
+    {
+      "id": "language-switch-in-app",
+      "name": "Switch language inside the app, English (US) with imperial units and a 12-hour clock",
+      "first_in": "1.65.7",
+      "aliases": [
+        "language switch",
+        "imperial",
+        "12-hour"
+      ]
+    },
+    {
+      "id": "pumped-milk-countdown",
+      "name": "Shorter countdown window for a started bottle of pumped milk",
+      "first_in": "1.65.8",
+      "aliases": [
+        "pumped milk countdown",
+        "safe window"
+      ]
+    },
+    {
+      "id": "milk-today-meter",
+      "name": "Milk today as one meter: formula, pumped milk and nursing",
+      "first_in": "1.65.9",
+      "aliases": [
+        "milk today"
+      ]
+    },
+    {
+      "id": "vitamin-d-card",
+      "name": "Vitamin D card counting formula from the label, drops still to give",
+      "first_in": "1.65.9",
+      "aliases": [
+        "vitamin d"
+      ]
+    },
+    {
+      "id": "home-ring",
+      "name": "Home with a ring of feeds and a bar for the day's milk",
+      "first_in": "1.67.0",
+      "aliases": [
+        "home ring",
+        "segment on the ring"
+      ]
+    },
+    {
+      "id": "timed-solid-meals",
+      "name": "Timed solid meals with foods added as you go",
+      "first_in": "1.67.0",
+      "aliases": [
+        "solid meal",
+        "solids timer"
+      ]
+    },
+    {
+      "id": "sync-troubleshooting",
+      "name": "Troubleshooting page for shared babies in Settings",
+      "first_in": "1.67.1",
+      "aliases": [
+        "troubleshooting",
+        "sync"
+      ]
+    },
+    {
+      "id": "new-report",
+      "name": "The baby report with milk, feeds, growth and comments",
+      "first_in": "1.67.1",
+      "aliases": [
+        "baby report",
+        "report"
+      ]
+    },
+    {
+      "id": "log-menu",
+      "name": "One-handed log menu for feeds, sleep, diapers and health",
+      "first_in": "1.67.3",
+      "aliases": [
+        "log menu"
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep tracking: Start and Awake, also from the Lock Screen",
+      "first_in": "1.67.3",
+      "aliases": [
+        "sleep tracking",
+        "sleep tracker",
+        "sleep"
+      ]
+    },
+    {
+      "id": "diapers",
+      "name": "Diaper tracking: wet, dirty, both or dry in one tap",
+      "first_in": "1.67.3",
+      "aliases": [
+        "diaper",
+        "diapers",
+        "nappy"
+      ]
+    },
+    {
+      "id": "today-counters",
+      "name": "Counters beside the baby's name for feeds, diapers and sleep",
+      "first_in": "1.67.3",
+      "aliases": [
+        "counters"
+      ]
+    },
+    {
+      "id": "tap-to-edit-private-comment",
+      "name": "Tap any entry to edit or comment, with private comments",
+      "first_in": "1.67.3",
+      "aliases": [
+        "private comment",
+        "only i see this",
+        "private note"
+      ]
+    },
+    {
+      "id": "new-home-1-68",
+      "name": "New Home: today's counts around the baby's picture, last and next meal in the corners",
+      "first_in": "1.68.0",
+      "aliases": [
+        "new home"
+      ]
+    },
+    {
+      "id": "night-as-one-sleep",
+      "name": "A night as one sleep with its wakings (Woke up, Asleep again)",
+      "first_in": "1.68.0",
+      "aliases": [
+        "wakings",
+        "woke up",
+        "night wakings"
+      ]
+    },
+    {
+      "id": "night-arc",
+      "name": "The night drawn as an arc with wakings and feeds, any night can be opened",
+      "first_in": "1.68.0",
+      "aliases": [
+        "night arc"
+      ]
+    },
+    {
+      "id": "pause-nursing-pumping",
+      "name": "Pause and resume nursing and pumping, each side keeps its own time",
+      "first_in": "1.68.0",
+      "aliases": [
+        "pause nursing",
+        "pause pumping",
+        "pause the timer"
+      ]
+    },
+    {
+      "id": "tags-in-comments",
+      "name": "#tags in comments, picked again later",
+      "first_in": "1.68.0",
+      "aliases": [
+        "#tag",
+        "tags",
+        "hashtag"
+      ]
+    },
+    {
+      "id": "own-formula-values",
+      "name": "Your own nutrition values for a listed formula",
+      "first_in": "1.68.0",
+      "aliases": [
+        "own formula values",
+        "custom formula",
+        "own values"
+      ]
+    },
+    {
+      "id": "energy-kj",
+      "name": "Energy in kJ as well as kcal",
+      "first_in": "1.68.0",
+      "aliases": [
+        "kj",
+        "kilojoule"
+      ]
+    }
+  ]
+}

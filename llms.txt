@@ -19,7 +19,7 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 
 ## Sleep and diapers
 
-- **Sleep:** track sleep in the same timeline as feeds, with naps and night sleep logged side by side.
+- **Sleep:** track sleep in the same timeline as feeds, with naps and night sleep logged side by side. A night with wakings stays one sleep (Woke up, Asleep again) and is drawn as an arc.
 - **Diapers:** log wet, dirty or both in one tap, or a checked dry diaper. Optional details are color, texture, amount, flags (mucus, blood, leak, rash), photos and a note. The Today card shows wet and dirty counts against your baby's usual range, Baby Health has a Diapers card and the report has a Diapers section.
 
 - How sleep tracking works: https://tryfeedflow.app/sleep-tracker
@@ -31,7 +31,7 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - Roadmap (what the app does today, what arrived in each version, what is being built, no dates for unreleased features): https://tryfeedflow.app/roadmap
 - Questions and answers (real questions from parents and professionals: Android, price, privacy, tracking anxiety, sleep, diapers, allergens, sharing a report): https://tryfeedflow.app/questions
 - Android: planned, no date. Feed Flow began on iPhone for the privacy and security of a record that can be sensitive.
-- Latest version: 1.67.3 (December 2026) added sleep tracking, diaper tracking, a one-handed log menu, private notes on a shared baby, and sync of vitamin D and health records between family phones.
+- Latest version: 1.68.0 (11 December 2026) brought a new Home, a night logged as one sleep with its wakings and an arc of the night, pausing nursing and pumping, #tags in comments, your own values for a formula and energy in kJ. Version 1.67.3 (December 2026) added sleep tracking, diaper tracking, a one-handed log menu, private notes on a shared baby, and sync of vitamin D and health records between family phones.
 
 ## For professionals
 
@@ -61,7 +61,7 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - Does Feed Flow! promote or advertise formula? No. There is no promoted content in the app: no ads, no sponsored placements and no paid ranking of products. As of today we have no sponsorship or commercial agreement with any maker of formula, bottles or teats. The product list is there for two reasons: so you can record which product your own child is having and see what works for that child, and so the app can count nutrients such as vitamin D from that exact product. Breastfeeding, pumped milk, formula and solids are treated equally. The app keeps the log and gives you the overview. It gives no feeding advice and never suggests changing how you feed. Feed Flow! does not make or sell formula, bottles or teats, so the WHO International Code of Marketing of Breast-milk Substitutes does not formally apply to it. We still care about what the code is for: parents should get information, not marketing.
 - Products sold in your country are listed first, and nobody can pay for a place in the list. Where a product shows the source of its nutrition values, that is usually the maker's own label page. Those are plain source references. We earn nothing from them and they carry no tracking.
 - Feed Flow has no approval or certification from the WHO or from any breastfeeding organisation, and claims none.
-- Public answer: https://tryfeedflow.app/faq#formula-brands
+- Public answer: https://tryfeedflow.app/questions#formula-promo
 
 ## Reports and pricing
 
@@ -174,7 +174,7 @@ The app is fully translated, including Norwegian (bokmål), Swedish, Danish, Fin
 
 - Home: https://tryfeedflow.app/
 - Download: https://apps.apple.com/app/id6782075454
-- FAQ: https://tryfeedflow.app/faq
+- Questions and answers: https://tryfeedflow.app/questions
 - Privacy: https://tryfeedflow.app/privacy
 - Support: https://tryfeedflow.app/support
 - Shared baby not syncing between phones, how to fix it (help article): https://tryfeedflow.app/help/sharing-sync

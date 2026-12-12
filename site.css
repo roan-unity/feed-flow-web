@@ -910,3 +910,5 @@ html[data-theme="dark"] { --bar-track: #5a7d89; --gp-line: #9fb6bc; --gp-band: r
 @media (prefers-reduced-motion: reduce) {
   .gp-track, .gp-track::after { transition: none; }
 }
+
+.faq-list details div a{overflow-wrap:anywhere}

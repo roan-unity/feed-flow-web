@@ -1,0 +1,242 @@
+{
+  "name": "Feed Flow! roadmap",
+  "purpose": "The one source for what is coming next and for what the app does not have. The roadmap page, releases.json and the release log all read it. Plans only: never give a date.",
+  "coming": [
+    {
+      "id": "formula-everywhere",
+      "title": "Choose or change your formula from every place you log",
+      "detail": "Also when you add a bottle afterwards.",
+      "status": "building",
+      "note": "In progress."
+    },
+    {
+      "id": "feed-during-sleep",
+      "title": "A clearer view of a feed that happens during a sleep",
+      "detail": "For the baby who eats half asleep.",
+      "status": "building",
+      "note": "In progress."
+    },
+    {
+      "id": "vitamin-d-entry",
+      "title": "A clearer vitamin D entry",
+      "detail": "For drops, spray or your own amount.",
+      "status": "building",
+      "note": "In progress."
+    },
+    {
+      "id": "medicine-reminders",
+      "title": "Medicine reminders after you log a dose",
+      "detail": "The timing is yours to set; the app gives no dosing advice.",
+      "status": "building",
+      "note": "In progress. The app gives no dosing advice."
+    },
+    {
+      "id": "texture",
+      "title": "Food texture for solids",
+      "detail": "Purée, mashed, soft pieces. Asked for by feeding therapists and nutritionists.",
+      "status": "exploring",
+      "note": "Exploring. Not in the app. No date."
+    },
+    {
+      "id": "allergen-timeline",
+      "title": "An allergen timeline",
+      "detail": "One view of every allergen offer and reaction over the months.",
+      "status": "exploring",
+      "note": "Exploring. No date."
+    },
+    {
+      "id": "widgets-watch",
+      "title": "Widgets and Apple Watch",
+      "detail": "",
+      "status": "exploring",
+      "note": "Exploring. No date."
+    },
+    {
+      "id": "growth-after-two",
+      "title": "Growth after two years",
+      "detail": "",
+      "status": "exploring",
+      "note": "Exploring. No date."
+    },
+    {
+      "id": "android",
+      "title": "Android",
+      "detail": "It is planned. We began on iPhone for the privacy and security of a record that can be sensitive.",
+      "status": "planned",
+      "note": "Planned. No date."
+    },
+    {
+      "id": "professional-edition",
+      "title": "A professional edition",
+      "detail": "",
+      "status": "exploring",
+      "link": "/for-professionals",
+      "link_label": "Read the plan and help shape it",
+      "note": "Being defined with professionals. No date, no price."
+    }
+  ],
+  "coming_rule": "An item with a \"ships_in\" version drops out of the coming list as soon as releases.json shows that version live. Dates are never given.",
+  "not_in_app": [
+    {
+      "id": "android",
+      "name": "Android app",
+      "status": "planned",
+      "aliases": [
+        "android"
+      ],
+      "say": "Not yet. Planned, no date."
+    },
+    {
+      "id": "web-app",
+      "name": "Web app",
+      "status": "no_plans",
+      "aliases": [
+        "web app",
+        "web version",
+        "browser version"
+      ],
+      "say": "Not today. No plans announced."
+    },
+    {
+      "id": "apple-watch",
+      "name": "Apple Watch app",
+      "status": "exploring",
+      "aliases": [
+        "apple watch",
+        "watch app",
+        "smartwatch"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "widgets",
+      "name": "Home Screen or Lock Screen widgets, Siri and Shortcuts",
+      "status": "exploring",
+      "aliases": [
+        "widget",
+        "siri",
+        "shortcuts"
+      ],
+      "say": "Not yet. Being explored, no date. The Lock Screen shows a live countdown and the sleep button, which is not a widget."
+    },
+    {
+      "id": "food-texture",
+      "name": "Food texture for solids",
+      "status": "exploring",
+      "aliases": [
+        "texture",
+        "purée",
+        "puree",
+        "mashed"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "allergen-timeline",
+      "name": "An allergen timeline view",
+      "status": "exploring",
+      "aliases": [
+        "allergen timeline"
+      ],
+      "say": "Not yet. Being explored, no date. Allergens and reactions are logged today."
+    },
+    {
+      "id": "medicine-reminders",
+      "name": "Medicine or vaccine reminders and dose calculators",
+      "status": "building",
+      "aliases": [
+        "medicine reminder",
+        "dose calculator",
+        "vaccine reminder"
+      ],
+      "say": "Reminders are being built, no date. The app never calculates or recommends a dose."
+    },
+    {
+      "id": "growth-after-two",
+      "name": "Growth charts after two years",
+      "status": "exploring",
+      "aliases": [
+        "growth after two",
+        "growth after 2"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "professional-edition",
+      "name": "Professional edition or a clinic dashboard",
+      "status": "exploring",
+      "aliases": [
+        "professional edition",
+        "clinic dashboard",
+        "pro edition"
+      ],
+      "say": "Not yet. Being defined with professionals, no date, no price."
+    },
+    {
+      "id": "sleep-prediction",
+      "name": "Nap predictions, wake windows, sleep plans or sleep training",
+      "status": "no_plans",
+      "aliases": [
+        "wake window",
+        "nap prediction",
+        "sleep plan",
+        "sleep training",
+        "nap schedule"
+      ],
+      "say": "No. Sleep is a record. No plans announced."
+    },
+    {
+      "id": "freezer-stash",
+      "name": "Freezer or milk stash inventory",
+      "status": "no_plans",
+      "aliases": [
+        "freezer",
+        "milk stash",
+        "stash"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "healthkit",
+      "name": "HealthKit integration",
+      "status": "no_plans",
+      "aliases": [
+        "healthkit",
+        "apple health"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "import",
+      "name": "Importing data from another app",
+      "status": "no_plans",
+      "aliases": [
+        "import data",
+        "import from"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "temperature",
+      "name": "Body temperature log",
+      "status": "no_plans",
+      "aliases": [
+        "temperature log",
+        "body temperature"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "teething-potty-tummy",
+      "name": "Teething, potty training or tummy time logs",
+      "status": "no_plans",
+      "aliases": [
+        "teething",
+        "potty",
+        "tummy time"
+      ],
+      "say": "Not in the app. No plans announced."
+    }
+  ],
+  "not_in_app_rule": "status: planned, building, exploring (being looked at, no date), no_plans (nothing announced), never (a promise). Anything here is not in the app today: reply \"not yet\" or \"no\", never promise a date."
+}

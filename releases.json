@@ -1,19 +1,20 @@
 {
   "name": "Feed Flow! release log",
-  "purpose": "Source of truth for what is public. Read this before answering what is live or new.",
-  "checked": "2026-12-11",
+  "purpose": "Source of truth for what is public. Read this before answering what is live or new, and before claiming any feature.",
+  "checked": "2026-12-12",
   "app_store_id": "6782075454",
-  "current_live_version": "1.67.3",
+  "current_live_version": "1.68.0",
   "live_date_rule": "live_date is the start of the phased release recorded in App Store Connect. live_date_status \"unverified\" means no such record exists for that version; version_created is only the day the version was created.",
+  "history_rule": "Every version stays here forever with its What's New text. features[].first_in is the first version whose What's New text names the feature (it can be older than that mention, never newer). A feature with live false is not public yet.",
   "releases": [
     {
       "version": "1.68.0",
       "build": "391",
-      "state": "approved_not_released",
-      "state_label": "Approved by Apple, not released yet (not public)",
-      "app_store_state": "PENDING_DEVELOPER_RELEASE",
-      "live_date": null,
-      "live_date_status": "not_applicable",
+      "state": "live",
+      "state_label": "On the App Store",
+      "app_store_state": "READY_FOR_SALE",
+      "live_date": "2026-12-11",
+      "live_date_status": "verified",
       "version_created": "2026-12-07",
       "headline": "A new Home, and the whole night as one sleep.",
       "changes": [
@@ -286,56 +287,513 @@
       "source": "App Store Connect API, en-US What's New text, version record ef59a59b"
     }
   ],
+  "features": [
+    {
+      "id": "languages-eleven",
+      "name": "Eleven app languages (Swedish, Danish, Finnish, Dutch and Polish added)",
+      "first_in": "1.2.0",
+      "aliases": [
+        "eleven languages",
+        "languages"
+      ],
+      "first_in_live_date": null,
+      "live": true
+    },
+    {
+      "id": "today-flowcast-reports",
+      "name": "Redrawn Today, FlowCast day ahead, gauges per feed type, keepsake reports",
+      "first_in": "1.63.0",
+      "aliases": [
+        "flowcast",
+        "day ahead",
+        "keepsake report",
+        "gauge"
+      ],
+      "first_in_live_date": null,
+      "live": true
+    },
+    {
+      "id": "analytics-feeds-a-day",
+      "name": "Analytics by week or range, and the Feeds a day view",
+      "first_in": "1.65.1",
+      "aliases": [
+        "feeds a day",
+        "analytics"
+      ],
+      "first_in_live_date": "2026-10-03",
+      "live": true
+    },
+    {
+      "id": "follows-phone-language",
+      "name": "App follows the phone's language",
+      "first_in": "1.65.1",
+      "aliases": [
+        "phone language"
+      ],
+      "first_in_live_date": "2026-10-03",
+      "live": true
+    },
+    {
+      "id": "redownload-icloud",
+      "name": "Re-download from iCloud in Settings",
+      "first_in": "1.65.3",
+      "aliases": [
+        "re-download",
+        "redownload"
+      ],
+      "first_in_live_date": "2026-10-15",
+      "live": true
+    },
+    {
+      "id": "medicine-vaccines-health-card",
+      "name": "Medicine and vaccines on the Health card, timeline shared with a clinic",
+      "first_in": "1.65.7",
+      "aliases": [
+        "medicine",
+        "vaccine",
+        "vaccines"
+      ],
+      "first_in_live_date": "2026-10-23",
+      "live": true
+    },
+    {
+      "id": "language-switch-in-app",
+      "name": "Switch language inside the app, English (US) with imperial units and a 12-hour clock",
+      "first_in": "1.65.7",
+      "aliases": [
+        "language switch",
+        "imperial",
+        "12-hour"
+      ],
+      "first_in_live_date": "2026-10-23",
+      "live": true
+    },
+    {
+      "id": "pumped-milk-countdown",
+      "name": "Shorter countdown window for a started bottle of pumped milk",
+      "first_in": "1.65.8",
+      "aliases": [
+        "pumped milk countdown",
+        "safe window"
+      ],
+      "first_in_live_date": "2026-10-25",
+      "live": true
+    },
+    {
+      "id": "milk-today-meter",
+      "name": "Milk today as one meter: formula, pumped milk and nursing",
+      "first_in": "1.65.9",
+      "aliases": [
+        "milk today"
+      ],
+      "first_in_live_date": "2026-11-03",
+      "live": true
+    },
+    {
+      "id": "vitamin-d-card",
+      "name": "Vitamin D card counting formula from the label, drops still to give",
+      "first_in": "1.65.9",
+      "aliases": [
+        "vitamin d"
+      ],
+      "first_in_live_date": "2026-11-03",
+      "live": true
+    },
+    {
+      "id": "home-ring",
+      "name": "Home with a ring of feeds and a bar for the day's milk",
+      "first_in": "1.67.0",
+      "aliases": [
+        "home ring",
+        "segment on the ring"
+      ],
+      "first_in_live_date": "2026-11-16",
+      "live": true
+    },
+    {
+      "id": "timed-solid-meals",
+      "name": "Timed solid meals with foods added as you go",
+      "first_in": "1.67.0",
+      "aliases": [
+        "solid meal",
+        "solids timer"
+      ],
+      "first_in_live_date": "2026-11-16",
+      "live": true
+    },
+    {
+      "id": "sync-troubleshooting",
+      "name": "Troubleshooting page for shared babies in Settings",
+      "first_in": "1.67.1",
+      "aliases": [
+        "troubleshooting",
+        "sync"
+      ],
+      "first_in_live_date": "2026-11-20",
+      "live": true
+    },
+    {
+      "id": "new-report",
+      "name": "The baby report with milk, feeds, growth and comments",
+      "first_in": "1.67.1",
+      "aliases": [
+        "baby report",
+        "report"
+      ],
+      "first_in_live_date": "2026-11-20",
+      "live": true
+    },
+    {
+      "id": "log-menu",
+      "name": "One-handed log menu for feeds, sleep, diapers and health",
+      "first_in": "1.67.3",
+      "aliases": [
+        "log menu"
+      ],
+      "first_in_live_date": "2026-12-03",
+      "live": true
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep tracking: Start and Awake, also from the Lock Screen",
+      "first_in": "1.67.3",
+      "aliases": [
+        "sleep tracking",
+        "sleep tracker",
+        "sleep"
+      ],
+      "first_in_live_date": "2026-12-03",
+      "live": true
+    },
+    {
+      "id": "diapers",
+      "name": "Diaper tracking: wet, dirty, both or dry in one tap",
+      "first_in": "1.67.3",
+      "aliases": [
+        "diaper",
+        "diapers",
+        "nappy"
+      ],
+      "first_in_live_date": "2026-12-03",
+      "live": true
+    },
+    {
+      "id": "today-counters",
+      "name": "Counters beside the baby's name for feeds, diapers and sleep",
+      "first_in": "1.67.3",
+      "aliases": [
+        "counters"
+      ],
+      "first_in_live_date": "2026-12-03",
+      "live": true
+    },
+    {
+      "id": "tap-to-edit-private-comment",
+      "name": "Tap any entry to edit or comment, with private comments",
+      "first_in": "1.67.3",
+      "aliases": [
+        "private comment",
+        "only i see this",
+        "private note"
+      ],
+      "first_in_live_date": "2026-12-03",
+      "live": true
+    },
+    {
+      "id": "new-home-1-68",
+      "name": "New Home: today's counts around the baby's picture, last and next meal in the corners",
+      "first_in": "1.68.0",
+      "aliases": [
+        "new home"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "night-as-one-sleep",
+      "name": "A night as one sleep with its wakings (Woke up, Asleep again)",
+      "first_in": "1.68.0",
+      "aliases": [
+        "wakings",
+        "woke up",
+        "night wakings"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "night-arc",
+      "name": "The night drawn as an arc with wakings and feeds, any night can be opened",
+      "first_in": "1.68.0",
+      "aliases": [
+        "night arc"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "pause-nursing-pumping",
+      "name": "Pause and resume nursing and pumping, each side keeps its own time",
+      "first_in": "1.68.0",
+      "aliases": [
+        "pause nursing",
+        "pause pumping",
+        "pause the timer"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "tags-in-comments",
+      "name": "#tags in comments, picked again later",
+      "first_in": "1.68.0",
+      "aliases": [
+        "#tag",
+        "tags",
+        "hashtag"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "own-formula-values",
+      "name": "Your own nutrition values for a listed formula",
+      "first_in": "1.68.0",
+      "aliases": [
+        "own formula values",
+        "custom formula",
+        "own values"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    },
+    {
+      "id": "energy-kj",
+      "name": "Energy in kJ as well as kcal",
+      "first_in": "1.68.0",
+      "aliases": [
+        "kj",
+        "kilojoule"
+      ],
+      "first_in_live_date": "2026-12-11",
+      "live": true
+    }
+  ],
   "coming_next": [
     {
-      "title": "Pause the nursing timer",
-      "note": "Built in version 1.68.0, which is approved but not released yet."
-    },
-    {
-      "title": "Energy in kJ as well as kcal",
-      "note": "Built in version 1.68.0, which is approved but not released yet."
-    },
-    {
       "title": "Choose or change your formula from every place you log",
-      "note": "In progress."
+      "note": "In progress.",
+      "status": "building"
     },
     {
       "title": "A clearer view of a feed that happens during a sleep",
-      "note": "In progress."
+      "note": "In progress.",
+      "status": "building"
     },
     {
-      "title": "A clearer vitamin D entry for drops, spray or your own amount",
-      "note": "In progress."
+      "title": "A clearer vitamin D entry",
+      "note": "In progress.",
+      "status": "building"
     },
     {
       "title": "Medicine reminders after you log a dose",
-      "note": "In progress. The app gives no dosing advice."
+      "note": "In progress. The app gives no dosing advice.",
+      "status": "building"
     },
     {
       "title": "Food texture for solids",
-      "note": "Exploring. Not in the app. No date."
+      "note": "Exploring. Not in the app. No date.",
+      "status": "exploring"
     },
     {
       "title": "An allergen timeline",
-      "note": "Exploring. No date."
+      "note": "Exploring. No date.",
+      "status": "exploring"
     },
     {
       "title": "Widgets and Apple Watch",
-      "note": "Exploring. No date."
+      "note": "Exploring. No date.",
+      "status": "exploring"
     },
     {
       "title": "Growth after two years",
-      "note": "Exploring. No date."
+      "note": "Exploring. No date.",
+      "status": "exploring"
     },
     {
       "title": "Android",
-      "note": "Planned. No date."
+      "note": "Planned. No date.",
+      "status": "planned"
     },
     {
       "title": "A professional edition",
-      "note": "Being defined with professionals. No date, no price."
+      "note": "Being defined with professionals. No date, no price.",
+      "status": "exploring"
     }
   ],
-  "coming_next_source": "https://tryfeedflow.app/roadmap (plans only, no dates)",
+  "coming_next_source": "roadmap.json (shown on https://tryfeedflow.app/roadmap). Plans only, never give a date.",
+  "not_in_app": [
+    {
+      "id": "android",
+      "name": "Android app",
+      "status": "planned",
+      "aliases": [
+        "android"
+      ],
+      "say": "Not yet. Planned, no date."
+    },
+    {
+      "id": "web-app",
+      "name": "Web app",
+      "status": "no_plans",
+      "aliases": [
+        "web app",
+        "web version",
+        "browser version"
+      ],
+      "say": "Not today. No plans announced."
+    },
+    {
+      "id": "apple-watch",
+      "name": "Apple Watch app",
+      "status": "exploring",
+      "aliases": [
+        "apple watch",
+        "watch app",
+        "smartwatch"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "widgets",
+      "name": "Home Screen or Lock Screen widgets, Siri and Shortcuts",
+      "status": "exploring",
+      "aliases": [
+        "widget",
+        "siri",
+        "shortcuts"
+      ],
+      "say": "Not yet. Being explored, no date. The Lock Screen shows a live countdown and the sleep button, which is not a widget."
+    },
+    {
+      "id": "food-texture",
+      "name": "Food texture for solids",
+      "status": "exploring",
+      "aliases": [
+        "texture",
+        "purée",
+        "puree",
+        "mashed"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "allergen-timeline",
+      "name": "An allergen timeline view",
+      "status": "exploring",
+      "aliases": [
+        "allergen timeline"
+      ],
+      "say": "Not yet. Being explored, no date. Allergens and reactions are logged today."
+    },
+    {
+      "id": "medicine-reminders",
+      "name": "Medicine or vaccine reminders and dose calculators",
+      "status": "building",
+      "aliases": [
+        "medicine reminder",
+        "dose calculator",
+        "vaccine reminder"
+      ],
+      "say": "Reminders are being built, no date. The app never calculates or recommends a dose."
+    },
+    {
+      "id": "growth-after-two",
+      "name": "Growth charts after two years",
+      "status": "exploring",
+      "aliases": [
+        "growth after two",
+        "growth after 2"
+      ],
+      "say": "Not yet. Being explored, no date."
+    },
+    {
+      "id": "professional-edition",
+      "name": "Professional edition or a clinic dashboard",
+      "status": "exploring",
+      "aliases": [
+        "professional edition",
+        "clinic dashboard",
+        "pro edition"
+      ],
+      "say": "Not yet. Being defined with professionals, no date, no price."
+    },
+    {
+      "id": "sleep-prediction",
+      "name": "Nap predictions, wake windows, sleep plans or sleep training",
+      "status": "no_plans",
+      "aliases": [
+        "wake window",
+        "nap prediction",
+        "sleep plan",
+        "sleep training",
+        "nap schedule"
+      ],
+      "say": "No. Sleep is a record. No plans announced."
+    },
+    {
+      "id": "freezer-stash",
+      "name": "Freezer or milk stash inventory",
+      "status": "no_plans",
+      "aliases": [
+        "freezer",
+        "milk stash",
+        "stash"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "healthkit",
+      "name": "HealthKit integration",
+      "status": "no_plans",
+      "aliases": [
+        "healthkit",
+        "apple health"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "import",
+      "name": "Importing data from another app",
+      "status": "no_plans",
+      "aliases": [
+        "import data",
+        "import from"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "temperature",
+      "name": "Body temperature log",
+      "status": "no_plans",
+      "aliases": [
+        "temperature log",
+        "body temperature"
+      ],
+      "say": "Not in the app. No plans announced."
+    },
+    {
+      "id": "teething-potty-tummy",
+      "name": "Teething, potty training or tummy time logs",
+      "status": "no_plans",
+      "aliases": [
+        "teething",
+        "potty",
+        "tummy time"
+      ],
+      "say": "Not in the app. No plans announced."
+    }
+  ],
+  "not_in_app_rule": "status: planned, building, exploring (being looked at, no date), no_plans (nothing announced), never (a promise). Anything here is not in the app today: reply \"not yet\" or \"no\", never promise a date.",
   "features_overview_status": "https://tryfeedflow.app/features exists but is not public yet"
 }

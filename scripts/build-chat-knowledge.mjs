@@ -15,7 +15,7 @@ const SITE = 'https://tryfeedflow.app';
 export const MAX_CHARS = 140_000; // raised from 126_000 on 2026-12-04 so the questions hub and the roadmap fit without dropping the compare pages
 
 const FIXED_PAGES = [
-  'index', 'faq', 'support', 'flowcast', 'bottle-countdown', 'formula-feeding', 'breastfeeding-pumping',
+  'index', 'support', 'flowcast', 'bottle-countdown', 'formula-feeding', 'breastfeeding-pumping',
   'combo-feeding', 'baby-health', 'baby-report', 'growth-development', 'free-baby-feeding-tracker',
   'compare', 'resources', 'privacy', 'questions', 'roadmap',
 ];

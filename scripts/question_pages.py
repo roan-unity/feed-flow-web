@@ -86,7 +86,7 @@ QUESTION = [
             ("What does Premium add?", "FlowCast next-feed window and day ahead, the activity feed, the vitamin D meter, full history, WHO growth curves and Baby Reports."),
             ("Is there a one-time purchase instead of a subscription?", "Yes. Besides the subscription there is a one-time Lifetime option. Current prices are shown in the App Store.")
         ],
-        "related": [("/combo-feeding", "Combo feeding tracker"), ("/compare", "Compare baby trackers"), ("/faq", "FAQ")]
+        "related": [("/combo-feeding", "Combo feeding tracker"), ("/compare", "Compare baby trackers"), ("/questions", "Questions and answers")]
     },
     {
         "slug": "printable-feeding-log", "file": "printable-feeding-log.html", "active": "feeding", "date": "2026-11-16",
