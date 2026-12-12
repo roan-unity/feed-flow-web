@@ -310,6 +310,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Suivi des repas de bébé gratuit pour iPhone, sans pub: https://tryfeedflow.app/fr/suivi-repas-bebe-gratuit
 - Suivi de la vitamine D : gouttes et lait infantile: https://tryfeedflow.app/fr/vitamine-d
 
+## Poradniki po polsku
+- Poradniki o karmieniu dziecka: https://tryfeedflow.app/pl/poradniki
+- Bezpieczne mleko modyfikowane: przygotowanie i czas: https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego
+- Czy budzić śpiące dziecko do karmienia?: https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia
+- Centyle wzrostu niemowlaka WHO: waga, długość, głowa: https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who
+- Czy moje dziecko się naje? Na co zwracać uwagę: https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada
+- Czy warto zapisywać karmienia w aplikacji? Szczera odpowiedź: https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia
+- Dziennik alergenów i reakcji u niemowlaka: co zapisać: https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji
+- Ile mleka modyfikowanego potrzebuje dziecko?: https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku
+- Ile pieluszek powinien mieć noworodek?: https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych
+- Ile śpią niemowlęta? Godziny snu według wieku: https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta
+- Jak często karmić noworodka? Karmienie wg wieku: https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka
+- Jak często odciągać mleko? Co mówią CDC, NHS i AAP: https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko
+- Jak długo noworodek powinien ssać z każdej piersi?: https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka
+- Jak dokładny jest FlowCast? Co sprawia, że prognoza karmień jest trafna: https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast
+- Karmienie butelką w tempie dziecka: jak to robić: https://tryfeedflow.app/pl/poradniki/karmienie-butelka-w-tempie-dziecka
+- Czym jest karmienie klastrowe i jak długo trwa: https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe
+- Karmienie mieszane: pierś i mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane
+- Kolor kupki niemowlaka: co oznacza każdy kolor: https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka
+- Jak długo mleko mamy może stać poza lodówką?: https://tryfeedflow.app/pl/poradniki/przechowywanie-mleka-mamy
+- Kiedy zacząć podawać dziecku pokarmy stałe?: https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety
+- Czy ulewanie u niemowlęcia jest normalne?: https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat
+- Witamina D dla niemowląt: krople i mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat
+- Od kiedy niemowlę może pić wodę?: https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat
+- Kiedy wprowadzić alergeny, np. orzeszki i jajko: https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow
+- Jak bezpiecznie zmienić mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego
+
+## Strony po polsku
+- Bezpłatna aplikacja do karmienia niemowlaka na iPhone'a, bez reklam: https://tryfeedflow.app/pl/bezplatny-dziennik-karmienia
+- Feed Flow dla doradców laktacyjnych i pediatrów: https://tryfeedflow.app/pl/dla-specjalistow
+- Bezpłatny dziennik karmienia noworodka do druku (PDF): https://tryfeedflow.app/pl/dziennik-karmienia-do-druku
+- Monitor pieluszek: mokre i brudne pieluszki jednym dotknięciem: https://tryfeedflow.app/pl/dziennik-pieluszek
+- FlowCast: następne karmienie i plan posiłków: https://tryfeedflow.app/pl/flowcast
+- Dziennik karmienia mieszanego: pierś i butelka razem: https://tryfeedflow.app/pl/karmienie-mieszane
+- Karmienie mlekiem modyfikowanym: butelki i odliczanie: https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym
+- Karmienie piersią, odciąganie i karmienie mieszane: https://tryfeedflow.app/pl/karmienie-piersia-i-odciaganie
+- Aplikacja z odliczaniem butelki: kiedy ją przygotowano?: https://tryfeedflow.app/pl/odliczanie-butelki
+- Plan rozwoju Feed Flow: co nowego i co w planach: https://tryfeedflow.app/pl/plan-rozwoju
+- Pokarmy stałe, alergeny i reakcje dziecka: https://tryfeedflow.app/pl/pokarmy-stale-i-alergeny
+- Najlepsza aplikacja dla niemowlaka na iPhone'a: szczere porównanie: https://tryfeedflow.app/pl/porownanie
+- Alternatywa dla Baby Daybook? Feed Flow kontra Baby Daybook: https://tryfeedflow.app/pl/porownanie/baby-daybook
+- Alternatywa dla Baby Tracker? Feed Flow kontra Baby Tracker: https://tryfeedflow.app/pl/porownanie/baby-tracker-nighp
+- Alternatywa dla Glow Baby? Feed Flow kontra Glow Baby: https://tryfeedflow.app/pl/porownanie/glow-baby
+- Alternatywa dla Huckleberry? Feed Flow kontra Huckleberry: https://tryfeedflow.app/pl/porownanie/huckleberry
+- Alternatywa dla Nara Baby? Feed Flow kontra Nara Baby: https://tryfeedflow.app/pl/porownanie/nara-baby
+- Alternatywa dla Sprout Baby? Feed Flow kontra Sprout Baby: https://tryfeedflow.app/pl/porownanie/sprout-baby
+- Pytania i odpowiedzi o Feed Flow dla rodziców i specjalistów: https://tryfeedflow.app/pl/pytania-i-odpowiedzi
+- Raport dziecka PDF: karmienie i wzrost: https://tryfeedflow.app/pl/raport-dziecka
+- Monitor snu dziecka: drzemki i noce obok każdego karmienia: https://tryfeedflow.app/pl/sen-dziecka
+- Witamina D: krople i mleko modyfikowane: https://tryfeedflow.app/pl/witamina-d
+- Aplikacja dla niemowlaka, w której zapisujecie oboje z partnerem: https://tryfeedflow.app/pl/wspolny-dziennik-karmien
+- Wzrost dziecka: centyle wagi WHO i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
+- Zdrowie dziecka: sen, pieluszki, leki i reakcje: https://tryfeedflow.app/pl/zdrowie-dziecka
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 

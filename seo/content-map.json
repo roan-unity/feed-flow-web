@@ -715,8 +715,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-pl-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/pl/poradniki",
+        "/"
       ]
     },
     {
@@ -3690,6 +3690,867 @@
       ],
       "relatedLinks": [
         "/fr"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/pytania-i-odpowiedzi",
+      "title": "Pytania i odpowiedzi o Feed Flow dla rodziców i specjalistów | Feed Flow",
+      "intent": "Pytania i odpowiedzi",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow pytania i odpowiedzi",
+        "aplikacja do karmienia niemowlaka cena",
+        "czy aplikacja do zapisywania karmienia jest bezpieczna",
+        "aplikacja do śledzenia snu i pieluszek dziecka"
+      ],
+      "relatedLinks": [
+        "/pl/pytania-i-odpowiedzi",
+        "/pl/plan-rozwoju",
+        "/pl/dla-specjalistow"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym",
+      "title": "Karmienie mlekiem modyfikowanym: butelki i odliczanie | Feed Flow",
+      "intent": "Mleko modyfikowane i butelka",
+      "role": "hub",
+      "primaryQueries": [
+        "karmienie mlekiem modyfikowanym aplikacja",
+        "minutnik do butelki z mlekiem",
+        "jak zapisywać karmienie butelką",
+        "porównanie mleka modyfikowanego etykiety"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/poradniki/witamina-d-dla-niemowlat",
+        "/pl/karmienie-piersia-i-odciaganie"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-piersia-i-odciaganie",
+      "title": "Karmienie piersią, odciąganie i karmienie mieszane | Feed Flow",
+      "intent": "Karmienie piersią, odciąganie i karmienie mieszane",
+      "role": "hub",
+      "primaryQueries": [
+        "aplikacja do karmienia piersią",
+        "zapisywanie odciągania pokarmu",
+        "karmienie mieszane aplikacja",
+        "dziennik karmienia piersią"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/wzrost-i-rozwoj-dziecka",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/pokarmy-stale-i-alergeny",
+      "title": "Pokarmy stałe, alergeny i reakcje dziecka | Feed Flow",
+      "intent": "Pokarmy stałe i alergeny",
+      "role": "hub",
+      "primaryQueries": [
+        "rozszerzanie diety aplikacja",
+        "dziennik alergenów dziecka",
+        "zapisywanie reakcji alergicznej niemowlęcia",
+        "wprowadzanie alergenów tabela"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/dziennik-alergenow-i-reakcji",
+        "/pl/zdrowie-dziecka",
+        "/pl/wzrost-i-rozwoj-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka",
+      "title": "Wzrost dziecka: centyle wagi WHO i rozwój | Feed Flow",
+      "intent": "Wzrost i rozwój",
+      "role": "hub",
+      "primaryQueries": [
+        "siatki centylowe dziecka WHO",
+        "jak czytać centyle wagi niemowlaka",
+        "aplikacja do zapisywania wagi dziecka",
+        "obwód głowy niemowlaka centyl"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/centyle-wzrostu-who",
+        "/pl/zdrowie-dziecka",
+        "/pl/pokarmy-stale-i-alergeny"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/zdrowie-dziecka",
+      "title": "Zdrowie dziecka: sen, pieluszki, leki i reakcje | Feed Flow",
+      "intent": "Zapisy o zdrowiu dziecka",
+      "role": "hub",
+      "primaryQueries": [
+        "aplikacja zdrowie niemowlaka",
+        "zapisywanie szczepień dziecka",
+        "dziennik leków dla dziecka",
+        "sen i pieluszki aplikacja"
+      ],
+      "relatedLinks": [
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/poradniki/witamina-d-dla-niemowlat"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/flowcast",
+      "title": "FlowCast: następne karmienie i plan posiłków | Feed Flow",
+      "intent": "Prognozy FlowCast",
+      "role": "hub",
+      "primaryQueries": [
+        "kiedy następne karmienie niemowlaka",
+        "aplikacja przypomnienie o karmieniu",
+        "FlowCast prognoza karmienia",
+        "plan karmienia noworodka aplikacja"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/raport-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/witamina-d",
+      "title": "Witamina D: krople i mleko modyfikowane | Feed Flow",
+      "intent": "Zapis witaminy D",
+      "role": "hub",
+      "primaryQueries": [
+        "witamina D dla niemowląt aplikacja",
+        "krople witaminy D zapisywanie",
+        "witamina D w mleku modyfikowanym ile",
+        "przypomnienie o witaminie D dziecko"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/witamina-d-dla-niemowlat",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/zdrowie-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/raport-dziecka",
+      "title": "Raport dziecka PDF: karmienie i wzrost | Feed Flow",
+      "intent": "Raporty dziecka",
+      "role": "hub",
+      "primaryQueries": [
+        "raport dziecka PDF dla pediatry",
+        "eksport karmień niemowlaka do PDF",
+        "raport wzrostu i karmienia dziecka",
+        "co zabrać na wizytę kontrolną niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/wzrost-i-rozwoj-dziecka",
+        "/pl/zdrowie-dziecka",
+        "/pl/dla-specjalistow"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+      "title": "Bezpieczne mleko modyfikowane: przygotowanie i czas | Feed Flow",
+      "intent": "Poradnik: bezpieczeństwo mleka modyfikowanego",
+      "role": "guide",
+      "primaryQueries": [
+        "jak długo mleko modyfikowane może stać",
+        "ile godzin można trzymać przygotowaną butelkę",
+        "czy można podać resztki mleka modyfikowanego",
+        "przechowywanie mleka modyfikowanego w lodówce"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/poradniki/witamina-d-dla-niemowlat",
+        "/resources"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who",
+      "title": "Centyle wzrostu niemowlaka WHO: waga, długość, głowa | Feed Flow",
+      "intent": "Poradnik: wzrost według WHO",
+      "role": "guide",
+      "primaryQueries": [
+        "centyle niemowlaka WHO",
+        "siatki centylowe waga dziecka",
+        "co oznacza 50 centyl u niemowlaka",
+        "obwód głowy niemowlaka centyl"
+      ],
+      "relatedLinks": [
+        "/pl/wzrost-i-rozwoj-dziecka",
+        "/pl/zdrowie-dziecka",
+        "/resources"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji",
+      "title": "Dziennik alergenów i reakcji u niemowlaka: co zapisać | Feed Flow",
+      "intent": "Poradnik: alergeny i reakcje",
+      "role": "guide",
+      "primaryQueries": [
+        "dziennik alergenów niemowlaka",
+        "reakcja alergiczna po jajku u niemowlaka",
+        "co zapisać przy wprowadzaniu alergenów",
+        "jak prowadzić dziennik pokarmów dziecka"
+      ],
+      "relatedLinks": [
+        "/pl/pokarmy-stale-i-alergeny",
+        "/pl/zdrowie-dziecka",
+        "/resources"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat",
+      "title": "Witamina D dla niemowląt: krople i mleko modyfikowane | Feed Flow",
+      "intent": "Poradnik: zapis witaminy D",
+      "role": "guide",
+      "primaryQueries": [
+        "witamina D dla niemowląt",
+        "krople z witaminą D a mleko modyfikowane",
+        "ile witaminy D ma mleko modyfikowane",
+        "zapisywanie suplementów niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/zdrowie-dziecka",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/resources"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia",
+      "title": "Czy warto zapisywać karmienia w aplikacji? Szczera odpowiedź | Feed Flow",
+      "intent": "Czy zapisywać karmienia?",
+      "role": "guide",
+      "primaryQueries": [
+        "czy warto zapisywać karmienia niemowlaka",
+        "aplikacja do karmienia niemowlaka",
+        "czy zapisywanie karmień zwiększa niepokój",
+        "jak często jedzą noworodki"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie",
+      "title": "Najlepsza aplikacja dla niemowlaka na iPhone'a: szczere porównanie | Feed Flow",
+      "intent": "Jak wybrać aplikację dla niemowlaka",
+      "role": "hub",
+      "primaryQueries": [
+        "najlepsza aplikacja dla niemowlaka iPhone",
+        "aplikacja do śledzenia karmienia i snu niemowlaka",
+        "porównanie aplikacji dla niemowlaka",
+        "aplikacja dla rodziców noworodka bez reklam"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie/huckleberry",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/huckleberry",
+      "title": "Alternatywa dla Huckleberry? Feed Flow kontra Huckleberry | Feed Flow",
+      "intent": "Feed Flow i Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla Huckleberry",
+        "Huckleberry czy Feed Flow",
+        "aplikacja do snu i karmienia niemowlaka",
+        "Huckleberry po polsku"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/baby-tracker-nighp",
+      "title": "Alternatywa dla Baby Tracker? Feed Flow kontra Baby Tracker | Feed Flow",
+      "intent": "Feed Flow i Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla baby tracker",
+        "baby tracker nighp czy feed flow",
+        "aplikacja do karmienia niemowlaka",
+        "porównanie aplikacji dla niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/nara-baby",
+      "title": "Alternatywa dla Nara Baby? Feed Flow kontra Nara Baby | Feed Flow",
+      "intent": "Feed Flow i Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla nara baby",
+        "nara baby czy feed flow",
+        "aplikacja do karmienia niemowlaka",
+        "porównanie aplikacji dla niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/baby-daybook",
+      "title": "Alternatywa dla Baby Daybook? Feed Flow kontra Baby Daybook | Feed Flow",
+      "intent": "Feed Flow i Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla baby daybook",
+        "baby daybook czy feed flow",
+        "prosta aplikacja do karmienia niemowlaka",
+        "porównanie aplikacji dla niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/glow-baby",
+      "title": "Alternatywa dla Glow Baby? Feed Flow kontra Glow Baby | Feed Flow",
+      "intent": "Feed Flow i Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla glow baby",
+        "glow baby czy feed flow",
+        "aplikacja do mleka modyfikowanego i butelek",
+        "aplikacja dla niemowlaka bez reklam"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/sprout-baby",
+      "title": "Alternatywa dla Sprout Baby? Feed Flow kontra Sprout Baby | Feed Flow",
+      "intent": "Feed Flow i Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternatywa dla sprout baby",
+        "sprout baby czy feed flow",
+        "aplikacja do karmienia niemowlaka",
+        "porównanie aplikacji dla niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/porownanie",
+        "/pl/sen-dziecka",
+        "/pl/dziennik-pieluszek",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/odliczanie-butelki",
+      "title": "Aplikacja z odliczaniem butelki: kiedy ją przygotowano? | Feed Flow",
+      "intent": "Odliczanie butelki",
+      "role": "hub",
+      "primaryQueries": [
+        "aplikacja odliczanie butelki",
+        "jak długo mleko modyfikowane może stać po przygotowaniu",
+        "minutnik do butelki z mlekiem",
+        "kiedy wylać przygotowaną butelkę"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/wspolny-dziennik-karmien"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-mieszane",
+      "title": "Dziennik karmienia mieszanego: pierś i butelka razem | Feed Flow",
+      "intent": "Dziennik karmienia mieszanego",
+      "role": "hub",
+      "primaryQueries": [
+        "karmienie mieszane aplikacja",
+        "jak zapisywać karmienie piersią i butelką",
+        "dziennik karmienia piersią i mlekiem modyfikowanym",
+        "suma mleka dziennie niemowlę"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/odliczanie-butelki",
+        "/pl/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/wspolny-dziennik-karmien",
+      "title": "Aplikacja dla niemowlaka, w której zapisujecie oboje z partnerem | Feed Flow",
+      "intent": "Wspólny dziennik karmień",
+      "role": "hub",
+      "primaryQueries": [
+        "wspólny dziennik karmienia dla rodziców",
+        "aplikacja dla niemowlaka dla dwojga rodziców",
+        "jak udostępnić dziennik karmienia partnerowi",
+        "aplikacja do karmienia dla opiekunki i dziadków"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mieszane",
+        "/pl/odliczanie-butelki",
+        "/pl/raport-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/bezplatny-dziennik-karmienia",
+      "title": "Bezpłatna aplikacja do karmienia niemowlaka na iPhone'a, bez reklam | Feed Flow",
+      "intent": "Bezpłatny dziennik karmienia",
+      "role": "hub",
+      "primaryQueries": [
+        "bezpłatna aplikacja do karmienia niemowlaka",
+        "darmowy dziennik karmienia na iPhone",
+        "aplikacja do karmienia dziecka bez reklam",
+        "darmowy tracker karmienia noworodka"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mieszane",
+        "/pl/porownanie",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dziennik-karmienia-do-druku",
+      "title": "Bezpłatny dziennik karmienia noworodka do druku (PDF) | Feed Flow",
+      "intent": "Dziennik karmienia do druku",
+      "role": "hub",
+      "primaryQueries": [
+        "dziennik karmienia noworodka do druku",
+        "tabela karmienia niemowlaka pdf",
+        "karta karmienia noworodka do wydruku",
+        "dziennik karmienia piersią do pobrania"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mieszane",
+        "/pl/odliczanie-butelki",
+        "/pl/wspolny-dziennik-karmien"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/sen-dziecka",
+      "title": "Monitor snu dziecka: drzemki i noce obok każdego karmienia | Feed Flow",
+      "intent": "Monitor snu",
+      "role": "hub",
+      "primaryQueries": [
+        "aplikacja do zapisywania snu niemowlaka",
+        "jak zapisywać drzemki i noce dziecka",
+        "dziennik snu noworodka aplikacja",
+        "aplikacja do karmienia i snu dziecka"
+      ],
+      "relatedLinks": [
+        "/pl/dziennik-pieluszek",
+        "/pl/wspolny-dziennik-karmien",
+        "/pl/plan-rozwoju"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dziennik-pieluszek",
+      "title": "Monitor pieluszek: mokre i brudne pieluszki jednym dotknięciem | Feed Flow",
+      "intent": "Monitor pieluszek",
+      "role": "hub",
+      "primaryQueries": [
+        "ile mokrych pieluszek dziennie noworodek",
+        "aplikacja do liczenia pieluszek",
+        "zapisywanie kupek niemowlaka",
+        "dziennik pieluszek dla położnej"
+      ],
+      "relatedLinks": [
+        "/pl/sen-dziecka",
+        "/pl/zdrowie-dziecka",
+        "/pl/karmienie-piersia-i-odciaganie"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/plan-rozwoju",
+      "title": "Plan rozwoju Feed Flow: co nowego i co w planach",
+      "intent": "Plan rozwoju",
+      "role": "hub",
+      "primaryQueries": [
+        "Feed Flow nowości",
+        "aplikacja do karmienia dziecka na Androida",
+        "co nowego w aplikacji Feed Flow",
+        "plan rozwoju aplikacji dla rodziców"
+      ],
+      "relatedLinks": [
+        "/pl/dla-specjalistow",
+        "/pl/pytania-i-odpowiedzi",
+        "/pl/sen-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dla-specjalistow",
+      "title": "Feed Flow dla doradców laktacyjnych i pediatrów",
+      "intent": "Dla specjalistów",
+      "role": "hub",
+      "primaryQueries": [
+        "aplikacja dla doradcy laktacyjnego",
+        "raport karmienia dziecka dla pediatry",
+        "aplikacja do karmienia dla specjalistów",
+        "dziennik karmienia i pieluszek dla położnej"
+      ],
+      "relatedLinks": [
+        "/pl/raport-dziecka",
+        "/pl/plan-rozwoju",
+        "/pl/pytania-i-odpowiedzi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka",
+      "title": "Kolor kupki niemowlaka: co oznacza każdy kolor | Feed Flow",
+      "intent": "Poradnik o kolorze kupki",
+      "role": "guide",
+      "primaryQueries": [
+        "jaki kolor kupki u niemowlaka jest normalny",
+        "zielona kupka niemowlaka",
+        "czarna kupka noworodka smółka",
+        "biała kupka niemowlaka co oznacza"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/ile-pieluszek-mokrych-i-brudnych",
+        "/pl/dziennik-pieluszek",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat",
+      "title": "Czy ulewanie u niemowlęcia jest normalne? | Feed Flow",
+      "intent": "Poradnik o ulewaniu i refluksie",
+      "role": "guide",
+      "primaryQueries": [
+        "czy ulewanie u niemowlaka jest normalne",
+        "refluks u niemowlaka objawy",
+        "jak odbijać niemowlę po karmieniu",
+        "jak długo trzymać dziecko w pionie po karmieniu"
+      ],
+      "relatedLinks": [
+        "/pl/zdrowie-dziecka",
+        "/pl/poradniki/karmienie-butelka-w-tempie-dziecka",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/przechowywanie-mleka-mamy",
+      "title": "Jak długo mleko mamy może stać poza lodówką? | Feed Flow",
+      "intent": "Poradnik o przechowywaniu mleka mamy",
+      "role": "guide",
+      "primaryQueries": [
+        "jak długo mleko mamy może stać w temperaturze pokojowej",
+        "przechowywanie odciągniętego mleka w lodówce",
+        "jak długo mleko mamy w zamrażarce",
+        "czy można ponownie zamrozić rozmrożone mleko mamy"
+      ],
+      "relatedLinks": [
+        "/pl/odliczanie-butelki",
+        "/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe",
+      "title": "Czym jest karmienie klastrowe i jak długo trwa | Feed Flow",
+      "intent": "Poradnik o karmieniu klastrowym",
+      "role": "guide",
+      "primaryQueries": [
+        "karmienie klastrowe co to jest",
+        "jak długo trwa karmienie klastrowe",
+        "dziecko chce jeść co godzinę noworodek",
+        "skok wzrostu u niemowlaka karmienie"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/czy-dziecko-sie-najada",
+        "/pl/poradniki/jak-dlugo-karmic-piersia-noworodka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
+      "title": "Karmienie mieszane: pierś i mleko modyfikowane | Feed Flow",
+      "intent": "Poradnik o karmieniu mieszanym",
+      "role": "guide",
+      "primaryQueries": [
+        "karmienie mieszane piersią i mlekiem modyfikowanym",
+        "jak łączyć karmienie piersią z butelką",
+        "dokarmianie mlekiem modyfikowanym a laktacja",
+        "czy można mieszać mleko mamy z modyfikowanym w butelce"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mieszane",
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast",
+      "title": "Jak dokładny jest FlowCast? Co sprawia, że prognoza karmień jest trafna",
+      "intent": "Prognozy FlowCast",
+      "role": "guide",
+      "primaryQueries": [
+        "jak dokładny jest FlowCast",
+        "prognoza następnego karmienia niemowlaka",
+        "aplikacja przewidująca karmienia dziecka",
+        "kiedy dziecko będzie głodne aplikacja"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka",
+      "title": "Jak długo noworodek powinien ssać z każdej piersi? | Feed Flow",
+      "intent": "Poradnik o długości karmienia piersią",
+      "role": "guide",
+      "primaryQueries": [
+        "jak długo noworodek powinien ssać pierś",
+        "jak często karmić noworodka piersią",
+        "ile minut karmić z jednej piersi",
+        "czy zmieniać pierś w trakcie karmienia"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/jak-czesto-karmic-noworodka",
+        "/pl/poradniki/karmienie-klastrowe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych",
+      "title": "Ile pieluszek powinien mieć noworodek? | Feed Flow",
+      "intent": "Poradnik o mokrych i brudnych pieluszkach",
+      "role": "guide",
+      "primaryQueries": [
+        "ile pieluszek dziennie noworodek",
+        "ile mokrych pieluszek powinno mieć niemowlę",
+        "ile razy dziennie noworodek robi kupkę",
+        "mało mokrych pieluszek odwodnienie noworodek"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/kolor-kupki-niemowlaka",
+        "/pl/dziennik-pieluszek",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta",
+      "title": "Ile śpią niemowlęta? Godziny snu według wieku | Feed Flow",
+      "intent": "Poradnik o śnie dziecka",
+      "role": "guide",
+      "primaryQueries": [
+        "ile śpi niemowlę",
+        "ile godzin powinien spać noworodek",
+        "ile powinno drzemać 3-miesięczne dziecko",
+        "bezpieczny sen niemowlęcia"
+      ],
+      "relatedLinks": [
+        "/pl/sen-dziecka",
+        "/pl/poradniki/budzic-spiace-dziecko-do-karmienia",
+        "/pl/poradniki/jak-czesto-karmic-noworodka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku",
+      "title": "Ile mleka modyfikowanego potrzebuje dziecko? | Feed Flow",
+      "intent": "Poradnik o ilościach mleka modyfikowanego",
+      "role": "guide",
+      "primaryQueries": [
+        "ile mleka modyfikowanego powinno pić niemowlę",
+        "ile ml mleka na karmienie noworodek",
+        "ile mleka modyfikowanego na dobę",
+        "tabela ilości mleka modyfikowanego według wieku"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/poradniki/czy-dziecko-sie-najada",
+        "/pl/poradniki/jak-czesto-karmic-noworodka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko",
+      "title": "Jak często odciągać mleko? Co mówią CDC, NHS i AAP",
+      "intent": "Poradnik o odciąganiu",
+      "role": "guide",
+      "primaryQueries": [
+        "jak często odciągać mleko",
+        "ile razy dziennie odciągać pokarm",
+        "jak długo odciągać mleko laktatorem",
+        "harmonogram odciągania mleka po powrocie do pracy"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-piersia-i-odciaganie",
+        "/pl/poradniki/przechowywanie-mleka-mamy",
+        "/pl/poradniki/jak-dlugo-karmic-piersia-noworodka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow",
+      "title": "Kiedy wprowadzić alergeny, np. orzeszki i jajko | Feed Flow",
+      "intent": "Poradnik o wprowadzaniu alergenów",
+      "role": "guide",
+      "primaryQueries": [
+        "kiedy wprowadzić alergeny niemowlę",
+        "kiedy dać dziecku orzeszki ziemne",
+        "jajko u niemowlaka od kiedy",
+        "objawy alergii pokarmowej u niemowlaka"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/dziennik-alergenow-i-reakcji",
+        "/pl/poradniki/rozszerzanie-diety",
+        "/pl/pokarmy-stale-i-alergeny"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada",
+      "title": "Czy moje dziecko się naje? Na co zwracać uwagę | Feed Flow",
+      "intent": "Poradnik o oznakach najedzenia",
+      "role": "guide",
+      "primaryQueries": [
+        "czy moje dziecko się naje",
+        "ile mokrych pieluszek powinien mieć noworodek",
+        "jak sprawdzić czy niemowlę je wystarczająco",
+        "kiedy noworodek wraca do wagi urodzeniowej"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/jak-czesto-karmic-noworodka",
+        "/pl/poradniki/centyle-wzrostu-who",
+        "/pl/raport-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka",
+      "title": "Jak często karmić noworodka? Karmienie wg wieku | Feed Flow",
+      "intent": "Poradnik o karmieniu noworodka",
+      "role": "guide",
+      "primaryQueries": [
+        "jak często karmić noworodka",
+        "co ile godzin karmić noworodka",
+        "ile razy dziennie je noworodek",
+        "noworodek chce jeść co godzinę"
+      ],
+      "relatedLinks": [
+        "/pl/flowcast",
+        "/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-butelka-w-tempie-dziecka",
+      "title": "Karmienie butelką w tempie dziecka: jak to robić | Feed Flow",
+      "intent": "Poradnik o karmieniu butelką w tempie dziecka",
+      "role": "guide",
+      "primaryQueries": [
+        "karmienie butelką w tempie dziecka",
+        "paced bottle feeding po polsku",
+        "jak karmić niemowlę butelką",
+        "czy zmuszać dziecko do dopicia butelki"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia",
+      "title": "Czy budzić śpiące dziecko do karmienia? | Feed Flow",
+      "intent": "Poradnik o nocnym karmieniu",
+      "role": "guide",
+      "primaryQueries": [
+        "czy budzić noworodka do karmienia",
+        "czy budzić śpiące niemowlę na karmienie",
+        "ile noworodek może spać bez jedzenia",
+        "jak obudzić noworodka do karmienia"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/ile-spia-niemowleta",
+        "/pl/poradniki/jak-czesto-karmic-noworodka",
+        "/pl/poradniki/czy-dziecko-sie-najada"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety",
+      "title": "Kiedy zacząć podawać dziecku pokarmy stałe? | Feed Flow",
+      "intent": "Poradnik: rozszerzanie diety",
+      "role": "guide",
+      "primaryQueries": [
+        "kiedy zacząć rozszerzanie diety niemowlaka",
+        "od kiedy podawać pokarmy stałe",
+        "oznaki gotowości na rozszerzanie diety",
+        "czy dziecko może jeść miód"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/wprowadzanie-alergenow",
+        "/pl/poradniki/woda-dla-niemowlat",
+        "/pl/pokarmy-stale-i-alergeny"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego",
+      "title": "Jak bezpiecznie zmienić mleko modyfikowane | Feed Flow",
+      "intent": "Poradnik: zmiana mleka modyfikowanego",
+      "role": "guide",
+      "primaryQueries": [
+        "jak zmienić mleko modyfikowane",
+        "czy można zmienić mleko modyfikowane na inne",
+        "zmiana mleka dla niemowlaka objawy",
+        "mleko modyfikowane marka sklepowa"
+      ],
+      "relatedLinks": [
+        "/pl/karmienie-mlekiem-modyfikowanym",
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/zdrowie-dziecka"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat",
+      "title": "Od kiedy niemowlę może pić wodę? | Feed Flow",
+      "intent": "Poradnik o wodzie dla niemowląt",
+      "role": "guide",
+      "primaryQueries": [
+        "od kiedy niemowlę może pić wodę",
+        "woda dla niemowlaka 6 miesięcy",
+        "ile wody dla niemowlęcia",
+        "czy noworodek może pić wodę"
+      ],
+      "relatedLinks": [
+        "/pl/poradniki/rozszerzanie-diety",
+        "/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+        "/pl/karmienie-piersia-i-odciaganie"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki",
+      "title": "Poradniki o karmieniu dziecka | Feed Flow",
+      "intent": "Poradniki po polsku",
+      "role": "hub",
+      "primaryQueries": [
+        "poradniki karmienie niemowlaka",
+        "poradnik karmienie piersią i mlekiem modyfikowanym",
+        "karmienie dziecka poradnik"
+      ],
+      "relatedLinks": [
+        "/pl"
       ]
     },
     {
