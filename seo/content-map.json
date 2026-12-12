@@ -697,8 +697,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-nl-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/nl/gidsen",
+        "/"
       ]
     },
     {
@@ -7228,6 +7228,914 @@
       ],
       "relatedLinks": [
         "/sv"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/baby-gezondheid",
+      "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen | Feed Flow",
+      "intent": "Gezondheidsgegevens van je baby",
+      "role": "hub",
+      "primaryQueries": [
+        "baby gezondheid bijhouden app",
+        "baby medicijnen bijhouden",
+        "vaccinaties baby bijhouden",
+        "baby reactie voeding bijhouden",
+        "baby dagboek slaap luiers"
+      ],
+      "relatedLinks": [
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/gidsen/vitamine-d-baby-bijhouden"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/babyrapport",
+      "title": "Babyrapport pdf: voeding, groei en meer | Feed Flow",
+      "intent": "Babyrapporten",
+      "role": "hub",
+      "primaryQueries": [
+        "babyrapport pdf",
+        "rapport voor consultatiebureau",
+        "groeicurve baby percentielen",
+        "voedingsoverzicht baby voor kinderarts",
+        "babytracker met pdf export"
+      ],
+      "relatedLinks": [
+        "/nl/groei-en-ontwikkeling",
+        "/nl/baby-gezondheid",
+        "/nl/voor-professionals"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/baby-daybook",
+      "title": "Alternatief voor Baby Daybook? Feed Flow vs Baby Daybook | Feed Flow",
+      "intent": "Feed Flow en Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "baby daybook alternatief",
+        "baby daybook vs feed flow",
+        "eenvoudige babytracker",
+        "rustige babytracker app",
+        "babytracker voor voeding slaap en luiers"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/glow-baby",
+      "title": "Alternatief voor Glow Baby? Feed Flow vs Glow Baby | Feed Flow",
+      "intent": "Feed Flow en Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "glow baby alternatief",
+        "glow baby vs feed flow",
+        "babytracker zonder ai advies",
+        "app flesvoeding bijhouden",
+        "babytracker voor kolven en flesvoeding"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/nara-baby",
+      "title": "Alternatief voor Nara Baby? Feed Flow vs Nara Baby | Feed Flow",
+      "intent": "Feed Flow en Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "nara baby alternatief",
+        "nara baby vs feed flow",
+        "babytracker app voor iphone",
+        "babytracker met flesaftelling",
+        "beste app voor voeding bijhouden baby"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/sprout-baby",
+      "title": "Alternatief voor Sprout Baby? Feed Flow vs Sprout Baby | Feed Flow",
+      "intent": "Feed Flow en Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "sprout baby alternatief",
+        "beste babytracker app",
+        "sprout baby vs feed flow",
+        "babytracker voor flesvoeding en kolven",
+        "app voor voeding slaap en luiers bijhouden"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/luiertracker",
+      "title": "Luiertracker: natte en vieze luiers met één tik | Feed Flow",
+      "intent": "Luiertracker",
+      "role": "hub",
+      "primaryQueries": [
+        "luiertracker app",
+        "natte en vieze luiers bijhouden",
+        "hoeveel natte luiers per dag baby",
+        "luiers tellen baby app",
+        "poep kleur baby bijhouden"
+      ],
+      "relatedLinks": [
+        "/nl/slaap-bijhouden",
+        "/nl/baby-gezondheid",
+        "/nl/borstvoeding-kolven"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flowcast-volgende-voeding",
+      "title": "FlowCast: voorspelling volgende voeding en planning | Feed Flow",
+      "intent": "FlowCast-voorspellingen",
+      "role": "hub",
+      "primaryQueries": [
+        "volgende voeding baby voorspellen",
+        "app die voorspelt wanneer baby honger heeft",
+        "voedingsschema baby app melding",
+        "hoeveel flesvoeding klaarmaken baby",
+        "FlowCast Feed Flow"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/borstvoeding-kolven",
+        "/nl/babyrapport"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flesvoeding-bijhouden",
+      "title": "Flesvoeding bijhouden, fles-timer en merken | Feed Flow",
+      "intent": "Flesvoeding & flesjes",
+      "role": "hub",
+      "primaryQueries": [
+        "flesvoeding bijhouden app",
+        "fles timer baby",
+        "flesvoeding hoeveelheid bijhouden",
+        "flesvoeding merken vergelijken",
+        "baby voedingen app iphone"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/gidsen/vitamine-d-baby-bijhouden",
+        "/nl/borstvoeding-kolven"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
+      "title": "Groeitracker baby met WHO-gewichtspercentielen | Feed Flow",
+      "intent": "Groei en ontwikkeling",
+      "role": "hub",
+      "primaryQueries": [
+        "groeitracker baby",
+        "gewicht baby percentiel who",
+        "groeicurve baby bijhouden",
+        "hoofdomtrek baby volgen",
+        "mijlpalen baby bijhouden app"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/who-groeipercentielen-baby",
+        "/nl/baby-gezondheid",
+        "/nl/vaste-voeding-allergenen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/babypoep-kleuren",
+      "title": "Kleurenkaart babypoep: wat elke kleur betekent | Feed Flow",
+      "intent": "Gids over babypoepkleuren",
+      "role": "guide",
+      "primaryQueries": [
+        "kleur babypoep betekenis",
+        "groene poep baby normaal",
+        "zwarte poep pasgeboren baby meconium",
+        "witte poep baby wat nu",
+        "rode poep baby bloed"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/natte-en-vieze-luiers-baby",
+        "/nl/luiertracker",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren",
+      "title": "Hoe lang mag afgekolfde melk blijven staan? | Feed Flow",
+      "intent": "Gids over borstvoeding bewaren",
+      "role": "guide",
+      "primaryQueries": [
+        "hoe lang mag afgekolfde melk blijven staan",
+        "borstvoeding bewaren koelkast hoe lang",
+        "afgekolfde melk invriezen houdbaarheid",
+        "ontdooide borstvoeding hoe lang goed",
+        "moedermelk bewaren kamertemperatuur"
+      ],
+      "relatedLinks": [
+        "/nl/flesaftelling",
+        "/nl/gidsen/borstvoeding-en-flesvoeding-combineren",
+        "/nl/gidsen/veilige-flesvoeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/clustervoeden",
+      "title": "Wat is clustervoeden? Hoe lang duurt het? | Feed Flow",
+      "intent": "Gids clustervoeden",
+      "role": "guide",
+      "primaryQueries": [
+        "wat is clustervoeden",
+        "hoe lang duurt clustervoeden",
+        "clustervoeden of te weinig melk",
+        "baby wil elk uur drinken",
+        "groeispurt baby borstvoeding"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/eet-mijn-baby-genoeg",
+        "/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding",
+      "title": "Veilige flesvoeding: bereiden, bewaren en timers voor flesvoeding | Feed Flow",
+      "intent": "Gids over veilige flesvoeding",
+      "role": "guide",
+      "primaryQueries": [
+        "hoe lang mag flesvoeding blijven staan",
+        "bereide fles bewaren koelkast",
+        "restje flesvoeding weggooien",
+        "flesvoeding bereiden veilig",
+        "timer voor babyfles"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/gidsen/vitamine-d-baby-bijhouden",
+        "/nl/gidsen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby",
+      "title": "Hoeveel natte luiers moet een pasgeboren baby hebben? | Feed Flow",
+      "intent": "Gids over natte en vieze luiers",
+      "role": "guide",
+      "primaryQueries": [
+        "hoeveel natte luiers per dag pasgeboren baby",
+        "hoeveel vieze luiers per dag baby",
+        "hoe vaak poept een baby met borstvoeding",
+        "te weinig natte luiers baby uitdroging",
+        "aantal luiers per dag baby week 1"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/babypoep-kleuren",
+        "/nl/luiertracker",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoeveel-uur-slaapt-een-baby",
+      "title": "Hoeveel slapen baby's? Uren per leeftijd | Feed Flow",
+      "intent": "Gids baby slaap",
+      "role": "guide",
+      "primaryQueries": [
+        "hoeveel uur slaapt een baby",
+        "hoeveel slaap heeft een pasgeborene nodig",
+        "slaapduur baby per leeftijd",
+        "hoe lang slaapt een baby van 3 maanden overdag",
+        "veilig slapen baby"
+      ],
+      "relatedLinks": [
+        "/nl/slaap-bijhouden",
+        "/nl/gidsen/baby-wakker-maken-voor-voeding",
+        "/nl/gidsen/hoe-vaak-pasgeborene-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoeveel-flesvoeding-per-leeftijd",
+      "title": "Hoeveel flesvoeding heeft een baby nodig? Per leeftijd | Feed Flow",
+      "intent": "Gids over hoeveelheden flesvoeding",
+      "role": "guide",
+      "primaryQueries": [
+        "hoeveel flesvoeding per dag baby",
+        "hoeveel ml flesvoeding per voeding",
+        "flesvoeding hoeveelheid per leeftijd",
+        "hoeveel fles drinkt een baby van 2 maanden",
+        "flesvoeding schema pasgeborene"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/gidsen/eet-mijn-baby-genoeg",
+        "/nl/gidsen/hoe-vaak-pasgeborene-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg",
+      "title": "Eet mijn baby genoeg? Tekenen om op te letten | Feed Flow",
+      "intent": "Gids over voedingstekenen",
+      "role": "guide",
+      "primaryQueries": [
+        "eet mijn baby genoeg",
+        "hoeveel natte luiers pasgeboren baby",
+        "krijgt mijn baby genoeg borstvoeding",
+        "wanneer weer op geboortegewicht baby",
+        "tekenen uitdroging baby"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/hoe-vaak-pasgeborene-voeding",
+        "/nl/gidsen/who-groeipercentielen-baby",
+        "/nl/babyrapport"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-pasgeborene-voeding",
+      "title": "Hoe vaak drinkt een pasgeborene? Voeden per leeftijd | Feed Flow",
+      "intent": "Gids voeden van je pasgeborene",
+      "role": "guide",
+      "primaryQueries": [
+        "hoe vaak moet een pasgeborene drinken",
+        "hoe vaak voeding pasgeborene",
+        "pasgeborene wakker maken voor voeding",
+        "baby elk uur drinken clustervoeden",
+        "nachtvoeding pasgeborene"
+      ],
+      "relatedLinks": [
+        "/nl/flowcast-volgende-voeding",
+        "/nl/gidsen/hoeveel-flesvoeding-per-leeftijd",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig",
+      "title": "Moet je een babyvoedingstracker gebruiken? Een eerlijk antwoord",
+      "intent": "Moet je voedingen bijhouden?",
+      "role": "guide",
+      "primaryQueries": [
+        "babyvoedingstracker nodig",
+        "is een voedingsapp voor baby zinvol",
+        "voedingen bijhouden baby stress",
+        "wel of niet voedingen noteren pasgeboren",
+        "beste manier voedingen bijhouden baby"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/flowcast-volgende-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding",
+      "title": "Moet je een slapende baby wakker maken voor een voeding? | Feed Flow",
+      "intent": "Gids over nachtvoedingen",
+      "role": "guide",
+      "primaryQueries": [
+        "pasgeboren baby wakker maken voor voeding",
+        "moet ik mijn baby 's nachts wakker maken om te drinken",
+        "hoe lang mag een pasgeboren baby slapen zonder voeding",
+        "baby wakker maken voeding nacht",
+        "slaperige baby laten drinken"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/hoeveel-uur-slaapt-een-baby",
+        "/nl/gidsen/hoe-vaak-pasgeborene-voeding",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding",
+      "title": "Wanneer mogen baby's starten met vaste voeding? | Feed Flow",
+      "intent": "Gids vaste voeding starten",
+      "role": "guide",
+      "primaryQueries": [
+        "wanneer starten met vaste voeding baby",
+        "vanaf welke leeftijd vaste voeding baby",
+        "eerste hapjes baby 6 maanden",
+        "kokhalzen of verslikken baby",
+        "waarom geen honing baby"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/allergenen-introduceren",
+        "/nl/gidsen/water-voor-baby",
+        "/nl/vaste-voeding-allergenen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/water-voor-baby",
+      "title": "Wanneer mogen baby's water drinken? | Feed Flow",
+      "intent": "Gids over water voor baby's",
+      "role": "guide",
+      "primaryQueries": [
+        "wanneer mag een baby water drinken",
+        "hoeveel water baby 6 maanden",
+        "water geven aan baby onder 6 maanden",
+        "mag een baby water bij warm weer",
+        "baby sap geven vanaf wanneer"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/wanneer-starten-met-vaste-voeding",
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/borstvoeding-kolven"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/borstvoeding-kolven",
+      "title": "Borstvoeding, kolven en gemengde voeding bijhouden | Feed Flow",
+      "intent": "Borstvoeding, kolven & gemengde voeding",
+      "role": "hub",
+      "primaryQueries": [
+        "borstvoeding bijhouden app",
+        "kolven bijhouden app",
+        "gemengde voeding borstvoeding en fles",
+        "borstvoeding timer baby",
+        "afgekolfde melk bijhouden"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/groei-en-ontwikkeling",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/combinatievoeding-tracker",
+      "title": "Tracker voor combinatievoeding: borst en fles | Feed Flow",
+      "intent": "Tracker voor combinatievoeding",
+      "role": "hub",
+      "primaryQueries": [
+        "combinatievoeding bijhouden app",
+        "borstvoeding en flesvoeding bijhouden",
+        "app borst en fles baby",
+        "kolven en fles bijhouden",
+        "tracker gemengde voeding baby"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/flesaftelling",
+        "/nl/flowcast-volgende-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flesaftelling",
+      "title": "Flesaftelling app: wanneer is het flesje gemaakt? | Feed Flow",
+      "intent": "Flesaftelling",
+      "role": "hub",
+      "primaryQueries": [
+        "flesje timer app",
+        "hoe lang mag een flesje staan",
+        "flesvoeding aftellen vergrendelscherm",
+        "app flesje klaargemaakt tijd",
+        "timer flesvoeding baby"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/voedingslogboek-delen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/allergenen-introduceren",
+      "title": "Pinda en ei introduceren bij je baby: wanneer? | Feed Flow",
+      "intent": "Gids allergenen introduceren",
+      "role": "guide",
+      "primaryQueries": [
+        "wanneer pinda geven baby",
+        "ei introduceren baby wanneer",
+        "allergenen introduceren baby",
+        "pindakaas baby 6 maanden",
+        "allergische reactie baby voeding tekenen"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/allergie-reactiedagboek",
+        "/nl/gidsen/wanneer-starten-met-vaste-voeding",
+        "/nl/vaste-voeding-allergenen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/allergie-reactiedagboek",
+      "title": "Allergeen- en reactiedagboek voor je baby: wat noteer je?",
+      "intent": "Gids allergenen en reacties",
+      "role": "guide",
+      "primaryQueries": [
+        "allergie dagboek baby",
+        "reactie op ei baby noteren",
+        "allergenen introduceren baby bijhouden",
+        "baby voedselallergie logboek",
+        "wat noteren bij allergische reactie baby"
+      ],
+      "relatedLinks": [
+        "/nl/vaste-voeding-allergenen",
+        "/nl/baby-gezondheid",
+        "/nl/gidsen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux",
+      "title": "Is spugen bij baby's normaal? Reflux, boertjes en alarmtekens",
+      "intent": "Gids spugen en reflux",
+      "role": "guide",
+      "primaryQueries": [
+        "is spugen bij baby normaal",
+        "baby spuugt na elke voeding",
+        "reflux baby symptomen",
+        "hoe laat je een baby een boertje",
+        "baby spugen of overgeven verschil"
+      ],
+      "relatedLinks": [
+        "/nl/baby-gezondheid",
+        "/nl/gidsen/flesvoeden-op-tempo",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren",
+      "title": "Borstvoeding en flesvoeding combineren | Feed Flow",
+      "intent": "Gids over combinatievoeding",
+      "role": "guide",
+      "primaryQueries": [
+        "borstvoeding en flesvoeding combineren",
+        "combinatievoeding baby",
+        "bijvoeding flesvoeding borstvoeding",
+        "wisselen tussen borstvoeding en fles",
+        "melkproductie flesvoeding erbij"
+      ],
+      "relatedLinks": [
+        "/nl/combinatievoeding-tracker",
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo",
+      "title": "Flesvoeden op tempo van je baby: zo doe je het | Feed Flow",
+      "intent": "Gids flesvoeden op tempo",
+      "role": "guide",
+      "primaryQueries": [
+        "flesvoeden op tempo",
+        "flesvoeden op tempo nederlands",
+        "hoe fles geven baby rechtop",
+        "hoe lang duurt een flesvoeding",
+        "baby drinkt fles niet leeg"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/gidsen/borstvoeding-en-flesvoeding-combineren",
+        "/nl/gidsen/eet-mijn-baby-genoeg"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst",
+      "title": "Hoe lang moet een pasgeborene per kant drinken? | Feed Flow",
+      "intent": "Gids borstvoedingsduur",
+      "role": "guide",
+      "primaryQueries": [
+        "hoe lang moet een baby drinken aan de borst",
+        "hoe vaak borstvoeding pasgeboren",
+        "hoe lang per kant borstvoeding",
+        "hoe weet ik dat mijn baby goed drinkt",
+        "moet ik van borst wisselen bij het voeden"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/hoe-vaak-pasgeborene-voeding",
+        "/nl/gidsen/clustervoeden"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast",
+      "title": "Hoe nauwkeurig is FlowCast? Wat een voedingsvoorspelling betrouwbaar maakt",
+      "intent": "FlowCast-voorspellingen",
+      "role": "guide",
+      "primaryQueries": [
+        "flowcast nauwkeurigheid",
+        "voorspelling volgende voeding baby",
+        "wanneer moet baby weer drinken app",
+        "voedingsschema baby voorspellen",
+        "baby voedingsritme app"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/flowcast-volgende-voeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven",
+      "title": "Hoe vaak moet ik kolven? Wat CDC, NHS en AAP zeggen",
+      "intent": "Gids kolven",
+      "role": "guide",
+      "primaryQueries": [
+        "hoe vaak moet ik kolven",
+        "kolfschema werkende moeder",
+        "hoe lang kolven per keer",
+        "hoeveel melk kolven per sessie",
+        "uitsluitend kolven hoe vaak"
+      ],
+      "relatedLinks": [
+        "/nl/borstvoeding-kolven",
+        "/nl/gidsen/borstvoeding-bewaren",
+        "/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding",
+      "title": "Overstappen op andere flesvoeding: zo doe je het veilig | Feed Flow",
+      "intent": "Gids over overstappen op andere flesvoeding",
+      "role": "guide",
+      "primaryQueries": [
+        "overstappen op andere flesvoeding",
+        "baby ander merk flesvoeding geven",
+        "flesvoeding wisselen baby",
+        "kan ik van flesvoeding wisselen",
+        "tekort aan flesvoeding wat nu"
+      ],
+      "relatedLinks": [
+        "/nl/flesvoeding-bijhouden",
+        "/nl/gidsen/veilige-flesvoeding",
+        "/nl/baby-gezondheid"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden",
+      "title": "Vitamine D voor baby's: druppels en flesvoeding bijhouden",
+      "intent": "Gids vitamine D bijhouden",
+      "role": "guide",
+      "primaryQueries": [
+        "vitamine D baby druppels",
+        "vitamine D baby flesvoeding",
+        "vitamine D baby bijhouden",
+        "vitamine D druppels vergeten baby",
+        "hoeveel vitamine D baby"
+      ],
+      "relatedLinks": [
+        "/nl/baby-gezondheid",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/gidsen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby",
+      "title": "WHO-groeipercentielen baby: gewicht, lengte en hoofd | Feed Flow",
+      "intent": "WHO-gids over groei",
+      "role": "guide",
+      "primaryQueries": [
+        "groeipercentiel baby betekenis",
+        "WHO groeicurve baby",
+        "percentiel gewicht baby",
+        "groeigrafiek baby hoofdomtrek",
+        "wat is een percentiel baby"
+      ],
+      "relatedLinks": [
+        "/nl/groei-en-ontwikkeling",
+        "/nl/baby-gezondheid",
+        "/nl/gidsen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gratis-babytracker-voeding",
+      "title": "Gratis babytracker voor iPhone, zonder advertenties | Feed Flow",
+      "intent": "Gratis voedingstracker",
+      "role": "hub",
+      "primaryQueries": [
+        "gratis babytracker iPhone",
+        "babytracker zonder advertenties",
+        "gratis app voedingen bijhouden baby",
+        "beste gratis baby app voeding",
+        "voedingstracker baby gratis"
+      ],
+      "relatedLinks": [
+        "/nl/combinatievoeding-tracker",
+        "/nl/vergelijken",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/slaap-bijhouden",
+      "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding | Feed Flow",
+      "intent": "Slaap bijhouden",
+      "role": "hub",
+      "primaryQueries": [
+        "baby slaap bijhouden app",
+        "slaaptracker baby",
+        "dutjes baby bijhouden",
+        "baby slaap en voeding in één app",
+        "slaap loggen baby iphone"
+      ],
+      "relatedLinks": [
+        "/nl/luiertracker",
+        "/nl/voedingslogboek-delen",
+        "/nl/routekaart"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vaste-voeding-allergenen",
+      "title": "Vaste voeding, allergenen en reacties bijhouden | Feed Flow",
+      "intent": "Vaste voeding & allergenen",
+      "role": "hub",
+      "primaryQueries": [
+        "vaste voeding bijhouden app",
+        "allergenen introduceren baby bijhouden",
+        "baby allergie reactie dagboek",
+        "eerste hapjes baby app",
+        "voedselallergie baby tijdlijn"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/allergie-reactiedagboek",
+        "/nl/baby-gezondheid",
+        "/nl/groei-en-ontwikkeling"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken",
+      "title": "Beste babytracker-app voor iPhone: eerlijke vergelijking",
+      "intent": "Een babytracker kiezen",
+      "role": "hub",
+      "primaryQueries": [
+        "beste babytracker app iPhone",
+        "babytracker app vergelijken",
+        "baby app voeding slaap luiers bijhouden",
+        "huckleberry alternatief",
+        "gratis babytracker zonder advertenties"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken/huckleberry",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/baby-tracker-nighp",
+      "title": "Baby Tracker alternatief? Feed Flow vs Baby Tracker (Nighp)",
+      "intent": "Feed Flow en Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "baby tracker nighp alternatief",
+        "baby tracker newborn log alternatief",
+        "baby tracker app vergelijken",
+        "feed flow vs baby tracker",
+        "babytracker app voeding slaap luiers"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/huckleberry",
+      "title": "Huckleberry alternatief? Feed Flow vs Huckleberry | Feed Flow",
+      "intent": "Feed Flow en Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "huckleberry alternatief",
+        "huckleberry vs feed flow",
+        "babytracker met slaap en voeding",
+        "huckleberry app nederlands",
+        "beste baby tracker iphone"
+      ],
+      "relatedLinks": [
+        "/nl/vergelijken",
+        "/nl/slaap-bijhouden",
+        "/nl/luiertracker",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vitamine-d-tracker",
+      "title": "Vitamine D-tracker voor druppels en flesvoeding | Feed Flow",
+      "intent": "Vitamine D-tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "vitamine D baby bijhouden app",
+        "vitamine D druppels baby herinnering",
+        "vitamine D flesvoeding berekenen",
+        "vitamine D tracker baby",
+        "hoeveel vitamine D baby app"
+      ],
+      "relatedLinks": [
+        "/nl/gidsen/vitamine-d-baby-bijhouden",
+        "/nl/flesvoeding-bijhouden",
+        "/nl/baby-gezondheid"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voedingslogboek-delen",
+      "title": "Babytracker waarin jij en je partner allebei loggen | Feed Flow",
+      "intent": "Gedeeld voedingslogboek",
+      "role": "hub",
+      "primaryQueries": [
+        "babytracker delen met partner",
+        "baby app meerdere verzorgers",
+        "voedingslogboek delen oppas",
+        "gedeeld babylogboek iPhone",
+        "baby app samen bijhouden"
+      ],
+      "relatedLinks": [
+        "/nl/combinatievoeding-tracker",
+        "/nl/flesaftelling",
+        "/nl/babyrapport"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voedingslogboek-printen",
+      "title": "Gratis voedingslogboek pasgeborene printen (PDF) | Feed Flow",
+      "intent": "Printbaar voedingslogboek",
+      "role": "hub",
+      "primaryQueries": [
+        "voedingslogboek baby printen",
+        "voedingsschema pasgeborene pdf",
+        "gratis voedingslijst baby printen",
+        "voedingsdagboek baby pdf",
+        "babylogboek printen A4"
+      ],
+      "relatedLinks": [
+        "/nl/combinatievoeding-tracker",
+        "/nl/flesaftelling",
+        "/nl/voedingslogboek-delen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voor-professionals",
+      "title": "Feed Flow voor lactatiekundigen en kinderartsen",
+      "intent": "Voor professionals",
+      "role": "hub",
+      "primaryQueries": [
+        "app voor lactatiekundigen baby",
+        "babyrapport voor kinderarts",
+        "voedingslogboek baby delen met arts",
+        "tracker baby voor consultatiebureau",
+        "baby app voor zorgverleners"
+      ],
+      "relatedLinks": [
+        "/nl/babyrapport",
+        "/nl/routekaart",
+        "/nl/veelgestelde-vragen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/veelgestelde-vragen",
+      "title": "Veelgestelde vragen over Feed Flow, voor ouders en professionals",
+      "intent": "Vragen en antwoorden",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow veelgestelde vragen",
+        "babyvoeding app bijhouden stress",
+        "baby voeding slaap luiers bijhouden app",
+        "is feed flow gratis",
+        "babyrapport delen met arts of lactatiekundige"
+      ],
+      "relatedLinks": [
+        "/nl/veelgestelde-vragen",
+        "/nl/routekaart",
+        "/nl/voor-professionals"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/routekaart",
+      "title": "Feed Flow routekaart: wat is nieuw en wat komt eraan",
+      "intent": "Routekaart",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow routekaart",
+        "nieuwe functies feed flow",
+        "feed flow android",
+        "feed flow update december 2026",
+        "babytracker app nieuwe versie"
+      ],
+      "relatedLinks": [
+        "/nl/voor-professionals",
+        "/nl/veelgestelde-vragen",
+        "/nl/slaap-bijhouden"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen",
+      "title": "Gidsen over het voeden van je baby | Feed Flow",
+      "intent": "Gidsen in het Nederlands",
+      "role": "hub",
+      "primaryQueries": [
+        "Gidsen over het voeden van je baby"
+      ],
+      "relatedLinks": [
+        "/nl"
       ]
     },
     {

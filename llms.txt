@@ -526,6 +526,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Gratis utskrivbar matningslogg för nyfödda (PDF): https://tryfeedflow.app/sv/utskrivbar-matningslogg
 - Feed Flow: frågor och svar för föräldrar och yrkespersoner: https://tryfeedflow.app/sv/vanliga-fragor
 
+## Gidsen in het Nederlands
+- Gidsen over het voeden van je baby: https://tryfeedflow.app/nl/gidsen
+- Pinda en ei introduceren bij je baby: wanneer?: https://tryfeedflow.app/nl/gidsen/allergenen-introduceren
+- Allergeen- en reactiedagboek voor je baby: wat noteer je?: https://tryfeedflow.app/nl/gidsen/allergie-reactiedagboek
+- Is spugen bij baby's normaal? Reflux, boertjes en alarmtekens: https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux
+- Moet je een slapende baby wakker maken voor een voeding?: https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding
+- Kleurenkaart babypoep: wat elke kleur betekent: https://tryfeedflow.app/nl/gidsen/babypoep-kleuren
+- Hoe lang mag afgekolfde melk blijven staan?: https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren
+- Borstvoeding en flesvoeding combineren: https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren
+- Wat is clustervoeden? Hoe lang duurt het?: https://tryfeedflow.app/nl/gidsen/clustervoeden
+- Eet mijn baby genoeg? Tekenen om op te letten: https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg
+- Flesvoeden op tempo van je baby: zo doe je het: https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo
+- Hoe lang moet een pasgeborene per kant drinken?: https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst
+- Hoe nauwkeurig is FlowCast? Wat een voedingsvoorspelling betrouwbaar maakt: https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast
+- Hoe vaak moet ik kolven? Wat CDC, NHS en AAP zeggen: https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven
+- Hoe vaak drinkt een pasgeborene? Voeden per leeftijd: https://tryfeedflow.app/nl/gidsen/hoe-vaak-pasgeborene-voeding
+- Hoeveel flesvoeding heeft een baby nodig? Per leeftijd: https://tryfeedflow.app/nl/gidsen/hoeveel-flesvoeding-per-leeftijd
+- Hoeveel slapen baby's? Uren per leeftijd: https://tryfeedflow.app/nl/gidsen/hoeveel-uur-slaapt-een-baby
+- Hoeveel natte luiers moet een pasgeboren baby hebben?: https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby
+- Overstappen op andere flesvoeding: zo doe je het veilig: https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding
+- Veilige flesvoeding: bereiden, bewaren en timers voor flesvoeding: https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding
+- Vitamine D voor baby's: druppels en flesvoeding bijhouden: https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden
+- Moet je een babyvoedingstracker gebruiken? Een eerlijk antwoord: https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig
+- Wanneer mogen baby's starten met vaste voeding?: https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding
+- Wanneer mogen baby's water drinken?: https://tryfeedflow.app/nl/gidsen/water-voor-baby
+- WHO-groeipercentielen baby: gewicht, lengte en hoofd: https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby
+
+## Pagina's in het Nederlands
+- Baby gezondheid bijhouden: slaap, luiers, medicijnen: https://tryfeedflow.app/nl/baby-gezondheid
+- Babyrapport pdf: voeding, groei en meer: https://tryfeedflow.app/nl/babyrapport
+- Borstvoeding, kolven en gemengde voeding bijhouden: https://tryfeedflow.app/nl/borstvoeding-kolven
+- Tracker voor combinatievoeding: borst en fles: https://tryfeedflow.app/nl/combinatievoeding-tracker
+- Flesaftelling app: wanneer is het flesje gemaakt?: https://tryfeedflow.app/nl/flesaftelling
+- Flesvoeding bijhouden, fles-timer en merken: https://tryfeedflow.app/nl/flesvoeding-bijhouden
+- FlowCast: voorspelling volgende voeding en planning: https://tryfeedflow.app/nl/flowcast-volgende-voeding
+- Gratis babytracker voor iPhone, zonder advertenties: https://tryfeedflow.app/nl/gratis-babytracker-voeding
+- Groeitracker baby met WHO-gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
+- Luiertracker: natte en vieze luiers met één tik: https://tryfeedflow.app/nl/luiertracker
+- Feed Flow routekaart: wat is nieuw en wat komt eraan: https://tryfeedflow.app/nl/routekaart
+- Baby slaap bijhouden: dutjes en nachten bij elke voeding: https://tryfeedflow.app/nl/slaap-bijhouden
+- Vaste voeding, allergenen en reacties bijhouden: https://tryfeedflow.app/nl/vaste-voeding-allergenen
+- Veelgestelde vragen over Feed Flow, voor ouders en professionals: https://tryfeedflow.app/nl/veelgestelde-vragen
+- Beste babytracker-app voor iPhone: eerlijke vergelijking: https://tryfeedflow.app/nl/vergelijken
+- Alternatief voor Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/nl/vergelijken/baby-daybook
+- Baby Tracker alternatief? Feed Flow vs Baby Tracker (Nighp): https://tryfeedflow.app/nl/vergelijken/baby-tracker-nighp
+- Alternatief voor Glow Baby? Feed Flow vs Glow Baby: https://tryfeedflow.app/nl/vergelijken/glow-baby
+- Huckleberry alternatief? Feed Flow vs Huckleberry: https://tryfeedflow.app/nl/vergelijken/huckleberry
+- Alternatief voor Nara Baby? Feed Flow vs Nara Baby: https://tryfeedflow.app/nl/vergelijken/nara-baby
+- Alternatief voor Sprout Baby? Feed Flow vs Sprout Baby: https://tryfeedflow.app/nl/vergelijken/sprout-baby
+- Vitamine D-tracker voor druppels en flesvoeding: https://tryfeedflow.app/nl/vitamine-d-tracker
+- Babytracker waarin jij en je partner allebei loggen: https://tryfeedflow.app/nl/voedingslogboek-delen
+- Gratis voedingslogboek pasgeborene printen (PDF): https://tryfeedflow.app/nl/voedingslogboek-printen
+- Feed Flow voor lactatiekundigen en kinderartsen: https://tryfeedflow.app/nl/voor-professionals
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
