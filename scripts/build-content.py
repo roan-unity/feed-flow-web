@@ -677,7 +677,9 @@ def sync_static_pages():
 for item in PAGES:
     target = ROOT / item["file"]
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(render(item), encoding="utf-8")
+    _html = render(item)
+    _ui = item.get("ui", item.get("lang", "en"))
+    target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
 
 query_map = {

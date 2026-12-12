@@ -25,6 +25,75 @@ _SVG = '<svg class="icon"'
 ROOT = Path(__file__).resolve().parents[1]
 
 
+_MANIFESTS = {}
+_SIZES = {}
+SCREEN_STATS = defaultdict(lambda: [0, 0])  # lang slug -> [localized refs, English fallbacks]
+_SCREEN_REF = re.compile(r'/screens/([^"\'\s,)?#]+?\.webp)')
+_IMG_TAG = re.compile(r'<img\b[^>]*>')
+
+
+def _manifest(slug):
+    if slug not in _MANIFESTS:
+        path = ROOT / "screens" / slug / "manifest.json"
+        _MANIFESTS[slug] = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    return _MANIFESTS[slug]
+
+
+def _webp_size(head):
+    """(width, height) of a WebP from its first bytes (lossy VP8, lossless VP8L or extended VP8X), no imaging library needed."""
+    kind = head[12:16]
+    if kind == b"VP8X":
+        return int.from_bytes(head[24:27], "little") + 1, int.from_bytes(head[27:30], "little") + 1
+    if kind == b"VP8L":
+        bits = int.from_bytes(head[21:25], "little")
+        return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+    return int.from_bytes(head[26:28], "little") & 0x3FFF, int.from_bytes(head[28:30], "little") & 0x3FFF
+
+
+def _size(rel):
+    if rel not in _SIZES:
+        _SIZES[rel] = _webp_size((ROOT / rel).read_bytes()[:40])
+    return _SIZES[rel]
+
+
+def localize_screens(html, lang):
+    """Rewrites every /screens/<english file> in a language page's HTML to screens/<slug>/... from that language's manifest.
+    Null or missing entries (and files that are not on disk) keep the English file. When the localized frame has another
+    aspect ratio than the English one, the <img> height is recomputed from the real file so nothing jumps while loading.
+    Called once per page by build-content.render(); the English pages never pass through here."""
+    slug = "no" if lang == "nb" else lang
+    manifest = _manifest(slug)
+    if not manifest:
+        return html
+    stats = SCREEN_STATS[slug]
+
+    def swap(match):
+        english = "screens/" + match.group(1)
+        if english.startswith(f"screens/{slug}/") or english.startswith("screens/nordic/"):
+            return match.group(0)
+        target = manifest.get(english)
+        if target and (ROOT / target).is_file():
+            stats[0] += 1
+            return "/" + target
+        stats[1] += 1
+        return match.group(0)
+
+    def fix_img(match):
+        tag = _SCREEN_REF.sub(swap, match.group(0))
+        if tag == match.group(0):
+            return tag
+        src = re.search(r'\ssrc="/(screens/' + re.escape(slug) + r'/[^"?]+)', tag)
+        width = re.search(r'\swidth="(\d+)"', tag)
+        if src and width and (ROOT / src.group(1)).is_file():
+            w, h = _size(src.group(1))
+            old = int(width.group(1))
+            tag = re.sub(r'\sheight="\d+"', f' height="{round(old * h / w)}"', tag, count=1)
+        return tag
+
+    html = _IMG_TAG.sub(fix_img, html)
+    return _SCREEN_REF.sub(swap, html)  # anything outside an <img> (JSON-LD, preloads)
+
+
 def cfg(lang):
     return lang_config.get(lang)
 
