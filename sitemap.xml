@@ -20,14 +20,22 @@
   <url><loc>https://tryfeedflow.app/guides/allergen-reaction-diary</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/vitamin-d-for-babies</loc><lastmod>2026-11-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/baby-poop-color-chart</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/baby-spit-up-or-reflux</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/breast-milk-storage</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/cluster-feeding</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/combination-feeding</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/how-accurate-is-flowcast</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/how-long-should-a-baby-nurse</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/how-much-do-babies-sleep</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/how-much-formula-by-age</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/how-often-to-pump</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/introducing-allergens</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/is-my-baby-eating-enough</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/newborn-feeding-schedule</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/paced-bottle-feeding</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/starting-solids</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/switching-formula</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/guides/water-for-babies</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -60,13 +68,20 @@
   <url><loc>https://tryfeedflow.app/da</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/de</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/es</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://tryfeedflow.app/es/guias</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/agua-para-bebes</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/alimentacion-con-biberon-pausada</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/cambiar-de-formula</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/cuanta-formula-por-edad</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/cuantas-horas-duermen-los-bebes</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/cuantos-panales-mojados-y-sucios</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/introducir-alergenos</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -76,6 +91,7 @@
   <url><loc>https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/seguridad-de-la-formula</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/es/guias/tomas-en-racimo</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/vitamina-d-para-bebes</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/alimentacion-con-formula</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es/app-gratis-para-registrar-tomas</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

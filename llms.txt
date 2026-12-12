@@ -112,14 +112,22 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - Allergen reaction diary: https://tryfeedflow.app/guides/allergen-reaction-diary
 - Vitamin D tracking: https://tryfeedflow.app/guides/vitamin-d-for-babies
 - Should you use a feeding tracker? (when it helps, when it adds pressure): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
+- Baby Poop Color Chart: What Each Color Means (Black, green, yellow, brown, red or white: what the AAP, NHS and CDC say each baby poop color means, and which ones to show a doctor without waiting.): https://tryfeedflow.app/guides/baby-poop-color-chart
+- Is Baby Spit-Up Normal? Reflux, Burping and Red Flags (Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.): https://tryfeedflow.app/guides/baby-spit-up-or-reflux
 - How Long Can Breast Milk Sit Out? (The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, 6 months is best and 12 acceptable. Leftovers differ.): https://tryfeedflow.app/guides/breast-milk-storage
+- What Is Cluster Feeding? How Long It Lasts (Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC, AAP and UNICEF UK say about growth spurts, supply and when to ask for help.): https://tryfeedflow.app/guides/cluster-feeding
 - Combination Feeding: Breast Milk and Formula (How to combine breastfeeding and formula: when to start, how to swap feeds, what it does to milk supply and how to tell baby gets enough, per NHS and AAP.): https://tryfeedflow.app/guides/combination-feeding
 - How Accurate Is FlowCast? What Makes a Feed Prediction Reliable (How accurate FlowCast's next-feed predictions are, what makes them reliable, and when they are less sure. An honest answer from the dad who built Feed Flow.): https://tryfeedflow.app/guides/how-accurate-is-flowcast
+- How Long Should a Newborn Nurse on Each Side? (No source gives a set time per side. What the NHS, CDC, AAP, WHO and UNICEF UK say about how often to nurse, switching sides, signs of a good feed and help.): https://tryfeedflow.app/guides/how-long-should-a-baby-nurse
+- How Many Wet Diapers Should a Newborn Have? (Day-by-day wet and dirty diaper counts from the CDC, NHS and AAP, where they differ, how often older babies poop, and when the sources say to call a doctor.): https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers
+- How Much Do Babies Sleep? Hours by Age (How many hours a newborn or baby sleeps varies a lot. Named figures from the NHS, AAP and AASM, why they differ, safe sleep basics and when to call a doctor.): https://tryfeedflow.app/guides/how-much-do-babies-sleep
 - How Much Formula Does a Baby Need? By Age (Typical formula amounts per feed and per day from birth to 12 months, in oz and ml, from the AAP, CDC and NHS, with signs of hunger, fullness and too little.): https://tryfeedflow.app/guides/how-much-formula-by-age
+- How Often Should I Pump? What CDC, NHS and AAP Say (How often to pump, how long a session takes and why a pump yield is not a measure of your supply, from CDC, NHS and AAP, plus when to ask for help.): https://tryfeedflow.app/guides/how-often-to-pump
 - When to Introduce Allergens Like Peanut and Egg (What the AAP, CDC, NIAID and NHS say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.): https://tryfeedflow.app/guides/introducing-allergens
 - Is My Baby Eating Enough? Signs to Look For (Wet and dirty diapers, birth weight back by about two weeks, steady growth and a content baby. What the CDC, AAP, NHS and WHO say, and when to call.): https://tryfeedflow.app/guides/is-my-baby-eating-enough
 - How Often Should a Newborn Eat? Feeding by Age (Most newborns eat 8 to 12 times in 24 hours, every 1 to 3 hours at first. What the CDC, AAP, NHS and WHO say about cues, cluster feeds and night feeds.): https://tryfeedflow.app/guides/newborn-feeding-schedule
 - What Is Paced Bottle Feeding? How to Do It (Paced bottle feeding lets your baby set the speed: upright baby, flat bottle, pauses, and stopping at fullness. Steps and signs from CDC, AAP, NHS and USDA.): https://tryfeedflow.app/guides/paced-bottle-feeding
+- Should You Wake a Sleeping Baby to Feed? (The AAP gives about four hours at night for breastfed newborns; the CDC says you may need to wake baby. What AAP, CDC and NHS say and when to call the doctor.): https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed
 - When Can Babies Start Solid Foods? (The CDC, AAP, WHO and NHS all say about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.): https://tryfeedflow.app/guides/starting-solids
 - How to Switch Baby Formula Safely (The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms matter, and shortage rules.): https://tryfeedflow.app/guides/switching-formula
 - When Can Babies Drink Water? (The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz (about 120 to 240 ml) of water a day.): https://tryfeedflow.app/guides/water-for-babies
@@ -141,10 +149,17 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Guías para alimentar a tu bebé: https://tryfeedflow.app/es/guias
 - Agua para bebés: cuándo pueden tomarla: https://tryfeedflow.app/es/guias/agua-para-bebes
 - Alimentación con biberón pausada: cómo hacerla: https://tryfeedflow.app/es/guias/alimentacion-con-biberon-pausada
+- ¿Es normal que el bebé regurgite? Reflujo, eructos y señales de alerta: https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo
+- ¿Cada cuánto debo extraerme leche? Qué dicen los CDC, el NHS y la AAP: https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche
 - Cambiar de fórmula al bebé: lo que dice la AAP: https://tryfeedflow.app/es/guias/cambiar-de-formula
+- Color de la caca del bebé: qué significa cada uno: https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe
 - Cuándo empezar alimentos sólidos con tu bebé: https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos
 - Cuánta fórmula necesita un bebé por edad: https://tryfeedflow.app/es/guias/cuanta-formula-por-edad
+- ¿Cuánto duermen los bebés? Horas por edad: https://tryfeedflow.app/es/guias/cuantas-horas-duermen-los-bebes
+- ¿Cuánto debe mamar un recién nacido de cada lado?: https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe
 - Cuánto dura la leche materna extraída: https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna
+- ¿Cuántos pañales mojados debe tener un recién nacido?: https://tryfeedflow.app/es/guias/cuantos-panales-mojados-y-sucios
+- ¿Hay que despertar a un bebé dormido para darle de comer?: https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer
 - Diario de alérgenos y reacciones del bebé: qué anotar: https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos
 - Horario de alimentación del recién nacido: https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido
 - Introducir alérgenos al bebé: cacahuate y huevo: https://tryfeedflow.app/es/guias/introducir-alergenos
@@ -154,6 +169,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Percentiles de crecimiento del bebé de la OMS: peso, talla y cabeza: https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms
 - ¿Qué tan precisa es FlowCast? Qué hace confiable la predicción de una toma: https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast
 - Seguridad de la fórmula: preparación, conservación y temporizador: https://tryfeedflow.app/es/guias/seguridad-de-la-formula
+- ¿Qué son las tomas en racimo? Cuánto duran: https://tryfeedflow.app/es/guias/tomas-en-racimo
 - Vitamina D para bebés: registra las gotas y la fórmula: https://tryfeedflow.app/es/guias/vitamina-d-para-bebes
 
 ## Páginas en español

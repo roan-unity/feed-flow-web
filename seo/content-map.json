@@ -738,6 +738,43 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/guides/baby-poop-color-chart",
+      "title": "Baby Poop Color Chart: What Each Color Means | Feed Flow",
+      "intent": "Baby poop color guide",
+      "role": "guide",
+      "primaryQueries": [
+        "baby poop color chart",
+        "what color should baby poop be",
+        "green poop baby",
+        "black poop newborn",
+        "when is baby poop a problem"
+      ],
+      "relatedLinks": [
+        "/guides/how-many-wet-and-dirty-diapers",
+        "/diaper-tracker",
+        "/guides/is-my-baby-eating-enough"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/baby-spit-up-or-reflux",
+      "title": "Is Baby Spit-Up Normal? Reflux, Burping and Red Flags",
+      "intent": "Spit-up and reflux guide",
+      "role": "guide",
+      "primaryQueries": [
+        "is baby spit up normal",
+        "how to burp a baby",
+        "baby spitting up after every feed",
+        "spit up vs vomit",
+        "baby reflux symptoms",
+        "how long to hold baby upright after feeding"
+      ],
+      "relatedLinks": [
+        "/baby-health",
+        "/guides/paced-bottle-feeding",
+        "/guides/is-my-baby-eating-enough"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/guides/breast-milk-storage",
       "title": "How Long Can Breast Milk Sit Out? | Feed Flow",
       "intent": "Breast milk storage guide",
@@ -753,6 +790,24 @@
         "/bottle-countdown",
         "/guides/combination-feeding",
         "/guides/formula-safety"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/cluster-feeding",
+      "title": "What Is Cluster Feeding? How Long It Lasts | Feed Flow",
+      "intent": "Cluster feeding guide",
+      "role": "guide",
+      "primaryQueries": [
+        "what is cluster feeding",
+        "cluster feeding newborn how long",
+        "cluster feeding or low milk supply",
+        "growth spurt feeding more often",
+        "baby wants to feed every hour"
+      ],
+      "relatedLinks": [
+        "/breastfeeding-pumping",
+        "/guides/is-my-baby-eating-enough",
+        "/guides/how-long-should-a-baby-nurse"
       ]
     },
     {
@@ -790,6 +845,60 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/guides/how-long-should-a-baby-nurse",
+      "title": "How Long Should a Newborn Nurse on Each Side? | Feed Flow",
+      "intent": "Nursing length guide",
+      "role": "guide",
+      "primaryQueries": [
+        "how long should a newborn nurse on each side",
+        "how often should a newborn breastfeed",
+        "how many minutes should breastfeeding last",
+        "how long should a feeding session last",
+        "should I switch sides when breastfeeding"
+      ],
+      "relatedLinks": [
+        "/breastfeeding-pumping",
+        "/guides/newborn-feeding-schedule",
+        "/guides/cluster-feeding"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers",
+      "title": "How Many Wet Diapers Should a Newborn Have? | Feed Flow",
+      "intent": "Wet and dirty diapers guide",
+      "role": "guide",
+      "primaryQueries": [
+        "how many wet diapers should a newborn have",
+        "how many dirty diapers a day",
+        "how often should a newborn poop",
+        "how many wet diapers a day by age",
+        "newborn diaper chart by day"
+      ],
+      "relatedLinks": [
+        "/guides/baby-poop-color-chart",
+        "/diaper-tracker",
+        "/guides/is-my-baby-eating-enough"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-much-do-babies-sleep",
+      "title": "How Much Do Babies Sleep? Hours by Age | Feed Flow",
+      "intent": "Baby sleep guide",
+      "role": "guide",
+      "primaryQueries": [
+        "how many hours should a newborn sleep",
+        "how much sleep does a baby need by age",
+        "how long should a 3 month old nap",
+        "how many hours do babies sleep at 4 months",
+        "is my baby sleeping too much or too little"
+      ],
+      "relatedLinks": [
+        "/sleep-tracker",
+        "/guides/should-you-wake-a-sleeping-baby-to-feed",
+        "/guides/newborn-feeding-schedule"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/guides/how-much-formula-by-age",
       "title": "How Much Formula Does a Baby Need? By Age | Feed Flow",
       "intent": "Formula amounts guide",
@@ -805,6 +914,24 @@
         "/formula-feeding",
         "/guides/is-my-baby-eating-enough",
         "/guides/newborn-feeding-schedule"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-often-to-pump",
+      "title": "How Often Should I Pump? What CDC, NHS and AAP Say",
+      "intent": "Pumping guide",
+      "role": "guide",
+      "primaryQueries": [
+        "how often should I pump",
+        "pumping schedule for working mom",
+        "how much milk should I pump",
+        "how many times a day to pump exclusively",
+        "pumping schedule newborn"
+      ],
+      "relatedLinks": [
+        "/breastfeeding-pumping",
+        "/guides/breast-milk-storage",
+        "/guides/how-long-should-a-baby-nurse"
       ]
     },
     {
@@ -876,6 +1003,24 @@
       "relatedLinks": [
         "/formula-feeding",
         "/guides/combination-feeding",
+        "/guides/is-my-baby-eating-enough"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed",
+      "title": "Should You Wake a Sleeping Baby to Feed? | Feed Flow",
+      "intent": "Night feeding guide",
+      "role": "guide",
+      "primaryQueries": [
+        "should I wake my newborn to feed",
+        "how long can a newborn sleep without eating",
+        "wake baby to eat at night",
+        "when can I stop waking baby to feed",
+        "newborn sleeping too long between feeds"
+      ],
+      "relatedLinks": [
+        "/guides/how-much-do-babies-sleep",
+        "/guides/newborn-feeding-schedule",
         "/guides/is-my-baby-eating-enough"
       ]
     },
@@ -1634,6 +1779,151 @@
         "/es/lactancia-y-extraccion",
         "/es/guias/seguridad-de-la-formula",
         "/es/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe",
+      "title": "Color de la caca del bebé: qué significa cada uno | Feed Flow",
+      "intent": "Guía del color de la caca del bebé",
+      "role": "guide",
+      "primaryQueries": [
+        "color de la caca del bebé",
+        "de qué color debe ser la caca del bebé",
+        "caca verde en bebé",
+        "caca negra en recién nacido",
+        "cuándo es un problema la caca del bebé"
+      ],
+      "relatedLinks": [
+        "/es/guias/cuantos-panales-mojados-y-sucios",
+        "/es/registro-de-panales",
+        "/es/guias/mi-bebe-come-lo-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo",
+      "title": "¿Es normal que el bebé regurgite? Reflujo, eructos y señales de alerta | Feed Flow",
+      "intent": "Guía de regurgitación y reflujo",
+      "role": "guide",
+      "primaryQueries": [
+        "es normal que el bebé regurgite",
+        "cómo hacer eructar a un bebé",
+        "bebé regurgita después de cada toma",
+        "diferencia entre regurgitar y vomitar",
+        "síntomas de reflujo en bebés",
+        "cuánto tiempo cargar al bebé derechito después de comer"
+      ],
+      "relatedLinks": [
+        "/es/salud-del-bebe",
+        "/es/guias/alimentacion-con-biberon-pausada",
+        "/es/guias/mi-bebe-come-lo-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/tomas-en-racimo",
+      "title": "¿Qué son las tomas en racimo? Cuánto duran | Feed Flow",
+      "intent": "Guía de tomas en racimo",
+      "role": "guide",
+      "primaryQueries": [
+        "qué son las tomas en racimo",
+        "tomas en racimo recién nacido cuánto dura",
+        "tomas en racimo o poca leche",
+        "brote de crecimiento el bebé come más seguido",
+        "mi bebé quiere comer cada hora"
+      ],
+      "relatedLinks": [
+        "/es/lactancia-y-extraccion",
+        "/es/guias/mi-bebe-come-lo-suficiente",
+        "/es/guias/cuanto-debe-mamar-un-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe",
+      "title": "¿Cuánto debe mamar un recién nacido de cada lado? | Feed Flow",
+      "intent": "Guía de duración de las tomas",
+      "role": "guide",
+      "primaryQueries": [
+        "cuánto debe mamar un recién nacido de cada lado",
+        "cada cuánto debe comer un recién nacido de pecho",
+        "cuántos minutos debe durar la lactancia",
+        "cuánto debe durar una toma de pecho",
+        "debo cambiar de pecho al amamantar"
+      ],
+      "relatedLinks": [
+        "/es/lactancia-y-extraccion",
+        "/es/guias/horario-de-alimentacion-del-recien-nacido",
+        "/es/guias/tomas-en-racimo"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cuantos-panales-mojados-y-sucios",
+      "title": "¿Cuántos pañales mojados debe tener un recién nacido? | Feed Flow",
+      "intent": "Guía de pañales mojados y sucios",
+      "role": "guide",
+      "primaryQueries": [
+        "cuántos pañales mojados debe tener un recién nacido",
+        "cuántos pañales sucios al día",
+        "cada cuánto debe hacer caca un recién nacido",
+        "cuántos pañales mojados al día por edad",
+        "tabla de pañales del recién nacido por día"
+      ],
+      "relatedLinks": [
+        "/es/guias/color-de-la-caca-del-bebe",
+        "/es/registro-de-panales",
+        "/es/guias/mi-bebe-come-lo-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cuantas-horas-duermen-los-bebes",
+      "title": "¿Cuánto duermen los bebés? Horas por edad | Feed Flow",
+      "intent": "Guía del sueño del bebé",
+      "role": "guide",
+      "primaryQueries": [
+        "cuántas horas debe dormir un recién nacido",
+        "cuánto duerme un bebé según su edad",
+        "cuánto debe durar la siesta de un bebé de 3 meses",
+        "cuántas horas duermen los bebés de 4 meses",
+        "mi bebé duerme mucho o poco"
+      ],
+      "relatedLinks": [
+        "/es/sueno-del-bebe",
+        "/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer",
+        "/es/guias/horario-de-alimentacion-del-recien-nacido"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche",
+      "title": "¿Cada cuánto debo extraerme leche? Qué dicen los CDC, el NHS y la AAP | Feed Flow",
+      "intent": "Guía de extracción de leche",
+      "role": "guide",
+      "primaryQueries": [
+        "cada cuánto debo extraerme leche",
+        "horario para sacarme leche si trabajo",
+        "cuánta leche debo extraerme",
+        "cuántas veces al día sacarme leche si solo me extraigo",
+        "horario de sacaleches recién nacido"
+      ],
+      "relatedLinks": [
+        "/es/lactancia-y-extraccion",
+        "/es/guias/cuanto-dura-la-leche-materna",
+        "/es/guias/cuanto-debe-mamar-un-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer",
+      "title": "¿Hay que despertar a un bebé dormido para darle de comer? | Feed Flow",
+      "intent": "Guía de tomas de noche",
+      "role": "guide",
+      "primaryQueries": [
+        "debo despertar a mi recién nacido para darle de comer",
+        "cuánto puede dormir un recién nacido sin comer",
+        "despertar al bebé para que coma de noche",
+        "cuándo dejo de despertar al bebé para comer",
+        "recién nacido duerme mucho entre tomas"
+      ],
+      "relatedLinks": [
+        "/es/guias/cuantas-horas-duermen-los-bebes",
+        "/es/guias/horario-de-alimentacion-del-recien-nacido",
+        "/es/guias/mi-bebe-come-lo-suficiente"
       ]
     },
     {
