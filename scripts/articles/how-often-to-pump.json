@@ -1,0 +1,70 @@
+{
+  "slug": "guides/how-often-to-pump",
+  "file": "guides/how-often-to-pump.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "How Often Should I Pump? What CDC, NHS and AAP Say",
+  "description": "How often to pump, how long a session takes and why a pump yield is not a measure of your supply, from CDC, NHS and AAP, plus when to ask for help.",
+  "eyebrow": "Pumping guide",
+  "h1": "How often should I pump?",
+  "intro": "The CDC says that when you are away from your baby or exclusively pump, you should try to pump as often as your baby drinks breast milk. The NHS says to aim for 8 to 12 times in 24 hours, including once at night, when a baby is too small or poorly to breastfeed. The AAP says that at work you should pump for at least 10 minutes a session. No source gives a set amount: the CDC says it differs from baby to baby.",
+  "image": "/screens/formula/04-home-360.webp",
+  "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Home screen showing a baby's day: last and next meal, four logged bottles with times and amounts, and the log button at the bottom.",
+  "faqs": [
+    [
+      "How often should I pump if I exclusively pump?",
+      "The CDC says to try to pump as often as your baby is drinking breast milk, because that helps remind your body to keep making the amount your baby needs. It gives no fixed daily count. If pumping enough is hard, it suggests adding an extra session."
+    ],
+    [
+      "How long should a pumping session last?",
+      "The NHS says allow at least 30 to 45 minutes at first, and once you have the hang of it around 15 to 20 minutes to empty both breasts. The AAP page for working parents says at least 10 minutes a session, even if milk stops flowing sooner."
+    ],
+    [
+      "How much milk should I pump?",
+      "No source gives a target. The CDC says the amount may differ from baby to baby and change as babies grow. The NHS says to try not to worry about how much you produce. The AAP says pumping may not remove as much as an effective nurser gets at the breast."
+    ],
+    [
+      "What is a pumping schedule for a working mom?",
+      "The CDC gives no set schedule. It says to think about how often you will need to pump at work and to practice with your pump beforehand. The AAP says to pump at least 10 minutes a session, and that skipped or short sessions are the most common reason supply drops."
+    ],
+    [
+      "Is pain normal when pumping?",
+      "The NHS says setting an electric pump to high straight away may be painful or damage your nipple, and that hand expressing should not hurt. It says to ask your midwife, health visitor or breastfeeding supporter for help."
+    ]
+  ],
+  "related": [
+    [
+      "/breastfeeding-pumping",
+      "Pumping and breastfeeding tracking"
+    ],
+    [
+      "/guides/breast-milk-storage",
+      "Breast milk storage"
+    ],
+    [
+      "/guides/how-long-should-a-baby-nurse",
+      "How long should a baby nurse?"
+    ]
+  ],
+  "queries": [
+    "how often should I pump",
+    "pumping schedule for working mom",
+    "how much milk should I pump",
+    "how many times a day to pump exclusively",
+    "pumping schedule newborn"
+  ],
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/expressing-your-breast-milk/hints-tips-and-more-help/",
+    "https://www.nhs.uk/conditions/mastitis/",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx"
+  ],
+  "hero": "/images/guides/how-often-to-pump-1200.webp",
+  "hero_alt": "Illustration of a calm kitchen counter with a simple breast pump kit, two clean bottles, a plant and a blank notebook."
+}

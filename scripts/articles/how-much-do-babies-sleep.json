@@ -1,0 +1,74 @@
+{
+  "slug": "guides/how-much-do-babies-sleep",
+  "file": "guides/how-much-do-babies-sleep.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "How Much Do Babies Sleep? Hours by Age | Feed Flow",
+  "description": "How many hours a newborn or baby sleeps varies a lot. Named figures from the NHS, AAP and AASM, why they differ, safe sleep basics and when to call a doctor.",
+  "eyebrow": "Baby sleep guide",
+  "h1": "How many hours should a newborn or baby sleep?",
+  "intro": "It varies a lot. The NHS says some newborns sleep around 8 hours a day and others up to around 18, and either is perfectly normal. The AAP gives 16 to 17 hours for newborns on one page and 14 to 17 on another. For babies 4 to 12 months old, the AASM gives 12 to 16 hours in 24, naps included. These are ranges for groups of babies, not a verdict on yours.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby tab on the Health page, with the 'How is Theo now?' card saying Well and an allergen journey list below it.",
+  "faqs": [
+    [
+      "How many hours should a newborn sleep?",
+      "The NHS says some newborns sleep around 8 hours a day and others up to around 18, and calls either perfectly normal. The AAP gives about 16 to 17 hours on its Sleep page and between 14 and 17 on its first week page. Newborns may sleep only 1 or 2 hours at a time."
+    ],
+    [
+      "How much sleep does a baby need by age?",
+      "The AASM gives 12 to 16 hours per 24 hours for infants 4 to 12 months, including naps. The NHS says some babies will sleep around 15 hours at 6 to 12 months, mostly at night, and around 12 to 15 hours after the first birthday. The AAP says different babies have different sleep needs."
+    ],
+    [
+      "How long should a 3 month old nap?",
+      "The sources we opened give no nap length for a 3 month old. The NHS and AAP give daily totals and night stretches. The NHS says some babies at 3 to 6 months may sleep 8 hours or longer at night, but not all, and another NHS page says 5 to 8 hours or longer."
+    ],
+    [
+      "Is it normal for my newborn to sleep only a little?",
+      "The NHS says some newborns sleep around 8 hours a day and calls that perfectly normal, and says every baby is different, so try not to compare yours with others. If you are worried, tell your baby's doctor, nurse or health visitor."
+    ],
+    [
+      "Is it safe for my baby to sleep in my room?",
+      "The AAP says to sleep in the same room but not the same bed, preferably for at least the first six months. The NHS says to put your baby in a separate cot or Moses basket in the same room for every sleep for at least the first 6 months."
+    ]
+  ],
+  "related": [
+    [
+      "/sleep-tracker",
+      "Sleep tracker"
+    ],
+    [
+      "/guides/should-you-wake-a-sleeping-baby-to-feed",
+      "Should you wake a sleeping baby to feed?"
+    ],
+    [
+      "/guides/newborn-feeding-schedule",
+      "Newborn feeding schedule"
+    ]
+  ],
+  "queries": [
+    "how many hours should a newborn sleep",
+    "how much sleep does a baby need by age",
+    "how long should a 3 month old nap",
+    "how many hours do babies sleep at 4 months",
+    "is my baby sleeping too much or too little"
+  ],
+  "citations": [
+    "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
+    "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
+    "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx",
+    "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx",
+    "https://www.healthychildren.org/English/news/Pages/safe-sleep-back-is-best-avoid-soft-bedding-inclined-surfaces-and-bedsharing.aspx",
+    "https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/"
+  ],
+  "hero": "/images/guides/how-much-do-babies-sleep-1200.webp",
+  "hero_alt": "Illustration of a parent seen from behind bending over an empty flat crib with a fitted sheet, a night-light glowing and the moon in the window."
+}
