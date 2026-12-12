@@ -70,44 +70,78 @@ def _linkify(text):
     return re.sub(r'(https://tryfeedflow\.app[^\s<,]*[^\s<,.])', r'<a href="\1">\1</a>', escape(text))
 
 
-def _roadmap_lists():
-    """The 'building now' and 'exploring' lists of the roadmap page, from roadmap.json (the one source for what is coming)."""
+def roadmap_items():
+    """The coming list of roadmap.json (the one source for what is coming), for the page and for the translation check."""
     import json
-    from html import escape
     from pathlib import Path
-    road = json.loads((Path(__file__).resolve().parents[1] / "roadmap.json").read_text(encoding="utf-8"))["coming"]
+    return json.loads((Path(__file__).resolve().parents[1] / "roadmap.json").read_text(encoding="utf-8"))["coming"]
+
+
+def roadmap_lists(translation=None, link_map=None):
+    """The 'building now' and 'exploring' lists of the roadmap page. translation: {id: {title, detail, link_label}} in another language."""
+    from html import escape
     def item(c):
-        link = f' <a href="{c["link"]}">{escape(c["link_label"])}</a>.' if c.get("link") else ""
-        detail = f' {escape(c["detail"])}' if c.get("detail") else ""
-        return f'<li><strong>{escape(c["title"])}.</strong>{detail}{link}</li>'
+        tr = (translation or {}).get(c["id"], c)
+        link = c.get("link")
+        link = (link_map or {}).get(link, link)
+        link_html = f' <a href="{link}">{escape(tr.get("link_label", ""))}</a>.' if link else ""
+        detail = f' {escape(tr["detail"])}' if tr.get("detail") else ""
+        return f'<li><strong>{escape(tr["title"])}.</strong>{detail}{link_html}</li>'
+    road = roadmap_items()
     return ("".join(item(c) for c in road if c["status"] == "building"),
             "".join(item(c) for c in road if c["status"] != "building"))
 
 
-_NEXT_LIST, _LATER_LIST = _roadmap_lists()
+_NEXT_LIST, _LATER_LIST = roadmap_lists()
 
 
-def _qa_sections():
-    """The questions hub body and its FAQ schema pairs, from content/questions.json (exported by feedflow-gtm bin/site_qa.py)."""
+# The words around the question list. A language file carries the same keys (content/i18n/<lang>.json, "qa_ui").
+QA_UI = {
+    "topics": "Topics",
+    "intro": "These are questions parents and professionals have asked us. When a new question comes up, we answer the person first and then add it to this page. Last updated {date}.",
+    "ask_h": "Is your question not here?",
+    "ask_p": "Ask Nora in the chat on this page, or write to {mail}. Good questions end up on this page.",
+}
+
+
+def qa_rows():
+    """(rows, meta) of the live questions in content/questions.json (exported by feedflow-gtm bin/site_qa.py)."""
     import json
-    from html import escape
     from pathlib import Path
     data = json.loads((Path(__file__).resolve().parents[1] / "content" / "questions.json").read_text(encoding="utf-8"))
-    rows = [r for r in data["questions"] if r.get("status") == "live"]
+    return [r for r in data["questions"] if r.get("status") == "live"], data["meta"]
+
+
+def qa_sections(translation=None, ui=None, date=None):
+    """The questions hub body and its FAQ schema pairs. translation: {"items": {id: {q, a}}, "groups": {group id: name}} in another language."""
+    from html import escape
+    rows, meta = qa_rows()
+    ui = ui or QA_UI
+    tr_items = (translation or {}).get("items", {})
+    tr_groups = (translation or {}).get("groups", {})
     groups, pairs = {}, []
     for r in rows:
         groups.setdefault((r["group"], r["group_name"]), []).append(r)
-        pairs.append((r["q"], r["a"]))
-    toc = "".join(f'<li><a href="#{gid}">{escape(name)}</a></li>' for gid, name in groups)
-    body = f'<section id="topics"><h2>Topics</h2><ul>{toc}</ul><p>These are questions parents and professionals have asked us. When a new question comes up, we answer the person first and then add it to this page. Last updated {data["meta"]["updated"]}.</p></section>'
+        pairs.append(((tr_items.get(r["id"]) or r)["q"], (tr_items.get(r["id"]) or r)["a"]))
+    toc = "".join(f'<li><a href="#{gid}">{escape(tr_groups.get(gid, name))}</a></li>' for gid, name in groups)
+    mail = '<a href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a>'
+    body = f'<section id="topics"><h2>{ui["topics"]}</h2><ul>{toc}</ul><p>{ui["intro"].format(date=date or meta["updated"])}</p></section>'
     for (gid, name), items in groups.items():
-        details = "".join(f'<details id="{r["id"]}"><summary>{escape(r["q"])}</summary><div>{_linkify(r["a"])}</div></details>' for r in items)
-        body += f'<section id="{gid}"><h2>{escape(name)}</h2><div class="faq-list">{details}</div></section>'
-    body += '<section id="ask"><h2>Is your question not here?</h2><p>Ask Nora in the chat on this page, or write to <a href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a>. Good questions end up on this page.</p></section>'
+        details = "".join(f'<details id="{r["id"]}"><summary>{escape((tr_items.get(r["id"]) or r)["q"])}</summary><div>{_linkify((tr_items.get(r["id"]) or r)["a"])}</div></details>' for r in items)
+        body += f'<section id="{gid}"><h2>{escape(tr_groups.get(gid, name))}</h2><div class="faq-list">{details}</div></section>'
+    body += f'<section id="ask"><h2>{ui["ask_h"]}</h2><p>{ui["ask_p"].format(mail=mail)}</p></section>'
     return body, pairs
 
 
-_QA_BODY, _QA_PAIRS = _qa_sections()
+_QA_BODY, _QA_PAIRS = qa_sections()
+
+_ROADMAP_BODY = f"""
+<section id="today"><h2>What the app does today</h2><p>Everything below is in the version you download now. Each area has its own page that shows how it is used and why it helps.</p><ul><li><strong>Feeding:</strong> <a href="/breastfeeding-pumping">nursing and pumping</a>, with a pause button for both, <a href="/formula-feeding">formula and bottles</a> with the <a href="/bottle-countdown">bottle countdown</a> and your own values for a formula, <a href="/combo-feeding">combo feeding</a>, and <a href="/flowcast">FlowCast</a> for the likely next feed.</li><li><strong>Sleep:</strong> <a href="/sleep-tracker">naps and nights</a>, started and ended in one tap, also from the Lock Screen, with a night kept as one sleep and its wakings.</li><li><strong>Diapers:</strong> <a href="/diaper-tracker">wet and dirty counts</a> in one tap, with details when you want them.</li><li><strong>Solids and allergens:</strong> <a href="/solids-allergens">foods, allergens recognised automatically, and reactions</a> linked to the food you suspect.</li><li><strong>Health:</strong> <a href="/baby-health">medicines, vaccines, sick spells</a> and <a href="/vitamin-d-tracker">vitamin D</a> from drops and formula.</li><li><strong>Growth:</strong> <a href="/growth-development">weight, length and head on the WHO curves</a>, and milestones.</li><li><strong>The report:</strong> <a href="/baby-report">one PDF</a> with all of it, for the visit with your midwife, health nurse, lactation consultant or pediatrician.</li><li><strong>Family:</strong> <a href="/share-feeding-log">everyone who cares for your baby</a> logs into the same record.</li></ul></section>
+<section id="recent"><h2>What arrived recently</h2><h3>December 2026, version 1.68.0</h3><ul><li><strong>A new Home.</strong> Today's counts sit around your baby's picture, with the last and next meal in the corners.</li><li><strong>A night as one sleep.</strong> Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, and it is drawn as an arc with its wakings and feeds. Any night can be opened afterwards. <a href="/sleep-tracker">More on sleep</a>.</li><li><strong>Pause nursing and pumping.</strong> Take a break and carry on. Each side keeps its own time.</li><li><strong>Tags in comments.</strong> Type #rash in a comment and pick your tags again later.</li><li><strong>Your own values for a formula.</strong> Change the figures of a listed formula and keep them as your own.</li><li><strong>Energy in kJ</strong> as well as kcal, more formulas and foods, and steadier sharing between phones.</li></ul><h3>December 2026, version 1.67.3</h3><ul><li><strong>Sleep tracking.</strong> Start and Awake, a Lock Screen button, naps and night sleep told apart for you, and a sleep section in the report.</li><li><strong>Diaper tracking.</strong> Wet, Dirty, Both or Dry in one tap, optional colour, consistency and photos, counts on Today and in the report.</li><li><strong>A one-handed log menu.</strong> Feeds, sleep, diapers and health from one place, with your most used types in front.</li><li><strong>Private notes.</strong> Mark a comment "Only I see this" on a shared baby.</li><li><strong>Vitamin D and health records sync</strong> between the family's phones.</li><li><strong>Edit a pumping session or a growth entry</strong> after the fact.</li></ul><h3>November 2026, versions 1.67.0 and 1.67.1</h3><ul><li><strong>A new home screen</strong> that shows the day's feeds at a glance.</li><li><strong>Timed solid meals</strong> and a simpler way to choose what to log.</li><li><strong>A new report</strong> with milk, feeds, growth and your own comments.</li><li><strong>More reliable sharing</strong>, with a Troubleshooting page in Settings.</li><li><strong>Tap any entry</strong> to edit it or add a comment.</li></ul><h3>October 2026, version 1.65</h3><ul><li><strong>Medicines and vaccines</strong> in the health record.</li><li><strong>"Milk today" by source:</strong> formula, pumped milk and nursing in one meter.</li><li><strong>Vitamin D from formula</strong> counted from the label of the product you use.</li><li><strong>Language switch inside the app</strong>, and ounces with a 12-hour clock for the US.</li></ul></section>
+<section id="next"><h2>What we are building now</h2><p>These are being built or are next in line. They come from what parents and professionals have asked for.</p><ul>@@NEXT@@</ul></section>
+<section id="later"><h2>What we are exploring</h2><p>These are plans and ideas, not promises. Tell us which ones matter to you; that is how the order gets decided.</p><ul>@@LATER@@</ul><div class="note"><strong>What you will not find here</strong><p>Feed Flow will stay a record. It will not diagnose, recommend doses, rank formula brands, sell your data or show ads. Those are not features we are saving for later.</p></div></section>
+<section id="your-idea"><h2>Where the ideas come from</h2><p>Many of the things in the "recently" list began as a message from a parent, a lactation consultant or a pediatrician. Sleep and diapers were asked for again and again. If something is missing for you, write to <a href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a> or ask in the chat. Every idea is written down and read.</p><a class="text-link" href="/questions">Questions parents and professionals ask us {ARROW}</a></section>
+"""
 
 KNOWLEDGE += [
     {
@@ -118,13 +152,7 @@ KNOWLEDGE += [
         "intro": "Feed Flow started as a feeding tracker and has grown into a full baby record: feeding, sleep, diapers, solids and allergens, health, growth and one report. This page shows what is live now, what arrived recently and what we are working on. We give no dates for things that are not in the App Store yet, because a promise we miss is worse than a plan we share.",
         "image": "/screens/formula/04-home-360.webp", "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x", "width": 360, "height": 780,
         "alt": "The Feed Flow Today screen with nursing, bottles and the day's milk total in one view.",
-        "body": f"""
-<section id="today"><h2>What the app does today</h2><p>Everything below is in the version you download now. Each area has its own page that shows how it is used and why it helps.</p><ul><li><strong>Feeding:</strong> <a href="/breastfeeding-pumping">nursing and pumping</a>, with a pause button for both, <a href="/formula-feeding">formula and bottles</a> with the <a href="/bottle-countdown">bottle countdown</a> and your own values for a formula, <a href="/combo-feeding">combo feeding</a>, and <a href="/flowcast">FlowCast</a> for the likely next feed.</li><li><strong>Sleep:</strong> <a href="/sleep-tracker">naps and nights</a>, started and ended in one tap, also from the Lock Screen, with a night kept as one sleep and its wakings.</li><li><strong>Diapers:</strong> <a href="/diaper-tracker">wet and dirty counts</a> in one tap, with details when you want them.</li><li><strong>Solids and allergens:</strong> <a href="/solids-allergens">foods, allergens recognised automatically, and reactions</a> linked to the food you suspect.</li><li><strong>Health:</strong> <a href="/baby-health">medicines, vaccines, sick spells</a> and <a href="/vitamin-d-tracker">vitamin D</a> from drops and formula.</li><li><strong>Growth:</strong> <a href="/growth-development">weight, length and head on the WHO curves</a>, and milestones.</li><li><strong>The report:</strong> <a href="/baby-report">one PDF</a> with all of it, for the visit with your midwife, health nurse, lactation consultant or pediatrician.</li><li><strong>Family:</strong> <a href="/share-feeding-log">everyone who cares for your baby</a> logs into the same record.</li></ul></section>
-<section id="recent"><h2>What arrived recently</h2><h3>December 2026, version 1.68.0</h3><ul><li><strong>A new Home.</strong> Today's counts sit around your baby's picture, with the last and next meal in the corners.</li><li><strong>A night as one sleep.</strong> Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, and it is drawn as an arc with its wakings and feeds. Any night can be opened afterwards. <a href="/sleep-tracker">More on sleep</a>.</li><li><strong>Pause nursing and pumping.</strong> Take a break and carry on. Each side keeps its own time.</li><li><strong>Tags in comments.</strong> Type #rash in a comment and pick your tags again later.</li><li><strong>Your own values for a formula.</strong> Change the figures of a listed formula and keep them as your own.</li><li><strong>Energy in kJ</strong> as well as kcal, more formulas and foods, and steadier sharing between phones.</li></ul><h3>December 2026, version 1.67.3</h3><ul><li><strong>Sleep tracking.</strong> Start and Awake, a Lock Screen button, naps and night sleep told apart for you, and a sleep section in the report.</li><li><strong>Diaper tracking.</strong> Wet, Dirty, Both or Dry in one tap, optional colour, consistency and photos, counts on Today and in the report.</li><li><strong>A one-handed log menu.</strong> Feeds, sleep, diapers and health from one place, with your most used types in front.</li><li><strong>Private notes.</strong> Mark a comment "Only I see this" on a shared baby.</li><li><strong>Vitamin D and health records sync</strong> between the family's phones.</li><li><strong>Edit a pumping session or a growth entry</strong> after the fact.</li></ul><h3>November 2026, versions 1.67.0 and 1.67.1</h3><ul><li><strong>A new home screen</strong> that shows the day's feeds at a glance.</li><li><strong>Timed solid meals</strong> and a simpler way to choose what to log.</li><li><strong>A new report</strong> with milk, feeds, growth and your own comments.</li><li><strong>More reliable sharing</strong>, with a Troubleshooting page in Settings.</li><li><strong>Tap any entry</strong> to edit it or add a comment.</li></ul><h3>October 2026, version 1.65</h3><ul><li><strong>Medicines and vaccines</strong> in the health record.</li><li><strong>"Milk today" by source:</strong> formula, pumped milk and nursing in one meter.</li><li><strong>Vitamin D from formula</strong> counted from the label of the product you use.</li><li><strong>Language switch inside the app</strong>, and ounces with a 12-hour clock for the US.</li></ul></section>
-<section id="next"><h2>What we are building now</h2><p>These are being built or are next in line. They come from what parents and professionals have asked for.</p><ul>{_NEXT_LIST}</ul></section>
-<section id="later"><h2>What we are exploring</h2><p>These are plans and ideas, not promises. Tell us which ones matter to you; that is how the order gets decided.</p><ul>{_LATER_LIST}</ul><div class="note"><strong>What you will not find here</strong><p>Feed Flow will stay a record. It will not diagnose, recommend doses, rank formula brands, sell your data or show ads. Those are not features we are saving for later.</p></div></section>
-<section id="your-idea"><h2>Where the ideas come from</h2><p>Many of the things in the "recently" list began as a message from a parent, a lactation consultant or a pediatrician. Sleep and diapers were asked for again and again. If something is missing for you, write to <a href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a> or ask in the chat. Every idea is written down and read.</p><a class="text-link" href="/questions">Questions parents and professionals ask us {ARROW}</a></section>
-""",
+        "body": _ROADMAP_BODY.replace("@@NEXT@@", _NEXT_LIST).replace("@@LATER@@", _LATER_LIST), "hash_body": _ROADMAP_BODY,
         "faqs": [
             ("What is new in Feed Flow?", "Version 1.68.0, December 2026, brought a new Home, a night logged as one sleep with its wakings and an arc of the night, pausing nursing and pumping, #tags in comments, your own values for a formula and energy in kJ. Version 1.67.3, earlier in December, added sleep and diaper tracking."),
             ("Is Feed Flow coming to Android?", "Android is planned, without a date. Feed Flow began on iPhone because of the privacy and security of a record that can be sensitive."),
@@ -168,7 +196,7 @@ KNOWLEDGE += [
         "intro": "How do I log a feed? Does counting make feeding stressful? Where is my baby's data? What does the report look like? These are the questions parents, lactation consultants and pediatricians have asked us, with the same answers we give them in person. We add to this page every time a new one comes up.",
         "image": "/screens/formula/07-family-360.webp", "srcset": "/screens/formula/07-family-360.webp 1x, /screens/formula/07-family-720.webp 2x", "width": 360, "height": 780,
         "alt": "The Feed Flow activity feed showing bottles logged by different caregivers, with amounts and times.",
-        "body": _QA_BODY,
+        "body": _QA_BODY, "hash_body": "",
         "faqs": [],
         "schema_faqs": _QA_PAIRS,
         "related": [("/questions", "Questions and answers"), ("/roadmap", "What's new and what's coming"), ("/for-professionals", "For professionals")]

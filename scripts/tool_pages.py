@@ -28,7 +28,7 @@ _QR_CACHE = {}
 
 def qr_block(ct, lang="en"):
     """A small static QR code for the App Store link tagged ct, shown only at 900 px and wider (site.css)."""
-    label, caption = {"es": ("Código QR de Feed Flow en el App Store", "Escanea con tu iPhone"),
+    label, caption = {"es": ("Código QR de Feed Flow en la App Store", "Escanea con tu iPhone"),
                       "fr": ("Code QR de Feed Flow dans l'App Store", "Scannez avec votre iPhone")}.get(lang, ("QR code for Feed Flow on the App Store", "Scan with your iPhone"))
     if (ct, lang) not in _QR_CACHE:
         _QR_CACHE[(ct, lang)] = qr_svg(store(ct), label)
@@ -105,7 +105,7 @@ COPY = {
         "q1": "¿Qué es?", "q2": "¿Dónde está?", "q3": "¿Cuándo?", "pick_first": "Primero elige qué es.", "now": "Ahora", "or_at": "o a las",
         "region": "Mostrar los tiempos de", "resp": "Estos son los tiempos que publica la autoridad nombrada. Compruébalos en la fuente y con tu profesional de salud. Tu habitación, tu refrigerador y tu bebé pueden ser distintos.",
         "app": "Esta página no te avisa y no guarda nada. Feed Flow empieza esta cuenta regresiva por sí sola cuando preparas un biberón, y la muestra en la pantalla bloqueada.",
-        "download": "Descargar en el App Store",
+        "download": "Descargar en la App Store",
         "guides": [("/es/guias/cuanto-dura-la-leche-materna", "Guía completa: cuánto dura la leche materna"), ("/guides/formula-safety", "Guía completa: preparar y guardar la fórmula (en inglés)")],
         "noscript": "Esta herramienta necesita JavaScript. Todos los tiempos que usa están en la tabla de abajo.",
         "aria": "Calculadora de la leche",

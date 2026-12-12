@@ -587,6 +587,15 @@ for _article in ES_ARTICLES:
     for _page in PAGES:
         if _page["slug"] == _article.get("translation_of"):
             _page["es_twin"] = "/" + _article["slug"]
+import i18n as _i18n
+from es_pages import legacy_slugs as _legacy_slugs
+from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
+_I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI)
+import os as _os
+if _os.environ.get("FF_I18N_CMD"):
+    _i18n.command(_os.environ["FF_I18N_CMD"], _I18N_SOURCES, _legacy_slugs())
+    _sys.exit(0)
+_i18n.check(_I18N_SOURCES, _legacy_slugs())
 ES_PAGES, ES_QUERIES, ES_URLS = _build_es(PAGES, ES_ARTICLES)
 for _page in PAGES:
     if _page["slug"] == "es":
@@ -612,7 +621,7 @@ def sync_static_pages():
     # (file, active nav key for the header's aria-current)
     pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("founding-families.html", ""), ("mom-creator-affiliate-program.html", ""),
              ("support.html", ""), ("privacy.html", ""), ("terms.html", ""),
-             ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", ""), (FAQ_ES + ".html", "faq")]
+             ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", "")]
     for name, active in pages:
         path = ROOT / name
         ui = "nb" if name == "no.html" or name.startswith("no/") else "es" if name.startswith("es/") else "en"
@@ -677,7 +686,7 @@ sync_static_pages()
 def sync_article_discovery():
     """Keep sitemap.xml and llms.txt in step with scripts/articles (idempotent: our lines are removed and re-added)."""
     es_pages = ES_ARTICLES + ES_INDEX
-    es_more = ES_PAGES + [{"slug": FAQ_ES, "date": ES_DATE, "title": FAQ_TITLE}]
+    es_more = list(ES_PAGES)
     if not ARTICLES and not es_pages:
         return
     sitemap = ROOT / "sitemap.xml"

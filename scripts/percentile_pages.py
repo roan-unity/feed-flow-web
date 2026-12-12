@@ -216,7 +216,7 @@ COPY = {
         "resp": "Esto compara una medida con las tablas de referencia de la OMS. No es una valoración de tu bebé. Revisa la medida y habla con tu profesional de salud.",
         "leadH": "Una medida es un punto.",
         "lead": "Feed Flow guarda cada pesada en la misma curva, junto a cuánto come tu bebé y cómo crece semana a semana. Ves la línea, no solo el punto, y puedes dársela a tu médico como un informe.",
-        "download": "Descargar en el App Store",
+        "download": "Descargar en la App Store",
         "shotAlt": "La pestaña de crecimiento de Feed Flow: el peso de Theo en el percentil 63, una línea de cinco pesadas entre las líneas de los percentiles 3 y 97 de la OMS, del nacimiento a los 3 meses.",
         "noscript": "Esta calculadora necesita JavaScript. Las tablas de la OMS que usa están enlazadas en Fuentes.",
         "aria": "Calculadora de percentiles de crecimiento",
