@@ -634,6 +634,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow veikart: nytt og det som kommer: https://tryfeedflow.app/no/veikart
 - Vekstlogg for baby med WHO-persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
 
+## Guider på dansk
+- Guider om at give din baby mad: https://tryfeedflow.app/da/guider
+- Allergen- og reaktionsdagbog for baby: hvad du skriver ned: https://tryfeedflow.app/da/guider/allergen-og-reaktionsdagbog
+- Babys afføring: farver og hvad de betyder: https://tryfeedflow.app/da/guider/babys-afforing-farver
+- Hvad er klyngeamning, og hvor længe varer det?: https://tryfeedflow.app/da/guider/cluster-feeding
+- D-vitamin til babyer: følg dråber og modermælkserstatning: https://tryfeedflow.app/da/guider/d-vitamin-til-babyer
+- Er det normalt, at babyen gylper? Refluks og advarselstegn: https://tryfeedflow.app/da/guider/gylp-og-refluks
+- Hvor længe skal en nyfødt die på hver side?: https://tryfeedflow.app/da/guider/hvor-laenge-skal-en-baby-amme
+- Hvor meget modermælkserstatning skal en baby have?: https://tryfeedflow.app/da/guider/hvor-meget-modermaelkserstatning-efter-alder
+- Hvor meget sover babyer? Timer efter alder: https://tryfeedflow.app/da/guider/hvor-meget-sover-babyer
+- Hvor ofte skal en nyfødt spise? Måltider efter alder: https://tryfeedflow.app/da/guider/hvor-ofte-skal-en-nyfoedt-spise
+- Hvor ofte skal jeg pumpe? Hvad CDC, NHS og AAP siger: https://tryfeedflow.app/da/guider/hvor-ofte-skal-jeg-pumpe
+- Hvor præcis er FlowCast? Hvad gør en prognose pålidelig: https://tryfeedflow.app/da/guider/hvor-praecis-er-flowcast
+- Hvornår giver man allergener som jordnød og æg?: https://tryfeedflow.app/da/guider/introduktion-af-allergener
+- Blandet fodring: modermælk og modermælkserstatning: https://tryfeedflow.app/da/guider/kombineret-madning
+- Sikker modermælkserstatning: tilberedning og tid: https://tryfeedflow.app/da/guider/modermaelkserstatning-sikkerhed
+- Hvor længe kan modermælk stå fremme?: https://tryfeedflow.app/da/guider/opbevaring-af-modermaelk
+- Skal du bruge en babytracker til måltider? Et ærligt svar: https://tryfeedflow.app/da/guider/skal-du-bruge-en-fodringstracker
+- Skal du vække en sovende baby for at give mad?: https://tryfeedflow.app/da/guider/skal-man-vaekke-en-sovende-baby-for-at-give-mad
+- Sådan skifter du babys modermælkserstatning sikkert: https://tryfeedflow.app/da/guider/skift-af-modermaelkserstatning
+- Spiser min baby nok? Tegn, du kan kigge efter: https://tryfeedflow.app/da/guider/spiser-min-baby-nok
+- Hvornår kan babyer begynde på fast føde?: https://tryfeedflow.app/da/guider/start-med-fast-foede
+- Hvad er tempostyret flaskefodring? Sådan gør du: https://tryfeedflow.app/da/guider/tempostyret-flaskemad
+- Hvor mange våde bleer skal en nyfødt have?: https://tryfeedflow.app/da/guider/vaade-og-beskidte-bleer
+- Hvornår kan babyer drikke vand?: https://tryfeedflow.app/da/guider/vand-til-babyer
+- WHO-percentiler for babyer: vægt, højde og hoved: https://tryfeedflow.app/da/guider/who-vaekstpercentiler
+
+## Sider på dansk
+- Tracker til amning, pumpning og blandet fodring: https://tryfeedflow.app/da/amning-og-pumpning
+- Babyrapport som PDF om måltider og vækst: https://tryfeedflow.app/da/babyrapport
+- Tracker til babys helbred: søvn, bleer, medicin og reaktioner: https://tryfeedflow.app/da/babys-helbred
+- Tracker til blandet fodring: amning og flaske: https://tryfeedflow.app/da/blandet-fodring
+- Bletracker: våde og beskidte bleer med ét tryk: https://tryfeedflow.app/da/blesporing
+- D-vitamin-tracker til dråber og modermælkserstatning: https://tryfeedflow.app/da/d-vitamin-tracker
+- Babytracker, du og din partner begge kan logge i: https://tryfeedflow.app/da/delt-maaltidslog
+- Tracker til fast føde, allergener og reaktioner hos baby: https://tryfeedflow.app/da/fast-foede-og-allergener
+- Flaskenedtælling: Hvornår blev flasken lavet?: https://tryfeedflow.app/da/flaske-nedtaelling
+- FlowCast: forudsigelse af næste måltid og planlægning: https://tryfeedflow.app/da/flowcast
+- Gratis måltidstracker til iPhone, uden reklamer: https://tryfeedflow.app/da/gratis-maaltidstracker
+- Feed Flow køreplan: det nye og det, der kommer: https://tryfeedflow.app/da/hvad-er-nyt
+- Tracker til modermælkserstatning, flaskenedtælling og mærker: https://tryfeedflow.app/da/modermaelkserstatning-flaskemaltider
+- Gratis måltidslog til nyfødte at printe (PDF): https://tryfeedflow.app/da/printbar-maaltidslog
+- Bedste babytracker-app til iPhone: ærlig sammenligning: https://tryfeedflow.app/da/sammenlign
+- Alternativ til Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/da/sammenlign/baby-daybook
+- Alternativ til Baby Tracker? Feed Flow vs Baby Tracker (Nighp): https://tryfeedflow.app/da/sammenlign/baby-tracker-nighp
+- Alternativ til Glow Baby? Feed Flow vs Glow Baby: https://tryfeedflow.app/da/sammenlign/glow-baby
+- Alternativ til Huckleberry? Feed Flow mod Huckleberry: https://tryfeedflow.app/da/sammenlign/huckleberry
+- Alternativ til Nara Baby? Feed Flow vs Nara Baby: https://tryfeedflow.app/da/sammenlign/nara-baby
+- Alternativ til Sprout Baby? Feed Flow vs Sprout Baby: https://tryfeedflow.app/da/sammenlign/sprout-baby
+- Søvntracker til baby: lure og nætter ved måltiderne: https://tryfeedflow.app/da/sovnsporing
+- Spørgsmål og svar om Feed Flow til forældre og fagfolk: https://tryfeedflow.app/da/sporgsmal-og-svar
+- Feed Flow til amningskonsulenter og børnelæger: https://tryfeedflow.app/da/til-fagpersoner
+- Vækst for baby med WHO-percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 

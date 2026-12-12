@@ -521,6 +521,26 @@ CONFIG = {
         "home_more": ["mer", "Bli kjent med Feed Flow"],
         "faq_title": "Vanlige spørsmål om Feed Flow",
     },
+    "da": {
+        "hreflang": "da", "html": "da", "ui": "da", "home": "/da", "name": "Dansk", "en_mark": " (på engelsk)",
+        "aria": ["Hovednavigation", "Mobilmenu", "Brug mørkt tema"],
+        "nav": [["feeding", "/da/modermaelkserstatning-flaskemaltider", "Fodring"], ["growth", "/da/vaekst-og-udvikling", "Vækst"], ["health", "/da/babys-helbred", "Helbred"], ["resources", "/da/guider", "Guider"], ["faq", "/da/sporgsmal-og-svar", "Spørgsmål"], ["en", "{en}", "English"]],
+        "menu_groups": [["Fodring", [["/da/modermaelkserstatning-flaskemaltider", "Modermælkserstatning og flasker"], ["/da/amning-og-pumpning", "Amning og pumpning"], ["/da/fast-foede-og-allergener", "Fast føde og allergener"]]], ["Vækst og helbred", [["/da/vaekst-og-udvikling", "Vækst og udvikling"], ["/da/babys-helbred", "Babys helbred"], ["/da/babyrapport", "Babyrapport"]]], ["Søvn, bleer og mere", [["/da/sovnsporing", "Søvn"], ["/da/blesporing", "Bleer"], ["/da/flowcast", "FlowCast"], ["/da/d-vitamin-tracker", "D-vitamin"], ["/da/flaske-nedtaelling", "Flaskenedtælling"]]], ["Guider og hjælp", [["/da/guider", "Guider"], ["/da/sammenlign", "Sammenlign apps"], ["/da/sporgsmal-og-svar", "Spørgsmål og svar"], ["/da/hvad-er-nyt", "Nyt og på vej"], ["/da/til-fagpersoner", "Til fagpersoner"], ["/da#printable", "Måltidsskema til print"]]], ["Sprog", [["/da", "Forside på dansk"], ["{en}", "English"]]]],
+        "footer_headings": {"product": "Produkt", "learn": "Lær mere", "company": "Feed Flow", "languages": "Sprog"},
+        "footer_map": {"/formula-feeding": ["/da/modermaelkserstatning-flaskemaltider", "Modermælkserstatning og flasker"], "/breastfeeding-pumping": ["/da/amning-og-pumpning", "Amning og pumpning"], "/solids-allergens": ["/da/fast-foede-og-allergener", "Fast føde og allergener"], "/growth-development": ["/da/vaekst-og-udvikling", "Vækst og udvikling"], "/baby-health": ["/da/babys-helbred", "Babys helbred"], "/baby-report": ["/da/babyrapport", "Babyrapport"], "/compare": ["/da/sammenlign", "Sammenlign apps"], "/questions": ["/da/sporgsmal-og-svar", "Spørgsmål og svar"]},
+        "footer_labels": {},
+        "footer_social": ["Feed Flow på sociale medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
+        "guide_meta": ["Opdateret i november 2026", "{n} min læsning", "Hvert tal linker til sin kilde"],
+        "crumb_guides": "Guider", "crumb_compare": "Sammenlign apps",
+        "date": "{day}. {month} {year}",
+        "guides": {"slug": "da/guider", "label": "Guider", "title": "Guider om at give din baby mad | Feed Flow", "description": "Tydelige guider om amning, modermælkserstatning, flaske, fast føde og allergener, med links til sundhedskilderne og tallene forklaret trin for trin.", "eyebrow": "Guider på dansk", "h1": "Guider om at give din baby mad", "intro": "Korte svar på spørgsmålene ved hvert måltid, med den officielle kilde ved siden af hvert tal.", "image": "/screens/nordic/da-03-360.webp", "srcset": "/screens/nordic/da-03-360.webp 1x, /screens/nordic/da-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på dansk: måltider, søvn, bleer og helbred, fra én menu.", "related": [["/da", "Feed Flow på dansk"]], "card_tag": "Guider", "card_title": "Guider om at give din baby mad", "card_text": "Korte svar på spørgsmålene ved hvert måltid, med den officielle kilde ved siden af hvert tal.", "tool_label": "Værktøj", "queries": ["guider om babyfodring", "guide amning og modermælkserstatning", "fodring af baby guide"]},
+        "compare_slug": "da/sammenlign",
+        "url_extra": {},
+        "og_alt": "Fire ægte skærme fra Feed Flow: flaskenedtælling, FlowCast, D-vitamin og en rapport om fodring og vækst",
+        "discovery": ["Guider på dansk", "Sider på dansk"],
+        "home_more": ["mere", "Lær Feed Flow at kende"],
+        "faq_title": "Ofte stillede spørgsmål om Feed Flow",
+    },
 }
 
 
