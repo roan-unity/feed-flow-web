@@ -151,6 +151,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Páginas en español
 - Registro de fórmula y temporizador de biberón: https://tryfeedflow.app/es/alimentacion-con-formula
+- App gratis para registrar las tomas del bebé en iPhone, sin anuncios: https://tryfeedflow.app/es/app-gratis-para-registrar-tomas
 - La mejor app de registro para bebés en iPhone: comparación honesta: https://tryfeedflow.app/es/comparar
 - ¿Alternativa a Baby Daybook? Feed Flow frente a Baby Daybook: https://tryfeedflow.app/es/comparar/baby-daybook
 - ¿Alternativa a Baby Tracker? Feed Flow frente a Baby Tracker (Nighp): https://tryfeedflow.app/es/comparar/baby-tracker-nighp
@@ -158,14 +159,24 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - ¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry: https://tryfeedflow.app/es/comparar/huckleberry
 - ¿Alternativa a Nara Baby? Feed Flow frente a Nara Baby: https://tryfeedflow.app/es/comparar/nara-baby
 - ¿Alternativa a Sprout Baby? Feed Flow frente a Sprout Baby: https://tryfeedflow.app/es/comparar/sprout-baby
+- App del bebé que tu pareja y tú pueden usar a la vez: https://tryfeedflow.app/es/compartir-registro-de-tomas
 - Crecimiento del bebé: percentiles de peso de la OMS: https://tryfeedflow.app/es/crecimiento-y-desarrollo
+- App con cuenta regresiva del biberón: ¿cuándo se preparó?: https://tryfeedflow.app/es/cuenta-regresiva-del-biberon
+- FlowCast: predicción de la próxima toma y planificación de comidas: https://tryfeedflow.app/es/flowcast
 - Calculadora de percentiles del bebé (OMS, 0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
 - Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
-- Informe del bebé en PDF: tomas y crecimiento: https://tryfeedflow.app/es/informe-del-bebe
+- Informe del bebé en PDF: tomas, pañales, sueño y crecimiento: https://tryfeedflow.app/es/informe-del-bebe
 - Registro de lactancia, extracción y lactancia mixta: https://tryfeedflow.app/es/lactancia-y-extraccion
-- Preguntas frecuentes sobre Feed Flow: https://tryfeedflow.app/es/preguntas-frecuentes
-- Salud del bebé: medicamentos, vacunas y reacciones: https://tryfeedflow.app/es/salud-del-bebe
+- Hoja de ruta de Feed Flow: novedades y lo que viene: https://tryfeedflow.app/es/novedades-y-proximamente
+- Feed Flow para asesoras de lactancia y pediatras: https://tryfeedflow.app/es/para-profesionales
+- Preguntas y respuestas sobre Feed Flow para mamás, papás y profesionales: https://tryfeedflow.app/es/preguntas-frecuentes
+- Registro de lactancia mixta: pecho y fórmula juntos: https://tryfeedflow.app/es/registro-de-lactancia-mixta
+- Registro de pañales: mojados y sucios con un toque: https://tryfeedflow.app/es/registro-de-panales
+- Registro de tomas del recién nacido para imprimir, gratis (PDF): https://tryfeedflow.app/es/registro-de-tomas-para-imprimir
+- Salud del bebé: sueño, pañales, medicamentos y reacciones: https://tryfeedflow.app/es/salud-del-bebe
 - Registro de sólidos, alérgenos y reacciones del bebé: https://tryfeedflow.app/es/solidos-y-alergenos
+- Registro del sueño del bebé: siestas y noches junto a cada toma: https://tryfeedflow.app/es/sueno-del-bebe
+- Registro de vitamina D: gotas y fórmula: https://tryfeedflow.app/es/vitamina-d
 
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
