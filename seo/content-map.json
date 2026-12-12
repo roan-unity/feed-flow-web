@@ -733,8 +733,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-pt-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/pt/guias",
+        "/"
       ]
     },
     {
@@ -4551,6 +4551,914 @@
       ],
       "relatedLinks": [
         "/pl"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/saude-do-bebe",
+      "title": "Registro de Saúde do Bebê: Sono, Fraldas, Remédios e Reações | Feed Flow",
+      "intent": "Registros de saúde do bebê",
+      "role": "hub",
+      "primaryQueries": [
+        "app de saúde do bebê",
+        "registrar remédio do bebê",
+        "caderneta de vacinação digital bebê",
+        "diário de alergia alimentar bebê",
+        "app para levar ao pediatra"
+      ],
+      "relatedLinks": [
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/guias/vitamina-d-para-bebes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/amamentacao-e-bombeamento",
+      "title": "Registro de Amamentação, Bombeamento e Alimentação Mista | Feed Flow",
+      "intent": "Amamentação, bombeamento e alimentação mista",
+      "role": "hub",
+      "primaryQueries": [
+        "app para registrar amamentação",
+        "timer de amamentação lado esquerdo direito",
+        "registrar bombeamento de leite",
+        "app alimentação mista peito e mamadeira",
+        "registro de mamadas para consultora de amamentação"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/crescimento-desenvolvimento",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar",
+      "title": "Melhor app de bebê para iPhone: comparação honesta",
+      "intent": "Como escolher um app de bebê",
+      "role": "hub",
+      "primaryQueries": [
+        "melhor app de bebê para iPhone",
+        "app para registrar mamadas do bebê",
+        "comparar apps de bebê",
+        "Huckleberry ou Baby Tracker qual é melhor",
+        "app de bebê gratuito sem anúncios"
+      ],
+      "relatedLinks": [
+        "/pt/comparar/huckleberry",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/baby-tracker-nighp",
+      "title": "Alternativa ao Baby Tracker? Feed Flow vs Baby Tracker (Nighp) | Feed Flow",
+      "intent": "Feed Flow e Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Baby Tracker Nighp",
+        "Baby Tracker Newborn Log alternativa",
+        "melhor app de registro de bebê iPhone",
+        "Feed Flow vs Baby Tracker",
+        "app de bebê com contagem regressiva da mamadeira"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/huckleberry",
+      "title": "Alternativa ao Huckleberry? Feed Flow vs Huckleberry | Feed Flow",
+      "intent": "Feed Flow e Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Huckleberry",
+        "Huckleberry ou Feed Flow",
+        "melhor app de sono e mamada do bebê",
+        "app de bebê melhor que Huckleberry em português",
+        "Huckleberry vs outros apps de bebê"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/flowcast",
+      "title": "FlowCast: Previsão da Próxima Mamada | Feed Flow",
+      "intent": "Previsões do FlowCast",
+      "role": "hub",
+      "primaryQueries": [
+        "previsão da próxima mamada do bebê",
+        "quando o bebê vai mamar de novo app",
+        "horário da próxima mamada recém-nascido",
+        "app que avisa a hora da mamada",
+        "quanto leite preparar para o bebê"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/relatorio-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/para-profissionais",
+      "title": "Feed Flow para Consultoras de Lactação e Pediatras",
+      "intent": "Para profissionais",
+      "role": "hub",
+      "primaryQueries": [
+        "app de acompanhamento do bebê para pediatras",
+        "relatório de alimentação do bebê para consulta",
+        "app para consultora de lactação",
+        "registro de mamadas e fraldas para profissionais",
+        "baby tracker para nutricionista materno-infantil"
+      ],
+      "relatedLinks": [
+        "/pt/relatorio-do-bebe",
+        "/pt/novidades-e-planos",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/alimentacao-com-formula",
+      "title": "Registro de Fórmula, Timer de Mamadeira e Marcas | Feed Flow",
+      "intent": "Fórmula e mamadeira",
+      "role": "hub",
+      "primaryQueries": [
+        "app para registrar mamadeira de fórmula",
+        "timer de mamadeira bebê",
+        "quanto tempo a fórmula preparada dura",
+        "comparar marcas de fórmula infantil",
+        "registrar vitamina D bebê fórmula"
+      ],
+      "relatedLinks": [
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/guias/vitamina-d-para-bebes",
+        "/pt/amamentacao-e-bombeamento"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe",
+      "title": "Cor do Cocô do Bebê: o que Cada Cor Significa | Feed Flow",
+      "intent": "Guia de cores do cocô do bebê",
+      "role": "guide",
+      "primaryQueries": [
+        "cor do cocô do bebê",
+        "cocô verde bebê é normal",
+        "cocô preto recém-nascido",
+        "cocô branco ou pálido bebê",
+        "tabela de cores do cocô do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/quantas-fraldas-molhadas-e-sujas",
+        "/pt/controle-de-fraldas",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo",
+      "title": "Bebê golfando é normal? Refluxo, arroto e sinais de alerta",
+      "intent": "Guia sobre golfada e refluxo",
+      "role": "guide",
+      "primaryQueries": [
+        "bebê golfando muito é normal",
+        "diferença entre golfada e vômito no bebê",
+        "como fazer o bebê arrotar",
+        "quanto tempo deixar o bebê em pé depois de mamar",
+        "refluxo em bebê sinais de alerta"
+      ],
+      "relatedLinks": [
+        "/pt/saude-do-bebe",
+        "/pt/guias/mamadeira-com-ritmo",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/armazenamento-leite-materno",
+      "title": "Quanto tempo o leite materno dura fora da geladeira? | Feed Flow",
+      "intent": "Guia de armazenamento do leite materno",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto tempo o leite materno dura fora da geladeira",
+        "validade do leite materno ordenhado",
+        "quanto tempo leite materno dura na geladeira",
+        "leite materno congelado quanto tempo dura",
+        "pode recongelar leite materno descongelado"
+      ],
+      "relatedLinks": [
+        "/pt/contagem-regressiva-mamadeira",
+        "/pt/guias/amamentacao-e-formula-juntas",
+        "/pt/guias/seguranca-da-formula-infantil"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/mamada-em-cluster",
+      "title": "O que é mamada em cluster? Quanto tempo dura | Feed Flow",
+      "intent": "Guia de mamada em cluster",
+      "role": "guide",
+      "primaryQueries": [
+        "o que é mamada em cluster",
+        "mamada em cluster quanto tempo dura",
+        "bebê mama toda hora é pouco leite",
+        "salto de crescimento bebê mamando muito",
+        "cluster feeding em português"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+        "/pt/guias/quanto-tempo-bebe-deve-mamar"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas",
+      "title": "Amamentação e fórmula juntas: guia prático | Feed Flow",
+      "intent": "Guia de alimentação combinada",
+      "role": "guide",
+      "primaryQueries": [
+        "como combinar amamentação e fórmula",
+        "amamentação mista como fazer",
+        "complementar leite materno com fórmula",
+        "fórmula diminui o leite materno",
+        "posso misturar leite materno e fórmula na mamadeira"
+      ],
+      "relatedLinks": [
+        "/pt/aleitamento-misto",
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/precisao-do-flowcast",
+      "title": "Qual a Precisão do FlowCast? O Que Torna a Previsão Confiável",
+      "intent": "Previsões do FlowCast",
+      "role": "guide",
+      "primaryQueries": [
+        "previsão de mamada do bebê app",
+        "quando o bebê vai mamar de novo",
+        "FlowCast é preciso",
+        "app para prever horário de mamada",
+        "horário de mamada do recém-nascido"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar",
+      "title": "Quanto tempo o recém-nascido deve mamar em cada peito? | Feed Flow",
+      "intent": "Guia sobre a duração da mamada",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto tempo o bebê deve mamar em cada peito",
+        "quanto tempo dura uma mamada de recém-nascido",
+        "de quanto em quanto tempo o recém-nascido mama",
+        "trocar de peito na mamada",
+        "sinais de que o bebê mamou bem"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/frequencia-mamadas-recem-nascido",
+        "/pt/guias/mamada-em-cluster"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas",
+      "title": "Quantas Fraldas Molhadas um Recém-nascido Faz? | Feed Flow",
+      "intent": "Guia de fraldas molhadas e sujas",
+      "role": "guide",
+      "primaryQueries": [
+        "quantas fraldas molhadas recém-nascido por dia",
+        "quantas vezes o recém-nascido faz cocô por dia",
+        "fralda seca bebê desidratado",
+        "número de fraldas sujas bebê amamentado",
+        "quantas fraldas por dia bebê mamando o suficiente"
+      ],
+      "relatedLinks": [
+        "/pt/guias/cor-do-coco-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme",
+      "title": "Quantas horas o bebê dorme? Por idade | Feed Flow",
+      "intent": "Guia de sono do bebê",
+      "role": "guide",
+      "primaryQueries": [
+        "quantas horas um bebê deve dormir",
+        "quantas horas recém-nascido dorme por dia",
+        "quanto tempo de soneca bebê 3 meses",
+        "sono do bebê por idade",
+        "sono seguro do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/guias/acordar-bebe-dormindo-para-mamar",
+        "/pt/guias/frequencia-mamadas-recem-nascido"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quanta-formula-por-idade",
+      "title": "Quanta fórmula o bebê precisa? Por idade | Feed Flow",
+      "intent": "Guia de quantidades de fórmula",
+      "role": "guide",
+      "primaryQueries": [
+        "quanta fórmula o bebê deve tomar por mamada",
+        "quantidade de fórmula por idade",
+        "quantos ml de fórmula recém-nascido",
+        "quantas mamadeiras por dia bebê 3 meses",
+        "tabela de fórmula infantil por mês"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+        "/pt/guias/frequencia-mamadas-recem-nascido"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite",
+      "title": "Com que frequência tirar leite? O que CDC, NHS e AAP dizem",
+      "intent": "Guia de bombeamento",
+      "role": "guide",
+      "primaryQueries": [
+        "de quanto em quanto tempo tirar leite",
+        "quanto tempo tirar leite com a bomba",
+        "quantas vezes por dia tirar leite materno",
+        "rotina de bombeamento de leite para quem trabalha",
+        "quanto leite devo tirar na bomba"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/armazenamento-leite-materno",
+        "/pt/guias/quanto-tempo-bebe-deve-mamar"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/introduzir-alergenos-bebe",
+      "title": "Quando Introduzir Alérgenos como Amendoim e Ovo | Feed Flow",
+      "intent": "Guia de introdução de alérgenos",
+      "role": "guide",
+      "primaryQueries": [
+        "quando introduzir amendoim para bebê",
+        "quando dar ovo ao bebê alergia",
+        "introdução de alérgenos bebê",
+        "bebê pode comer pasta de amendoim com 6 meses",
+        "sinais de alergia alimentar em bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/diario-alergenos-reacoes",
+        "/pt/guias/quando-comecar-introducao-alimentar",
+        "/pt/introducao-alimentar-alergenos"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+      "title": "Meu bebê está mamando o suficiente? Sinais | Feed Flow",
+      "intent": "Guia de sinais de alimentação",
+      "role": "guide",
+      "primaryQueries": [
+        "meu bebê está mamando o suficiente",
+        "como saber se o bebê está mamando o suficiente",
+        "quantas fraldas molhadas por dia recém-nascido",
+        "quando o bebê volta ao peso de nascimento",
+        "sinais de desidratação no bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/frequencia-mamadas-recem-nascido",
+        "/pt/guias/percentis-de-crescimento-oms",
+        "/pt/relatorio-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido",
+      "title": "Com que frequência o recém-nascido mama? | Feed Flow",
+      "intent": "Guia de alimentação do recém-nascido",
+      "role": "guide",
+      "primaryQueries": [
+        "quantas vezes recém-nascido deve mamar",
+        "de quanto em quanto tempo recém-nascido mama",
+        "recém-nascido mamando toda hora",
+        "devo acordar recém-nascido para mamar",
+        "sinais de fome do recém-nascido"
+      ],
+      "relatedLinks": [
+        "/pt/flowcast",
+        "/pt/guias/quanta-formula-por-idade",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo",
+      "title": "O Que É Mamada com Ritmo (Paced Feeding)? Como Fazer | Feed Flow",
+      "intent": "Guia da mamada com ritmo",
+      "role": "guide",
+      "primaryQueries": [
+        "o que é mamada com ritmo",
+        "como dar mamadeira com ritmo",
+        "paced bottle feeding em português",
+        "como dar mamadeira ao bebê passo a passo",
+        "sinais de que o bebê está satisfeito mamadeira"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/guias/amamentacao-e-formula-juntas",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas",
+      "title": "Vale a Pena Usar um App de Mamadas? Uma Resposta Honesta",
+      "intent": "Vale registrar as mamadas?",
+      "role": "guide",
+      "primaryQueries": [
+        "app para registrar mamadas do bebê vale a pena",
+        "preciso anotar as mamadas do recém-nascido",
+        "controle de mamadas do bebê",
+        "anotar mamadas causa ansiedade",
+        "melhor app de amamentação e mamadeira"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar",
+      "title": "Acordar o bebê dormindo para mamar? | Feed Flow",
+      "intent": "Guia da mamada noturna",
+      "role": "guide",
+      "primaryQueries": [
+        "devo acordar o bebê para mamar",
+        "recém-nascido dormindo muito precisa acordar para mamar",
+        "quanto tempo recém-nascido pode ficar sem mamar à noite",
+        "como acordar bebê sonolento para mamar",
+        "bebê dorme a noite toda sem mamar"
+      ],
+      "relatedLinks": [
+        "/pt/guias/quantas-horas-bebe-dorme",
+        "/pt/guias/frequencia-mamadas-recem-nascido",
+        "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar",
+      "title": "Quando o bebê pode começar a comer sólidos? | Feed Flow",
+      "intent": "Guia de introdução alimentar",
+      "role": "guide",
+      "primaryQueries": [
+        "quando o bebê pode começar a comer sólidos",
+        "introdução alimentar com 6 meses",
+        "sinais de que o bebê está pronto para comer",
+        "primeiros alimentos do bebê",
+        "ânsia ou engasgo no bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/introduzir-alergenos-bebe",
+        "/pt/guias/bebe-pode-beber-agua",
+        "/pt/introducao-alimentar-alergenos"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe",
+      "title": "Como trocar a fórmula do bebê com segurança | Feed Flow",
+      "intent": "Guia para trocar de fórmula",
+      "role": "guide",
+      "primaryQueries": [
+        "posso trocar a fórmula do bebê",
+        "como trocar de leite do bebê",
+        "trocar fórmula infantil de marca",
+        "trocar de fórmula resolve cólica",
+        "quando chamar o pediatra depois de trocar a fórmula"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/saude-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua",
+      "title": "Quando o bebê pode beber água? | Feed Flow",
+      "intent": "Guia de água para bebês",
+      "role": "guide",
+      "primaryQueries": [
+        "quando o bebê pode beber água",
+        "bebê de 6 meses pode tomar água quanto",
+        "recém-nascido pode tomar água",
+        "bebê pode tomar suco antes de 1 ano",
+        "água para bebê no calor"
+      ],
+      "relatedLinks": [
+        "/pt/guias/quando-comecar-introducao-alimentar",
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/amamentacao-e-bombeamento"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms",
+      "title": "Percentis de crescimento do bebê (OMS): peso, altura e cabeça",
+      "intent": "Guia de crescimento da OMS",
+      "role": "guide",
+      "primaryQueries": [
+        "o que significa percentil do bebê",
+        "percentil de peso do bebê",
+        "curva de crescimento OMS bebê",
+        "percentil de perímetro cefálico",
+        "percentil 50 é o ideal para bebê"
+      ],
+      "relatedLinks": [
+        "/pt/crescimento-desenvolvimento",
+        "/pt/saude-do-bebe",
+        "/pt/guias"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/aleitamento-misto",
+      "title": "App de Aleitamento Misto: Peito e Fórmula | Feed Flow",
+      "intent": "Controle de alimentação mista",
+      "role": "hub",
+      "primaryQueries": [
+        "app alimentação mista",
+        "registrar mamadeira e peito no mesmo app",
+        "controle de amamentação e fórmula",
+        "app para anotar mamadas bebê",
+        "total de leite do dia bebê"
+      ],
+      "relatedLinks": [
+        "/pt/amamentacao-e-bombeamento",
+        "/pt/contagem-regressiva-mamadeira",
+        "/pt/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/app-gratis-alimentacao-bebe",
+      "title": "App Grátis de Alimentação do Bebê para iPhone, sem Anúncios | Feed Flow",
+      "intent": "App grátis de alimentação",
+      "role": "hub",
+      "primaryQueries": [
+        "app grátis de alimentação do bebê",
+        "melhor app para anotar mamadas grátis",
+        "app de bebê sem anúncios iPhone",
+        "app grátis para registrar sono e fraldas do bebê",
+        "baby tracker grátis iPhone"
+      ],
+      "relatedLinks": [
+        "/pt/aleitamento-misto",
+        "/pt/comparar",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/baby-daybook",
+      "title": "Alternativa ao Baby Daybook? Feed Flow vs Baby Daybook",
+      "intent": "Feed Flow e Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Baby Daybook",
+        "Baby Daybook ou Feed Flow",
+        "Baby Daybook vs Feed Flow",
+        "melhor app para acompanhar bebê",
+        "app de mamadeira e fórmula para bebê"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/glow-baby",
+      "title": "Alternativa ao Glow Baby? Feed Flow vs Glow Baby",
+      "intent": "Feed Flow e Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Glow Baby",
+        "Glow Baby ou Feed Flow",
+        "Glow Baby vs Feed Flow",
+        "melhor app para acompanhar bebê",
+        "app de mamadeira e fórmula para bebê"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/nara-baby",
+      "title": "Alternativa ao Nara Baby? Feed Flow vs Nara Baby",
+      "intent": "Feed Flow e Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Nara Baby",
+        "Nara Baby ou Feed Flow",
+        "Nara Baby vs Feed Flow",
+        "melhor app para acompanhar bebê",
+        "app de mamadeira e fórmula para bebê"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/sprout-baby",
+      "title": "Alternativa ao Sprout Baby? Feed Flow vs Sprout Baby",
+      "intent": "Feed Flow e Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa ao Sprout Baby",
+        "Sprout Baby ou Feed Flow",
+        "Sprout Baby vs Feed Flow",
+        "melhor app para acompanhar bebê",
+        "app de mamadeira e fórmula para bebê"
+      ],
+      "relatedLinks": [
+        "/pt/comparar",
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/controle-de-fraldas",
+        "/pt/alimentacao-com-formula",
+        "/pt/perguntas-e-respostas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/compartilhar-registro-bebe",
+      "title": "App de Bebê que Você e Seu Parceiro Podem Usar Juntos | Feed Flow",
+      "intent": "Diário de mamadas compartilhado",
+      "role": "hub",
+      "primaryQueries": [
+        "app de bebê para casal usar junto",
+        "compartilhar registro de mamadas com o parceiro",
+        "app de bebê para vários cuidadores",
+        "compartilhar diário do bebê com avós",
+        "app para babá registrar mamadas"
+      ],
+      "relatedLinks": [
+        "/pt/aleitamento-misto",
+        "/pt/contagem-regressiva-mamadeira",
+        "/pt/relatorio-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/contagem-regressiva-mamadeira",
+      "title": "App de Contagem da Mamadeira: Quando Foi Preparada? | Feed Flow",
+      "intent": "Contagem regressiva da mamadeira",
+      "role": "hub",
+      "primaryQueries": [
+        "app para saber quando a mamadeira foi feita",
+        "quanto tempo a mamadeira pode ficar fora",
+        "timer de mamadeira bebê",
+        "contagem regressiva mamadeira tela de bloqueio iPhone",
+        "validade da mamadeira de fórmula preparada"
+      ],
+      "relatedLinks": [
+        "/pt/guias/seguranca-da-formula-infantil",
+        "/pt/alimentacao-com-formula",
+        "/pt/compartilhar-registro-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/controle-de-fraldas",
+      "title": "Controle de Fraldas: Molhadas e Sujas em um Toque | Feed Flow",
+      "intent": "Controle de fraldas",
+      "role": "hub",
+      "primaryQueries": [
+        "controle de fraldas do bebê",
+        "quantas fraldas molhadas por dia",
+        "app para anotar xixi e cocô do bebê",
+        "registro de fraldas recém-nascido",
+        "contar fraldas molhadas do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/registro-de-sono-do-bebe",
+        "/pt/saude-do-bebe",
+        "/pt/amamentacao-e-bombeamento"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/controle-vitamina-d",
+      "title": "Controle de Vitamina D: Gotas e Fórmula | Feed Flow",
+      "intent": "Controle de vitamina D",
+      "role": "hub",
+      "primaryQueries": [
+        "app para controlar vitamina D do bebê",
+        "gotas de vitamina D bebê registro",
+        "quanta vitamina D tem na fórmula infantil",
+        "vitamina D 400 UI bebê app",
+        "lembrete vitamina D bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/vitamina-d-para-bebes",
+        "/pt/alimentacao-com-formula",
+        "/pt/saude-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
+      "title": "Curva de Crescimento do Bebê com Percentis da OMS",
+      "intent": "Crescimento e desenvolvimento",
+      "role": "hub",
+      "primaryQueries": [
+        "curva de crescimento do bebê",
+        "percentil de peso do bebê OMS",
+        "app para acompanhar peso e altura do bebê",
+        "perímetro cefálico do bebê percentil",
+        "marcos do desenvolvimento do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/guias/percentis-de-crescimento-oms",
+        "/pt/saude-do-bebe",
+        "/pt/introducao-alimentar-alergenos"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/diario-alimentar-para-imprimir",
+      "title": "Diário de Mamadas do Recém-nascido para Imprimir | Feed Flow",
+      "intent": "Diário de mamadas para imprimir",
+      "role": "hub",
+      "primaryQueries": [
+        "diário de mamadas para imprimir",
+        "planilha de mamadas recém-nascido pdf",
+        "tabela de amamentação para imprimir",
+        "registro de mamadeira do bebê imprimir",
+        "controle de fraldas e mamadas pdf"
+      ],
+      "relatedLinks": [
+        "/pt/aleitamento-misto",
+        "/pt/contagem-regressiva-mamadeira",
+        "/pt/compartilhar-registro-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes",
+      "title": "Diário de Alérgenos e Reações do Bebê: o que Anotar",
+      "intent": "Guia de alérgenos e reações",
+      "role": "guide",
+      "primaryQueries": [
+        "o que anotar reação alérgica bebê",
+        "diário de alergia alimentar bebê",
+        "introdução alimentar ovo amendoim registro",
+        "reação alérgica depois de comer bebê anotar",
+        "caderno de alérgenos bebê"
+      ],
+      "relatedLinks": [
+        "/pt/introducao-alimentar-alergenos",
+        "/pt/saude-do-bebe",
+        "/pt/guias"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil",
+      "title": "Segurança da Fórmula: Preparo, Armazenamento e Timer",
+      "intent": "Guia de segurança da fórmula",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto tempo a fórmula pode ficar fora da geladeira",
+        "validade da mamadeira preparada",
+        "por quanto tempo posso guardar a fórmula preparada",
+        "posso guardar a sobra da mamadeira",
+        "segurança no preparo da fórmula infantil"
+      ],
+      "relatedLinks": [
+        "/pt/alimentacao-com-formula",
+        "/pt/guias/vitamina-d-para-bebes",
+        "/pt/guias"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes",
+      "title": "Vitamina D para Bebês: Registre Gotas e Fórmula",
+      "intent": "Guia de controle da vitamina D",
+      "role": "guide",
+      "primaryQueries": [
+        "vitamina D para bebê quanto dar",
+        "gotas de vitamina D bebê fórmula",
+        "bebê que toma fórmula precisa de vitamina D",
+        "registrar suplemento do bebê",
+        "vitamina D recém-nascido recomendação"
+      ],
+      "relatedLinks": [
+        "/pt/saude-do-bebe",
+        "/pt/alimentacao-com-formula",
+        "/pt/guias"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/relatorio-do-bebe",
+      "title": "Relatório do Bebê em PDF: Mamadas e Crescimento | Feed Flow",
+      "intent": "Relatórios do bebê",
+      "role": "hub",
+      "primaryQueries": [
+        "relatório do bebê em PDF",
+        "relatório de alimentação do bebê para o pediatra",
+        "como levar o registro de mamadas na consulta",
+        "relatório de crescimento do bebê",
+        "app com relatório para pediatra"
+      ],
+      "relatedLinks": [
+        "/pt/crescimento-desenvolvimento",
+        "/pt/saude-do-bebe",
+        "/pt/para-profissionais"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/perguntas-e-respostas",
+      "title": "Perguntas e respostas sobre o Feed Flow | Feed Flow",
+      "intent": "Perguntas e respostas",
+      "role": "hub",
+      "primaryQueries": [
+        "perguntas frequentes app de mamadas",
+        "app para acompanhar mamadas do bebê é seguro",
+        "feed flow é gratuito",
+        "app de bebê sem anúncios iPhone",
+        "registrar mamadeira e amamentação no celular"
+      ],
+      "relatedLinks": [
+        "/pt/perguntas-e-respostas",
+        "/pt/novidades-e-planos",
+        "/pt/para-profissionais"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/novidades-e-planos",
+      "title": "Roadmap do Feed Flow: novidades e o que vem por aí",
+      "intent": "Roadmap",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow novidades",
+        "feed flow android",
+        "app de bebê o que há de novo",
+        "feed flow roadmap de recursos",
+        "app para registrar sono e fraldas do bebê"
+      ],
+      "relatedLinks": [
+        "/pt/para-profissionais",
+        "/pt/perguntas-e-respostas",
+        "/pt/registro-de-sono-do-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-de-sono-do-bebe",
+      "title": "Registro de Sono do Bebê: Sonecas e Noites ao Lado das Mamadas | Feed Flow",
+      "intent": "Registro de sono",
+      "role": "hub",
+      "primaryQueries": [
+        "app para registrar sono do bebê",
+        "registrar soneca do bebê",
+        "app de rotina do bebê sono mamada fralda",
+        "como registrar despertares noturnos do bebê",
+        "app sono bebê tela de bloqueio"
+      ],
+      "relatedLinks": [
+        "/pt/controle-de-fraldas",
+        "/pt/compartilhar-registro-bebe",
+        "/pt/novidades-e-planos"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/introducao-alimentar-alergenos",
+      "title": "Registro de Sólidos, Alérgenos e Reações do Bebê | Feed Flow",
+      "intent": "Sólidos e alérgenos",
+      "role": "hub",
+      "primaryQueries": [
+        "app introdução alimentar bebê",
+        "registrar alérgenos bebê",
+        "diário de alergia alimentar bebê",
+        "como anotar reação a alimento bebê",
+        "registro de papinhas e novos alimentos"
+      ],
+      "relatedLinks": [
+        "/pt/guias/diario-alergenos-reacoes",
+        "/pt/saude-do-bebe",
+        "/pt/crescimento-desenvolvimento"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias",
+      "title": "Guias para alimentar seu bebê | Feed Flow",
+      "intent": "Guias em português",
+      "role": "hub",
+      "primaryQueries": [
+        "Guias para alimentar seu bebê"
+      ],
+      "relatedLinks": [
+        "/pt"
       ]
     },
     {

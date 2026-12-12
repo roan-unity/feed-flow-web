@@ -364,6 +364,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Wzrost dziecka: centyle wagi WHO i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
 - Zdrowie dziecka: sen, pieluszki, leki i reakcje: https://tryfeedflow.app/pl/zdrowie-dziecka
 
+## Guias em português
+- Guias para alimentar seu bebê: https://tryfeedflow.app/pt/guias
+- Acordar o bebê dormindo para mamar?: https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar
+- Amamentação e fórmula juntas: guia prático: https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas
+- Quanto tempo o leite materno dura fora da geladeira?: https://tryfeedflow.app/pt/guias/armazenamento-leite-materno
+- Bebê golfando é normal? Refluxo, arroto e sinais de alerta: https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo
+- Quando o bebê pode beber água?: https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua
+- Com que frequência tirar leite? O que CDC, NHS e AAP dizem: https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite
+- Cor do Cocô do Bebê: o que Cada Cor Significa: https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe
+- Diário de Alérgenos e Reações do Bebê: o que Anotar: https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes
+- Com que frequência o recém-nascido mama?: https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido
+- Quando Introduzir Alérgenos como Amendoim e Ovo: https://tryfeedflow.app/pt/guias/introduzir-alergenos-bebe
+- O que é mamada em cluster? Quanto tempo dura: https://tryfeedflow.app/pt/guias/mamada-em-cluster
+- O Que É Mamada com Ritmo (Paced Feeding)? Como Fazer: https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo
+- Meu bebê está mamando o suficiente? Sinais: https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente
+- Percentis de crescimento do bebê (OMS): peso, altura e cabeça: https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms
+- Qual a Precisão do FlowCast? O Que Torna a Previsão Confiável: https://tryfeedflow.app/pt/guias/precisao-do-flowcast
+- Quando o bebê pode começar a comer sólidos?: https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar
+- Quanta fórmula o bebê precisa? Por idade: https://tryfeedflow.app/pt/guias/quanta-formula-por-idade
+- Quantas Fraldas Molhadas um Recém-nascido Faz?: https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas
+- Quantas horas o bebê dorme? Por idade: https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme
+- Quanto tempo o recém-nascido deve mamar em cada peito?: https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar
+- Segurança da Fórmula: Preparo, Armazenamento e Timer: https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil
+- Como trocar a fórmula do bebê com segurança: https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe
+- Vale a Pena Usar um App de Mamadas? Uma Resposta Honesta: https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas
+- Vitamina D para Bebês: Registre Gotas e Fórmula: https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes
+
+## Páginas em português
+- App de Aleitamento Misto: Peito e Fórmula: https://tryfeedflow.app/pt/aleitamento-misto
+- Registro de Fórmula, Timer de Mamadeira e Marcas: https://tryfeedflow.app/pt/alimentacao-com-formula
+- Registro de Amamentação, Bombeamento e Alimentação Mista: https://tryfeedflow.app/pt/amamentacao-e-bombeamento
+- App Grátis de Alimentação do Bebê para iPhone, sem Anúncios: https://tryfeedflow.app/pt/app-gratis-alimentacao-bebe
+- Melhor app de bebê para iPhone: comparação honesta: https://tryfeedflow.app/pt/comparar
+- Alternativa ao Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/pt/comparar/baby-daybook
+- Alternativa ao Baby Tracker? Feed Flow vs Baby Tracker (Nighp): https://tryfeedflow.app/pt/comparar/baby-tracker-nighp
+- Alternativa ao Glow Baby? Feed Flow vs Glow Baby: https://tryfeedflow.app/pt/comparar/glow-baby
+- Alternativa ao Huckleberry? Feed Flow vs Huckleberry: https://tryfeedflow.app/pt/comparar/huckleberry
+- Alternativa ao Nara Baby? Feed Flow vs Nara Baby: https://tryfeedflow.app/pt/comparar/nara-baby
+- Alternativa ao Sprout Baby? Feed Flow vs Sprout Baby: https://tryfeedflow.app/pt/comparar/sprout-baby
+- App de Bebê que Você e Seu Parceiro Podem Usar Juntos: https://tryfeedflow.app/pt/compartilhar-registro-bebe
+- App de Contagem da Mamadeira: Quando Foi Preparada?: https://tryfeedflow.app/pt/contagem-regressiva-mamadeira
+- Controle de Fraldas: Molhadas e Sujas em um Toque: https://tryfeedflow.app/pt/controle-de-fraldas
+- Controle de Vitamina D: Gotas e Fórmula: https://tryfeedflow.app/pt/controle-vitamina-d
+- Curva de Crescimento do Bebê com Percentis da OMS: https://tryfeedflow.app/pt/crescimento-desenvolvimento
+- Diário de Mamadas do Recém-nascido para Imprimir: https://tryfeedflow.app/pt/diario-alimentar-para-imprimir
+- FlowCast: Previsão da Próxima Mamada: https://tryfeedflow.app/pt/flowcast
+- Registro de Sólidos, Alérgenos e Reações do Bebê: https://tryfeedflow.app/pt/introducao-alimentar-alergenos
+- Roadmap do Feed Flow: novidades e o que vem por aí: https://tryfeedflow.app/pt/novidades-e-planos
+- Feed Flow para Consultoras de Lactação e Pediatras: https://tryfeedflow.app/pt/para-profissionais
+- Perguntas e respostas sobre o Feed Flow: https://tryfeedflow.app/pt/perguntas-e-respostas
+- Registro de Sono do Bebê: Sonecas e Noites ao Lado das Mamadas: https://tryfeedflow.app/pt/registro-de-sono-do-bebe
+- Relatório do Bebê em PDF: Mamadas e Crescimento: https://tryfeedflow.app/pt/relatorio-do-bebe
+- Registro de Saúde do Bebê: Sono, Fraldas, Remédios e Reações: https://tryfeedflow.app/pt/saude-do-bebe
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
