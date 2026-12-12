@@ -1,0 +1,74 @@
+{
+  "slug": "guides/cluster-feeding",
+  "file": "guides/cluster-feeding.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "What Is Cluster Feeding? How Long It Lasts | Feed Flow",
+  "description": "Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC, AAP and UNICEF UK say about growth spurts, supply and when to ask for help.",
+  "eyebrow": "Cluster feeding guide",
+  "h1": "What is cluster feeding, and is it a sign of low milk supply?",
+  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. The NHS says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The CDC says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried about intake, the NHS and CDC say to ask a midwife, health visitor, doctor or lactation provider.",
+  "image": "/screens/formula/04-home-360.webp",
+  "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Today screen listing the day's feeds with the gap between each one, the baby's picture and last and next meal at the top, and the log button below.",
+  "faqs": [
+    [
+      "What is cluster feeding?",
+      "The NHS describes it as a baby wanting to feed even more frequently, sometimes constantly, over a period of time. The CDC says some babies may feed as often as every hour at times, often called cluster feeding. The NHS says it is very normal and nothing to be concerned about."
+    ],
+    [
+      "How long does cluster feeding last?",
+      "The NHS says cluster feeding usually happens during the first 3 to 4 months, and that your baby may cluster feed for a few days during a growth spurt. It does not give a length for a single episode, and the other sources we read give none either."
+    ],
+    [
+      "Is cluster feeding a sign of low milk supply?",
+      "The sources we read do not link the two. The CDC says frequent feeding helps increase your milk supply. The AAP says a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
+    ],
+    [
+      "When do growth spurts happen?",
+      "Sources differ. The AAP's first month page says typically around 7 to 10 days and again between 3 and 6 weeks. Another AAP page places growth spurts in the 2 weeks to 2 months stage. The NHS gives no ages and says cluster feeding for a growth spurt can last a few days."
+    ],
+    [
+      "When should I ask for help with feeding?",
+      "The CDC says to speak to your baby's health care provider right away if you are worried, and lists signs such as no visible swallowing or fewer than 8 feeds a day most days. The NHS says to talk to your midwife, health visitor or a breastfeeding specialist as soon as possible."
+    ]
+  ],
+  "related": [
+    [
+      "/breastfeeding-pumping",
+      "Breastfeeding and pumping tracker"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ],
+    [
+      "/guides/how-long-should-a-baby-nurse",
+      "How long should a baby nurse?"
+    ]
+  ],
+  "queries": [
+    "what is cluster feeding",
+    "cluster feeding newborn how long",
+    "cluster feeding or low milk supply",
+    "growth spurt feeding more often",
+    "baby wants to feed every hour"
+  ],
+  "citations": [
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+    "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
+    "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf"
+  ],
+  "hero": "/images/guides/cluster-feeding-1200.webp",
+  "hero_alt": "Illustration of a parent in an armchair at dusk, nursing a baby under a soft blanket, with a cup of tea and a window showing the evening sky."
+}

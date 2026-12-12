@@ -1,0 +1,73 @@
+{
+  "slug": "guides/how-many-wet-and-dirty-diapers",
+  "file": "guides/how-many-wet-and-dirty-diapers.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "How Many Wet Diapers Should a Newborn Have? | Feed Flow",
+  "description": "Day-by-day wet and dirty diaper counts from the CDC, NHS and AAP, where they differ, how often older babies poop, and when the sources say to call a doctor.",
+  "eyebrow": "Wet and dirty diapers guide",
+  "h1": "How many wet and dirty diapers should a newborn have?",
+  "intro": "The CDC lists minimums for a breastfed newborn: 1 wet diaper on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4, with at least 3 poops a day from day 2. The NHS says at least 6 heavy, wet nappies a day from day 5. The sources differ in places, and none gives one wet-diaper cut-off for dehydration.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby Health screen for a 6 month old, with a status card reading Well and an allergen journey list below it. Diapers sit in the same Health area.",
+  "faqs": [
+    [
+      "How many wet diapers should a newborn have a day?",
+      "The CDC gives minimums of 1 on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4. The NHS says 2 or 3 in the first 48 hours, then at least 6 heavy, wet nappies a day from day 5. The AAP says 6 or more a day by 5 to 7 days."
+    ],
+    [
+      "How many dirty diapers should a newborn have a day?",
+      "The CDC gives minimums of 1 on day 1 and 3 a day from day 2. The NHS says at least 2 soft, yellow poos a day from the fourth day for the first few weeks. The AAP says at least two stools on days 3 and 4, yellow and loose by 5 to 7 days."
+    ],
+    [
+      "How often should a newborn poop once they are a few weeks old?",
+      "The AAP says that by 3 to 6 weeks some breastfed babies have only one bowel movement a week and still are normal, and that formula-fed babies should have at least one a day. The NHS says a baby is not constipated as long as their poos are soft."
+    ],
+    [
+      "How many wet diapers means my baby is dehydrated?",
+      "None of the sources we read gives a number for that. The AAP lists fewer than six wet diapers a day for infants among its dehydration warning signs and says to notify the pediatrician immediately. The NHS lists fewer wet nappies than usual among its signs. Your doctor is the one to ask."
+    ],
+    [
+      "Do the CDC, NHS and AAP agree on diaper counts?",
+      "Mostly, but not exactly. The CDC and NHS both reach 6 wet diapers a day around day 4 or 5. The AAP says 6 or more by 5 to 7 days on one page and at least four in the first week on another. We give no number of our own."
+    ]
+  ],
+  "related": [
+    [
+      "/guides/baby-poop-color-chart",
+      "Baby poop color chart"
+    ],
+    [
+      "/diaper-tracker",
+      "Diaper tracker"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ]
+  ],
+  "queries": [
+    "how many wet diapers should a newborn have",
+    "how many dirty diapers a day",
+    "how often should a newborn poop",
+    "how many wet diapers a day by age",
+    "newborn diaper chart by day"
+  ],
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+    "https://www.nhs.uk/conditions/pregnancy-and-baby/nappies/",
+    "https://www.nhs.uk/conditions/dehydration/",
+    "https://www.nhs.uk/conditions/jaundice-newborn/",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+    "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
+  ],
+  "hero": "/images/guides/how-many-wet-and-dirty-diapers-1200.webp",
+  "hero_alt": "Illustration of a parent's hands folding a clean diaper beside a window with soft morning light."
+}

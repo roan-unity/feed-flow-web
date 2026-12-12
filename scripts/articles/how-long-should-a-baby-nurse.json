@@ -1,0 +1,73 @@
+{
+  "slug": "guides/how-long-should-a-baby-nurse",
+  "file": "guides/how-long-should-a-baby-nurse.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "How Long Should a Newborn Nurse on Each Side? | Feed Flow",
+  "description": "No source gives a set time per side. What the NHS, CDC, AAP, WHO and UNICEF UK say about how often to nurse, switching sides, signs of a good feed and help.",
+  "eyebrow": "Nursing length guide",
+  "h1": "How long should a newborn nurse, and how often?",
+  "intro": "None of the sources we read sets a number of minutes. The NHS says to let your baby guide you as to how often and how long, and the AAP says to let them nurse until they seem full. For how often, the CDC and AAP both say about 8 to 12 times in 24 hours, and the NHS says at least 8 a day in the first few weeks. If you are worried about feeding, the CDC and NHS say to ask your baby's provider, midwife or health visitor.",
+  "image": "/screens/formula/04-home-360.webp",
+  "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Today screen listing the day's feeds with the time, length and the gap between each one, and the log button at the bottom.",
+  "faqs": [
+    [
+      "How long should a newborn nurse on each side?",
+      "No source we read gives minutes per side. The NHS says to let your baby guide you on how long, and the AAP says to let them nurse until they seem full, often when they come off the breast on their own. The NHS says to encourage feeding fully from each breast."
+    ],
+    [
+      "How often should a newborn breastfeed?",
+      "The CDC and AAP both say about 8 to 12 times in 24 hours. The NHS says at least 8 a day for the first few weeks. The AAP adds not longer than about 2 to 3 hours in the day or 4 hours at night without a feed."
+    ],
+    [
+      "Is a short feed a problem?",
+      "The CDC says some feeding sessions may be long and others short, and that is okay. The NHS says feeds become fewer but longer after the first few days. The AAP says shorter, timed nursing periods may not give the full benefits of your milk."
+    ],
+    [
+      "Should I switch sides in the same feed?",
+      "The NHS says to encourage your baby to feed fully from each breast, and lists offering both breasts at each feed and switching the side you start with among ways to build supply. The AAP and CDC pages we read do not address switching."
+    ],
+    [
+      "What are signs my baby is feeding well?",
+      "UNICEF UK lists a large mouthful of breast, rhythmic long sucks and swallows, and a content baby who comes off on their own. The CDC adds that you can see and hear swallowing. The NHS says cheeks stay rounded while sucking."
+    ]
+  ],
+  "related": [
+    [
+      "/breastfeeding-pumping",
+      "Breastfeeding and pumping tracker"
+    ],
+    [
+      "/guides/newborn-feeding-schedule",
+      "Newborn feeding schedule"
+    ],
+    [
+      "/guides/cluster-feeding",
+      "What is cluster feeding?"
+    ]
+  ],
+  "queries": [
+    "how long should a newborn nurse on each side",
+    "how often should a newborn breastfeed",
+    "how many minutes should breastfeeding last",
+    "how long should a feeding session last",
+    "should I switch sides when breastfeeding"
+  ],
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
+    "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
+    "https://www.who.int/health-topics/breastfeeding"
+  ],
+  "hero": "/images/guides/how-long-should-a-baby-nurse-1200.webp",
+  "hero_alt": "Illustration of a parent and baby resting together on a sofa with a cushion and a plain hourglass shape on a side table."
+}

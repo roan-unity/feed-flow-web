@@ -1,0 +1,77 @@
+{
+  "slug": "guides/should-you-wake-a-sleeping-baby-to-feed",
+  "file": "guides/should-you-wake-a-sleeping-baby-to-feed.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Should You Wake a Sleeping Baby to Feed? | Feed Flow",
+  "description": "The AAP gives about four hours at night for breastfed newborns; the CDC says you may need to wake baby. What AAP, CDC and NHS say and when to call the doctor.",
+  "eyebrow": "Night feeding guide",
+  "h1": "Should I wake my newborn to feed?",
+  "intro": "The sources depend on age, weight gain and how a baby feeds. The AAP says a breastfed newborn should not go longer than about four hours at night without a feed, and the CDC says you may need to wake your baby to feed. The AAP also says healthy, growing babies usually do not need to be woken. The NHS pages we opened give no hours limit. Your baby's doctor decides what fits your baby.",
+  "image": "/screens/how/log-360.webp",
+  "srcset": "/screens/how/log-360.webp 1x, /screens/how/log-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's formula logging screen with a 59:28 safe countdown ring, a bottle showing 2.5 oz left and 1.5 oz taken, and the Log buttons below.",
+  "faqs": [
+    [
+      "How long can a newborn sleep without eating?",
+      "The AAP says a breastfed newborn should not go longer than about two to three hours by day or four hours at night without a feeding. For formula, its page says to wake the baby after 4 to 5 hours of sleep in the first weeks if they skip meals. The NHS pages we opened give no limit."
+    ],
+    [
+      "Do I need to wake my baby to eat at night?",
+      "The CDC says you may need to wake your baby to feed, since newborns feed about 8 to 12 times in 24 hours. The AAP says most healthy, full-term newborns can be fed on demand, and healthy, growing babies usually do not need to be awakened. Ask your baby's doctor which applies."
+    ],
+    [
+      "When can I stop waking my baby to feed?",
+      "No source we opened gives an age. The AAP says to check with your pediatrician about night-time waking if your baby is not gaining weight steadily, feeding 8 to 12 times a day if breastfed, and having wet and dirty diapers. The CDC says babies should be back to birth weight by day 10 to 14."
+    ],
+    [
+      "How do I wake a sleepy newborn to feed?",
+      "The CDC suggests patting, stroking, undressing or changing the diaper. The AAP says if your baby does not feed at first, wait half an hour, wake them again and try again. Some babies nurse even when not fully awake."
+    ],
+    [
+      "When should I call the doctor about a sleepy baby?",
+      "The AAP says always call the doctor if your newborn fails to wake up for feedings or seems disinterested in eating. The NHS says to call 999 or go to A&E if a baby is difficult to wake or cannot be woken, and to call NHS 111 if you are worried."
+    ]
+  ],
+  "related": [
+    [
+      "/guides/how-much-do-babies-sleep",
+      "How much do babies sleep?"
+    ],
+    [
+      "/guides/newborn-feeding-schedule",
+      "Newborn feeding schedule"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ]
+  ],
+  "queries": [
+    "should I wake my newborn to feed",
+    "how long can a newborn sleep without eating",
+    "wake baby to eat at night",
+    "when can I stop waking baby to feed",
+    "newborn sleeping too long between feeds"
+  ],
+  "citations": [
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
+    "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleeping-Through-the-Night.aspx",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
+    "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
+    "https://www.nhs.uk/conditions/jaundice-in-babies/",
+    "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+  ],
+  "hero": "/images/guides/should-you-wake-a-sleeping-baby-to-feed-1200.webp",
+  "hero_alt": "Illustration of a parent sitting in a chair at night holding a bottle, with a small lamp glowing nearby and a nursing pillow on the lap."
+}

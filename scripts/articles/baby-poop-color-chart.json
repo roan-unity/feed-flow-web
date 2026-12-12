@@ -1,0 +1,69 @@
+{
+  "slug": "guides/baby-poop-color-chart",
+  "file": "guides/baby-poop-color-chart.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Baby Poop Color Chart: What Each Color Means | Feed Flow",
+  "description": "Black, green, yellow, brown, red or white: what the AAP, NHS and CDC say each baby poop color means, and which ones to show a doctor without waiting.",
+  "eyebrow": "Baby poop color guide",
+  "h1": "What color should baby poop be?",
+  "intro": "Yellow, tan, green and brown are all covered as acceptable by the AAP, and black or dark green is expected in the first days. Three colors need attention: white or pale poop, which the AAP says to bring to a doctor as soon as possible, red poop, which can mean blood, and black poop after the first days. The NHS and CDC describe the same early colors.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby Health screen for a 6 month old, with a status card reading Well and an allergen journey list below it. Diapers sit in the same Health area.",
+  "faqs": [
+    [
+      "Is green poop normal for a baby?",
+      "The AAP says green stools are not unusual and should not cause alarm. The NHS says some infant formulas can make a baby's poo dark green. If green comes with large amounts of blood, mucus or water, the AAP says to call your pediatrician right away."
+    ],
+    [
+      "Is black poop normal for a newborn?",
+      "In the first days, yes: the first stools are meconium, thick, black or dark green (AAP) and sticky and greenish-black (NHS). After the first stools the AAP says black poop is worth paying attention to, because blood typically turns from red to black over time in the intestines."
+    ],
+    [
+      "What does white or pale baby poop mean?",
+      "The AAP says white poop is rare but needs a doctor's attention as soon as possible, and that pale poop can be caused by an underlying liver problem. The NHS lists pale creamy poo among the reasons to ask for an urgent appointment or call NHS 111."
+    ],
+    [
+      "What color should breastfed and formula-fed baby poop be?",
+      "The AAP says mustardy yellow is the color of choice for most breastfed babies, and yellow-tan with hints of green for formula-fed babies. The NHS says formula-fed poo is firmer and darker brown. The AAP counts the range of yellow, brown and green shades as acceptable."
+    ],
+    [
+      "Should I take a photo or the diaper to the doctor?",
+      "The NHS says to keep a sample of a pale poo to show a midwife or doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
+    ]
+  ],
+  "related": [
+    [
+      "/guides/how-many-wet-and-dirty-diapers",
+      "How many wet and dirty diapers?"
+    ],
+    [
+      "/diaper-tracker",
+      "Diaper tracker"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ]
+  ],
+  "queries": [
+    "baby poop color chart",
+    "what color should baby poop be",
+    "green poop baby",
+    "black poop newborn",
+    "when is baby poop a problem"
+  ],
+  "citations": [
+    "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/conditions/pregnancy-and-baby/nappies/",
+    "https://www.nhs.uk/conditions/jaundice-newborn/"
+  ],
+  "hero": "/images/guides/baby-poop-color-chart-1200.webp",
+  "hero_alt": "Illustration of a changing mat with a neatly folded diaper, a row of plain colored dots, a soft cloth and a small plant."
+}

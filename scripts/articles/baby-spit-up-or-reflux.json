@@ -1,0 +1,70 @@
+{
+  "slug": "guides/baby-spit-up-or-reflux",
+  "file": "guides/baby-spit-up-or-reflux.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Is Baby Spit-Up Normal? Reflux, Burping and Red Flags",
+  "description": "Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.",
+  "eyebrow": "Spit-up and reflux guide",
+  "h1": "Is it normal for my baby to spit up?",
+  "intro": "Yes, it is very common. The AAP says all babies spit up, and that more than half of infants have occasional spitting up. The NHS says reflux usually starts before 8 weeks and gets better by the time a baby is 1. Both list signs to call about, including green vomit, blood, forceful or projectile vomiting, poor weight gain and refusing feeds. Only a doctor can say whether your baby is fine.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby Health screen for a 6 month old, with a card reading Well and a list of allergens tried, plus a Create Report button.",
+  "faqs": [
+    [
+      "Is it normal for a baby to spit up after every feed?",
+      "The AAP says all babies spit up and that more than half of infants have occasional spitting up. It describes normal spit-up as one or two mouthfuls with no effort or crying. If it worries you, or your baby is not gaining weight, the NHS says to see a GP."
+    ],
+    [
+      "What is the difference between spit-up and vomit?",
+      "The AAP describes spit-up as small amounts, one or two mouthfuls, with no effort. Vomit that shoots out with force is a different thing: the AAP says to contact your pediatrician if it happens after every feeding. The NHS lists projectile vomiting as a reason for urgent help."
+    ],
+    [
+      "How long should I hold my baby upright after feeding?",
+      "The sources differ. The NHS says as long as possible. The AAP gives 20 minutes on one page, 10 to 15 minutes on another, and 30 to 60 minutes on its symptom checker. Ask your baby's doctor which suits your baby."
+    ],
+    [
+      "How do I burp a baby?",
+      "The AAP and NHS describe three positions: over your shoulder, sitting on your lap, or lying across your lap, with the head and neck supported while you pat or rub the back. The AAP says if there is no burp after several minutes, keep feeding, because no baby burps every time."
+    ],
+    [
+      "When should I call the doctor about spit-up?",
+      "The sources list green or yellow vomit, blood, projectile vomiting, a swollen tummy, a very high temperature, refusing feeds, not gaining weight and signs of dehydration. The AAP says green bile means go to the ER now. Call your doctor or 111 for any other worry."
+    ]
+  ],
+  "related": [
+    [
+      "/baby-health",
+      "Baby health tracking"
+    ],
+    [
+      "/guides/paced-bottle-feeding",
+      "Paced bottle feeding"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ]
+  ],
+  "queries": [
+    "is baby spit up normal",
+    "how to burp a baby",
+    "baby spitting up after every feed",
+    "spit up vs vomit",
+    "baby reflux symptoms",
+    "how long to hold baby upright after feeding"
+  ],
+  "citations": [
+    "https://www.nhs.uk/conditions/reflux-in-babies/",
+    "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/burping-your-baby/",
+    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Why-Babies-Spit-Up.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
+    "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Reflux+%28Spitting+Up%29"
+  ],
+  "hero": "/images/guides/baby-spit-up-or-reflux-1200.webp",
+  "hero_alt": "Illustration of a parent seen from behind holding a baby upright on their shoulder with a burp cloth, patting the back in soft window light."
+}
