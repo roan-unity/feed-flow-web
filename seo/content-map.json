@@ -679,8 +679,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-it-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/it/guide",
+        "/"
       ]
     },
     {
@@ -5459,6 +5459,914 @@
       ],
       "relatedLinks": [
         "/pt"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/flowcast",
+      "title": "FlowCast: previsione della prossima poppata | Feed Flow",
+      "intent": "Previsioni FlowCast",
+      "role": "hub",
+      "primaryQueries": [
+        "quando mangia di nuovo il neonato",
+        "previsione prossima poppata neonato",
+        "app orari poppate neonato",
+        "notifica prossima poppata",
+        "quanto latte preparare neonato"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/allattamento-estrazione-latte",
+        "/it/report-del-bambino"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/per-professionisti",
+      "title": "Feed Flow per consulenti per l'allattamento e pediatri",
+      "intent": "Per professionisti",
+      "role": "hub",
+      "primaryQueries": [
+        "app per consulenti per l'allattamento",
+        "app per pediatri e famiglie",
+        "report del bambino da portare dal pediatra",
+        "tracker poppate pannolini sonno per professionisti",
+        "app per seguire l'alimentazione del neonato tra le visite"
+      ],
+      "relatedLinks": [
+        "/it/report-del-bambino",
+        "/it/roadmap",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/colore-cacca-neonato",
+      "title": "Colore della cacca del neonato: cosa significa | Feed Flow",
+      "intent": "Guida al colore della cacca del neonato",
+      "role": "guide",
+      "primaryQueries": [
+        "colore cacca neonato",
+        "cacca verde neonato",
+        "cacca nera neonato",
+        "cacca bianca neonato cosa significa",
+        "colori feci neonato allattato al seno"
+      ],
+      "relatedLinks": [
+        "/it/guide/quanti-pannolini-bagnati-e-sporchi",
+        "/it/tracker-pannolini",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/conservazione-latte-materno",
+      "title": "Quanto può stare fuori il latte materno? | Feed Flow",
+      "intent": "Guida alla conservazione del latte materno",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto può stare fuori il latte materno",
+        "conservazione latte materno estratto",
+        "quanto dura il latte materno in frigorifero",
+        "latte materno scongelato quanto dura",
+        "latte materno congelato quanto si conserva"
+      ],
+      "relatedLinks": [
+        "/it/conto-alla-rovescia-biberon",
+        "/it/guide/allattamento-misto-latte-artificiale",
+        "/it/guide/sicurezza-latte-artificiale"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/allattamento-misto-latte-artificiale",
+      "title": "Allattamento misto: latte materno e artificiale | Feed Flow",
+      "intent": "Guida all'allattamento misto",
+      "role": "guide",
+      "primaryQueries": [
+        "allattamento misto latte materno e artificiale",
+        "come fare allattamento misto",
+        "aggiunta latte artificiale allattamento al seno",
+        "allattamento misto cala il latte",
+        "come iniziare il latte artificiale con allattamento"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-misto",
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast",
+      "title": "Quanto è accurato FlowCast? Cosa rende affidabile la previsione",
+      "intent": "Previsioni di FlowCast",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto è accurato flowcast",
+        "previsione prossima poppata neonato",
+        "app che prevede la poppata del bambino",
+        "flowcast affidabilità",
+        "orari poppate neonato previsione"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi",
+      "title": "Quanti pannolini bagnati al giorno ha un neonato? | Feed Flow",
+      "intent": "Guida ai pannolini bagnati e sporchi",
+      "role": "guide",
+      "primaryQueries": [
+        "quanti pannolini bagnati al giorno neonato",
+        "quante volte fa la cacca un neonato",
+        "pannolini bagnati neonato allattato al seno",
+        "neonato disidratato pannolini",
+        "quanta pipì deve fare un neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/colore-cacca-neonato",
+        "/it/tracker-pannolini",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta",
+      "title": "Quanto latte artificiale per un neonato? Per età | Feed Flow",
+      "intent": "Guida alle quantità di latte artificiale",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto latte artificiale per neonato",
+        "quantità latte artificiale per età",
+        "quanti ml di latte artificiale a poppata",
+        "tabella latte artificiale neonato",
+        "quanto latte in polvere al giorno"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/guide/il-mio-bambino-mangia-abbastanza",
+        "/it/guide/quanto-spesso-mangia-un-neonato"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/introdurre-allergeni-neonato",
+      "title": "Quando introdurre allergeni come arachide e uovo | Feed Flow",
+      "intent": "Guida all'introduzione degli allergeni",
+      "role": "guide",
+      "primaryQueries": [
+        "quando introdurre arachide e uovo neonato",
+        "allergeni svezzamento quando iniziare",
+        "burro di arachidi bambino 6 mesi",
+        "come introdurre gli allergeni nel bambino",
+        "segni di reazione allergica neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/diario-allergeni-reazioni",
+        "/it/guide/quando-iniziare-lo-svezzamento",
+        "/it/solidi-e-allergeni"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/biberon-a-ritmo-del-bambino",
+      "title": "Biberon a ritmo del bambino: cos'è e come farlo | Feed Flow",
+      "intent": "Guida al biberon a ritmo del bambino",
+      "role": "guide",
+      "primaryQueries": [
+        "biberon a ritmo del bambino",
+        "paced bottle feeding come si fa",
+        "come dare il biberon al neonato",
+        "il bambino non finisce il biberon",
+        "segni di sazietà neonato biberon"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/guide/allattamento-misto-latte-artificiale",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate",
+      "title": "Serve un tracker delle poppate del neonato? Risposta onesta",
+      "intent": "Conviene tracciare le poppate?",
+      "role": "guide",
+      "primaryQueries": [
+        "serve un tracker delle poppate",
+        "app per registrare le poppate del neonato",
+        "tracciare le poppate ansia",
+        "è utile segnare le poppate del neonato",
+        "app allattamento neonato quando serve"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/svegliare-neonato-che-dorme-per-poppata",
+      "title": "Svegliare un neonato che dorme per la poppata? | Feed Flow",
+      "intent": "Guida alle poppate notturne",
+      "role": "guide",
+      "primaryQueries": [
+        "devo svegliare il neonato per la poppata",
+        "neonato dorme troppo non mangia",
+        "quante ore può dormire un neonato senza mangiare",
+        "svegliare neonato di notte per allattare",
+        "poppate notturne neonato quando svegliarlo"
+      ],
+      "relatedLinks": [
+        "/it/guide/quanto-dormono-i-neonati",
+        "/it/guide/quanto-spesso-mangia-un-neonato",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento",
+      "title": "Quando può iniziare i solidi il neonato? | Feed Flow",
+      "intent": "Guida ai primi solidi",
+      "role": "guide",
+      "primaryQueries": [
+        "quando iniziare lo svezzamento",
+        "a quanti mesi si inizia con i solidi",
+        "segni di prontezza svezzamento",
+        "primi alimenti neonato 6 mesi",
+        "conato o soffocamento neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/introdurre-allergeni-neonato",
+        "/it/guide/acqua-per-neonati",
+        "/it/solidi-e-allergeni"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cambiare-latte-artificiale",
+      "title": "Come cambiare latte artificiale in sicurezza | Feed Flow",
+      "intent": "Guida al cambio di latte artificiale",
+      "role": "guide",
+      "primaryQueries": [
+        "cambiare latte artificiale neonato",
+        "si può cambiare marca di latte in polvere",
+        "passaggio da un latte artificiale a un altro",
+        "latte artificiale cambio marca sintomi",
+        "latte in polvere finito cosa fare"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/salute-del-bambino"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/percentili-crescita-oms",
+      "title": "Percentili di crescita OMS: peso, altezza, testa | Feed Flow",
+      "intent": "Guida alla crescita OMS",
+      "role": "guide",
+      "primaryQueries": [
+        "percentili crescita neonato oms",
+        "come leggere le curve di crescita",
+        "percentile peso bambino cosa significa",
+        "percentile altezza e circonferenza cranica",
+        "tabella crescita oms neonati"
+      ],
+      "relatedLinks": [
+        "/it/crescita-sviluppo",
+        "/it/salute-del-bambino",
+        "/it/guide"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/alimentazione-latte-artificiale",
+      "title": "Tracker latte artificiale, timer biberon e marche | Feed Flow",
+      "intent": "Latte artificiale e biberon",
+      "role": "hub",
+      "primaryQueries": [
+        "tracker latte artificiale",
+        "app per segnare i biberon",
+        "timer biberon latte artificiale",
+        "quanto latte artificiale al giorno",
+        "confronto marche latte artificiale"
+      ],
+      "relatedLinks": [
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/guide/vitamina-d-neonati",
+        "/it/allattamento-estrazione-latte"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/allattamento-estrazione-latte",
+      "title": "Tracker allattamento, estrazione e alimentazione mista | Feed Flow",
+      "intent": "Allattamento, estrazione e alimentazione mista",
+      "role": "hub",
+      "primaryQueries": [
+        "app allattamento al seno timer",
+        "tracker allattamento ed estrazione",
+        "registrare latte tirato e biberon",
+        "alimentazione mista allattamento e latte artificiale",
+        "app per consulente allattamento"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/crescita-sviluppo",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/allattamento-misto",
+      "title": "App per l'allattamento misto: seno e formula | Feed Flow",
+      "intent": "Tracker dell'allattamento misto",
+      "role": "hub",
+      "primaryQueries": [
+        "app allattamento misto",
+        "come registrare seno e latte artificiale",
+        "app per allattamento misto e tiralatte",
+        "tracker poppate seno e biberon",
+        "totale latte giornaliero neonato"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/conto-alla-rovescia-biberon",
+        "/it/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/app-poppate-neonato-gratis",
+      "title": "App gratuita per le poppate del neonato, senza pubblicità | Feed Flow",
+      "intent": "Tracker gratuito delle poppate",
+      "role": "hub",
+      "primaryQueries": [
+        "app poppate neonato gratis",
+        "app neonato gratuita senza pubblicità",
+        "tracker poppate sonno pannolini gratis iphone",
+        "app allattamento gratis iphone",
+        "miglior app gratuita per registrare le poppate"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-misto",
+        "/it/confronto",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/condividere-diario-poppate",
+      "title": "App neonato da usare in due, con il partner | Feed Flow",
+      "intent": "Diario delle poppate condiviso",
+      "role": "hub",
+      "primaryQueries": [
+        "app neonato condivisa con il partner",
+        "condividere diario poppate neonato",
+        "app poppate per due genitori",
+        "diario neonato condiviso nonni babysitter",
+        "app per registrare poppate in famiglia"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-misto",
+        "/it/conto-alla-rovescia-biberon",
+        "/it/report-del-bambino"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto",
+      "title": "Migliore app per il bambino su iPhone: confronto onesto",
+      "intent": "Scegliere un'app per il bambino",
+      "role": "hub",
+      "primaryQueries": [
+        "migliore app per neonato iphone",
+        "app per registrare poppate sonno e pannolini",
+        "app allattamento misto seno e latte artificiale",
+        "app per neonato gratis senza pubblicità",
+        "confronto huckleberry baby tracker nara"
+      ],
+      "relatedLinks": [
+        "/it/confronto/huckleberry",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/baby-daybook",
+      "title": "Alternativa a Baby Daybook? Feed Flow vs Baby Daybook",
+      "intent": "Feed Flow e Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a baby daybook",
+        "baby daybook o feed flow",
+        "app neonato semplice per iphone",
+        "confronto app tracker neonato",
+        "app poppate e pannolini facile"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/baby-tracker-nighp",
+      "title": "Alternativa a Baby Tracker? Feed Flow vs Baby Tracker | Feed Flow",
+      "intent": "Feed Flow e Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a Baby Tracker",
+        "Baby Tracker Nighp alternativa",
+        "app registro neonato iPhone",
+        "Feed Flow vs Baby Tracker",
+        "app tutto in uno per neonato"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/glow-baby",
+      "title": "Alternativa a Glow Baby? Feed Flow vs Glow Baby",
+      "intent": "Feed Flow e Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a glow baby",
+        "glow baby o feed flow",
+        "app per latte artificiale e biberon",
+        "app registro neonato senza ia",
+        "confronto tracker neonato iphone"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/huckleberry",
+      "title": "Alternativa a Huckleberry? Feed Flow vs Huckleberry | Feed Flow",
+      "intent": "Feed Flow e Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a Huckleberry",
+        "Huckleberry o Feed Flow",
+        "app sonno neonato alternativa a Huckleberry",
+        "Huckleberry in italiano",
+        "migliore app per neonato iPhone"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/nara-baby",
+      "title": "Alternativa a Nara Baby? Feed Flow vs Nara Baby",
+      "intent": "Feed Flow e Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a nara baby",
+        "nara baby o feed flow",
+        "app registro poppate e pannolini",
+        "confronto app per neonati iphone",
+        "app neonato senza pubblicità"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/sprout-baby",
+      "title": "Alternativa a Sprout Baby? Feed Flow vs Sprout Baby",
+      "intent": "Feed Flow e Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternativa a sprout baby",
+        "sprout baby o feed flow",
+        "app per registrare le poppate del neonato",
+        "confronto app tracker neonato",
+        "app neonato con conto alla rovescia biberon"
+      ],
+      "relatedLinks": [
+        "/it/confronto",
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/alimentazione-latte-artificiale",
+        "/it/domande-frequenti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/conto-alla-rovescia-biberon",
+      "title": "App con conto alla rovescia del biberon | Feed Flow",
+      "intent": "Conto alla rovescia del biberon",
+      "role": "hub",
+      "primaryQueries": [
+        "quanto tempo dura un biberon preparato",
+        "timer biberon latte artificiale app",
+        "app conto alla rovescia biberon",
+        "quando buttare il biberon preparato",
+        "promemoria biberon schermata di blocco"
+      ],
+      "relatedLinks": [
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/alimentazione-latte-artificiale",
+        "/it/condividere-diario-poppate"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/crescita-sviluppo",
+      "title": "Tracker della crescita del bambino con percentili OMS | Feed Flow",
+      "intent": "Crescita e sviluppo",
+      "role": "hub",
+      "primaryQueries": [
+        "percentili peso neonato oms",
+        "curva di crescita neonato app",
+        "tracker peso altezza circonferenza cranica",
+        "come leggere i percentili di crescita",
+        "traguardi sviluppo neonato app"
+      ],
+      "relatedLinks": [
+        "/it/guide/percentili-crescita-oms",
+        "/it/salute-del-bambino",
+        "/it/solidi-e-allergeni"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/diario-poppate-stampabile",
+      "title": "Diario delle poppate del neonato da stampare (PDF) | Feed Flow",
+      "intent": "Diario delle poppate stampabile",
+      "role": "hub",
+      "primaryQueries": [
+        "diario poppate neonato da stampare",
+        "tabella poppate neonato pdf",
+        "scheda allattamento neonato stampabile",
+        "registro pappe neonato gratis",
+        "diario allattamento e pannolini da stampare"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-misto",
+        "/it/conto-alla-rovescia-biberon",
+        "/it/condividere-diario-poppate"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/acqua-per-neonati",
+      "title": "Quando i neonati possono bere acqua? | Feed Flow",
+      "intent": "Guida all'acqua per i neonati",
+      "role": "guide",
+      "primaryQueries": [
+        "quando può bere acqua un neonato",
+        "acqua neonato 6 mesi quanta",
+        "si può dare acqua a un neonato",
+        "acqua per neonati sotto i 6 mesi",
+        "succo di frutta neonato prima dei 12 mesi"
+      ],
+      "relatedLinks": [
+        "/it/guide/quando-iniziare-lo-svezzamento",
+        "/it/guide/sicurezza-latte-artificiale",
+        "/it/allattamento-estrazione-latte"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate",
+      "title": "Cos'è il cluster feeding? Quanto dura | Feed Flow",
+      "intent": "Guida al cluster feeding",
+      "role": "guide",
+      "primaryQueries": [
+        "cos'è il cluster feeding",
+        "poppate ravvicinate neonato",
+        "il neonato vuole il seno ogni ora",
+        "cluster feeding quanto dura",
+        "scatto di crescita allattamento"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/il-mio-bambino-mangia-abbastanza",
+        "/it/guide/quanto-deve-durare-una-poppata-al-seno"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/diario-allergeni-reazioni",
+      "title": "Diario di allergeni e reazioni del bambino: cosa annotare",
+      "intent": "Guida ad allergeni e reazioni",
+      "role": "guide",
+      "primaryQueries": [
+        "diario allergie alimentari neonato",
+        "reazione allergica svezzamento cosa annotare",
+        "come registrare reazione uovo bambino",
+        "diario allergeni svezzamento",
+        "introduzione allergeni neonato appunti"
+      ],
+      "relatedLinks": [
+        "/it/solidi-e-allergeni",
+        "/it/salute-del-bambino",
+        "/it/guide"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/il-mio-bambino-mangia-abbastanza",
+      "title": "Il mio bambino mangia abbastanza? I segni | Feed Flow",
+      "intent": "Guida ai segni di alimentazione",
+      "role": "guide",
+      "primaryQueries": [
+        "come capire se il neonato mangia abbastanza",
+        "quanti pannolini bagnati al giorno neonato",
+        "neonato recupera peso alla nascita quando",
+        "segni di latte insufficiente allattamento",
+        "segni di disidratazione neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/quanto-spesso-mangia-un-neonato",
+        "/it/guide/percentili-crescita-oms",
+        "/it/report-del-bambino"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte",
+      "title": "Ogni quanto tirare il latte? Cosa dicono CDC, NHS e AAP",
+      "intent": "Guida all'estrazione",
+      "role": "guide",
+      "primaryQueries": [
+        "ogni quanto tirare il latte",
+        "quanto dura una sessione di tiralatte",
+        "programma tiralatte tornando al lavoro",
+        "quanto latte devo tirare",
+        "estrazione esclusiva quante volte al giorno"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/conservazione-latte-materno",
+        "/it/guide/quanto-deve-durare-una-poppata-al-seno"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-deve-durare-una-poppata-al-seno",
+      "title": "Quanto deve poppare un neonato per seno? | Feed Flow",
+      "intent": "Guida alla durata dell'allattamento",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto deve durare una poppata al seno",
+        "quanto deve poppare un neonato per seno",
+        "ogni quanto allattare un neonato",
+        "poppata breve neonato è normale",
+        "come capire se il neonato mangia bene"
+      ],
+      "relatedLinks": [
+        "/it/allattamento-estrazione-latte",
+        "/it/guide/quanto-spesso-mangia-un-neonato",
+        "/it/guide/cluster-feeding-poppate-ravvicinate"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-dormono-i-neonati",
+      "title": "Quanto dormono i bambini? Ore di sonno per età | Feed Flow",
+      "intent": "Guida al sonno del bambino",
+      "role": "guide",
+      "primaryQueries": [
+        "quante ore dorme un neonato",
+        "quanto deve dormire un bambino di 3 mesi",
+        "ore di sonno neonato per età",
+        "quanto dura il pisolino di un bambino",
+        "sonno sicuro neonato"
+      ],
+      "relatedLinks": [
+        "/it/registro-del-sonno",
+        "/it/guide/svegliare-neonato-che-dorme-per-poppata",
+        "/it/guide/quanto-spesso-mangia-un-neonato"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato",
+      "title": "Quanto spesso deve mangiare un neonato? Per età | Feed Flow",
+      "intent": "Guida alle poppate del neonato",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto spesso deve mangiare un neonato",
+        "ogni quanto mangia un neonato",
+        "quante poppate al giorno neonato",
+        "devo svegliare il neonato per mangiare",
+        "segnali di fame neonato"
+      ],
+      "relatedLinks": [
+        "/it/flowcast",
+        "/it/guide/quanto-latte-artificiale-per-eta",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso",
+      "title": "Il rigurgito del neonato è normale? Reflusso, ruttino e segnali",
+      "intent": "Guida a rigurgito e reflusso",
+      "role": "guide",
+      "primaryQueries": [
+        "rigurgito neonato normale",
+        "neonato rigurgita dopo ogni poppata",
+        "reflusso neonato quando preoccuparsi",
+        "come fare il ruttino al neonato",
+        "quanto tenere il neonato in verticale dopo la poppata"
+      ],
+      "relatedLinks": [
+        "/it/salute-del-bambino",
+        "/it/guide/biberon-a-ritmo-del-bambino",
+        "/it/guide/il-mio-bambino-mangia-abbastanza"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale",
+      "title": "Sicurezza del latte artificiale: preparazione, conservazione e timer",
+      "intent": "Guida alla sicurezza del latte artificiale",
+      "role": "guide",
+      "primaryQueries": [
+        "quanto può restare fuori il latte artificiale",
+        "conservazione latte artificiale preparato",
+        "biberon avanzato si può riutilizzare",
+        "preparazione latte in polvere neonato",
+        "timer biberon latte artificiale"
+      ],
+      "relatedLinks": [
+        "/it/alimentazione-latte-artificiale",
+        "/it/guide/vitamina-d-neonati",
+        "/it/guide"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/vitamina-d-neonati",
+      "title": "Vitamina D per neonati: registra gocce e latte artificiale",
+      "intent": "Guida al monitoraggio della vitamina D",
+      "role": "guide",
+      "primaryQueries": [
+        "vitamina d neonato allattato al seno",
+        "vitamina d neonato latte artificiale",
+        "gocce vitamina d neonato fino a quando",
+        "vitamina d bambini raccomandazioni",
+        "come registrare vitamina d neonato"
+      ],
+      "relatedLinks": [
+        "/it/salute-del-bambino",
+        "/it/alimentazione-latte-artificiale",
+        "/it/guide"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/registro-del-sonno",
+      "title": "Registro del sonno del neonato: nanna e notte | Feed Flow",
+      "intent": "Registro del sonno",
+      "role": "hub",
+      "primaryQueries": [
+        "app sonno neonato",
+        "registro pisolini e notti bambino",
+        "tracker sonno e poppate",
+        "come segnare il sonno del neonato",
+        "app per registrare risvegli notturni"
+      ],
+      "relatedLinks": [
+        "/it/tracker-pannolini",
+        "/it/condividere-diario-poppate",
+        "/it/roadmap"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/report-del-bambino",
+      "title": "Report PDF di alimentazione e crescita del bambino | Feed Flow",
+      "intent": "Report del bambino",
+      "role": "hub",
+      "primaryQueries": [
+        "report pdf neonato per il pediatra",
+        "report crescita e alimentazione bambino",
+        "esportare dati neonato in pdf",
+        "curve di crescita oms neonato report",
+        "app neonato condividere dati con il pediatra"
+      ],
+      "relatedLinks": [
+        "/it/crescita-sviluppo",
+        "/it/salute-del-bambino",
+        "/it/per-professionisti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/roadmap",
+      "title": "Roadmap di Feed Flow: novità e cosa sta arrivando",
+      "intent": "Roadmap",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow novità",
+        "feed flow android",
+        "app per monitorare poppate e sonno neonato",
+        "app neonato aggiornamenti nuove funzioni",
+        "feed flow roadmap"
+      ],
+      "relatedLinks": [
+        "/it/per-professionisti",
+        "/it/domande-frequenti",
+        "/it/registro-del-sonno"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/salute-del-bambino",
+      "title": "Salute del bambino: sonno, pannolini, medicinali e reazioni | Feed Flow",
+      "intent": "Registro della salute del bambino",
+      "role": "hub",
+      "primaryQueries": [
+        "app salute neonato",
+        "registro vaccini bambino",
+        "segnare medicinali neonato",
+        "diario reazioni allergiche bambino",
+        "app per sonno pannolini e poppate"
+      ],
+      "relatedLinks": [
+        "/it/registro-del-sonno",
+        "/it/tracker-pannolini",
+        "/it/guide/vitamina-d-neonati"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/solidi-e-allergeni",
+      "title": "Tracker solidi, allergeni e reazioni del bambino | Feed Flow",
+      "intent": "Solidi e allergeni",
+      "role": "hub",
+      "primaryQueries": [
+        "app svezzamento registro alimenti",
+        "tracker allergeni bambino",
+        "diario reazioni allergiche neonato",
+        "introduzione allergeni uovo arachidi",
+        "registro solidi e allergeni"
+      ],
+      "relatedLinks": [
+        "/it/guide/diario-allergeni-reazioni",
+        "/it/salute-del-bambino",
+        "/it/crescita-sviluppo"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/tracker-pannolini",
+      "title": "Tracker dei pannolini: bagnati e sporchi con un tocco | Feed Flow",
+      "intent": "Tracker dei pannolini",
+      "role": "hub",
+      "primaryQueries": [
+        "app per contare i pannolini del neonato",
+        "quanti pannolini bagnati al giorno neonato",
+        "registro pannolini sporchi e bagnati",
+        "tracker pannolini iphone",
+        "colore delle feci neonato app"
+      ],
+      "relatedLinks": [
+        "/it/registro-del-sonno",
+        "/it/salute-del-bambino",
+        "/it/allattamento-estrazione-latte"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/tracker-vitamina-d",
+      "title": "Tracker vitamina D per gocce e latte artificiale | Feed Flow",
+      "intent": "Tracker vitamina D",
+      "role": "hub",
+      "primaryQueries": [
+        "vitamina d neonato gocce quante",
+        "app vitamina d bambino promemoria",
+        "vitamina d latte artificiale etichetta",
+        "tracker vitamina d neonato",
+        "quanta vitamina d al giorno neonato"
+      ],
+      "relatedLinks": [
+        "/it/guide/vitamina-d-neonati",
+        "/it/alimentazione-latte-artificiale",
+        "/it/salute-del-bambino"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/domande-frequenti",
+      "title": "Domande e risposte su Feed Flow per genitori e professionisti",
+      "intent": "Domande e risposte",
+      "role": "hub",
+      "primaryQueries": [
+        "domande frequenti app poppate neonato",
+        "app per registrare poppate neonato gratis",
+        "feed flow è gratis",
+        "app sonno e pannolini neonato",
+        "come condividere il diario del neonato con il pediatra"
+      ],
+      "relatedLinks": [
+        "/it/domande-frequenti",
+        "/it/roadmap",
+        "/it/per-professionisti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide",
+      "title": "Guide per alimentare il tuo bambino | Feed Flow",
+      "intent": "Guide in italiano",
+      "role": "hub",
+      "primaryQueries": [
+        "Guide per alimentare il tuo bambino"
+      ],
+      "relatedLinks": [
+        "/it"
       ]
     },
     {

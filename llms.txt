@@ -418,6 +418,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Relatório do Bebê em PDF: Mamadas e Crescimento: https://tryfeedflow.app/pt/relatorio-do-bebe
 - Registro de Saúde do Bebê: Sono, Fraldas, Remédios e Reações: https://tryfeedflow.app/pt/saude-do-bebe
 
+## Guide in italiano
+- Guide per alimentare il tuo bambino: https://tryfeedflow.app/it/guide
+- Quando i neonati possono bere acqua?: https://tryfeedflow.app/it/guide/acqua-per-neonati
+- Allattamento misto: latte materno e artificiale: https://tryfeedflow.app/it/guide/allattamento-misto-latte-artificiale
+- Biberon a ritmo del bambino: cos'è e come farlo: https://tryfeedflow.app/it/guide/biberon-a-ritmo-del-bambino
+- Come cambiare latte artificiale in sicurezza: https://tryfeedflow.app/it/guide/cambiare-latte-artificiale
+- Cos'è il cluster feeding? Quanto dura: https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate
+- Colore della cacca del neonato: cosa significa: https://tryfeedflow.app/it/guide/colore-cacca-neonato
+- Quanto può stare fuori il latte materno?: https://tryfeedflow.app/it/guide/conservazione-latte-materno
+- Diario di allergeni e reazioni del bambino: cosa annotare: https://tryfeedflow.app/it/guide/diario-allergeni-reazioni
+- Il mio bambino mangia abbastanza? I segni: https://tryfeedflow.app/it/guide/il-mio-bambino-mangia-abbastanza
+- Quando introdurre allergeni come arachide e uovo: https://tryfeedflow.app/it/guide/introdurre-allergeni-neonato
+- Ogni quanto tirare il latte? Cosa dicono CDC, NHS e AAP: https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte
+- Percentili di crescita OMS: peso, altezza, testa: https://tryfeedflow.app/it/guide/percentili-crescita-oms
+- Quando può iniziare i solidi il neonato?: https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento
+- Quanti pannolini bagnati al giorno ha un neonato?: https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi
+- Quanto deve poppare un neonato per seno?: https://tryfeedflow.app/it/guide/quanto-deve-durare-una-poppata-al-seno
+- Quanto dormono i bambini? Ore di sonno per età: https://tryfeedflow.app/it/guide/quanto-dormono-i-neonati
+- Quanto è accurato FlowCast? Cosa rende affidabile la previsione: https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast
+- Quanto latte artificiale per un neonato? Per età: https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta
+- Quanto spesso deve mangiare un neonato? Per età: https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato
+- Il rigurgito del neonato è normale? Reflusso, ruttino e segnali: https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso
+- Serve un tracker delle poppate del neonato? Risposta onesta: https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate
+- Sicurezza del latte artificiale: preparazione, conservazione e timer: https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale
+- Svegliare un neonato che dorme per la poppata?: https://tryfeedflow.app/it/guide/svegliare-neonato-che-dorme-per-poppata
+- Vitamina D per neonati: registra gocce e latte artificiale: https://tryfeedflow.app/it/guide/vitamina-d-neonati
+
+## Pagine in italiano
+- Tracker latte artificiale, timer biberon e marche: https://tryfeedflow.app/it/alimentazione-latte-artificiale
+- Tracker allattamento, estrazione e alimentazione mista: https://tryfeedflow.app/it/allattamento-estrazione-latte
+- App per l'allattamento misto: seno e formula: https://tryfeedflow.app/it/allattamento-misto
+- App gratuita per le poppate del neonato, senza pubblicità: https://tryfeedflow.app/it/app-poppate-neonato-gratis
+- App neonato da usare in due, con il partner: https://tryfeedflow.app/it/condividere-diario-poppate
+- Migliore app per il bambino su iPhone: confronto onesto: https://tryfeedflow.app/it/confronto
+- Alternativa a Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/it/confronto/baby-daybook
+- Alternativa a Baby Tracker? Feed Flow vs Baby Tracker: https://tryfeedflow.app/it/confronto/baby-tracker-nighp
+- Alternativa a Glow Baby? Feed Flow vs Glow Baby: https://tryfeedflow.app/it/confronto/glow-baby
+- Alternativa a Huckleberry? Feed Flow vs Huckleberry: https://tryfeedflow.app/it/confronto/huckleberry
+- Alternativa a Nara Baby? Feed Flow vs Nara Baby: https://tryfeedflow.app/it/confronto/nara-baby
+- Alternativa a Sprout Baby? Feed Flow vs Sprout Baby: https://tryfeedflow.app/it/confronto/sprout-baby
+- App con conto alla rovescia del biberon: https://tryfeedflow.app/it/conto-alla-rovescia-biberon
+- Tracker della crescita del bambino con percentili OMS: https://tryfeedflow.app/it/crescita-sviluppo
+- Diario delle poppate del neonato da stampare (PDF): https://tryfeedflow.app/it/diario-poppate-stampabile
+- Domande e risposte su Feed Flow per genitori e professionisti: https://tryfeedflow.app/it/domande-frequenti
+- FlowCast: previsione della prossima poppata: https://tryfeedflow.app/it/flowcast
+- Feed Flow per consulenti per l'allattamento e pediatri: https://tryfeedflow.app/it/per-professionisti
+- Registro del sonno del neonato: nanna e notte: https://tryfeedflow.app/it/registro-del-sonno
+- Report PDF di alimentazione e crescita del bambino: https://tryfeedflow.app/it/report-del-bambino
+- Roadmap di Feed Flow: novità e cosa sta arrivando: https://tryfeedflow.app/it/roadmap
+- Salute del bambino: sonno, pannolini, medicinali e reazioni: https://tryfeedflow.app/it/salute-del-bambino
+- Tracker solidi, allergeni e reazioni del bambino: https://tryfeedflow.app/it/solidi-e-allergeni
+- Tracker dei pannolini: bagnati e sporchi con un tocco: https://tryfeedflow.app/it/tracker-pannolini
+- Tracker vitamina D per gocce e latte artificiale: https://tryfeedflow.app/it/tracker-vitamina-d
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
