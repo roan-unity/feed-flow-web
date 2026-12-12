@@ -368,6 +368,12 @@ for slug, c in C.items():
 INTL_QUERIES = {slug: c["queries"] for slug, c in C.items()}
 
 # UI strings and nav for the shared renderer (build-content.py merges these into L and NAV).
+EXTRA_UI = {  # accessibility labels the shared renderer reads for engine-built languages (build-content.py merges these into L)
+    "pl": dict(breadcrumb="Ścieżka nawigacji", related_info="Powiązane informacje", nav_label="Nawigacja główna", mobile_label="Menu mobilne", theme_dark="Włącz ciemny motyw", theme_light="Włącz jasny motyw", menu_close="Zamknij menu"),
+    "sv": dict(breadcrumb="Sökväg", related_info="Relaterad information", nav_label="Huvudnavigering", mobile_label="Mobilmeny", theme_dark="Använd mörkt tema", theme_light="Använd ljust tema", menu_close="Stäng menyn"),
+    "nb": dict(breadcrumb="Brødsmulesti", related_info="Relatert informasjon", nav_label="Hovednavigasjon", mobile_label="Mobilmeny", theme_dark="Bruk mørkt tema", theme_light="Bruk lyst tema", menu_close="Lukk menyen"),
+    "da": dict(breadcrumb="Brødkrummesti", related_info="Relateret information", nav_label="Hovednavigation", mobile_label="Mobilmenu", theme_dark="Brug mørkt tema", theme_light="Brug lyst tema", menu_close="Luk menuen"),
+}
 INTL_UI = {}
 INTL_NAV = {}
 for slug, c in C.items():
@@ -380,6 +386,7 @@ for slug, c in C.items():
         u.update(breadcrumb="Fil d'Ariane", related_info="Informations associées", nav_label="Navigation principale", mobile_label="Menu mobile",
                  theme_dark="Utiliser le thème sombre", theme_light="Utiliser le thème clair", menu_close="Fermer le menu",
                  og_alt="Quatre vrais écrans de Feed Flow\u00a0: compte à rebours du biberon, FlowCast, vitamine D et un rapport d'alimentation et de croissance")
+    u.update(EXTRA_UI.get(slug, {})) if slug != "nb" else None
     INTL_UI[slug] = u
     f, cd, pr, fq = u["nav"]
     INTL_NAV[slug] = [("feeding", f"/{slug}#feeding", f), ("countdown", f"/{slug}#countdown", cd), ("print", f"/{slug}#printable", pr), ("faq", f"/{slug}#faq", fq), ("en", "/", "English")]

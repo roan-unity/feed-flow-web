@@ -255,6 +255,61 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Baby-Wachstumstracker mit WHO-Gewichtsperzentilen: https://tryfeedflow.app/de/wachstum-entwicklung
 - Windel-Tracker: nasse und schmutzige Windeln: https://tryfeedflow.app/de/windel-tracker
 
+## Guides en français
+- Guides pour nourrir votre bébé: https://tryfeedflow.app/fr/guides
+- Allaitement mixte : lait maternel et lait infantile: https://tryfeedflow.app/fr/guides/allaitement-mixte
+- Biberon à rythme adapté : comment faire ?: https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte
+- Changer de lait infantile sans risque: https://tryfeedflow.app/fr/guides/changer-de-lait-infantile
+- Combien de temps le lait maternel se conserve-t-il ?: https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel
+- Combien de couches mouillées par jour pour un nouveau-né ?: https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne
+- Couleur des selles de bébé : ce que chacune signifie: https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe
+- Diversification : à quel âge commencer ?: https://tryfeedflow.app/fr/guides/debuter-la-diversification
+- Combien de temps un nouveau-né doit-il téter ?: https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne
+- À partir de quand un bébé peut-il boire de l’eau ?: https://tryfeedflow.app/fr/guides/eau-pour-bebe
+- Faut-il utiliser une appli de suivi des repas de bébé ? Réponse honnête: https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas
+- À quelle fréquence tirer son lait ? CDC, NHS et AAP: https://tryfeedflow.app/fr/guides/frequence-tirage-lait
+- Combien de temps un bébé dort-il ? Heures par âge: https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe
+- Quand introduire les allergènes : arachide, œuf: https://tryfeedflow.app/fr/guides/introduire-les-allergenes
+- Journal des allergènes et réactions de bébé : quoi noter: https://tryfeedflow.app/fr/guides/journal-reactions-allergiques
+- Mon bébé mange-t-il assez ? Les signes à repérer: https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez
+- Percentiles de croissance de bébé (OMS) : poids, taille: https://tryfeedflow.app/fr/guides/percentiles-croissance-oms
+- Quelle est la précision de FlowCast ?: https://tryfeedflow.app/fr/guides/precision-flowcast
+- Quelle quantité de lait infantile pour un bébé ? Par âge: https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age
+- Bébé régurgite : est-ce normal ? Reflux et alertes: https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe
+- Faut-il réveiller un bébé endormi pour manger ?: https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger
+- Combien de repas par jour pour un nouveau-né ?: https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne
+- Sécurité du lait infantile : préparation et biberons: https://tryfeedflow.app/fr/guides/securite-lait-infantile
+- Tétées groupées : durée et sens, quand demander de l'aide: https://tryfeedflow.app/fr/guides/tetees-groupees
+- Vitamine D du bébé : suivre gouttes et lait infantile: https://tryfeedflow.app/fr/guides/vitamine-d-bebe
+
+## Pages en français
+- Suivi du lait infantile, minuteur de biberon et marques: https://tryfeedflow.app/fr/alimentation-au-lait-infantile
+- Suivi de l’allaitement, du tirage et de l’allaitement mixte: https://tryfeedflow.app/fr/allaitement-et-tirage
+- Suivi allaitement mixte : sein et lait infantile: https://tryfeedflow.app/fr/allaitement-mixte
+- Meilleure app de suivi de bébé sur iPhone : comparatif: https://tryfeedflow.app/fr/comparer
+- Alternative à Baby Daybook ? Feed Flow vs Baby Daybook: https://tryfeedflow.app/fr/comparer/baby-daybook
+- Alternative à Baby Tracker ? Feed Flow vs Baby Tracker: https://tryfeedflow.app/fr/comparer/baby-tracker-nighp
+- Alternative à Glow Baby ? Feed Flow vs Glow Baby: https://tryfeedflow.app/fr/comparer/glow-baby
+- Alternative à Huckleberry ? Feed Flow ou Huckleberry: https://tryfeedflow.app/fr/comparer/huckleberry
+- Alternative à Nara Baby ? Feed Flow vs Nara Baby: https://tryfeedflow.app/fr/comparer/nara-baby
+- Alternative à Sprout Baby ? Feed Flow vs Sprout Baby: https://tryfeedflow.app/fr/comparer/sprout-baby
+- Appli compte à rebours biberon : depuis quand est-il prêt ?: https://tryfeedflow.app/fr/compte-a-rebours-biberon
+- Suivi de croissance de bébé avec percentiles de poids OMS: https://tryfeedflow.app/fr/croissance-et-developpement
+- Feuille de route Feed Flow : nouveautés et à venir: https://tryfeedflow.app/fr/feuille-de-route
+- FlowCast : prochain repas et planification des repas: https://tryfeedflow.app/fr/flowcast
+- Journal des repas du nouveau-né à imprimer (PDF): https://tryfeedflow.app/fr/journal-repas-imprimable
+- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+- Suivi bébé que vous et votre partenaire utilisez ensemble: https://tryfeedflow.app/fr/partager-le-suivi-des-repas
+- Feed Flow pour consultantes en lactation et pédiatres: https://tryfeedflow.app/fr/pour-les-professionnels
+- Questions et réponses sur Feed Flow, pour parents et pros: https://tryfeedflow.app/fr/questions
+- Rapport PDF d’alimentation et de croissance de bébé: https://tryfeedflow.app/fr/rapport-de-bebe
+- Suivi de santé de bébé : sommeil, couches, médicaments, réactions: https://tryfeedflow.app/fr/sante-de-bebe
+- Suivi des solides, des allergènes et des réactions de bébé: https://tryfeedflow.app/fr/solides-et-allergenes
+- Suivi des couches : mouillées et sales en un geste: https://tryfeedflow.app/fr/suivi-des-couches
+- Suivi du sommeil de bébé : siestes et nuits: https://tryfeedflow.app/fr/suivi-du-sommeil
+- Suivi des repas de bébé gratuit pour iPhone, sans pub: https://tryfeedflow.app/fr/suivi-repas-bebe-gratuit
+- Suivi de la vitamine D : gouttes et lait infantile: https://tryfeedflow.app/fr/vitamine-d
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 

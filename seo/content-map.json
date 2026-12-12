@@ -661,8 +661,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-fr-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/fr/guides",
+        "/"
       ]
     },
     {
@@ -2829,6 +2829,867 @@
       ],
       "relatedLinks": [
         "/de"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/questions",
+      "title": "Questions et réponses sur Feed Flow, pour parents et pros | Feed Flow",
+      "intent": "Questions et réponses",
+      "role": "hub",
+      "primaryQueries": [
+        "questions sur une application de suivi de bébé",
+        "application suivi biberon gratuite ou payante",
+        "où sont stockées les données de mon bébé application",
+        "Feed Flow avis questions fréquentes"
+      ],
+      "relatedLinks": [
+        "/fr/questions",
+        "/fr/feuille-de-route",
+        "/fr/pour-les-professionnels"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/alimentation-au-lait-infantile",
+      "title": "Suivi du lait infantile, minuteur de biberon et marques | Feed Flow",
+      "intent": "Lait infantile et biberons",
+      "role": "hub",
+      "primaryQueries": [
+        "suivi biberon bébé application",
+        "application lait infantile quantité biberon",
+        "minuteur biberon bébé",
+        "comparer laits infantiles étiquette"
+      ],
+      "relatedLinks": [
+        "/fr/guides/securite-lait-infantile",
+        "/fr/guides/vitamine-d-bebe",
+        "/fr/allaitement-et-tirage"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/allaitement-et-tirage",
+      "title": "Suivi de l’allaitement, du tirage et de l’allaitement mixte | Feed Flow",
+      "intent": "Allaitement, tirage et lait infantile",
+      "role": "hub",
+      "primaryQueries": [
+        "application suivi allaitement",
+        "suivi tirage lait bébé",
+        "allaitement mixte application",
+        "noter les tétées bébé"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/croissance-et-developpement",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/solides-et-allergenes",
+      "title": "Suivi des solides, des allergènes et des réactions de bébé | Feed Flow",
+      "intent": "Aliments solides et allergènes",
+      "role": "hub",
+      "primaryQueries": [
+        "suivi diversification alimentaire bébé",
+        "introduction allergènes bébé application",
+        "journal réaction allergique bébé",
+        "noter aliments bébé œuf arachide"
+      ],
+      "relatedLinks": [
+        "/fr/guides/journal-reactions-allergiques",
+        "/fr/sante-de-bebe",
+        "/fr/croissance-et-developpement"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
+      "title": "Suivi de croissance de bébé avec percentiles de poids OMS | Feed Flow",
+      "intent": "Croissance et développement",
+      "role": "hub",
+      "primaryQueries": [
+        "courbe de croissance bébé OMS",
+        "percentile poids bébé",
+        "suivi poids taille périmètre crânien",
+        "application croissance bébé"
+      ],
+      "relatedLinks": [
+        "/fr/guides/percentiles-croissance-oms",
+        "/fr/sante-de-bebe",
+        "/fr/solides-et-allergenes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/sante-de-bebe",
+      "title": "Suivi de santé de bébé : sommeil, couches, médicaments, réactions | Feed Flow",
+      "intent": "Suivi de santé de bébé",
+      "role": "hub",
+      "primaryQueries": [
+        "carnet de santé bébé application",
+        "suivi médicaments vaccins bébé",
+        "suivi sommeil couches bébé",
+        "noter les symptômes de bébé"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/guides/vitamine-d-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/flowcast",
+      "title": "FlowCast : prochain repas et planification des repas | Feed Flow",
+      "intent": "Prévisions FlowCast",
+      "role": "hub",
+      "primaryQueries": [
+        "prochain repas bébé application",
+        "heure du prochain biberon",
+        "prévoir les repas de bébé",
+        "rythme des repas nouveau-né"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/allaitement-et-tirage",
+        "/fr/rapport-de-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/vitamine-d",
+      "title": "Suivi de la vitamine D : gouttes et lait infantile | Feed Flow",
+      "intent": "Suivi de la vitamine D",
+      "role": "hub",
+      "primaryQueries": [
+        "vitamine D bébé gouttes suivi",
+        "vitamine D lait infantile calcul",
+        "rappel vitamine D bébé",
+        "dose vitamine D nourrisson application"
+      ],
+      "relatedLinks": [
+        "/fr/guides/vitamine-d-bebe",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/sante-de-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/rapport-de-bebe",
+      "title": "Rapport PDF d’alimentation et de croissance de bébé | Feed Flow",
+      "intent": "Rapports du bébé",
+      "role": "hub",
+      "primaryQueries": [
+        "rapport pdf bébé pédiatre",
+        "carnet alimentation bébé à imprimer",
+        "rapport croissance bébé OMS",
+        "partager le suivi de bébé avec la puéricultrice"
+      ],
+      "relatedLinks": [
+        "/fr/croissance-et-developpement",
+        "/fr/sante-de-bebe",
+        "/fr/pour-les-professionnels"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/securite-lait-infantile",
+      "title": "Sécurité du lait infantile : préparation et biberons | Feed Flow",
+      "intent": "Guide de sécurité du lait infantile",
+      "role": "guide",
+      "primaryQueries": [
+        "combien de temps un biberon peut rester à température ambiante",
+        "durée de conservation biberon lait infantile préparé",
+        "garder un reste de biberon bébé",
+        "minuteur biberon bébé"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/guides/vitamine-d-bebe",
+        "/fr/guides"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/percentiles-croissance-oms",
+      "title": "Percentiles de croissance de bébé (OMS) : poids, taille | Feed Flow",
+      "intent": "Guide de croissance OMS",
+      "role": "guide",
+      "primaryQueries": [
+        "percentile poids bébé signification",
+        "courbe de croissance OMS bébé",
+        "percentile taille et périmètre crânien bébé",
+        "bébé au 50e percentile c'est normal"
+      ],
+      "relatedLinks": [
+        "/fr/croissance-et-developpement",
+        "/fr/sante-de-bebe",
+        "/fr/guides"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/journal-reactions-allergiques",
+      "title": "Journal des allergènes et réactions de bébé : quoi noter | Feed Flow",
+      "intent": "Guide allergènes et réactions",
+      "role": "guide",
+      "primaryQueries": [
+        "que noter quand bébé fait une réaction allergique",
+        "journal allergènes bébé diversification",
+        "réaction allergique le lendemain d'un aliment bébé",
+        "carnet introduction œuf arachide bébé"
+      ],
+      "relatedLinks": [
+        "/fr/solides-et-allergenes",
+        "/fr/sante-de-bebe",
+        "/fr/guides"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/vitamine-d-bebe",
+      "title": "Vitamine D du bébé : suivre gouttes et lait infantile | Feed Flow",
+      "intent": "Guide de suivi de la vitamine D",
+      "role": "guide",
+      "primaryQueries": [
+        "vitamine D bébé gouttes dose",
+        "vitamine D lait infantile étiquette",
+        "faut-il donner de la vitamine D à un bébé nourri au biberon",
+        "suivi vitamine D bébé application"
+      ],
+      "relatedLinks": [
+        "/fr/sante-de-bebe",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/guides"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas",
+      "title": "Faut-il utiliser une appli de suivi des repas de bébé ? Réponse honnête | Feed Flow",
+      "intent": "Faut-il suivre les repas ?",
+      "role": "guide",
+      "primaryQueries": [
+        "faut-il utiliser une application de suivi des repas bébé",
+        "application suivi biberons bébé utile ou pas",
+        "noter les tétées de bébé est-ce nécessaire",
+        "suivi alimentation bébé anxiété"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/securite-lait-infantile",
+        "/fr/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer",
+      "title": "Meilleure app de suivi de bébé sur iPhone : comparatif | Feed Flow",
+      "intent": "Choisir une appli de suivi de bébé",
+      "role": "hub",
+      "primaryQueries": [
+        "meilleure application suivi bébé iPhone",
+        "comparatif applications suivi bébé",
+        "application suivi biberons et sommeil bébé",
+        "alternative à Huckleberry en français"
+      ],
+      "relatedLinks": [
+        "/fr/comparer/huckleberry",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/huckleberry",
+      "title": "Alternative à Huckleberry ? Feed Flow ou Huckleberry | Feed Flow",
+      "intent": "Feed Flow et Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Huckleberry",
+        "Huckleberry ou Feed Flow",
+        "Huckleberry application bébé avis",
+        "application suivi bébé sans sommeil prédictif"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/baby-tracker-nighp",
+      "title": "Alternative à Baby Tracker ? Feed Flow vs Baby Tracker | Feed Flow",
+      "intent": "Feed Flow et Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Baby Tracker",
+        "Baby Tracker ou Feed Flow",
+        "meilleure appli suivi bébé repas sommeil couches",
+        "comparatif applications suivi bébé iPhone"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/nara-baby",
+      "title": "Alternative à Nara Baby ? Feed Flow vs Nara Baby | Feed Flow",
+      "intent": "Feed Flow et Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Nara Baby",
+        "Nara Baby ou Feed Flow",
+        "meilleure appli suivi bébé repas sommeil couches",
+        "comparatif applications suivi bébé iPhone"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/baby-daybook",
+      "title": "Alternative à Baby Daybook ? Feed Flow vs Baby Daybook | Feed Flow",
+      "intent": "Feed Flow et Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Baby Daybook",
+        "Baby Daybook ou Feed Flow",
+        "meilleure appli suivi bébé repas sommeil couches",
+        "comparatif applications suivi bébé iPhone"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/glow-baby",
+      "title": "Alternative à Glow Baby ? Feed Flow vs Glow Baby | Feed Flow",
+      "intent": "Feed Flow et Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Glow Baby",
+        "Glow Baby ou Feed Flow",
+        "meilleure appli suivi bébé repas sommeil couches",
+        "comparatif applications suivi bébé iPhone"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/sprout-baby",
+      "title": "Alternative à Sprout Baby ? Feed Flow vs Sprout Baby | Feed Flow",
+      "intent": "Feed Flow et Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "alternative à Sprout Baby",
+        "Sprout Baby ou Feed Flow",
+        "meilleure appli suivi bébé repas sommeil couches",
+        "comparatif applications suivi bébé iPhone"
+      ],
+      "relatedLinks": [
+        "/fr/comparer",
+        "/fr/suivi-du-sommeil",
+        "/fr/suivi-des-couches",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/compte-a-rebours-biberon",
+      "title": "Appli compte à rebours biberon : depuis quand est-il prêt ? | Feed Flow",
+      "intent": "Compte à rebours du biberon",
+      "role": "hub",
+      "primaryQueries": [
+        "compte à rebours biberon",
+        "combien de temps un biberon peut rester à température ambiante",
+        "appli minuteur biberon préparé",
+        "durée de conservation biberon lait infantile"
+      ],
+      "relatedLinks": [
+        "/fr/guides/securite-lait-infantile",
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/partager-le-suivi-des-repas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/allaitement-mixte",
+      "title": "Suivi allaitement mixte : sein et lait infantile | Feed Flow",
+      "intent": "Suivi de l'allaitement mixte",
+      "role": "hub",
+      "primaryQueries": [
+        "appli allaitement mixte",
+        "suivre allaitement et biberon ensemble",
+        "suivi tétées et lait infantile",
+        "appli allaitement et biberons"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/compte-a-rebours-biberon",
+        "/fr/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/partager-le-suivi-des-repas",
+      "title": "Suivi bébé que vous et votre partenaire utilisez ensemble | Feed Flow",
+      "intent": "Journal des repas partagé",
+      "role": "hub",
+      "primaryQueries": [
+        "appli suivi bébé partagée avec mon conjoint",
+        "partager le journal de bébé avec la nounou",
+        "suivi repas bébé à plusieurs",
+        "appli bébé pour deux parents"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-mixte",
+        "/fr/compte-a-rebours-biberon",
+        "/fr/rapport-de-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-repas-bebe-gratuit",
+      "title": "Suivi des repas de bébé gratuit pour iPhone, sans pub | Feed Flow",
+      "intent": "Suivi des repas gratuit",
+      "role": "hub",
+      "primaryQueries": [
+        "appli suivi bébé gratuite sans publicité",
+        "application gratuite repas bébé iPhone",
+        "suivi biberon gratuit",
+        "appli bébé gratuite sommeil couches repas"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-mixte",
+        "/fr/comparer",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/journal-repas-imprimable",
+      "title": "Journal des repas du nouveau-né à imprimer (PDF) | Feed Flow",
+      "intent": "Journal des repas à imprimer",
+      "role": "hub",
+      "primaryQueries": [
+        "journal des repas bébé à imprimer",
+        "tableau suivi tétées biberons pdf",
+        "feuille de suivi nouveau-né à imprimer",
+        "carnet repas bébé gratuit pdf"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-mixte",
+        "/fr/compte-a-rebours-biberon",
+        "/fr/partager-le-suivi-des-repas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-du-sommeil",
+      "title": "Suivi du sommeil de bébé : siestes et nuits | Feed Flow",
+      "intent": "Suivi du sommeil",
+      "role": "hub",
+      "primaryQueries": [
+        "suivi sommeil bébé application",
+        "appli pour noter les siestes et les nuits de bébé",
+        "noter le sommeil de bébé iPhone",
+        "application suivi biberons et sommeil"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-des-couches",
+        "/fr/partager-le-suivi-des-repas",
+        "/fr/feuille-de-route"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-des-couches",
+      "title": "Suivi des couches : mouillées et sales en un geste | Feed Flow",
+      "intent": "Suivi des couches",
+      "role": "hub",
+      "primaryQueries": [
+        "suivi des couches bébé application",
+        "compter les couches mouillées de bébé",
+        "combien de couches mouillées par jour nouveau-né appli",
+        "noter les selles de bébé"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-du-sommeil",
+        "/fr/sante-de-bebe",
+        "/fr/allaitement-et-tirage"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/feuille-de-route",
+      "title": "Feuille de route Feed Flow : nouveautés et à venir",
+      "intent": "Feuille de route",
+      "role": "hub",
+      "primaryQueries": [
+        "nouveautés Feed Flow",
+        "feuille de route appli suivi bébé",
+        "Feed Flow Android",
+        "mises à jour application suivi biberons"
+      ],
+      "relatedLinks": [
+        "/fr/pour-les-professionnels",
+        "/fr/questions",
+        "/fr/suivi-du-sommeil"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/pour-les-professionnels",
+      "title": "Feed Flow pour consultantes en lactation et pédiatres",
+      "intent": "Pour les professionnels",
+      "role": "hub",
+      "primaryQueries": [
+        "application suivi bébé pour consultante en lactation",
+        "rapport alimentation bébé pour pédiatre",
+        "appli suivi bébé pour professionnels de la petite enfance",
+        "carnet de bébé partagé avec la sage-femme"
+      ],
+      "relatedLinks": [
+        "/fr/rapport-de-bebe",
+        "/fr/feuille-de-route",
+        "/fr/questions"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe",
+      "title": "Couleur des selles de bébé : ce que chacune signifie | Feed Flow",
+      "intent": "Guide des couleurs des selles de bébé",
+      "role": "guide",
+      "primaryQueries": [
+        "couleur des selles de bébé",
+        "selles vertes bébé normal",
+        "selles blanches nouveau-né",
+        "selles noires bébé méconium"
+      ],
+      "relatedLinks": [
+        "/fr/guides/couches-mouillees-et-sales-nouveau-ne",
+        "/fr/suivi-des-couches",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe",
+      "title": "Bébé régurgite : est-ce normal ? Reflux et alertes | Feed Flow",
+      "intent": "Guide régurgitations et reflux",
+      "role": "guide",
+      "primaryQueries": [
+        "bébé régurgite après chaque biberon",
+        "reflux bébé que faire",
+        "régurgitation ou vomissement bébé",
+        "combien de temps garder bébé à la verticale après le repas"
+      ],
+      "relatedLinks": [
+        "/fr/sante-de-bebe",
+        "/fr/guides/biberon-a-rythme-adapte",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel",
+      "title": "Combien de temps le lait maternel se conserve-t-il ? | Feed Flow",
+      "intent": "Guide conservation du lait maternel",
+      "role": "guide",
+      "primaryQueries": [
+        "combien de temps conserver le lait maternel",
+        "lait maternel température ambiante durée",
+        "conservation lait maternel frigo congélateur",
+        "lait maternel décongelé combien de temps"
+      ],
+      "relatedLinks": [
+        "/fr/compte-a-rebours-biberon",
+        "/fr/guides/allaitement-mixte",
+        "/fr/guides/securite-lait-infantile"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/tetees-groupees",
+      "title": "Tétées groupées : durée et sens, quand demander de l'aide | Feed Flow",
+      "intent": "Guide tétées groupées",
+      "role": "guide",
+      "primaryQueries": [
+        "tétées groupées bébé combien de temps",
+        "bébé veut téter tout le temps",
+        "tétées rapprochées poussée de croissance",
+        "est-ce que je manque de lait"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/mon-bebe-mange-t-il-assez",
+        "/fr/guides/duree-tetee-nouveau-ne"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/allaitement-mixte",
+      "title": "Allaitement mixte : lait maternel et lait infantile | Feed Flow",
+      "intent": "Guide de l’allaitement mixte",
+      "role": "guide",
+      "primaryQueries": [
+        "allaitement mixte comment faire",
+        "associer allaitement et lait infantile",
+        "donner le biberon en plus du sein",
+        "allaitement mixte baisse de lait"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-mixte",
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/precision-flowcast",
+      "title": "Quelle est la précision de FlowCast ? | Feed Flow",
+      "intent": "Prévisions FlowCast",
+      "role": "guide",
+      "primaryQueries": [
+        "flowcast précision",
+        "prévision prochain repas bébé",
+        "application prévision biberon bébé",
+        "heure du prochain biberon bébé"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/securite-lait-infantile",
+        "/fr/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne",
+      "title": "Combien de temps un nouveau-né doit-il téter ? | Feed Flow",
+      "intent": "Guide de la durée des tétées",
+      "role": "guide",
+      "primaryQueries": [
+        "combien de temps laisser téter un nouveau-né",
+        "durée d’une tétée nouveau-né",
+        "combien de fois par jour allaiter un nouveau-né",
+        "faut-il changer de sein pendant la tétée"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/rythme-repas-nouveau-ne",
+        "/fr/guides/tetees-groupees"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne",
+      "title": "Combien de couches mouillées par jour pour un nouveau-né ? | Feed Flow",
+      "intent": "Guide des couches mouillées et sales",
+      "role": "guide",
+      "primaryQueries": [
+        "combien de couches mouillées par jour nouveau-né",
+        "nombre de couches par jour bébé",
+        "combien de selles par jour nouveau-né",
+        "bébé pas assez de couches mouillées"
+      ],
+      "relatedLinks": [
+        "/fr/guides/couleur-des-selles-de-bebe",
+        "/fr/suivi-des-couches",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe",
+      "title": "Combien de temps un bébé dort-il ? Heures par âge | Feed Flow",
+      "intent": "Guide du sommeil du bébé",
+      "role": "guide",
+      "primaryQueries": [
+        "combien d’heures dort un bébé",
+        "heures de sommeil nouveau-né",
+        "combien de temps dort un bébé de 3 mois",
+        "sommeil bébé par âge"
+      ],
+      "relatedLinks": [
+        "/fr/suivi-du-sommeil",
+        "/fr/guides/reveiller-bebe-endormi-pour-manger",
+        "/fr/guides/rythme-repas-nouveau-ne"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age",
+      "title": "Quelle quantité de lait infantile pour un bébé ? Par âge | Feed Flow",
+      "intent": "Guide des quantités de lait infantile",
+      "role": "guide",
+      "primaryQueries": [
+        "quantité de lait infantile par âge",
+        "combien de ml de lait pour un nouveau-né",
+        "combien de biberon par jour bébé",
+        "tableau quantité lait bébé"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/guides/mon-bebe-mange-t-il-assez",
+        "/fr/guides/rythme-repas-nouveau-ne"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/frequence-tirage-lait",
+      "title": "À quelle fréquence tirer son lait ? CDC, NHS et AAP | Feed Flow",
+      "intent": "Guide du tirage",
+      "role": "guide",
+      "primaryQueries": [
+        "à quelle fréquence tirer son lait",
+        "combien de temps dure une séance de tirage",
+        "rythme de tirage lait maternel au travail",
+        "tirer son lait de façon exclusive combien de fois par jour"
+      ],
+      "relatedLinks": [
+        "/fr/allaitement-et-tirage",
+        "/fr/guides/conservation-du-lait-maternel",
+        "/fr/guides/duree-tetee-nouveau-ne"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/introduire-les-allergenes",
+      "title": "Quand introduire les allergènes : arachide, œuf | Feed Flow",
+      "intent": "Guide d'introduction des allergènes",
+      "role": "guide",
+      "primaryQueries": [
+        "quand introduire l'arachide chez bébé",
+        "allergènes bébé à quel âge introduire",
+        "donner de l'œuf à bébé à partir de quand",
+        "signes de réaction allergique chez le bébé"
+      ],
+      "relatedLinks": [
+        "/fr/guides/journal-reactions-allergiques",
+        "/fr/guides/debuter-la-diversification",
+        "/fr/solides-et-allergenes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez",
+      "title": "Mon bébé mange-t-il assez ? Les signes à repérer | Feed Flow",
+      "intent": "Guide des signes de bonne alimentation",
+      "role": "guide",
+      "primaryQueries": [
+        "comment savoir si mon bébé mange assez",
+        "combien de couches mouillées par jour pour un nouveau-né",
+        "bébé allaité reprend son poids de naissance quand",
+        "signes de déshydratation chez le bébé"
+      ],
+      "relatedLinks": [
+        "/fr/guides/rythme-repas-nouveau-ne",
+        "/fr/guides/percentiles-croissance-oms",
+        "/fr/rapport-de-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne",
+      "title": "Combien de repas par jour pour un nouveau-né ? | Feed Flow",
+      "intent": "Guide du repas du nouveau-né",
+      "role": "guide",
+      "primaryQueries": [
+        "combien de fois un nouveau-né doit manger par jour",
+        "rythme des repas nouveau-né",
+        "bébé veut manger toutes les heures",
+        "tétées groupées nouveau-né"
+      ],
+      "relatedLinks": [
+        "/fr/flowcast",
+        "/fr/guides/quantite-de-lait-infantile-par-age",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte",
+      "title": "Biberon à rythme adapté : comment faire ? | Feed Flow",
+      "intent": "Guide du biberon à rythme adapté",
+      "role": "guide",
+      "primaryQueries": [
+        "biberon à rythme adapté",
+        "comment donner le biberon à son bébé",
+        "bébé ne finit pas son biberon",
+        "paced bottle feeding en français"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/guides/allaitement-mixte",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger",
+      "title": "Faut-il réveiller un bébé endormi pour manger ? | Feed Flow",
+      "intent": "Guide des repas de nuit",
+      "role": "guide",
+      "primaryQueries": [
+        "faut-il réveiller bébé pour la tétée",
+        "réveiller un nouveau-né pour manger la nuit",
+        "nouveau-né dort trop pour manger",
+        "bébé dort 4 heures sans manger"
+      ],
+      "relatedLinks": [
+        "/fr/guides/heures-de-sommeil-bebe",
+        "/fr/guides/rythme-repas-nouveau-ne",
+        "/fr/guides/mon-bebe-mange-t-il-assez"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/debuter-la-diversification",
+      "title": "Diversification : à quel âge commencer ? | Feed Flow",
+      "intent": "Guide de la diversification",
+      "role": "guide",
+      "primaryQueries": [
+        "à quel âge commencer la diversification",
+        "quand donner des aliments solides à bébé",
+        "signes que bébé est prêt pour les solides",
+        "premiers aliments bébé 6 mois"
+      ],
+      "relatedLinks": [
+        "/fr/guides/introduire-les-allergenes",
+        "/fr/guides/eau-pour-bebe",
+        "/fr/solides-et-allergenes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/changer-de-lait-infantile",
+      "title": "Changer de lait infantile sans risque | Feed Flow",
+      "intent": "Guide du changement de lait infantile",
+      "role": "guide",
+      "primaryQueries": [
+        "changer de lait infantile bébé",
+        "peut-on changer de marque de lait bébé",
+        "changement de lait 1er âge 2e âge",
+        "bébé régurgite changer de lait"
+      ],
+      "relatedLinks": [
+        "/fr/alimentation-au-lait-infantile",
+        "/fr/guides/securite-lait-infantile",
+        "/fr/sante-de-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/eau-pour-bebe",
+      "title": "À partir de quand un bébé peut-il boire de l’eau ? | Feed Flow",
+      "intent": "Guide : l’eau pour bébé",
+      "role": "guide",
+      "primaryQueries": [
+        "quand donner de l’eau à bébé",
+        "bébé de 6 mois combien d’eau par jour",
+        "eau pour nouveau-né",
+        "jus de fruit bébé avant 1 an"
+      ],
+      "relatedLinks": [
+        "/fr/guides/debuter-la-diversification",
+        "/fr/guides/securite-lait-infantile",
+        "/fr/allaitement-et-tirage"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides",
+      "title": "Guides pour nourrir votre bébé | Feed Flow",
+      "intent": "Guides en français",
+      "role": "hub",
+      "primaryQueries": [
+        "guides alimentation bébé",
+        "guides allaitement et lait infantile",
+        "alimentation du bébé guide"
+      ],
+      "relatedLinks": [
+        "/fr"
       ]
     },
     {

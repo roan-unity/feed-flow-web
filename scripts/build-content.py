@@ -585,7 +585,7 @@ from compare_pages import COMPARE, COMPARE_QUERIES
 from question_pages import QUESTION, QUESTION_QUERIES
 from knowledge_pages import KNOWLEDGE, KNOWLEDGE_QUERIES
 from nordic_pages import NORDIC, NORDIC_QUERIES
-from intl_pages import INTL, INTL_QUERIES, INTL_UI, INTL_NAV, LANGS
+from intl_pages import INTL, INTL_QUERIES, INTL_UI, INTL_NAV, LANGS, EXTRA_UI
 from article_pages import ARTICLES, ARTICLE_QUERIES, ARTICLE_CITATIONS, inject_article_links, resource_cards
 from tool_pages import TOOLS, TOOL_QUERIES, TOOL_CITATIONS, qr_block, tool_card, inject_tool_links
 from percentile_pages import PERCENTILE_TOOLS, PERCENTILE_QUERIES, inject_percentile_links, percentile_card
@@ -593,6 +593,8 @@ TOOLS = PERCENTILE_TOOLS + TOOLS
 TOOL_QUERIES.update(PERCENTILE_QUERIES)
 TOOL_CITATIONS.update({_p["slug"]: _p["citations"] for _p in PERCENTILE_TOOLS})
 L.update(INTL_UI)
+for _k, _v in EXTRA_UI.items():
+    L.setdefault(_k, {}).update(_v)
 NAV.update(INTL_NAV)
 PAGES += COMPARE + QUESTION + KNOWLEDGE + NORDIC + INTL + ARTICLES
 inject_article_links(PAGES)
@@ -690,6 +692,7 @@ query_map = {
     **INTL_QUERIES,
     **ARTICLE_QUERIES,
     **LANG_QUERIES,
+    **{CONFIG[_l]["guides"]["slug"]: CONFIG[_l]["guides"]["queries"] for _l in _i18n.LANGS if "queries" in CONFIG[_l]["guides"]},
     **TOOL_QUERIES,
     "es/guias": ["guías para alimentar a tu bebé", "guías de lactancia y fórmula", "alimentación del bebé guía"],
     **{CONFIG[_l]["guides"]["slug"]: CONFIG[_l]["guides"].get("queries", [CONFIG[_l]["guides"]["h1"]]) for _l in _i18n.LANGS if _l != "es"},
