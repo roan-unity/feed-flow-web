@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "content" / "i18n"
-LANGS = ("es",)  # ENABLED languages: built from DIR/<lang>.json, and the build fails until each is complete
+LANGS = ("es", "de")  # ENABLED languages: built from DIR/<lang>.json, and the build fails until each is complete
 TARGETS = ("es", "pt", "fr", "de", "it", "nl", "pl", "sv", "nb", "da", "fi")  # the app's own languages; enable one by moving it into LANGS
 
 # English pages that have no translated twin on purpose, or not yet. Exempt = never expected. Backlog = expected, warned about.

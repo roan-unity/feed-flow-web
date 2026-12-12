@@ -201,6 +201,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Registro del sueño del bebé: siestas y noches junto a cada toma: https://tryfeedflow.app/es/sueno-del-bebe
 - Registro de vitamina D: gotas y fórmula: https://tryfeedflow.app/es/vitamina-d
 
+## Ratgeber auf Deutsch
+- Ratgeber für die Ernährung deines Babys: https://tryfeedflow.app/de/ratgeber
+- Ab wann dürfen Babys Beikost essen?: https://tryfeedflow.app/de/ratgeber/ab-wann-beikost
+- Allergen- und Reaktionstagebuch fürs Baby: Was notieren: https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch
+- Erdnuss, Ei & Co.: Wann Allergene einführen?: https://tryfeedflow.app/de/ratgeber/allergene-einfuehren
+- Ist Spucken beim Baby normal? Reflux und Warnzeichen: https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux
+- Baby zum Trinken wecken? Was AAP, CDC, NHS sagen: https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken
+- Was ist Clusterfeeding? Wie lange es dauert: https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby
+- Brauchst du einen Baby-Fütterungs-Tracker? Eine ehrliche Antwort: https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll
+- Isst mein Baby genug? Woran du es erkennst: https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug
+- Milchnahrung: Zubereitung, Lagerung und Fläschchen-Timer: https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit
+- Milchnahrung fürs Baby sicher wechseln: https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln
+- Wie lange darf Muttermilch stehen? Lagerzeiten: https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren
+- Paced Bottle Feeding: Fläschchen im Baby-Tempo: https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding
+- Stillen und Flasche kombinieren: Zufüttern: https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren
+- Stuhlfarbe beim Baby: Was jede Farbe bedeutet: https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby
+- Vitamin D beim Baby: Tropfen & Milchnahrung erfassen: https://tryfeedflow.app/de/ratgeber/vitamin-d-baby
+- Ab wann dürfen Babys Wasser trinken?: https://tryfeedflow.app/de/ratgeber/wasser-fuer-babys
+- WHO-Perzentilen beim Baby: Gewicht, Länge, Kopf: https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby
+- Wie genau ist FlowCast? Was Vorhersagen zuverlässig macht: https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast
+- Wie lange Neugeborene pro Seite stillen: https://tryfeedflow.app/de/ratgeber/wie-lange-stillen
+- Wie oft abpumpen? Das sagen CDC, NHS und AAP: https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen
+- Wie oft trinkt ein Neugeborenes? Nach Alter: https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene
+- Wie viel Milchnahrung braucht mein Baby? Nach Alter: https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter
+- Wie viel schlafen Babys? Stunden nach Alter: https://tryfeedflow.app/de/ratgeber/wie-viel-schlafen-babys
+- Wie viele nasse Windeln braucht ein Neugeborenes?: https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes
+
+## Seiten auf Deutsch
+- Baby-Bericht als PDF: Füttern und Wachstum: https://tryfeedflow.app/de/baby-bericht
+- Baby-Gesundheitstracker: Schlaf, Windeln, Medikamente: https://tryfeedflow.app/de/baby-gesundheit-tracker
+- Baby-Schlaf-Tracker: Nickerchen und Nächte: https://tryfeedflow.app/de/baby-schlaf-tracker
+- Baby-Tracker, in den du und dein Partner beide eintragt: https://tryfeedflow.app/de/babyprotokoll-teilen
+- Beikost, Allergene & Reaktionen beim Baby erfassen: https://tryfeedflow.app/de/beikost-allergene-tracker
+- Fläschchen-Countdown: Wann wurde das Fläschchen gemacht?: https://tryfeedflow.app/de/flaschen-countdown
+- Milchnahrung-Tracker & Fläschchen-Timer: https://tryfeedflow.app/de/flaschennahrung-tracker
+- FlowCast: Vorhersage der nächsten Mahlzeit & Planung: https://tryfeedflow.app/de/flowcast
+- Feed Flow: Fragen und Antworten für Eltern und Fachpersonen: https://tryfeedflow.app/de/fragen-und-antworten
+- Feed Flow für Stillberatung und Kinderarztpraxen: https://tryfeedflow.app/de/fuer-fachkraefte
+- Kostenloser Baby-Tracker fürs iPhone, ohne Werbung: https://tryfeedflow.app/de/kostenloser-baby-tracker
+- Feed Flow Roadmap: Neues und was kommt: https://tryfeedflow.app/de/roadmap
+- Stillen, Abpumpen & Mischernährung erfassen: https://tryfeedflow.app/de/stillen-abpumpen-tracker
+- Tracker für Stillen und Fläschchen kombiniert: https://tryfeedflow.app/de/stillen-und-flasche-kombinieren
+- Kostenloses Trinkprotokoll fürs Neugeborene (PDF): https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken
+- Beste Baby-Tracker-App fürs iPhone: ehrlicher Vergleich: https://tryfeedflow.app/de/vergleich
+- Baby Daybook Alternative? Feed Flow vs. Baby Daybook: https://tryfeedflow.app/de/vergleich/baby-daybook
+- Baby-Tracker-Alternative? Feed Flow vs. Nighp: https://tryfeedflow.app/de/vergleich/baby-tracker-nighp
+- Glow Baby Alternative? Feed Flow vs. Glow Baby: https://tryfeedflow.app/de/vergleich/glow-baby
+- Huckleberry-Alternative? Feed Flow vs. Huckleberry: https://tryfeedflow.app/de/vergleich/huckleberry
+- Nara Baby Alternative? Feed Flow vs. Nara Baby: https://tryfeedflow.app/de/vergleich/nara-baby
+- Sprout Baby Alternative? Feed Flow vs. Sprout Baby: https://tryfeedflow.app/de/vergleich/sprout-baby
+- Vitamin-D-Tracker für Tropfen & Milchnahrung: https://tryfeedflow.app/de/vitamin-d-tracker
+- Baby-Wachstumstracker mit WHO-Gewichtsperzentilen: https://tryfeedflow.app/de/wachstum-entwicklung
+- Windel-Tracker: nasse und schmutzige Windeln: https://tryfeedflow.app/de/windel-tracker
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 

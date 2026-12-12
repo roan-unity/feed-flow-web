@@ -67,6 +67,56 @@
   <url><loc>https://tryfeedflow.app/sv</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/da</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/de</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/ab-wann-beikost</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/allergene-einfuehren</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/vitamin-d-baby</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wasser-fuer-babys</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-lange-stillen</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-viel-schlafen-babys</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/baby-bericht</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/baby-gesundheit-tracker</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/baby-schlaf-tracker</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/babyprotokoll-teilen</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/beikost-allergene-tracker</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/flaschen-countdown</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/flaschennahrung-tracker</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/flowcast</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/fragen-und-antworten</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/fuer-fachkraefte</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/kostenloser-baby-tracker</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/roadmap</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/stillen-abpumpen-tracker</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/stillen-und-flasche-kombinieren</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken</loc><lastmod>2026-11-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/baby-daybook</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/baby-tracker-nighp</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/glow-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/huckleberry</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/nara-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vergleich/sprout-baby</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/vitamin-d-tracker</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/wachstum-entwicklung</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://tryfeedflow.app/de/windel-tracker</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://tryfeedflow.app/es</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://tryfeedflow.app/es/guias</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://tryfeedflow.app/es/guias/agua-para-bebes</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

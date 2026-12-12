@@ -607,8 +607,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-de-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/de/ratgeber",
+        "/"
       ]
     },
     {
@@ -1938,6 +1938,897 @@
       ],
       "relatedLinks": [
         "/es"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich",
+      "title": "Beste Baby-Tracker-App fürs iPhone: ehrlicher Vergleich",
+      "intent": "Den passenden Baby-Tracker finden",
+      "role": "hub",
+      "primaryQueries": [
+        "beste baby tracker app iphone",
+        "baby app stillen schlaf windeln",
+        "baby tracker vergleich",
+        "baby tracker app ohne werbung",
+        "huckleberry alternative"
+      ],
+      "relatedLinks": [
+        "/de/vergleich/huckleberry",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-bericht",
+      "title": "Baby-Bericht als PDF: Füttern und Wachstum | Feed Flow",
+      "intent": "Baby-Berichte",
+      "role": "hub",
+      "primaryQueries": [
+        "Baby Bericht PDF Kinderarzt",
+        "Baby Wachstum und Mahlzeiten Bericht",
+        "Stillprotokoll für Hebamme PDF",
+        "Baby App Bericht für Arzt"
+      ],
+      "relatedLinks": [
+        "/de/wachstum-entwicklung",
+        "/de/baby-gesundheit-tracker",
+        "/de/fuer-fachkraefte"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-gesundheit-tracker",
+      "title": "Baby-Gesundheitstracker: Schlaf, Windeln, Medikamente | Feed Flow",
+      "intent": "Gesundheitsunterlagen deines Babys",
+      "role": "hub",
+      "primaryQueries": [
+        "baby gesundheit app",
+        "baby medikamente protokollieren",
+        "impfungen baby app erfassen",
+        "baby allergie reaktion tagebuch",
+        "baby gesundheitstagebuch app"
+      ],
+      "relatedLinks": [
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/ratgeber/vitamin-d-baby"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-schlaf-tracker",
+      "title": "Baby-Schlaf-Tracker: Nickerchen und Nächte | Feed Flow",
+      "intent": "Schlaf-Tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "baby schlaf tracker app",
+        "schlaf baby protokollieren",
+        "baby schlaf und mahlzeiten eine app",
+        "baby nickerchen nacht aufzeichnen",
+        "schlaftagebuch baby iphone"
+      ],
+      "relatedLinks": [
+        "/de/windel-tracker",
+        "/de/babyprotokoll-teilen",
+        "/de/roadmap"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/babyprotokoll-teilen",
+      "title": "Baby-Tracker, in den du und dein Partner beide eintragt | Feed Flow",
+      "intent": "Geteiltes Protokoll",
+      "role": "hub",
+      "primaryQueries": [
+        "baby app partner gemeinsam eintragen",
+        "baby tracker teilen familie",
+        "gemeinsames babyprotokoll app",
+        "baby app mehrere personen iphone"
+      ],
+      "relatedLinks": [
+        "/de/stillen-und-flasche-kombinieren",
+        "/de/flaschen-countdown",
+        "/de/baby-bericht"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/beikost-allergene-tracker",
+      "title": "Beikost, Allergene & Reaktionen beim Baby erfassen | Feed Flow",
+      "intent": "Beikost & Allergene",
+      "role": "hub",
+      "primaryQueries": [
+        "beikost tracker app",
+        "allergene einführen protokoll",
+        "baby allergie reaktion dokumentieren",
+        "beikost tagebuch app",
+        "allergen reise baby"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/allergen-reaktionen-tagebuch",
+        "/de/baby-gesundheit-tracker",
+        "/de/wachstum-entwicklung"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flaschen-countdown",
+      "title": "Fläschchen-Countdown: Wann wurde das Fläschchen gemacht? | Feed Flow",
+      "intent": "Fläschchen-Countdown",
+      "role": "hub",
+      "primaryQueries": [
+        "fläschchen timer app",
+        "wie lange darf milchnahrung stehen app",
+        "fläschchen countdown sperrbildschirm",
+        "flaschen zubereitet wann app baby"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/flaschennahrung-tracker",
+        "/de/babyprotokoll-teilen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flaschennahrung-tracker",
+      "title": "Milchnahrung-Tracker & Fläschchen-Timer | Feed Flow",
+      "intent": "Milchnahrung & Fläschchen",
+      "role": "hub",
+      "primaryQueries": [
+        "fläschchen tracker app",
+        "baby flaschennahrung protokollieren",
+        "pre nahrung mengen app",
+        "fläschchen timer baby",
+        "milchnahrung vergleichen etikett"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/ratgeber/vitamin-d-baby",
+        "/de/stillen-abpumpen-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flowcast",
+      "title": "FlowCast: Vorhersage der nächsten Mahlzeit & Planung | Feed Flow",
+      "intent": "FlowCast-Vorhersagen",
+      "role": "hub",
+      "primaryQueries": [
+        "nächste mahlzeit baby vorhersage",
+        "baby app wann nächste mahlzeit",
+        "stillzeiten vorhersagen app",
+        "fütterplan baby app",
+        "benachrichtigung nächste mahlzeit baby"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/stillen-abpumpen-tracker",
+        "/de/baby-bericht"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/fragen-und-antworten",
+      "title": "Feed Flow: Fragen und Antworten für Eltern und Fachpersonen",
+      "intent": "Fragen und Antworten",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow fragen und antworten",
+        "baby tracker app datenschutz",
+        "ist feed flow kostenlos",
+        "app für stillen und fläschchen erfassen",
+        "baby app bericht für kinderarzt"
+      ],
+      "relatedLinks": [
+        "/de/fragen-und-antworten",
+        "/de/roadmap",
+        "/de/fuer-fachkraefte"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/kostenloser-baby-tracker",
+      "title": "Kostenloser Baby-Tracker fürs iPhone, ohne Werbung | Feed Flow",
+      "intent": "Kostenloser Mahlzeiten-Tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "kostenloser baby tracker iphone",
+        "baby app ohne werbung kostenlos",
+        "stillen app kostenlos iphone",
+        "baby tracker schlaf windeln mahlzeiten gratis"
+      ],
+      "relatedLinks": [
+        "/de/stillen-und-flasche-kombinieren",
+        "/de/vergleich",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/ab-wann-beikost",
+      "title": "Ab wann dürfen Babys Beikost essen? | Feed Flow",
+      "intent": "Ratgeber Beikost-Start",
+      "role": "guide",
+      "primaryQueries": [
+        "ab wann beikost baby",
+        "wann mit beikost anfangen",
+        "beikostreife anzeichen",
+        "erste beikost reihenfolge",
+        "würgen oder ersticken baby beikost"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/allergene-einfuehren",
+        "/de/ratgeber/wasser-fuer-babys",
+        "/de/beikost-allergene-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch",
+      "title": "Allergen- und Reaktionstagebuch fürs Baby: Was notieren",
+      "intent": "Ratgeber Allergene & Reaktionen",
+      "role": "guide",
+      "primaryQueries": [
+        "allergen reaktion baby tagebuch",
+        "baby allergie reaktion notieren",
+        "was notieren beikost allergen",
+        "allergie tagebuch baby vorlage"
+      ],
+      "relatedLinks": [
+        "/de/beikost-allergene-tracker",
+        "/de/baby-gesundheit-tracker",
+        "/de/ratgeber"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll",
+      "title": "Brauchst du einen Baby-Fütterungs-Tracker? Eine ehrliche Antwort",
+      "intent": "Mahlzeiten erfassen?",
+      "role": "guide",
+      "primaryQueries": [
+        "brauche ich einen baby tracker",
+        "fütter app baby sinnvoll",
+        "baby mahlzeiten tracken",
+        "stillen und flasche dokumentieren app",
+        "trinkprotokoll baby app"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug",
+      "title": "Isst mein Baby genug? Woran du es erkennst | Feed Flow",
+      "intent": "Ratgeber Anzeichen beim Füttern",
+      "role": "guide",
+      "primaryQueries": [
+        "isst mein baby genug",
+        "wie viele nasse windeln neugeborenes",
+        "baby bekommt genug milch stillen",
+        "geburtsgewicht wieder erreicht wann",
+        "anzeichen austrocknung baby"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/wie-oft-trinken-neugeborene",
+        "/de/ratgeber/who-perzentilen-baby",
+        "/de/baby-bericht"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit",
+      "title": "Milchnahrung: Zubereitung, Lagerung und Fläschchen-Timer",
+      "intent": "Ratgeber Milchnahrung-Sicherheit",
+      "role": "guide",
+      "primaryQueries": [
+        "wie lange darf Milchnahrung stehen",
+        "Fläschchen Milchnahrung Haltbarkeit",
+        "Pre-Nahrung Zubereitung Sicherheit",
+        "Baby Fläschchen Timer"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/ratgeber/vitamin-d-baby",
+        "/de/ratgeber"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby",
+      "title": "Stuhlfarbe beim Baby: Was jede Farbe bedeutet | Feed Flow",
+      "intent": "Ratgeber zur Stuhlfarbe beim Baby",
+      "role": "guide",
+      "primaryQueries": [
+        "stuhlfarbe baby",
+        "babystuhl farbe grün",
+        "schwarzer stuhl neugeborenes",
+        "weißer stuhl baby",
+        "welche farbe hat babykacke"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/wie-viele-windeln-neugeborenes",
+        "/de/windel-tracker",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/vitamin-d-baby",
+      "title": "Vitamin D beim Baby: Tropfen & Milchnahrung erfassen",
+      "intent": "Ratgeber Vitamin D",
+      "role": "guide",
+      "primaryQueries": [
+        "vitamin d baby tropfen",
+        "vitamin d baby milchnahrung",
+        "vitamin d baby wie viel",
+        "vitamin d prophylaxe baby erfassen"
+      ],
+      "relatedLinks": [
+        "/de/baby-gesundheit-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/ratgeber"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wasser-fuer-babys",
+      "title": "Ab wann dürfen Babys Wasser trinken? | Feed Flow",
+      "intent": "Ratgeber Wasser für Babys",
+      "role": "guide",
+      "primaryQueries": [
+        "ab wann darf baby wasser trinken",
+        "wie viel wasser baby 6 monate",
+        "baby wasser geben unter 6 monaten",
+        "wasser für babys beikost",
+        "baby saft vor 12 monaten"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/ab-wann-beikost",
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/stillen-abpumpen-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes",
+      "title": "Wie viele nasse Windeln braucht ein Neugeborenes? | Feed Flow",
+      "intent": "Ratgeber zu nassen und vollen Windeln",
+      "role": "guide",
+      "primaryQueries": [
+        "wie viele nasse windeln neugeborenes",
+        "wie viele windeln am tag baby",
+        "windeln zählen neugeborenes",
+        "wie oft stuhlgang baby",
+        "zu wenig nasse windeln baby"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/stuhlfarbe-baby",
+        "/de/windel-tracker",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/roadmap",
+      "title": "Feed Flow Roadmap: Neues und was kommt",
+      "intent": "Roadmap",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow roadmap",
+        "feed flow neuerungen",
+        "baby tracker app android",
+        "feed flow neue funktionen",
+        "baby app schlaf windeln tracker update"
+      ],
+      "relatedLinks": [
+        "/de/fuer-fachkraefte",
+        "/de/fragen-und-antworten",
+        "/de/baby-schlaf-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/stillen-abpumpen-tracker",
+      "title": "Stillen, Abpumpen & Mischernährung erfassen | Feed Flow",
+      "intent": "Stillen, Abpumpen & Mischernährung",
+      "role": "hub",
+      "primaryQueries": [
+        "stillen app tracker",
+        "abpumpen protokollieren app",
+        "stillen und fläschchen eine app",
+        "stillprotokoll baby",
+        "stilltimer beide seiten app"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/wachstum-entwicklung",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/stillen-und-flasche-kombinieren",
+      "title": "Tracker für Stillen und Fläschchen kombiniert | Feed Flow",
+      "intent": "Stillen und Fläschchen kombinieren",
+      "role": "hub",
+      "primaryQueries": [
+        "stillen und flasche kombinieren app",
+        "zufüttern tracker app",
+        "stillen und pre nahrung erfassen",
+        "abpumpen und stillen app baby"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/flaschen-countdown",
+        "/de/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken",
+      "title": "Kostenloses Trinkprotokoll fürs Neugeborene (PDF) | Feed Flow",
+      "intent": "Trinkprotokoll zum Ausdrucken",
+      "role": "hub",
+      "primaryQueries": [
+        "trinkprotokoll baby zum ausdrucken",
+        "stillprotokoll vorlage pdf",
+        "trinkplan neugeborenes vorlage",
+        "stilltagebuch zum ausdrucken kostenlos"
+      ],
+      "relatedLinks": [
+        "/de/stillen-und-flasche-kombinieren",
+        "/de/flaschen-countdown",
+        "/de/babyprotokoll-teilen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/baby-daybook",
+      "title": "Baby Daybook Alternative? Feed Flow vs. Baby Daybook",
+      "intent": "Feed Flow und Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "Baby Daybook Alternative",
+        "Baby Daybook oder Feed Flow",
+        "Baby Tracker App Vergleich",
+        "einfache Baby-App iPhone"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/baby-tracker-nighp",
+      "title": "Baby-Tracker-Alternative? Feed Flow vs. Nighp | Feed Flow",
+      "intent": "Feed Flow und Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "baby tracker nighp alternative",
+        "feed flow vs baby tracker",
+        "baby tracker newborn log alternative",
+        "baby tracker app iphone vergleich",
+        "baby tracker ohne android"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/glow-baby",
+      "title": "Glow Baby Alternative? Feed Flow vs. Glow Baby",
+      "intent": "Feed Flow und Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "Glow Baby Alternative",
+        "Glow Baby oder Feed Flow",
+        "Baby Tracker App Vergleich",
+        "Fläschchen Tracker App iPhone"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/huckleberry",
+      "title": "Huckleberry-Alternative? Feed Flow vs. Huckleberry | Feed Flow",
+      "intent": "Feed Flow und Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "huckleberry alternative",
+        "feed flow vs huckleberry",
+        "baby tracker app ohne schlafprogramm",
+        "huckleberry vergleich fütterung",
+        "beste baby tracker app iphone"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/nara-baby",
+      "title": "Nara Baby Alternative? Feed Flow vs. Nara Baby",
+      "intent": "Feed Flow und Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "Nara Baby Alternative",
+        "Nara Baby oder Feed Flow",
+        "Baby Tracker App Vergleich",
+        "Baby-App Füttern Schlaf Windeln"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/sprout-baby",
+      "title": "Sprout Baby Alternative? Feed Flow vs. Sprout Baby",
+      "intent": "Feed Flow und Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "Sprout Baby Alternative",
+        "Baby Tracker App Vergleich",
+        "Baby-App fürs Füttern iPhone",
+        "Sprout Baby oder Feed Flow"
+      ],
+      "relatedLinks": [
+        "/de/vergleich",
+        "/de/baby-schlaf-tracker",
+        "/de/windel-tracker",
+        "/de/flaschennahrung-tracker",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vitamin-d-tracker",
+      "title": "Vitamin-D-Tracker für Tropfen & Milchnahrung | Feed Flow",
+      "intent": "Vitamin-D-Tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "vitamin d tropfen baby app",
+        "vitamin d baby erinnerung app",
+        "vitamin d milchnahrung berechnen",
+        "vitamin d 400 ie baby tracker"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/vitamin-d-baby",
+        "/de/flaschennahrung-tracker",
+        "/de/baby-gesundheit-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/wachstum-entwicklung",
+      "title": "Baby-Wachstumstracker mit WHO-Gewichtsperzentilen",
+      "intent": "Wachstum und Entwicklung",
+      "role": "hub",
+      "primaryQueries": [
+        "Baby Perzentilen Rechner WHO",
+        "Baby Gewicht Perzentile App",
+        "Wachstumskurve Baby Kopfumfang",
+        "Baby Entwicklung Meilensteine festhalten"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/who-perzentilen-baby",
+        "/de/baby-gesundheit-tracker",
+        "/de/beikost-allergene-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/windel-tracker",
+      "title": "Windel-Tracker: nasse und schmutzige Windeln | Feed Flow",
+      "intent": "Windel-Tracker",
+      "role": "hub",
+      "primaryQueries": [
+        "Windeln zählen Baby App",
+        "nasse Windeln pro Tag Baby",
+        "Stuhlfarbe Baby Tracker",
+        "Windel Tracker iPhone"
+      ],
+      "relatedLinks": [
+        "/de/baby-schlaf-tracker",
+        "/de/baby-gesundheit-tracker",
+        "/de/stillen-abpumpen-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/fuer-fachkraefte",
+      "title": "Feed Flow für Stillberatung und Kinderarztpraxen",
+      "intent": "Für Fachpersonen",
+      "role": "hub",
+      "primaryQueries": [
+        "app für stillberaterin familien",
+        "baby tracker für kinderarzt bericht",
+        "baby bericht pdf kinderarzt",
+        "feed flow für fachkräfte",
+        "stillberatung app mahlzeiten windeln"
+      ],
+      "relatedLinks": [
+        "/de/baby-bericht",
+        "/de/roadmap",
+        "/de/fragen-und-antworten"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux",
+      "title": "Ist Spucken beim Baby normal? Reflux und Warnzeichen | Feed Flow",
+      "intent": "Ratgeber Spucken und Reflux",
+      "role": "guide",
+      "primaryQueries": [
+        "baby spuckt viel normal",
+        "reflux baby symptome",
+        "baby spucken oder erbrechen unterschied",
+        "baby aufstoßen lassen wie lange aufrecht halten",
+        "wann baby spucken arzt"
+      ],
+      "relatedLinks": [
+        "/de/baby-gesundheit-tracker",
+        "/de/ratgeber/paced-bottle-feeding",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren",
+      "title": "Wie lange darf Muttermilch stehen? Lagerzeiten | Feed Flow",
+      "intent": "Ratgeber Muttermilch aufbewahren",
+      "role": "guide",
+      "primaryQueries": [
+        "wie lange darf muttermilch stehen",
+        "muttermilch aufbewahren kühlschrank",
+        "muttermilch einfrieren haltbarkeit",
+        "muttermilch auftauen wie lange haltbar",
+        "muttermilch reste flasche"
+      ],
+      "relatedLinks": [
+        "/de/flaschen-countdown",
+        "/de/ratgeber/stillen-und-flasche-kombinieren",
+        "/de/ratgeber/milchnahrung-sicherheit"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby",
+      "title": "Was ist Clusterfeeding? Wie lange es dauert | Feed Flow",
+      "intent": "Ratgeber Clusterfeeding",
+      "role": "guide",
+      "primaryQueries": [
+        "clusterfeeding baby",
+        "was ist clusterfeeding",
+        "baby will ständig trinken stillen",
+        "clusterfeeding wie lange dauert das",
+        "wachstumsschub baby stillen"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/isst-mein-baby-genug",
+        "/de/ratgeber/wie-lange-stillen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren",
+      "title": "Stillen und Flasche kombinieren: Zufüttern | Feed Flow",
+      "intent": "Ratgeber Mischernährung",
+      "role": "guide",
+      "primaryQueries": [
+        "stillen und flasche kombinieren",
+        "zufüttern mit pre nahrung",
+        "muttermilch und milchnahrung mischen",
+        "zwiefütterung wie anfangen",
+        "stillen und fläschchen im wechsel"
+      ],
+      "relatedLinks": [
+        "/de/stillen-und-flasche-kombinieren",
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast",
+      "title": "Wie genau ist FlowCast? Was Vorhersagen zuverlässig macht",
+      "intent": "FlowCast-Vorhersagen",
+      "role": "guide",
+      "primaryQueries": [
+        "flowcast genauigkeit",
+        "wie genau ist die vorhersage nächste mahlzeit baby",
+        "baby füttern vorhersage app",
+        "stillen zeitplan app vorhersage"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-lange-stillen",
+      "title": "Wie lange Neugeborene pro Seite stillen | Feed Flow",
+      "intent": "Ratgeber Stilldauer",
+      "role": "guide",
+      "primaryQueries": [
+        "wie lange stillen pro seite",
+        "wie oft muss ein neugeborenes trinken",
+        "wie lange darf eine stillmahlzeit dauern",
+        "stillen seitenwechsel neugeborenes",
+        "stillabstände neugeborenes"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/wie-oft-trinken-neugeborene",
+        "/de/ratgeber/clusterfeeding-baby"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viel-schlafen-babys",
+      "title": "Wie viel schlafen Babys? Stunden nach Alter | Feed Flow",
+      "intent": "Ratgeber Babyschlaf",
+      "role": "guide",
+      "primaryQueries": [
+        "wie viel schlafen babys",
+        "wie viele stunden schläft ein neugeborenes",
+        "schlafbedarf baby nach alter",
+        "wie lange nickerchen 3 monate baby",
+        "baby schläft zu wenig normal"
+      ],
+      "relatedLinks": [
+        "/de/baby-schlaf-tracker",
+        "/de/ratgeber/baby-zum-trinken-wecken",
+        "/de/ratgeber/wie-oft-trinken-neugeborene"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter",
+      "title": "Wie viel Milchnahrung braucht mein Baby? Nach Alter | Feed Flow",
+      "intent": "Ratgeber Mengen Milchnahrung",
+      "role": "guide",
+      "primaryQueries": [
+        "wie viel milchnahrung braucht ein baby",
+        "milchnahrung menge nach alter",
+        "wie viel ml flasche neugeborenes",
+        "fläschchen menge tabelle baby",
+        "wie viel pre nahrung pro mahlzeit"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/ratgeber/isst-mein-baby-genug",
+        "/de/ratgeber/wie-oft-trinken-neugeborene"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen",
+      "title": "Wie oft abpumpen? Das sagen CDC, NHS und AAP | Feed Flow",
+      "intent": "Ratgeber Abpumpen",
+      "role": "guide",
+      "primaryQueries": [
+        "wie oft abpumpen",
+        "wie lange abpumpen pro brust",
+        "abpumpplan wieder arbeiten",
+        "wie viel milch abpumpen",
+        "ausschließlich abpumpen wie oft"
+      ],
+      "relatedLinks": [
+        "/de/stillen-abpumpen-tracker",
+        "/de/ratgeber/muttermilch-aufbewahren",
+        "/de/ratgeber/wie-lange-stillen"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/allergene-einfuehren",
+      "title": "Erdnuss, Ei & Co.: Wann Allergene einführen? | Feed Flow",
+      "intent": "Ratgeber Allergene einführen",
+      "role": "guide",
+      "primaryQueries": [
+        "wann erdnuss baby einführen",
+        "allergene beikost einführen",
+        "ei baby wann geben",
+        "allergische reaktion baby erkennen",
+        "erdnussbutter baby 6 monate"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/allergen-reaktionen-tagebuch",
+        "/de/ratgeber/ab-wann-beikost",
+        "/de/beikost-allergene-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene",
+      "title": "Wie oft trinkt ein Neugeborenes? Nach Alter | Feed Flow",
+      "intent": "Ratgeber Neugeborene füttern",
+      "role": "guide",
+      "primaryQueries": [
+        "wie oft muss ein neugeborenes trinken",
+        "neugeborenes trinkt jede stunde",
+        "neugeborenes zum trinken wecken",
+        "hungerzeichen baby",
+        "wie oft stillen neugeborenes nachts"
+      ],
+      "relatedLinks": [
+        "/de/flowcast",
+        "/de/ratgeber/wie-viel-milchnahrung-nach-alter",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding",
+      "title": "Paced Bottle Feeding: Fläschchen im Baby-Tempo | Feed Flow",
+      "intent": "Ratgeber Paced Bottle Feeding",
+      "role": "guide",
+      "primaryQueries": [
+        "paced bottle feeding",
+        "fläschchen geben baby tempo",
+        "baby trinkt flasche nicht aus",
+        "flasche geben haltung baby",
+        "sättigungszeichen baby flasche"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/ratgeber/stillen-und-flasche-kombinieren",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken",
+      "title": "Baby zum Trinken wecken? Was AAP, CDC, NHS sagen | Feed Flow",
+      "intent": "Ratgeber Nachtmahlzeiten",
+      "role": "guide",
+      "primaryQueries": [
+        "neugeborenes zum trinken wecken",
+        "baby nachts wecken zum stillen",
+        "muss ich mein baby zum füttern wecken",
+        "wie lange darf ein neugeborenes ohne trinken schlafen",
+        "schlafendes baby wecken zum stillen"
+      ],
+      "relatedLinks": [
+        "/de/ratgeber/wie-viel-schlafen-babys",
+        "/de/ratgeber/wie-oft-trinken-neugeborene",
+        "/de/ratgeber/isst-mein-baby-genug"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln",
+      "title": "Milchnahrung fürs Baby sicher wechseln | Feed Flow",
+      "intent": "Ratgeber Milchnahrung wechseln",
+      "role": "guide",
+      "primaryQueries": [
+        "milchnahrung wechseln baby",
+        "pre nahrung wechseln marke",
+        "kann man die babynahrung wechseln",
+        "milchnahrung wechseln blähungen",
+        "babynahrung nicht lieferbar was tun"
+      ],
+      "relatedLinks": [
+        "/de/flaschennahrung-tracker",
+        "/de/ratgeber/milchnahrung-sicherheit",
+        "/de/baby-gesundheit-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby",
+      "title": "WHO-Perzentilen beim Baby: Gewicht, Länge, Kopf",
+      "intent": "Ratgeber WHO-Wachstum",
+      "role": "guide",
+      "primaryQueries": [
+        "perzentilen baby verstehen",
+        "who perzentilen gewicht baby",
+        "wachstumskurve baby perzentile",
+        "kopfumfang baby perzentile",
+        "was bedeutet 50 perzentile baby"
+      ],
+      "relatedLinks": [
+        "/de/wachstum-entwicklung",
+        "/de/baby-gesundheit-tracker",
+        "/de/ratgeber"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber",
+      "title": "Ratgeber für die Ernährung deines Babys | Feed Flow",
+      "intent": "Ratgeber auf Deutsch",
+      "role": "hub",
+      "primaryQueries": [
+        "Ratgeber für die Ernährung deines Babys"
+      ],
+      "relatedLinks": [
+        "/de"
       ]
     },
     {

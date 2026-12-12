@@ -692,6 +692,7 @@ query_map = {
     **LANG_QUERIES,
     **TOOL_QUERIES,
     "es/guias": ["guías para alimentar a tu bebé", "guías de lactancia y fórmula", "alimentación del bebé guía"],
+    **{CONFIG[_l]["guides"]["slug"]: CONFIG[_l]["guides"].get("queries", [CONFIG[_l]["guides"]["h1"]]) for _l in _i18n.LANGS if _l != "es"},
     "guides/vitamin-d-for-babies": ["vitamin D for babies", "baby vitamin D drops and formula", "infant vitamin D supplement guide"]
 }
 (ROOT / "seo").mkdir(exist_ok=True)
