@@ -156,7 +156,7 @@ KNOWLEDGE += [
         "faqs": [
             ("What is new in Feed Flow?", "Version 1.68.0, December 2026, brought a new Home, a night logged as one sleep with its wakings and an arc of the night, pausing nursing and pumping, #tags in comments, your own values for a formula and energy in kJ. Version 1.67.3, earlier in December, added sleep and diaper tracking."),
             ("Is Feed Flow coming to Android?", "Android is planned, without a date. Feed Flow began on iPhone because of the privacy and security of a record that can be sensitive."),
-            ("Will there be a professional edition?", "It is planned and being defined together with the professionals who test the app. There is no date or price yet. Today families share their baby report with a professional as a PDF."),
+            ("Will there be a professional edition?", "It is being defined together with the professionals who test the app. There is no date or price yet. Today families share their baby report with a professional as a PDF."),
             ("When will a planned feature be released?", "We do not give dates for features that are not in the App Store yet. This page is updated with every release."),
             ("How do I suggest a feature?", "Write to support@tryfeedflow.app or use the chat on the website. Every idea is written down, and what people ask for often shapes the order."),
         ],

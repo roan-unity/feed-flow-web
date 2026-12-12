@@ -147,7 +147,7 @@ PAGES = [
         "faqs": [
             ("When does FlowCast start predicting the next feed?", "After about four days of feeding history, FlowCast can begin showing likely windows from your baby's own logged rhythm. More consistent history gives it a clearer basis."),
             ("Can FlowCast notify me before the next feed?", "Yes. Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a quiet reminder before the next window. It stays silent overnight. It is a planning nudge, not an alarm you need to follow."),
-            ("Is FlowCast free?", "Logging is free. The next-feed time and the day-ahead view are part of Premium. Current options are shown in the App Store."),
+            ("Is FlowCast free?", "Logging is free, and so is the next feed window on Home once your baby's rhythm is learned. The rest of the day ahead, the 7-day forecast and the likely amounts are part of Premium. Current options are shown in the App Store."),
             ("Should I feed my baby only inside the FlowCast window?", "No. Always respond to your baby's cues and professional guidance. A predicted window is a useful estimate, not a rule or a medical recommendation.")
         ],
         "related": [("/formula-feeding", "Formula & smart meal planning"), ("/breastfeeding-pumping", "Breastfeeding & mixed feeding"), ("/baby-report", "Feeding & growth reports")]
