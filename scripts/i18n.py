@@ -7,13 +7,15 @@ content/i18n/<lang>.json holds everything that is not English. The English side 
 
 A translation entry carries "src", a short hash of the English text it was translated from. The build FAILS, naming
 every id, when an English entry has no translation or when the English changed after it was translated (stale).
-Adding a language is adding content/i18n/<lang>.json and a builder that reads it (es_pages.py is the pattern).
+The builder is scripts/lang_pages.py, one for every language; settings per language are in scripts/lang_config.py.
+Adding a language: TRANSLATING.md.
 
 Commands (run from the repo root):
   FF_I18N_CMD=status python3 scripts/build-content.py        list what is missing or stale for every language
   FF_I18N_CMD=stamp:es:sleep-tracker,android python3 scripts/build-content.py
         record that those ids now match the current English (do this only after translating them)
   FF_I18N_CMD=stamp:es:all    stamp everything (only to adopt a file you have read through)
+  FF_I18N_CMD=status:pt       the same list for a language that is not enabled yet (while its file is being written)
 FF_I18N_ALLOW_STALE=1 turns "stale" from an error into a warning (missing stays an error).
 """
 import hashlib
@@ -24,12 +26,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "content" / "i18n"
-LANGS = ("es",)  # languages that are built from DIR/<lang>.json and must be complete
+LANGS = ("es",)  # ENABLED languages: built from DIR/<lang>.json, and the build fails until each is complete
+TARGETS = ("es", "pt", "fr", "de", "it", "nl", "pl", "sv", "nb", "da", "fi")  # the app's own languages; enable one by moving it into LANGS
 
 # English pages that have no translated twin on purpose, or not yet. Exempt = never expected. Backlog = expected, warned about.
-EXEMPT_PREFIXES = ("compare", "tools/", "no/", "resources")  # compare/ has its own builder; tools live in tool_pages; /resources is es/guias
+EXEMPT_PREFIXES = ("tools/", "no/", "resources")  # tools live in tool_pages; /resources is the guides index each language builds itself
 EXEMPT_SLUGS = {"sv", "da", "de", "es", "fi", "fr", "it", "nl", "pl", "pt"}
-BACKLOG = {"es": {"guides/formula-safety", "guides/who-growth-percentiles", "guides/allergen-reaction-diary", "guides/vitamin-d-for-babies", "guides/should-you-use-a-feeding-tracker"}}
+BACKLOG = {}  # {lang: {English slugs}}: pages expected but not blocking the build yet (empty is the goal)
 
 
 def digest(*parts):
@@ -71,8 +74,6 @@ def english_sources(pages_en, questions, roadmap_items, qa_ui):
     for page in pages_en:
         if page.get("lang", "en") != "en" or page["slug"].startswith(EXEMPT_PREFIXES) or page["slug"] in EXEMPT_SLUGS:
             continue
-        if page.get("es_twin") or any(page["slug"] in later for later in BACKLOG.values()):
-            continue  # the long guides have their own Spanish set (article_pages.ES_ARTICLES); five more are on the backlog
         pages[page["slug"]] = page_source(page)
     return {
         "pages": pages,
@@ -82,14 +83,14 @@ def english_sources(pages_en, questions, roadmap_items, qa_ui):
     }
 
 
-def problems(lang, sources, legacy_pages=()):
-    """(missing, stale) lists of 'kind id' strings for one language. legacy_pages: English slugs translated outside the JSON."""
+def problems(lang, sources):
+    """(missing, stale) lists of 'kind id' strings for one language."""
     data = load(lang)
     missing, stale = [], []
     for kind, ids in sources.items():
         have = data.get(kind, {})
         for ident, src in ids.items():
-            if kind == "pages" and ident in legacy_pages:
+            if kind == "pages" and ident in BACKLOG.get(lang, ()):
                 continue
             if kind == "qa_ui":
                 entry = data.get("qa_ui")
@@ -106,18 +107,18 @@ def problems(lang, sources, legacy_pages=()):
     return missing, stale
 
 
-def check(sources, legacy_pages=()):
+def check(sources):
     """Called by the build. Exits with a clear message when a language is incomplete."""
     failed = False
     for lang in LANGS:
-        missing, stale = problems(lang, sources, legacy_pages)
+        missing, stale = problems(lang, sources)
         if os.environ.get("FF_I18N_ALLOW_STALE"):
             for item in stale:
                 print(f"i18n[{lang}] warning, English changed after translation: {item}")
             stale = []
         if missing or stale:
             failed = True
-            print(f"\ni18n[{lang}]: the build stops, the Spanish site would be out of step with the English one." if lang == "es" else f"\ni18n[{lang}]: the build stops.", file=sys.stderr)
+            print(f"\ni18n[{lang}]: the build stops, the {lang} site would be out of step with the English one.", file=sys.stderr)
             for item in missing:
                 print(f"  MISSING   {item}: no translation in content/i18n/{lang}.json", file=sys.stderr)
             for item in stale:
@@ -130,11 +131,11 @@ def check(sources, legacy_pages=()):
         sys.exit(2)
 
 
-def command(cmd, sources, legacy_pages=()):
+def command(cmd, sources):
     """FF_I18N_CMD handler: status | stamp:<lang>:<id,id|all>."""
-    if cmd == "status":
-        for lang in LANGS:
-            missing, stale = problems(lang, sources, legacy_pages)
+    if cmd == "status" or cmd.startswith("status:"):
+        for lang in (LANGS if cmd == "status" else cmd.split(":", 1)[1].split(",")):
+            missing, stale = problems(lang, sources)
             print(f"[{lang}] missing {len(missing)}, stale {len(stale)}")
             for item in missing:
                 print("  MISSING", item)

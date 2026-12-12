@@ -114,6 +114,7 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - Should you use a feeding tracker? (when it helps, when it adds pressure): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
 - How Long Can Breast Milk Sit Out? (The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, 6 months is best and 12 acceptable. Leftovers differ.): https://tryfeedflow.app/guides/breast-milk-storage
 - Combination Feeding: Breast Milk and Formula (How to combine breastfeeding and formula: when to start, how to swap feeds, what it does to milk supply and how to tell baby gets enough, per NHS and AAP.): https://tryfeedflow.app/guides/combination-feeding
+- How Accurate Is FlowCast? What Makes a Feed Prediction Reliable (How accurate FlowCast's next-feed predictions are, what makes them reliable, and when they are less sure. An honest answer from the dad who built Feed Flow.): https://tryfeedflow.app/guides/how-accurate-is-flowcast
 - How Much Formula Does a Baby Need? By Age (Typical formula amounts per feed and per day from birth to 12 months, in oz and ml, from the AAP, CDC and NHS, with signs of hunger, fullness and too little.): https://tryfeedflow.app/guides/how-much-formula-by-age
 - When to Introduce Allergens Like Peanut and Egg (What the AAP, CDC, NIAID and NHS say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.): https://tryfeedflow.app/guides/introducing-allergens
 - Is My Baby Eating Enough? Signs to Look For (Wet and dirty diapers, birth weight back by about two weeks, steady growth and a content baby. What the CDC, AAP, NHS and WHO say, and when to call.): https://tryfeedflow.app/guides/is-my-baby-eating-enough
@@ -144,10 +145,16 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Cuándo empezar alimentos sólidos con tu bebé: https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos
 - Cuánta fórmula necesita un bebé por edad: https://tryfeedflow.app/es/guias/cuanta-formula-por-edad
 - Cuánto dura la leche materna extraída: https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna
+- Diario de alérgenos y reacciones del bebé: qué anotar: https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos
 - Horario de alimentación del recién nacido: https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido
-- Introducir alérgenos al bebé: maní y huevo: https://tryfeedflow.app/es/guias/introducir-alergenos
+- Introducir alérgenos al bebé: cacahuate y huevo: https://tryfeedflow.app/es/guias/introducir-alergenos
 - Lactancia mixta: leche materna y fórmula: https://tryfeedflow.app/es/guias/lactancia-mixta
 - ¿Mi bebé come lo suficiente? Señales a observar: https://tryfeedflow.app/es/guias/mi-bebe-come-lo-suficiente
+- ¿Necesito una app para registrar las tomas del bebé? Una respuesta honesta: https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas
+- Percentiles de crecimiento del bebé de la OMS: peso, talla y cabeza: https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms
+- ¿Qué tan precisa es FlowCast? Qué hace confiable la predicción de una toma: https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast
+- Seguridad de la fórmula: preparación, conservación y temporizador: https://tryfeedflow.app/es/guias/seguridad-de-la-formula
+- Vitamina D para bebés: registra las gotas y la fórmula: https://tryfeedflow.app/es/guias/vitamina-d-para-bebes
 
 ## Páginas en español
 - Registro de fórmula y temporizador de biberón: https://tryfeedflow.app/es/alimentacion-con-formula

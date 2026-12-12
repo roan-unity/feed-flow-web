@@ -1,0 +1,54 @@
+{
+  "slug": "guides/how-accurate-is-flowcast",
+  "file": "guides/how-accurate-is-flowcast.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-11-26",
+  "title": "How Accurate Is FlowCast? What Makes a Feed Prediction Reliable",
+  "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, and when they are less sure. An honest answer from the dad who built Feed Flow.",
+  "eyebrow": "FlowCast predictions",
+  "h1": "How accurate is FlowCast?",
+  "intro": "Generally quite accurate. The longer answer comes down to two things: how complete your logging is, and how settled your baby's feeding pattern is. Here is what that means in practice.",
+  "image": "/screens/flowcast-360.webp",
+  "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "The FlowCast screen in Feed Flow showing the next likely feeding windows for the day.",
+  "faqs": [
+    [
+      "How long does FlowCast need before it is accurate?",
+      "It starts showing likely windows after about four days of logged feeds. It gets sharper as your baby settles into a fairly steady pattern and your log stays complete."
+    ],
+    [
+      "Does FlowCast work for breastfed babies?",
+      "Yes. It learns from the feeds you log, whether bottles or nursing, so it follows your own baby's rhythm."
+    ],
+    [
+      "Is FlowCast free?",
+      "The next-feed guide on Home is free. Premium adds the fuller day-ahead forecast and deeper planning tools. Current options are shown in the App Store."
+    ],
+    [
+      "Should I feed only inside the predicted window?",
+      "No. Always respond to your baby's cues and your health professional's guidance. A predicted window is a useful estimate to plan around, not a rule."
+    ]
+  ],
+  "related": [
+    [
+      "/breastfeeding-pumping",
+      "Breastfeeding & mixed feeding"
+    ],
+    [
+      "/guides/formula-safety",
+      "Formula preparation & storage"
+    ],
+    [
+      "/flowcast",
+      "FlowCast predictions"
+    ]
+  ],
+  "queries": [
+    "how accurate is FlowCast",
+    "next feed prediction accuracy",
+    "baby feeding prediction app accuracy"
+  ]
+}

@@ -774,6 +774,22 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/guides/how-accurate-is-flowcast",
+      "title": "How Accurate Is FlowCast? What Makes a Feed Prediction Reliable",
+      "intent": "FlowCast predictions",
+      "role": "guide",
+      "primaryQueries": [
+        "how accurate is FlowCast",
+        "next feed prediction accuracy",
+        "baby feeding prediction app accuracy"
+      ],
+      "relatedLinks": [
+        "/breastfeeding-pumping",
+        "/guides/formula-safety",
+        "/flowcast"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/guides/how-much-formula-by-age",
       "title": "How Much Formula Does a Baby Need? By Age | Feed Flow",
       "intent": "Formula amounts guide",
@@ -918,6 +934,306 @@
       ]
     },
     {
+      "url": "https://tryfeedflow.app/es/sueno-del-bebe",
+      "title": "Registro del sueño del bebé: siestas y noches junto a cada toma | Feed Flow",
+      "intent": "Registro del sueño",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de sueño del bebé app",
+        "app para registrar siestas y noches del bebé",
+        "app de sueño y tomas del bebé iPhone"
+      ],
+      "relatedLinks": [
+        "/es/registro-de-panales",
+        "/es/compartir-registro-de-tomas",
+        "/es/novedades-y-proximamente"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-panales",
+      "title": "Registro de pañales: mojados y sucios con un toque | Feed Flow",
+      "intent": "Registro de pañales",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de pañales del bebé app",
+        "cuántos pañales mojados al día recién nacido",
+        "app para contar pañales mojados y sucios"
+      ],
+      "relatedLinks": [
+        "/es/sueno-del-bebe",
+        "/es/salud-del-bebe",
+        "/es/lactancia-y-extraccion"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/flowcast",
+      "title": "FlowCast: predicción de la próxima toma y planificación de comidas | Feed Flow",
+      "intent": "Predicciones de FlowCast",
+      "role": "hub",
+      "primaryQueries": [
+        "app que predice la próxima toma del bebé",
+        "aviso de la próxima toma bebé",
+        "horario de tomas del bebé app"
+      ],
+      "relatedLinks": [
+        "/es/alimentacion-con-formula",
+        "/es/lactancia-y-extraccion",
+        "/es/informe-del-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/vitamina-d",
+      "title": "Registro de vitamina D: gotas y fórmula | Feed Flow",
+      "intent": "Registro de vitamina D",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de vitamina D del bebé",
+        "calculadora de vitamina D fórmula y gotas",
+        "app vitamina D bebé iPhone"
+      ],
+      "relatedLinks": [
+        "/es/guias/vitamina-d-para-bebes",
+        "/es/alimentacion-con-formula",
+        "/es/salud-del-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/cuenta-regresiva-del-biberon",
+      "title": "App con cuenta regresiva del biberón: ¿cuándo se preparó? | Feed Flow",
+      "intent": "Cuenta regresiva del biberón",
+      "role": "hub",
+      "primaryQueries": [
+        "app que avisa cuándo caduca el biberón de fórmula",
+        "temporizador de biberón pantalla de bloqueo",
+        "cuánto tiempo puede estar un biberón preparado app"
+      ],
+      "relatedLinks": [
+        "/es/guias/seguridad-de-la-formula",
+        "/es/alimentacion-con-formula",
+        "/es/compartir-registro-de-tomas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-lactancia-mixta",
+      "title": "Registro de lactancia mixta: pecho y fórmula juntos | Feed Flow",
+      "intent": "Registro de lactancia mixta",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de lactancia mixta app",
+        "app para pecho y fórmula juntos",
+        "app de lactancia mixta iPhone",
+        "registrar lactancia y biberones juntos"
+      ],
+      "relatedLinks": [
+        "/es/lactancia-y-extraccion",
+        "/es/cuenta-regresiva-del-biberon",
+        "/es/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/compartir-registro-de-tomas",
+      "title": "App del bebé que tu pareja y tú pueden usar a la vez | Feed Flow",
+      "intent": "Registro de tomas compartido",
+      "role": "hub",
+      "primaryQueries": [
+        "app del bebé para los dos papás",
+        "registro de tomas compartido",
+        "app del bebé sincronizada con mi pareja",
+        "app para compartir el registro del bebé con la niñera"
+      ],
+      "relatedLinks": [
+        "/es/registro-de-lactancia-mixta",
+        "/es/cuenta-regresiva-del-biberon",
+        "/es/informe-del-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/app-gratis-para-registrar-tomas",
+      "title": "App gratis para registrar las tomas del bebé en iPhone, sin anuncios | Feed Flow",
+      "intent": "App gratis de tomas",
+      "role": "hub",
+      "primaryQueries": [
+        "app gratis para registrar las tomas del bebé",
+        "app del bebé sin anuncios",
+        "app gratis de lactancia y fórmula",
+        "registro de tomas del bebé gratis iPhone"
+      ],
+      "relatedLinks": [
+        "/es/registro-de-lactancia-mixta",
+        "/es/comparar",
+        "/es/preguntas-frecuentes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-tomas-para-imprimir",
+      "title": "Registro de tomas del recién nacido para imprimir, gratis (PDF) | Feed Flow",
+      "intent": "Registro de tomas para imprimir",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de tomas del recién nacido para imprimir",
+        "tabla de alimentación del bebé para imprimir",
+        "registro de lactancia para imprimir pdf",
+        "formato de tomas y pañales del bebé"
+      ],
+      "relatedLinks": [
+        "/es/registro-de-lactancia-mixta",
+        "/es/cuenta-regresiva-del-biberon",
+        "/es/compartir-registro-de-tomas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/novedades-y-proximamente",
+      "title": "Hoja de ruta de Feed Flow: novedades y lo que viene",
+      "intent": "Hoja de ruta",
+      "role": "hub",
+      "primaryQueries": [
+        "hoja de ruta de Feed Flow",
+        "novedades de Feed Flow",
+        "Feed Flow para Android",
+        "actualizaciones de la app del bebé"
+      ],
+      "relatedLinks": [
+        "/es/para-profesionales",
+        "/es/preguntas-frecuentes",
+        "/es/sueno-del-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/para-profesionales",
+      "title": "Feed Flow para asesoras de lactancia y pediatras",
+      "intent": "Para profesionales",
+      "role": "hub",
+      "primaryQueries": [
+        "app de registro de tomas para asesoras de lactancia",
+        "registro de alimentación del bebé para pediatras",
+        "app para compartir el informe del bebé con el pediatra"
+      ],
+      "relatedLinks": [
+        "/es/informe-del-bebe",
+        "/es/novedades-y-proximamente",
+        "/es/preguntas-frecuentes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/alimentacion-con-formula",
+      "title": "Registro de fórmula y temporizador de biberón",
+      "intent": "Fórmula y biberón",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de biberones de fórmula",
+        "app temporizador de biberón",
+        "comparar marcas de fórmula para bebé",
+        "app para registrar tomas de fórmula"
+      ],
+      "relatedLinks": [
+        "/es/guias/seguridad-de-la-formula",
+        "/es/guias/vitamina-d-para-bebes",
+        "/es/lactancia-y-extraccion"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/crecimiento-y-desarrollo",
+      "title": "Crecimiento del bebé: percentiles de peso de la OMS",
+      "intent": "Crecimiento y desarrollo",
+      "role": "hub",
+      "primaryQueries": [
+        "seguimiento del crecimiento del bebé",
+        "app de curvas de crecimiento OMS",
+        "percentil de peso del bebé",
+        "app de talla y perímetro cefálico"
+      ],
+      "relatedLinks": [
+        "/es/guias/percentiles-de-crecimiento-de-la-oms",
+        "/es/salud-del-bebe",
+        "/es/solidos-y-alergenos"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/informe-del-bebe",
+      "title": "Informe del bebé en PDF: tomas, pañales, sueño y crecimiento | Feed Flow",
+      "intent": "Informes del bebé",
+      "role": "hub",
+      "primaryQueries": [
+        "informe de tomas del bebé en PDF",
+        "app de informe de alimentación y crecimiento",
+        "informe del bebé para el pediatra",
+        "informe de crecimiento OMS para bebés"
+      ],
+      "relatedLinks": [
+        "/es/crecimiento-y-desarrollo",
+        "/es/salud-del-bebe",
+        "/es/para-profesionales"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/lactancia-y-extraccion",
+      "title": "Registro de lactancia, extracción y lactancia mixta",
+      "intent": "Lactancia, extracción y lactancia mixta",
+      "role": "hub",
+      "primaryQueries": [
+        "app para registrar lactancia materna",
+        "registro de extracción de leche",
+        "app lactancia mixta",
+        "app para lactancia y fórmula"
+      ],
+      "relatedLinks": [
+        "/es/alimentacion-con-formula",
+        "/es/crecimiento-y-desarrollo",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/salud-del-bebe",
+      "title": "Salud del bebé: sueño, pañales, medicamentos y reacciones | Feed Flow",
+      "intent": "Registros de salud del bebé",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de medicamentos del bebé",
+        "app para registrar vacunas del bebé",
+        "app de salud del bebé",
+        "registro de reacciones y síntomas del bebé"
+      ],
+      "relatedLinks": [
+        "/es/sueno-del-bebe",
+        "/es/registro-de-panales",
+        "/es/guias/vitamina-d-para-bebes"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/solidos-y-alergenos",
+      "title": "Registro de sólidos, alérgenos y reacciones del bebé",
+      "intent": "Alimentos sólidos y alérgenos",
+      "role": "hub",
+      "primaryQueries": [
+        "app para registrar alérgenos del bebé",
+        "registro de alimentos sólidos para bebés",
+        "diario de reacciones alimentarias del bebé",
+        "registro de alergia al huevo en bebés"
+      ],
+      "relatedLinks": [
+        "/es/guias/diario-de-reacciones-a-alergenos",
+        "/es/salud-del-bebe",
+        "/es/crecimiento-y-desarrollo"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/preguntas-frecuentes",
+      "title": "Preguntas y respuestas sobre Feed Flow para mamás, papás y profesionales",
+      "intent": "Preguntas frecuentes",
+      "role": "hub",
+      "primaryQueries": [
+        "preguntas sobre Feed Flow",
+        "Feed Flow es gratis",
+        "app del bebé estresa a los papás",
+        "Feed Flow para Android"
+      ],
+      "relatedLinks": [
+        "/es/preguntas-frecuentes",
+        "/es/novedades-y-proximamente",
+        "/es/para-profesionales"
+      ]
+    },
+    {
       "url": "https://tryfeedflow.app/es/guias/agua-para-bebes",
       "title": "Agua para bebés: cuándo pueden tomarla | Feed Flow",
       "intent": "Guía de agua para bebés",
@@ -931,8 +1247,8 @@
       ],
       "relatedLinks": [
         "/es/guias/cuando-empezar-alimentos-solidos",
-        "/es/guias/cuanta-formula-por-edad",
-        "/es"
+        "/es/guias/seguridad-de-la-formula",
+        "/es/lactancia-y-extraccion"
       ]
     },
     {
@@ -948,9 +1264,9 @@
         "obligar al bebé a terminar el biberón"
       ],
       "relatedLinks": [
+        "/es/alimentacion-con-formula",
         "/es/guias/lactancia-mixta",
-        "/es/guias/mi-bebe-come-lo-suficiente",
-        "/es/guias/cuanta-formula-por-edad"
+        "/es/guias/mi-bebe-come-lo-suficiente"
       ]
     },
     {
@@ -966,9 +1282,9 @@
         "qué hacer si no encuentro fórmula para mi bebé"
       ],
       "relatedLinks": [
-        "/es/guias/cuanta-formula-por-edad",
-        "/es/guias/lactancia-mixta",
-        "/es"
+        "/es/alimentacion-con-formula",
+        "/es/guias/seguridad-de-la-formula",
+        "/es/salud-del-bebe"
       ]
     },
     {
@@ -986,7 +1302,7 @@
       "relatedLinks": [
         "/es/guias/introducir-alergenos",
         "/es/guias/agua-para-bebes",
-        "/es"
+        "/es/solidos-y-alergenos"
       ]
     },
     {
@@ -1002,7 +1318,7 @@
         "máximo de fórmula al día bebé"
       ],
       "relatedLinks": [
-        "/es",
+        "/es/alimentacion-con-formula",
         "/es/guias/mi-bebe-come-lo-suficiente",
         "/es/guias/horario-de-alimentacion-del-recien-nacido"
       ]
@@ -1020,9 +1336,9 @@
         "se puede volver a usar la leche materna que sobró"
       ],
       "relatedLinks": [
-        "/es",
+        "/es/cuenta-regresiva-del-biberon",
         "/es/guias/lactancia-mixta",
-        "/es/guias/alimentacion-con-biberon-pausada"
+        "/es/guias/seguridad-de-la-formula"
       ]
     },
     {
@@ -1038,27 +1354,27 @@
         "recién nacido quiere comer cada hora"
       ],
       "relatedLinks": [
+        "/es/flowcast",
         "/es/guias/cuanta-formula-por-edad",
-        "/es/guias/mi-bebe-come-lo-suficiente",
-        "/es"
+        "/es/guias/mi-bebe-come-lo-suficiente"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/guias/introducir-alergenos",
-      "title": "Introducir alérgenos al bebé: maní y huevo | Feed Flow",
+      "title": "Introducir alérgenos al bebé: cacahuate y huevo | Feed Flow",
       "intent": "Guía para introducir alérgenos",
       "role": "guide",
       "primaryQueries": [
-        "cuándo darle maní a mi bebé",
+        "cuándo darle cacahuate a mi bebé",
         "cómo introducir el huevo al bebé",
         "a qué edad dar alérgenos al bebé",
-        "bebé con eccema y maní",
+        "bebé con eccema y cacahuate",
         "señales de alergia en bebé después de un alimento nuevo"
       ],
       "relatedLinks": [
+        "/es/guias/diario-de-reacciones-a-alergenos",
         "/es/guias/cuando-empezar-alimentos-solidos",
-        "/es/guias/mi-bebe-come-lo-suficiente",
-        "/es"
+        "/es/solidos-y-alergenos"
       ]
     },
     {
@@ -1074,9 +1390,9 @@
         "cómo empezar la lactancia mixta"
       ],
       "relatedLinks": [
-        "/es/guias/mi-bebe-come-lo-suficiente",
-        "/es/guias/alimentacion-con-biberon-pausada",
-        "/es"
+        "/es/registro-de-lactancia-mixta",
+        "/es/lactancia-y-extraccion",
+        "/es/guias/mi-bebe-come-lo-suficiente"
       ]
     },
     {
@@ -1093,22 +1409,8 @@
       ],
       "relatedLinks": [
         "/es/guias/horario-de-alimentacion-del-recien-nacido",
-        "/es/guias/cuanta-formula-por-edad",
-        "/es"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/guias",
-      "title": "Guías para alimentar a tu bebé | Feed Flow",
-      "intent": "Guías en español",
-      "role": "hub",
-      "primaryQueries": [
-        "guías para alimentar a tu bebé",
-        "guías de lactancia y fórmula",
-        "alimentación del bebé guía"
-      ],
-      "relatedLinks": [
-        "/es"
+        "/es/guias/percentiles-de-crecimiento-de-la-oms",
+        "/es/informe-del-bebe"
       ]
     },
     {
@@ -1239,303 +1541,113 @@
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/sueno-del-bebe",
-      "title": "Registro del sueño del bebé: siestas y noches junto a cada toma | Feed Flow",
-      "intent": "Registro del sueño",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/seguridad-de-la-formula",
+      "title": "Seguridad de la fórmula: preparación, conservación y temporizador | Feed Flow",
+      "intent": "Guía de seguridad de la fórmula",
+      "role": "guide",
       "primaryQueries": [
-        "registro de sueño del bebé app",
-        "app para registrar siestas y noches del bebé",
-        "app de sueño y tomas del bebé iPhone"
+        "cuánto tiempo puede estar fuera la fórmula",
+        "cuánto dura un biberón de fórmula preparado",
+        "seguridad de la fórmula para bebés"
       ],
       "relatedLinks": [
-        "/es/registro-de-panales",
-        "/es/compartir-registro-de-tomas",
-        "/es/novedades-y-proximamente"
+        "/es/alimentacion-con-formula",
+        "/es/guias/vitamina-d-para-bebes",
+        "/es/guias"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/registro-de-panales",
-      "title": "Registro de pañales: mojados y sucios con un toque | Feed Flow",
-      "intent": "Registro de pañales",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms",
+      "title": "Percentiles de crecimiento del bebé de la OMS: peso, talla y cabeza | Feed Flow",
+      "intent": "Guía de crecimiento de la OMS",
+      "role": "guide",
       "primaryQueries": [
-        "registro de pañales del bebé app",
-        "cuántos pañales mojados al día recién nacido",
-        "app para contar pañales mojados y sucios"
+        "qué significa el percentil de peso del bebé",
+        "percentiles de crecimiento de la OMS bebé",
+        "percentil del perímetro de la cabeza explicado"
       ],
       "relatedLinks": [
-        "/es/sueno-del-bebe",
+        "/es/crecimiento-y-desarrollo",
         "/es/salud-del-bebe",
-        "/es/lactancia-y-extraccion"
+        "/es/guias"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/flowcast",
-      "title": "FlowCast: predicción de la próxima toma y planificación de comidas | Feed Flow",
-      "intent": "Predicciones de FlowCast",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos",
+      "title": "Diario de alérgenos y reacciones del bebé: qué anotar | Feed Flow",
+      "intent": "Guía de alérgenos y reacciones",
+      "role": "guide",
       "primaryQueries": [
-        "app que predice la próxima toma del bebé",
-        "aviso de la próxima toma bebé",
-        "horario de tomas del bebé app"
+        "diario de reacciones a alérgenos del bebé",
+        "reacción del bebé después del huevo",
+        "qué anotar si mi bebé tiene una reacción a un alimento"
       ],
       "relatedLinks": [
-        "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion",
-        "/es/informe-del-bebe"
+        "/es/solidos-y-alergenos",
+        "/es/salud-del-bebe",
+        "/es/guias"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/vitamina-d",
-      "title": "Registro de vitamina D: gotas y fórmula | Feed Flow",
-      "intent": "Registro de vitamina D",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/vitamina-d-para-bebes",
+      "title": "Vitamina D para bebés: registra las gotas y la fórmula | Feed Flow",
+      "intent": "Guía de registro de vitamina D",
+      "role": "guide",
       "primaryQueries": [
-        "registro de vitamina D del bebé",
-        "calculadora de vitamina D fórmula y gotas",
-        "app vitamina D bebé iPhone"
+        "vitamina D para bebés",
+        "gotas de vitamina D y fórmula para bebé",
+        "guía de suplemento de vitamina D en bebés"
       ],
       "relatedLinks": [
-        "/guides/vitamin-d-for-babies",
+        "/es/salud-del-bebe",
         "/es/alimentacion-con-formula",
-        "/es/salud-del-bebe"
+        "/es/guias"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/cuenta-regresiva-del-biberon",
-      "title": "App con cuenta regresiva del biberón: ¿cuándo se preparó? | Feed Flow",
-      "intent": "Cuenta regresiva del biberón",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas",
+      "title": "¿Necesito una app para registrar las tomas del bebé? Una respuesta honesta | Feed Flow",
+      "intent": "¿Registrar las tomas?",
+      "role": "guide",
       "primaryQueries": [
-        "app que avisa cuándo caduca el biberón de fórmula",
-        "temporizador de biberón pantalla de bloqueo",
-        "cuánto tiempo puede estar un biberón preparado app"
-      ],
-      "relatedLinks": [
-        "/guides/formula-safety",
-        "/es/alimentacion-con-formula",
-        "/es/compartir-registro-de-tomas"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/registro-de-lactancia-mixta",
-      "title": "Registro de lactancia mixta: pecho y fórmula juntos | Feed Flow",
-      "intent": "Registro de lactancia mixta",
-      "role": "hub",
-      "primaryQueries": [
-        "registro de lactancia mixta app",
-        "app para pecho y fórmula juntos",
-        "app de lactancia mixta iPhone",
-        "registrar lactancia y biberones juntos"
+        "necesito una app para registrar las tomas del bebé",
+        "app para registrar tomas ansiedad",
+        "es necesario anotar las tomas del bebé"
       ],
       "relatedLinks": [
         "/es/lactancia-y-extraccion",
-        "/es/cuenta-regresiva-del-biberon",
+        "/es/guias/seguridad-de-la-formula",
         "/es/flowcast"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/compartir-registro-de-tomas",
-      "title": "App del bebé que tu pareja y tú pueden usar a la vez | Feed Flow",
-      "intent": "Registro de tomas compartido",
-      "role": "hub",
+      "url": "https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast",
+      "title": "¿Qué tan precisa es FlowCast? Qué hace confiable la predicción de una toma | Feed Flow",
+      "intent": "Predicciones de FlowCast",
+      "role": "guide",
       "primaryQueries": [
-        "app del bebé para los dos papás",
-        "registro de tomas compartido",
-        "app del bebé sincronizada con mi pareja",
-        "app para compartir el registro del bebé con la niñera"
+        "qué tan precisa es FlowCast",
+        "precisión de la predicción de la próxima toma",
+        "app que predice la próxima toma del bebé"
       ],
       "relatedLinks": [
-        "/es/registro-de-lactancia-mixta",
-        "/es/cuenta-regresiva-del-biberon",
-        "/es/informe-del-bebe"
+        "/es/lactancia-y-extraccion",
+        "/es/guias/seguridad-de-la-formula",
+        "/es/flowcast"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/app-gratis-para-registrar-tomas",
-      "title": "App gratis para registrar las tomas del bebé en iPhone, sin anuncios | Feed Flow",
-      "intent": "App gratis de tomas",
+      "url": "https://tryfeedflow.app/es/guias",
+      "title": "Guías para alimentar a tu bebé | Feed Flow",
+      "intent": "Guías en español",
       "role": "hub",
       "primaryQueries": [
-        "app gratis para registrar las tomas del bebé",
-        "app del bebé sin anuncios",
-        "app gratis de lactancia y fórmula",
-        "registro de tomas del bebé gratis iPhone"
+        "guías para alimentar a tu bebé",
+        "guías de lactancia y fórmula",
+        "alimentación del bebé guía"
       ],
       "relatedLinks": [
-        "/es/registro-de-lactancia-mixta",
-        "/es/comparar",
-        "/es/preguntas-frecuentes"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/registro-de-tomas-para-imprimir",
-      "title": "Registro de tomas del recién nacido para imprimir, gratis (PDF) | Feed Flow",
-      "intent": "Registro de tomas para imprimir",
-      "role": "hub",
-      "primaryQueries": [
-        "registro de tomas del recién nacido para imprimir",
-        "tabla de alimentación del bebé para imprimir",
-        "registro de lactancia para imprimir pdf",
-        "formato de tomas y pañales del bebé"
-      ],
-      "relatedLinks": [
-        "/es/registro-de-lactancia-mixta",
-        "/es/cuenta-regresiva-del-biberon",
-        "/es/compartir-registro-de-tomas"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/novedades-y-proximamente",
-      "title": "Hoja de ruta de Feed Flow: novedades y lo que viene",
-      "intent": "Hoja de ruta",
-      "role": "hub",
-      "primaryQueries": [
-        "hoja de ruta de Feed Flow",
-        "novedades de Feed Flow",
-        "Feed Flow para Android",
-        "actualizaciones de la app del bebé"
-      ],
-      "relatedLinks": [
-        "/es/para-profesionales",
-        "/es/preguntas-frecuentes",
-        "/es/sueno-del-bebe"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/para-profesionales",
-      "title": "Feed Flow para asesoras de lactancia y pediatras",
-      "intent": "Para profesionales",
-      "role": "hub",
-      "primaryQueries": [
-        "app de registro de tomas para asesoras de lactancia",
-        "registro de alimentación del bebé para pediatras",
-        "app para compartir el informe del bebé con el pediatra"
-      ],
-      "relatedLinks": [
-        "/es/informe-del-bebe",
-        "/es/novedades-y-proximamente",
-        "/es/preguntas-frecuentes"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/alimentacion-con-formula",
-      "title": "Registro de fórmula y temporizador de biberón",
-      "intent": "Fórmula y biberón",
-      "role": "hub",
-      "primaryQueries": [
-        "registro de biberones de fórmula",
-        "app temporizador de biberón",
-        "comparar marcas de fórmula para bebé",
-        "app para registrar tomas de fórmula"
-      ],
-      "relatedLinks": [
-        "/guides/formula-safety",
-        "/guides/vitamin-d-for-babies",
-        "/es/lactancia-y-extraccion"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/crecimiento-y-desarrollo",
-      "title": "Crecimiento del bebé: percentiles de peso de la OMS",
-      "intent": "Crecimiento y desarrollo",
-      "role": "hub",
-      "primaryQueries": [
-        "seguimiento del crecimiento del bebé",
-        "app de curvas de crecimiento OMS",
-        "percentil de peso del bebé",
-        "app de talla y perímetro cefálico"
-      ],
-      "relatedLinks": [
-        "/guides/who-growth-percentiles",
-        "/es/salud-del-bebe",
-        "/es/solidos-y-alergenos"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/informe-del-bebe",
-      "title": "Informe del bebé en PDF: tomas, pañales, sueño y crecimiento | Feed Flow",
-      "intent": "Informes del bebé",
-      "role": "hub",
-      "primaryQueries": [
-        "informe de tomas del bebé en PDF",
-        "app de informe de alimentación y crecimiento",
-        "informe del bebé para el pediatra",
-        "informe de crecimiento OMS para bebés"
-      ],
-      "relatedLinks": [
-        "/es/crecimiento-y-desarrollo",
-        "/es/salud-del-bebe",
-        "/es/para-profesionales"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/lactancia-y-extraccion",
-      "title": "Registro de lactancia, extracción y lactancia mixta",
-      "intent": "Lactancia, extracción y lactancia mixta",
-      "role": "hub",
-      "primaryQueries": [
-        "app para registrar lactancia materna",
-        "registro de extracción de leche",
-        "app lactancia mixta",
-        "app para lactancia y fórmula"
-      ],
-      "relatedLinks": [
-        "/es/alimentacion-con-formula",
-        "/es/crecimiento-y-desarrollo",
-        "/ambassador"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/salud-del-bebe",
-      "title": "Salud del bebé: sueño, pañales, medicamentos y reacciones | Feed Flow",
-      "intent": "Registros de salud del bebé",
-      "role": "hub",
-      "primaryQueries": [
-        "registro de medicamentos del bebé",
-        "app para registrar vacunas del bebé",
-        "app de salud del bebé",
-        "registro de reacciones y síntomas del bebé"
-      ],
-      "relatedLinks": [
-        "/es/sueno-del-bebe",
-        "/es/registro-de-panales",
-        "/guides/vitamin-d-for-babies"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/solidos-y-alergenos",
-      "title": "Registro de sólidos, alérgenos y reacciones del bebé",
-      "intent": "Alimentos sólidos y alérgenos",
-      "role": "hub",
-      "primaryQueries": [
-        "app para registrar alérgenos del bebé",
-        "registro de alimentos sólidos para bebés",
-        "diario de reacciones alimentarias del bebé",
-        "registro de alergia al huevo en bebés"
-      ],
-      "relatedLinks": [
-        "/guides/allergen-reaction-diary",
-        "/es/salud-del-bebe",
-        "/es/crecimiento-y-desarrollo"
-      ]
-    },
-    {
-      "url": "https://tryfeedflow.app/es/preguntas-frecuentes",
-      "title": "Preguntas y respuestas sobre Feed Flow para mamás, papás y profesionales",
-      "intent": "Preguntas frecuentes",
-      "role": "hub",
-      "primaryQueries": [
-        "preguntas sobre Feed Flow",
-        "Feed Flow es gratis",
-        "app del bebé estresa a los papás",
-        "Feed Flow para Android"
-      ],
-      "relatedLinks": [
-        "/es/preguntas-frecuentes",
-        "/es/novedades-y-proximamente",
-        "/es/para-profesionales"
+        "/es"
       ]
     },
     {

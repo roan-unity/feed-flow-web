@@ -3,6 +3,12 @@ from pathlib import Path
 from html import escape
 import json
 import re
+import sys as _sys0
+from pathlib import Path as _P
+
+_sys0.path.insert(0, str(_P(__file__).resolve().parent))
+from lang_config import CONFIG  # per-language settings of the translation engine
+ENGINE_HAS_GUIDES = {}  # lang -> True once that language has a translated guides index (fills the footer link)
 
 ROOT = Path(__file__).resolve().parents[1]
 APP_STORE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045&ct=website_content&mt=8"
@@ -365,14 +371,14 @@ MENU_GROUPS_NB = [
 def header(active, lang="en", en_twin="/"):
     t = L[lang]
     nb = lang == "nb"
-    es = lang == "es"
+    conf = CONFIG.get(lang)  # languages built by the translation engine (scripts/lang_config.py)
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
-    items = DESKTOP_NAV_NB if nb else [(k, u.replace("{en}", en_twin), l) for k, u, l in DESKTOP_NAV_ES] if es else [(k, en_twin if k == "en" else u, l) for k, u, l in NAV[lang]] if lang in NAV else DESKTOP_NAV
+    items = DESKTOP_NAV_NB if nb else [(k, u.replace("{en}", en_twin), l) for k, u, l in conf["nav"]] if conf else [(k, en_twin if k == "en" else u, l) for k, u, l in NAV[lang]] if lang in NAV else DESKTOP_NAV
     desktop = "".join(f'<a href="{url}"{(" aria-current=\"page\"" if key == active else "")}>{label}</a>' for key, url, label in items)
-    if lang in NAV and not nb and not es:
+    if lang in NAV and not nb and not conf:
         mobile = "".join(f'<a href="{url}">{label}<span aria-hidden="true">→</span></a>' for _, url, label in items)
     else:
-        menu_groups = MENU_GROUPS_NB if nb else [(title, [(u.replace("{en}", en_twin), l) for u, l in links]) for title, links in MENU_GROUPS_ES] if es else MENU_GROUPS
+        menu_groups = MENU_GROUPS_NB if nb else [(title, [(u.replace("{en}", en_twin), l) for u, l in links]) for title, links in conf["menu_groups"]] if conf else MENU_GROUPS
         groups = "".join(f'<div class="menu-group"><p class="menu-h">{title}</p>' + "".join(f'<a href="{url}">{label.replace("&", "&amp;")}</a>' for url, label in links) + "</div>" for title, links in menu_groups)
         note = f'<p class="menu-note">{NB_NOTE}</p>' if nb else ""
         mobile = f'<div class="menu-groups">{groups}</div>{note}'
@@ -380,7 +386,7 @@ def header(active, lang="en", en_twin="/"):
         store_header, store_menu = (APP_STORE.replace("ct=website_content", f"ct=website_no_{slot}") for slot in ("header", "mobile_menu"))
     else:
         store_header, store_menu = store.replace("website_content", "website_header"), store.replace("website_content", "website_mobile_menu")
-    nav_label, mobile_label, theme_label = ("Hovednavigasjon", "Mobilmeny", "Bruk mørkt tema") if nb else ("Navegación principal", "Menú móvil", "Usar tema oscuro") if es else (t["nav_label"], t["mobile_label"], t["theme_dark"]) if "theme_dark" in t else ("Primary navigation", "Mobile navigation", "Use dark theme")
+    nav_label, mobile_label, theme_label = ("Hovednavigasjon", "Mobilmeny", "Bruk mørkt tema") if nb else conf["aria"] if conf else (t["nav_label"], t["mobile_label"], t["theme_dark"]) if "theme_dark" in t else ("Primary navigation", "Mobile navigation", "Use dark theme")
     # site.js flips the theme and menu labels on a tap; these attributes give it the page's own language.
     switch_labels = f' data-label-dark="{t["theme_dark"]}" data-label-light="{t["theme_light"]}"' if "theme_dark" in t else ""
     menu_labels = f' data-label-open="{t["menu"]}" data-label-close="{t["menu_close"]}"' if "menu_close" in t else ""
@@ -422,8 +428,9 @@ def footer(lang="en", twins=None):
         learn.insert(0, ("/no/matingslogg", "Matingslogg for amming og flaske"))
     if pdf:
         learn.insert(6, pdf)
-    if lang == "es" and ES_INDEX:
-        learn.insert(0, ("/es/guias", "Guías"))
+    conf = CONFIG.get(lang)
+    if conf and ENGINE_HAS_GUIDES.get(lang):
+        learn.insert(0, ("/" + conf["guides"]["slug"], conf["guides"]["label"]))
     if lang == "fr":
         learn = [FT_FR_CALC if url == "/tools/baby-growth-percentile-calculator" else (url, label) for url, label in learn]
     columns = [
@@ -433,13 +440,13 @@ def footer(lang="en", twins=None):
     ]
     nb = lang == "nb"
     fr = lang == "fr"
-    headings = FT_NB_HEADINGS if nb else FT_ES_HEADINGS if lang == "es" else FT_FR_HEADINGS if fr else FT_HEADINGS
+    headings = FT_NB_HEADINGS if nb else conf["footer_headings"] if conf else FT_FR_HEADINGS if fr else FT_HEADINGS
     if fr:
         columns = [(key, [(url, FT_FR_LABELS.get(label, label)) for url, label in items]) for key, items in columns]
         icons = icons.replace("aria-label=\"Feed Flow on ", "aria-label=\"Feed Flow sur ").replace("Feed Flow Parents on Reddit", "Feed Flow Parents sur Reddit")
-    if lang == "es":
-        columns = [(key, [FT_ES.get(url, (url, label)) for url, label in items]) for key, items in columns]
-        icons = icons.replace("aria-label=\"Feed Flow on ", "aria-label=\"Feed Flow en ").replace("Feed Flow Parents on Reddit", "Feed Flow Parents en Reddit")
+    if conf:
+        columns = [(key, [conf["footer_map"].get(url, (url, conf["footer_labels"].get(label, label))) for url, label in items]) for key, items in columns]
+        icons = icons.replace("aria-label=\"Feed Flow on ", "aria-label=\"" + conf["footer_social"][1]).replace("Feed Flow Parents on Reddit", conf["footer_social"][2])
     if nb:
         blurb = FT_NB_BLURB
         columns = [(key, [(url, FT_NB_LABELS.get(label, label)) for url, label in items]) for key, items in columns]
@@ -447,7 +454,7 @@ def footer(lang="en", twins=None):
     cols = "".join(f'<nav class="ft-col" aria-labelledby="ft-h-{key}"><h2 class="ft-h" id="ft-h-{key}">{headings[key]}</h2><ul>' + "".join(f'<li><a href="{url}">{label}</a></li>' for url, label in items) + '</ul></nav>' for key, items in columns)
     lang_items = "".join(f'<li><a href="{(twins or {}).get(code, path)}" hreflang="{code}" lang="{code}">{name}</a></li>' for path, name, code, _ in LANGS)
     cols += f'<nav class="ft-col" aria-labelledby="ft-h-languages"><h2 class="ft-h" id="ft-h-languages">{headings["languages"]}</h2><ul>{lang_items}</ul></nav>'
-    return f'''<footer class="ft" id="support"><div class="wrap"><div class="ft-inner"><div class="ft-left">{wordmark()}<p>{blurb}</p><a class="ft-mail" href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a><nav class="social-list" aria-label="{"Feed Flow i sosiale medier" if nb else "Feed Flow en redes sociales" if lang == "es" else "Feed Flow sur les réseaux sociaux" if fr else "Feed Flow on social media"}">{icons}</nav></div><div class="ft-cols">{cols}</div></div>{f'<p class="ft-note">{NB_NOTE}</p>' if nb else f'<p class="ft-note">{FT_FR_NOTE}</p>' if fr else ""}<div class="ft-bottom">&copy; 2026 Feed Flow!</div></div></footer>'''
+    return f'''<footer class="ft" id="support"><div class="wrap"><div class="ft-inner"><div class="ft-left">{wordmark()}<p>{blurb}</p><a class="ft-mail" href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a><nav class="social-list" aria-label="{"Feed Flow i sosiale medier" if nb else conf["footer_social"][0] if conf else "Feed Flow sur les réseaux sociaux" if fr else "Feed Flow on social media"}">{icons}</nav></div><div class="ft-cols">{cols}</div></div>{f'<p class="ft-note">{NB_NOTE}</p>' if nb else f'<p class="ft-note">{FT_FR_NOTE}</p>' if fr else ""}<div class="ft-bottom">&copy; 2026 Feed Flow!</div></div></footer>'''
 
 
 def schema(page):
@@ -466,23 +473,30 @@ def schema(page):
     }
     citations.update(ARTICLE_CITATIONS)
     citations.update(TOOL_CITATIONS)
-    if page["slug"] in citations:
+    if page.get("citations"):
+        webpage["citation"] = page["citations"]
+    elif page["slug"] in citations:
         webpage["citation"] = citations[page["slug"]]
+    elif page.get("lang_page") and page.get("translation_of") in citations:
+        webpage["citation"] = citations[page["translation_of"]]  # same sources as the English page unless the translation names its own
     if page.get("guide"):
         webpage["lastReviewed"] = page["date"] if page.get("article") or page.get("tool") else "2026-11-12"
-    if page.get("lang") == "es" and (page.get("guide") or page.get("es_index")):
-        crumbs = [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app/es"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://tryfeedflow.app/es/guias"}]
+    conf = CONFIG.get(page.get("ui", page.get("lang", "en")))
+    if conf and (page.get("guide") or page.get("lang_index")):
+        guides_label, guides_url = conf["crumb_guides"], "https://tryfeedflow.app/" + conf["guides"]["slug"]
+        crumbs = [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app" + conf["home"]}, {"@type": "ListItem", "position": 2, "name": guides_label, "item": guides_url}]
         if page.get("guide"):
             crumbs.append({"@type": "ListItem", "position": 3, "name": page["eyebrow"], "item": url})
         else:
-            crumbs = crumbs[:1] + [{"@type": "ListItem", "position": 2, "name": "Guías", "item": url}]
+            crumbs = crumbs[:1] + [{"@type": "ListItem", "position": 2, "name": guides_label, "item": url}]
         graph = [webpage, {"@type": "BreadcrumbList", "itemListElement": crumbs}]
     elif page.get("home"):
         graph = [webpage, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app" + page["home"]}, {"@type": "ListItem", "position": 2, "name": page["eyebrow"], "item": url}]}]
-    elif page.get("es_page"):
-        crumbs = [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app/es"}]
-        if page.get("compare") and page["slug"] != "es/comparar":
-            crumbs.append({"@type": "ListItem", "position": 2, "name": "Comparar apps", "item": "https://tryfeedflow.app/es/comparar"})
+    elif page.get("lang_page"):
+        conf = CONFIG[page["lang_page"]]
+        crumbs = [{"@type": "ListItem", "position": 1, "name": "Feed Flow", "item": "https://tryfeedflow.app" + conf["home"]}]
+        if page.get("compare") and page["slug"] != conf["compare_slug"]:
+            crumbs.append({"@type": "ListItem", "position": 2, "name": conf["crumb_compare"], "item": "https://tryfeedflow.app/" + conf["compare_slug"]})
         crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": page["eyebrow"], "item": url})
         graph = [webpage, {"@type": "BreadcrumbList", "itemListElement": crumbs}]
     else:
@@ -505,8 +519,9 @@ def render(page):
     t = L[lang]
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
     url = "https://tryfeedflow.app/" + page["slug"]
-    en_twin = "/" + page["translation_of"] if html_lang in ("es", "fr") and page.get("translation_of") else "/"
-    twins = page.get("twins") or ({"en": en_twin, "es": "/" + page["slug"]} if en_twin != "/" else {"es": page["es_twin"]} if page.get("es_twin") else None)
+    conf = CONFIG.get(lang)
+    en_twin = "/" + page["translation_of"] if (html_lang == "fr" or conf) and page.get("translation_of") else "/"
+    twins = page.get("twins") or ({"en": en_twin, "fr": "/" + page["slug"]} if en_twin != "/" else {"es": page["es_twin"]} if page.get("es_twin") else None)
     hreflang = "".join(f'<link rel="alternate" hreflang="{code}" href="{href}">' for code, href in page.get("hreflang", []))
     faqs = ""
     if page["faqs"]:
@@ -514,14 +529,14 @@ def render(page):
         faqs = f'<section id="faq"><h2>{t['faq']}</h2><div class="faq-list">{details}</div></section>'
     related = "".join(f'<a class="resource-card" href="{link}"><span class="tag">{t['explore']}</span><h3>{escape(label)}</h3>{icon("arrow")}</a>' for link, label in page["related"])
     aside_links = "".join(f'<a href="{link}">{escape(label)} →</a>' for link, label in page["related"])
-    if html_lang == "es" and (page.get("guide") or page.get("es_index")):
-        guide_crumb = '<a href="/es/guias">Guías</a><span>/</span>' if page.get("guide") else ""
-        home_url = "/es"
+    if conf:
+        guide_crumb = (f'<a href="/{conf["guides"]["slug"]}">{conf["crumb_guides"]}</a><span>/</span>' if page.get("guide") else "") if (page.get("guide") or page.get("lang_index")) else ""
+        home_url = conf["home"]
     else:
-        home_url = page.get("home") or ("/no" if html_lang == "nb" else "/es" if html_lang == "es" else "/")
+        home_url = page.get("home") or ("/no" if html_lang == "nb" else "/")
     hero = page.get("hero")
     og_image, og_height = ("https://tryfeedflow.app" + hero, 670) if hero else ("https://tryfeedflow.app/og.png", 630)
-    og_alt = escape(page["og_alt"], quote=True) if page.get("og_alt") else escape(page.get("hero_alt", ""), quote=True) if hero else ("Cuatro pantallas reales de Feed Flow: cuenta regresiva del biberón, FlowCast, vitamina D y un informe de alimentación y crecimiento" if html_lang == "es" else t["og_alt"] if "og_alt" in t else "Four real Feed Flow screens: bottle countdown, FlowCast, vitamin D tracking and a feeding and growth report")
+    og_alt = escape(page["og_alt"], quote=True) if page.get("og_alt") else escape(page.get("hero_alt", ""), quote=True) if hero else (conf["og_alt"] if conf else t["og_alt"] if "og_alt" in t else "Four real Feed Flow screens: bottle countdown, FlowCast, vitamin D tracking and a feeding and growth report")
     hero_figure = ""
     if hero:
         small = hero[: -len("-1200.webp")] + "-800.webp"
@@ -540,7 +555,7 @@ def render(page):
             body_html = body_html[:at] + in_body + body_html[at:]
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
         minutes = max(2, round(words / 220))
-        guide_meta = (f'<p class="guide-meta"><span>Actualizado en noviembre de 2026</span><span>{minutes} min de lectura</span><span>Cada dato enlaza a su fuente</span></p>' if html_lang == "es"
+        guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0]}</span><span>{conf["guide_meta"][1].format(n=minutes)}</span><span>{conf["guide_meta"][2]}</span></p>' if conf
                       else f'<p class="guide-meta"><span>Updated November 2026</span><span>{minutes} min read</span><span>Every figure links to its source</span></p>')
     else:
         lead_figure = shot_figure.replace("{prio}", 'fetchpriority="high"')
@@ -548,7 +563,7 @@ def render(page):
     closing_btn = f'<a class="btn btn-primary" href="{store.replace('website_content','website_closing')}">{icon('apple','apple')}{t['download']}</a>'
     if page.get("guide"):
         closing_btn = f'<div class="cta-actions">{closing_btn}{qr_block("website_qr_tool" if page.get("tool") else "website_qr_guide", html_lang)}</div>'
-    guide_crumb = guide_crumb if (html_lang == "es" and (page.get("guide") or page.get("es_index"))) else '' if page.get("home") else '<a href="/resources">Guides</a><span>/</span>' if page.get("guide") else ('<a href="/es/comparar">Comparar apps</a><span>/</span>' if page.get("es_page") and page.get("compare") and page["slug"] != "es/comparar" else '<a href="/compare">Compare apps</a><span>/</span>' if page.get("compare") and not page.get("es_page") and page["slug"] != "compare" else '')
+    guide_crumb = guide_crumb if (conf and (page.get("guide") or page.get("lang_index"))) else '' if page.get("home") else '<a href="/resources">Guides</a><span>/</span>' if page.get("guide") else (f'<a href="/{conf["compare_slug"]}">{conf["crumb_compare"]}</a><span>/</span>' if conf and page.get("compare") and page["slug"] != conf["compare_slug"] else '<a href="/compare">Compare apps</a><span>/</span>' if page.get("compare") and not conf and page["slug"] != "compare" else '')
     return f'''<!DOCTYPE html>
 <html lang="{html_lang}" data-theme="light"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="apple-itunes-app" content="app-id=6782075454">
@@ -571,7 +586,7 @@ from question_pages import QUESTION, QUESTION_QUERIES
 from knowledge_pages import KNOWLEDGE, KNOWLEDGE_QUERIES
 from nordic_pages import NORDIC, NORDIC_QUERIES
 from intl_pages import INTL, INTL_QUERIES, INTL_UI, INTL_NAV, LANGS
-from article_pages import ARTICLES, ES_ARTICLES, ES_INDEX, ARTICLE_QUERIES, ARTICLE_CITATIONS, inject_article_links, resource_cards
+from article_pages import ARTICLES, ARTICLE_QUERIES, ARTICLE_CITATIONS, inject_article_links, resource_cards
 from tool_pages import TOOLS, TOOL_QUERIES, TOOL_CITATIONS, qr_block, tool_card, inject_tool_links
 from percentile_pages import PERCENTILE_TOOLS, PERCENTILE_QUERIES, inject_percentile_links, percentile_card
 TOOLS = PERCENTILE_TOOLS + TOOLS
@@ -579,29 +594,39 @@ TOOL_QUERIES.update(PERCENTILE_QUERIES)
 TOOL_CITATIONS.update({_p["slug"]: _p["citations"] for _p in PERCENTILE_TOOLS})
 L.update(INTL_UI)
 NAV.update(INTL_NAV)
-PAGES += COMPARE + QUESTION + KNOWLEDGE + NORDIC + INTL + ARTICLES + ES_ARTICLES + ES_INDEX
+PAGES += COMPARE + QUESTION + KNOWLEDGE + NORDIC + INTL + ARTICLES
 inject_article_links(PAGES)
-from es_pages import build as _build_es, home_section as _es_home_section, DESKTOP_NAV_ES, MENU_GROUPS_ES, FT_ES, FT_ES_HEADINGS, FAQ_EN, FAQ_ES, FAQ_TITLE, DATE as ES_DATE
-for _article in ES_ARTICLES:
-    _article["es_twin"] = "/" + _article["slug"]
-    for _page in PAGES:
-        if _page["slug"] == _article.get("translation_of"):
-            _page["es_twin"] = "/" + _article["slug"]
 import i18n as _i18n
-from es_pages import legacy_slugs as _legacy_slugs
+import lang_pages as _lang_pages
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
+_lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
 _I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI)
 import os as _os
 if _os.environ.get("FF_I18N_CMD"):
-    _i18n.command(_os.environ["FF_I18N_CMD"], _I18N_SOURCES, _legacy_slugs())
+    _i18n.command(_os.environ["FF_I18N_CMD"], _I18N_SOURCES)
     _sys.exit(0)
-_i18n.check(_I18N_SOURCES, _legacy_slugs())
-ES_PAGES, ES_QUERIES, ES_URLS = _build_es(PAGES, ES_ARTICLES)
-for _page in PAGES:
-    if _page["slug"] == "es":
-        _page["body"] += _es_home_section(ES_PAGES)
-        _page["related"] = [_page["related"][0], ("/es/guias", "Guías para alimentar a tu bebé"), ("/", "In English")]
-PAGES += ES_PAGES + TOOLS
+_i18n.check(_I18N_SOURCES)
+LANG_BUILDS = {}  # lang -> translated pages (feature pages, guides, comparisons, the guides index)
+LANG_QUERIES = {}
+for _lang in _i18n.LANGS:
+    _pages, _queries, _urls = _lang_pages.build(_lang, PAGES)
+    _guides = CONFIG[_lang]["guides"]
+    _tool_cards = (percentile_card("es") + tool_card("es")) if _lang == "es" else ""  # tool pages exist in Spanish only so far
+    _index = _lang_pages.guides_index(_lang, _pages, _tool_cards)
+    if _index:
+        _pages.append(_index)
+        ENGINE_HAS_GUIDES[_lang] = True
+        _urls["/resources"] = "/" + _guides["slug"]
+    for _page in PAGES:
+        if _page["slug"] == CONFIG[_lang]["home"].lstrip("/"):
+            _page["body"] += _lang_pages.home_section(_lang, _pages)
+            _page["related"] = [_page["related"][0], ("/" + _guides["slug"], _guides["card_title"]), ("/", "In English")]
+    LANG_BUILDS[_lang] = _pages
+    LANG_QUERIES.update(_queries)
+_lang_pages.link_versions(PAGES, LANG_BUILDS)
+for _pages in LANG_BUILDS.values():
+    PAGES += _pages
+PAGES += TOOLS
 inject_tool_links(PAGES)
 inject_percentile_links(PAGES)
 for _page in PAGES:
@@ -609,8 +634,6 @@ for _page in PAGES:
         _marker = '</div></section>'
         _head, _sep, _tail = _page["body"].partition(_marker)
         _page["body"] = _head + percentile_card("en") + tool_card("en") + resource_cards() + _sep + _tail
-    if _page["slug"] == "es/guias":
-        _page["body"] = _page["body"].replace('<div class="resource-grid">', '<div class="resource-grid">' + percentile_card("es") + tool_card("es"), 1)
 
 import re as _re
 
@@ -625,9 +648,7 @@ def sync_static_pages():
     for name, active in pages:
         path = ROOT / name
         ui = "nb" if name == "no.html" or name.startswith("no/") else "es" if name.startswith("es/") else "en"
-        faq_pair = name in (FAQ_EN + ".html", FAQ_ES + ".html")
-        en_twin = "/" + FAQ_EN if name == FAQ_ES + ".html" else "/"
-        twins = {"en": "/" + FAQ_EN, "es": "/" + FAQ_ES} if faq_pair else None
+        en_twin, twins = "/", None
         text = path.read_text(encoding="utf-8")
         if "<!--ff:header-->" not in text:
             text = _re.sub(r'<header class="nav">.*?</header>', lambda m: block("header", m.group(0)), text, count=1, flags=_re.S)
@@ -668,7 +689,7 @@ query_map = {
     **NORDIC_QUERIES,
     **INTL_QUERIES,
     **ARTICLE_QUERIES,
-    **ES_QUERIES,
+    **LANG_QUERIES,
     **TOOL_QUERIES,
     "es/guias": ["guías para alimentar a tu bebé", "guías de lactancia y fórmula", "alimentación del bebé guía"],
     "guides/vitamin-d-for-babies": ["vitamin D for babies", "baby vitamin D drops and formula", "infant vitamin D supplement guide"]
@@ -685,23 +706,28 @@ sync_static_pages()
 
 def sync_article_discovery():
     """Keep sitemap.xml and llms.txt in step with scripts/articles (idempotent: our lines are removed and re-added)."""
-    es_pages = ES_ARTICLES + ES_INDEX
-    es_more = list(ES_PAGES)
-    if not ARTICLES and not es_pages:
+    # per enabled language: (home path, guides + index pages, every other page) so each language gets its own sitemap and llms.txt block
+    langs = []
+    for lang, pages in LANG_BUILDS.items():
+        conf = CONFIG[lang]
+        langs.append((lang, conf, [p for p in pages if p.get("guide") or p.get("lang_index")],
+                      [p for p in pages if not (p.get("guide") or p.get("lang_index"))] + [p for p in TOOLS if p.get("lang") == conf["html"]]))
+    if not ARTICLES and not langs:
         return
     sitemap = ROOT / "sitemap.xml"
     llms = ROOT / "llms.txt"
     en_tools = [p for p in TOOLS if p.get("lang", "en") == "en"]
-    es_more = es_more + [p for p in TOOLS if p.get("lang") == "es"]
     urls = {"https://tryfeedflow.app/" + a["slug"] for a in ARTICLES + en_tools}
-    lines = [l for l in sitemap.read_text(encoding="utf-8").split("\n") if not any(f"<loc>{u}</loc>" in l for u in urls) and "<loc>https://tryfeedflow.app/es/" not in l]
+    prefixes = [f"<loc>https://tryfeedflow.app{conf['home']}/" for _, conf, _, _ in langs]
+    lines = [l for l in sitemap.read_text(encoding="utf-8").split("\n") if not any(f"<loc>{u}</loc>" in l for u in urls) and not any(prefix in l for prefix in prefixes)]
     if ARTICLES:
         new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for a in ARTICLES + en_tools]
         at = max(i for i, l in enumerate(lines) if "/guides/" in l) + 1
         lines[at:at] = new
-    if es_pages:
-        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>{"0.7" if a.get("es_index") else "0.8"}</priority></url>' for a in sorted(es_pages, key=lambda a: (not a.get("es_index"), a["slug"])) + sorted(es_more, key=lambda a: a["slug"])]
-        at = max((i for i, l in enumerate(lines) if "<loc>https://tryfeedflow.app/es</loc>" in l), default=max(i for i, l in enumerate(lines) if "<loc>" in l)) + 1
+    for lang, conf, guide_pages, more in langs:
+        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>{"0.7" if a.get("lang_index") else "0.8"}</priority></url>' for a in sorted(guide_pages, key=lambda a: (not a.get("lang_index"), a["slug"])) + sorted(more, key=lambda a: a["slug"])]
+        home_loc = f"<loc>https://tryfeedflow.app{conf['home']}</loc>"
+        at = max((i for i, l in enumerate(lines) if home_loc in l), default=max(i for i, l in enumerate(lines) if "<loc>" in l)) + 1
         lines[at:at] = new
     fr_tools = [p for p in TOOLS if p.get("lang") == "fr"]
     fr_urls = {"https://tryfeedflow.app/" + p["slug"] for p in fr_tools}
@@ -712,23 +738,24 @@ def sync_article_discovery():
     sitemap.write_text("\n".join(lines), encoding="utf-8")
     text = llms.read_text(encoding="utf-8")
     text = _re.sub(r"## Pages en français\n(?:- .*\n)*\n?", "", text)
-    text = _re.sub(r"## Guías en español\n(?:- .*\n)*\n?", "", text)
-    text = _re.sub(r"## Páginas en español\n(?:- .*\n)*\n?", "", text)
+    for _, conf, _, _ in langs:
+        for heading in conf["discovery"]:
+            text = _re.sub(rf"## {_re.escape(heading)}\n(?:- .*\n)*\n?", "", text)
     lines = [l for l in text.split("\n") if not any(l.endswith(u) for u in urls)]
     if ARTICLES:
         new = [f'- {a["title"].rsplit(" | ", 1)[0]} ({a["description"]}): https://tryfeedflow.app/{a["slug"]}' for a in ARTICLES + en_tools]
         at = max(i for i, l in enumerate(lines) if "tryfeedflow.app/guides/" in l) + 1
         lines[at:at] = new
-    if es_pages:
-        block = ["## Guías en español"] + [f'- {a["title"].rsplit(" | ", 1)[0]}: https://tryfeedflow.app/{a["slug"]}' for a in sorted(es_pages, key=lambda a: (not a.get("es_index"), a["slug"]))] + [""]
-        block += ["## Páginas en español"] + [f'- {a["title"].rsplit(" | ", 1)[0]}: https://tryfeedflow.app/{a["slug"]}' for a in sorted(es_more, key=lambda a: a["slug"])] + [""]
+    for lang, conf, guide_pages, more in langs:
+        block = [f"## {conf['discovery'][0]}"] + [f'- {a["title"].rsplit(" | ", 1)[0]}: https://tryfeedflow.app/{a["slug"]}' for a in sorted(guide_pages, key=lambda a: (not a.get("lang_index"), a["slug"]))] + [""]
+        block += [f"## {conf['discovery'][1]}"] + [f'- {a["title"].rsplit(" | ", 1)[0]}: https://tryfeedflow.app/{a["slug"]}' for a in sorted(more, key=lambda a: a["slug"])] + [""]
         at = next((i for i, l in enumerate(lines) if l.strip() == "## Languages"), len(lines))
         lines[at:at] = block
     if fr_tools:
         at = next((i for i, l in enumerate(lines) if l.strip() == "## Languages"), len(lines))
         lines[at:at] = ["## Pages en français"] + [f'- {p["title"].rsplit(" | ", 1)[0]}: https://tryfeedflow.app/{p["slug"]}' for p in fr_tools] + [""]
     llms.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Synced sitemap.xml and llms.txt for {len(ARTICLES)} guides and {len(es_pages)} Spanish pages")
+    print(f"Synced sitemap.xml and llms.txt for {len(ARTICLES)} guides and {sum(len(g) + len(m) for _, _, g, m in langs)} pages in {len(langs)} language(s)")
 
 
 sync_article_discovery()

@@ -1,4 +1,5 @@
-"""Parent guides (2026-11): one scripts/articles/<slug>.json + <slug>.body.html pair per guide.
+"""Parent guides (2026-11): one scripts/articles/<slug>.json + <slug>.body.html pair per guide (English).
+Translations of every guide live in content/i18n/<lang>.json (scripts/lang_pages.py), not here.
 
 Loaded here so build-content.py can treat them like any other PAGES entry. A guide with invalid JSON,
 missing required keys or no body file is skipped with a warning on stderr, never a crash.
@@ -12,7 +13,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://tryfeedflow.app"
 ARTICLES_DIR = Path(__file__).resolve().parent / "articles"
-ES_DIR = ARTICLES_DIR / "es"
 REQUIRED = ("slug", "file", "title", "description", "eyebrow", "h1", "intro", "image", "srcset", "width", "height", "alt", "date")
 _TABLE = re.compile(r'(<table\b[^>]*class="[^"]*\bdata-table\b[^"]*"[^>]*>.*?</table>)', re.S)
 
@@ -40,6 +40,11 @@ def _label_cells(table):
     if not body:
         return table
     return table.replace(body.group(0), re.sub(r"<tr\b[^>]*>.*?</tr>", row, body.group(0), flags=re.S))
+
+
+def wrap_tables(body):
+    """Phone-friendly tables (a scrollable wrapper and a data-label on every cell). Applied to every guide body, English or translated."""
+    return _TABLE.sub(lambda m: '<div class="table-wrap">' + _label_cells(m.group(1)) + "</div>", body)
 
 
 def _warn(message):
@@ -73,7 +78,7 @@ def _read(json_path, folder_label):
     except OSError as error:
         _warn(f"{body_path.name}: unreadable ({error})")
         return None
-    data["_body"] = _TABLE.sub(lambda m: '<div class="table-wrap">' + _label_cells(m.group(1)) + "</div>", body)
+    data["_body"] = wrap_tables(body)
     return data
 
 
@@ -91,20 +96,11 @@ def _hero_ok(hero, where):
 
 
 def _load():
-    english, spanish = {}, {}
+    pages_en, queries, citations = [], {}, {}
     for json_path in sorted(ARTICLES_DIR.glob("*.json")):
         data = _read(json_path, "en")
-        if data:
-            english[data["slug"]] = data
-    if ES_DIR.is_dir():
-        for json_path in sorted(ES_DIR.glob("*.json")):
-            data = _read(json_path, "es")
-            if data:
-                spanish[data["slug"]] = data
-
-    pages_en, pages_es, queries, citations = [], [], {}, {}
-
-    def build(data, lang):
+        if not data:
+            continue
         page = {key: data[key] for key in REQUIRED}
         page.update({
             "active": data.get("active", "resources"),
@@ -114,64 +110,17 @@ def _load():
             "faqs": [tuple(item) for item in data.get("faqs", [])],
             "related": [tuple(item) for item in data.get("related", [])],
         })
-        if lang == "es":
-            page.update({"lang": "es", "ui": "es"})
         queries[data["slug"]] = data.get("queries", [])
         if data.get("citations"):
             citations[data["slug"]] = data["citations"]
-        return page
-
-    for slug, data in english.items():
-        page = build(data, "en")
         if _hero_ok(data.get("hero"), data["slug"]):
             page["hero"], page["hero_alt"] = data["hero"], data.get("hero_alt", "")
         pages_en.append(page)
-    by_slug = {page["slug"]: page for page in pages_en}
-
-    for slug, data in spanish.items():
-        page = build(data, "es")
-        original = data.get("translation_of")
-        if original not in by_slug:
-            _note(f"{data['slug']}: translation_of {original!r} is not an English guide, so no hreflang pair and no inherited hero")
-            original = None
-        hero = data.get("hero") or (by_slug[original].get("hero") if original else None)
-        if hero and _hero_ok(hero, data["slug"]):
-            page["hero"] = hero
-            page["hero_alt"] = data.get("hero_alt", "")
-            if not page["hero_alt"]:
-                _note(f"{data['slug']}: hero without its own hero_alt, using an empty alt")
-        if original:
-            page["translation_of"] = original
-            pair = [("en", f"{SITE}/{original}"), ("es", f"{SITE}/{page['slug']}"), ("x-default", f"{SITE}/{original}")]
-            page["hreflang"] = pair
-            by_slug[original].setdefault("hreflang", pair)
-        pages_es.append(page)
-
     pages_en.sort(key=lambda page: page["slug"])
-    pages_es.sort(key=lambda page: page["slug"])
-    return pages_en, pages_es, queries, citations
+    return pages_en, queries, citations
 
 
-ARTICLES, ES_ARTICLES, ARTICLE_QUERIES, ARTICLE_CITATIONS = _load()
-
-
-def _es_index():
-    """The Spanish guides index at /es/guias, only when at least one Spanish guide exists."""
-    if not ES_ARTICLES:
-        return []
-    cards = resource_cards(ES_ARTICLES)
-    return [{
-        "slug": "es/guias", "file": "es/guias.html", "active": "resources", "lang": "es", "ui": "es", "guide": False, "es_index": True,
-        "date": max(page["date"] for page in ES_ARTICLES),
-        "title": "Guías para alimentar a tu bebé | Feed Flow",
-        "description": "Guías claras sobre lactancia, fórmula, biberón, sólidos y alérgenos, con las fuentes de salud enlazadas y las cifras explicadas paso a paso.",
-        "eyebrow": "Guías en español", "h1": "Guías para alimentar a tu bebé",
-        "intro": "Respuestas cortas a las dudas de cada toma, con la fuente oficial al lado de cada cifra.",
-        "image": "/screens/nordic/es-03-360.webp", "srcset": "/screens/nordic/es-03-360.webp 1x, /screens/nordic/es-03-720.webp 2x", "width": 360, "height": 780,
-        "alt": "Feed Flow en español: Tomas, sueño, pañales y salud, desde un solo menú.",
-        "body": f'<section id="guias"><div class="resource-grid">{cards}</div></section>',
-        "faqs": [], "related": [("/es", "Feed Flow en español")],
-    }]
+ARTICLES, ARTICLE_QUERIES, ARTICLE_CITATIONS = _load()
 
 
 # feature page slug -> [(article slug, link text)]; a link is added only when that article exists.
@@ -232,5 +181,3 @@ def resource_cards(articles=None):
         )
     return "".join(cards)
 
-
-ES_INDEX = _es_index()
