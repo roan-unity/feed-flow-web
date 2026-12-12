@@ -1,0 +1,69 @@
+{
+  "slug": "guides/why-track-baby-sleep",
+  "file": "guides/why-track-baby-sleep.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Should You Track Your Baby's Sleep? What a Log Shows",
+  "description": "What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the NHS and AAP say.",
+  "eyebrow": "Sleep logging guide",
+  "h1": "Should you track your baby's sleep? What a log shows you",
+  "intro": "A sleep log will not make your baby sleep, and we will not pretend it does. What it does is show you what actually happened: the naps, the night, the wakings and the feeds in between, next to each other. The NHS says some newborns sleep around 8 hours a day and others up to around 18, and calls either perfectly normal. Your own record is a better thing to look at than anyone's average.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby tab on the Health page, with a status card at the top and a list of logged health items below it.",
+  "faqs": [
+    [
+      "Is it worth tracking my baby's sleep?",
+      "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner, nurse or health visitor the same picture. It cannot make a baby sleep, and if tracking adds stress, leaving it is a fine choice."
+    ],
+    [
+      "How do I log a night with a lot of wakings?",
+      "In Feed Flow you tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, drawn as an arc with the feeds in between."
+    ],
+    [
+      "Does Feed Flow predict naps or tell me wake windows?",
+      "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little. The sources we read give no nap lengths we could cite, so we leave them out."
+    ],
+    [
+      "Do I have to say whether it was a nap or night sleep?",
+      "No. A sleep whose midpoint falls between 19:00 and 06:00 is counted as night sleep, and anything else as a nap."
+    ],
+    [
+      "Is sleep tracking free?",
+      "Logging sleep is free, including from the Lock Screen. The Naps and nights section of the baby report is part of Premium."
+    ]
+  ],
+  "related": [
+    [
+      "/sleep-tracker",
+      "Sleep tracker"
+    ],
+    [
+      "/guides/how-much-do-babies-sleep",
+      "How much do babies sleep?"
+    ],
+    [
+      "/guides/should-you-wake-a-sleeping-baby-to-feed",
+      "Should you wake a sleeping baby to feed?"
+    ]
+  ],
+  "queries": [
+    "should i track my baby's sleep",
+    "baby sleep log",
+    "baby sleep tracker app naps and nights",
+    "how to track newborn sleep",
+    "baby sleep tracker without schedule"
+  ],
+  "hero_alt": "Illustration of a nursery window at dusk with an empty cot, a plain fitted sheet, a soft night light, a muslin cloth over a chair and a phone resting on a shelf.",
+  "citations": [
+    "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
+    "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+    "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx"
+  ],
+  "hero": "/images/guides/why-track-baby-sleep-1200.webp"
+}

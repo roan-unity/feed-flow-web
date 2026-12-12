@@ -1,0 +1,62 @@
+{
+  "slug": "guides/share-baby-log-with-partner",
+  "file": "guides/share-baby-log-with-partner.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Sharing a Baby Log With Your Partner or Caregiver",
+  "description": "How a shared baby log cuts the did-she-eat texts: one record on every phone, each caregiver on their own iPhone, and what stays private.",
+  "eyebrow": "Sharing guide",
+  "h1": "Sharing a baby log with your partner, grandparent or sitter",
+  "intro": "When two or more people look after one baby, the same question comes round again and again: when did she last eat? A shared log answers it before anyone asks. In Feed Flow you invite everyone who helps, each person logs from their own iPhone, and sharing is free. This is what that looks like in a normal day, and what stays private.",
+  "image": "/screens/formula/07-family-360.webp",
+  "srcset": "/screens/formula/07-family-360.webp 1x, /screens/formula/07-family-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Activity Feed, listing feeds logged by three caregivers on their own phones in one shared timeline.",
+  "faqs": [
+    [
+      "Which baby tracker can my partner and I both log in?",
+      "Feed Flow lets you do this. You invite your partner from the app, they accept, and you both see and add to the same baby log, each from your own iPhone. Sharing is free and there is no limit on caregivers."
+    ],
+    [
+      "Does everyone need an iPhone?",
+      "Yes. Feed Flow is an iPhone app and each caregiver logs through their own iCloud. A relative without an iPhone cannot log, but you can send them the baby report as a PDF."
+    ],
+    [
+      "What is not shared with the other caregiver?",
+      "A diaper photo stays on the phone that took it, and a comment can be marked so only you see it. The log itself syncs to everyone you share the baby with."
+    ],
+    [
+      "Does sharing cost extra?",
+      "No, sharing is free. Premium adds a detailed activity feed of who logged what; free users get a live ping when someone logs."
+    ],
+    [
+      "My partner's logs do not show up on my phone. What now?",
+      "Most often it is iCloud catching up or one phone being signed out of iCloud. Our sync help page goes through it step by step, and support will help if that does not fix it."
+    ]
+  ],
+  "related": [
+    [
+      "/share-feeding-log",
+      "Shared feeding log"
+    ],
+    [
+      "/help/sharing-sync",
+      "Sync and sharing help"
+    ],
+    [
+      "/bottle-countdown",
+      "Bottle countdown"
+    ]
+  ],
+  "queries": [
+    "share baby feeding log with partner",
+    "baby tracker app for two parents",
+    "baby tracker shared with nanny",
+    "baby feeding log for multiple caregivers",
+    "did she eat baby tracker"
+  ],
+  "hero_alt": "Illustration of a kitchen counter at the end of the day with two mugs, a baby bottle on a drying rack, and two phones leaning against each other showing the same list.",
+  "hero": "/images/guides/share-baby-log-with-partner-1200.webp"
+}

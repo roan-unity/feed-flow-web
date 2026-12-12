@@ -1,0 +1,70 @@
+{
+  "slug": "guides/why-track-baby-diapers",
+  "file": "guides/why-track-baby-diapers.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Why Track Baby Diapers? What Counts and Colors Tell You",
+  "description": "Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.",
+  "eyebrow": "Diaper logging guide",
+  "h1": "Why log your baby's diapers? What the counts and colors are good for",
+  "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going, and a color you wrote down is easier to describe to a nurse than one you remember. The AAP, CDC and NHS all treat diapers as part of the picture, and all say to ask your midwife or pediatrician when you are worried.",
+  "image": "/screens/how/health-360.webp",
+  "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's Baby tab on the Health page, with a status card at the top and a list of logged health items below it.",
+  "faqs": [
+    [
+      "Why should I track my baby's diapers?",
+      "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and stool diapers and a baby who seems satisfied. A written record lets you and your midwife look at the same days instead of trusting memory."
+    ],
+    [
+      "How many wet diapers should I be writing down?",
+      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. We give no figure of our own. If you are worried, ask your midwife or pediatrician."
+    ],
+    [
+      "Is it worth writing down the color?",
+      "Yes, when it is different. The AAP says white poop needs a doctor's attention as soon as possible and that any amount of bloody poop should be evaluated. The NHS says to keep a sample to show a midwife or doctor for a pale, creamy poo. A photo or a note with the time helps you describe it later."
+    ],
+    [
+      "Does Feed Flow tell me if my baby has enough diapers?",
+      "No. It shows your counts and, behind an info button, reference figures with their source. In a few cases only, a pale or white stool, a red stool, a blood flag or black stool after day 4, it shows one calm line that it is worth showing to your doctor or midwife."
+    ],
+    [
+      "Is diaper tracking free in Feed Flow?",
+      "Logging diapers and seeing today and the last seven days as counts is free. Charts over 7 or 30 days and the Diapers section of the baby report are part of Premium."
+    ]
+  ],
+  "related": [
+    [
+      "/diaper-tracker",
+      "Diaper tracker"
+    ],
+    [
+      "/guides/baby-poop-color-chart",
+      "Baby poop color chart"
+    ],
+    [
+      "/guides/how-many-wet-and-dirty-diapers",
+      "How many wet and dirty diapers?"
+    ]
+  ],
+  "queries": [
+    "why track baby diapers",
+    "should i track my baby's diapers",
+    "baby diaper log",
+    "track wet and dirty diapers newborn",
+    "why log baby poop color"
+  ],
+  "hero_alt": "Illustration of a changing table by a window with a folded stack of cloth diapers, a small notebook and pencil, a cup of tea and a sleepy teddy bear on a shelf.",
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+    "https://www.nhs.uk/conditions/pregnancy-and-baby/nappies/",
+    "https://www.nhs.uk/conditions/jaundice-newborn/",
+    "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
+    "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx"
+  ],
+  "hero": "/images/guides/why-track-baby-diapers-1200.webp"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "guides/what-to-track-newborn-first-weeks",
+  "file": "guides/what-to-track-newborn-first-weeks.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "What to Track in Your Newborn's First Weeks (and What to Skip)",
+  "description": "A short guide to what to log in a newborn's first weeks: feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.",
+  "eyebrow": "Newborn tracking guide",
+  "h1": "What to track in your newborn's first weeks, and what to skip",
+  "intro": "The first weeks come with a long list of things you could write down, and you do not need most of them. Feeds and diapers come first, because those are what a midwife or lactation consultant tends to ask about. Weight goes in when someone weighs your baby. Sleep is optional. Here is a small list that holds up on very little sleep, and a longer list that can wait.",
+  "image": "/screens/how/start-360.webp",
+  "srcset": "/screens/how/start-360.webp 1x, /screens/how/start-720.webp 2x",
+  "width": 360,
+  "height": 783,
+  "alt": "Feed Flow's log menu asking what do you want to log, with round buttons for water, pumped milk, pumping, vitamin D and health above breast, formula and solids.",
+  "faqs": [
+    [
+      "What should I track for a newborn?",
+      "Feeds and diapers first. Add weight when a midwife or nurse weighs your baby, and sleep if you want to see how the nights go. Everything else can wait."
+    ],
+    [
+      "How often do newborns feed, and should I write each feed down?",
+      "The CDC says newborns feed about 8 to 12 times in 24 hours, and some feed as often as every hour at times. Writing down the time and the kind of feed means you do not have to hold the count in your head. For nursing, time and side are enough."
+    ],
+    [
+      "How many wet diapers should a newborn have?",
+      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, with fewer before that. We give no figure of our own; our guide on wet and dirty diapers shows each source by name."
+    ],
+    [
+      "Do I need to track sleep in the first weeks?",
+      "No. Newborn sleep comes in short pieces and there is no target to hit. Log it if you want to see the pattern, and skip it if you do not."
+    ],
+    [
+      "When can I stop tracking?",
+      "When it stops helping. Many families track closely in the first weeks and stop once feeding is settled. Your record stays, and you can come back to it."
+    ]
+  ],
+  "related": [
+    [
+      "/guides/why-track-baby-diapers",
+      "Why log your baby's diapers?"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ],
+    [
+      "/free-baby-feeding-tracker",
+      "Free baby feeding tracker"
+    ]
+  ],
+  "queries": [
+    "what to track for newborn",
+    "newborn log what to write down",
+    "what to track first weeks baby",
+    "newborn feeding and diaper log",
+    "baby tracker for newborn first weeks"
+  ],
+  "hero_alt": "Illustration of a bedside table with a small notebook and pencil, a muslin cloth, a glass of water, a pair of tiny socks and a folded muslin cloth.",
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+    "https://www.nhs.uk/conditions/jaundice-newborn/",
+    "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+    "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/"
+  ],
+  "hero": "/images/guides/what-to-track-newborn-first-weeks-1200.webp"
+}

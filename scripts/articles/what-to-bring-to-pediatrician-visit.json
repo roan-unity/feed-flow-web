@@ -1,0 +1,66 @@
+{
+  "slug": "guides/what-to-bring-to-pediatrician-visit",
+  "file": "guides/what-to-bring-to-pediatrician-visit.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "What to Bring to Your Baby's Pediatrician Visit",
+  "description": "A short list of what to bring to a baby's doctor visit: feeds, diapers, sleep, medicines and questions, and how a Baby Report PDF can carry it for you.",
+  "eyebrow": "Doctor visit guide",
+  "h1": "What to bring to your baby's pediatrician visit",
+  "intro": "A visit is short and the questions come quickly, while you hold a baby, a bag and a coat on very little sleep. A few notes written when things happened make the answers easy: how feeding has gone, the diapers, the sleep, anything you gave. Bring your questions, a short record of the last week, and a photo of anything you could not keep. If you log in Feed Flow, the Baby Report puts it in one PDF.",
+  "image": "/screens/formula/10-feeding-report-360.webp",
+  "srcset": "/screens/formula/10-feeding-report-360.webp 1x, /screens/formula/10-feeding-report-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Baby Report on an iPhone, with a summary card for a baby and an at-a-glance grid of feeding and growth numbers, and a Share PDF button.",
+  "faqs": [
+    [
+      "What should I bring to my baby's pediatrician visit?",
+      "Your questions, a short record of feeding, diapers and sleep for the last week, anything you gave with the time you gave it (vitamin D drops, medicine), what you noticed and on which day, and weights and vaccine dates from earlier visits. A single page is plenty."
+    ],
+    [
+      "Should I take a photo of a diaper?",
+      "If a stool looked pale or red, yes, with the time. The NHS says to keep a sample of a pale, creamy poo to show a midwife or doctor, and a photo is the next best thing. If you are worried, do not wait for the appointment: the CDC and NHS both say to ask for help early."
+    ],
+    [
+      "What does the Feed Flow baby report contain?",
+      "Feeds and daily averages, wet and dirty diapers, naps and nights, solids with allergens and reactions, vitamin D, medicines and vaccines, growth on the WHO curves and milestones. You can see two example reports made from example babies, one in English and one in Spanish."
+    ],
+    [
+      "Can I send the report to my doctor before the visit?",
+      "Yes. You can share the PDF, print it or open it in the room. It is a conversation aid, not a diagnosis, and you choose what is in it and who gets it."
+    ],
+    [
+      "Is the baby report free?",
+      "Logging is free. The report is part of Premium, and the App Store shows the current options for your country."
+    ]
+  ],
+  "related": [
+    [
+      "/baby-report",
+      "Baby Reports"
+    ],
+    [
+      "/guides/is-my-baby-eating-enough",
+      "Is my baby eating enough?"
+    ],
+    [
+      "/printable-feeding-log",
+      "Printable feeding log"
+    ]
+  ],
+  "queries": [
+    "what to bring to baby's doctor appointment",
+    "newborn pediatrician visit what to bring",
+    "baby doctor visit checklist",
+    "questions to ask pediatrician newborn",
+    "baby feeding log to show doctor"
+  ],
+  "hero_alt": "Illustration of a tote bag on a chair in a waiting room, with a folded sheet of notes, a pencil, a diaper bag and a phone showing a document poking out.",
+  "citations": [
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+    "https://www.nhs.uk/conditions/jaundice-newborn/"
+  ],
+  "hero": "/images/guides/what-to-bring-to-pediatrician-visit-1200.webp"
+}

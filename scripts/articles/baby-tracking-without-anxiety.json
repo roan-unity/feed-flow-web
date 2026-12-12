@@ -1,0 +1,67 @@
+{
+  "slug": "guides/baby-tracking-without-anxiety",
+  "file": "guides/baby-tracking-without-anxiety.html",
+  "active": "resources",
+  "guide": true,
+  "date": "2026-12-12",
+  "title": "Tracking Your Baby Without the Anxiety | Feed Flow",
+  "description": "How to log feeds, diapers and sleep without letting the numbers take over: log what helps, skip the rest, and why showing data beats grading a baby.",
+  "eyebrow": "Calm tracking guide",
+  "h1": "Tracking your baby without the anxiety",
+  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. The WHO asks parents to practise responsive feeding, and the AAP encourages parents to look to their baby rather than the clock. A log is useful when it is a memory, and not when it becomes a test. Here is how to keep it a memory: log what helps, skip the rest, and let the numbers be a record, not a verdict.",
+  "image": "/screens/formula/04-home-360.webp",
+  "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
+  "width": 360,
+  "height": 780,
+  "alt": "Feed Flow's Today screen listing the day's feeds with the gap between each one, the baby's picture and last and next meal at the top, and the log button below.",
+  "faqs": [
+    [
+      "Does tracking my baby make me more anxious?",
+      "It can, for some parents, and it is fair to stop if it does. Some families do better with no tracking at all. A log helps most when it is a memory aid for things you would otherwise have to remember, and least when every number feels like a test."
+    ],
+    [
+      "What should I track, and what can I skip?",
+      "Track what you would otherwise have to remember: feed times when two people share the nights, diapers in the first weeks when a midwife asks, a new food, a sick spell. Skip whatever makes you feel behind. You choose what to track in Feed Flow, and everything is optional."
+    ],
+    [
+      "Does Feed Flow tell me if my baby is doing well?",
+      "No. It shows what you logged and what named references say, and never tells you your baby has had enough or too little. A typical range learned from your own logs is a gentle guide, never a grade or a diagnosis."
+    ],
+    [
+      "Do we have to keep tracking forever?",
+      "No. Many families track closely in the first weeks, during a worry, or when solids start, and stop when things are settled. Your record stays, and you can come back to it."
+    ],
+    [
+      "Who should I talk to if I am worried?",
+      "Your midwife, health visitor or pediatrician. The CDC says to speak to your baby's health care provider right away if you are worried, and you do not need to wait for a number to be off."
+    ]
+  ],
+  "related": [
+    [
+      "/guides/should-you-use-a-feeding-tracker",
+      "Should you use a baby feeding tracker?"
+    ],
+    [
+      "/free-baby-feeding-tracker",
+      "Free baby feeding tracker"
+    ],
+    [
+      "/questions",
+      "Questions and answers"
+    ]
+  ],
+  "queries": [
+    "does tracking baby feeds cause anxiety",
+    "baby tracker app anxiety",
+    "is tracking my baby too much",
+    "baby tracking without stress",
+    "should i stop tracking my baby's feeds"
+  ],
+  "hero_alt": "Illustration of a parent seen from behind in a soft chair by a lamp, holding a baby awake and calm in their arms, a phone lying face down on the armrest and a cup of tea steaming nearby.",
+  "citations": [
+    "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+    "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+    "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
+  ],
+  "hero": "/images/guides/baby-tracking-without-anxiety-1200.webp"
+}
