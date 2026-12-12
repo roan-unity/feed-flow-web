@@ -643,8 +643,8 @@
       ],
       "relatedLinks": [
         "/printables/feeding-log-fi-a4.pdf",
-        "/",
-        "/printable-feeding-log"
+        "/fi/oppaat",
+        "/"
       ]
     },
     {
@@ -9860,6 +9860,909 @@
       ],
       "relatedLinks": [
         "/da"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/pullon-ajastin",
+      "title": "Pullon ajastin: milloin pullo on valmistettu? | Feed Flow",
+      "intent": "Pullon ajastin",
+      "role": "hub",
+      "primaryQueries": [
+        "pullon ajastin sovellus",
+        "kauanko korvike saa olla esillä",
+        "kauanko pumpattu maito säilyy huoneenlämmössä",
+        "pullon ajastin lukitusnäytölle",
+        "milloin pullo on valmistettu sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/korvikeruokinta",
+        "/fi/jaa-syottoloki-kumppanin-kanssa"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/yhdistelmaruokinta",
+      "title": "Yhdistelmäruokinnan seuranta: imetys ja korvike | Feed Flow",
+      "intent": "Yhdistelmäruokinnan seuranta",
+      "role": "hub",
+      "primaryQueries": [
+        "yhdistelmäruokinta sovellus",
+        "imetys ja korvike seuranta",
+        "imetyksen ja pullon kirjaus samassa sovelluksessa",
+        "osittainen imetys korvike seuranta",
+        "vauvan syöttösovellus pullo ja rinta"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/pullon-ajastin",
+        "/fi/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu",
+      "title": "Paras vauvan seurantasovellus iPhonelle: rehellinen vertailu",
+      "intent": "Vauvan seurantasovelluksen valinta",
+      "role": "hub",
+      "primaryQueries": [
+        "paras vauvasovellus iPhone",
+        "vauvan seurantasovellus vertailu",
+        "huckleberry vai feed flow",
+        "vauvan syöttöjen kirjaus sovellus",
+        "vauvasovellus ilman mainoksia"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu/huckleberry",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/ammattilaisille",
+      "title": "Feed Flow imetysohjaajille ja lastenlääkäreille",
+      "intent": "Ammattilaisille",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvan ruokinnan seuranta ammattilaiselle",
+        "imetysohjaaja vauvan syöttöraportti",
+        "lastenlääkäri vauvaraportti vanhemmalta",
+        "vauvaseuranta neuvolaan",
+        "feed flow ammattilaiset"
+      ],
+      "relatedLinks": [
+        "/fi/vauvaraportti",
+        "/fi/tiekartta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/imetys-ja-pumppaus",
+      "title": "Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta | Feed Flow",
+      "intent": "Imetys, pumppaus ja yhdistelmäruokinta",
+      "role": "hub",
+      "primaryQueries": [
+        "imetyksen seuranta sovellus",
+        "imetysajastin",
+        "pumppauksen kirjaus",
+        "yhdistelmäruokinta rinta ja korvike",
+        "imetyspäiväkirja iPhone"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/kasvu-ja-kehitys",
+        "/ambassador"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/kasvu-ja-kehitys",
+      "title": "Vauvan kasvuseuranta WHO:n painopersentiileillä",
+      "intent": "Kasvu ja kehitys",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvan kasvukäyrä",
+        "vauvan painopersentiili",
+        "vauvan pituus ja paino seuranta",
+        "päänympärys persentiili vauva",
+        "who kasvukäyrät vauva"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/who-kasvukayrat-persentiilit",
+        "/fi/vauvan-terveys",
+        "/fi/kiinteat-ja-allergeenit"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/kiinteat-ja-allergeenit",
+      "title": "Kiinteiden, allergeenien ja reaktioiden seuranta | Feed Flow",
+      "intent": "Kiinteät ja allergeenit",
+      "role": "hub",
+      "primaryQueries": [
+        "kiinteiden aloitus kirjaus sovellus",
+        "allergeenien aloitus vauva seuranta",
+        "vauvan ruoka-allergia reaktiopäiväkirja",
+        "kananmuna ja maapähkinä vauvalle kirjaus",
+        "vauvan ruokakokeilut sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/allergia-reaktiopaivakirja",
+        "/fi/vauvan-terveys",
+        "/fi/kasvu-ja-kehitys"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/korvikeruokinta",
+      "title": "Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet | Feed Flow",
+      "intent": "Korvike ja pulloruokinta",
+      "role": "hub",
+      "primaryQueries": [
+        "korvikeruokinnan seuranta sovellus",
+        "pullon ajastin korvike",
+        "korvikkeen valmistus ja säilytysaika",
+        "vauvan pulloruokinta sovellus",
+        "korvikkeiden vertailu"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/oppaat/d-vitamiini-vauvalle",
+        "/fi/imetys-ja-pumppaus"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle",
+      "title": "Milloin vauvalle voi antaa maapähkinää ja kananmunaa | Feed Flow",
+      "intent": "Opas allergeenien aloittamiseen",
+      "role": "guide",
+      "primaryQueries": [
+        "milloin vauvalle voi antaa maapähkinää",
+        "kananmuna vauvalle milloin",
+        "allergeenien aloitus vauvalle",
+        "vauvan allerginen reaktio ruokaan oireet",
+        "maapähkinävoi vauvalle 6 kuukautta"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/allergia-reaktiopaivakirja",
+        "/fi/oppaat/kiinteiden-aloitus",
+        "/fi/kiinteat-ja-allergeenit"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus",
+      "title": "Korvikkeen turvallisuus: valmistus, säilytys ja pullon ajastin",
+      "intent": "Korvikkeen turvallisuusopas",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka kauan korvike säilyy",
+        "valmistettu korvike säilytys jääkaapissa",
+        "korvikepullon ajastin",
+        "tähdepullo korvike heitetäänkö",
+        "korvikkeen valmistus turvallisesti"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/oppaat/d-vitamiini-vauvalle",
+        "/fi/oppaat"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on",
+      "title": "Kuinka tarkka FlowCast on? Mikä tekee syöttöennusteesta luotettavan",
+      "intent": "FlowCast-ennusteet",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka tarkka flowcast on",
+        "vauvan seuraavan syötön ennuste",
+        "milloin vauva syö seuraavaksi sovellus",
+        "vauvan syöttörytmin ennustaminen",
+        "flowcast ennuste luotettava"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/milloin-vauva-voi-juoda-vetta",
+      "title": "Milloin vauva voi juoda vettä? | Feed Flow",
+      "intent": "Opas vauvan vedestä",
+      "role": "guide",
+      "primaryQueries": [
+        "milloin vauva voi juoda vettä",
+        "paljonko vettä vauvalle 6 kuukauden iässä",
+        "saako vastasyntynyt juoda vettä",
+        "vauvan vesi kuumalla säällä",
+        "saako vauva mehua ennen vuoden ikää"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/kiinteiden-aloitus",
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/imetys-ja-pumppaus"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/paljonko-korviketta-vauva-tarvitsee",
+      "title": "Paljonko korviketta vauva tarvitsee? Iän mukaan | Feed Flow",
+      "intent": "Korvikemäärien opas",
+      "role": "guide",
+      "primaryQueries": [
+        "paljonko korviketta vauva tarvitsee",
+        "korvikemäärät iän mukaan",
+        "kuinka monta ml korviketta vastasyntynyt juo",
+        "korvikkeen määrä 2 kuukauden ikäiselle",
+        "paljonko vauva juo korviketta päivässä"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi",
+        "/fi/oppaat/vastasyntyneen-syottovali"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu",
+      "title": "Paljonko vauvat nukkuvat? Unen määrä iän mukaan | Feed Flow",
+      "intent": "Vauvan uniopas",
+      "role": "guide",
+      "primaryQueries": [
+        "paljonko vauva nukkuu",
+        "kuinka paljon vastasyntynyt nukkuu",
+        "vauvan unen määrä iän mukaan",
+        "kuinka monta tuntia 3 kuukauden ikäinen nukkuu",
+        "turvallinen uni vauvalle"
+      ],
+      "relatedLinks": [
+        "/fi/unenseuranta",
+        "/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan",
+        "/fi/oppaat/vastasyntyneen-syottovali"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan",
+      "title": "Pitääkö nukkuva vauva herättää syömään? | Feed Flow",
+      "intent": "Yösyöttöopas",
+      "role": "guide",
+      "primaryQueries": [
+        "pitääkö vastasyntynyt herättää syömään",
+        "kuinka kauan vauva saa nukkua syömättä yöllä",
+        "herätänkö nukkuvan vauvan syömään",
+        "vastasyntyneen yösyötöt",
+        "miten herättää uninen vauva syömään"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/paljonko-vauva-nukkuu",
+        "/fi/oppaat/vastasyntyneen-syottovali",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin",
+      "title": "Mitä on pullonsyöttö vauvan tahtiin? Näin se tehdään | Feed Flow",
+      "intent": "Opas pullonsyöttöön vauvan tahtiin",
+      "role": "guide",
+      "primaryQueries": [
+        "pullonsyöttö vauvan tahtiin",
+        "paced bottle feeding suomeksi",
+        "miten syöttää vauvaa pullosta oikein",
+        "vauva ei syö pulloa loppuun",
+        "hitaasti virtaava tutti vauva"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/oppaat/imetys-ja-korvike-yhdessa",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/rintamaidon-sailytys",
+      "title": "Kuinka kauan äidinmaito voi olla esillä? | Feed Flow",
+      "intent": "Äidinmaidon säilytysopas",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka kauan äidinmaito säilyy",
+        "äidinmaidon säilytys jääkaapissa",
+        "kuinka kauan pumpattu maito voi olla huoneenlämmössä",
+        "voiko sulatetun äidinmaidon pakastaa uudelleen",
+        "äidinmaidon pakastus kuinka kauan"
+      ],
+      "relatedLinks": [
+        "/fi/pullon-ajastin",
+        "/fi/oppaat/imetys-ja-korvike-yhdessa",
+        "/fi/oppaat/korvikkeen-turvallisuus"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi",
+      "title": "Syökö vauva tarpeeksi? Merkit, joita kannattaa seurata | Feed Flow",
+      "intent": "Opas syömisen merkeistä",
+      "role": "guide",
+      "primaryQueries": [
+        "syökö vauva tarpeeksi",
+        "saako imetetty vauva tarpeeksi maitoa",
+        "kuinka monta märkää vaippaa vauvalla pitäisi olla",
+        "milloin vauva on takaisin syntymäpainossa",
+        "vauvan kuivumisen merkit"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/vastasyntyneen-syottovali",
+        "/fi/oppaat/who-kasvukayrat-persentiilit",
+        "/fi/vauvaraportti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva",
+      "title": "Mitä on tiheä imetys? Kuinka kauan se kestää | Feed Flow",
+      "intent": "Tiheän imetyksen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "tiheä imetys vauva",
+        "kuinka kauan tiheä imetys kestää",
+        "vauva haluaa syödä koko ajan",
+        "vauva imee jatkuvasti ilta",
+        "merkitseekö tiheä imetys maidon vähyyttä"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi",
+        "/fi/oppaat/kuinka-pitkaan-vauva-imee"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali",
+      "title": "Kuinka usein vastasyntynyt syö? Syöttö iän mukaan | Feed Flow",
+      "intent": "Vastasyntyneen syöttöopas",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka usein vastasyntynyt syö",
+        "vastasyntyneen syöttöväli",
+        "kuinka monta kertaa vauva syö päivässä",
+        "pitääkö vastasyntynyt herättää syömään",
+        "vauvan nälkämerkit"
+      ],
+      "relatedLinks": [
+        "/fi/flowcast",
+        "/fi/oppaat/paljonko-korviketta-vauva-tarvitsee",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/tiekartta",
+      "title": "Feed Flow'n tiekartta: mitä uutta ja mitä tulossa",
+      "intent": "Tiekartta",
+      "role": "hub",
+      "primaryQueries": [
+        "Feed Flow tiekartta",
+        "Feed Flow uudet ominaisuudet",
+        "Feed Flow Android",
+        "vauvan ruokinnan seuranta sovellus uutta",
+        "Feed Flow päivitys"
+      ],
+      "relatedLinks": [
+        "/fi/ammattilaisille",
+        "/fi/usein-kysytyt-kysymykset",
+        "/fi/unenseuranta"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/unenseuranta",
+      "title": "Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä | Feed Flow",
+      "intent": "Unen seuranta",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvan unen seuranta sovellus",
+        "vauvan päiväunet kirjaus",
+        "vauvan yöheräilyt seuranta",
+        "uni ja syötöt samassa sovelluksessa",
+        "vauvan unipäiväkirja iPhone"
+      ],
+      "relatedLinks": [
+        "/fi/vaippaseuranta",
+        "/fi/jaa-syottoloki-kumppanin-kanssa",
+        "/fi/tiekartta"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vaippaseuranta",
+      "title": "Vaippaseuranta: märät ja likaiset vaipat yhdellä napautuksella | Feed Flow",
+      "intent": "Vaippaseuranta",
+      "role": "hub",
+      "primaryQueries": [
+        "vaippaseuranta sovellus",
+        "märät vaipat päivässä vauva",
+        "vauvan vaippojen kirjaus",
+        "vauvan ulosteen väri kirjaus",
+        "vaippasovellus iphone"
+      ],
+      "relatedLinks": [
+        "/fi/unenseuranta",
+        "/fi/vauvan-terveys",
+        "/fi/imetys-ja-pumppaus"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vauvan-terveys",
+      "title": "Vauvan terveysseuranta: uni, vaipat, lääkkeet | Feed Flow",
+      "intent": "Vauvan terveystiedot",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvan terveysseuranta sovellus",
+        "vauvan lääkkeiden kirjaus",
+        "rokotusten kirjaus vauva",
+        "vauvan uni ja vaipat samassa sovelluksessa",
+        "neuvolaan vietävä seuranta"
+      ],
+      "relatedLinks": [
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/oppaat/d-vitamiini-vauvalle"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vauvaraportti",
+      "title": "Vauvan syöttö- ja kasvuraportti PDF | Feed Flow",
+      "intent": "Vauvaraportit",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvaraportti pdf",
+        "vauvan syöttöraportti neuvolaan",
+        "vauvan kasvukäyrä raportti",
+        "vauvan syöttö ja vaippa raportti lääkärille"
+      ],
+      "relatedLinks": [
+        "/fi/kasvu-ja-kehitys",
+        "/fi/vauvan-terveys",
+        "/fi/ammattilaisille"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/baby-daybook",
+      "title": "Baby Daybook -vaihtoehto? Feed Flow vs Baby Daybook",
+      "intent": "Feed Flow ja Baby Daybook",
+      "role": "hub",
+      "primaryQueries": [
+        "baby daybook vaihtoehto",
+        "feed flow vs baby daybook",
+        "yksinkertainen vauvaseuranta",
+        "vauvan syöttö uni vaippa sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/baby-tracker-nighp",
+      "title": "Baby Tracker -vaihtoehto? Feed Flow vs Nighp | Feed Flow",
+      "intent": "Feed Flow ja Baby Tracker (Nighp)",
+      "role": "hub",
+      "primaryQueries": [
+        "baby tracker vaihtoehto",
+        "baby tracker nighp vs feed flow",
+        "vauvaseuranta sovellus iPhone",
+        "vauvan syöttöjen ja unen seuranta",
+        "paras vauvasovellus vertailu"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/glow-baby",
+      "title": "Glow Baby -vaihtoehto? Feed Flow vs Glow Baby",
+      "intent": "Feed Flow ja Glow Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "glow baby vaihtoehto",
+        "feed flow vs glow baby",
+        "korvikeruokinnan seuranta sovellus",
+        "pullon ajastin sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/huckleberry",
+      "title": "Huckleberry-vaihtoehto? Feed Flow vs Huckleberry | Feed Flow",
+      "intent": "Feed Flow ja Huckleberry",
+      "role": "hub",
+      "primaryQueries": [
+        "huckleberry vaihtoehto",
+        "huckleberry vs feed flow",
+        "vauvan unen seuranta sovellus vertailu",
+        "paras vauvaseuranta iPhone",
+        "huckleberry suomeksi"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/nara-baby",
+      "title": "Nara Baby -vaihtoehto? Feed Flow vs Nara Baby",
+      "intent": "Feed Flow ja Nara Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "nara baby vaihtoehto",
+        "feed flow vs nara baby",
+        "vauvan unen ja syötön seuranta",
+        "paras vauvaseuranta iphone"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/sprout-baby",
+      "title": "Sprout Baby -vaihtoehto? Feed Flow vs Sprout Baby",
+      "intent": "Feed Flow ja Sprout Baby",
+      "role": "hub",
+      "primaryQueries": [
+        "sprout baby vaihtoehto",
+        "feed flow vs sprout baby",
+        "vauvaseuranta sovellus iphone",
+        "vauvan syöttöseuranta sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/vertailu",
+        "/fi/unenseuranta",
+        "/fi/vaippaseuranta",
+        "/fi/korvikeruokinta",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/flowcast",
+      "title": "FlowCast: seuraavan syötön ennuste ja ateriasuunnittelu | Feed Flow",
+      "intent": "FlowCast-ennusteet",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvan seuraavan syötön ennuste",
+        "milloin vauva syö seuraavaksi",
+        "vauvan syöttöaikataulun suunnittelu",
+        "syöttömuistutus vauvalle",
+        "vauvaseuranta ilmoitus syötöstä"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/imetys-ja-pumppaus",
+        "/fi/vauvaraportti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/ilmainen-vauvan-syottoseuranta",
+      "title": "Ilmainen vauvan syöttöseuranta iPhonelle, ei mainoksia | Feed Flow",
+      "intent": "Ilmainen syöttöseuranta",
+      "role": "hub",
+      "primaryQueries": [
+        "ilmainen vauvan syöttösovellus",
+        "vauvasovellus ilman mainoksia iphone",
+        "ilmainen vauvan seuranta sovellus",
+        "vauvan syöttö uni vaippa sovellus ilmainen",
+        "paras ilmainen vauvasovellus"
+      ],
+      "relatedLinks": [
+        "/fi/yhdistelmaruokinta",
+        "/fi/vertailu",
+        "/fi/usein-kysytyt-kysymykset"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja",
+      "title": "Vauvan allergia- ja reaktiopäiväkirja: mitä kirjata",
+      "intent": "Allergeeni- ja reaktio-opas",
+      "role": "guide",
+      "primaryQueries": [
+        "vauvan allergiareaktio päiväkirja",
+        "mitä kirjata kun vauva saa reaktion ruoasta",
+        "uusi ruoka vauvalle reaktio muistiinpano",
+        "kananmuna vauvalle reaktio myöhemmin",
+        "allergeenien aloitus vauvalle seuranta"
+      ],
+      "relatedLinks": [
+        "/fi/kiinteat-ja-allergeenit",
+        "/fi/vauvan-terveys",
+        "/fi/oppaat"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari",
+      "title": "Vauvan kakan väritaulukko: mitä kukin väri tarkoittaa | Feed Flow",
+      "intent": "Vauvan kakan värien opas",
+      "role": "guide",
+      "primaryQueries": [
+        "vauvan kakan väri",
+        "vihreä kakka vauvalla",
+        "musta kakka vastasyntyneellä",
+        "valkoinen kakka vauvalla",
+        "vauvan kakan väritaulukko"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/vastasyntyneen-vaippojen-maara",
+        "/fi/vaippaseuranta",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi",
+      "title": "Onko vauvan pulauttelu normaalia? Refluksi ja röyhtäytys | Feed Flow",
+      "intent": "Pulauttelu ja refluksi -opas",
+      "role": "guide",
+      "primaryQueries": [
+        "vauva pulauttelee paljon",
+        "onko vauvan pulauttelu normaalia",
+        "vauvan refluksi oireet",
+        "kuinka vauva röyhtäytetään",
+        "vauva oksentaa suihkuten milloin lääkäriin"
+      ],
+      "relatedLinks": [
+        "/fi/vauvan-terveys",
+        "/fi/oppaat/pullonsyotto-vauvan-tahtiin",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/imetys-ja-korvike-yhdessa",
+      "title": "Yhdistelmäruokinta: äidinmaito ja korvike | Feed Flow",
+      "intent": "Yhdistetyn ruokinnan opas",
+      "role": "guide",
+      "primaryQueries": [
+        "imetys ja korvike yhdessä",
+        "yhdistelmäruokinta vauva",
+        "yhdistelmäruokinta vauva",
+        "miten aloittaa korvike imetyksen rinnalla",
+        "vähentääkö korvike maidoneritystä"
+      ],
+      "relatedLinks": [
+        "/fi/yhdistelmaruokinta",
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee",
+      "title": "Kuinka kauan vastasyntynyt imee per puoli? | Feed Flow",
+      "intent": "Imetyksen kesto -opas",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka kauan vauva imee kerrallaan",
+        "kuinka usein vastasyntynyt imee",
+        "kuinka monta minuuttia per rinta",
+        "vastasyntyneen imetystiheys vuorokaudessa",
+        "vauva imee liian lyhyen aikaa"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/vastasyntyneen-syottovali",
+        "/fi/oppaat/tihea-imetys-vauva"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara",
+      "title": "Montako märkää vaippaa vastasyntyneellä on? | Feed Flow",
+      "intent": "Märkien ja kakkavaippojen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "montako märkää vaippaa vastasyntyneellä",
+        "vauvan kakkavaippojen määrä päivässä",
+        "kuinka usein vastasyntynyt kakkii",
+        "montako vaippaa vauva tarvitsee päivässä",
+        "vähän märkiä vaippoja vauvalla"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/vauvan-kakan-vari",
+        "/fi/vaippaseuranta",
+        "/fi/oppaat/syokoo-vauva-tarpeeksi"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata",
+      "title": "Kuinka usein pitäisi pumpata? CDC, NHS ja AAP | Feed Flow",
+      "intent": "Pumppausopas",
+      "role": "guide",
+      "primaryQueries": [
+        "kuinka usein pumpata",
+        "pumppausaikataulu töihin palatessa",
+        "kuinka kauan pumpata kerrallaan",
+        "kuinka paljon maitoa pitäisi pumpata",
+        "yksinomainen pumppaus kuinka monta kertaa päivässä"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/rintamaidon-sailytys",
+        "/fi/oppaat/kuinka-pitkaan-vauva-imee"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja",
+      "title": "Kannattaako käyttää vauvan syöttöseurantaa? Rehellinen vastaus",
+      "intent": "Kannattaako seurata syöttöjä?",
+      "role": "guide",
+      "primaryQueries": [
+        "kannattaako käyttää vauvan syöttöseurantaa",
+        "vauvan syöttöjen kirjaaminen",
+        "tarvitsenko vauvaseurantasovelluksen",
+        "syöttöseuranta vauvalle",
+        "miten seurata vauvan syöttöjä"
+      ],
+      "relatedLinks": [
+        "/fi/imetys-ja-pumppaus",
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/flowcast"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kiinteiden-aloitus",
+      "title": "Milloin vauva voi aloittaa kiinteät ruoat? | Feed Flow",
+      "intent": "Kiinteiden aloitusopas",
+      "role": "guide",
+      "primaryQueries": [
+        "milloin vauva voi aloittaa kiinteät",
+        "kiinteiden aloitus vauvalle kuukausi",
+        "vauvan ensimmäiset kiinteät ruoat",
+        "vauva yökkäilee vai tukehtuuko",
+        "mitä vauva ei saa syödä ensimmäisenä vuotena"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/allergeenien-antaminen-vauvalle",
+        "/fi/oppaat/milloin-vauva-voi-juoda-vetta",
+        "/fi/kiinteat-ja-allergeenit"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen",
+      "title": "Vauvan korvikkeen vaihtaminen turvallisesti | Feed Flow",
+      "intent": "Korvikkeen vaihtamisen opas",
+      "role": "guide",
+      "primaryQueries": [
+        "voiko korvikkeen vaihtaa",
+        "vauvan korvikkeen vaihtaminen",
+        "korvikemerkin vaihto vauva",
+        "auttaako korvikkeen vaihto koliikkiin",
+        "korvikepula mitä tehdä"
+      ],
+      "relatedLinks": [
+        "/fi/korvikeruokinta",
+        "/fi/oppaat/korvikkeen-turvallisuus",
+        "/fi/vauvan-terveys"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle",
+      "title": "D-vitamiini vauvalle: seuraa tippoja ja korvikkeen määrää",
+      "intent": "D-vitamiinin seurantaopas",
+      "role": "guide",
+      "primaryQueries": [
+        "d-vitamiini vauvalle suositus",
+        "vauvan d-vitamiinitipat korvike",
+        "tarvitseeko korvikevauva d-vitamiinia",
+        "d-vitamiini vauva kirjaus sovellus",
+        "d-vitamiini imeväisikäiselle"
+      ],
+      "relatedLinks": [
+        "/fi/vauvan-terveys",
+        "/fi/korvikeruokinta",
+        "/fi/oppaat"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit",
+      "title": "WHO:n vauvan kasvupersentiilit: paino, pituus ja pää",
+      "intent": "WHO:n kasvuopas",
+      "role": "guide",
+      "primaryQueries": [
+        "vauvan painopersentiili mitä tarkoittaa",
+        "WHO kasvukäyrä vauva",
+        "vauvan pituuspersentiili",
+        "päänympärys persentiili vauva",
+        "vauvan kasvukäyrän lukeminen"
+      ],
+      "relatedLinks": [
+        "/fi/kasvu-ja-kehitys",
+        "/fi/vauvan-terveys",
+        "/fi/oppaat"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/tulostettava-syottoloki",
+      "title": "Ilmainen tulostettava vastasyntyneen syöttöloki (PDF) | Feed Flow",
+      "intent": "Tulostettava syöttöloki",
+      "role": "hub",
+      "primaryQueries": [
+        "tulostettava syöttöloki vastasyntyneelle",
+        "vauvan syöttöpäiväkirja tulostettava",
+        "imetyspäiväkirja pdf",
+        "vauvan ruokinta ja vaippa seurantalomake",
+        "vastasyntyneen syöttöseuranta paperilla"
+      ],
+      "relatedLinks": [
+        "/fi/yhdistelmaruokinta",
+        "/fi/pullon-ajastin",
+        "/fi/jaa-syottoloki-kumppanin-kanssa"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/usein-kysytyt-kysymykset",
+      "title": "Feed Flow: kysymykset ja vastaukset vanhemmille ja ammattilaisille",
+      "intent": "Kysymykset ja vastaukset",
+      "role": "hub",
+      "primaryQueries": [
+        "feed flow usein kysytyt kysymykset",
+        "vauvan syöttöjen kirjaus sovellus",
+        "onko feed flow ilmainen",
+        "vauvasovellus yksityisyys icloud",
+        "vauvan uni ja vaippa seuranta sovellus"
+      ],
+      "relatedLinks": [
+        "/fi/usein-kysytyt-kysymykset",
+        "/fi/tiekartta",
+        "/fi/ammattilaisille"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa",
+      "title": "Vauvasovellus, johon sinä ja kumppanisi voitte kirjata | Feed Flow",
+      "intent": "Jaettu syöttöloki",
+      "role": "hub",
+      "primaryQueries": [
+        "vauvasovellus jaettu kumppanin kanssa",
+        "jaa vauvan loki isovanhempien kanssa",
+        "kaksi vanhempaa kirjaa samaan vauvasovellukseen",
+        "vauvan syöttöloki useammalle hoitajalle",
+        "jaettu vauvaseuranta iphone"
+      ],
+      "relatedLinks": [
+        "/fi/yhdistelmaruokinta",
+        "/fi/pullon-ajastin",
+        "/fi/vauvaraportti"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/d-vitamiini-seuranta",
+      "title": "D-vitamiiniseuranta tipoille ja korvikkeelle | Feed Flow",
+      "intent": "D-vitamiiniseuranta",
+      "role": "hub",
+      "primaryQueries": [
+        "d-vitamiini vauvalle sovellus",
+        "d-vitamiinitipat muistutus",
+        "korvikkeen d-vitamiini ajastin",
+        "vauvan d-vitamiini kirjaus",
+        "paljonko d-vitamiinia vauva saa korvikkeesta"
+      ],
+      "relatedLinks": [
+        "/fi/oppaat/d-vitamiini-vauvalle",
+        "/fi/korvikeruokinta",
+        "/fi/vauvan-terveys"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat",
+      "title": "Oppaat vauvan ruokintaan | Feed Flow",
+      "intent": "Oppaat suomeksi",
+      "role": "hub",
+      "primaryQueries": [
+        "Oppaat vauvan ruokintaan"
+      ],
+      "relatedLinks": [
+        "/fi"
       ]
     },
     {

@@ -688,6 +688,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow til amningskonsulenter og børnelæger: https://tryfeedflow.app/da/til-fagpersoner
 - Vækst for baby med WHO-percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
 
+## Oppaat suomeksi
+- Oppaat vauvan ruokintaan: https://tryfeedflow.app/fi/oppaat
+- Milloin vauvalle voi antaa maapähkinää ja kananmunaa: https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle
+- Vauvan allergia- ja reaktiopäiväkirja: mitä kirjata: https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja
+- D-vitamiini vauvalle: seuraa tippoja ja korvikkeen määrää: https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle
+- Yhdistelmäruokinta: äidinmaito ja korvike: https://tryfeedflow.app/fi/oppaat/imetys-ja-korvike-yhdessa
+- Kannattaako käyttää vauvan syöttöseurantaa? Rehellinen vastaus: https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja
+- Milloin vauva voi aloittaa kiinteät ruoat?: https://tryfeedflow.app/fi/oppaat/kiinteiden-aloitus
+- Korvikkeen turvallisuus: valmistus, säilytys ja pullon ajastin: https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus
+- Vauvan korvikkeen vaihtaminen turvallisesti: https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen
+- Kuinka kauan vastasyntynyt imee per puoli?: https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee
+- Kuinka tarkka FlowCast on? Mikä tekee syöttöennusteesta luotettavan: https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on
+- Kuinka usein pitäisi pumpata? CDC, NHS ja AAP: https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata
+- Milloin vauva voi juoda vettä?: https://tryfeedflow.app/fi/oppaat/milloin-vauva-voi-juoda-vetta
+- Paljonko korviketta vauva tarvitsee? Iän mukaan: https://tryfeedflow.app/fi/oppaat/paljonko-korviketta-vauva-tarvitsee
+- Paljonko vauvat nukkuvat? Unen määrä iän mukaan: https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu
+- Pitääkö nukkuva vauva herättää syömään?: https://tryfeedflow.app/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan
+- Mitä on pullonsyöttö vauvan tahtiin? Näin se tehdään: https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin
+- Kuinka kauan äidinmaito voi olla esillä?: https://tryfeedflow.app/fi/oppaat/rintamaidon-sailytys
+- Syökö vauva tarpeeksi? Merkit, joita kannattaa seurata: https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi
+- Mitä on tiheä imetys? Kuinka kauan se kestää: https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva
+- Kuinka usein vastasyntynyt syö? Syöttö iän mukaan: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali
+- Montako märkää vaippaa vastasyntyneellä on?: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara
+- Onko vauvan pulauttelu normaalia? Refluksi ja röyhtäytys: https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi
+- Vauvan kakan väritaulukko: mitä kukin väri tarkoittaa: https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari
+- WHO:n vauvan kasvupersentiilit: paino, pituus ja pää: https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit
+
+## Sivut suomeksi
+- Feed Flow imetysohjaajille ja lastenlääkäreille: https://tryfeedflow.app/fi/ammattilaisille
+- D-vitamiiniseuranta tipoille ja korvikkeelle: https://tryfeedflow.app/fi/d-vitamiini-seuranta
+- FlowCast: seuraavan syötön ennuste ja ateriasuunnittelu: https://tryfeedflow.app/fi/flowcast
+- Ilmainen vauvan syöttöseuranta iPhonelle, ei mainoksia: https://tryfeedflow.app/fi/ilmainen-vauvan-syottoseuranta
+- Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta: https://tryfeedflow.app/fi/imetys-ja-pumppaus
+- Vauvasovellus, johon sinä ja kumppanisi voitte kirjata: https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa
+- Vauvan kasvuseuranta WHO:n painopersentiileillä: https://tryfeedflow.app/fi/kasvu-ja-kehitys
+- Kiinteiden, allergeenien ja reaktioiden seuranta: https://tryfeedflow.app/fi/kiinteat-ja-allergeenit
+- Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet: https://tryfeedflow.app/fi/korvikeruokinta
+- Pullon ajastin: milloin pullo on valmistettu?: https://tryfeedflow.app/fi/pullon-ajastin
+- Feed Flow'n tiekartta: mitä uutta ja mitä tulossa: https://tryfeedflow.app/fi/tiekartta
+- Ilmainen tulostettava vastasyntyneen syöttöloki (PDF): https://tryfeedflow.app/fi/tulostettava-syottoloki
+- Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä: https://tryfeedflow.app/fi/unenseuranta
+- Feed Flow: kysymykset ja vastaukset vanhemmille ja ammattilaisille: https://tryfeedflow.app/fi/usein-kysytyt-kysymykset
+- Vaippaseuranta: märät ja likaiset vaipat yhdellä napautuksella: https://tryfeedflow.app/fi/vaippaseuranta
+- Vauvan terveysseuranta: uni, vaipat, lääkkeet: https://tryfeedflow.app/fi/vauvan-terveys
+- Vauvan syöttö- ja kasvuraportti PDF: https://tryfeedflow.app/fi/vauvaraportti
+- Paras vauvan seurantasovellus iPhonelle: rehellinen vertailu: https://tryfeedflow.app/fi/vertailu
+- Baby Daybook -vaihtoehto? Feed Flow vs Baby Daybook: https://tryfeedflow.app/fi/vertailu/baby-daybook
+- Baby Tracker -vaihtoehto? Feed Flow vs Nighp: https://tryfeedflow.app/fi/vertailu/baby-tracker-nighp
+- Glow Baby -vaihtoehto? Feed Flow vs Glow Baby: https://tryfeedflow.app/fi/vertailu/glow-baby
+- Huckleberry-vaihtoehto? Feed Flow vs Huckleberry: https://tryfeedflow.app/fi/vertailu/huckleberry
+- Nara Baby -vaihtoehto? Feed Flow vs Nara Baby: https://tryfeedflow.app/fi/vertailu/nara-baby
+- Sprout Baby -vaihtoehto? Feed Flow vs Sprout Baby: https://tryfeedflow.app/fi/vertailu/sprout-baby
+- Yhdistelmäruokinnan seuranta: imetys ja korvike: https://tryfeedflow.app/fi/yhdistelmaruokinta
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
