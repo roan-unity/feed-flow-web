@@ -397,6 +397,26 @@ CONFIG = {
      'discovery': ('Guide in italiano', 'Pagine in italiano'),
      'home_more': ('altro', 'Scopri Feed Flow nei dettagli'),
      'faq_title': 'Domande frequenti su Feed Flow'},
+    "sv": {
+        "hreflang": "sv", "html": "sv", "ui": "sv", "home": "/sv", "name": "Svenska", "en_mark": " (på engelska)",
+        "aria": ["Huvudnavigering", "Mobilmeny", "Använd mörkt tema"],
+        "nav": [["feeding", "/sv/matning-med-ersattning", "Matning"], ["growth", "/sv/tillvaxt-och-utveckling", "Tillväxt"], ["health", "/sv/bebisens-halsa", "Hälsa"], ["resources", "/sv/guider", "Guider"], ["faq", "/sv/vanliga-fragor", "Frågor"], ["en", "{en}", "English"]],
+        "menu_groups": [["Matning", [["/sv/matning-med-ersattning", "Ersättning och flaskor"], ["/sv/amning-och-pumpning", "Amning och pumpning"], ["/sv/fast-foda-och-allergener", "Fast föda och allergener"]]], ["Tillväxt och hälsa", [["/sv/tillvaxt-och-utveckling", "Tillväxt och utveckling"], ["/sv/bebisens-halsa", "Bebisens hälsa"], ["/sv/bebisrapport", "Bebisrapport"]]], ["Sömn, blöjor och mer", [["/sv/somnloggning", "Sömn"], ["/sv/blojloggning", "Blöjor"], ["/sv/flowcast", "FlowCast"], ["/sv/d-vitamin", "D-vitamin"], ["/sv/nedrakning-for-flaskor", "Flaskans nedräkning"]]], ["Guider och hjälp", [["/sv/guider", "Guider"], ["/sv/jamfor", "Jämför appar"], ["/sv/vanliga-fragor", "Vanliga frågor"], ["/sv/nyheter-och-vad-som-kommer", "Nyheter och vad som kommer"], ["/sv/for-vardpersonal", "För vårdpersonal"], ["/sv#utskrift", "Matningslogg att skriva ut"]]], ["Språk", [["/sv", "Startsida på svenska"], ["{en}", "English"]]]],
+        "footer_headings": {"product": "Produkt", "learn": "Läs mer", "company": "Feed Flow", "languages": "Språk"},
+        "footer_map": {"/formula-feeding": ["/sv/matning-med-ersattning", "Ersättning och flaskor"], "/breastfeeding-pumping": ["/sv/amning-och-pumpning", "Amning och pumpning"], "/solids-allergens": ["/sv/fast-foda-och-allergener", "Fast föda och allergener"], "/growth-development": ["/sv/tillvaxt-och-utveckling", "Tillväxt och utveckling"], "/baby-health": ["/sv/bebisens-halsa", "Bebisens hälsa"], "/baby-report": ["/sv/bebisrapport", "Bebisrapport"], "/compare": ["/sv/jamfor", "Jämför appar"], "/questions": ["/sv/vanliga-fragor", "Vanliga frågor"]},
+        "footer_labels": {},
+        "footer_social": ["Feed Flow i sociala medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
+        "guide_meta": ["Uppdaterad i november 2026", "{n} min läsning", "Varje siffra länkar till sin källa"],
+        "crumb_guides": "Guider", "crumb_compare": "Jämför appar",
+        "date": "{day} {month} {year}",
+        "guides": {"slug": "sv/guider", "label": "Guider", "title": "Guider om att mata din bebis | Feed Flow", "description": "Tydliga guider om amning, ersättning, flaska, fast föda och allergener, med länkar till hälsokällorna och siffrorna förklarade steg för steg.", "eyebrow": "Guider på svenska", "h1": "Guider om att mata din bebis", "intro": "Korta svar på frågorna vid varje måltid, med den officiella källan bredvid varje siffra.", "image": "/screens/nordic/sv-03-360.webp", "srcset": "/screens/nordic/sv-03-360.webp 1x, /screens/nordic/sv-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på svenska: måltider, sömn, blöjor och hälsa, från en enda meny.", "related": [["/sv", "Feed Flow på svenska"]], "card_tag": "Guider", "card_title": "Guider om att mata din bebis", "card_text": "Korta svar på frågorna vid varje måltid, med den officiella källan bredvid varje siffra.", "tool_label": "Verktyg", "queries": ["guider om bebis matning", "guide amning och ersättning", "mata bebis guide"]},
+        "compare_slug": "sv/jamfor",
+        "url_extra": {},
+        "og_alt": "Fyra riktiga skärmar från Feed Flow: flaskans nedräkning, FlowCast, D-vitamin och en rapport om matning och tillväxt",
+        "discovery": ["Guider på svenska", "Sidor på svenska"],
+        "home_more": ["mer", "Lär känna Feed Flow närmare"],
+        "faq_title": "Vanliga frågor om Feed Flow",
+    },
 }
 
 

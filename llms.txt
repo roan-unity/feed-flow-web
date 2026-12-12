@@ -472,6 +472,60 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Tracker dei pannolini: bagnati e sporchi con un tocco: https://tryfeedflow.app/it/tracker-pannolini
 - Tracker vitamina D per gocce e latte artificiale: https://tryfeedflow.app/it/tracker-vitamina-d
 
+## Guider på svenska
+- Guider om att mata din bebis: https://tryfeedflow.app/sv/guider
+- Allergendagbok för bebisar: vad du ska skriva ner: https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner
+- Blandad matning: bröstmjölk och ersättning: https://tryfeedflow.app/sv/guider/amning-och-ersattning
+- Äter min bebis tillräckligt? Tecken att titta efter: https://tryfeedflow.app/sv/guider/ater-bebisen-tillrackligt
+- Bebisbajs färg: vad varje färg betyder: https://tryfeedflow.app/sv/guider/bebisbajs-farg
+- Behöver du en app för bebisens matning? Ett ärligt svar: https://tryfeedflow.app/sv/guider/behover-du-en-matningslogg
+- När kan bebisar börja äta fast föda?: https://tryfeedflow.app/sv/guider/borja-med-fast-foda
+- Så byter du bebisens ersättning tryggt: https://tryfeedflow.app/sv/guider/byta-ersattning
+- D-vitamin till bebisar: logga droppar och ersättning: https://tryfeedflow.app/sv/guider/d-vitamin-till-bebisar
+- Vad är flaskmatning i barnets takt? Så gör du: https://tryfeedflow.app/sv/guider/flaskmatning-i-barnets-takt
+- Hur länge håller bröstmjölk? Förvaring: https://tryfeedflow.app/sv/guider/forvara-brostmjolk
+- Hur länge ska en nyfödd amma på varje sida?: https://tryfeedflow.app/sv/guider/hur-lange-ska-en-bebis-amma
+- Hur många blöjor ska en nyfödd ha per dag?: https://tryfeedflow.app/sv/guider/hur-manga-blojor-nyfodd
+- Hur mycket ersättning behöver en bebis? Per ålder: https://tryfeedflow.app/sv/guider/hur-mycket-ersattning-per-alder
+- Hur mycket sover bebisar? Timmar per ålder: https://tryfeedflow.app/sv/guider/hur-mycket-sover-bebisar
+- Hur ofta ska en nyfödd äta? Matning efter ålder: https://tryfeedflow.app/sv/guider/hur-ofta-ska-en-nyfodd-ata
+- Hur ofta ska jag pumpa? Vad CDC, NHS och AAP säger: https://tryfeedflow.app/sv/guider/hur-ofta-ska-man-pumpa
+- Hur träffsäker är FlowCast? Vad gör en prognos pålitlig: https://tryfeedflow.app/sv/guider/hur-traffsaker-ar-flowcast
+- När ska man introducera allergener som jordnöt och ägg: https://tryfeedflow.app/sv/guider/introducera-allergener
+- Vad är klustermatning? Hur länge det varar: https://tryfeedflow.app/sv/guider/klustermatning
+- Ersättning och säkerhet: hur länge får flaskan stå framme?: https://tryfeedflow.app/sv/guider/sakerhet-med-ersattning
+- Ska man väcka en sovande bebis för att mata?: https://tryfeedflow.app/sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata
+- Uppstötningar hos bebisar: normalt? Reflux: https://tryfeedflow.app/sv/guider/uppstotningar-och-reflux
+- När kan bebisar dricka vatten?: https://tryfeedflow.app/sv/guider/vatten-till-bebisar
+- WHO:s tillväxtkurvor för bebisar: vikt, längd och huvud: https://tryfeedflow.app/sv/guider/who-tillvaxtkurvor-percentiler
+
+## Sidor på svenska
+- Logga amning, pumpning och blandad matning: https://tryfeedflow.app/sv/amning-och-pumpning
+- Bebisens hälsa: sömn, blöjor, medicin och reaktioner: https://tryfeedflow.app/sv/bebisens-halsa
+- Bebisrapport som PDF: mat och tillväxt: https://tryfeedflow.app/sv/bebisrapport
+- Blöjloggning: blöta och bajsblöjor med ett tryck: https://tryfeedflow.app/sv/blojloggning
+- Spåra D-vitamin från droppar och ersättning: https://tryfeedflow.app/sv/d-vitamin
+- Bebisapp där du och din partner kan logga båda: https://tryfeedflow.app/sv/dela-matningsloggen
+- Logga fast föda, allergener och reaktioner: https://tryfeedflow.app/sv/fast-foda-och-allergener
+- FlowCast: nästa måltid och måltidsplanering: https://tryfeedflow.app/sv/flowcast
+- Feed Flow för amningsrådgivare och barnläkare: https://tryfeedflow.app/sv/for-vardpersonal
+- Gratis matningslogg för bebis på iPhone, utan annonser: https://tryfeedflow.app/sv/gratis-matningslogg-for-bebis
+- Bästa bebisappen för iPhone: en ärlig jämförelse: https://tryfeedflow.app/sv/jamfor
+- Alternativ till Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/sv/jamfor/baby-daybook
+- Alternativ till Baby Tracker? Feed Flow vs Baby Tracker (Nighp): https://tryfeedflow.app/sv/jamfor/baby-tracker-nighp
+- Alternativ till Glow Baby? Feed Flow vs Glow Baby: https://tryfeedflow.app/sv/jamfor/glow-baby
+- Alternativ till Huckleberry? Feed Flow mot Huckleberry: https://tryfeedflow.app/sv/jamfor/huckleberry
+- Alternativ till Nara Baby? Feed Flow vs Nara Baby: https://tryfeedflow.app/sv/jamfor/nara-baby
+- Alternativ till Sprout Baby? Feed Flow vs Sprout Baby: https://tryfeedflow.app/sv/jamfor/sprout-baby
+- Logg för blandad matning: amning och ersättning: https://tryfeedflow.app/sv/kombinerad-matning
+- Spåra ersättning och flaskor: timer och märken: https://tryfeedflow.app/sv/matning-med-ersattning
+- Nedräkning för flaskor: när gjordes flaskan?: https://tryfeedflow.app/sv/nedrakning-for-flaskor
+- Feed Flows färdplan: nyheter och vad som kommer: https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer
+- Bebisens sömn: logga tupplurar och nätter: https://tryfeedflow.app/sv/somnloggning
+- Följ bebisens tillväxt med WHO-percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
+- Gratis utskrivbar matningslogg för nyfödda (PDF): https://tryfeedflow.app/sv/utskrivbar-matningslogg
+- Feed Flow: frågor och svar för föräldrar och yrkespersoner: https://tryfeedflow.app/sv/vanliga-fragor
+
 ## Pages en français
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
