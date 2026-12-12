@@ -1,6 +1,8 @@
 {
  "screens/how/before-360.webp": "screens/es/how/before-360.webp",
  "screens/how/before-720.webp": "screens/es/how/before-720.webp",
+ "screens/how/fill-poster-360.webp": "screens/es/how/fill-poster-360.webp",
+ "screens/how/fill-poster-720.webp": "screens/es/how/fill-poster-720.webp",
  "screens/how/log-360.webp": "screens/es/how/log-360.webp",
  "screens/how/log-720.webp": "screens/es/how/log-720.webp",
  "screens/how/pick-poster-360.webp": "screens/es/how/pick-poster-360.webp",
@@ -82,8 +84,6 @@
  "(new) new/report-r1-720.webp": "screens/es/new/report-r1-720.webp",
  "(new) new/report-r2-360.webp": "screens/es/new/report-r2-360.webp",
  "(new) new/report-r2-720.webp": "screens/es/new/report-r2-720.webp",
- "screens/how/fill-poster-360.webp": null,
- "screens/how/fill-poster-720.webp": null,
  "screens/how/finish-360.webp": null,
  "screens/how/finish-720.webp": null,
  "screens/how/start-360.webp": null,
