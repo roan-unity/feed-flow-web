@@ -1,0 +1,1102 @@
+{
+ "_about": "One word per concept per language. English is the master; the app glossary (specs/GLOSSARY.md in the app repo) and the app String Catalog (ff-167, 2026-12-12) decide every term. terms = the canonical word (capitalised as a label; lower-case it mid-sentence, German keeps nouns capital). wrong = variants the build warns about. site_chosen = languages where the site picked the word because the app has none or its own word is not right for the market. long_forms = accepted longer forms of the same word in running text. Warn only, never fails the build. Docs: TRANSLATING.md, Glossary.",
+ "registers": {
+  "es": "informal (tú), Mexican",
+  "pt": "você, Brazilian (never European forms)",
+  "fr": "formal (vous)",
+  "de": "informal (du)",
+  "it": "informal (tu)",
+  "nl": "informal (je)",
+  "pl": "informal (ty)",
+  "sv": "informal (du)",
+  "nb": "informal (du)",
+  "da": "informal (du)",
+  "fi": "informal (sinä)"
+ },
+ "long_forms": {
+  "sv": {
+   "formula": [
+    "modersmjölksersättning"
+   ]
+  },
+  "nb": {
+   "formula": [
+    "morsmelkerstatning"
+   ]
+  },
+  "da": {
+   "formula": [
+    "modermælkserstatning"
+   ]
+  },
+  "fi": {
+   "formula": [
+    "äidinmaidonkorvike"
+   ]
+  },
+  "de": {
+   "formula": [
+    "Säuglingsmilchpulver"
+   ]
+  }
+ },
+ "notes": {
+  "de": "Feed logging verb is Loggen (erfassen is for health records). Nursing duration is Stilldauer.",
+  "pt": "Brazilian forms: soneca, cocô, mamadeira, bebê. The app still has some European forms (Sesta, Cocó, A dormir, Castanha); the site uses the Brazilian ones.",
+  "da": "Poop in everyday text: afføring (the app section says Lort, which means dirt)."
+ },
+ "concepts": {
+  "today": {
+   "en": "Today",
+   "app_key": "Today",
+   "terms": {
+    "es": "Hoy",
+    "pt": "Hoje",
+    "fr": "Aujourd’hui",
+    "de": "Heute",
+    "it": "Oggi",
+    "nl": "Vandaag",
+    "pl": "Dzisiaj",
+    "sv": "Idag",
+    "nb": "I dag",
+    "da": "I dag",
+    "fi": "Tänään"
+   }
+  },
+  "journal": {
+   "en": "Journal",
+   "app_key": "Journal",
+   "terms": {
+    "es": "Diario",
+    "pt": "Diário",
+    "fr": "Journal",
+    "de": "Journal",
+    "it": "Diario",
+    "nl": "Dagboek",
+    "pl": "Dziennik",
+    "sv": "Dagbok",
+    "nb": "Dagbok",
+    "da": "Dagbog",
+    "fi": "Päiväkirja"
+   },
+   "wrong": {
+    "es": [
+     "bitácora"
+    ],
+    "fr": [
+     "carnet de bord"
+    ],
+    "it": [
+     "giornale"
+    ]
+   }
+  },
+  "analytics": {
+   "en": "Analytics",
+   "app_key": "Analytics",
+   "terms": {
+    "es": "Estadísticas",
+    "pt": "Análises",
+    "fr": "Analyses",
+    "de": "Auswertungen",
+    "it": "Analisi",
+    "nl": "Statistieken",
+    "pl": "Analizy",
+    "sv": "Analys",
+    "nb": "Analyse",
+    "da": "Analyse",
+    "fi": "Analytiikka"
+   },
+   "wrong": {
+    "es": [
+     "analíticas"
+    ],
+    "fr": [
+     "statistiques"
+    ],
+    "de": [
+     "Statistiken"
+    ],
+    "it": [
+     "statistiche"
+    ],
+    "nl": [
+     "analyses"
+    ],
+    "pl": [
+     "statystyki",
+     "analityka"
+    ],
+    "sv": [
+     "statistik"
+    ],
+    "nb": [
+     "statistikk"
+    ],
+    "da": [
+     "statistik"
+    ],
+    "fi": [
+     "tilastot"
+    ]
+   }
+  },
+  "baby": {
+   "en": "Baby",
+   "app_key": "Baby",
+   "terms": {
+    "es": "Bebé",
+    "pt": "Bebê",
+    "fr": "Bébé",
+    "de": "Baby",
+    "it": "Bambino",
+    "nl": "Baby",
+    "pl": "Dziecko",
+    "sv": "Bebis",
+    "nb": "Baby",
+    "da": "Baby",
+    "fi": "Vauva"
+   }
+  },
+  "growth": {
+   "en": "Growth",
+   "app_key": "Growth",
+   "terms": {
+    "es": "Crecimiento",
+    "pt": "Crescimento",
+    "fr": "Croissance",
+    "de": "Wachstum",
+    "it": "Crescita",
+    "nl": "Groei",
+    "pl": "Wzrost",
+    "sv": "Tillväxt",
+    "nb": "Vekst",
+    "da": "Vækst",
+    "fi": "Kasvu"
+   }
+  },
+  "milestones": {
+   "en": "Milestones",
+   "app_key": "Milestones",
+   "terms": {
+    "es": "Hitos",
+    "pt": "Marcos",
+    "fr": "Étapes",
+    "de": "Meilensteine",
+    "it": "Traguardi",
+    "nl": "Mijlpalen",
+    "pl": "Kamienie milowe",
+    "sv": "Milstolpar",
+    "nb": "Milepæler",
+    "da": "Milepæle",
+    "fi": "Merkkipaalut"
+   },
+   "wrong": {
+    "fr": [
+     "jalons"
+    ],
+    "it": [
+     "pietre miliari"
+    ],
+    "fi": [
+     "virstanpylväät"
+    ]
+   }
+  },
+  "health": {
+   "en": "Health",
+   "app_key": "Health",
+   "terms": {
+    "es": "Salud",
+    "pt": "Saúde",
+    "fr": "Santé",
+    "de": "Gesundheit",
+    "it": "Salute",
+    "nl": "Gezondheid",
+    "pl": "Zdrowie",
+    "sv": "Hälsa",
+    "nb": "Helse",
+    "da": "Sundhed",
+    "fi": "Terveys"
+   }
+  },
+  "family": {
+   "en": "Family",
+   "app_key": "Family",
+   "terms": {
+    "es": "Familia",
+    "pt": "Família",
+    "fr": "Famille",
+    "de": "Familie",
+    "it": "Famiglia",
+    "nl": "Gezin",
+    "pl": "Rodzina",
+    "sv": "Familj",
+    "nb": "Familie",
+    "da": "Familie",
+    "fi": "Perhe"
+   }
+  },
+  "nursing": {
+   "en": "Nursing",
+   "app_key": "Nursing",
+   "terms": {
+    "es": "Lactancia",
+    "pt": "Amamentação",
+    "fr": "Allaitement",
+    "de": "Stillen",
+    "it": "Allattamento al seno",
+    "nl": "Borstvoeding",
+    "pl": "Karmienie piersią",
+    "sv": "Amning",
+    "nb": "Amming",
+    "da": "Amning",
+    "fi": "Imetys"
+   }
+  },
+  "formula": {
+   "en": "Formula",
+   "app_key": "Formula",
+   "terms": {
+    "es": "Fórmula",
+    "pt": "Fórmula",
+    "fr": "Lait infantile",
+    "de": "Milchnahrung",
+    "it": "Latte artificiale",
+    "nl": "Flesvoeding",
+    "pl": "Mleko modyfikowane",
+    "sv": "Ersättning",
+    "nb": "Erstatning",
+    "da": "Erstatning",
+    "fi": "Korvike"
+   },
+   "wrong": {
+    "es": [
+     "leche maternizada",
+     "leche en polvo",
+     "preparado para lactantes"
+    ],
+    "pt": [
+     "leite em pó",
+     "leite artificial"
+    ],
+    "fr": [
+     "lait maternisé",
+     "préparation pour nourrissons",
+     "lait artificiel",
+     "préparation lactée"
+    ],
+    "de": [
+     "Säuglingsnahrung",
+     "Fläschchennahrung",
+     "Ersatznahrung"
+    ],
+    "it": [
+     "latte formulato",
+     "latte di formula"
+    ],
+    "nl": [
+     "kunstvoeding",
+     "melkpoeder",
+     "poedermelk"
+    ],
+    "pl": [
+     "formuła",
+     "mleko początkowe"
+    ]
+   }
+  },
+  "pumped_milk": {
+   "en": "Pumped milk",
+   "app_key": "Pumped milk",
+   "terms": {
+    "es": "Leche extraída",
+    "pt": "Leite extraído",
+    "fr": "Lait tiré",
+    "de": "Abgepumpte Milch",
+    "it": "Latte estratto",
+    "nl": "Afgekolfde melk",
+    "pl": "Odciągnięte mleko",
+    "sv": "Pumpad mjölk",
+    "nb": "Pumpet melk",
+    "da": "Udmalket mælk",
+    "fi": "Pumpattu maito"
+   },
+   "wrong": {
+    "es": [
+     "leche bombeada",
+     "leche exprimida"
+    ],
+    "pt": [
+     "leite ordenhado",
+     "leite bombeado"
+    ],
+    "fr": [
+     "lait exprimé",
+     "lait pompé"
+    ],
+    "de": [
+     "gepumpte Milch",
+     "ausgepumpte Milch",
+     "Pumpmilch"
+    ],
+    "it": [
+     "latte spremuto",
+     "latte tirato"
+    ],
+    "nl": [
+     "gekolfde melk",
+     "uitgekolfde melk",
+     "afgepompte melk"
+    ],
+    "pl": [
+     "ściągnięte mleko",
+     "mleko ściągnięte"
+    ],
+    "sv": [
+     "avpumpad mjölk",
+     "urpumpad mjölk"
+    ],
+    "nb": [
+     "avpumpet melk",
+     "utpumpet melk"
+    ],
+    "da": [
+     "afpumpet mælk",
+     "pumpet mælk",
+     "udpumpet mælk"
+    ],
+    "fi": [
+     "lypsetty maito",
+     "lypsetty rintamaito",
+     "pumpattu rintamaito"
+    ]
+   }
+  },
+  "pumping": {
+   "en": "Pumping",
+   "app_key": "Pumping",
+   "terms": {
+    "es": "Extracción",
+    "pt": "Bombeamento",
+    "fr": "Tirage",
+    "de": "Abpumpen",
+    "it": "Estrazione",
+    "nl": "Kolven",
+    "pl": "Odciąganie",
+    "sv": "Pumpning",
+    "nb": "Utpumping",
+    "da": "Pumpning",
+    "fi": "Pumppaus"
+   },
+   "wrong": {
+    "es": [
+     "bombeo"
+    ],
+    "pt": [
+     "extração do leite"
+    ],
+    "fr": [
+     "pompage"
+    ],
+    "it": [
+     "tiraggio"
+    ],
+    "nl": [
+     "pompen"
+    ],
+    "pl": [
+     "ściąganie"
+    ],
+    "sv": [
+     "utpumpning",
+     "avpumpning"
+    ],
+    "nb": [
+     "avpumping"
+    ],
+    "da": [
+     "afpumpning",
+     "udpumpning"
+    ]
+   }
+  },
+  "solids": {
+   "en": "Solids",
+   "app_key": "Solids",
+   "terms": {
+    "es": "Sólidos",
+    "pt": "Sólidos",
+    "fr": "Solides",
+    "de": "Beikost",
+    "it": "Solidi",
+    "nl": "Vaste voeding",
+    "pl": "Pokarmy stałe",
+    "sv": "Fast föda",
+    "nb": "Fast føde",
+    "da": "Fast føde",
+    "fi": "Kiinteät"
+   },
+   "wrong": {
+    "nl": [
+     "vast voedsel",
+     "vaste voedingsmiddelen"
+    ],
+    "pl": [
+     "stałe pokarmy",
+     "posiłki stałe",
+     "stałe jedzenie"
+    ],
+    "sv": [
+     "fast mat"
+    ],
+    "nb": [
+     "fast mat"
+    ],
+    "da": [
+     "fast mad"
+    ]
+   }
+  },
+  "water": {
+   "en": "Water",
+   "app_key": "Water",
+   "terms": {
+    "es": "Agua",
+    "pt": "Água",
+    "fr": "Eau",
+    "de": "Wasser",
+    "it": "Acqua",
+    "nl": "Water",
+    "pl": "Woda",
+    "sv": "Vatten",
+    "nb": "Vann",
+    "da": "Vand",
+    "fi": "Vesi"
+   }
+  },
+  "bottle": {
+   "en": "Bottle",
+   "app_key": "Bottle",
+   "terms": {
+    "es": "Biberón",
+    "pt": "Mamadeira",
+    "fr": "Biberon",
+    "de": "Fläschchen",
+    "it": "Biberon",
+    "nl": "Fles",
+    "pl": "Butelka",
+    "sv": "Flaska",
+    "nb": "Flaske",
+    "da": "Flaske",
+    "fi": "Pullo"
+   }
+  },
+  "feeds": {
+   "en": "Feeds (count noun)",
+   "app_key": "Feeds",
+   "terms": {
+    "es": "Tomas",
+    "pt": "Mamadas",
+    "fr": "Repas",
+    "de": "Mahlzeiten",
+    "it": "Poppate",
+    "nl": "Voedingen",
+    "pl": "Karmienia",
+    "sv": "Måltider",
+    "nb": "Måltider",
+    "da": "Måltider",
+    "fi": "Syötöt"
+   }
+  },
+  "baby_report": {
+   "en": "Baby Report",
+   "app_key": "Baby Report",
+   "terms": {
+    "es": "Informe del bebé",
+    "pt": "Relatório do bebê",
+    "fr": "Rapport du bébé",
+    "de": "Baby-Bericht",
+    "it": "Report del bambino",
+    "nl": "Babyrapport",
+    "pl": "Raport dziecka",
+    "sv": "Bebisrapport",
+    "nb": "Babyrapport",
+    "da": "Babyrapport",
+    "fi": "Vauvaraportti"
+   },
+   "wrong": {
+    "es": [
+     "reporte del bebé",
+     "reporte de bebé",
+     "informe de bebé"
+    ],
+    "pt": [
+     "relatório de bebê",
+     "relatório do bebé"
+    ],
+    "fr": [
+     "rapport de bébé",
+     "rapport bébé",
+     "bilan du bébé"
+    ],
+    "de": [
+     "Babybericht",
+     "Baby-Report",
+     "Babyreport"
+    ],
+    "it": [
+     "rapporto del bambino",
+     "report del bebè",
+     "report del neonato"
+    ],
+    "nl": [
+     "baby-rapport",
+     "rapport van de baby"
+    ],
+    "pl": [
+     "raport o dziecku",
+     "raport dla dziecka",
+     "raport malucha"
+    ],
+    "sv": [
+     "babyrapport"
+    ],
+    "nb": [
+     "barnerapport",
+     "baby-rapport"
+    ],
+    "da": [
+     "barnerapport",
+     "baby-rapport"
+    ],
+    "fi": [
+     "vauvan raportti",
+     "lapsen raportti"
+    ]
+   }
+  },
+  "sick_spell": {
+   "en": "Sick spell",
+   "app_key": "Sick spell",
+   "terms": {
+    "es": "Periodo de enfermedad",
+    "pt": "Período de doença",
+    "fr": "Épisode de maladie",
+    "de": "Krankheitsphase",
+    "it": "Periodo di malattia",
+    "nl": "Ziekteperiode",
+    "pl": "Okres choroby",
+    "sv": "Sjukperiod",
+    "nb": "Sykeperiode",
+    "da": "Sygdomsperiode",
+    "fi": "Sairasjakso"
+   },
+   "wrong": {
+    "es": [
+     "período de enfermedad",
+     "episodio de enfermedad",
+     "etapa de enfermedad"
+    ],
+    "pt": [
+     "episódio de doença",
+     "fase de doença"
+    ],
+    "fr": [
+     "période de maladie",
+     "phase de maladie"
+    ],
+    "de": [
+     "Krankheitsperiode",
+     "Krankheitszeit",
+     "Krankheitsepisode"
+    ],
+    "it": [
+     "episodio di malattia",
+     "fase di malattia"
+    ],
+    "nl": [
+     "periode van ziekte",
+     "ziekte-episode"
+    ],
+    "pl": [
+     "epizod choroby",
+     "czas choroby"
+    ],
+    "sv": [
+     "sjukdomsperiod"
+    ],
+    "nb": [
+     "sykdomsperiode",
+     "sykdomstid"
+    ],
+    "da": [
+     "sygeperiode",
+     "sygdomsforløb"
+    ],
+    "fi": [
+     "sairausjakso",
+     "sairausaika"
+    ]
+   }
+  },
+  "safe_window": {
+   "en": "Safe window",
+   "app_key": "Safe window",
+   "terms": {
+    "es": "Tiempo seguro",
+    "pt": "Tempo seguro",
+    "fr": "Fenêtre de fraîcheur",
+    "de": "Sicheres Zeitfenster",
+    "it": "Finestra di sicurezza",
+    "nl": "Veilig tijdvenster",
+    "pl": "Bezpieczne okno",
+    "sv": "Säker tid",
+    "nb": "Trygt tidsvindu",
+    "da": "Sikkert tidsrum",
+    "fi": "Pullon käyttöaika"
+   },
+   "wrong": {
+    "es": [
+     "ventana segura",
+     "ventana de seguridad",
+     "ventana de frescura"
+    ],
+    "pt": [
+     "janela segura",
+     "janela de segurança",
+     "janela de frescor"
+    ],
+    "fr": [
+     "fenêtre de sécurité",
+     "fenêtre sûre",
+     "fenêtre sécurisée"
+    ],
+    "de": [
+     "sichere Zeitspanne",
+     "Sicherheitsfenster",
+     "sicheres Fenster",
+     "sichere Zeit"
+    ],
+    "it": [
+     "finestra sicura",
+     "finestra di freschezza",
+     "tempo sicuro"
+    ],
+    "nl": [
+     "veilige periode",
+     "veilig venster",
+     "veilige tijd"
+    ],
+    "pl": [
+     "bezpieczny czas",
+     "okno bezpieczeństwa",
+     "bezpieczne okno czasowe"
+    ],
+    "sv": [
+     "säkert tidsfönster",
+     "säkert fönster"
+    ],
+    "nb": [
+     "trygt vindu",
+     "trygg tid",
+     "trygt tidsrom"
+    ],
+    "da": [
+     "sikkert tidsvindue",
+     "sikkert vindue",
+     "sikker tid"
+    ],
+    "fi": [
+     "turvallinen aika",
+     "turvallinen ikkuna",
+     "turvaikkuna",
+     "turvallinen käyttöaika"
+    ]
+   }
+  },
+  "caregiver": {
+   "en": "Caregiver",
+   "app_key": "Caregiver",
+   "terms": {
+    "es": "Cuidador",
+    "pt": "Cuidador",
+    "fr": "Aidant",
+    "de": "Betreuungsperson",
+    "it": "Assistente",
+    "nl": "Verzorger",
+    "pl": "Opiekun",
+    "sv": "Omsorgsperson",
+    "nb": "Omsorgsperson",
+    "da": "Omsorgsperson",
+    "fi": "Hoitaja"
+   }
+  },
+  "lifetime": {
+   "en": "Lifetime",
+   "app_key": "Lifetime",
+   "terms": {
+    "es": "De por vida",
+    "pt": "Vitalício",
+    "fr": "À vie",
+    "de": "Lebenslang",
+    "it": "A vita",
+    "nl": "Levenslang",
+    "pl": "Dożywotni",
+    "sv": "Livstid",
+    "nb": "Livstid",
+    "da": "Livstid",
+    "fi": "Elinikäinen"
+   },
+   "wrong": {
+    "es": [
+     "vitalicio"
+    ],
+    "fr": [
+     "viager"
+    ],
+    "de": [
+     "lebenslänglich"
+    ]
+   }
+  },
+  "vitamin_d": {
+   "en": "Vitamin D",
+   "app_key": "Vitamin D",
+   "terms": {
+    "es": "Vitamina D",
+    "pt": "Vitamina D",
+    "fr": "Vitamine D",
+    "de": "Vitamin D",
+    "it": "Vitamina D",
+    "nl": "Vitamine D",
+    "pl": "Witamina D",
+    "sv": "D-vitamin",
+    "nb": "D-vitamin",
+    "da": "D-vitamin",
+    "fi": "D-vitamiini"
+   }
+  },
+  "medicine": {
+   "en": "Medicine",
+   "app_key": "Medicine",
+   "terms": {
+    "es": "Medicamento",
+    "pt": "Medicamento",
+    "fr": "Médicament",
+    "de": "Medikament",
+    "it": "Medicinale",
+    "nl": "Medicijn",
+    "pl": "Lek",
+    "sv": "Medicin",
+    "nb": "Medisin",
+    "da": "Medicin",
+    "fi": "Lääke"
+   }
+  },
+  "vaccine": {
+   "en": "Vaccine",
+   "app_key": "Vaccine",
+   "terms": {
+    "es": "Vacuna",
+    "pt": "Vacina",
+    "fr": "Vaccin",
+    "de": "Impfung",
+    "it": "Vaccino",
+    "nl": "Vaccin",
+    "pl": "Szczepionka",
+    "sv": "Vaccin",
+    "nb": "Vaksine",
+    "da": "Vaccine",
+    "fi": "Rokote"
+   }
+  },
+  "reactions": {
+   "en": "Reactions",
+   "app_key": "Reactions",
+   "terms": {
+    "es": "Reacciones",
+    "pt": "Reações",
+    "fr": "Réactions",
+    "de": "Reaktionen",
+    "it": "Reazioni",
+    "nl": "Reacties",
+    "pl": "Reakcje",
+    "sv": "Reaktioner",
+    "nb": "Reaksjoner",
+    "da": "Reaktioner",
+    "fi": "Reaktiot"
+   }
+  },
+  "allergens": {
+   "en": "Allergens",
+   "app_key": "Allergens",
+   "terms": {
+    "es": "Alérgenos",
+    "pt": "Alérgenos",
+    "fr": "Allergènes",
+    "de": "Allergene",
+    "it": "Allergeni",
+    "nl": "Allergenen",
+    "pl": "Alergeny",
+    "sv": "Allergener",
+    "nb": "Allergener",
+    "da": "Allergener",
+    "fi": "Allergeenit"
+   },
+   "wrong": {
+    "es": [
+     "alergenos"
+    ]
+   }
+  },
+  "sleep": {
+   "en": "Sleep",
+   "app_key": "sleep.title",
+   "terms": {
+    "es": "Sueño",
+    "pt": "Sono",
+    "fr": "Sommeil",
+    "de": "Schlaf",
+    "it": "Sonno",
+    "nl": "Slaap",
+    "pl": "Sen",
+    "sv": "Sömn",
+    "nb": "Søvn",
+    "da": "Søvn",
+    "fi": "Uni"
+   }
+  },
+  "nap": {
+   "en": "Nap",
+   "app_key": "sleep.kind.nap",
+   "terms": {
+    "es": "Siesta",
+    "pt": "Soneca",
+    "fr": "Sieste",
+    "de": "Nickerchen",
+    "it": "Pisolino",
+    "nl": "Dutje",
+    "pl": "Drzemka",
+    "sv": "Tupplur",
+    "nb": "Lur",
+    "da": "Lur",
+    "fi": "Päiväunet"
+   },
+   "site_chosen": [
+    "pt"
+   ],
+   "wrong": {
+    "pt": [
+     "sesta",
+     "cochilo"
+    ],
+    "de": [
+     "Schläfchen"
+    ]
+   }
+  },
+  "asleep": {
+   "en": "Asleep",
+   "app_key": "Asleep",
+   "terms": {
+    "es": "Dormido",
+    "pt": "Dormindo",
+    "fr": "Endormi",
+    "de": "Schläft",
+    "it": "Dorme",
+    "nl": "Slaapt",
+    "pl": "Śpi",
+    "sv": "Sover",
+    "nb": "Sover",
+    "da": "Sover",
+    "fi": "Nukkuu"
+   },
+   "site_chosen": [
+    "pt"
+   ]
+  },
+  "awake": {
+   "en": "Awake",
+   "app_key": "Awake",
+   "terms": {
+    "es": "Despierto",
+    "pt": "Acordou",
+    "fr": "Réveillé",
+    "de": "Wach",
+    "it": "Sveglio",
+    "nl": "Wakker",
+    "pl": "Pobudka",
+    "sv": "Vaken",
+    "nb": "Våken",
+    "da": "Vågen",
+    "fi": "Heräsi"
+   }
+  },
+  "diapers": {
+   "en": "Diapers",
+   "app_key": "Diapers",
+   "terms": {
+    "es": "Pañales",
+    "pt": "Fraldas",
+    "fr": "Couches",
+    "de": "Windeln",
+    "it": "Pannolini",
+    "nl": "Luiers",
+    "pl": "Pieluszki",
+    "sv": "Blöjor",
+    "nb": "Bleier",
+    "da": "Bleer",
+    "fi": "Vaipat"
+   }
+  },
+  "wet": {
+   "en": "Wet",
+   "app_key": "diaper.kind.wet",
+   "terms": {
+    "es": "Mojado",
+    "pt": "Molhada",
+    "fr": "Mouillée",
+    "de": "Nass",
+    "it": "Bagnato",
+    "nl": "Nat",
+    "pl": "Mokra",
+    "sv": "Blöt",
+    "nb": "Våt",
+    "da": "Våd",
+    "fi": "Märkä"
+   }
+  },
+  "dirty": {
+   "en": "Dirty",
+   "app_key": "diaper.kind.dirty",
+   "terms": {
+    "es": "Sucio",
+    "pt": "Suja",
+    "fr": "Sale",
+    "de": "Voll",
+    "it": "Sporco",
+    "nl": "Vies",
+    "pl": "Brudna",
+    "sv": "Bajs",
+    "nb": "Skitten",
+    "da": "Beskidt",
+    "fi": "Kakkainen"
+   }
+  },
+  "dry": {
+   "en": "Dry",
+   "app_key": "diaper.kind.dry",
+   "terms": {
+    "es": "Seco",
+    "pt": "Seca",
+    "fr": "Sèche",
+    "de": "Trocken",
+    "it": "Asciutto",
+    "nl": "Droog",
+    "pl": "Sucha",
+    "sv": "Torr",
+    "nb": "Tørr",
+    "da": "Tør",
+    "fi": "Kuiva"
+   }
+  },
+  "poop": {
+   "en": "Poop (section)",
+   "app_key": "diaper.section.poop",
+   "terms": {
+    "es": "Caca",
+    "pt": "Cocô",
+    "fr": "Selles",
+    "de": "Stuhl",
+    "it": "Cacca",
+    "nl": "Poep",
+    "pl": "Kupka",
+    "sv": "Bajs",
+    "nb": "Bæsj",
+    "da": "Afføring",
+    "fi": "Kakka"
+   },
+   "site_chosen": [
+    "da",
+    "pt"
+   ],
+   "wrong": {
+    "pt": [
+     "cocó"
+    ],
+    "da": [
+     "lort"
+    ]
+   }
+  },
+  "stool": {
+   "en": "Stool",
+   "app_key": "Unusual stool",
+   "terms": {
+    "es": "Heces inusuales",
+    "pt": "Fezes fora do comum",
+    "fr": "Selles inhabituelles",
+    "de": "Ungewöhnlicher Stuhl",
+    "it": "Feci insolite",
+    "nl": "Ongebruikelijke ontlasting",
+    "pl": "Nietypowa kupka",
+    "sv": "Ovanlig avföring",
+    "nb": "Uvanlig avføring",
+    "da": "Usædvanlig afføring",
+    "fi": "Poikkeava kakka"
+   }
+  },
+  "streak": {
+   "en": "Streak (day streak)",
+   "app_key": "%lld-day streak",
+   "terms": {
+    "es": "Racha de %lld días",
+    "pt": "%lld dias seguidos",
+    "fr": "Série de %lld jours",
+    "de": "%lld-Tage-Serie",
+    "it": "Serie di %lld giorni",
+    "nl": "%lld dagen op rij",
+    "pl": "Seria %lld dnia",
+    "sv": "%lld dagar i rad",
+    "nb": "%lld dager på rad",
+    "da": "%lld dage i træk",
+    "fi": "%lld päivän putki"
+   },
+   "wrong": {
+    "es": [
+     "cadena de"
+    ],
+    "de": [
+     "Strähne"
+    ],
+    "pl": [
+     "passa"
+    ],
+    "da": [
+     "stime"
+    ],
+    "fi": [
+     "sarja"
+    ]
+   }
+  },
+  "log_verb": {
+   "en": "Log (verb)",
+   "app_key": "Log",
+   "terms": {
+    "es": "Registrar",
+    "pt": "Registrar",
+    "fr": "Enregistrer",
+    "de": "Erfassen",
+    "it": "Registra",
+    "nl": "Loggen",
+    "pl": "Zapisz",
+    "sv": "Logga",
+    "nb": "Logg",
+    "da": "Log",
+    "fi": "Kirjaa"
+   }
+  }
+ }
+}

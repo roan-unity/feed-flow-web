@@ -127,8 +127,43 @@ def check(sources):
         backlog = sorted(BACKLOG.get(lang, ()))
         if backlog:
             print(f"i18n[{lang}] backlog (English pages without a {lang} twin yet): {', '.join(backlog)}")
+    glossary_warnings()
     if failed:
         sys.exit(2)
+
+
+def _glossary_texts(obj):
+    """Every translated string of a language file, tags removed (slugs and hashes skipped)."""
+    import re
+    if isinstance(obj, str):
+        yield re.sub(r"<[^>]+>", " ", obj)
+    elif isinstance(obj, dict):
+        for key, value in obj.items():
+            if key not in ("src", "slug", "lang", "months"):
+                yield from _glossary_texts(value)
+    elif isinstance(obj, list):
+        for value in obj:
+            yield from _glossary_texts(value)
+
+
+def glossary_warnings():
+    """content/i18n/glossary.json lists one word per concept per language plus known wrong variants.
+    Prints a WARNING (never fails the build) for each wrong variant found in an enabled language's file."""
+    import re
+    path = DIR / "glossary.json"
+    if not path.exists():
+        return
+    glossary = json.loads(path.read_text(encoding="utf-8"))
+    for lang in LANGS:
+        file = DIR / f"{lang}.json"
+        if not file.exists():
+            continue
+        text = "\n".join(_glossary_texts(json.loads(file.read_text(encoding="utf-8")))).lower()
+        for cid, concept in glossary["concepts"].items():
+            for wrong in concept.get("wrong", {}).get(lang, []):
+                hits = len(re.findall(r"(?<![\w-])" + re.escape(wrong.lower()), text))
+                if hits:
+                    print(f"glossary[{lang}] warning: '{wrong}' x{hits}, use '{concept['terms'][lang]}' ({cid})", file=sys.stderr)
 
 
 def command(cmd, sources):

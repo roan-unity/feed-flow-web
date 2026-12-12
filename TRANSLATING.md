@@ -66,3 +66,18 @@ Norwegian runs on the engine like the others (config key `nb`, pages `/no/...`, 
 `no.html` (derived from index.html by `scripts/make-no-home.py`), `/no/matingslogg` (nordic_pages.py), `/no/hjelp/...`; the landing pages `/fr /pl /sv /da` come from intl_pages.py / nordic_pages.py. They get the engine's header and footer
 and a grid of the translated pages (`home_section`). `no.html` is not in PAGES, so build-content.py writes that grid into it between `<!--ff:engine-grid-->` markers; re-run the build after `make-no-home.py`.
 Accessibility labels for engine languages that have no UI block of their own live in `EXTRA_UI` (intl_pages.py).
+
+## Glossary (one word per concept per language)
+
+`content/i18n/glossary.json` is the term list. English is the master and the app decides every key term: the canon is
+`specs/GLOSSARY.md` in the app repo and the app String Catalog (`MilkLogger/Localizable.xcstrings`, ff-167). Each concept has
+`terms` (the word per language, from the app), `wrong` (variants the build warns about), `site_chosen` (languages where the app has no
+word or its word is not right for the market) and `registers` (du, tu, vous and so on, as the app uses them). `long_forms` lists
+accepted longer words in running text, for example Norwegian "morsmelkerstatning" for the label "Erstatning".
+
+- Translating or editing a language file: look every key term up in the glossary first, never choose a second word.
+- The build prints `glossary[lang] warning: ...` for a recorded wrong variant. It only warns (`scripts/i18n.py`, `glossary_warnings`).
+- Found a new drifting word? Add it to the concept's `wrong` list for that language and fix the text. A concept the app lacks: add it with the
+  site-chosen word and tell the app team so the app can adopt it.
+- Site-chosen so far: pt nap = soneca, pt poop = cocô, pt asleep = dormindo (the app has the European sesta, cocó, a dormir) and da poop = afføring
+  (the app section says "Lort", which means dirt).
