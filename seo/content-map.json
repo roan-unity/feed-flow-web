@@ -5113,13 +5113,13 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/amamentacao-e-bombeamento",
-      "title": "Registro de Amamentação, Bombeamento e Alimentação Mista | Feed Flow",
-      "intent": "Amamentação, bombeamento e alimentação mista",
+      "title": "Registro de Amamentação, Extração e Alimentação Mista | Feed Flow",
+      "intent": "Amamentação, extração e alimentação mista",
       "role": "hub",
       "primaryQueries": [
         "app para registrar amamentação",
         "cronômetro de amamentação lado esquerdo direito",
-        "registrar bombeamento de leite",
+        "registrar extração de leite",
         "app alimentação mista peito e mamadeira",
         "registro de mamadas para consultora de amamentação"
       ],
@@ -5426,13 +5426,13 @@
     {
       "url": "https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite",
       "title": "Com que frequência tirar leite? O que CDC, NHS e AAP dizem",
-      "intent": "Guia de bombeamento",
+      "intent": "Guia de extração",
       "role": "guide",
       "primaryQueries": [
         "de quanto em quanto tempo tirar leite",
         "quanto tempo tirar leite com a bomba",
         "quantas vezes por dia tirar leite materno",
-        "rotina de bombeamento de leite para quem trabalha",
+        "rotina de extração de leite para quem trabalha",
         "quanto leite devo tirar na bomba"
       ],
       "relatedLinks": [

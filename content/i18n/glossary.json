@@ -378,7 +378,7 @@
    "app_key": "Pumping",
    "terms": {
     "es": "Extracción",
-    "pt": "Bombeamento",
+    "pt": "Extração",
     "fr": "Tirage",
     "de": "Abpumpen",
     "it": "Estrazione",
@@ -394,7 +394,7 @@
      "bombeo"
     ],
     "pt": [
-     "extração do leite"
+     "bombeamento"
     ],
     "fr": [
      "pompage"
@@ -981,7 +981,7 @@
     "sv": "Bajs",
     "nb": "Skitten",
     "da": "Beskidt",
-    "fi": "Kakkainen"
+    "fi": "Likainen"
    }
   },
   "dry": {
