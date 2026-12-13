@@ -553,7 +553,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Bebisrapport som PDF: mat och tillväxt: https://tryfeedflow.app/sv/bebisrapport
 - Blöjloggning: blöta och bajsblöjor med ett tryck: https://tryfeedflow.app/sv/blojloggning
 - Spåra D-vitamin från droppar och ersättning: https://tryfeedflow.app/sv/d-vitamin
-- Bebisapp där du och din partner kan logga båda: https://tryfeedflow.app/sv/dela-matningsloggen
+- Bebisapp där både du och din partner kan logga: https://tryfeedflow.app/sv/dela-matningsloggen
 - Logga fast föda, allergener och reaktioner: https://tryfeedflow.app/sv/fast-foda-och-allergener
 - FlowCast: nästa måltid och måltidsplanering: https://tryfeedflow.app/sv/flowcast
 - Feed Flow för amningsrådgivare och barnläkare: https://tryfeedflow.app/sv/for-vardpersonal
@@ -673,13 +673,13 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Babyrapport som PDF om mating og vekst: https://tryfeedflow.app/no/babyrapport
 - Bleielogg: våte og skitne bleier med ett trykk: https://tryfeedflow.app/no/bleielogg
 - Logg for D-vitamin: dråper og morsmelkerstatning: https://tryfeedflow.app/no/d-vitamin
-- Babytracker dere begge kan logge i: https://tryfeedflow.app/no/del-loggen
+- Babyapp dere begge kan logge i: https://tryfeedflow.app/no/del-loggen
 - Logg for fast føde, allergener og reaksjoner: https://tryfeedflow.app/no/fast-fode-og-allergener
 - Flaskenedtelling: når ble flasken laget?: https://tryfeedflow.app/no/flaskenedtelling
 - FlowCast: anslag for neste måltid og måltidsplanlegging: https://tryfeedflow.app/no/flowcast
 - Feed Flow for ammekonsulenter og barneleger: https://tryfeedflow.app/no/for-fagpersoner
 - Gratis babytracker for iPhone, uten reklame: https://tryfeedflow.app/no/gratis-babytracker
-- Tracker for kombinert mating: amming og flaske: https://tryfeedflow.app/no/kombinert-mating
+- App for kombinert mating: amming og flaske: https://tryfeedflow.app/no/kombinert-mating
 - Logg for morsmelkerstatning, flaskenedtelling og merker: https://tryfeedflow.app/no/morsmelkerstatning
 - Beste babyapp for iPhone: ærlig sammenligning: https://tryfeedflow.app/no/sammenlign
 - Alternativ til Baby Daybook? Feed Flow mot Baby Daybook: https://tryfeedflow.app/no/sammenlign/baby-daybook

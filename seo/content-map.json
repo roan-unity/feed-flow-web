@@ -5118,7 +5118,7 @@
       "role": "hub",
       "primaryQueries": [
         "app para registrar amamentação",
-        "timer de amamentação lado esquerdo direito",
+        "cronômetro de amamentação lado esquerdo direito",
         "registrar bombeamento de leite",
         "app alimentação mista peito e mamadeira",
         "registro de mamadas para consultora de amamentação"
@@ -7521,7 +7521,7 @@
       "primaryQueries": [
         "app för amning och ersättning",
         "logga blandad matning",
-        "delamma och ersättning app",
+        "delvis amning och ersättning app",
         "bebisapp för bröst och flaska"
       ],
       "relatedLinks": [
@@ -7532,7 +7532,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/dela-matningsloggen",
-      "title": "Bebisapp där du och din partner kan logga båda | Feed Flow",
+      "title": "Bebisapp där både du och din partner kan logga | Feed Flow",
       "intent": "Delad matningslogg",
       "role": "hub",
       "primaryQueries": [
@@ -9500,8 +9500,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/kombinert-mating",
-      "title": "Tracker for kombinert mating: amming og flaske | Feed Flow",
-      "intent": "Tracker for kombinert mating",
+      "title": "App for kombinert mating: amming og flaske | Feed Flow",
+      "intent": "App for kombinert mating",
       "role": "hub",
       "primaryQueries": [
         "kombinert amming og flaske app",
@@ -9517,7 +9517,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/del-loggen",
-      "title": "Babytracker dere begge kan logge i | Feed Flow",
+      "title": "Babyapp dere begge kan logge i | Feed Flow",
       "intent": "Delt logg",
       "role": "hub",
       "primaryQueries": [
@@ -9535,7 +9535,7 @@
     {
       "url": "https://tryfeedflow.app/no/gratis-babytracker",
       "title": "Gratis babytracker for iPhone, uten reklame | Feed Flow",
-      "intent": "Gratis tracker for mating",
+      "intent": "Gratis app for mating",
       "role": "hub",
       "primaryQueries": [
         "gratis babytracker iPhone",
@@ -10489,7 +10489,7 @@
     {
       "url": "https://tryfeedflow.app/da/delt-maaltidslog",
       "title": "Babytracker, du og din partner begge kan logge i | Feed Flow",
-      "intent": "Delt måltidslog",
+      "intent": "Delt måltidsoversigt",
       "role": "hub",
       "primaryQueries": [
         "babytracker man kan dele med sin partner",
