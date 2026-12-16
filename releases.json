@@ -1,12 +1,32 @@
 {
   "name": "Feed Flow! release log",
   "purpose": "Source of truth for what is public. Read this before answering what is live or new, and before claiming any feature.",
-  "checked": "2026-12-12",
+  "checked": "2026-12-16",
   "app_store_id": "6782075454",
   "current_live_version": "1.68.0",
   "live_date_rule": "live_date is the start of the phased release recorded in App Store Connect. live_date_status \"unverified\" means no such record exists for that version; version_created is only the day the version was created.",
   "history_rule": "Every version stays here forever with its What's New text. features[].first_in is the first version whose What's New text names the feature (it can be older than that mention, never newer). A feature with live false is not public yet.",
   "releases": [
+    {
+      "version": "1.68.1",
+      "build": "392",
+      "state": "waiting_for_review",
+      "state_label": "WAITING_FOR_REVIEW",
+      "app_store_state": "WAITING_FOR_REVIEW",
+      "live_date": null,
+      "live_date_status": "not_applicable",
+      "version_created": "2026-12-15",
+      "headline": "Tags, a flag for later, and steadier nights.",
+      "changes": [
+        "Add tags. A line under every comment offers your earlier tags.",
+        "Flag concern. Long-press any entry and flag it. Find them all under Baby, Health, and in the report.",
+        "Bigger bottles. Tap + at the end of the slider to go past the top.",
+        "Steadier sleep tracking. A night stays open until you end it, and a double tap no longer counts as a waking.",
+        "Example babies you can log on. Try everything on a made-up baby before your own.",
+        "The report’s typical day now follows how your baby is fed today."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 9db2028a"
+    },
     {
       "version": "1.68.0",
       "build": "391",
