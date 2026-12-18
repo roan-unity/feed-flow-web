@@ -1,6 +1,6 @@
 {
  "answered": 155,
- "total": 29,
+ "total": 30,
  "average": 4.97,
  "countries": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "code": "mx",
-   "count": 2,
+   "count": 3,
    "average": 5.0
   },
   {
