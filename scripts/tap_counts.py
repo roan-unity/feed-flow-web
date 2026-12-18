@@ -22,7 +22,7 @@ def main():
         r = urllib.request.Request(f"{API}{base}/values/{urllib.parse.quote(key, safe='')}")
         r.add_header("Authorization", "Bearer " + tok)
         n = int(urllib.request.urlopen(r, timeout=30).read().decode() or 0)
-        day, path, button = key.split("|")
+        day, path, button = key.split("|", 2)  # a button label can hold a "|"
         per_day[day].append((n, path, button)); total += n
     for day, rows in per_day.items():
         print(day, sum(n for n, _, _ in rows))
