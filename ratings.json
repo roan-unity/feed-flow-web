@@ -1,17 +1,17 @@
 {
  "answered": 155,
- "total": 31,
+ "total": 33,
  "average": 4.97,
  "countries": [
+  {
+   "code": "us",
+   "count": 10,
+   "average": 4.9
+  },
   {
    "code": "no",
    "count": 9,
    "average": 5.0
-  },
-  {
-   "code": "us",
-   "count": 8,
-   "average": 4.88
   },
   {
    "code": "se",
@@ -49,5 +49,5 @@
    "average": 5.0
   }
  ],
- "counted": "2026-12-20"
+ "counted": "2026-12-21"
 }
