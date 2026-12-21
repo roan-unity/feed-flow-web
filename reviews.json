@@ -1,6 +1,6 @@
 {
  "source": "App Store Connect",
- "updated": "2026-12-21T09:40:39+01:00",
+ "updated": "2026-12-21T09:43:48+01:00",
  "average": 4.96,
  "count": 25,
  "reviews": [
@@ -101,14 +101,6 @@
    "text": "Very useful app! It saves me both time and mental effort, while giving me a clear and easy overview. Definitely worth downloading!"
   },
   {
-   "id": "00000194-3e42-3e03-7344-09ae00000000",
-   "rating": 4,
-   "nickname": "YASSS JAMIE LYNN",
-   "country": "USA",
-   "date": "2026-11-21",
-   "text": "This app has such amazing potential!! There are so many thoughtful additions including milestone tracking, solid foods/reactions, breast/bottle feeds and pumping. I would love to see a diaper tracker added in as well. Overall this is a great app for logging feeds, milestones, and growth!"
-  },
-  {
    "id": "00000194-3e42-3e03-6060-28d400000000",
    "rating": 5,
    "nickname": "Lokal-bruker",
@@ -125,6 +117,14 @@
    "text": "La app es muy útil y fácil de utilizar! Es una excelente herramienta para llevar un control de la alimentación y crecimiento de tu bebé"
   },
   {
+   "id": "00000194-3e42-3e03-6191-50c500000000",
+   "rating": 5,
+   "nickname": "Aleks86",
+   "country": "NOR",
+   "date": "2026-09-07",
+   "text": "Really enjoy this, startet using it just a few days ago. It really helps structuring and mapping feeding, so we’re always in fair control"
+  },
+  {
    "id": "00000194-3e42-3e03-62aa-bd8e00000000",
    "rating": 5,
    "nickname": "Mssand 111",
@@ -139,14 +139,6 @@
    "country": "COL",
    "date": "2026-11-19",
    "text": "Muy buena, la aplicación me ha ayudado mucho tener orden con la alimentación de mi bebé súper útil ya no ando perdida"
-  },
-  {
-   "id": "00000194-3e42-3e03-6191-50c500000000",
-   "rating": 5,
-   "nickname": "Aleks86",
-   "country": "NOR",
-   "date": "2026-09-07",
-   "text": "Really enjoy this, startet using it just a few days ago. It really helps structuring and mapping feeding, so we’re always in fair control"
   },
   {
    "id": "00000194-3e42-3e03-6669-74f800000000",
@@ -171,6 +163,30 @@
    "country": "FIN",
    "date": "2026-11-08",
    "text": "Really useful and easy to use! 💯"
+  },
+  {
+   "id": "00000194-3e42-3e03-6055-c83400000000",
+   "rating": 5,
+   "nickname": "FrooOoosh",
+   "country": "NOR",
+   "date": "2026-09-02",
+   "text": "Really like it"
+  },
+  {
+   "id": "00000194-3e42-3e03-782e-a22100000000",
+   "rating": 5,
+   "nickname": "davorb89",
+   "country": "SWE",
+   "date": "2026-12-11",
+   "text": "Great app"
+  },
+  {
+   "id": "00000194-3e42-3e03-6094-c1cc00000000",
+   "rating": 5,
+   "nickname": "Majja89",
+   "country": "NOR",
+   "date": "2026-09-03",
+   "text": "Veldig praktisk!"
   }
  ]
 }

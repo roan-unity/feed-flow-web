@@ -75,12 +75,6 @@ window.FF_REVIEWS = {
    "language": "en"
   },
   {
-   "text": "This app has such amazing potential!! There are so many thoughtful additions including milestone tracking, solid foods/reactions, breast/bottle feeds and pumping. I would love to see a diaper tracker added in as well. Overall this is a great app for logging feeds, milestones, and growth!",
-   "name": "YASSS JAMIE LYNN",
-   "country": "United States",
-   "language": "en"
-  },
-  {
    "text": "Love it! Super easy to use, and the flowcast function actually helps saving formula. Will you get Norwegian language as well?",
    "name": "Lokal-bruker",
    "country": "Norway",
@@ -93,6 +87,12 @@ window.FF_REVIEWS = {
    "language": "es"
   },
   {
+   "text": "Really enjoy this, startet using it just a few days ago. It really helps structuring and mapping feeding, so we’re always in fair control",
+   "name": "Aleks86",
+   "country": "Norway",
+   "language": "en"
+  },
+  {
    "text": "Super enkel app och har hjälpt mig att få koll på min amning. Slipper oroa mig att mitt barn går hungrig! Super ⭐️",
    "name": "Mssand 111",
    "country": "Sweden",
@@ -103,12 +103,6 @@ window.FF_REVIEWS = {
    "name": "So Axell",
    "country": "Colombia",
    "language": "es"
-  },
-  {
-   "text": "Really enjoy this, startet using it just a few days ago. It really helps structuring and mapping feeding, so we’re always in fair control",
-   "name": "Aleks86",
-   "country": "Norway",
-   "language": "en"
   },
   {
    "text": "Godt utviklet app og gode funksjoner når man vil ha kontroll på hvor mye babyen spiser. Kan lett gå i surr om ikke😅",
@@ -127,6 +121,24 @@ window.FF_REVIEWS = {
    "name": "Hansu87",
    "country": "Finland",
    "language": "en"
+  },
+  {
+   "text": "Really like it",
+   "name": "FrooOoosh",
+   "country": "Norway",
+   "language": "en"
+  },
+  {
+   "text": "Great app",
+   "name": "davorb89",
+   "country": "Sweden",
+   "language": "en"
+  },
+  {
+   "text": "Veldig praktisk!",
+   "name": "Majja89",
+   "country": "Norway",
+   "language": "nb"
   }
  ],
  "translations": {
@@ -144,14 +156,16 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
-   null,
    "The app is very useful and easy to use! It's an excellent tool for keeping track of your baby's feeding and growth.",
+   null,
    "Super simple app, it’s helped me keep track of my breastfeeding. I don’t have to worry about my baby going hungry! Great! ⭐️",
    "Very good, the app has helped me a lot to keep my baby's feeding in order. Super useful, I'm no longer lost.",
-   null,
    "A well-made app with good features for when you want to keep track of how much your baby eats. It is easy to lose count otherwise 😅",
    "Superb. It gives you the full picture, this one is really good",
-   null
+   null,
+   null,
+   null,
+   "Really practical!"
   ],
   "da": [
    null,
@@ -166,12 +180,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Meget nyttig app! Den sparer mig for både tid og mental energi, samtidig med at den giver et klart og enkelt overblik. Helt klart værd at downloade!",
-   null,
    "Jeg er vild med den! Den er supernem at bruge, og FlowCast-funktionen hjælper faktisk med at spare på modermælkserstatningen.",
    null,
+   "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
    "Superenkel app, der har hjulpet mig med at få styr på amningen. Jeg behøver ikke længere at bekymre mig om, hvorvidt mit barn går sultent rundt! Super ⭐️",
    null,
-   "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -189,12 +205,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Erg handige app! Het bespaart me zowel tijd als mentale inspanning, en biedt bovendien een helder en overzichtelijk beeld. Absoluut de moeite waard om te downloaden!",
-   null,
    "Ik ben er dol op! Super makkelijk in gebruik, en de FlowCast-functie helpt zelfs om flesvoeding te besparen.",
    null,
+   "Ik ben er erg blij mee; ik gebruik het pas een paar dagen. Het helpt enorm bij het structureren en in kaart brengen van de voedingen, waardoor we altijd goed overzicht houden.",
    "Een super eenvoudige app die me heeft geholpen om grip te krijgen op het voeden (borstvoeding). Zo hoef ik me geen zorgen te maken dat mijn kind honger lijdt! Geweldig ⭐️",
    null,
-   "Ik ben er erg blij mee; ik gebruik het pas een paar dagen. Het helpt enorm bij het structureren en in kaart brengen van de voedingen, waardoor we altijd goed overzicht houden.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -212,12 +230,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Todella hyödyllinen sovellus! Se säästää sekä aikaa että henkistä vaivaa ja tarjoaa samalla selkeän ja helpon yleiskuvan. Ehdottomasti lataamisen arvoinen!",
-   null,
    "Tykkään tästä todella paljon! Erittäin helppokäyttöinen, ja FlowCast-toiminto auttaa jopa säästämään korviketta.",
    null,
+   "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
    "Todella yksinkertainen sovellus, joka on auttanut minua pysymään kärryillä imetyksestä. Ei tarvitse enää murehtia, että lapsi jäisi nälkäiseksi! Mahtava ⭐️",
    null,
-   "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -235,12 +255,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Une application très utile ! Elle me fait gagner du temps et m’épargne un effort mental, tout en offrant une vue d’ensemble claire et simple. À télécharger sans hésiter !",
-   null,
    "J’adore ! Très facile à utiliser, et la fonction « FlowCast » permet même d’économiser du lait infantile.",
    null,
+   "J’adore ! Je l’utilise depuis quelques jours seulement. Elle aide vraiment à structurer et à suivre les repas, ce qui nous permet de garder une bonne maîtrise de la situation.",
    "Une application très simple qui m’a aidée à mieux gérer l’allaitement. Fini l’inquiétude de laisser mon bébé avoir faim ! Génial ⭐️",
    null,
-   "J’adore ! Je l’utilise depuis quelques jours seulement. Elle aide vraiment à structurer et à suivre les repas, ce qui nous permet de garder une bonne maîtrise de la situation.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -258,12 +280,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Sehr nützliche App! Sie spart mir Zeit und geistige Anstrengung und bietet gleichzeitig einen klaren, einfachen Überblick. Ein Download lohnt sich definitiv!",
-   null,
    "Ich liebe sie! Sie ist kinderleicht zu bedienen, und die „FlowCast“-Funktion hilft tatsächlich dabei, Babynahrung zu sparen.",
    null,
+   "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
    "Eine super einfache App, die mir geholfen hat, den Überblick über das Stillen zu behalten. So muss ich mir keine Sorgen machen, dass mein Kind hungrig bleibt! Super ⭐️",
    null,
-   "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -281,12 +305,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "App utilissima! Mi fa risparmiare tempo e fatica mentale, offrendomi al contempo una panoramica chiara e semplice. Vale davvero la pena scaricarla!",
-   null,
    "La adoro! È facilissima da usare e la funzione FlowCast aiuta concretamente a risparmiare latte artificiale.",
    null,
+   "Mi piace moltissimo; ho iniziato a usarla solo pochi giorni fa. È davvero utile per organizzare e monitorare le poppate, così abbiamo sempre tutto sotto controllo.",
    "Un'app semplicissima che mi ha aiutato a tenere sotto controllo l'allattamento. Non devo più preoccuparmi che il mio bambino resti affamato! Fantastica ⭐️",
    null,
-   "Mi piace moltissimo; ho iniziato a usarla solo pochi giorni fa. È davvero utile per organizzare e monitorare le poppate, così abbiamo sempre tutto sotto controllo.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -304,15 +330,17 @@ window.FF_REVIEWS = {
    "En utmerket app for amming og oppstart med fast føde. Svært komplett og enkel å bruke. Den hjelper veldig med å holde oversikt og få orden på babyens måltider. 👶🏻",
    "Jeg tror dette er den mest grundige og detaljerte appen jeg har brukt til mating, og jeg har nå brukt tre ulike apper i løpet av babyens liv. Utvikleren har virkelig tenkt på alt, og jeg setter pris på at de er så åpne for forslag og tilbakemeldinger. Jeg har bare brukt appen i én dag så langt, men gleder meg spesielt til å se hva den kommer opp med av trender og prediksjoner snart!",
    "Veldig nyttig app! Den sparer meg for både tid og mental energi, samtidig som den gir en oversiktlig og enkel fremstilling. Absolutt verdt å laste ned!",
-   "Denne appen har et så stort potensial!! Det er så mange gjennomtenkte tillegg, blant annet oppfølging av milepæler, fast føde og reaksjoner, mating med bryst og flaske og utpumping. Jeg skulle gjerne sett at en bleiesporing ble lagt til også. Alt i alt en flott app for å logge måltider, milepæler og vekst!",
    "Elsker den! Veldig enkel å bruke, og FlowCast-funksjonen hjelper faktisk med å spare på morsmelkerstatningen.",
    "Appen er veldig nyttig og enkel å bruke! Et utmerket verktøy for å holde oversikt over babyens mating og vekst.",
+   "Jeg liker den veldig godt – begynte å bruke den for bare noen dager siden. Den er til stor hjelp for å strukturere og holde oversikt over matingen, slik at vi alltid har god kontroll.",
    "En kjempeenkel app som har hjulpet meg med å få kontroll på ammingen. Jeg slipper å bekymre meg for at babyen skal gå sulten! Super ⭐️",
    "Veldig bra, appen har hjulpet meg mye med å holde orden på babyens mating. Supernyttig, jeg føler meg ikke lenger fortapt.",
-   "Jeg liker den veldig godt – begynte å bruke den for bare noen dager siden. Den er til stor hjelp for å strukturere og holde oversikt over matingen, slik at vi alltid har god kontroll.",
    null,
    null,
-   "Veldig nyttig og enkel å bruke! 💯"
+   "Veldig nyttig og enkel å bruke! 💯",
+   "Liker den veldig godt",
+   "Flott app",
+   null
   ],
   "pl": [
    null,
@@ -327,12 +355,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Bardzo przydatna aplikacja! Oszczędza mój czas i wysiłek umysłowy, zapewniając jednocześnie przejrzysty i łatwy w odbiorze wgląd w sytuację. Zdecydowanie warto ją pobrać!",
-   null,
    "Uwielbiam ją! Jest niezwykle łatwa w obsłudze, a funkcja FlowCast faktycznie pomaga oszczędzać mieszankę mleczną.",
    null,
+   "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
    "Bardzo prosta aplikacja, która pomogła mi zapanować nad karmieniem piersią. Nie muszę się już martwić, że moje dziecko będzie głodne! Super ⭐️",
    null,
-   "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -350,12 +380,14 @@ window.FF_REVIEWS = {
    null,
    null,
    "Aplicativo muito útil! Ele me poupa tempo e esforço mental, além de oferecer uma visão geral clara e simples. Vale muito a pena baixar!",
-   null,
    "Adorei! É super fácil de usar, e a função FlowCast realmente ajuda a economizar fórmula.",
    null,
+   "Gosto muito; comecei a usar há poucos dias. Ele ajuda bastante a organizar e registrar as mamadas, assim mantemos tudo sob controle.",
    "Um aplicativo super simples que me ajudou a acompanhar a amamentação. Não preciso mais me preocupar com a possibilidade de meu bebê ficar com fome! Nota 10! ⭐️",
    null,
-   "Gosto muito; comecei a usar há poucos dias. Ele ajuda bastante a organizar e registrar as mamadas, assim mantemos tudo sob controle.",
+   null,
+   null,
+   null,
    null,
    null,
    null
@@ -373,15 +405,17 @@ window.FF_REVIEWS = {
    null,
    null,
    "¡Una aplicación muy útil! Me ahorra tiempo y esfuerzo mental, además de ofrecerme una visión general clara y sencilla. ¡Sin duda, vale la pena descargarla!",
-   null,
    "¡Me encanta! Es facilísima de usar, y la función FlowCast realmente ayuda a ahorrar leche de fórmula.",
    null,
+   "Me gusta mucho; empecé a usarla hace solo unos días. Es de gran ayuda para organizar y registrar las tomas, así que siempre tenemos todo bien controlado.",
    "Una aplicación súper sencilla que me ha ayudado a llevar un buen control de la lactancia. ¡Ya no tengo que preocuparme de que mi bebé pase hambre! ¡Genial! ⭐️",
    null,
-   "Me gusta mucho; empecé a usarla hace solo unos días. Es de gran ayuda para organizar y registrar las tomas, así que siempre tenemos todo bien controlado.",
    "Una app bien hecha y con buenas funciones para llevar el control de cuánto come el bebé. Si no, es fácil hacerse un lío 😅",
    "Excelente. Te da el control completo, es realmente buena",
-   null
+   null,
+   "Me gusta mucho",
+   "Gran app",
+   "¡Muy práctica!"
   ],
   "sv": [
    "Som mamma till fyra, legitimerad dietist och certifierad amningsrådgivare uppskattar jag hur Feed Flow stöttar olika sätt att mata. Jag älskar att mammor kan logga amning, pumpning och flaskmatning på ett ställe.\n\nJag önskar särskilt att jag hade haft den här appen när min son låg på neonatalavdelningen. Jag pumpade så mycket bröstmjölk och tog med den dit, men jag höll aldrig koll på hur mycket jag pumpade. En app som den här hade varit otroligt hjälpsam under den tiden.\n\nJag ser att den kan bli ett värdefullt stöd för mammor, särskilt under de utmattande första nyföddadagarna.",
@@ -396,15 +430,17 @@ window.FF_REVIEWS = {
    "En utmärkt app för amning och för att börja med fast föda. Mycket komplett och lätt att använda. Den hjälper jättemycket med att hålla koll och få ordning på bebisens måltider. 👶🏻",
    null,
    "Mycket användbar app! Den sparar både tid och mental energi, samtidigt som den ger en tydlig och enkel överblick. Helt klart värd att ladda ner!",
-   null,
    "Älskar den! Superenkel att använda, och FlowCast-funktionen hjälper faktiskt till att spara ersättning.",
-   null,
-   null,
    null,
    "Gillar den verkligen – började använda den för bara några dagar sedan. Den är till stor hjälp för att strukturera och hålla koll på matningarna, så att vi alltid har bra kontroll.",
    null,
    null,
-   null
+   null,
+   null,
+   null,
+   "Gillar den verkligen",
+   "Toppenapp",
+   "Väldigt praktisk!"
   ]
  }
 };
