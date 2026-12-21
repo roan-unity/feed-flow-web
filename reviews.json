@@ -1,8 +1,8 @@
 {
  "source": "App Store Connect",
- "updated": "2026-12-07T08:30:07+01:00",
- "average": 4.95,
- "count": 20,
+ "updated": "2026-12-21T08:30:10+01:00",
+ "average": 4.96,
+ "count": 25,
  "reviews": [
   {
    "id": "00000194-3e42-3e03-75d7-b14400000000",
@@ -123,6 +123,38 @@
    "country": "FIN",
    "date": "2026-11-08",
    "text": "Really useful and easy to use! 💯"
+  },
+  {
+   "id": "00000194-3e42-3e03-79fb-892300000000",
+   "rating": 5,
+   "nickname": "GraitCait",
+   "country": "USA",
+   "date": "2026-12-18",
+   "text": "This is my favorite baby tracker app I have tried! The layout is beautiful and user friendly, and there are so many features to use. I really enjoyed browsing through the app when I first got it."
+  },
+  {
+   "id": "00000194-3e42-3e03-79a0-1bb800000000",
+   "rating": 5,
+   "nickname": "Lindsey, RD, CLS",
+   "country": "USA",
+   "date": "2026-12-17",
+   "text": "As a mom of four, Registered Dietitian and Certified Lactation Specialist, I appreciate how Feed Flow supports different feeding journeys. I love that moms can track breastfeeding, pumping and bottle feeding all in one place.\n\nI especially wish I had this app when my son was in the NICU. I pumped so much breast milk and brought it to the NICU, but I never kept track of how much I pumped. Having an app like this would have been incredibly helpful during that time.\n\nI can see this being a valuable resource for moms, especially during those exhausting newborn days."
+  },
+  {
+   "id": "00000194-3e42-3e03-795e-4c6600000000",
+   "rating": 5,
+   "nickname": "Ræ!",
+   "country": "USA",
+   "date": "2026-12-16",
+   "text": "I really love the set up of this app. And I feel it is more user-friendly than others I’ve tried. I can tell it was created by a family who is actually tracking things with their baby and they’ve created a great app for other families to be able to easily track and share information with providers when needed."
+  },
+  {
+   "id": "00000194-3e42-3e03-795b-650900000000",
+   "rating": 5,
+   "nickname": "Paola Vázquez S",
+   "country": "MEX",
+   "date": "2026-12-16",
+   "text": "Me encanta la app porque puedo llevar un registro de cosas que el pediatra me pregunta y saber cómo está comiendo, tomando biberón, cambios de pañal, patrón del sueño. Estoy muy feliz de haber encontrado esta app"
   },
   {
    "id": "00000194-3e42-3e03-766a-b82000000000",

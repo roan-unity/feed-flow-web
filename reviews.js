@@ -93,6 +93,30 @@ window.FF_REVIEWS = {
    "language": "en"
   },
   {
+   "text": "This is my favorite baby tracker app I have tried! The layout is beautiful and user friendly, and there are so many features to use. I really enjoyed browsing through the app when I first got it.",
+   "name": "GraitCait",
+   "country": "United States",
+   "language": "en"
+  },
+  {
+   "text": "As a mom of four, Registered Dietitian and Certified Lactation Specialist, I appreciate how Feed Flow supports different feeding journeys. I love that moms can track breastfeeding, pumping and bottle feeding all in one place.\n\nI especially wish I had this app when my son was in the NICU. I pumped so much breast milk and brought it to the NICU, but I never kept track of how much I pumped. Having an app like this would have been incredibly helpful during that time.\n\nI can see this being a valuable resource for moms, especially during those exhausting newborn days.",
+   "name": "Lindsey, RD, CLS",
+   "country": "United States",
+   "language": "en"
+  },
+  {
+   "text": "I really love the set up of this app. And I feel it is more user-friendly than others I’ve tried. I can tell it was created by a family who is actually tracking things with their baby and they’ve created a great app for other families to be able to easily track and share information with providers when needed.",
+   "name": "Ræ!",
+   "country": "United States",
+   "language": "en"
+  },
+  {
+   "text": "Me encanta la app porque puedo llevar un registro de cosas que el pediatra me pregunta y saber cómo está comiendo, tomando biberón, cambios de pañal, patrón del sueño. Estoy muy feliz de haber encontrado esta app",
+   "name": "Paola Vázquez S",
+   "country": "Mexico",
+   "language": "es"
+  },
+  {
    "text": "Jeg liker at mating, søvn og bleieskift er samlet på ett sted. Det er lett å se når babyen sist fikk mat, og hvor lenge den har sovet i dag. Ekstra praktisk at alt kan registreres med én hånd når man har babyen på armen 🙂",
    "name": "Ivan Tarai",
    "country": "Norway",
@@ -123,6 +147,10 @@ window.FF_REVIEWS = {
    "Superb. It gives you the full picture, this one is really good",
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "da": [
@@ -139,6 +167,10 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -161,6 +193,10 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "fi": [
@@ -177,6 +213,10 @@ window.FF_REVIEWS = {
    null,
    null,
    "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -199,6 +239,10 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "de": [
@@ -215,6 +259,10 @@ window.FF_REVIEWS = {
    null,
    null,
    "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -237,6 +285,10 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "nb": [
@@ -256,6 +308,10 @@ window.FF_REVIEWS = {
    null,
    "Veldig nyttig og enkel å bruke! 💯",
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "pl": [
@@ -272,6 +328,10 @@ window.FF_REVIEWS = {
    null,
    null,
    "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
@@ -294,6 +354,10 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "es": [
@@ -313,6 +377,10 @@ window.FF_REVIEWS = {
    "Excelente. Te da el control completo, es realmente buena",
    null,
    null,
+   null,
+   null,
+   null,
+   null,
    null
   ],
   "sv": [
@@ -329,6 +397,10 @@ window.FF_REVIEWS = {
    null,
    null,
    "Gillar den verkligen – började använda den för bara några dagar sedan. Den är till stor hjälp för att strukturera och hålla koll på matningarna, så att vi alltid har bra kontroll.",
+   null,
+   null,
+   null,
+   null,
    null,
    null,
    null,
