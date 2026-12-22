@@ -1,12 +1,29 @@
 {
   "name": "Feed Flow! release log",
   "purpose": "Source of truth for what is public. Read this before answering what is live or new, and before claiming any feature.",
-  "checked": "2026-12-18",
+  "checked": "2026-12-22",
   "app_store_id": "6782075454",
   "current_live_version": "1.68.1",
   "live_date_rule": "live_date is the start of the phased release recorded in App Store Connect. live_date_status \"unverified\" means no such record exists for that version; version_created is only the day the version was created.",
   "history_rule": "Every version stays here forever with its What's New text. features[].first_in is the first version whose What's New text names the feature (it can be older than that mention, never newer). A feature with live false is not public yet.",
   "releases": [
+    {
+      "version": "1.68.2",
+      "build": "393",
+      "state": "waiting_for_review",
+      "state_label": "WAITING_FOR_REVIEW",
+      "app_store_state": "WAITING_FOR_REVIEW",
+      "live_date": null,
+      "live_date_status": "not_applicable",
+      "version_created": "2026-12-21",
+      "headline": "Three fixes.",
+      "changes": [
+        "Pumping: the amount could reset while you were tracking. It now stays.",
+        "Home: the last meal time keeps its minutes past one hour.",
+        "Alert buttons are readable in dark mode."
+      ],
+      "source": "App Store Connect API, en-US What's New text, version record 94e986a1"
+    },
     {
       "version": "1.68.1",
       "build": "392",
