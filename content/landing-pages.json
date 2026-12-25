@@ -100,8 +100,10 @@
     {
      "img": "/screens/landing/pumping-3",
      "caption": "Pumped milk gets its own countdown",
-     "alt": "A bottle of pumped milk with its countdown.",
-     "frame": "Pumped milk bottle with its countdown (pin `PumpedWindowCaptureTests`)"
+     "alt": "The Home screen with a bottle of pumped milk counting down, 90m left, above the day's feeds.",
+     "frame": "Pumped milk bottle with its countdown (pin `PumpedWindowCaptureTests`)",
+     "h": 448,
+     "bg": "#1f4d55"
     }
    ],
    "benefits": [
@@ -235,10 +237,9 @@
    "article_h": "More about solids and allergens",
    "heroes": [
     {
-     "img": "/screens/health-allergens",
-     "caption": "The allergen ring: 6 of 9 so far",
-     "alt": "The allergen journey with 6 of 9 major allergens introduced, and below it each allergen with its meals (a Premium view).",
-     "note": "NOTE: this frame also shows the per-allergen rows, which are Premium; the copy says hero 1 should be the free ring and count. Recapture with the rows out of view when the solids frames are captured.",
+     "img": "/screens/landing/solids-1",
+     "caption": "Nine allergens: 6 introduced so far",
+     "alt": "The allergen progress card, 6 of 9 introduced: milk, egg, peanut, soy, wheat and sesame tried, tree nut, fish and shellfish not yet.",
      "frame": "Allergen journey ring (\"6 of 9\"), the free ring and count, not the Premium rows"
     },
     {
@@ -326,10 +327,8 @@
     {
      "img": "/screens/landing/sleep-3",
      "caption": "Awake and End night on the Lock Screen",
-     "alt": "A Lock Screen with the running sleep and the Awake and End night buttons.",
-     "frame": "Lock Screen sleep Live Activity with the Awake button (pin `-uitestLiveActivityGallery -uitestSleepActivity <state>`, `LiveActivityCaptureTests`; or a device capture)",
-     "h": 583,
-     "bg": "#0c1f35"
+     "alt": "A Lock Screen with the sleep Live Activity: asleep 47m since 3:09 AM, with Awake and End night buttons.",
+     "frame": "Lock Screen sleep Live Activity with the Awake button (pin `-uitestLiveActivityGallery -uitestSleepActivity <state>`, `LiveActivityCaptureTests`; or a device capture)"
     }
    ],
    "benefits": [
@@ -390,8 +389,10 @@
     {
      "img": "/screens/landing/diapers-1",
      "caption": "Wet, dirty, both or dry",
-     "alt": "The diaper quick log with the four kinds.",
-     "frame": "Diaper quick log with the four kinds"
+     "alt": "The diaper sheet with Wet, Dirty, Both and Dry, and a More choices row for color, texture and a photo.",
+     "frame": "Diaper quick log with the four kinds",
+     "h": 384,
+     "bg": "#14434d"
     },
     {
      "img": "/screens/landing/diapers-2",
@@ -462,7 +463,7 @@
    "article_h": "More about growth and development",
    "heroes": [
     {
-     "img": "/screens/how/growth",
+     "img": "/screens/landing/growth-1",
      "caption": "Latest weigh-in: 63rd percentile",
      "alt": "The Growth tab: the latest weigh-in at the 63rd percentile, on the WHO weight curve from the 3rd to the 97th percentile.",
      "frame": "WHO weight card on Baby, Growth with the percentile sentence (the Baby tab card, never the Analytics 7-day strip, which has no WHO band for a free parent)"
@@ -531,20 +532,22 @@
    "eyebrow": "Health and feeding tracker",
    "title": "Baby Health Tracker: Medicine, Vaccines, Flags | Feed Flow!",
    "description": "Long-press any entry to flag it for your next visit. Keep medicine, vaccines, sick days and reactions on one timeline, beside every feed.",
-   "h1": "Baby health tracker for flags and medicine",
+   "h1": "Baby health tracker for flags and sick days",
    "hero": "Long-press any entry and flag it, so what you want to ask about waits in one list. Medicine, vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
    "article_h": "More about health records",
    "heroes": [
     {
      "img": "/screens/landing/health-1",
-     "caption": "The Flag concern switch",
-     "alt": "The Flag concern switch in the comment sheet.",
-     "frame": "\"Flag concern\" switch in the comment sheet (seed where only the flag is relevant)"
+     "caption": "Flag concern, a note, a topic",
+     "alt": "The comment sheet with Flag concern on, a note about a spit-up, and the Symptom topic selected.",
+     "frame": "\"Flag concern\" switch in the comment sheet (seed where only the flag is relevant)",
+     "h": 546,
+     "bg": "#193e44"
     },
     {
      "img": "/screens/landing/health-2",
      "caption": "Flagged entries, each with your note",
-     "alt": "The Flagged concerns list: flagged diapers, a bottle and a sleep, each with the parent's note and topics, and filters by topic.",
+     "alt": "The Flagged concerns list: flagged diapers, a pumped milk bottle and a sleep, each with the parent's note and topics, and filters by topic.",
      "frame": "\"Flagged concerns\" list under Baby, Health"
     },
     {
