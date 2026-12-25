@@ -243,7 +243,7 @@
   "diapers": {
    "q": "Loggar Feed Flow blöjor?",
    "a": "Ja. Blöt, Bajs, Båda eller Torr med ett tryck, med färg, konsistens och foto när du vill. Idag visar antalet blöta och bajsblöjor, och rapporten visar de dagliga antalen för den som följer upp din bebis.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "Kan appen säga om min bebis får i sig tillräckligt?",
@@ -564,7 +564,7 @@
     "/diaper-tracker": "Blöjloggning",
     "/guides/vitamin-d-for-babies": "Spåra D-vitamin"
    },
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "flowcast": {
    "slug": "sv/flowcast",
@@ -930,7 +930,7 @@
     "bebisapp för matning och sömn",
     "bebisapp utan reklam"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "compare/huckleberry": {
    "slug": "sv/jamfor/huckleberry",
@@ -972,7 +972,7 @@
     "bebisapp som huckleberry",
     "huckleberry mot feed flow"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/baby-tracker-nighp": {
    "slug": "sv/jamfor/baby-tracker-nighp",
@@ -1010,7 +1010,7 @@
     "bästa bebisapp för matning",
     "feed flow eller baby tracker"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/nara-baby": {
    "slug": "sv/jamfor/nara-baby",
@@ -1048,7 +1048,7 @@
     "bebisapp för matning och sömn",
     "bästa bebisapp iPhone"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/baby-daybook": {
    "slug": "sv/jamfor/baby-daybook",
@@ -1086,7 +1086,7 @@
     "enkel bebisapp matning",
     "bebisapp utan för många inställningar"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/glow-baby": {
    "slug": "sv/jamfor/glow-baby",
@@ -1128,7 +1128,7 @@
     "bebisapp för ersättning och flaskor",
     "bebisapp utan AI och annonser"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/sprout-baby": {
    "slug": "sv/jamfor/sprout-baby",
@@ -1170,7 +1170,7 @@
     "bebisapp med nedräkning för flaska",
     "bebisapp för matning iPhone"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "bottle-countdown": {
    "slug": "sv/nedrakning-for-flaskor",
@@ -1481,7 +1481,7 @@
     "app för att logga bebisens blöjor",
     "räkna bajsblöjor nyfödd"
    ],
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "roadmap": {
    "slug": "sv/nyheter-och-vad-som-kommer",
@@ -1526,7 +1526,7 @@
     "kommer Feed Flow till Android",
     "vad är nytt i Feed Flow"
    ],
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "for-professionals": {
    "slug": "sv/for-vardpersonal",
@@ -1579,7 +1579,7 @@
     "bebisapp för vårdpersonal",
     "amningsrådgivare rekommendera app"
    ],
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "guides/baby-poop-color-chart": {
    "slug": "sv/guider/bebisbajs-farg",

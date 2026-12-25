@@ -243,7 +243,7 @@
   "diapers": {
    "q": "Seuraako Feed Flow vaippoja?",
    "a": "Kyllä. Märkä, Likainen, Molemmat tai Kuiva yhdellä napautuksella, ja halutessasi väri, koostumus ja kuva. Tänään näyttää märkien ja likaisten vaippojen määrät, ja raportti näyttää päivittäiset määrät sille, joka seuraa vauvaasi.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "Voiko sovellus kertoa, saako vauvani tarpeeksi?",
@@ -454,7 +454,7 @@
     "vauvan syöttöjen kirjaus sovellus",
     "vauvasovellus ilman mainoksia"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "for-professionals": {
    "slug": "fi/ammattilaisille",
@@ -508,7 +508,7 @@
     "vauvaseuranta neuvolaan",
     "feed flow ammattilaiset"
    ],
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "breastfeeding-pumping": {
    "slug": "fi/imetys-ja-pumppaus",
@@ -1274,7 +1274,7 @@
     "vauvan ruokinnan seuranta sovellus uutta",
     "Feed Flow päivitys"
    ],
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "sleep-tracker": {
    "slug": "fi/unenseuranta",
@@ -1382,7 +1382,7 @@
     "vauvan ulosteen väri kirjaus",
     "vaippasovellus iphone"
    ],
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "baby-health": {
    "slug": "fi/vauvan-terveys",
@@ -1428,7 +1428,7 @@
     "vauvan uni ja vaipat samassa sovelluksessa",
     "neuvolaan vietävä seuranta"
    ],
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "baby-report": {
    "slug": "fi/vauvaraportti",
@@ -1507,7 +1507,7 @@
     "yksinkertainen vauvaseuranta",
     "vauvan syöttö uni vaippa sovellus"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/baby-tracker-nighp": {
    "slug": "fi/vertailu/baby-tracker-nighp",
@@ -1546,7 +1546,7 @@
     "vauvan syöttöjen ja unen seuranta",
     "paras vauvasovellus vertailu"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/glow-baby": {
    "slug": "fi/vertailu/glow-baby",
@@ -1588,7 +1588,7 @@
     "korvikeruokinnan seuranta sovellus",
     "pullon ajastin sovellus"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/huckleberry": {
    "slug": "fi/vertailu/huckleberry",
@@ -1631,7 +1631,7 @@
     "paras vauvaseuranta iPhone",
     "huckleberry suomeksi"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/nara-baby": {
    "slug": "fi/vertailu/nara-baby",
@@ -1669,7 +1669,7 @@
     "vauvan unen ja syötön seuranta",
     "paras vauvaseuranta iphone"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/sprout-baby": {
    "slug": "fi/vertailu/sprout-baby",
@@ -1711,7 +1711,7 @@
     "vauvaseuranta sovellus iphone",
     "vauvan syöttöseuranta sovellus"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "flowcast": {
    "slug": "fi/flowcast",

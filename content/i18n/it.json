@@ -243,7 +243,7 @@
   "diapers": {
    "q": "Feed Flow traccia i pannolini?",
    "a": "Sì. Bagnato, Sporco, Entrambi o Asciutto con un tocco, con colore, consistenza e una foto quando vuoi. Oggi mostra i conteggi di bagnati e sporchi, e il report mostra i conteggi giornalieri per chi segue il tuo bambino.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "L'app può dirmi se il mio bambino mangia abbastanza?",
@@ -415,7 +415,7 @@
     "tracker poppate pannolini sonno per professionisti",
     "app per seguire l'alimentazione del neonato tra le visite"
    ],
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "guides/baby-poop-color-chart": {
    "slug": "it/guide/colore-cacca-neonato",
@@ -1275,7 +1275,7 @@
     "app per neonato gratis senza pubblicità",
     "confronto huckleberry baby tracker nara"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "compare/baby-daybook": {
    "slug": "it/confronto/baby-daybook",
@@ -1314,7 +1314,7 @@
     "confronto app tracker neonato",
     "app poppate e pannolini facile"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/baby-tracker-nighp": {
    "slug": "it/confronto/baby-tracker-nighp",
@@ -1353,7 +1353,7 @@
     "Feed Flow vs Baby Tracker",
     "app tutto in uno per neonato"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/glow-baby": {
    "slug": "it/confronto/glow-baby",
@@ -1396,7 +1396,7 @@
     "app registro neonato senza ia",
     "confronto tracker neonato iphone"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/huckleberry": {
    "slug": "it/confronto/huckleberry",
@@ -1439,7 +1439,7 @@
     "Huckleberry in italiano",
     "migliore app per neonato iPhone"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/nara-baby": {
    "slug": "it/confronto/nara-baby",
@@ -1478,7 +1478,7 @@
     "confronto app per neonati iphone",
     "app neonato senza pubblicità"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/sprout-baby": {
    "slug": "it/confronto/sprout-baby",
@@ -1521,7 +1521,7 @@
     "confronto app tracker neonato",
     "app neonato con conto alla rovescia biberon"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "bottle-countdown": {
    "slug": "it/conto-alla-rovescia-biberon",
@@ -2274,7 +2274,7 @@
     "app neonato aggiornamenti nuove funzioni",
     "feed flow roadmap"
    ],
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "baby-health": {
    "slug": "it/salute-del-bambino",
@@ -2320,7 +2320,7 @@
     "diario reazioni allergiche bambino",
     "app per sonno pannolini e poppate"
    ],
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "solids-allergens": {
    "slug": "it/solidi-e-allergeni",
@@ -2416,7 +2416,7 @@
     "tracker pannolini iphone",
     "colore delle feci neonato app"
    ],
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "vitamin-d-tracker": {
    "slug": "it/tracker-vitamina-d",

@@ -243,7 +243,7 @@
   "diapers": {
    "q": "¿Feed Flow registra los pañales?",
    "a": "Sí. Mojado, Sucio, Ambos o Seco con un toque, con color, consistencia y una foto cuando quieras. Hoy muestra los conteos de mojados y sucios, y el informe muestra los conteos diarios para quien atiende a tu bebé.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "¿La app me puede decir si mi bebé está comiendo lo suficiente?",
@@ -423,7 +423,7 @@
     "cuántos pañales mojados al día recién nacido",
     "app para contar pañales mojados y sucios"
    ],
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "flowcast": {
    "slug": "es/flowcast",
@@ -754,7 +754,7 @@
     "Feed Flow para Android",
     "actualizaciones de la app del bebé"
    ],
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "for-professionals": {
    "slug": "es/para-profesionales",
@@ -806,7 +806,7 @@
     "registro de alimentación del bebé para pediatras",
     "app para compartir el informe del bebé con el pediatra"
    ],
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "formula-feeding": {
    "slug": "es/alimentacion-con-formula",
@@ -1027,7 +1027,7 @@
     "app de salud del bebé",
     "registro de reacciones y síntomas del bebé"
    ],
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "solids-allergens": {
    "slug": "es/solidos-y-alergenos",
@@ -1719,7 +1719,7 @@
     "Baby Daybook vs Feed Flow",
     "apps como Baby Daybook"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/baby-tracker-nighp": {
    "slug": "es/comparar/baby-tracker-nighp",
@@ -1756,7 +1756,7 @@
     "alternativa a Baby Tracker newborn log",
     "app de registro para bebés sin anuncios"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/glow-baby": {
    "slug": "es/comparar/glow-baby",
@@ -1797,7 +1797,7 @@
     "Glow Baby vs Feed Flow",
     "apps como Glow Baby"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/huckleberry": {
    "slug": "es/comparar/huckleberry",
@@ -1838,7 +1838,7 @@
     "Feed Flow vs Huckleberry",
     "apps como Huckleberry"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/nara-baby": {
    "slug": "es/comparar/nara-baby",
@@ -1875,7 +1875,7 @@
     "Nara vs Feed Flow",
     "apps como Nara Baby"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/sprout-baby": {
    "slug": "es/comparar/sprout-baby",
@@ -1916,7 +1916,7 @@
     "Sprout Baby vs Feed Flow",
     "apps como Sprout Baby"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "compare": {
    "slug": "es/comparar",
@@ -1966,7 +1966,7 @@
     "comparar apps de registro para bebés",
     "app para lactancia mixta"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "guides/formula-safety": {
    "slug": "es/guias/seguridad-de-la-formula",

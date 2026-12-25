@@ -238,7 +238,7 @@
   "diapers": {
    "q": "Følger Feed Flow bleier?",
    "a": "Ja. Våt, Skitten, Begge eller Tørr med ett trykk, med farge, konsistens og bilde når du vil. I dag viser tall for våte og skitne bleier, og rapporten viser de daglige tallene for den som følger opp babyen din.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "Kan appen si meg om babyen får nok?",
@@ -564,7 +564,7 @@
     "vaksiner baby logg",
     "logge søvn og bleier"
    ],
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "flowcast": {
    "slug": "no/flowcast",
@@ -930,7 +930,7 @@
     "babyapp uten reklame",
     "huckleberry eller feed flow"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "compare/huckleberry": {
    "slug": "no/sammenlign/huckleberry",
@@ -972,7 +972,7 @@
     "babyapp som logger søvn og mating",
     "app som huckleberry norsk"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/baby-tracker-nighp": {
    "slug": "no/sammenlign/baby-tracker-nighp",
@@ -1010,7 +1010,7 @@
     "baby tracker app norsk",
     "feed flow mot baby tracker"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/nara-baby": {
    "slug": "no/sammenlign/nara-baby",
@@ -1048,7 +1048,7 @@
     "app for å logge mating og søvn",
     "feed flow mot nara"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/baby-daybook": {
    "slug": "no/sammenlign/baby-daybook",
@@ -1086,7 +1086,7 @@
     "app for å logge amming og flaske",
     "feed flow mot baby daybook"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/glow-baby": {
    "slug": "no/sammenlign/glow-baby",
@@ -1128,7 +1128,7 @@
     "app for flaskemating og morsmelkerstatning",
     "feed flow mot glow baby"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/sprout-baby": {
    "slug": "no/sammenlign/sprout-baby",
@@ -1170,7 +1170,7 @@
     "app for å logge baby",
     "feed flow mot sprout"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "bottle-countdown": {
    "slug": "no/flaskenedtelling",
@@ -1481,7 +1481,7 @@
     "logge bæsj og tiss baby"
    ],
    "nav": "Bleier",
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "roadmap": {
    "slug": "no/veikart",
@@ -1526,7 +1526,7 @@
     "hva er nytt i feed flow"
    ],
    "nav": "Veikart",
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "for-professionals": {
    "slug": "no/for-fagpersoner",
@@ -1579,7 +1579,7 @@
     "feed flow for fagpersoner"
    ],
    "nav": "For fagpersoner",
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "guides/baby-poop-color-chart": {
    "slug": "no/guider/farger-pa-babybaesj",

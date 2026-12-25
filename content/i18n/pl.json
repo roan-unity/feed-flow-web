@@ -243,7 +243,7 @@
   "diapers": {
    "q": "Czy Feed Flow śledzi pieluszki?",
    "a": "Tak. Mokra, Brudna, Obie albo Sucha jednym dotknięciem, z kolorem, konsystencją i zdjęciem, gdy chcesz. Ekran Dzisiaj pokazuje liczbę mokrych i brudnych, a raport pokazuje dzienne liczby dla specjalisty, który opiekuje się twoim dzieckiem.",
-   "src": "7f48ee5f79"
+   "src": "cfdc962062"
   },
   "enough": {
    "q": "Czy aplikacja powie mi, czy moje dziecko je wystarczająco?",
@@ -564,7 +564,7 @@
     "dziennik leków dla dziecka",
     "sen i pieluszki aplikacja"
    ],
-   "src": "bce987f3d7"
+   "src": "5688ec9364"
   },
   "flowcast": {
    "slug": "pl/flowcast",
@@ -930,7 +930,7 @@
     "porównanie aplikacji dla niemowlaka",
     "aplikacja dla rodziców noworodka bez reklam"
    ],
-   "src": "6c5381e9dc"
+   "src": "76f1a0a90a"
   },
   "compare/huckleberry": {
    "slug": "pl/porownanie/huckleberry",
@@ -972,7 +972,7 @@
     "aplikacja do snu i karmienia niemowlaka",
     "Huckleberry po polsku"
    ],
-   "src": "0a0c43c4b4"
+   "src": "129646571a"
   },
   "compare/baby-tracker-nighp": {
    "slug": "pl/porownanie/baby-tracker-nighp",
@@ -1010,7 +1010,7 @@
     "aplikacja do karmienia niemowlaka",
     "porównanie aplikacji dla niemowlaka"
    ],
-   "src": "506e22d391"
+   "src": "bc75e1740c"
   },
   "compare/nara-baby": {
    "slug": "pl/porownanie/nara-baby",
@@ -1048,7 +1048,7 @@
     "aplikacja do karmienia niemowlaka",
     "porównanie aplikacji dla niemowlaka"
    ],
-   "src": "8ec281e981"
+   "src": "4acbf1ff67"
   },
   "compare/baby-daybook": {
    "slug": "pl/porownanie/baby-daybook",
@@ -1086,7 +1086,7 @@
     "prosta aplikacja do karmienia niemowlaka",
     "porównanie aplikacji dla niemowlaka"
    ],
-   "src": "60adb72c1e"
+   "src": "0a5d963f06"
   },
   "compare/glow-baby": {
    "slug": "pl/porownanie/glow-baby",
@@ -1128,7 +1128,7 @@
     "aplikacja do mleka modyfikowanego i butelek",
     "aplikacja dla niemowlaka bez reklam"
    ],
-   "src": "467c7f2d6a"
+   "src": "b9914dff64"
   },
   "compare/sprout-baby": {
    "slug": "pl/porownanie/sprout-baby",
@@ -1170,7 +1170,7 @@
     "aplikacja do karmienia niemowlaka",
     "porównanie aplikacji dla niemowlaka"
    ],
-   "src": "e2a42a23e2"
+   "src": "aac77e1bb9"
   },
   "bottle-countdown": {
    "slug": "pl/odliczanie-butelki",
@@ -1481,7 +1481,7 @@
     "zapisywanie kupek niemowlaka",
     "dziennik pieluszek dla położnej"
    ],
-   "src": "428a3cee1b"
+   "src": "c3aa7456f9"
   },
   "roadmap": {
    "slug": "pl/plan-rozwoju",
@@ -1526,7 +1526,7 @@
     "co nowego w aplikacji Feed Flow",
     "plan rozwoju aplikacji dla rodziców"
    ],
-   "src": "ca4b90dc70"
+   "src": "1a67f9a752"
   },
   "for-professionals": {
    "slug": "pl/dla-specjalistow",
@@ -1579,7 +1579,7 @@
     "aplikacja do karmienia dla specjalistów",
     "dziennik karmienia i pieluszek dla położnej"
    ],
-   "src": "9b817cd6bf"
+   "src": "7cebf14c0e"
   },
   "guides/baby-poop-color-chart": {
    "slug": "pl/poradniki/kolor-kupki-niemowlaka",
