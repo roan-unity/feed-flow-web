@@ -1,0 +1,200 @@
+{
+ "_note": "Source: feedflow-318-uke specs/launch/PRODUCT_PAGES_COPY_DRAFT_2026-12-25.md section 5. English only. 'unv' = a sentence the draft's section 6 lists as unverified; the generator writes it as an HTML comment next to the sentence. A hero with img null renders a named placeholder (OWED screenshot) and a comment. ppid stays empty until the custom product page exists in App Store Connect.",
+ "ppid": {},
+ "pages": [
+  {
+   "slug": "nursing-tracker", "active": "feeding", "use": "nursing",
+   "eyebrow": "Nursing tracker",
+   "title": "Nursing Tracker: Time Each Side With One Tap | Feed Flow!",
+   "description": "Time each side with one tap, pause when your baby does, and see nursing beside sleep, diapers and bottles. A breastfeeding tracker for iPhone.",
+   "h1": "Nursing, feeding and health tracker",
+   "hero": "Time each side with one tap: left, right or both. Pause when your baby pauses, and each side keeps its own time. Every feed lands on one timeline with sleep, diapers, growth and health.",
+   "heroes": [
+    {"img": null, "caption": "Time each side, one tap", "alt": "The nursing timer with one ring for each side.", "unv": "Nursing live screen with two rings: no 1.68.2 frame yet, and the Both sides chip moves into a menu in the hero clean pass."},
+    {"img": null, "caption": "Pause when baby does", "alt": "A paused nursing session with the pause mark.", "unv": "Paused nursing frame: no confirmed capture pin."},
+    {"img": "/screens/how/before", "caption": "Today's nursing, counted for you", "alt": "The Today screen with a nursing session listed beside bottles and pumping.", "unv": "Stand-in frame (Today with a Breast row). Draft promises minutes and sessions for the day; not confirmed that Home or Today shows them."}
+   ],
+   "benefits": [
+    {"h": "Time each side, one tap", "p": "Start the side you're on and switch with one tap. The timer keeps running on your Lock Screen while you feed.", "unv": "Nursing timer on the Lock Screen: APP_FACTS says the Live Activity covers nursing; no 1.68.2 frame seen."},
+    {"h": "Pause when baby does", "p": "A burp, a diaper, the doorbell. Pause the timer, then pick up where you left off. Paused time is left out."},
+    {"h": "Today's nursing, counted for you", "p": "Sessions and minutes add up on their own, beside the bottles, sleep and diapers. Minutes never turn into ounces.", "unv": "That Home or Today shows nursing minutes and sessions for the day is not confirmed (APP_FACTS names them in Analytics; Home counters count feeds)."}
+   ],
+   "faqs": [
+    {"q": "Does it guess how much milk my baby got?", "a": "No. Minutes never become ounces. Where a milk total includes nursing, each session counts as one typical amount for your baby's age, drawn dashed and marked as an estimate."},
+    {"q": "Can I log bottles and pumping too?", "a": "Yes. Nursing, bottles of formula or pumped milk, pumping and solids all sit in the same menu, so a day of mixed feeding reads as one day."},
+    {"q": "Can my partner see the feeds?", "a": "Yes. Invite your partner or family to log feeds on the same baby. It's free, and it all goes through your own iCloud, so you stay in control and we never see your baby's log."}
+   ],
+   "related": [["/pumping-tracker", "Pumping tracker"], ["/formula-feeding", "Formula and bottle tracker"], ["/sleep-tracker", "Sleep tracker"]]
+  },
+  {
+   "slug": "pumping-tracker", "active": "feeding", "use": "pumping",
+   "eyebrow": "Pumping tracker",
+   "title": "Pumping Tracker: Log Every Session | Feed Flow!",
+   "description": "Time each pumping session, add the ounces as one total or left and right, and see it beside every feed. A breast pump log for iPhone.",
+   "h1": "Pumping, feeding and health tracker",
+   "hero": "Time each pumping session and add what you pumped, as one total or left and right. Pause when you need to. Every session sits beside the feeds, sleep and diapers on one timeline.",
+   "page_unv": "Pumping page gate: 1.68.2 release note says the amount could reset while tracking and now stays. Confirm that this is PUMP-RESET-1 before this page goes live. No pumping Live Activity and no stash in any frame.",
+   "heroes": [
+    {"img": null, "caption": "Drag the bottle to log ounces", "alt": "The pumping screen with a bottle filling.", "unv": "Pump live screen with the bottle filling: not captured from 1.68.2; the clean pass moves the Track each side switch."},
+    {"img": "/screens/how/finish", "caption": "Every session, one timeline", "alt": "A day on Today with pumped milk and expressed milk sessions beside feeds.", "unv": "Stand-in frame: Today timeline with Pumped Milk and Expressed rows, not a dedicated pumping timeline day."},
+    {"img": null, "caption": "Pumped milk gets its own countdown", "alt": "A bottle of pumped milk with its safe-window countdown.", "unv": "Pumped milk countdown frame: pin PumpedWindowCaptureTests was not run."}
+   ],
+   "benefits": [
+    {"h": "Drag the bottle to log", "p": "Fill the bottle on screen or tap a quick amount. Split it into left and right when you want to.", "unv": "Drag the bottle and quick amounts: from the audit's reading of the pump live screen (quickAddChips), not a 1.68.2 frame."},
+    {"h": "Every session, one timeline", "p": "Pumping sits next to the feeds, so what you made and what your baby drank share one day. It never counts as a feed."},
+    {"h": "Pumped milk gets a countdown", "p": "Make a bottle of pumped milk and its own safe window counts down. You choose how long it is.", "unv": "Verified in APP_FACTS (Settings 1, 2 or 4 hours); capture pin not run."}
+   ],
+   "faqs": [
+    {"q": "Does pumping count as a feed?", "a": "No. A pumping session is logged as pumping, never as a feed. When your baby drinks that milk from a bottle, the bottle is the feed."},
+    {"q": "Can I fix a session afterwards?", "a": "Yes. Tap a finished session to change the time, the amount on each side or the comment, or to delete it."},
+    {"q": "Can I see if one side gives more?", "a": "Yes, once you log left and right. The side balance and the longer pumping history are part of Premium. Every session you log, and its total, is there either way."}
+   ],
+   "related": [["/nursing-tracker", "Nursing tracker"], ["/formula-feeding", "Formula and bottle tracker"], ["/combo-feeding", "Combo feeding"]]
+  },
+  {
+   "slug": "formula-feeding", "active": "feeding", "use": "formula and bottle",
+   "eyebrow": "Formula and bottle tracker",
+   "title": "Formula and Bottle Tracker With Bottle Timer | Feed Flow!",
+   "description": "Make a bottle and a countdown starts, in the app and on your Lock Screen. Pick the formula you use and log every ounce with one hand.",
+   "h1": "Formula and bottle, feeding and health tracker",
+   "hero": "Make a bottle and a countdown starts, in the app and on your Lock Screen. When it runs out, Feed Flow! asks how much was taken. Pick the formula you use, and every bottle carries it.",
+   "heroes": [
+    {"img": "/screens/how/log", "caption": "Is that bottle still good?", "alt": "The live bottle screen with the amount slider and a safe-window countdown ring."},
+    {"img": "/screens/formula/02-lock-screen", "caption": "On your Lock Screen too", "alt": "An iPhone Lock Screen with the bottle countdown showing time left and ounces taken."},
+    {"img": null, "caption": "Pick the formula you use", "alt": "The formula finder with a list of formula products.", "unv": "Formula product selector frame: not captured for this page yet."}
+   ],
+   "benefits": [
+    {"h": "Is that bottle still good?", "p": "The safe window counts down from the moment you make it. You set how long, for formula and for pumped milk."},
+    {"h": "On your Lock Screen too", "p": "See the time left and the ounces taken without opening the app. When the window ends, finish the bottle right there."},
+    {"h": "Pick the formula you use", "p": "Find your brand in the list or add your own from the label. Every bottle you log carries it."}
+   ],
+   "faqs": [
+    {"q": "Can I change the countdown?", "a": "Yes. You choose the safe window for prepared formula, pumped milk and water in Settings. Follow your pediatrician and the formula label on how long a bottle keeps.", "unv": "The sentence 'Follow your pediatrician and the formula label...' is a new health-adjacent sentence by the drafter, not founder-approved legal text."},
+    {"q": "Does it work in ounces?", "a": "Yes. Choose ounces in Settings and the slider moves in half ounces, the way bottles are marked. Totals and the Lock Screen follow the same unit.", "unv": "Half-ounce slider step in imperial: from US_NATIVE_STANDARD, not checked on a 1.68.2 frame."},
+    {"q": "Can I log nursing and pumping too?", "a": "Yes. Formula, pumped milk, nursing, pumping and solids are all in one menu, so a combo feeding day reads as one day."}
+   ],
+   "related": [["/guides/formula-safety", "Formula preparation and storage"], ["/bottle-countdown", "Bottle countdown"], ["/nursing-tracker", "Nursing tracker"]]
+  },
+  {
+   "slug": "solids-allergens", "active": "health", "use": "solids and allergens",
+   "eyebrow": "Solids and allergens tracker",
+   "title": "Baby Food and Allergen Tracker | Feed Flow!",
+   "description": "Log each new food as you go, follow the nine major allergens one at a time, and note a reaction when you see it. Solids sit beside every feed.",
+   "h1": "Solids and allergens, feeding and health tracker",
+   "hero": "When solids start, log each food as you go. Follow the nine major allergens one at a time, and note a reaction the moment you see it. Every meal sits beside the milk feeds.",
+   "heroes": [
+    {"img": "/screens/health-allergens", "caption": "Nine allergens, one by one", "alt": "The allergen journey with 6 of 9 major allergens introduced."},
+    {"img": null, "caption": "Add foods as you go", "alt": "A live solids meal with food chips.", "unv": "Live solids meal frame: choose a seed with one chip row in view (clean pass D5)."},
+    {"img": null, "caption": "Note a reaction, with photos", "alt": "A logged reaction with its detail.", "unv": "Reaction detail frame: the audit found no confirmed capture pin."}
+   ],
+   "benefits": [
+    {"h": "Nine allergens, one by one", "p": "A ring shows how many of the nine major allergens your baby has had. A first time is marked on the meal."},
+    {"h": "Add foods as you go", "p": "Start a meal, pick foods from the list or type your own, and choose how much: a taste, a little, medium or a lot."},
+    {"h": "Note a reaction, with photos", "p": "Write what you saw, when it started and how strong it was. Add photos, and see what was new in the days before.", "unv": "'see what was new in the days before' is looser than APP_FACTS (up to three suggested triggers after saving: a new food, a milk feed, a formula switch within 14 days)."}
+   ],
+   "faqs": [
+    {"q": "Which allergens does it follow?", "a": "Dairy, egg, peanut, tree nut, soy, wheat, fish, shellfish and sesame. Less common groups can be logged too."},
+    {"q": "Does it tell me when to start a food?", "a": "There is no plan or schedule. Before solids it shows when each allergen usually starts; after that it records what your baby ate and any reaction. Your pediatrician's advice comes first."},
+    {"q": "Can I add a food that isn't in the list?", "a": "Yes. Type its name in the search and tap Add. It's saved with that meal."}
+   ],
+   "related": [["/guides/allergen-reaction-diary", "Allergen reaction diary"], ["/baby-health", "Baby health"], ["/nursing-tracker", "Nursing tracker"]]
+  },
+  {
+   "slug": "sleep-tracker", "active": "health", "use": "sleep",
+   "eyebrow": "Sleep tracker",
+   "title": "Baby Sleep Tracker: Naps and Nights | Feed Flow!",
+   "description": "Tap Start when your baby goes down and Awake when they wake, also from your Lock Screen. Naps and nights sit beside every feed.",
+   "h1": "Sleep, feeding and health tracker",
+   "hero": "Tap Start when your baby goes down and Awake when they wake, also from your Lock Screen. A night with wakings stays one night. Sleep sits beside every feed, so you see the whole day.",
+   "heroes": [
+    {"img": null, "caption": "One tap when baby sleeps", "alt": "The sleep screen at night with the time asleep counting."},
+    {"img": null, "caption": "One night, wakings and all", "alt": "A night with wakings drawn as one arc."},
+    {"img": null, "caption": "Awake, right from your Lock Screen", "alt": "A Lock Screen with the running sleep and an Awake button."}
+   ],
+   "benefits": [
+    {"h": "One tap when baby sleeps", "p": "Start opens a calm night sky with the time asleep counting. Hide it and the sleep keeps running."},
+    {"h": "One night, wakings and all", "p": "Tap Woke up, then Asleep again. The night stays one sleep, drawn as an arc with its wakings and feeds."},
+    {"h": "Awake, from your Lock Screen", "p": "The running sleep sits on your Lock Screen. Tap Awake there without opening the app."}
+   ],
+   "faqs": [
+    {"q": "Does it predict naps or wake windows?", "a": "No. Sleep in Feed Flow! is a record of what happened: when your baby slept, for how long, and how the night went. No schedules and no sleep plans."},
+    {"q": "Can both parents end a sleep?", "a": "Yes. With family sharing, the other parent sees the running sleep on their phone and can tap Awake."},
+    {"q": "I forgot to start it. Can I add it later?", "a": "Yes. Add a past sleep with its start and wake up times, or edit any sleep afterwards."}
+   ],
+   "related": [["/diaper-tracker", "Diaper tracker"], ["/nursing-tracker", "Nursing tracker"], ["/baby-health", "Baby health"]]
+  },
+  {
+   "slug": "diaper-tracker", "active": "health", "use": "diaper",
+   "eyebrow": "Diaper tracker",
+   "title": "Diaper Tracker: Wet and Dirty in One Tap | Feed Flow!",
+   "description": "Log wet, dirty, both or dry in one tap. Add color, consistency or a photo when you want it. Today's count sits beside every feed and nap.",
+   "h1": "Diaper, feeding and health tracker",
+   "hero": "Wet, dirty, both or dry, in one tap. Add color, consistency or a photo when you want the detail. Today's count sits beside every feed and nap.",
+   "heroes": [
+    {"img": null, "caption": "Wet or dirty, one tap", "alt": "The diaper quick log with the four kinds."},
+    {"img": null, "caption": "Wet and dirty, counted daily", "alt": "The Today diaper card with wet and dirty counts."},
+    {"img": null, "caption": "Details, when they matter", "alt": "Diaper details: color, consistency and photo."}
+   ],
+   "benefits": [
+    {"h": "Wet or dirty, one tap", "p": "Open the menu, tap Diaper, tap what you found. An undo is right there if you picked the wrong one."},
+    {"h": "Wet and dirty, counted daily", "p": "Today shows wet and dirty side by side, with the time of the last change. After a few days, your baby's usual range appears.", "unv": "Usual range 'after a few days': APP_FACTS says last 8 days; not checked on a frame."},
+    {"h": "Details, when they matter", "p": "Note color, consistency, amount or a rash, and add a photo. Every detail is optional."}
+   ],
+   "faqs": [
+    {"q": "What can I record besides wet and dirty?", "a": "Dry checks, color, consistency, amount, flags like a rash or a leak, photos and a note. All of it is optional; one tap is enough."},
+    {"q": "Will it tell me if something is wrong?", "a": "It gives no verdicts. For the few stool colors the American Academy of Pediatrics names as worth a look, Feed Flow! shows one calm line suggesting you show your doctor. It never diagnoses.", "unv": "Paraphrases the in-app 'Worth showing to your doctor or midwife' line; check against HEALTH_RESPONSIBILITY.md."},
+    {"q": "Can my partner log diapers too?", "a": "Yes. With family sharing, a diaper logged on one phone shows up on the other. Photos stay on the phone that took them."}
+   ],
+   "related": [["/sleep-tracker", "Sleep tracker"], ["/baby-health", "Baby health"], ["/nursing-tracker", "Nursing tracker"]]
+  },
+  {
+   "slug": "growth-development", "active": "growth", "use": "growth and development",
+   "eyebrow": "Growth and development tracker",
+   "title": "Baby Growth Tracker With WHO Curves | Feed Flow!",
+   "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
+   "h1": "Growth, feeding and health tracker",
+   "hero": "Log weight, length and head size in pounds, ounces and inches. See your baby's weight on the WHO curve, and tick off milestones as they come, with a memory and photos.",
+   "heroes": [
+    {"img": "/screens/how/growth", "caption": "Weight on the WHO curve", "alt": "The growth tab with the weight percentile and the WHO curve."},
+    {"img": "/screens/how/hero-report", "caption": "A report for the pediatrician", "alt": "The Baby Report with a feeding and growth summary.", "unv": "Draft frame is the report open on growth; this stand-in shows the report summary page."},
+    {"img": "/screens/report-detail", "caption": "Milestones, ticked as they come", "alt": "The report detail with a growth curve and the milestones list.", "unv": "Milestones frame: pin unconfirmed; stand-in shows milestones lower in the report."}
+   ],
+   "benefits": [
+    {"h": "Weight on the WHO curve", "p": "Each weigh-in lands on the curve with its percentile. A baby born early is measured by corrected age."},
+    {"h": "A report for the pediatrician", "p": "Feeding, growth and milestones in one clear PDF you can bring to a visit or send ahead."},
+    {"h": "Milestones, ticked as they come", "p": "Milestones come with the age they usually happen, never a deadline. Add your own moments, with photos."}
+   ],
+   "faqs": [
+    {"q": "What does a percentile mean?", "a": "It compares your baby with the WHO reference. The 25th percentile means 25 of 100 babies the same age weigh less. It describes your baby's growth; it doesn't judge it."},
+    {"q": "Is the growth chart free?", "a": "The weight percentile and chart are part of the free app. Height and head on the WHO curve, the full measurement history and the report come with Premium.", "unv": "Free versus Premium split for growth (APP_FACTS at 1.68.0); changes the live description's growth sentence, so it must be right."},
+    {"q": "Can I log readings from the clinic?", "a": "Yes. Mark each measurement as home or clinic, and filter the chart by either."}
+   ],
+   "related": [["/guides/who-growth-percentiles", "WHO percentiles explained"], ["/baby-report", "Baby Report"], ["/baby-health", "Baby health"]]
+  },
+  {
+   "slug": "baby-health", "active": "health", "use": "health",
+   "eyebrow": "Baby health tracker",
+   "title": "Baby Health Tracker: Medicine, Vaccines, Flags | Feed Flow!",
+   "description": "Long-press any entry to flag it for your next visit. Keep medicine, vaccines, sick days and reactions on one timeline, beside every feed.",
+   "h1": "Baby health and feeding tracker",
+   "h1_note": "Draft recommends this H1 over 'Health, feeding and health tracker' (repeats 'health'); Robin may pick another of the three options in the copy draft.",
+   "hero": "Long-press any entry and flag it, so what you want to ask about waits in one list. Medicine, vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
+   "heroes": [
+    {"img": null, "caption": "Flag what to ask about", "alt": "The Flag concern switch in the comment sheet."},
+    {"img": null, "caption": "Every flag in one list", "alt": "The Flagged concerns list under Baby, Health."},
+    {"img": null, "caption": "Sick days, medicine, vaccines, dated", "alt": "The health timeline with a sick spell, medicine and a vaccine."}
+   ],
+   "benefits": [
+    {"h": "Flag what to ask about", "p": "A rash after a bottle, a short night, an odd diaper. Flag it in a second and it waits for your visit."},
+    {"h": "Every flag in one list", "p": "Find every flagged entry under Baby, Health, newest first, and open any of them from there."},
+    {"h": "Medicine and vaccines, dated", "p": "Log what was given and when. Sick spells and reactions join the same timeline, so the dates are there when the doctor asks."}
+   ],
+   "faqs": [
+    {"q": "Does Feed Flow! give medical advice?", "a": "No. It keeps a clear record of what you log. It never diagnoses and never suggests a dose; your pediatrician's guidance comes first."},
+    {"q": "Where do my flags show up?", "a": "In one list under Baby, Health, with a small flag on the entry itself, and in the report you can share.", "unv": "'and in the report you can share' comes from the 1.68.1 release note; the report is Premium, flagging itself looks free; no tier claimed."},
+    {"q": "Can I track vitamin D?", "a": "Yes. Log the drops with one tap and get an evening reminder if you want one. Feed Flow! also counts the vitamin D in your formula from its label."}
+   ],
+   "related": [["/vitamin-d-tracker", "Vitamin D tracker"], ["/solids-allergens", "Solids and allergens"], ["/baby-report", "Baby Report"]]
+  }
+ ]
+}

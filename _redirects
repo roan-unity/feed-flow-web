@@ -18,3 +18,7 @@
 # The old FAQ is merged into the single questions page.
 /faq /questions 301
 /faq.html /questions 301
+
+# The nursing page is split out of the old combined page (landing pages, 2026-12).
+/breastfeeding-pumping /nursing-tracker 301
+/breastfeeding-pumping.html /nursing-tracker 301

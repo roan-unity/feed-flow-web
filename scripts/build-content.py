@@ -682,6 +682,9 @@ for item in PAGES:
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
 
+import landing_pages as _landing
+_landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES})
+
 query_map = {
     "guides/should-you-use-a-feeding-tracker": ["should I use a baby feeding tracker", "do I need a baby tracker app", "feeding tracker anxiety", "is tracking baby feeds necessary"],
     "formula-feeding": ["formula feeding tracker", "baby bottle timer app", "formula brand comparison", "formula nutrition tracker"],

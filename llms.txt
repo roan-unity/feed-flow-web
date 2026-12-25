@@ -60,7 +60,7 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 
 - Does Feed Flow! promote or advertise formula? No. There is no promoted content in the app: no ads, no sponsored placements and no paid ranking of products. As of today we have no sponsorship or commercial agreement with any maker of formula, bottles or teats. The product list is there for two reasons: so you can record which product your own child is having and see what works for that child, and so the app can count nutrients such as vitamin D from that exact product. Breastfeeding, pumped milk, formula and solids are treated equally. The app keeps the log and gives you the overview. It gives no feeding advice and never suggests changing how you feed. Feed Flow! does not make or sell formula, bottles or teats, so the WHO International Code of Marketing of Breast-milk Substitutes does not formally apply to it. We still care about what the code is for: parents should get information, not marketing.
 - Products sold in your country are listed first, and nobody can pay for a place in the list. Where a product shows the source of its nutrition values, that is usually the maker's own label page. Those are plain source references. We earn nothing from them and they carry no tracking.
-- Feed Flow has no approval or certification from the WHO or from any breastfeeding organisation, and claims none.
+- Feed Flow has no approval or certification from the WHO or from any breastfeeding organization, and claims none.
 - Public answer: https://tryfeedflow.app/questions#formula-promo
 
 ## Reports and pricing
@@ -82,6 +82,8 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 ## Feature and guide pages
 
 - Formula feeding and brands: https://tryfeedflow.app/formula-feeding
+- Pumping Tracker: Log Every Session: https://tryfeedflow.app/pumping-tracker
+- Nursing Tracker: Time Each Side With One Tap: https://tryfeedflow.app/nursing-tracker
 - Breastfeeding, pumping and mixed feeding: https://tryfeedflow.app/breastfeeding-pumping
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
 - WHO growth and development: https://tryfeedflow.app/growth-development

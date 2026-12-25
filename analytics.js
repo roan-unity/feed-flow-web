@@ -106,7 +106,8 @@
         if (navigator.sendBeacon) navigator.sendBeacon("/tap", JSON.stringify({ path: pagePath(), button: placement, source: sourceKey() }));
       } catch (e) { /* never delay or block the tap */ }
       // Downloads (not reviews) carry the visitor's origin into App Store Connect's campaign report.
-      if (/[?&]ct=/.test(href) && !/write-review/.test(href)) {
+      // Landing pages (data-keep-ct) keep their own page token (ct=<slug>) so each custom product page can be measured.
+      if (/[?&]ct=/.test(href) && !/write-review/.test(href) && !a.hasAttribute("data-keep-ct")) {
         a.setAttribute("href", href.replace(/([?&]ct=)[^&]*/, "$1" + storeToken()));
       }
     }
