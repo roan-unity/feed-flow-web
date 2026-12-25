@@ -7,28 +7,30 @@
    "active": "feeding",
    "use": "nursing",
    "eyebrow": "Nursing, feeding and health tracker",
-   "title": "Nursing Tracker: Time Every Feed With One Tap | Feed Flow!",
-   "description": "Time every feed with one tap, track sides if you want, and pause when your baby does. Minutes and feeds sit beside sleep, diapers and bottles.",
+   "title": "Breastfeeding Tracker and Nursing Timer | Feed Flow!",
+   "description": "Breastfeeding tracker for iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
    "h1": "Baby nursing tracker with a one-tap timer",
-   "hero": "Time every breastfeeding session with one tap, and tap Pause when your baby pauses. Track left and right if you want, or just the feed. Minutes and feeds sit on one timeline with sleep and diapers.",
+   "hero": "Which side, and for how long. This breastfeeding tracker times every session with one tap, and you tap Pause when your baby pauses. Track left and right if you want, or just the feed. Minutes and feeds sit on one timeline with sleep and diapers.",
    "heroes": [
     {
      "img": "/screens/landing/nursing-1",
-     "caption": "Nursing timer, one ring per side",
-     "alt": "The nursing timer with one ring for each side: 06:32 on Left, 04:10 on Right, a total of 10:42, and Pause and Finish nursing buttons.",
-     "frame": "Nursing live screen with sides tracked, two rings (seed sides ON; after the hero clean pass Both sits in a menu)"
+     "caption": "Which side, and for how long",
+     "alt": "Breastfeeding tracker timer with one ring for each side: 06:32 on Left, 04:10 on Right, a total of 10:42, and Pause and Finish nursing buttons."
     },
     {
      "img": "/screens/landing/nursing-2",
-     "caption": "Paused, with the time it stopped",
-     "alt": "A paused nursing session: one ring at 10:00, Paused 3:18 PM, with Resume and Finish nursing buttons.",
-     "frame": "Paused nursing with the pause mark (\"Paused 14:32\")"
+     "caption": "Pause when baby pauses",
+     "alt": "A paused nursing session on the timer: one ring at 10:00, Paused 3:17 PM, with Resume and Finish nursing buttons."
     },
     {
      "img": "/screens/landing/nursing-3",
-     "caption": "The day's journal: 4 feeds, 54 min nursed",
-     "alt": "The journal for Theo's day: no bottles, the feeds and minutes nursed, the longest and average gap, and the day's nursing sessions with the gap between each.",
-     "frame": "Today's nursing card with a minutes band, so minutes are the hero and the feed count rides as text (or the Home rail \"<n> min nursed\")"
+     "caption": "Minutes a day, with left and right",
+     "alt": "The nursing card on Maya's insights: 42 min a day over 3 feeds a day, bars for the last seven days split into left and right, above a grid showing the hour of every feed."
+    },
+    {
+     "img": "/screens/landing/nursing-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers, Alex and Anna as co-parents and Ingrid as a grandparent, the feeds each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
@@ -41,8 +43,8 @@
      "p": "A burp, a diaper, the doorbell. Pause the timer, then pick up where you left off. Paused time is left out."
     },
     {
-     "h": "The whole day in one list",
-     "p": "Minutes, feeds and the gaps between them sit in the day's journal, next to bottles."
+     "h": "Minutes and feeds, added up",
+     "p": "Each day's nursing minutes and feeds are added up, split into left and right when you track sides, with the hour of every feed in one grid."
     }
    ],
    "faqs": [
@@ -57,6 +59,19 @@
     {
      "q": "Can my partner see the feeds?",
      "a": "Yes. Invite your partner or family to log feeds on the same baby. It's free, and it all goes through your own iCloud, so you stay in control and we never see your baby's log."
+    },
+    {
+     "q": "Do I have to track left and right?",
+     "a": "No. Left and right are optional. Time the feed as one, or track sides and switch with one tap."
+    },
+    {
+     "q": "What happens to the time when I pause?",
+     "a": "Paused time is left out. Pause for a burp, a diaper or the doorbell, then pick up where you left off."
+    },
+    {
+     "q": "Can I log a feed I forgot to time?",
+     "a": "Yes. The Started time is a chip you can change, so you can log a session that already happened.",
+     "unv": "Started-time chip logs a past session: from the frame and the time-chip rule in memory, not re-checked in code."
     }
    ],
    "related": [
@@ -73,39 +88,37 @@
      "Sleep tracker"
     ]
    ],
-   "crumb": "Nursing tracker"
+   "crumb": "Nursing tracker",
+   "queries": [
+    "breastfeeding tracker",
+    "nursing tracker app",
+    "breastfeeding timer",
+    "baby nursing timer",
+    "track breastfeeding left and right",
+    "breastfeeding log app",
+    "newborn feeding log"
+   ],
+   "faq_h": "Questions about the breastfeeding tracker"
   },
   {
    "slug": "pumping-tracker",
    "active": "feeding",
    "use": "pumping",
    "eyebrow": "Pumping, feeding and health tracker",
-   "title": "Pumping Tracker: Log Every Session | Feed Flow!",
-   "description": "Time each pumping session, add the ounces as one total or left and right, and see it beside every feed. A breast pump log for iPhone.",
+   "title": "Pumping Tracker: Log Every Session and Ounce | Feed Flow!",
+   "description": "Pumping tracker for iPhone: time each session, log the ounces without typing as one total or left and right, and see it beside every feed. Free to download.",
    "h1": "Pumping tracker for every ounce",
-   "hero": "Time each pumping session and log the ounces without typing, as one total or left and right. See what you pumped next to what your baby drank.",
+   "hero": "Every ounce, no typing. This pumping tracker times each session and logs the ounces when you drag the bottle or tap +0.5, +1 or +2 oz, as one total or left and right. See what you pumped next to what your baby drank.",
    "heroes": [
     {
      "img": "/screens/landing/pumping-1",
      "caption": "Drag the bottle, or tap +0.5, +1 or +2 oz",
-     "alt": "The pumping screen: a session timer, the ounces so far in a bottle you can drag, and quick amounts of +0.5, +1 and +2 oz.",
-     "frame": "Pump live screen with the bottle filling (choose sides on or off deliberately; the clean pass moves the switch)"
+     "alt": "Pumping tracker timer on iPhone: a session at 10:42, 3.5 oz so far in a bottle you can drag, and quick amounts of +0.5, +1 and +2 oz."
     },
     {
      "img": "/screens/landing/pumping-2",
-     "h": 697,
-     "bg": "#10282c",
-     "caption": "Each session in the day's journal",
-     "alt": "The day's journal: 4.5 oz in bottles, 4 feeds and 44 minutes nursed, then a Pumped section with 5 oz in 2 sessions, 2 oz and 3 oz, the second with its left and right amounts, above the day's feeds.",
-     "frame": "Journal day with two pumping sessions; same seed as frame 3"
-    },
-    {
-     "img": "/screens/landing/pumping-3",
-     "h": 470,
-     "bg": "#1f4d55",
-     "caption": "On Today, each session sits beside the feeds",
-     "alt": "The top of Home with the day's 4.5 oz and 44 minutes, and the Today list: Pumped 2:10 PM 2 oz, a Wet diaper, a Nap, and Pumped 12:50 PM 3 oz.",
-     "frame": "Home with the two pumping sessions on the Today list; same seed as frame 2"
+     "caption": "Each session in the journal",
+     "alt": "Maya's Journal for Friday, December 25: 12.75 oz in bottles, 5 feeds and 15 min nursed, a Solids card with Banana and Avocado, and a Pumped section with 5 oz in 2 sessions, 2 oz and 3 oz, the second with left 1.75 oz and right 1.25 oz."
     }
    ],
    "benefits": [
@@ -134,6 +147,18 @@
     {
      "q": "Can I see if one side gives more?",
      "a": "Yes, once you log left and right. The pumping card in Analytics shows each side for your last 14 days. Older history is part of Premium."
+    },
+    {
+     "q": "Can I log left and right?",
+     "a": "Yes. Turn on left and right and each side keeps its own amount. Or log one number for the whole session."
+    },
+    {
+     "q": "Can I fix a wrong time or side?",
+     "a": "Yes. Tap the session afterwards to change it, or delete it."
+    },
+    {
+     "q": "How long does pumped milk count down?",
+     "a": "Two hours, counted from when you start the bottle in the app, unless you change it under Safe window in Settings."
     }
    ],
    "related": [
@@ -150,32 +175,38 @@
      "Combo feeding"
     ]
    ],
-   "crumb": "Pumping tracker"
+   "crumb": "Pumping tracker",
+   "queries": [
+    "pumping tracker",
+    "breast pump log app",
+    "pumping log",
+    "pumping session timer",
+    "track pumped milk ounces",
+    "left and right pumping tracker",
+    "breast milk pumping app"
+   ],
+   "faq_h": "Questions about the pumping tracker"
   },
   {
    "slug": "formula-feeding",
    "active": "feeding",
    "use": "formula and bottle",
    "eyebrow": "Formula, feeding and health tracker",
-   "title": "Formula and Bottle Tracker With Bottle Timer | Feed Flow!",
-   "description": "Baby formula tracker with a bottle countdown: the time left and the ounces taken. Log every ounce with one hand.",
+   "title": "Formula Feeding Tracker With Bottle Timer | Feed Flow!",
+   "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the ounces taken, and log each bottle with one hand. Free to download.",
    "h1": "Baby formula tracker with a bottle countdown",
-   "hero": "Make a bottle and a countdown starts, with the time left and the ounces taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
-   "article_h": "More about formula and bottle feeding",
+   "hero": "Know how long this bottle has been out. This formula feeding tracker starts a countdown when you make a bottle, with the time left and the ounces taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
+   "article_h": "More about the formula feeding tracker",
    "heroes": [
     {
      "img": "/screens/landing/formula-1",
-     "caption": "One hour window, ounces taken",
-     "alt": "The Home screen with a live formula bottle: the countdown ring with the time left, the ounces taken and left, and buttons to log and keep the bottle or log and finish.",
-     "frame": "formula-1"
+     "caption": "How long the bottle has been out, and the ounces taken",
+     "alt": "Formula feeding tracker on iPhone: a live bottle with the countdown ring at 25:51, started 2:45 PM and ending 3:45 PM, 0.5 oz taken and 5 oz left, and the Log and keep bottle and Log and finish buttons."
     },
     {
      "img": "/screens/landing/formula-2",
-     "h": 669,
-     "bg": "#112a2d",
-     "caption": "Every bottle, with its time and ounces",
-     "alt": "The Journal for one day: a Solids card with Banana and Avocado, a pumped session, and the day's feeds in order, a Formula bottle at 2:55 PM with 4.5 oz, Pumped Milk at 1:00 PM with 3.75 oz, a solids meal, Nursing, and a Formula bottle at 7:00 AM with 4.5 oz, with the gap between each.",
-     "frame": "formula-4"
+     "caption": "Drag to what's left, the ounces add up",
+     "alt": "The same formula bottle later on: 2.5 oz left and 3 oz taken, with slider handles that move in half ounces and the Log and keep bottle and Log and finish buttons."
     }
    ],
    "benefits": [
@@ -188,8 +219,8 @@
      "p": "The ring reaches 0:00 and one button logs the ounces taken so far. Change the amount first if your baby took more or less."
     },
     {
-     "h": "The day, in order",
-     "p": "The Journal lists the day's feeds with their times, the ounces for each bottle and the gap between them."
+     "h": "Drag to what's left",
+     "p": "Slide the bottle to what's left and the ounces taken add up. The slider moves in half ounces, the way bottles are marked."
     }
    ],
    "faqs": [
@@ -205,6 +236,18 @@
     {
      "q": "Does it work for pumped milk bottles too?",
      "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it, under Safe window in Settings. Nursing, pumping and solids are in the same menu."
+    },
+    {
+     "q": "Does it remember which formula I use?",
+     "a": "Yes. Pick your formula with the Product button, and each logged bottle keeps the formula you picked."
+    },
+    {
+     "q": "Can my partner log bottles too?",
+     "a": "Yes. Invite your partner or family to log feeds on the same baby. It's free, and it all goes through your own iCloud, so you stay in control and we never see your baby's log."
+    },
+    {
+     "q": "Is the bottle countdown free?",
+     "a": "Yes. Logging a bottle and the countdown are free."
     }
    ],
    "related": [
@@ -213,12 +256,16 @@
      "How much formula by age"
     ],
     [
-     "/bottle-countdown",
-     "Bottle countdown"
+     "/pumping-tracker",
+     "Pumping tracker"
     ],
     [
      "/nursing-tracker",
      "Nursing tracker"
+    ],
+    [
+     "/bottle-countdown",
+     "Bottle countdown"
     ]
    ],
    "crumb": "Formula and bottle tracker",
@@ -229,42 +276,43 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "formula feeding tracker",
+    "baby formula tracker app",
+    "bottle feeding tracker",
+    "baby bottle log with ounces",
+    "bottle timer for baby",
+    "formula and pumped milk bottle tracker",
+    "baby feeding tracker app for iPhone"
+   ],
+   "faq_h": "Questions about the formula feeding tracker"
   },
   {
    "slug": "solids-allergens",
    "active": "feeding",
    "use": "solids and allergens",
    "eyebrow": "Solids, feeding and health tracker",
-   "title": "Baby Food and Allergen Tracker | Feed Flow!",
-   "description": "Log each new food as you go, see how many of the nine major allergens your baby has met, and note a reaction when you see it.",
+   "title": "Baby Food and Allergen Tracker for Solids | Feed Flow!",
+   "description": "Baby food and allergen tracker for iPhone: log each meal food by food and see each of the nine major allergens with its first date. Free to download.",
    "h1": "Baby food and allergen tracker, meal by meal",
-   "hero": "When solids start, log each food as you go. See how many of the nine major allergens your baby has met, and note a reaction when you see it. Every meal sits beside the milk feeds.",
-   "article_h": "More about solids and allergens",
+   "hero": "Log the meal, food by food. This baby food and allergen tracker shows how many of the nine major allergens your baby has met, with each one's first date, and lets you note a reaction when you see it. Every meal sits beside the milk feeds.",
+   "article_h": "More about the baby food and allergen tracker",
    "heroes": [
     {
      "img": "/screens/landing/solids-1",
-     "h": 740,
-     "bg": "#113d45",
-     "caption": "Lunch: the foods, and how much",
-     "alt": "A live meal titled Lunch, started 12:08 PM, with a timer, and Apple, Avocado, Sweet potato and Banana added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
-     "frame": "solids-4"
+     "caption": "Log the meal, food by food",
+     "alt": "Baby food tracker: a live Snack meal with a 12:00 timer, Apple, Avocado, Sweet potato and Banana added, and how much in total, a taste, a little, medium or a lot, with medium chosen."
     },
     {
      "img": "/screens/landing/solids-2",
-     "h": 612,
-     "bg": "#112a2d",
      "caption": "Each allergen, with its first date. Full grid with Premium",
-     "alt": "The Solids journal's Allergen progress card, 6 of 9 introduced: Milk, Egg, Peanut, Soy, Wheat and Sesame each with a first date and number of tastings, Tree nut, Fish and Shellfish not tried yet, and a Log reaction button.",
-     "frame": "solids-5"
+     "alt": "Allergen tracker card, 6 of 9 introduced: Milk, Egg, Peanut, Soy, Wheat and Sesame each with a first date and number of tastings, Tree nut, Fish and Shellfish not tried yet, and a Log reaction button."
     },
     {
      "img": "/screens/landing/solids-3",
-     "h": 672,
-     "bg": "#112a2d",
-     "caption": "Every meal, in the Journal",
-     "alt": "The Journal for one day: a Solids card with Pear and Oatmeal, then the day's feeds in order, Nursing, a Pear meal, Nursing again and an Oatmeal meal, each with its time and length, and the gap between them.",
-     "frame": "solids-6"
+     "caption": "What your baby has tried so far",
+     "alt": "A map of the 18 foods Maya has tried, the newest being Blueberry on Dec 24, foods that are allergens marked, and a Most eaten list with Banana, Pear, Oatmeal, Avocado and Sweet potato and their first dates."
     }
    ],
    "benefits": [
@@ -293,6 +341,18 @@
     {
      "q": "Does it warn me about a reaction?",
      "a": "No. It records what you saw and when, and it never diagnoses. For severe symptoms or trouble breathing, get emergency care first and log later."
+    },
+    {
+     "q": "Can I add a food that isn't on the list?",
+     "a": "Yes. Type your own food and it's saved with the meal. A food you type doesn't count toward the allergens."
+    },
+    {
+     "q": "Can I note how much my baby ate?",
+     "a": "Yes. When you log a meal, choose how much in total: a taste, a little, medium or a lot."
+    },
+    {
+     "q": "Can I add photos to a reaction?",
+     "a": "Yes, up to five at a time. They stay on the phone that took them."
     }
    ],
    "related": [
@@ -317,36 +377,48 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "baby food tracker",
+    "allergen tracker for babies",
+    "solids tracker app",
+    "baby led weaning food log",
+    "track new foods for baby",
+    "nine major allergens tracker",
+    "baby allergen introduction log"
+   ],
+   "faq_h": "Questions about the baby food and allergen tracker"
   },
   {
    "slug": "sleep-tracker",
    "active": "health",
    "use": "sleep",
    "eyebrow": "Sleep, feeding and health tracker",
-   "title": "Baby Sleep Tracker: Naps and Nights | Feed Flow!",
+   "title": "Baby Sleep Tracker: Naps, Nights and Wake Ups | Feed Flow!",
    "description": "Choose Sleep in the log menu and press Start when your baby goes down. Woke up when they wake, End night when it is over. Naps and nights sit beside every feed.",
    "h1": "Baby sleep tracker for naps and nights",
-   "hero": "Choose Sleep in the log menu and press Start when your baby goes down, and the time asleep counts under a night sky. Naps and nights sit beside every feed.",
-   "article_h": "More about sleep tracking",
+   "hero": "Time asleep, counted live. Choose Sleep in the log menu and press Start when your baby goes down, and this baby sleep tracker counts the time asleep under a night sky. A wake up doesn't end the night, and naps and nights sit beside every feed.",
+   "article_h": "More about the baby sleep tracker",
    "heroes": [
     {
      "img": "/screens/landing/sleep-1",
-     "caption": "Time asleep, counting since 7:58 PM",
-     "alt": "The sleep screen at night: Time asleep counting, the night drawn as an arc from 7:58 PM, and the Woke up and End night buttons.",
-     "frame": "Sleep live view, night sky, time asleep counting"
+     "caption": "Time asleep, counted live",
+     "alt": "Baby sleep tracker at night: Time asleep 1 hr 32 min counting since 7:58 PM, the night drawn as an arc, and the Woke up and End night buttons."
     },
     {
      "img": "/screens/landing/sleep-2",
-     "caption": "Woke up, then Asleep again",
-     "alt": "The same night after pressing Woke up: Awake at 0 min, the time asleep tonight, and the Asleep again and End night buttons.",
-     "frame": "A night with wakings, open as an arc"
+     "caption": "A wake up doesn't end the night",
+     "alt": "The same night after a wake up: Asleep tonight 5 hr 37 min, 1 waking, 2 hr 25 min this stretch, the night arc, and the Woke up and End night buttons."
     },
     {
      "img": "/screens/landing/sleep-3",
-     "caption": "The day's timeline: the night and two naps behind the feeds",
-     "alt": "Theo's Today timeline at 9:30 PM: two naps and the night running since 7:58 PM drawn as bands, the night reading 7:58 PM to 9:30 PM, 1 hr 32 min, with the day's nursing sessions beside them.",
-     "frame": "Today timeline with the night band, two naps and nursing sessions"
+     "caption": "Today's sleep, the longest stretch and last night",
+     "alt": "Maya's Today screen with the milk so far at 14 oz, 4 total feeds, and the Sleep card: 15 hr, 3 sleeps today, a longest stretch of 12 hr, and last night from 6:30 PM to 6:30 AM on a bar for the day."
+    },
+    {
+     "img": "/screens/landing/sleep-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers, Alex and Anna as co-parents and Ingrid as a grandparent, the feeds each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
@@ -359,8 +431,8 @@
      "p": "Tap Woke up when your baby wakes and Asleep again when they settle, as often as the night needs, in Quick or Session mode. It stays one sleep until you tap End night."
     },
     {
-     "h": "Naps, nights and feeds on one day",
-     "p": "Today shows each sleep as a quiet band behind the feeds, so you see how eating and sleeping fit together."
+     "h": "Today's sleep, in numbers",
+     "p": "Today shows the hours slept, the longest stretch and last night on a bar for the day, next to the feeds."
     }
    ],
    "faqs": [
@@ -375,6 +447,18 @@
     {
      "q": "I forgot to start it. Can I add it later?",
      "a": "Yes. Add a past sleep with its start and wake-up time, or edit any sleep afterwards."
+    },
+    {
+     "q": "How does it tell a nap from a night?",
+     "a": "You never mark a sleep as a nap. Feed Flow! sorts naps from nights by the time of day."
+    },
+    {
+     "q": "What if my baby wakes during the night?",
+     "a": "Tap Woke up when your baby wakes and Asleep again when they settle. It stays one night until you tap End night."
+    },
+    {
+     "q": "Can I see how long it takes my baby to fall asleep?",
+     "a": "Yes. Choose Session under Settings, Sleep. Start then begins when you put your baby down, and Fell asleep marks when they drop off."
     }
    ],
    "related": [
@@ -399,7 +483,17 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "baby sleep tracker",
+    "nap tracker app",
+    "newborn sleep log",
+    "baby night sleep tracker",
+    "track baby wake ups",
+    "baby sleep tracking app for iPhone",
+    "baby nap and feed log"
+   ],
+   "faq_h": "Questions about the baby sleep tracker"
   },
   {
    "slug": "diaper-tracker",
@@ -407,28 +501,30 @@
    "use": "diaper",
    "eyebrow": "Diaper, feeding and health tracker",
    "title": "Diaper Tracker: Wet and Dirty in One Tap | Feed Flow!",
-   "description": "Log wet, dirty, both or dry in one tap. Add color, texture or a photo when you want it. Today's count sits beside every feed and nap.",
+   "description": "Baby diaper tracker for iPhone: log wet, dirty, both or dry in one tap, add color, texture or a photo if you like, and see the week's counts. Free to download.",
    "h1": "Baby diaper tracker: wet or dirty, one tap",
-   "hero": "Wet, dirty, both or dry, in one tap. When a poop looks different, tap More choices to add the color, texture or a photo.",
-   "article_h": "More about diaper tracking",
+   "hero": "Diapers in one tap. Wet, dirty, both or dry, and when a poop looks different, tap More choices to add the color, texture or a photo. The week's counts are there when you want them.",
+   "article_h": "More about the baby diaper tracker",
    "heroes": [
     {
      "img": "/screens/landing/diapers-1",
      "caption": "Wet, dirty, both or dry",
-     "alt": "Theo's Today diaper card with the day's wet and dirty counts and the time of the last change, and the quick log sheet open below: Wet, Dirty, Both and Dry, with a More choices row.",
-     "frame": "Diaper quick log with the four kinds"
+     "alt": "Baby diaper tracker: the diaper sheet open over Today with Wet, Dirty and Both buttons, a Dry button, the line One tap saves it now, and a More choices row."
     },
     {
      "img": "/screens/landing/diapers-2",
-     "caption": "Color, texture, amount, and what else you noticed",
-     "alt": "The diaper details sheet for a poop: choices for color, texture and amount, then Also noticed with mucus, blood, leaked and rash, and a photos section below.",
-     "frame": "Diaper details (color, texture, amount, also noticed)"
+     "caption": "Color, texture and amount, if you want them",
+     "alt": "The diaper details for a poop: color choices from black to pale or white, texture from hard to watery, amount from smear to large, and Also noticed with Mucus, Blood, Leaked and Rash."
     },
     {
      "img": "/screens/landing/diapers-3",
-     "caption": "Today's count, beside your baby's own recent days",
-     "alt": "The Today diaper card: the day's wet and dirty counts, each with a bracket for the usual range from your baby's own recent days, and the time of the last change, with the Sleep card below.",
-     "frame": "The Today diaper card (counts, usual range) above the Sleep card"
+     "caption": "A week of diapers, at a glance",
+     "alt": "The Diapers card on Maya's Baby, Health tab: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a 7 day chart of wet and dirty diapers per day above a row of poop colors."
+    },
+    {
+     "img": "/screens/landing/diapers-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers, Alex and Anna as co-parents and Ingrid as a grandparent, the feeds each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
@@ -441,8 +537,8 @@
      "p": "Tap More choices for color, texture, amount, what else you noticed and a photo. All of it is optional."
     },
     {
-     "h": "Beside your baby's own usual",
-     "p": "The range comes from your baby's own recent days, not from a chart. It appears once there are enough days to go on."
+     "h": "The week at a glance",
+     "p": "Baby, Health counts today and the last 7 days, with a chart of wet and dirty diapers per day."
     }
    ],
    "faqs": [
@@ -457,6 +553,14 @@
     {
      "q": "Can my partner log diapers too?",
      "a": "Yes. With family sharing, a diaper logged on one phone shows up on the other."
+    },
+    {
+     "q": "Can I log a dry diaper?",
+     "a": "Yes. Tap Dry in the same sheet as Wet, Dirty and Both."
+    },
+    {
+     "q": "Where do I see the week?",
+     "a": "Under Baby, Health. It shows today and the last 7 days as counts, with a chart of wet and dirty diapers per day."
     }
    ],
    "related": [
@@ -481,42 +585,43 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "baby diaper tracker",
+    "diaper log app",
+    "wet and dirty diaper tracker",
+    "newborn diaper tracker",
+    "poop color log for baby",
+    "track baby diapers on iPhone",
+    "diaper change counter"
+   ],
+   "faq_h": "Questions about the baby diaper tracker"
   },
   {
    "slug": "growth-development",
    "active": "growth",
    "use": "growth and development",
    "eyebrow": "Growth, feeding and health tracker",
-   "title": "Baby Growth Tracker With WHO Curves | Feed Flow!",
+   "title": "Baby Growth Tracker: Weight on the WHO Curve | Feed Flow!",
    "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
    "h1": "Baby growth tracker with the WHO curve",
-   "hero": "Log weight, length and head size in pounds, ounces and inches, and see where the weight sits on the WHO curve. Tick off milestones as they come.",
-   "article_h": "More about growth and development",
+   "hero": "Every weigh-in on the WHO curve. This baby growth tracker plots weight in pounds and ounces, with length and head in inches, and shows where the weight sits on the WHO curve. Tick off milestones as they come.",
+   "article_h": "More about the baby growth tracker",
    "heroes": [
     {
      "img": "/screens/landing/growth-1",
-     "h": 679,
-     "bg": "#112a2d",
-     "caption": "Weigh-ins on the WHO curve, in pounds",
-     "alt": "The weight card on the Growth tab: the latest weigh-in on Dec 23 at the 54th percentile, the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile, and a table of the last three weigh-ins with their dates and percentiles.",
-     "frame": "growth-6"
+     "caption": "Every weigh-in on the WHO curve",
+     "alt": "Baby growth tracker: Maya's weight card on the Growth tab, latest weigh-in Dec 23 at the 54th percentile, the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile, and a table of the last three weigh-ins."
     },
     {
      "img": "/screens/landing/growth-2",
-     "h": 601,
-     "bg": "#112a2d",
-     "caption": "Log a weigh-in in pounds and ounces",
-     "alt": "The Log Weight sheet: the date, a choice of Home or Clinic, a comment box, Add tags, and a weight of 17 lb 15 oz with the last weigh-in, 17 lb 11 oz on Dec 23, underneath.",
-     "frame": "growth-7"
+     "caption": "Add a weigh-in from home or the clinic",
+     "alt": "The Log Weight sheet: the date, a choice of Home or Clinic, a comment box, Add tags, and a weight of 16 lb 5 oz with the last weigh-in underneath."
     },
     {
      "img": "/screens/landing/growth-3",
-     "h": 637,
-     "bg": "#112a2d",
-     "caption": "Milestones, checked off with a date",
-     "alt": "The Milestones tab: Back to birth weight on Jul 3, then Tracks a face, First social smile with a note, and Holds head up, each checked off with its date, a camera button and an Add a comment line.",
-     "frame": "growth-8"
+     "caption": "Firsts, checked off with the date",
+     "alt": "The Milestones tab: Welcome to the world, First latch or first bottle and Back to birth weight, then Tracks a face and First social smile with a note, each checked off with its date and a camera button."
     }
    ],
    "benefits": [
@@ -553,6 +658,10 @@
     {
      "q": "Can I bring it to the pediatrician?",
      "a": "Yes. The report puts feeding, growth and milestones into one PDF to bring to a visit or send ahead."
+    },
+    {
+     "q": "Can I add my own milestones?",
+     "a": "Yes. Add your own moments, with a note and photos."
     }
    ],
    "related": [
@@ -567,6 +676,10 @@
     [
      "/baby-health",
      "Baby health"
+    ],
+    [
+     "/solids-allergens",
+     "Solids and allergens"
     ]
    ],
    "crumb": "Growth and development tracker",
@@ -577,7 +690,17 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "baby growth tracker",
+    "baby weight tracker",
+    "WHO growth chart for baby",
+    "baby percentile tracker",
+    "baby milestone tracker",
+    "log baby weight in pounds and ounces",
+    "baby growth chart app"
+   ],
+   "faq_h": "Questions about the baby growth tracker"
   },
   {
    "slug": "baby-health",
@@ -585,34 +708,25 @@
    "use": "health",
    "eyebrow": "Health and feeding tracker",
    "title": "Baby Health Tracker: Flag What to Ask | Feed Flow!",
-   "description": "Flag anything you log, and follow up when you're ready. Keep flags, vaccines, sick days and reactions on one timeline, beside every feed.",
+   "description": "Baby health tracker for iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed. Free to download.",
    "h1": "Baby health tracker: flag what to ask your pediatrician",
    "hero": "Never lose track of what matters. Flag anything you log. Follow up when you're ready. Vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
-   "article_h": "More about health records",
+   "article_h": "More about the baby health tracker",
    "heroes": [
     {
      "img": "/screens/landing/health-1",
-     "h": 609,
-     "bg": "#144650",
      "caption": "Flag an entry, with a note and a topic",
-     "alt": "The comment sheet on a diaper entry: the note 'Ask about this at the next visit.', topic chips from Symptom to Other, Add tags, and the Flag button switched on.",
-     "frame": "health-4"
+     "alt": "Baby health tracker: the comment sheet on a diaper entry with the note 'Ask about this at the next visit.', topic chips from Symptom to Other, Add tags, and the Flag button switched on."
     },
     {
      "img": "/screens/landing/health-2",
-     "h": 555,
-     "bg": "#112a2d",
-     "caption": "Sick days and a vaccine, dated",
-     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19 with a Flag a sick day button, a vaccine entry for Dec 22 under Medicine and vaccines, and the first of the diaper counts.",
-     "frame": "health-3"
+     "caption": "Swipe a row to flag it or comment",
+     "alt": "The Today list for Maya under a Vitamin D card, with a pumping session swiped open to show a flag button and a comment button, then Today's feeds with the longest and average gap, and Wet, Nap and Nursing entries."
     },
     {
      "img": "/screens/landing/health-3",
-     "h": 751,
-     "bg": "#112a2d",
-     "caption": "Swipe a row to flag it or comment",
-     "alt": "The Today list for one day: a pumping session swiped open to show a flag button and a comment button beside it, then Today's feeds with the longest and average gap, and Wet, Nap and Nursing entries.",
-     "frame": "health-5"
+     "caption": "Bring the report to the visit. Part of Premium",
+     "alt": "The Baby Report for Maya, a PDF preview with a Share PDF button: a feeding report from birth to now, 7 to 9 feeds a day, and a table of nursing, formula, pumped milk and meals."
     }
    ],
    "benefits": [
@@ -641,6 +755,14 @@
     {
      "q": "Can I show my flags to the doctor?",
      "a": "Yes. Open the list at the visit, or share the report as a PDF, where flags have their own section. The report is part of Premium."
+    },
+    {
+     "q": "Can I flag something from the Today list?",
+     "a": "Yes. Swipe a row to flag it or add a comment."
+    },
+    {
+     "q": "Can a flag say what it is about?",
+     "a": "Yes. Pick a topic when you flag it, such as Symptom, Feeding, Sleep or Diaper, and filter the list by topic later."
     }
    ],
    "related": [
@@ -655,6 +777,10 @@
     [
      "/baby-report",
      "Baby Report"
+    ],
+    [
+     "/growth-development",
+     "Growth and development"
     ]
    ],
    "crumb": "Baby health tracker",
@@ -665,7 +791,17 @@
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
     }
-   }
+   },
+   "queries": [
+    "baby health tracker",
+    "baby symptom log",
+    "track baby sick days",
+    "things to ask the pediatrician app",
+    "baby health timeline",
+    "flag notes for pediatrician visit",
+    "baby vaccine and sick day log"
+   ],
+   "faq_h": "Questions about the baby health tracker"
   }
  ]
 }

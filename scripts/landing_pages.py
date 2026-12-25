@@ -149,6 +149,37 @@ def with_article_cta(layout, button):
     return layout[:at] + f'<div class="lp-article-cta">{button}</div>' + layout[at:]
 
 
+STYLE = ("<style>.lp-shot-row.lp-n4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1100px}"
+         ".lp-related .resource-grid.lp-r4{grid-template-columns:repeat(4,minmax(0,1fr))}"
+         ".lp-family{padding:0 0 56px}.lp-family figure{margin:0 auto;max-width:420px}"
+         ".lp-family img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid var(--border);box-shadow:var(--shadow-lg)}"
+         "@media(max-width:760px){.lp-related .resource-grid.lp-r4{grid-template-columns:1fr}.lp-family figure{max-width:320px}}</style>")
+
+
+def family_section(slug):
+    """One generated family photo above the closing call to action. Alt text says what it shows and nothing else."""
+    fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8"))["family"].get(slug)
+    if not fam or not (ROOT / "screens" / "landing" / (fam["asset"] + "-480.webp")).exists():
+        return ""
+    base = "/screens/landing/" + fam["asset"]
+    return (f'<section class="lp-family"><div class="wrap"><figure><img src="{base}-480.webp" srcset="{base}-480.webp 1x, {base}-960.webp 2x" '
+            f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(fam["alt"], quote=True)}"></figure></div></section>')
+
+
+def app_node(page, url, shown):
+    """The page's SoftwareApplication, copied from the home page's node (same offer wording), without a rating: a count
+    that ages is not stated on these pages. Screenshots are this page's own frames."""
+    return {"@type": "SoftwareApplication", "@id": url + "#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",
+            "applicationCategory": "HealthApplication", "applicationSubCategory": "Baby & Parenting", "url": url,
+            "installUrl": "https://apps.apple.com/app/id6782075454", "downloadUrl": "https://apps.apple.com/app/id6782075454",
+            "description": page["description"], "inLanguage": "en",
+            "author": {"@id": "https://tryfeedflow.app/#org"}, "publisher": {"@id": "https://tryfeedflow.app/#org"},
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
+                       "description": "Free to download. Logging is free, forever. Optional purchases are available in the App Store."},
+            "screenshot": [{"@type": "ImageObject", "contentUrl": "https://tryfeedflow.app" + f["img"] + "-720.webp", "caption": f["alt"],
+                            "width": 720, "height": 1565} for f in shown]}
+
+
 def render(page, h):
     """h: helpers from build-content.py (header, footer, icon, L, schema, twins/hreflang of the existing page)."""
     t = h["L"]["en"]
@@ -161,6 +192,11 @@ def render(page, h):
     crumb = page.get("crumb", page["eyebrow"])
     schema_page = {"slug": slug, "title": page["title"], "description": page["description"], "image": (hero_img + "-720.webp") if hero_img else "/og.png",
                    "eyebrow": crumb, "faqs": [(f["q"], f["a"]) for f in page["faqs"]], "related": page["related"], "date": DATE}
+    graph = json.loads(h["schema"](schema_page))
+    graph["@graph"].append(app_node(page, url, shown))
+    schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
+    og_img = f"https://tryfeedflow.app/screens/landing/og-{slug}.jpg"
+    og_alt = escape(f"{page['h1']}: Feed Flow! screens on iPhone", quote=True)
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
         for i, b in enumerate(page["benefits"]))
@@ -187,15 +223,16 @@ def render(page, h):
 <link rel="canonical" href="{url}">{hreflang}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&amp;display=swap"><link rel="stylesheet" href="/site.css">
 {h["head_scripts"]}
 <link rel="icon" href="{h["favicon"]}">
-<meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og}"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{h["schema"](schema_page)}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
+<meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="en_US"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_img}"><meta name="twitter:image:alt" content="{og_alt}">{STYLE}
+<script type="application/ld+json">{schema_json}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
 {page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="/">Feed Flow</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
 <section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap">{shots}</div></section>
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
-<section class="lp-faq"><div class="wrap"><h2>{t['faq']}</h2><div class="faq-list">{faqs}</div></div></section>
+<section class="lp-faq"><div class="wrap"><h2>{escape(page.get('faq_h', t['faq']))}</h2><div class="faq-list">{faqs}</div></div></section>
 {article}
-<section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
-<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
+<section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid{' lp-r4' if len(page['related']) == 4 else ''}">{related}</div></div></section>
+{family_section(slug)}<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
 
 
 def build(helpers, existing):
