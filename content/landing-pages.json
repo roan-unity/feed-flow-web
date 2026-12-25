@@ -113,7 +113,7 @@
     },
     {
      "h": "Pumped milk keeps its own clock",
-     "p": "Make a bottle of pumped milk and it counts down from the window you set: two hours unless you change it."
+     "p": "Make a bottle of pumped milk and it counts down from the window you set: two hours unless you change it in Settings."
     },
     {
      "h": "A session you can still fix",
@@ -158,7 +158,7 @@
    "title": "Formula and Bottle Tracker With Bottle Timer | Feed Flow!",
    "description": "Make a bottle and a countdown starts, in the app and on your Lock Screen. Pick the formula you use and log every ounce with one hand.",
    "h1": "Baby formula tracker with a bottle countdown",
-   "hero": "Make a bottle and a countdown starts, in the app and on your Lock Screen. When it runs out, Feed Flow! asks how much was taken.",
+   "hero": "Make a bottle and a countdown starts, in the app and on your Lock Screen. When it runs out, tap Finish to log the bottle, or Set amount to say how much was taken.",
    "article_h": "More about formula and bottle feeding",
    "heroes": [
     {
@@ -187,7 +187,7 @@
     },
     {
      "h": "Finish it from the Lock Screen",
-     "p": "When the window ends, tap Finish on the Lock Screen and the bottle is logged, no unlocking."
+     "p": "When the window ends, the Lock Screen shows Finish. Tap it and the bottle is logged at the amount already set, no unlocking. Set amount opens the app instead."
     },
     {
      "h": "Pick your formula once",
@@ -197,16 +197,16 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula, counted from when you made the bottle, until you change it in Settings. Feed Flow! can't test the milk, so the window is yours to set. Check it against the label or your pediatrician."
+     "a": "One hour for prepared formula, counted from when you made the bottle, until you change it in Settings, under Safe window (1, 2 or 3 hours). Feed Flow! can't test the milk, so the window is yours to set. Check it against the label or your pediatrician."
     },
     {
      "q": "Does it work in ounces?",
-     "a": "Yes. Choose ounces in Settings and the slider moves in half ounces, the way bottles are marked. Totals and the Lock Screen follow the same unit.",
-     "unv": "Half-ounce slider step in imperial: TRUE in code (ActiveLoggingView.swift:3000-3004), not seen on a device or a 1.68.2 frame."
+     "a": "Yes. Choose ounces in Settings and the slider moves in half ounces, the way bottles are marked. You can pick quarter ounces under Amounts. Totals and the Lock Screen follow the same unit.",
+     "unv": "Half-ounce slider step in imperial, quarter ounce as a Settings choice: verified in code at tag v1.68.2-build.393 (DataModels.swift:1711-1725, SettingsFeedingSections.swift:250-256); not seen on a device or a 1.68.2 frame."
     },
     {
      "q": "Does it work for pumped milk bottles too?",
-     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it. Nursing, pumping and solids are in the same menu."
+     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it, under Safe window in Settings. Nursing, pumping and solids are in the same menu."
     }
    ],
    "related": [
@@ -264,11 +264,11 @@
     },
     {
      "h": "Foods that aren't on the list",
-     "p": "Type your own food and it's saved with the meal. Less common allergens, like celery or mustard, can be logged too."
+     "p": "Type your own food and it's saved with the meal. A food you type does not count toward the nine allergens; celery, mustard and lupin are in the list."
     },
     {
      "h": "Photos on the reaction",
-     "p": "Once a reaction is saved, add up to five photos. They stay on the phone that took them."
+     "p": "Open a saved reaction and add photos, up to five at a time. They stay on the phone that took them."
     }
    ],
    "faqs": [
@@ -316,19 +316,22 @@
      "img": "/screens/landing/sleep-1",
      "caption": "5h 37m asleep, one waking so far",
      "alt": "The sleep screen at night: 5h 37m asleep tonight, one waking, the night drawn as an arc, and the Woke up and End night buttons.",
-     "frame": "Sleep live view, night sky, time asleep counting"
+     "frame": "Sleep live view, night sky, time asleep counting",
+     "note": "The frame shows End night, the label of a newer build. The store build 1.68.2 (393) labels this button End (SleepLiveView.swift:84-86). Recapture when the new label ships."
     },
     {
      "img": "/screens/landing/sleep-2",
      "caption": "Awake at 1:40 AM, then Asleep again",
      "alt": "The same night after a waking at 1:40 AM: awake for 25 minutes, with the Asleep again and End night buttons.",
-     "frame": "A night with wakings, open as an arc"
+     "frame": "A night with wakings, open as an arc",
+     "note": "The frame shows End night, the label of a newer build. The store build 1.68.2 (393) labels this button End (SleepLiveView.swift:84-86). Recapture when the new label ships."
     },
     {
-     "img": "/screens/landing/sleep-3",
+     "img": null,
      "caption": "Awake and End night on the Lock Screen",
      "alt": "A Lock Screen with the sleep Live Activity: asleep 47m since 3:09 AM, with Awake and End night buttons.",
-     "frame": "Lock Screen sleep Live Activity with the Awake button (pin `-uitestLiveActivityGallery -uitestSleepActivity <state>`, `LiveActivityCaptureTests`; or a device capture)"
+     "frame": "Lock Screen sleep Live Activity with the Awake button (pin `-uitestLiveActivityGallery -uitestSleepActivity <state>`, `LiveActivityCaptureTests`; or a device capture)",
+     "note": "Frame dropped 2026-12-25: it shows a second Lock Screen button, End night, that is not in the store build 1.68.2 (build 393, one Lock Screen button, SleepActivityPresentation.swift:108-126). Restore the img path /screens/landing/sleep-3 when the build that has it ships."
     }
    ],
    "benefits": [
@@ -338,7 +341,7 @@
     },
     {
      "h": "A night with wakings stays one night",
-     "p": "Woke up, then Asleep again, as often as the night needs. It is still one sleep when you tap End night."
+     "p": "In Session mode: Woke up, then Asleep again, as often as the night needs. It is still one sleep when you tap End."
     },
     {
      "h": "Naps, nights and feeds on one day",
@@ -426,7 +429,7 @@
     },
     {
      "q": "Will it tell me if something is wrong?",
-     "a": "No. It shows your own entries and never judges a diaper. If you log a pale, white or red poop, blood, or a black poop after the first days, it adds one calm line saying it is worth showing to your doctor. The source, the American Academy of Pediatrics, is one tap away."
+     "a": "No. It shows your own entries and never judges a diaper. If you log a pale, white or red poop, blood, or a black poop after the first days, it shows one calm line while you log it: worth showing to your doctor or midwife. The source, the American Academy of Pediatrics, is one tap away."
     },
     {
      "q": "Can my partner log diapers too?",
@@ -482,7 +485,7 @@
    "benefits": [
     {
      "h": "Born early? Corrected age",
-     "p": "A baby born early is measured by corrected age, so the curve compares your baby with babies at the same stage."
+     "p": "Say your baby was born early and the weight curve uses corrected age, so it compares your baby with babies at the same stage."
     },
     {
      "h": "Ready for the pediatrician",
@@ -528,16 +531,16 @@
    "active": "health",
    "use": "health",
    "eyebrow": "Health and feeding tracker",
-   "title": "Baby Health Tracker: Medicine, Vaccines, Flags | Feed Flow!",
-   "description": "Long-press any entry to flag it for your next visit. Keep medicine, vaccines, sick days and reactions on one timeline, beside every feed.",
+   "title": "Baby Health Tracker for Flags and Sick Days | Feed Flow!",
+   "description": "Long-press any entry to flag it for your next visit. Keep flags, vaccines, sick days and reactions on one timeline, beside every feed.",
    "h1": "Baby health tracker for flags and sick days",
-   "hero": "Long-press any entry and flag it, so what you want to ask about waits in one list. Medicine, vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
+   "hero": "Long-press any entry and flag it, so what you want to ask about waits in one list. Vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
    "article_h": "More about health records",
    "heroes": [
     {
      "img": "/screens/landing/health-1",
-     "caption": "Flag concern, a note, a topic",
-     "alt": "The comment sheet with Flag concern on, a note about a spit-up, and the Symptom topic selected.",
+     "caption": "Flag concern, a note, what it is about",
+     "alt": "The comment sheet with Flag concern on, a note about a spit-up, and Symptom chosen under About.",
      "frame": "\"Flag concern\" switch in the comment sheet (seed where only the flag is relevant)",
      "h": 546,
      "bg": "#193e44"
@@ -562,11 +565,11 @@
     },
     {
      "h": "Filter by what it was about",
-     "p": "Each flag can carry a topic, like symptom, reaction or sleep. Filter the list by topic when you get to the visit."
+     "p": "Each flag can say what it is about, like symptom, reaction, sickness, feeding or sleep. Filter the list by one of them when you get to the visit."
     },
     {
      "h": "Every date, kept for you",
-     "p": "Log what was given and when. Sick spells and reactions join the same timeline, so the dates are there when the doctor asks."
+     "p": "Log a vaccine, vitamin D or a sick spell. Reactions join the same timeline, so the dates are there when the doctor asks."
     }
    ],
    "faqs": [
