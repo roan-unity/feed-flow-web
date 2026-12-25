@@ -167,15 +167,15 @@
      "img": "/screens/landing/formula-1",
      "caption": "One hour window, ounces taken",
      "alt": "The Home screen with a live formula bottle: the countdown ring with the time left, the ounces taken and left, and buttons to log and keep the bottle or log and finish.",
-     "frame": "Live bottle with the amount slider and countdown"
+     "frame": "formula-1"
     },
     {
      "img": "/screens/landing/formula-2",
-     "h": 461,
-     "bg": "#10282c",
-     "caption": "The Journal adds the day up",
-     "alt": "The Journal for one day: 15.5 oz in bottles, 5 feeds and 15 minutes nursed, with the longest and average gap.",
-     "frame": "Journal top, same day as frame 1"
+     "h": 669,
+     "bg": "#112a2d",
+     "caption": "Every bottle, with its time and ounces",
+     "alt": "The Journal for one day: a Solids card with Banana and Avocado, a pumped session, and the day's feeds in order, a Formula bottle at 2:55 PM with 4.5 oz, Pumped Milk at 1:00 PM with 3.75 oz, a solids meal, Nursing, and a Formula bottle at 7:00 AM with 4.5 oz, with the gap between each.",
+     "frame": "formula-4"
     }
    ],
    "benefits": [
@@ -188,8 +188,8 @@
      "p": "The ring reaches 0:00 and one button logs the ounces taken so far. Change the amount first if your baby took more or less."
     },
     {
-     "h": "The day adds up",
-     "p": "The Journal totals each day: the ounces in bottles, the number of feeds and the gaps between them."
+     "h": "The day, in order",
+     "p": "The Journal lists the day's feeds with their times, the ounces for each bottle and the gap between them."
     }
    ],
    "faqs": [
@@ -243,18 +243,28 @@
    "article_h": "More about solids and allergens",
    "heroes": [
     {
-     "img": "/screens/landing/solids-2",
+     "img": "/screens/landing/solids-1",
+     "h": 740,
+     "bg": "#113d45",
      "caption": "Lunch: the foods, and how much",
-     "alt": "A live meal titled Lunch, started 12:08 PM, with Apple, Avocado, Sweet potato and Banana added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
-     "frame": "Live solids meal with food chips (clean pass D5: a seed with one chip row in view)"
+     "alt": "A live meal titled Lunch, started 12:08 PM, with a timer, and Apple, Avocado, Sweet potato and Banana added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
+     "frame": "solids-4"
     },
     {
-     "img": "/screens/landing/solids-1",
-     "h": 606,
-     "bg": "#10282c",
+     "img": "/screens/landing/solids-2",
+     "h": 612,
+     "bg": "#112a2d",
      "caption": "Each allergen, with its first date. Full grid with Premium",
      "alt": "The Solids journal's Allergen progress card, 6 of 9 introduced: Milk, Egg, Peanut, Soy, Wheat and Sesame each with a first date and number of tastings, Tree nut, Fish and Shellfish not tried yet, and a Log reaction button.",
-     "frame": "Allergen card, cropped above Tastings & variety"
+     "frame": "solids-5"
+    },
+    {
+     "img": "/screens/landing/solids-3",
+     "h": 672,
+     "bg": "#112a2d",
+     "caption": "Every meal, in the Journal",
+     "alt": "The Journal for one day: a Solids card with Pear and Oatmeal, then the day's feeds in order, Nursing, a Pear meal, Nursing again and an Oatmeal meal, each with its time and length, and the gap between them.",
+     "frame": "solids-6"
     }
    ],
    "benefits": [
@@ -486,27 +496,27 @@
    "heroes": [
     {
      "img": "/screens/landing/growth-1",
-     "h": 321,
-     "bg": "#2b6863",
+     "h": 679,
+     "bg": "#112a2d",
      "caption": "Weigh-ins on the WHO curve, in pounds",
-     "alt": "The weight card on the Growth tab: the latest weigh-in on Dec 18 at the 63rd percentile, and the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile.",
-     "frame": "Weight card cropped below its title"
+     "alt": "The weight card on the Growth tab: the latest weigh-in on Dec 23 at the 54th percentile, the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile, and a table of the last three weigh-ins with their dates and percentiles.",
+     "frame": "growth-6"
     },
     {
      "img": "/screens/landing/growth-2",
-     "h": 627,
-     "bg": "#10282c",
-     "caption": "Every weigh-in, in pounds and ounces",
-     "alt": "Weight history: five weigh-ins from birth at 7 lb 10 oz to Dec 18 at 14 lb 8 oz, each with its date, age and where it was taken, and a line of the weigh-ins below.",
-     "frame": "Weight history sheet"
+     "h": 601,
+     "bg": "#112a2d",
+     "caption": "Log a weigh-in in pounds and ounces",
+     "alt": "The Log Weight sheet: the date, a choice of Home or Clinic, a comment box, Add tags, and a weight of 17 lb 15 oz with the last weigh-in, 17 lb 11 oz on Dec 23, underneath.",
+     "frame": "growth-7"
     },
     {
      "img": "/screens/landing/growth-3",
-     "h": 654,
-     "bg": "#10282c",
-     "caption": "Milestones, with your own moments added",
-     "alt": "The Milestones tab: the moments captured, the latest one, the next one coming up, an Add your own moment row, and the first days checked off with a note.",
-     "frame": "Milestones, cropped above the cut row"
+     "h": 637,
+     "bg": "#112a2d",
+     "caption": "Milestones, checked off with a date",
+     "alt": "The Milestones tab: Back to birth weight on Jul 3, then Tracks a face, First social smile with a note, and Holds head up, each checked off with its date, a camera button and an Add a comment line.",
+     "frame": "growth-8"
     }
    ],
    "benefits": [
@@ -586,15 +596,23 @@
      "bg": "#144650",
      "caption": "Flag an entry, with a note and a topic",
      "alt": "The comment sheet on a diaper entry: the note 'Ask about this at the next visit.', topic chips from Symptom to Other, Add tags, and the Flag button switched on.",
-     "frame": "Comment sheet with the flag on"
+     "frame": "health-4"
     },
     {
      "img": "/screens/landing/health-2",
-     "h": 700,
-     "bg": "#10282c",
+     "h": 555,
+     "bg": "#112a2d",
      "caption": "Sick days and a vaccine, dated",
-     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19, a DTaP entry for Dec 22 under Medicine and vaccines, and the diaper counts, 4 wet and 1 dirty today.",
-     "frame": "Health tab"
+     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19 with a Flag a sick day button, a vaccine entry for Dec 22 under Medicine and vaccines, and the first of the diaper counts.",
+     "frame": "health-3"
+    },
+    {
+     "img": "/screens/landing/health-3",
+     "h": 751,
+     "bg": "#112a2d",
+     "caption": "Swipe a row to flag it or comment",
+     "alt": "The Today list for one day: a pumping session swiped open to show a flag button and a comment button beside it, then Today's feeds with the longest and average gap, and Wet, Nap and Nursing entries.",
+     "frame": "health-5"
     }
    ],
    "benefits": [
