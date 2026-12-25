@@ -21,6 +21,18 @@ DATE = "2026-12-25"
 US_SPELLING = {"programme": "program"}  # the only UK spelling left in the six restored articles (checked 2026-12-25)
 
 
+# US wording for the restored articles (round 3): the English source text in build-content.py stays as it is, so the
+# translation hashes built on it do not change. Each (old, new) must be found, or the build stops.
+ARTICLE_EDITS = {
+    "formula-feeding": [("so you do not need to unlock the phone and search through an app at 3am.",
+                         "so you can check the time left without unlocking the phone or opening the app.")],
+    "growth-development": [("The example above is a real app report: <strong>7.4 kg at the 49th weight percentile</strong> and <strong>66.3 cm at the 50th height percentile</strong>.",
+                            "As an example, a baby who weighs <strong>16 lb 5 oz</strong> can sit at the 49th weight percentile, and one who measures <strong>26 in</strong> long at the 50th height percentile.")],
+    "sleep-tracker": [("between 19:00 and 06:00", "between 7:00 PM and 6:00 AM")],
+    "solids-allergens": [("<time>Yesterday · 12:10</time>", "<time>Yesterday · 12:10 PM</time>"), ("<time>Today · 08:40</time>", "<time>Today · 8:40 AM</time>")],
+}
+
+
 def store_link(slug, ppid=""):
     # ppid stays empty until Apple assigns the custom product page id; the link works without it.
     return f"{STORE_BASE}&ct={slug}&mt=8&ppid={ppid}"
@@ -30,9 +42,9 @@ def comment(text):
     return f"<!-- UNVERIFIED: {text.replace('--', '- -')} -->"
 
 
-def img_tag(base, alt, first):
+def img_tag(base, alt, first, h=780):
     prio = 'fetchpriority="high"' if first else 'loading="lazy"'
-    return (f'<img src="{base}-360.webp" srcset="{base}-360.webp 1x, {base}-720.webp 2x" width="360" height="780" '
+    return (f'<img src="{base}-360.webp" srcset="{base}-360.webp 1x, {base}-720.webp 2x" width="360" height="{h}" style="aspect-ratio:360/{h}{';margin-top:auto' if h < 780 else ''}" '
             f'{prio} decoding="async" alt="{escape(alt, quote=True)}">')
 
 
@@ -44,7 +56,7 @@ def shot(slug, i, frame):
     note = comment(frame["unv"]) if frame.get("unv") else ""
     note += note_comment(frame["note"]) if frame.get("note") else ""
     if frame.get("img"):
-        media = img_tag(frame["img"], frame["alt"], i == 0)
+        media = img_tag(frame["img"], frame["alt"], i == 0, frame.get("h", 780))
     else:
         # A deliberate placeholder until the frame is captured from the app: no file path or code on the page.
         name = f"screens/landing/{slug}-{i + 1}"
@@ -69,6 +81,10 @@ def article_from(old_html, slug):
     # US spelling on the US landing pages; the English source text (and the translation hashes built on it) stays as it is.
     for uk, us in US_SPELLING.items():
         layout = layout.replace(uk, us)
+    for old, new in ARTICLE_EDITS.get(slug, []):
+        if old not in layout:
+            raise SystemExit(f"landing {slug}: article edit not found: {old[:50]}")
+        layout = layout.replace(old, new)
     return layout
 
 
