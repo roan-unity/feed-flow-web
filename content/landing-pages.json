@@ -632,7 +632,7 @@
    "crumb": "Baby health tracker",
    "article": {
     "h": "Medicine and vitamin D",
-    "html": "<p>Log when a medicine was given, with its name and your note. When two caregivers share the doses, both see what was given and when.</p><p>Log vitamin D drops the same way. With Premium, Feed Flow adds them to the vitamin D read from your formula label, so the day's total is in one place.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Read about vitamin D tracking ARROW</a>",
+    "html": "<p>Log when a medicine was given, with its name and your note.</p><p>Log vitamin D drops the same way. With Premium, Feed Flow adds them to the vitamin D read from your formula label, so the day's total is in one place.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Read about vitamin D tracking ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
