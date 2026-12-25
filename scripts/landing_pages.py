@@ -48,7 +48,8 @@ def store_link(slug, ppid=""):
 
 
 def comment(text):
-    return f"<!-- UNVERIFIED: {text.replace('--', '- -')} -->"
+    # Working notes (the 'unv' fields in the data) never ship: the public HTML carries no comments (round 17 claims review).
+    return ""
 
 
 def img_tag(base, alt, first, h=780, bg=""):
@@ -66,7 +67,7 @@ def frame_exists(frame):
 
 
 def note_comment(text):
-    return f"<!-- {text.replace('--', '- -')} -->"
+    return ""
 
 
 def shot(i, frame):
@@ -152,7 +153,7 @@ def with_article_cta(layout, button):
 STYLE = ("<style>.lp-shot-row.lp-n4{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1100px}"
          ".lp-related .resource-grid.lp-r4{grid-template-columns:repeat(4,minmax(0,1fr))}"
          ".lp-family{padding:0 0 56px}.lp-family figure{margin:0 auto;max-width:420px}"
-         ".lp-family img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid var(--border);box-shadow:var(--shadow-lg)}"
+         ".lp-family figcaption{margin-top:10px;text-align:center;font-size:13px;line-height:1.4;color:var(--ink-2)}.lp-family img{display:block;width:100%;height:auto;border-radius:28px;border:1px solid var(--border);box-shadow:var(--shadow-lg)}"
          "@media(max-width:760px){.lp-related .resource-grid.lp-r4{grid-template-columns:1fr}.lp-family figure{max-width:320px}}</style>")
 
 
@@ -163,16 +164,16 @@ def family_section(slug):
         return ""
     base = "/screens/landing/" + fam["asset"]
     return (f'<section class="lp-family"><div class="wrap"><figure><img src="{base}-480.webp" srcset="{base}-480.webp 1x, {base}-960.webp 2x" '
-            f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(fam["alt"], quote=True)}"></figure></div></section>')
+            f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(fam["alt"], quote=True)}"><figcaption>Illustrative image</figcaption></figure></div></section>')
 
 
 def app_node(page, url, shown):
     """The page's SoftwareApplication, copied from the home page's node (same offer wording), without a rating: a count
     that ages is not stated on these pages. Screenshots are this page's own frames."""
-    return {"@type": "SoftwareApplication", "@id": url + "#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",
-            "applicationCategory": "HealthApplication", "applicationSubCategory": "Baby & Parenting", "url": url,
+    return {"@type": "SoftwareApplication", "@id": "https://tryfeedflow.app/#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",
+            "applicationCategory": "HealthApplication", "applicationSubCategory": "Baby & Parenting",
             "installUrl": "https://apps.apple.com/app/id6782075454", "downloadUrl": "https://apps.apple.com/app/id6782075454",
-            "description": page["description"], "inLanguage": "en",
+            "inLanguage": "en",
             "author": {"@id": "https://tryfeedflow.app/#org"}, "publisher": {"@id": "https://tryfeedflow.app/#org"},
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
                        "description": "Free to download. Logging is free, forever. Optional purchases are available in the App Store."},
@@ -202,7 +203,7 @@ def render(page, h):
         for i, b in enumerate(page["benefits"]))
     faqs = "".join(f'<details>{comment(f["unv"]) if f.get("unv") else ""}<summary>{escape(f["q"])}</summary><div>{escape(f["a"])}</div></details>' for f in page["faqs"])
     related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in page["related"])
-    page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + (f"<!-- NOTE: {page['h1_note']} -->" if page.get("h1_note") else "")
+    page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
     hreflang = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in h.get("hreflang", []))
     header = h["header"](page["active"], "en", "/")
     # The header store buttons belong to this page's campaign too.

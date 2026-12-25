@@ -8,17 +8,14 @@
     {"page": "nursing-tracker", "asset": "nursing-1", "frame": "nursing-1"},
     {"page": "nursing-tracker", "asset": "nursing-2", "frame": "nursing-2"},
     {"page": "nursing-tracker", "asset": "nursing-3", "frame": "nursing-3-minutes", "crop_bottom": 2294},
-    {"page": "nursing-tracker", "asset": "nursing-4", "frame": "shared-6-family"},
     {"page": "pumping-tracker", "asset": "pumping-1", "frame": "pumping-1"},
     {"page": "pumping-tracker", "asset": "pumping-2", "frame": "pumping-2", "crop_bottom": 2275},
     {"page": "sleep-tracker", "asset": "sleep-1", "frame": "sleep-1"},
     {"page": "sleep-tracker", "asset": "sleep-2", "frame": "sleep-2"},
     {"page": "sleep-tracker", "asset": "sleep-3", "frame": "sleep-3", "crop_bottom": 2370},
-    {"page": "sleep-tracker", "asset": "sleep-4", "frame": "shared-6-family"},
     {"page": "diaper-tracker", "asset": "diapers-1", "frame": "diapers-1"},
     {"page": "diaper-tracker", "asset": "diapers-2", "frame": "diapers-3"},
     {"page": "diaper-tracker", "asset": "diapers-3", "frame": "diapers-5", "crop_bottom": 2068},
-    {"page": "diaper-tracker", "asset": "diapers-4", "frame": "shared-6-family"},
     {"page": "solids-allergens", "asset": "solids-1", "frame": "solids-4"},
     {"page": "solids-allergens", "asset": "solids-2", "frame": "solids-5", "crop_bottom": 2014},
     {"page": "solids-allergens", "asset": "solids-3", "frame": "solids-3-foods-tried", "crop_bottom": 2305},
@@ -29,6 +26,12 @@
     {"page": "baby-health", "asset": "health-2", "frame": "health-5", "crop_bottom": 2499},
     {"page": "baby-health", "asset": "health-3", "frame": "shared-7-report", "crop_bottom": 2564}
   ],
+  "pending": [
+    {"page": "nursing-tracker", "asset": "nursing-4", "frame": "shared-6-family"},
+    {"page": "sleep-tracker", "asset": "sleep-4", "frame": "shared-6-family"},
+    {"page": "diaper-tracker", "asset": "diapers-4", "frame": "shared-6-family"}
+  ],
+  "pending_note": "Held back, not built or shipped: the Family frame shows a sample email address. A recaptured frame comes later; then move these entries back into frames and re-add the slots in landing-pages.json.",
   "unplaced_allowed_frames": ["shared-5-flowcast"],
   "family": {
     "formula-feeding": {"file": "B3", "asset": "family-formula", "alt": "A mother feeding her baby a bottle"},
