@@ -167,14 +167,14 @@
     },
     {
      "img": "/screens/landing/formula-2",
-     "caption": "When your window runs out: one tap logs it",
-     "alt": "The same bottle after the window you set has run out: 0:00 on the ring and one button that logs the ounces taken.",
+     "caption": "An hour on: the window has run out, one tap logs it",
+     "alt": "The same bottle an hour on: Started 1 hr 5 min ago, 0:00 on the ring, and one button that logs the ounces taken.",
      "frame": "Same bottle, window run out"
     },
     {
      "img": "/screens/landing/formula-3",
-     "caption": "You set the window in Settings",
-     "alt": "The window setting in Settings, with one choice for prepared formula bottles and one for pumped milk bottles, counting from when the bottle is started.",
+     "caption": "A day of bottles, added up",
+     "alt": "The Journal for one day: the ounces in bottles, the number of feeds and the longest and average gap, with each formula bottle listed with its time and ounces.",
      "frame": "Window setting at larger text size"
     }
    ],
@@ -188,14 +188,14 @@
      "p": "The ring reaches 0:00 and one button logs the ounces taken so far. Change the amount first if your baby took more or less."
     },
     {
-     "h": "You set the window",
-     "p": "The window starts at one hour for formula and two for pumped milk. You change it any time in Settings. It counts from when the bottle is started."
+     "h": "The day adds up",
+     "p": "The Journal totals each day: the ounces in bottles, the number of feeds and the gaps between them, with every bottle listed by time and ounces."
     }
    ],
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. You change the window in Settings, under Safe window. Feed Flow! can't test the milk, so the window is yours to set. Check it against the label or your pediatrician."
+     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Safe window. Feed Flow! can't test the milk, so check it against the label or your pediatrician."
     },
     {
      "q": "Does it work in ounces?",
@@ -250,14 +250,14 @@
     },
     {
      "img": "/screens/landing/solids-1",
-     "caption": "Allergen progress: how many of the nine you have met",
-     "alt": "The Solids journal showing Allergen progress, 6 of 9 introduced. The grid of allergens is blurred behind an Unlock button, and below it a logged egg reaction, marked mild.",
+     "caption": "Allergen progress, each with its first date. The count is free; the full grid is part of Premium",
+     "alt": "The Solids journal's Allergen progress card, 6 of 9 introduced: Milk, Egg, Peanut, Soy, Wheat and Sesame each with a first date and number of tastings, Tree nut, Fish and Shellfish not tried yet, and a Log reaction button.",
      "frame": "Allergen journey, Premium per-allergen view (example baby). A free parent sees the ring and \"6 of 9 introduced\" only; a free-ring frame would replace this later"
     },
     {
      "img": "/screens/landing/solids-3",
-     "caption": "A reaction: what you saw, when it showed, when it passed",
-     "alt": "A logged reaction with when it showed, when it passed, a note about the food, and a place to add a photo.",
+     "caption": "A reaction, as you wrote it down",
+     "alt": "A saved reaction: Rash / hives marked Mild, showed at 1:10 PM and passed at 6:30 PM, a note about a few pink spots, Egg as the food the parent wonders about, and a place to add a photo.",
      "frame": "Reaction detail screen with a photo (pin `-uitestOpenReaction`, `AllergensTier1CaptureTests.testCapture_allergensReactionDetail`)"
     }
    ],
@@ -268,7 +268,7 @@
     },
     {
      "h": "Each allergen, its own history",
-     "p": "The ring and the count of how many you have met are free. The full grid, with each allergen's meals, when it was last tried and any reaction, is part of Premium."
+     "p": "See how many of the nine you have met, then each allergen's first date and number of tastings, and any reaction you wrote down."
     },
     {
      "h": "Photos on the reaction",
@@ -339,7 +339,7 @@
     {
      "img": "/screens/landing/sleep-3",
      "caption": "The day's timeline: night and naps behind the feeds",
-     "alt": "Theo's Today timeline: the night and two naps drawn as bands, with the nursing sessions of the day beside them.",
+     "alt": "Theo's Today timeline: last night from 7:58 PM to 6:30 AM and two naps drawn as bands, with the day's nursing sessions beside them.",
      "frame": "Today timeline with the night band, two naps and nursing sessions"
     }
    ],
@@ -587,7 +587,7 @@
     {
      "img": "/screens/landing/health-2",
      "caption": "Flagged concerns, filtered by topic",
-     "alt": "The Flagged concerns list with topic filters (All, Symptom, Reaction, Behavior, Feeding, Sleep, Diaper) and the flagged entries, some with the parent's own note.",
+     "alt": "The Flagged concerns list with six topic chips (Symptom, Reaction, Behavior, Feeding, Sleep, Diaper) and All, and the flagged entries, diapers, bottles and a sleep, some with the parent's own note.",
      "frame": "\"Flagged concerns\" list under Baby, Health"
     },
     {
