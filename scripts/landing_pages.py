@@ -35,67 +35,6 @@ ARTICLE_EDITS = {
         ("Set and interpret timers using the formula label and guidance from your local health authority.",
          "Set the window by the formula label and your pediatrician."),
     ],
-    "growth-development": [
-        ("The example above is a real app report: <strong>7.4 kg at the 49th weight percentile</strong> and <strong>66.3 cm at the 50th height percentile</strong>.",
-         "As an example, a baby who weighs <strong>16 lb 5 oz</strong> can sit at the 49th weight percentile, and one who measures <strong>26 in</strong> long at the 50th height percentile."),
-        ("Log weight, height and head circumference and see them against the WHO band, with the percentile named.",
-         "Log weight, height and head circumference. Weight sits on the WHO band with its percentile; height and head on the curve come with Premium."),
-        ("Feed Flow compares the measurements with WHO growth references and keeps them beside your child's broader development history.</p><ul><li><strong>Weight-for-age:</strong> follow the recorded weight pattern and percentile.</li><li><strong>Length or height:</strong> keep growth measurements together over time.</li><li><strong>Head circumference:</strong> retain another important check-up measurement in context.</li><li><strong>Growth curves:</strong> explore longer history and trends beyond everyday logging.</li></ul>",
-         "Mark each one as taken at home or at the clinic. With Premium, height and head get their own WHO curves, and every weigh-in keeps its percentile.</p>"),
-        ("Your health professional may use a different national reference or interpret measurements alongside examination and history.",
-         "Your pediatrician may use a different chart, and reads a measurement alongside an exam and your baby's history."),
-        ("bring questions to your health nurse or pediatrician.", "bring questions to your pediatrician."),
-        ("<p>A Baby Report turns your own logged information into a clear PDF that can be printed or shared before a visit.</p>",
-         "<p>With Premium, the Baby Report turns what you logged into a clear PDF to print or share before a visit.</p>"),
-        ("Contact your pediatrician or local child health service if you are worried", "Call your pediatrician's office if you are worried"),
-    ],
-    "sleep-tracker": [
-        ("between 19:00 and 06:00", "between 7:00 PM and 6:00 AM"),
-        ("Open the log menu on the home screen and choose <strong>Sleep</strong>. It has a fixed place in the top row, next to Diaper and Health.</p>",
-         "Open the log menu and choose <strong>Sleep</strong>.</p>"),
-        ("<li><strong>Awake</strong> when they wake. The button is also on the Lock Screen and in the Dynamic Island, so you do not have to open the app with a baby on your arm.</li>",
-         "<li><strong>Woke up</strong> when they wake. On the Lock Screen the button says <strong>Awake</strong>, so you do not have to open the app with a baby on your arm.</li>"),
-        ("<li><strong>A feed and a sleep can run at the same time.</strong> A baby who falls asleep at the breast does not force you to choose.</li>", ""),
-        ("Since version 1.68.0 a night does not have to be cut into pieces. Tap <strong>Woke up</strong>",
-         "A night does not have to be cut into pieces. In Session mode (Settings, Sleep), tap <strong>Woke up</strong>"),
-        # Round 6 fact check against build 393: the "Track falling asleep" switch became Quick / Session; the avatar dims with Zs.
-        ("switch on <strong>Track falling asleep</strong> in Settings. Start then begins",
-         "choose <strong>Session</strong> under Settings, Sleep (Quick is the default). Start then begins"),
-        ("an Awake button, and the baby's avatar dozes.</li>",
-         "an Awake button (Woke up in Session mode), and the baby's avatar dims while three small Zs drift off it.</li>"),
-        ("The night stays one sleep until you end it,", "The night stays one sleep until you tap <strong>End</strong>,"),
-        ('a "Naps and nights" section for the person who follows up your baby.', 'a "Naps and nights" section to bring to your pediatrician.'),
-        (" Many parents told us they wanted one app instead of two, and a plain, honest sleep log beside the feeds was the part they were missing.", ""),
-    ],
-    "solids-allergens": [
-        ("<time>Yesterday · 12:10</time>", "<time>Yesterday · 12:10 PM</time>"), ("<time>Today · 08:40</time>", "<time>Today · 8:40 AM</time>"),
-        ("The allergen journey gives you an at-a-glance record of introductions across nine major allergen groups. The allergen ring shows how many of nine you have tried. Each allergen opens with its meals, last attempt and reaction flags, so a food tried last week does not disappear into a daily feed list.</p><ul><li>Keep egg, peanut, tree nut, cow's milk, soy, wheat, fish, shellfish and sesame records together.</li><li>See which foods have been tried and which have not.</li><li>Add a reaction marker and your own observation notes.</li><li>Bring the food and reaction timeline to a qualified health professional.</li></ul>",
-         "The allergen ring shows how many of the nine major allergens your baby has had: egg, peanut, tree nut, cow's milk, soy, wheat, fish, shellfish and sesame. With Premium, each allergen opens with its meals, when it was last tried and any reaction, so a food from last week does not get lost in the day's feeds.</p>"),
-        ("Follow local guidance and individualized advice, especially if", "Follow your pediatrician's advice, especially if"),
-        ("contact your pediatrician or local health service.", "contact your pediatrician."),
-        (" Guidance for families varies by country and individual circumstance.", ""),
-    ],
-    "diaper-tracker": [
-        ("<h2>Why midwives and lactation consultants ask about diapers</h2>", "<h2>Why wet diapers are the first thing asked about</h2>"),
-        ('In the first weeks, midwives and lactation consultants often follow "how is feeding going?" with "how many wet diapers a day?". Professionals we talk with told us the same thing: feeds without diapers is half the picture.',
-         'In the first weeks, "how is feeding going?" is often followed by "how many wet diapers a day?". Feeds without diapers are half the picture.'),
-        ("and your midwife, health nurse or pediatrician is the one to judge. If you log a pale, white or red stool, or blood, the app shows one calm line that it is worth showing to your doctor or midwife.",
-         "and your pediatrician is the one to judge. If you log a pale, white or red poop, blood, or a black poop after the first days, the app shows one calm line saying it is worth showing to your doctor or midwife."),
-        ("<li><strong>Baby, Health:</strong> today and the last seven days. The history shows the days as charts,",
-         "<li><strong>Baby, Health:</strong> today, and with Premium the last seven days as charts,"),
-        ("<li><strong>The report:</strong> a Diapers section,", "<li><strong>The report (Premium):</strong> a Diapers section,"),
-        ("on the first page, where a professional looks first.", "on the first page, where your pediatrician looks first."),
-    ],
-    "baby-health": [
-        ("<h2>Medicine records without dosing guesswork</h2>", "<h2>Medicine records: what was given, and when</h2>"),
-        ("This is especially useful when caregivers share responsibility or a clinician later asks what happened and when.",
-         "It helps when two caregivers share the doses, or when your pediatrician asks what was given and when."),
-        ("use your national program and health professional for that guidance.", "your pediatrician is the guide for that."),
-        ("and retain both events with their actual times.", "and keep both with their real times."),
-        ("<h2>Vitamin D drops and formula-label contributions</h2>", "<h2>Vitamin D from drops and from formula</h2>"),
-        ("with a health visitor, pharmacist or pediatrician.", "with your pediatrician or pharmacist."),
-        ("<p>Reports include feeding, diapers, sleep, growth, milestones, allergens and reactions.", "<p>The report, part of Premium, includes feeding, diapers, sleep, growth, milestones, allergens, reactions and your flags."),
-    ],
 }
 
 # Whole article sections cut on a landing page (round 4: promises no frame shows; they belong on their own pages). The cut
@@ -192,6 +131,15 @@ def article_from(old_html, slug):
     return layout
 
 
+def short_article(art, arrow):
+    """Round 7 (review item 7, long tails): on the health-type pages the long article is replaced by ONE short section
+    (at most 150 words, written in content/landing-pages.json) and the one disclaimer card."""
+    d = art["disclaimer"]
+    body = art["html"].replace(" ARROW", " " + arrow)
+    return (f'<div class="wrap content-layout"><article class="article-body"><section><h2>{escape(art["h"])}</h2>{body}</section></article>'
+            f'<aside class="article-aside" aria-label="Related information"><div class="aside-card"><h2>{escape(d["h"])}</h2><p>{escape(d["p"])}</p></div></aside></div>')
+
+
 def with_article_cta(layout, button):
     """One download button after the first section of the long article."""
     first = layout.find("</section>", layout.find('<article class="article-body">'))
@@ -224,7 +172,11 @@ def render(page, h):
     # The header store buttons belong to this page's campaign too.
     header = re.sub(r'href="https://apps\.apple\.com/[^"]*"', f'href="{link}" data-keep-ct', header)
     article = ""
-    if h.get("article"):
+    if page.get("article"):
+        arrow = '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>'
+        article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
+                   f'{escape(page["article_h"])}</h2></div>{short_article(page["article"], arrow)}</section>')
+    elif h.get("article"):
         article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
                    f'{escape(page["article_h"])}</h2></div>{with_article_cta(h["article"], btn())}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
@@ -260,7 +212,7 @@ def build(helpers, existing):
         # A new page that takes over a moved English page also takes over its language versions (hreflang).
         old = existing.get(slug) or existing.get(moved_to.get(slug, ""), {})
         out = ROOT / (slug + ".html")
-        article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") else ""
+        article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
         out.write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), article=article)), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
