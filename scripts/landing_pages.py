@@ -24,47 +24,134 @@ US_SPELLING = {"programme": "program"}  # the only UK spelling left in the six r
 # US wording for the restored articles (round 3): the English source text in build-content.py stays as it is, so the
 # translation hashes built on it do not change. Each (old, new) must be found, or the build stops.
 ARTICLE_EDITS = {
-    "formula-feeding": [("so you do not need to unlock the phone and search through an app at 3am.",
-                         "so you can check the time left without unlocking the phone or opening the app.")],
-    "growth-development": [("The example above is a real app report: <strong>7.4 kg at the 49th weight percentile</strong> and <strong>66.3 cm at the 50th height percentile</strong>.",
-                            "As an example, a baby who weighs <strong>16 lb 5 oz</strong> can sit at the 49th weight percentile, and one who measures <strong>26 in</strong> long at the 50th height percentile.")],
-    "sleep-tracker": [("between 19:00 and 06:00", "between 7:00 PM and 6:00 AM")],
-    "solids-allergens": [("<time>Yesterday · 12:10</time>", "<time>Yesterday · 12:10 PM</time>"), ("<time>Today · 08:40</time>", "<time>Today · 8:40 AM</time>")],
+    "formula-feeding": [
+        ("so you do not need to unlock the phone and search through an app at 3am.",
+         "so you can check the time left without unlocking the phone or opening the app."),
+        # Round 4: only what a frame or the fact check supports; US words.
+        ("<ul><li>Record prepared and consumed amounts in <strong>ml or oz</strong>.</li><li>See formula and expressed-milk bottles alongside nursing and pumping.</li><li>Keep a history of the formula or brand used and your baby's response.</li><li>After a few bottles, Feed Flow offers the amounts you usually pour as one-tap buttons. You can turn this off in Settings.</li></ul>",
+         "<p>Log what you made and what your baby took, in ounces or ml. Formula and pumped milk bottles sit next to nursing and pumping, and the formula you picked is named on each bottle. The slider moves in tidy steps, and one tap sets your baby's usual amount.</p>"),
+        ("<h2>A bottle countdown that stays on your lock screen</h2>", "<h2>A bottle countdown on your Lock Screen</h2>"),
+        ("The remaining time stays visible on your iPhone lock screen,", "The time left stays on your iPhone Lock Screen,"),
+        ("Set and interpret timers using the formula label and guidance from your local health authority.",
+         "Set the window by the formula label and your pediatrician."),
+    ],
+    "growth-development": [
+        ("The example above is a real app report: <strong>7.4 kg at the 49th weight percentile</strong> and <strong>66.3 cm at the 50th height percentile</strong>.",
+         "As an example, a baby who weighs <strong>16 lb 5 oz</strong> can sit at the 49th weight percentile, and one who measures <strong>26 in</strong> long at the 50th height percentile."),
+        ("Log weight, height and head circumference and see them against the WHO band, with the percentile named.",
+         "Log weight, height and head circumference. Weight sits on the WHO band with its percentile; height and head on the curve come with Premium."),
+        ("Feed Flow compares the measurements with WHO growth references and keeps them beside your child's broader development history.</p><ul><li><strong>Weight-for-age:</strong> follow the recorded weight pattern and percentile.</li><li><strong>Length or height:</strong> keep growth measurements together over time.</li><li><strong>Head circumference:</strong> retain another important check-up measurement in context.</li><li><strong>Growth curves:</strong> explore longer history and trends beyond everyday logging.</li></ul>",
+         "Mark each one as taken at home or at the clinic. With Premium, height and head get their own WHO curves, and every weigh-in keeps its percentile.</p>"),
+        ("Your health professional may use a different national reference or interpret measurements alongside examination and history.",
+         "Your pediatrician may use a different chart, and reads a measurement alongside an exam and your baby's history."),
+        ("bring questions to your health nurse or pediatrician.", "bring questions to your pediatrician."),
+        ("<p>A Baby Report turns your own logged information into a clear PDF that can be printed or shared before a visit.</p>",
+         "<p>With Premium, the Baby Report turns what you logged into a clear PDF to print or share before a visit.</p>"),
+        ("Contact your pediatrician or local child health service if you are worried", "Call your pediatrician's office if you are worried"),
+    ],
+    "sleep-tracker": [
+        ("between 19:00 and 06:00", "between 7:00 PM and 6:00 AM"),
+        ("Open the log menu on the home screen and choose <strong>Sleep</strong>. It has a fixed place in the top row, next to Diaper and Health.</p>",
+         "Open the log menu and choose <strong>Sleep</strong>.</p>"),
+        ("<li><strong>Awake</strong> when they wake. The button is also on the Lock Screen and in the Dynamic Island, so you do not have to open the app with a baby on your arm.</li>",
+         "<li><strong>Woke up</strong> when they wake. On the Lock Screen the button says <strong>Awake</strong>, so you do not have to open the app with a baby on your arm.</li>"),
+        ("<li><strong>A feed and a sleep can run at the same time.</strong> A baby who falls asleep at the breast does not force you to choose.</li>", ""),
+        ("Since version 1.68.0 a night does not have to be cut into pieces. ", "A night does not have to be cut into pieces. "),
+        ("The night stays one sleep until you end it,", "The night stays one sleep until you tap <strong>End night</strong>,"),
+        ('a "Naps and nights" section for the person who follows up your baby.', 'a "Naps and nights" section to bring to your pediatrician.'),
+        (" Many parents told us they wanted one app instead of two, and a plain, honest sleep log beside the feeds was the part they were missing.", ""),
+    ],
+    "solids-allergens": [
+        ("<time>Yesterday · 12:10</time>", "<time>Yesterday · 12:10 PM</time>"), ("<time>Today · 08:40</time>", "<time>Today · 8:40 AM</time>"),
+        ("The allergen journey gives you an at-a-glance record of introductions across nine major allergen groups. The allergen ring shows how many of nine you have tried. Each allergen opens with its meals, last attempt and reaction flags, so a food tried last week does not disappear into a daily feed list.</p><ul><li>Keep egg, peanut, tree nut, cow's milk, soy, wheat, fish, shellfish and sesame records together.</li><li>See which foods have been tried and which have not.</li><li>Add a reaction marker and your own observation notes.</li><li>Bring the food and reaction timeline to a qualified health professional.</li></ul>",
+         "The allergen ring shows how many of the nine major allergens your baby has had: egg, peanut, tree nut, cow's milk, soy, wheat, fish, shellfish and sesame. With Premium, each allergen opens with its meals, when it was last tried and any reaction, so a food from last week does not get lost in the day's feeds.</p>"),
+        ("Follow local guidance and individualized advice, especially if", "Follow your pediatrician's advice, especially if"),
+        ("contact your pediatrician or local health service.", "contact your pediatrician."),
+        (" Guidance for families varies by country and individual circumstance.", ""),
+    ],
+    "diaper-tracker": [
+        ("<h2>Why midwives and lactation consultants ask about diapers</h2>", "<h2>Why wet diapers are the first thing asked about</h2>"),
+        ('In the first weeks, midwives and lactation consultants often follow "how is feeding going?" with "how many wet diapers a day?". Professionals we talk with told us the same thing: feeds without diapers is half the picture.',
+         'In the first weeks, "how is feeding going?" is often followed by "how many wet diapers a day?". Feeds without diapers are half the picture.'),
+        ("and your midwife, health nurse or pediatrician is the one to judge. If you log a pale, white or red stool, or blood, the app shows one calm line that it is worth showing to your doctor or midwife.",
+         "and your pediatrician is the one to judge. If you log a pale, white or red poop, blood, or a black poop after the first days, the app shows one calm line saying it is worth showing to your doctor."),
+        ("<li><strong>Baby, Health:</strong> today and the last seven days. The history shows the days as charts,",
+         "<li><strong>Baby, Health:</strong> today, and with Premium the last seven days as charts,"),
+        ("<li><strong>The report:</strong> a Diapers section,", "<li><strong>The report (Premium):</strong> a Diapers section,"),
+        ("on the first page, where a professional looks first.", "on the first page, where your pediatrician looks first."),
+    ],
+    "baby-health": [
+        ("<h2>Medicine records without dosing guesswork</h2>", "<h2>Medicine records: what was given, and when</h2>"),
+        ("This is especially useful when caregivers share responsibility or a clinician later asks what happened and when.",
+         "It helps when two caregivers share the doses, or when your pediatrician asks what was given and when."),
+        ("use your national program and health professional for that guidance.", "your pediatrician is the guide for that."),
+        ("and retain both events with their actual times.", "and keep both with their real times."),
+        ("<h2>Vitamin D drops and formula-label contributions</h2>", "<h2>Vitamin D from drops and from formula</h2>"),
+        ("with a health visitor, pharmacist or pediatrician.", "with your pediatrician or pharmacist."),
+        ("<p>Reports include feeding, diapers, sleep, growth, milestones, allergens and reactions.", "<p>The report, part of Premium, includes feeding, diapers, sleep, growth, milestones, allergens, reactions and your flags."),
+    ],
 }
+
+# Whole article sections cut on a landing page (round 4: promises no frame shows; they belong on their own pages). The cut
+# section's guide links move to the section named after the arrow, so no guide loses its link.
+ARTICLE_CUT_SECTIONS = {"formula-feeding": (["brands", "planning"], "countdown")}
 
 
 def store_link(slug, ppid=""):
-    # ppid stays empty until Apple assigns the custom product page id; the link works without it.
-    return f"{STORE_BASE}&ct={slug}&mt=8&ppid={ppid}"
+    # ppid is added only once Apple has assigned the custom product page id; the link works without it.
+    return f"{STORE_BASE}&ct={slug}&mt=8" + (f"&ppid={ppid}" if ppid else "")
 
 
 def comment(text):
     return f"<!-- UNVERIFIED: {text.replace('--', '- -')} -->"
 
 
-def img_tag(base, alt, first, h=780):
+def img_tag(base, alt, first, h=780, bg=""):
+    """Every frame sits in the same phone-shaped box (360:780), so a row never goes ragged. A shorter image is aligned to
+    the bottom of the box and fades in at its top over the box colour (bg, sampled from the image's top edge)."""
     prio = 'fetchpriority="high"' if first else 'loading="lazy"'
-    return (f'<img src="{base}-360.webp" srcset="{base}-360.webp 1x, {base}-720.webp 2x" width="360" height="{h}" style="aspect-ratio:360/{h}{';margin-top:auto' if h < 780 else ''}" '
-            f'{prio} decoding="async" alt="{escape(alt, quote=True)}">')
+    short = h < 780
+    box = f' lp-frame-short" style="background:{bg}' if short and bg else (" lp-frame-short" if short else "")
+    return (f'<div class="lp-frame{box}"><img src="{base}-360.webp" srcset="{base}-360.webp 1x, {base}-720.webp 2x" width="360" height="{h}" '
+            f'{prio} decoding="async" alt="{escape(alt, quote=True)}"></div>')
+
+
+def frame_exists(frame):
+    return bool(frame.get("img")) and (ROOT / (frame["img"].lstrip("/") + "-360.webp")).exists()
 
 
 def note_comment(text):
     return f"<!-- {text.replace('--', '- -')} -->"
 
 
-def shot(slug, i, frame):
+def shot(i, frame):
     note = comment(frame["unv"]) if frame.get("unv") else ""
     note += note_comment(frame["note"]) if frame.get("note") else ""
-    if frame.get("img"):
-        media = img_tag(frame["img"], frame["alt"], i == 0, frame.get("h", 780))
-    else:
-        # A deliberate placeholder until the frame is captured from the app: no file path or code on the page.
-        name = f"screens/landing/{slug}-{i + 1}"
-        media = (f'<div class="lp-ph" role="img" aria-label="Screenshot coming soon: {escape(frame["alt"], quote=True)}">'
-                 f'<span class="lp-ph-phone" aria-hidden="true"></span><span class="lp-ph-t">Screenshot coming soon</span>'
-                 f'<span class="lp-ph-d">{escape(frame["alt"])}</span></div>')
-        note = note_comment(f"OWED SCREENSHOT: /{name}-360.webp and -720.webp. App screen and state: {frame.get('frame', frame['alt'])}") + note
+    media = img_tag(frame["img"], frame["alt"], i == 0, frame.get("h", 780), frame.get("bg", ""))
     return f'<li>{note}<figure class="lp-shot">{media}<figcaption>{escape(frame["caption"])}</figcaption></figure></li>'
+
+
+def shot_row(page):
+    """The frames whose files exist, in data order. A slot whose file is not there yet stays in the data and is left out
+    of the page (no "coming soon" card); it appears on the next build once the file is in screens/landing/."""
+    shown = [f for f in page["heroes"] if frame_exists(f)]
+    owed = "".join(note_comment(f"OWED SCREENSHOT, slot left out until the file exists: {f.get('img') or '(no path)'}-360.webp and -720.webp. "
+                                f"App screen and state: {f.get('frame', f['alt'])}") for f in page["heroes"] if not frame_exists(f))
+    items = "".join(shot(i, f) for i, f in enumerate(shown))
+    dots = '<span class="on"></span>' + "<span></span>" * (len(shown) - 1)
+    return (f'{owed}<ul class="lp-shot-row lp-n{len(shown)}">{items}</ul>'
+            f'<div class="lp-dots" aria-hidden="true">{dots}</div>'), shown
+
+
+# Moves the dot under the frame row as the parent swipes (phone widths only; the dots are hidden on wide screens).
+DOTS_JS = ("<script>document.querySelectorAll('.lp-shot-row').forEach(function(r){var d=r.parentNode.querySelectorAll('.lp-dots span');"
+           "if(!d.length)return;r.addEventListener('scroll',function(){var w=r.scrollWidth-r.clientWidth,n=d.length,"
+           "k=w>0?Math.round(r.scrollLeft/w*(n-1)):0;d.forEach(function(s,i){s.className=i===k?'on':''})},{passive:true})});</script>")
+
+
+# Said once on every restored article (aside box): US words, no midwife or health nurse.
+ARTICLE_EDITS_ALL = [("replace your pediatrician, midwife, health nurse or lactation professional.",
+                      "replace your pediatrician, nurse or lactation consultant.")]
 
 
 def article_from(old_html, slug):
@@ -81,11 +168,31 @@ def article_from(old_html, slug):
     # US spelling on the US landing pages; the English source text (and the translation hashes built on it) stays as it is.
     for uk, us in US_SPELLING.items():
         layout = layout.replace(uk, us)
-    for old, new in ARTICLE_EDITS.get(slug, []):
+    if slug in ARTICLE_CUT_SECTIONS:
+        cut, keep = ARTICLE_CUT_SECTIONS[slug]
+        links = ""
+        for sid in cut:
+            m = re.search(rf'<section id="{sid}">.*?</section>\n?', layout, flags=re.S)
+            if not m:
+                raise SystemExit(f"landing {slug}: section to cut not found: {sid}")
+            links += "".join("<br>" + l for l in re.findall(r'<a class="text-link".*?</a>', m.group(0), flags=re.S))
+            layout = layout[:m.start()] + layout[m.end():]
+        m = re.search(rf'(<section id="{keep}">.*?)(</section>)', layout, flags=re.S)
+        layout = layout[:m.end(1)] + links + layout[m.end(1):]
+    for old, new in ARTICLE_EDITS_ALL + ARTICLE_EDITS.get(slug, []):
         if old not in layout:
             raise SystemExit(f"landing {slug}: article edit not found: {old[:50]}")
         layout = layout.replace(old, new)
     return layout
+
+
+def with_article_cta(layout, button):
+    """One download button after the first section of the long article."""
+    first = layout.find("</section>", layout.find('<article class="article-body">'))
+    if first == -1:
+        raise SystemExit("landing: article has no first section")
+    at = first + len("</section>")
+    return layout[:at] + f'<div class="lp-article-cta">{button}</div>' + layout[at:]
 
 
 def render(page, h):
@@ -95,10 +202,11 @@ def render(page, h):
     url = "https://tryfeedflow.app/" + slug
     link = store_link(slug, h["ppid"].get(slug, ""))
     btn = lambda: f'<a class="btn btn-primary" href="{link}" data-keep-ct>{h["icon"]("apple", "apple")}{t["download"]}</a>'
-    hero_img = next((f["img"] for f in page["heroes"] if f.get("img")), None)
+    shots, shown = shot_row(page)
+    hero_img = shown[0]["img"] if shown else None
+    crumb = page.get("crumb", page["eyebrow"])
     schema_page = {"slug": slug, "title": page["title"], "description": page["description"], "image": (hero_img + "-720.webp") if hero_img else "/og.png",
-                   "eyebrow": page["eyebrow"], "faqs": [(f["q"], f["a"]) for f in page["faqs"]], "related": page["related"], "date": DATE}
-    shots = "".join(shot(slug, i, f) for i, f in enumerate(page["heroes"]))
+                   "eyebrow": crumb, "faqs": [(f["q"], f["a"]) for f in page["faqs"]], "related": page["related"], "date": DATE}
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
         for i, b in enumerate(page["benefits"]))
@@ -112,7 +220,7 @@ def render(page, h):
     article = ""
     if h.get("article"):
         article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
-                   f'{escape(page["article_h"])}</h2></div>{h["article"]}</section>')
+                   f'{escape(page["article_h"])}</h2></div>{with_article_cta(h["article"], btn())}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
     return f'''<!DOCTYPE html>
 <html lang="en" data-theme="light"><head>
@@ -122,14 +230,14 @@ def render(page, h):
 {h["head_scripts"]}
 <link rel="icon" href="{h["favicon"]}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og}"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{h["schema"](schema_page)}</script></head><body><a class="skip-link" href="#main">{t['skip']}</a>{header}
-{page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="/">Feed Flow</a><span>/</span><span>{escape(page['eyebrow'])}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
-<section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap"><ul class="lp-shot-row">{shots}</ul></div></section>
+<script type="application/ld+json">{h["schema"](schema_page)}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
+{page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="/">Feed Flow</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
+<section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap">{shots}</div></section>
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
 <section class="lp-faq"><div class="wrap"><h2>{t['faq']}</h2><div class="faq-list">{faqs}</div></div></section>
 {article}
 <section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
-<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
+<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
 
 
 def build(helpers, existing):
