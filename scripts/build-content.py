@@ -350,7 +350,7 @@ def wordmark():
 # Every English page (generated or hand-edited, see sync_static_pages) gets this same header from here.
 DESKTOP_NAV = [("feeding", "/formula-feeding", "Feeding"), ("growth", "/growth-development", "Growth"), ("health", "/baby-health", "Health"), ("resources", "/resources", "Guides"), ("ambassador", "/ambassador", "Ambassadors")]
 MENU_GROUPS = [
-    ("Feeding", [("/formula-feeding", "Formula feeding"), ("/breastfeeding-pumping", "Breast & pumping"), ("/solids-allergens", "Solids & allergens"), ("/combo-feeding", "Combo feeding"), ("/bottle-countdown", "Bottle countdown"), ("/flowcast", "FlowCast")]),
+    ("Feeding", [("/formula-feeding", "Formula feeding"), ("/nursing-tracker", "Nursing tracker"), ("/pumping-tracker", "Pumping tracker"), ("/solids-allergens", "Solids & allergens"), ("/combo-feeding", "Combo feeding"), ("/bottle-countdown", "Bottle countdown"), ("/flowcast", "FlowCast")]),
     ("Growth & health", [("/growth-development", "Growth & development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
     ("Guides", [("/resources", "All guides"), ("/compare", "Compare apps"), ("/printable-feeding-log", "Printable feeding log"), ("/free-baby-feeding-tracker", "Free tracker")]),
     ("About & support", [("/questions", "Questions & answers"), ("/roadmap", "What's new & coming"), ("/for-professionals", "For professionals"), ("/support", "Support"), ("/help/sharing-sync", "Sync help"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("/privacy", "Privacy"), ("/terms", "Terms")]),
@@ -433,8 +433,10 @@ def footer(lang="en", twins=None):
         learn.insert(0, ("/" + conf["guides"]["slug"], conf["guides"]["label"]))
     if lang == "fr":
         learn = [FT_FR_CALC if url == "/tools/baby-growth-percentile-calculator" else (url, label) for url, label in learn]
+    # English: the nursing and pumping pages. Other languages keep "/breastfeeding-pumping", which their footer_map turns into their own page.
+    breast = [("/breastfeeding-pumping", "Breast &amp; pumping")] if conf or lang != "en" else [("/nursing-tracker", "Nursing tracker"), ("/pumping-tracker", "Pumping tracker")]
     columns = [
-        ("product", [("/formula-feeding", "Formula feeding"), ("/breastfeeding-pumping", "Breast &amp; pumping"), ("/solids-allergens", "Solids &amp; allergens"), ("/growth-development", "Growth &amp; development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/flowcast", "FlowCast"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
+        ("product", [("/formula-feeding", "Formula feeding")] + breast + [("/solids-allergens", "Solids &amp; allergens"), ("/growth-development", "Growth &amp; development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/flowcast", "FlowCast"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
         ("learn", learn),
         ("company", [("/questions", "Questions &amp; answers"), ("/roadmap", "What's new &amp; coming"), ("/for-professionals", "For professionals"), ("/support", "Support"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("https://apps.apple.com/app/id6782075454?action=write-review", "Leave a review"), ("/privacy", privacy), ("/terms", terms)]),
     ]
@@ -520,7 +522,7 @@ def render(page):
     store = APP_STORE if lang == "en" else APP_STORE.replace("ct=website_content", f"ct=website_{lang}")
     url = "https://tryfeedflow.app/" + page["slug"]
     conf = CONFIG.get(lang)
-    en_twin = "/" + page["translation_of"] if (html_lang == "fr" or conf) and page.get("translation_of") else "/"
+    en_twin = "/" + _lang_pages.EN_MOVED.get(page["translation_of"], page["translation_of"]) if (html_lang == "fr" or conf) and page.get("translation_of") else "/"
     twins = page.get("twins") or ({"en": en_twin, "fr": "/" + page["slug"]} if en_twin != "/" else {"es": page["es_twin"]} if page.get("es_twin") else None)
     hreflang = "".join(f'<link rel="alternate" hreflang="{code}" href="{href}">' for code, href in page.get("hreflang", []))
     faqs = ""
@@ -679,6 +681,9 @@ for item in PAGES:
     target.parent.mkdir(parents=True, exist_ok=True)
     _html = render(item)
     _ui = item.get("ui", item.get("lang", "en"))
+    if _ui == "en":  # English links to a moved page go straight to its new address (the old one is a 301)
+        for _old, _new in _lang_pages.EN_MOVED.items():
+            _html = _html.replace(f'href="/{_old}"', f'href="/{_new}"')
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
 
