@@ -11,9 +11,14 @@ import re
 from html import escape
 from pathlib import Path
 
+from lang_pages import EN_MOVED
+
 ROOT = Path(__file__).resolve().parents[1]
 STORE_BASE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045"
 DATE = "2026-12-25"
+
+
+US_SPELLING = {"programme": "program"}  # the only UK spelling left in the six restored articles (checked 2026-12-25)
 
 
 def store_link(slug, ppid=""):
@@ -31,16 +36,40 @@ def img_tag(base, alt, first):
             f'{prio} decoding="async" alt="{escape(alt, quote=True)}">')
 
 
+def note_comment(text):
+    return f"<!-- {text.replace('--', '- -')} -->"
+
+
 def shot(slug, i, frame):
     note = comment(frame["unv"]) if frame.get("unv") else ""
+    note += note_comment(frame["note"]) if frame.get("note") else ""
     if frame.get("img"):
         media = img_tag(frame["img"], frame["alt"], i == 0)
     else:
+        # A deliberate placeholder until the frame is captured from the app: no file path or code on the page.
         name = f"screens/landing/{slug}-{i + 1}"
-        media = (f'<div class="lp-ph" role="img" aria-label="{escape(frame["alt"], quote=True)}"><span>Screenshot to come</span>'
-                 f'<code>{name}-360.webp</code></div>')
-        note = f"<!-- OWED SCREENSHOT: /{name}-360.webp and -720.webp ({escape(frame['alt'])}) -->" + note
+        media = (f'<div class="lp-ph" role="img" aria-label="Screenshot coming soon: {escape(frame["alt"], quote=True)}">'
+                 f'<span class="lp-ph-phone" aria-hidden="true"></span><span class="lp-ph-t">Screenshot coming soon</span>'
+                 f'<span class="lp-ph-d">{escape(frame["alt"])}</span></div>')
+        note = note_comment(f"OWED SCREENSHOT: /{name}-360.webp and -720.webp. App screen and state: {frame.get('frame', frame['alt'])}") + note
     return f'<li>{note}<figure class="lp-shot">{media}<figcaption>{escape(frame["caption"])}</figcaption></figure></li>'
+
+
+def article_from(old_html, slug):
+    """The long article of the page this landing page replaced (article and aside, as the normal build wrote it a moment ago),
+    without its FAQ block: the landing page has its own FAQ and the only FAQ structured data."""
+    start = old_html.find('<div class="wrap content-layout">')
+    if start == -1:
+        raise SystemExit(f"landing {slug}: no article in the freshly built page; the normal build must write it first")
+    end = old_html.find("</aside></div>", start)
+    layout = old_html[start:end + len("</aside></div>")]
+    faq = layout.find('<section id="faq">')
+    if faq != -1:
+        layout = layout[:faq] + layout[layout.find("</section>", faq) + len("</section>"):]
+    # US spelling on the US landing pages; the English source text (and the translation hashes built on it) stays as it is.
+    for uk, us in US_SPELLING.items():
+        layout = layout.replace(uk, us)
+    return layout
 
 
 def render(page, h):
@@ -64,6 +93,10 @@ def render(page, h):
     header = h["header"](page["active"], "en", "/")
     # The header store buttons belong to this page's campaign too.
     header = re.sub(r'href="https://apps\.apple\.com/[^"]*"', f'href="{link}" data-keep-ct', header)
+    article = ""
+    if h.get("article"):
+        article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
+                   f'{escape(page["article_h"])}</h2></div>{h["article"]}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
     return f'''<!DOCTYPE html>
 <html lang="en" data-theme="light"><head>
@@ -78,7 +111,8 @@ def render(page, h):
 <section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap"><ul class="lp-shot-row">{shots}</ul></div></section>
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
 <section class="lp-faq"><div class="wrap"><h2>{t['faq']}</h2><div class="faq-list">{faqs}</div></div></section>
-<section class="related-section"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
+{article}
+<section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
 <section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
 
 
@@ -90,10 +124,14 @@ def build(helpers, existing):
     favicon = re.search(r'<link rel="icon" href="([^"]*)">', ref).group(1)
     helpers = dict(helpers, ppid=data.get("ppid", {}), head_scripts=head_scripts, favicon=favicon)
     written = []
+    moved_to = {new: old for old, new in EN_MOVED.items()}
     for page in data["pages"]:
-        old = existing.get(page["slug"], {})
-        out = ROOT / (page["slug"] + ".html")
-        out.write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []))), encoding="utf-8")
+        slug = page["slug"]
+        # A new page that takes over a moved English page also takes over its language versions (hreflang).
+        old = existing.get(slug) or existing.get(moved_to.get(slug, ""), {})
+        out = ROOT / (slug + ".html")
+        article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") else ""
+        out.write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), article=article)), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
     # New slugs need sitemap and llms.txt lines (sync_article_discovery leaves unknown lines alone).
@@ -107,6 +145,8 @@ def build(helpers, existing):
             at = text.find(anchor)
             at = text.rfind("\n", 0, at) + 1 if at != -1 else text.rfind("</urlset>")
             text = text[:at] + line + text[at:]
+    for old_slug in EN_MOVED:  # a moved page is a redirect now: not in the sitemap
+        text = re.sub(rf"  <url><loc>https://tryfeedflow\.app/{re.escape(old_slug)}</loc>.*\n", "", text)
     sitemap.write_text(text, encoding="utf-8")
     llms = ROOT / "llms.txt"
     lines = llms.read_text(encoding="utf-8").split("\n")
@@ -114,5 +154,6 @@ def build(helpers, existing):
         if not any(l.endswith(f"tryfeedflow.app/{p['slug']}") for l in lines):
             at = next(i for i, l in enumerate(lines) if l.startswith("- Formula feeding and brands:")) + 1
             lines.insert(at, f"- {p['title'].rsplit(' | ', 1)[0]}: https://tryfeedflow.app/{p['slug']}")
+    lines = [l for l in lines if not any(l.endswith(f"tryfeedflow.app/{old_slug}") for old_slug in EN_MOVED)]
     llms.write_text("\n".join(lines), encoding="utf-8")
     return written

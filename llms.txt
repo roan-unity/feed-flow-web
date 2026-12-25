@@ -84,7 +84,6 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - Formula feeding and brands: https://tryfeedflow.app/formula-feeding
 - Pumping Tracker: Log Every Session: https://tryfeedflow.app/pumping-tracker
 - Nursing Tracker: Time Each Side With One Tap: https://tryfeedflow.app/nursing-tracker
-- Breastfeeding, pumping and mixed feeding: https://tryfeedflow.app/breastfeeding-pumping
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
 - WHO growth and development: https://tryfeedflow.app/growth-development
 - Medicines, vaccines and health: https://tryfeedflow.app/baby-health

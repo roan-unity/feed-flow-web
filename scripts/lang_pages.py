@@ -25,6 +25,9 @@ _SVG = '<svg class="icon"'
 ROOT = Path(__file__).resolve().parents[1]
 
 
+# English pages that moved (a 301 in _redirects): their language versions point their English alternate at the new page.
+EN_MOVED = {"breastfeeding-pumping": "nursing-tracker"}
+
 _MANIFESTS = {}
 _SIZES = {}
 SCREEN_STATS = defaultdict(lambda: [0, 0])  # lang slug -> [localized refs, English fallbacks]
@@ -258,8 +261,9 @@ def link_versions(pages_en, builds):
     order = list(i18n.LANGS)
     for en_slug, langs in versions.items():
         en = by_slug.get(en_slug)
-        marks = [("en", f"{SITE}/{en_slug}")] + [(cfg(l)["hreflang"], f"{SITE}/{langs[l]['slug']}") for l in order if l in langs] + [("x-default", f"{SITE}/{en_slug}")]
-        twins = {"en": "/" + en_slug, **{cfg(l)["hreflang"]: "/" + langs[l]["slug"] for l in order if l in langs}}
+        en_url = EN_MOVED.get(en_slug, en_slug)
+        marks = [("en", f"{SITE}/{en_url}")] + [(cfg(l)["hreflang"], f"{SITE}/{langs[l]['slug']}") for l in order if l in langs] + [("x-default", f"{SITE}/{en_url}")]
+        twins = {"en": "/" + en_url, **{cfg(l)["hreflang"]: "/" + langs[l]["slug"] for l in order if l in langs}}
         if en is not None:
             en["hreflang"], en["twins"] = marks, twins
         for page in langs.values():
