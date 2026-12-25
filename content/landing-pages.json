@@ -93,15 +93,19 @@
     },
     {
      "img": "/screens/landing/pumping-2",
+     "h": 697,
+     "bg": "#10282c",
      "caption": "Each session in the day's journal",
-     "alt": "The day's journal with a Pumped section: the day's ounces and sessions, with the left and right amounts on one of them, above the day's feeds.",
-     "frame": "A Today or Home day with two or three pumping sessions on the timeline beside feeds"
+     "alt": "The day's journal: 4.5 oz in bottles, 4 feeds and 44 minutes nursed, then a Pumped section with 5 oz in 2 sessions, 2 oz and 3 oz, the second with its left and right amounts, above the day's feeds.",
+     "frame": "Journal day with two pumping sessions; same seed as frame 3"
     },
     {
      "img": "/screens/landing/pumping-3",
-     "caption": "Pumped milk gets its own countdown",
-     "alt": "The Home screen with a Pumped Milk bottle counting down from the window you set, the ounces taken, and buttons to log and keep the bottle or log and finish.",
-     "frame": "Pumped milk bottle with its countdown (pin `PumpedWindowCaptureTests`)"
+     "h": 470,
+     "bg": "#1f4d55",
+     "caption": "On Today, each session sits beside the feeds",
+     "alt": "The top of Home with the day's 4.5 oz and 44 minutes, and the Today list: Pumped 2:10 PM 2 oz, a Wet diaper, a Nap, and Pumped 12:50 PM 3 oz.",
+     "frame": "Home with the two pumping sessions on the Today list; same seed as frame 2"
     }
    ],
    "benefits": [
@@ -167,15 +171,11 @@
     },
     {
      "img": "/screens/landing/formula-2",
-     "caption": "An hour on: the window has run out, one tap logs it",
-     "alt": "The same bottle an hour on: Started 1 hr 5 min ago, 0:00 on the ring, and one button that logs the ounces taken.",
-     "frame": "Same bottle, window run out"
-    },
-    {
-     "img": "/screens/landing/formula-3",
-     "caption": "A day of bottles, added up",
-     "alt": "The Journal for one day: the ounces in bottles, the number of feeds and the longest and average gap, with each formula bottle listed with its time and ounces.",
-     "frame": "Window setting at larger text size"
+     "h": 461,
+     "bg": "#10282c",
+     "caption": "The Journal adds the day up",
+     "alt": "The Journal for one day: 15.5 oz in bottles, 5 feeds and 15 minutes nursed, with the longest and average gap.",
+     "frame": "Journal top, same day as frame 1"
     }
    ],
    "benefits": [
@@ -189,7 +189,7 @@
     },
     {
      "h": "The day adds up",
-     "p": "The Journal totals each day: the ounces in bottles, the number of feeds and the gaps between them, with every bottle listed by time and ounces."
+     "p": "The Journal totals each day: the ounces in bottles, the number of feeds and the gaps between them."
     }
    ],
    "faqs": [
@@ -245,20 +245,16 @@
     {
      "img": "/screens/landing/solids-2",
      "caption": "Lunch: the foods, and how much",
-     "alt": "A live meal titled Lunch, started 12:08 PM, with Apple, Egg, Sweet potato and Avocado added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
+     "alt": "A live meal titled Lunch, started 12:08 PM, with Apple, Avocado, Sweet potato and Banana added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
      "frame": "Live solids meal with food chips (clean pass D5: a seed with one chip row in view)"
     },
     {
      "img": "/screens/landing/solids-1",
-     "caption": "Allergen progress, each with its first date. The count is free; the full grid is part of Premium",
+     "h": 606,
+     "bg": "#10282c",
+     "caption": "Each allergen, with its first date. Full grid with Premium",
      "alt": "The Solids journal's Allergen progress card, 6 of 9 introduced: Milk, Egg, Peanut, Soy, Wheat and Sesame each with a first date and number of tastings, Tree nut, Fish and Shellfish not tried yet, and a Log reaction button.",
-     "frame": "Allergen journey, Premium per-allergen view (example baby). A free parent sees the ring and \"6 of 9 introduced\" only; a free-ring frame would replace this later"
-    },
-    {
-     "img": "/screens/landing/solids-3",
-     "caption": "A reaction, as you wrote it down",
-     "alt": "A saved reaction: Rash / hives marked Mild, showed at 1:10 PM and passed at 6:30 PM, a note about a few pink spots, Egg as the food the parent wonders about, and a place to add a photo.",
-     "frame": "Reaction detail screen with a photo (pin `-uitestOpenReaction`, `AllergensTier1CaptureTests.testCapture_allergensReactionDetail`)"
+     "frame": "Allergen card, cropped above Tastings & variety"
     }
    ],
    "benefits": [
@@ -272,7 +268,7 @@
     },
     {
      "h": "Photos on the reaction",
-     "p": "Add up to five photos at a time to a saved reaction. They stay on the phone that took them."
+     "p": "Write down a reaction with when it showed, when it passed and a note, and add up to five photos at a time. They stay on the phone that took them."
     }
    ],
    "faqs": [
@@ -490,21 +486,27 @@
    "heroes": [
     {
      "img": "/screens/landing/growth-1",
+     "h": 321,
+     "bg": "#2b6863",
      "caption": "Weigh-ins on the WHO curve, in pounds",
-     "alt": "The Growth tab for Theo: the latest weigh-in with its percentile, and his weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile.",
-     "frame": "WHO weight card on Baby, Growth with the percentile sentence (the Baby tab card, never the Analytics 7-day strip, which has no WHO band for a free parent)"
+     "alt": "The weight card on the Growth tab: the latest weigh-in on Dec 18 at the 63rd percentile, and the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile.",
+     "frame": "Weight card cropped below its title"
     },
     {
      "img": "/screens/landing/growth-2",
-     "caption": "Log a weight in pounds and ounces",
-     "alt": "The Log Weight sheet with 14 lb 8 oz entered, Home or Clinic as who took the reading, a comment box and the Save measurement button.",
-     "frame": "Log Weight sheet"
+     "h": 627,
+     "bg": "#10282c",
+     "caption": "Every weigh-in, in pounds and ounces",
+     "alt": "Weight history: five weigh-ins from birth at 7 lb 10 oz to Dec 18 at 14 lb 8 oz, each with its date, age and where it was taken, and a line of the weigh-ins below.",
+     "frame": "Weight history sheet"
     },
     {
      "img": "/screens/landing/growth-3",
+     "h": 654,
+     "bg": "#10282c",
      "caption": "Milestones, with your own moments added",
      "alt": "The Milestones tab: the moments captured, the latest one, the next one coming up, an Add your own moment row, and the first days checked off with a note.",
-     "frame": "Milestones list (pin `-uitestMilestonesIntroSeen`)"
+     "frame": "Milestones, cropped above the cut row"
     }
    ],
    "benefits": [
@@ -573,34 +575,32 @@
    "use": "health",
    "eyebrow": "Health and feeding tracker",
    "title": "Baby Health Tracker: Flag What to Ask | Feed Flow!",
-   "description": "Swipe any entry to the right to flag it for your next visit. Keep flags, vaccines, sick days and reactions on one timeline, beside every feed.",
+   "description": "Flag anything you log, and follow up when you're ready. Keep flags, vaccines, sick days and reactions on one timeline, beside every feed.",
    "h1": "Baby health tracker: flag what to ask your pediatrician",
-   "hero": "Swipe any entry to the right and tap Flag concern, so what you want to ask about waits in one list. Vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
+   "hero": "Never lose track of what matters. Flag anything you log. Follow up when you're ready. Vaccines, sick days and reactions sit on one timeline, beside every feed, diaper and sleep.",
    "article_h": "More about health records",
    "heroes": [
     {
      "img": "/screens/landing/health-1",
-     "caption": "Swipe right: Flag concern or Add a comment",
-     "alt": "The Today list with a Nursing entry swiped to the right, showing Flag concern and Add a comment buttons beside it.",
-     "frame": "Today list, one entry swiped right"
+     "h": 609,
+     "bg": "#144650",
+     "caption": "Flag an entry, with a note and a topic",
+     "alt": "The comment sheet on a diaper entry: the note 'Ask about this at the next visit.', topic chips from Symptom to Other, Add tags, and the Flag button switched on.",
+     "frame": "Comment sheet with the flag on"
     },
     {
      "img": "/screens/landing/health-2",
-     "caption": "Flagged concerns, filtered by topic",
-     "alt": "The Flagged concerns list with six topic chips (Symptom, Reaction, Behavior, Feeding, Sleep, Diaper) and All, and the flagged entries, diapers, bottles and a sleep, some with the parent's own note.",
-     "frame": "\"Flagged concerns\" list under Baby, Health"
-    },
-    {
-     "img": "/screens/landing/health-3",
-     "caption": "Sick days, a vaccine and medicine given, dated",
-     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19, and under Medicine and vaccines a DTaP entry for Dec 22 and two medicine entries dated Dec 19 and Dec 18.",
-     "frame": "Health tab: sick spells, medicine and vaccines"
+     "h": 700,
+     "bg": "#10282c",
+     "caption": "Sick days and a vaccine, dated",
+     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19, a DTaP entry for Dec 22 under Medicine and vaccines, and the diaper counts, 4 wet and 1 dirty today.",
+     "frame": "Health tab"
     }
    ],
    "benefits": [
     {
      "h": "Remember what to ask",
-     "p": "A rash, a short night, an odd diaper, a question for the visit. Flag it with a swipe, or with the switch when you write a comment, and it waits for your visit."
+     "p": "A rash, a short night, an odd diaper, a question for the visit. Flag it with a swipe, or with the switch when you write a comment, and it waits until you're ready to follow up."
     },
     {
      "h": "Filter by what it was about",
