@@ -15,19 +15,19 @@
     {
      "img": "/screens/landing/nursing-1",
      "caption": "Nursing timer, one ring per side",
-     "alt": "The nursing timer with one ring for each side.",
+     "alt": "The nursing timer with one ring for each side: 06:32 on Left, 04:10 on Right, a total of 10:42, and Pause and Finish nursing buttons.",
      "frame": "Nursing live screen with sides tracked, two rings (seed sides ON; after the hero clean pass Both sits in a menu)"
     },
     {
      "img": "/screens/landing/nursing-2",
      "caption": "Paused, with the time it stopped",
-     "alt": "A paused nursing session with the pause mark.",
+     "alt": "A paused nursing session: one ring at 10:00, Paused 3:18 PM, with Resume and Finish nursing buttons.",
      "frame": "Paused nursing with the pause mark (\"Paused 14:32\")"
     },
     {
      "img": "/screens/landing/nursing-3",
-     "caption": "The day's journal: 4 feeds, 44m nursed",
-     "alt": "The journal for Theo's day 97: 4.5 oz in bottles, 4 feeds and 44 minutes nursed, with the longest and average gap.",
+     "caption": "The day's journal: 4 feeds, 54 min nursed",
+     "alt": "The journal for Theo's day 191: no bottles, 4 feeds and 54 minutes nursed, the longest and average gap, and the day's nursing sessions with the gap between each.",
      "frame": "Today's nursing card with a minutes band, so minutes are the hero and the feed count rides as text (or the Home rail \"<n> min nursed\")"
     }
    ],
@@ -41,8 +41,8 @@
      "p": "A burp, a diaper, the doorbell. Pause the timer, then pick up where you left off. Paused time is left out."
     },
     {
-     "h": "Mixed feeding reads as one day",
-     "p": "Bottles of pumped milk or formula go in the same menu. The day's milk total counts nursing as an estimate, next to the bottles."
+     "h": "The whole day in one list",
+     "p": "Minutes, feeds and the gaps between them sit in the day's journal. Bottles of pumped milk or formula go in the same menu, and the day's milk total counts nursing as an estimate, next to the bottles."
     }
    ],
    "faqs": [
@@ -88,19 +88,19 @@
     {
      "img": "/screens/landing/pumping-1",
      "caption": "Drag the bottle, or tap +0.5, +1 or +2 oz",
-     "alt": "The pumping screen: 3.5 oz in the bottle, quick amounts of +0.5, +1 and +2 oz, and the session timer.",
+     "alt": "The pumping screen: a session timer at 10:42, 3.5 oz in the bottle you can drag, and quick amounts of +0.5, +1 and +2 oz.",
      "frame": "Pump live screen with the bottle filling (choose sides on or off deliberately; the clean pass moves the switch)"
     },
     {
      "img": "/screens/landing/pumping-2",
-     "caption": "Two sessions and 7 oz in the day's journal",
-     "alt": "The day's journal with two pumping sessions, 7 oz in all with left and right amounts, above the day's feeds.",
+     "caption": "Two sessions and 5 oz in the day's journal",
+     "alt": "The day's journal with a Pumped section: 5 oz in 2 sessions, 2 oz and 3 oz, with the left and right amounts on one of them, above the day's feeds.",
      "frame": "A Today or Home day with two or three pumping sessions on the timeline beside feeds"
     },
     {
      "img": "/screens/landing/pumping-3",
      "caption": "Pumped milk gets its own countdown",
-     "alt": "The Home screen with a bottle of pumped milk counting down from 120m left, above the day's feeds.",
+     "alt": "The Home screen with a Pumped Milk bottle counting down from 2 hr left, 2 oz taken, and buttons to log and keep the bottle or log and finish.",
      "frame": "Pumped milk bottle with its countdown (pin `PumpedWindowCaptureTests`)"
     }
    ],
@@ -110,12 +110,12 @@
      "p": "Log one number, or turn on left and right and each side keeps its own amount. Pause the timer when you need to."
     },
     {
-     "h": "Pumped milk keeps its own clock",
-     "p": "Make a bottle of pumped milk and it counts down from the window you set: two hours unless you change it in Settings."
+     "h": "Every session in the journal",
+     "p": "Each session shows its ounces, and left and right when you log them. Wrong time or wrong side? Tap the session afterwards to change it, or delete it."
     },
     {
-     "h": "A session you can still fix",
-     "p": "Wrong time or wrong side? Tap the session afterwards to change it, or delete it."
+     "h": "Pumped milk keeps its own clock",
+     "p": "Make a bottle of pumped milk and it counts down from the window you set: two hours unless you change it in Settings."
     }
    ],
    "faqs": [
@@ -154,44 +154,42 @@
    "use": "formula and bottle",
    "eyebrow": "Formula, feeding and health tracker",
    "title": "Formula and Bottle Tracker With Bottle Timer | Feed Flow!",
-   "description": "Make a bottle and a countdown starts, in the app and on your Lock Screen. Pick the formula you use and log every ounce with one hand.",
+   "description": "Make a bottle and a countdown starts, with the time left and the ounces taken. Log every ounce with one hand.",
    "h1": "Baby formula tracker with a bottle countdown",
-   "hero": "Make a bottle and a countdown starts, in the app and on your Lock Screen. When it runs out, tap Finish to log the bottle, or Set amount to say how much was taken.",
+   "hero": "Make a bottle and a countdown starts, with the time left and the ounces taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
    "article_h": "More about formula and bottle feeding",
    "heroes": [
     {
      "img": "/screens/landing/formula-1",
      "caption": "Time left, ounces taken, log or finish",
-     "alt": "The Home screen with a live formula bottle: the countdown ring at 60m left, 2.5 oz taken, and buttons to log and keep the bottle or log and finish.",
+     "alt": "The Home screen with a live formula bottle: the countdown ring at 1 hr left, 2.5 oz taken with 2.75 oz left, and buttons to log and keep the bottle or log and finish.",
      "frame": "Live bottle with the amount slider and countdown"
     },
     {
-     "img": "/screens/formula/02-lock-screen",
-     "caption": "Time left and ounces, on the Lock Screen",
-     "alt": "An iPhone Lock Screen with the bottle countdown showing time left and ounces taken.",
-     "frame": "Lock Screen countdown"
+     "img": "/screens/landing/formula-2",
+     "caption": "When your window runs out: Log 2.5 oz",
+     "alt": "The same bottle after the window you set has run out: 0:00 on the ring and one button, Log 2.5 oz.",
+     "frame": "Same bottle, window run out"
     },
     {
      "img": "/screens/landing/formula-3",
      "caption": "Your window: 1, 2 or 3 hours",
-     "alt": "Settings, Safe window: discard prepared formula after 1, 2 or 3 hours, and a pumped milk bottle window of 1, 2 or 4 hours.",
-     "frame": "Live bottle with a picked formula at the top (\"Our formula\"); a better frame later: the formula picker (\"Find the formula you use\")",
-     "h": 466,
-     "bg": "#0e3137"
+     "alt": "The window setting: discard prepared formula after 1, 2 or 3 hours, and a pumped milk bottle window of 1, 2 or 4 hours, counting from when the bottle is started.",
+     "frame": "Window setting at larger text size"
     }
    ],
    "benefits": [
     {
      "h": "A countdown from the moment you mix it",
-     "p": "You set how long the window is, for formula and for pumped milk. Change it any time in Settings."
+     "p": "The ring counts down your window and shows the ounces taken so far, so you see where the bottle stands at a glance."
     },
     {
-     "h": "Finish it from the Lock Screen",
-     "p": "When the window ends, the Lock Screen shows Finish. Tap it and the bottle is logged at the amount already set, no unlocking. Set amount opens the app instead."
+     "h": "When the window runs out, you see it",
+     "p": "The ring reaches 0:00 and one button logs the ounces taken so far, here 2.5 oz. Change the amount first if your baby took more or less."
     },
     {
-     "h": "Pick your formula once",
-     "p": "Find the formula you use, or add your own from its label. Each bottle you log keeps the formula you picked."
+     "h": "You set the window",
+     "p": "One, 2 or 3 hours for formula, 1, 2 or 4 for pumped milk. Change it any time in Settings. It counts from when the bottle is started."
     }
    ],
    "faqs": [
@@ -201,7 +199,7 @@
     },
     {
      "q": "Does it work in ounces?",
-     "a": "Yes. Choose ounces in Settings and the slider moves in half ounces, the way bottles are marked. You can pick quarter ounces under Amounts. Totals and the Lock Screen follow the same unit.",
+     "a": "Yes. Choose ounces in Settings and the slider moves in half ounces, the way bottles are marked. You can pick quarter ounces under Amounts. Totals follow the same unit.",
      "unv": "Half-ounce slider step in imperial, quarter ounce as a Settings choice: verified in code at tag v1.68.2-build.393 (DataModels.swift:1711-1725, SettingsFeedingSections.swift:250-256); not seen on a device or a 1.68.2 frame."
     },
     {
@@ -225,7 +223,7 @@
    ],
    "crumb": "Formula and bottle tracker",
    "article": {
-    "h": "Bottles, countdowns and the Lock Screen",
+    "h": "Bottles and countdowns",
     "html": "<p>Log what you made and what your baby took, in ounces. Formula and pumped milk bottles sit beside nursing and pumping.</p><p>The countdown runs from when you make the bottle: one hour for formula and two for pumped milk, until you change it in Settings. It is a memory aid, not a sensor. Set the window by the formula label and your pediatrician.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Formula preparation and storage ARROW</a><br><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">How much formula by age ARROW</a><br><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">How paced bottle feeding works ARROW</a><br><a class=\"text-link\" href=\"/guides/switching-formula\">How to switch baby formula ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
@@ -235,7 +233,7 @@
   },
   {
    "slug": "solids-allergens",
-   "active": "health",
+   "active": "feeding",
    "use": "solids and allergens",
    "eyebrow": "Solids, feeding and health tracker",
    "title": "Baby Food and Allergen Tracker | Feed Flow!",
@@ -245,38 +243,36 @@
    "article_h": "More about solids and allergens",
    "heroes": [
     {
-     "img": "/screens/landing/solids-1",
-     "caption": "Nine allergens with Premium: 6 tried so far",
-     "alt": "The Premium allergen view, 6 of 9 introduced: cow's milk, egg, peanut, soy, wheat and sesame tried, tree nut, fish and shellfish not yet. The free app shows the count.",
-     "frame": "Allergen journey, Premium per-allergen view (example baby). A free parent sees the ring and \"6 of 9 introduced\" only; a free-ring frame would replace this later"
-    },
-    {
      "img": "/screens/landing/solids-2",
-     "caption": "Lunch: four foods and how much",
-     "alt": "A live lunch with apple, egg, sweet potato and avocado, and how much in total: a taste, a little, medium or a lot.",
+     "caption": "A snack: the foods, and how much",
+     "alt": "A live meal titled Snack, started 3:08 PM, with Apple, Egg, Sweet potato and Avocado added and a fifth food partly in view, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
      "frame": "Live solids meal with food chips (clean pass D5: a seed with one chip row in view)"
     },
     {
+     "img": "/screens/landing/solids-1",
+     "caption": "6 of 9 met. The count is free, the full grid is part of Premium",
+     "alt": "The Solids journal showing Allergen progress, 6 of 9 introduced. The grid of allergens is blurred behind an Unlock button, and below it a logged egg reaction, marked mild.",
+     "frame": "Allergen journey, Premium per-allergen view (example baby). A free parent sees the ring and \"6 of 9 introduced\" only; a free-ring frame would replace this later"
+    },
+    {
      "img": "/screens/landing/solids-3",
-     "caption": "A reaction: what, how strong, when it passed",
-     "alt": "A logged reaction showing what was noticed, when it started and when it passed.",
-     "frame": "Reaction detail screen with a photo (pin `-uitestOpenReaction`, `AllergensTier1CaptureTests.testCapture_allergensReactionDetail`)",
-     "h": 532,
-     "bg": "#193f45"
+     "caption": "A reaction: what, when it showed, when it passed",
+     "alt": "A logged reaction: spit-up marked mild, showed Dec 13 at 2:55 PM, passed Dec 14 at 2:55 PM, with a note about the yogurt, the milk allergen suspected, and a place to add a photo.",
+     "frame": "Reaction detail screen with a photo (pin `-uitestOpenReaction`, `AllergensTier1CaptureTests.testCapture_allergensReactionDetail`)"
     }
    ],
    "benefits": [
-    {
-     "h": "Each allergen, its own history",
-     "p": "With Premium, each allergen lists its meals, when it was last tried and any reaction. The ring and count are free."
-    },
     {
      "h": "Foods that aren't on the list",
      "p": "Type your own food and it's saved with the meal. A food you type doesn't count toward the allergens."
     },
     {
+     "h": "Each allergen, its own history",
+     "p": "Each allergen lists its meals, when it was last tried and any reaction. The ring and the count show how many you have met."
+    },
+    {
      "h": "Photos on the reaction",
-     "p": "Add up to five photos at a time to a saved reaction. They stay on the phone that took them. Your first reaction is free; more come with Premium."
+     "p": "Add up to five photos at a time to a saved reaction. They stay on the phone that took them."
     }
    ],
    "faqs": [
@@ -310,7 +306,7 @@
    "crumb": "Solids and allergens tracker",
    "article": {
     "h": "A food and a reaction, a day apart",
-    "html": "<p>Egg goes in with Monday's lunch. On Tuesday morning you note a rash. Each keeps its own time, so when you bring it up with your pediatrician, the order is there.</p><p>An order in time alone doesn't show that a food caused anything. Another food, a cold or dry skin can overlap. Feed Flow keeps the diary; your pediatrician reads it.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">How to keep an allergen reaction diary ARROW</a>",
+    "html": "<p>Yogurt goes in with a meal. That afternoon you note a bit of extra spit-up, mark it mild, and the next day you mark it passed. Each keeps its own time, so when you bring it up with your pediatrician, the order is there.</p><p>An order in time alone doesn't show that a food caused anything. Another food, a cold or dry skin can overlap. Feed Flow keeps the diary; your pediatrician reads it.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">How to keep an allergen reaction diary ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
