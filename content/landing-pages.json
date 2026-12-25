@@ -244,8 +244,8 @@
    "heroes": [
     {
      "img": "/screens/landing/solids-2",
-     "caption": "A snack: the foods, and how much",
-     "alt": "A live meal titled Snack, started 3:08 PM, with Apple, Egg, Sweet potato and Avocado added and a fifth food partly in view, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
+     "caption": "Lunch: the foods, and how much",
+     "alt": "A live meal titled Lunch, started 12:08 PM, with Apple, Egg, Sweet potato and Avocado added, and how much in total: a taste, a little, medium or a lot, with medium chosen.",
      "frame": "Live solids meal with food chips (clean pass D5: a seed with one chip row in view)"
     },
     {
@@ -326,20 +326,20 @@
    "heroes": [
     {
      "img": "/screens/landing/sleep-1",
-     "caption": "Time asleep, counting under a night sky",
-     "alt": "The sleep screen at night: the time asleep counting, the night drawn as an arc, and the Woke up and End night buttons.",
+     "caption": "Time asleep, counting since 7:58 PM",
+     "alt": "The sleep screen at night: Time asleep counting, the night drawn as an arc from 7:58 PM, and the Woke up and End night buttons.",
      "frame": "Sleep live view, night sky, time asleep counting"
     },
     {
      "img": "/screens/landing/sleep-2",
      "caption": "Woke up, then Asleep again",
-     "alt": "The same night after pressing Woke up: the time awake, the time asleep tonight, and the Asleep again and End night buttons.",
+     "alt": "The same night after pressing Woke up: Awake at 0 min, the time asleep tonight, and the Asleep again and End night buttons.",
      "frame": "A night with wakings, open as an arc"
     },
     {
      "img": "/screens/landing/sleep-3",
-     "caption": "The day's timeline: night and naps behind the feeds",
-     "alt": "Theo's Today timeline: last night from 7:58 PM to 6:30 AM and two naps drawn as bands, with the day's nursing sessions beside them.",
+     "caption": "The day's timeline: the night and two naps behind the feeds",
+     "alt": "Theo's Today timeline at 9:30 PM: two naps and the night running since 7:58 PM drawn as bands, the night reading 7:58 PM to 9:30 PM, 1 hr 32 min, with the day's nursing sessions beside them.",
      "frame": "Today timeline with the night band, two naps and nursing sessions"
     }
    ],
@@ -420,8 +420,8 @@
     },
     {
      "img": "/screens/landing/diapers-3",
-     "caption": "Today's count, beside Theo's usual range",
-     "alt": "The Today diaper card: the day's wet and dirty counts, each with a bracket for Theo's usual range from his own recent days, and the time of the last change.",
+     "caption": "Today's count, beside your baby's own recent days",
+     "alt": "The Today diaper card: the day's wet and dirty counts, each with a bracket for the usual range from your baby's own recent days, and the time of the last change, with the Sleep card below.",
      "frame": "The Today diaper card (counts, usual range) above the Sleep card"
     }
    ],
@@ -592,8 +592,8 @@
     },
     {
      "img": "/screens/landing/health-3",
-     "caption": "Sick days, a vaccine and vitamin D, dated",
-     "alt": "The Health tab: a sick day entry from Dec 18 to Dec 19, and under Medicine and vaccines a DTaP entry for Dec 22 and two vitamin D entries.",
+     "caption": "Sick days, a vaccine and medicine given, dated",
+     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19, and under Medicine and vaccines a DTaP entry for Dec 22 and two medicine entries dated Dec 19 and Dec 18.",
      "frame": "Health tab: sick spells, medicine and vaccines"
     }
    ],
@@ -608,7 +608,7 @@
     },
     {
      "h": "Every date, kept for you",
-     "p": "Log a vaccine, vitamin D or a sick day, and reactions join the same timeline, so the dates are there when the doctor asks."
+     "p": "Log a vaccine, a medicine given or a sick day, and reactions join the same timeline, so the dates are there when the doctor asks."
     }
    ],
    "faqs": [
