@@ -319,28 +319,28 @@
    "use": "sleep",
    "eyebrow": "Sleep, feeding and health tracker",
    "title": "Baby Sleep Tracker: Naps and Nights | Feed Flow!",
-   "description": "Tap Start when your baby goes down, Woke up when they wake, and End when the sleep is over, also from your Lock Screen.",
+   "description": "Tap Start when your baby goes down, Woke up when they wake, and End night when the sleep is over. Naps and nights sit beside every feed.",
    "h1": "Baby sleep tracker for naps and nights",
-   "hero": "Tap Start when your baby goes down, and the time asleep counts under a night sky. Lock your phone and it keeps counting on the Lock Screen.",
+   "hero": "Tap Start when your baby goes down, and the time asleep counts under a night sky. When your baby wakes, tap Woke up; the night stays one sleep until you tap End night.",
    "article_h": "More about sleep tracking",
    "heroes": [
     {
      "img": "/screens/landing/sleep-1",
-     "caption": "5h 37m asleep, one waking so far",
-     "alt": "The sleep screen at night: 5h 37m asleep tonight, one waking, the night drawn as an arc, and the Woke up and End night buttons.",
+     "caption": "1 hr 32 min asleep, since 7:58 PM",
+     "alt": "The sleep screen at night: Time asleep 1 hr 32 min since 7:58 PM, the night drawn as an arc that starts with put down at 7:42 PM, and the Woke up and End night buttons.",
      "frame": "Sleep live view, night sky, time asleep counting"
     },
     {
      "img": "/screens/landing/sleep-2",
-     "caption": "Awake at 1:40 AM, then Asleep again",
-     "alt": "The same night after a waking at 1:40 AM: awake for 25 minutes, with the Asleep again and End night buttons.",
+     "caption": "Woke up, then Asleep again",
+     "alt": "The same night after tapping Woke up: Awake 0 min, 1 hr 32 min asleep tonight, and the Asleep again and End night buttons.",
      "frame": "A night with wakings, open as an arc"
     },
     {
      "img": "/screens/landing/sleep-3",
-     "caption": "Awake and End night on the Lock Screen",
-     "alt": "A Lock Screen with the sleep Live Activity: asleep 47m since 3:09 AM, with Awake and End night buttons.",
-     "frame": "Lock Screen sleep Live Activity with the Awake button (pin `-uitestLiveActivityGallery -uitestSleepActivity <state>`, `LiveActivityCaptureTests`; or a device capture)"
+     "caption": "The day's timeline: night and naps behind the feeds",
+     "alt": "Theo's Today timeline: the night from 6:30 PM to 6:30 AM and two naps drawn as bands, with the nursing sessions of the day beside them.",
+     "frame": "Today timeline with the night band, two naps and nursing sessions"
     }
    ],
    "benefits": [
@@ -364,7 +364,7 @@
     },
     {
      "q": "Can both parents end a sleep?",
-     "a": "Yes. With family sharing, the other parent sees the running sleep on their phone and can mark a waking or end it."
+     "a": "Yes. With family sharing, the other parent sees the running sleep on their phone and can tap Woke up or End night."
     },
     {
      "q": "I forgot to start it. Can I add it later?",
@@ -409,20 +409,20 @@
     {
      "img": "/screens/landing/diapers-1",
      "caption": "Wet, dirty, both or dry",
-     "alt": "Theo's Today diaper card with 4 wet and 1 dirty, and the quick log sheet open below: Wet, Dirty, Both and Dry, with a More choices row.",
+     "alt": "Theo's Today diaper card with 4 wet, 1 dirty and the last change at 1:52 PM, and the quick log sheet open below: Wet, Dirty, Both and Dry, with a More choices row.",
      "frame": "Diaper quick log with the four kinds"
     },
     {
      "img": "/screens/landing/diapers-2",
-     "caption": "Today's count and Theo's usual range",
-     "alt": "The Today diaper card: 5 wet and 1 dirty, each with Theo's usual range from the last 8 days, and the time of the last change.",
-     "frame": "The Today diaper card (wet and dirty counts, usual range; needs a diaper in the last 24 h and 8 days of history for the band)"
+     "caption": "Color, texture, amount, and what else you noticed",
+     "alt": "The diaper details sheet for a poop: choices for color, texture and amount, then Also noticed with mucus, blood, leaked and rash, and a photos section below.",
+     "frame": "Diaper details (color, texture, amount, also noticed)"
     },
     {
      "img": "/screens/landing/diapers-3",
-     "caption": "Color, texture, amount, and what else you saw",
-     "alt": "The diaper details sheet with poop color, texture, amount, and Also noticed: mucus, blood, leaked or rash.",
-     "frame": "Diaper details (color, texture, photo)"
+     "caption": "Today's count, beside Theo's usual range",
+     "alt": "The Today diaper card: 4 wet and 1 dirty, each with a bracket for Theo's usual range from the last 8 days, and the time of the last change. The Sleep card sits below it.",
+     "frame": "The Today diaper card (counts, usual range) above the Sleep card"
     }
    ],
    "benefits": [
@@ -490,20 +490,20 @@
    "heroes": [
     {
      "img": "/screens/landing/growth-1",
-     "caption": "Latest weigh-in: 63rd percentile",
-     "alt": "The Growth tab: the latest weigh-in at the 63rd percentile, on the WHO weight curve from the 3rd to the 97th percentile.",
+     "caption": "Weigh-ins on the WHO curve, in pounds",
+     "alt": "The Growth tab for Theo, 3 months old: the latest weigh-in on Dec 18 at the 63rd percentile, with his weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile.",
      "frame": "WHO weight card on Baby, Growth with the percentile sentence (the Baby tab card, never the Analytics 7-day strip, which has no WHO band for a free parent)"
     },
     {
      "img": "/screens/landing/growth-2",
-     "caption": "The report, with length and head (Premium)",
-     "alt": "The Baby Report open on its growth curves page, with weight and length on the WHO range.",
-     "frame": "The report, open on its growth page"
+     "caption": "Log a weight in pounds and ounces",
+     "alt": "The Log Weight sheet with 14 lb 8 oz entered, Home or Clinic as who took the reading, a comment box and the Save measurement button.",
+     "frame": "Log Weight sheet"
     },
     {
      "img": "/screens/landing/growth-3",
-     "caption": "Next up: first laugh, usually 3 to 5 months",
-     "alt": "The milestones list: first laugh coming up next, usually around 3 to 5 months, and the first days checked off with notes.",
+     "caption": "Milestones, with your own moments added",
+     "alt": "The Milestones tab: 6 moments captured, the latest Holds head up on Dec 2, First laugh as the one coming up next, an Add your own moment row, and the first days checked off with a note.",
      "frame": "Milestones list (pin `-uitestMilestonesIntroSeen`)"
     }
    ],
@@ -514,11 +514,11 @@
     },
     {
      "h": "Ready for the pediatrician",
-     "p": "Premium turns feeding, growth and milestones into one clear PDF to bring to a visit or send ahead."
+     "p": "Feeding, growth and milestones go into one clear PDF to bring to a visit or send ahead."
     },
     {
      "h": "Firsts kept, no deadlines",
-     "p": "Nothing is ever shown as late. Add your own moments, with a note and photos."
+     "p": "Check a milestone off when it happens. Add your own moments, with a note and photos."
     }
    ],
    "faqs": [
@@ -572,31 +572,31 @@
    "heroes": [
     {
      "img": "/screens/landing/health-1",
-     "caption": "Swipe right, then tap the flag",
-     "alt": "The Today timeline with one entry swiped to the right, showing a flag button and a comment button beside it.",
-     "frame": "\"Flag concern\" switch in the comment sheet (seed where only the flag is relevant)"
+     "caption": "Swipe right: Flag concern or Add a comment",
+     "alt": "The Today list with a Nursing entry swiped to the right, showing Flag concern and Add a comment buttons beside it.",
+     "frame": "Today list, one entry swiped right"
     },
     {
      "img": "/screens/landing/health-2",
-     "caption": "Flagged entries, each with your note",
-     "alt": "The Flagged concerns list: flagged diapers, a pumped milk bottle and a sleep, each with the parent's note and topics, and filters by topic.",
+     "caption": "Flagged concerns, filtered by topic",
+     "alt": "The Flagged concerns list with topic filters (All, Symptom, Reaction, Behavior, Feeding, Sleep, Diaper) and five flagged entries: three diapers, a pumped milk bottle and a sleep, three of them with the parent's own note.",
      "frame": "\"Flagged concerns\" list under Baby, Health"
     },
     {
      "img": "/screens/landing/health-3",
-     "caption": "A vaccine, vitamin D and a sick spell, dated",
-     "alt": "The health timeline with a DTaP vaccine, two vitamin D entries and an illness, each day with its feeds.",
-     "frame": "Health timeline (sick spell, medicine, vaccine)"
+     "caption": "Sick spells, a vaccine and vitamin D, dated",
+     "alt": "The Health tab: a sick spell from Dec 18 to Dec 19, and under Medicine and vaccines a DTaP entry for Dec 22 and two vitamin D entries.",
+     "frame": "Health tab: sick spells, medicine and vaccines"
     }
    ],
    "benefits": [
     {
      "h": "Remember what to ask",
-     "p": "A rash after a bottle, a short night, an odd diaper. Flag it with a swipe, or with the switch when you write a comment, and it waits for your visit."
+     "p": "A rash, a short night, an odd diaper, a question for the visit. Flag it with a swipe, or with the switch when you write a comment, and it waits for your visit."
     },
     {
      "h": "Filter by what it was about",
-     "p": "Each flag can say what it is about, like symptom, reaction, sickness, feeding or sleep. Filter the list by one of them when you get to the visit."
+     "p": "Each flag can say what it is about: Symptom, Reaction, Behavior, Feeding, Sleep or Diaper. Filter the list by one of them when you get to the visit."
     },
     {
      "h": "Every date, kept for you",
@@ -614,7 +614,7 @@
     },
     {
      "q": "Can I show my flags to the doctor?",
-     "a": "Yes. Open the list at the visit, or share the report as a PDF, where flags have their own section. The report is part of Premium."
+     "a": "Yes. Open the list at the visit, or share the report as a PDF, where flags have their own section."
     }
    ],
    "related": [
@@ -634,7 +634,7 @@
    "crumb": "Baby health tracker",
    "article": {
     "h": "Medicine and vitamin D",
-    "html": "<p>Log when a medicine was given, with its name and your note.</p><p>Log vitamin D drops the same way. With Premium, Feed Flow adds them to the vitamin D read from your formula label, so the day's total is in one place.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Read about vitamin D tracking ARROW</a>",
+    "html": "<p>Log when a medicine was given, with its name and your note.</p><p>Log vitamin D drops the same way. Feed Flow can add them to the vitamin D read from your formula label, so the day's total is in one place.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Read about vitamin D tracking ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
