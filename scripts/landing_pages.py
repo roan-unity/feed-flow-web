@@ -29,7 +29,7 @@ ARTICLE_EDITS = {
          "so you can check the time left without unlocking the phone or opening the app."),
         # Round 4: only what a frame or the fact check supports; US words.
         ("<ul><li>Record prepared and consumed amounts in <strong>ml or oz</strong>.</li><li>See formula and expressed-milk bottles alongside nursing and pumping.</li><li>Keep a history of the formula or brand used and your baby's response.</li><li>After a few bottles, Feed Flow offers the amounts you usually pour as one-tap buttons. You can turn this off in Settings.</li></ul>",
-         "<p>Log what you made and what your baby took, in ounces or ml. Formula and pumped milk bottles sit next to nursing and pumping, and the formula you picked is named on each bottle. The slider moves in tidy steps, and one tap sets your baby's usual amount.</p>"),
+         "<p>Log what you made and what your baby took, in ounces. Formula and pumped milk bottles sit next to nursing and pumping, and the formula you picked is named on each bottle. The slider moves in tidy steps, and one tap sets your baby's usual amount.</p>"),
         ("<h2>A bottle countdown that stays on your lock screen</h2>", "<h2>A bottle countdown on your Lock Screen</h2>"),
         ("The remaining time stays visible on your iPhone lock screen,", "The time left stays on your iPhone Lock Screen,"),
         ("Set and interpret timers using the formula label and guidance from your local health authority.",
