@@ -94,7 +94,7 @@
     {
      "img": "/screens/landing/pumping-2",
      "caption": "Two sessions and 7 oz in the day's journal",
-     "alt": "The day's journal with two pumping sessions (the app labels them Expressed), 7 oz in all with left and right amounts, above the day's feeds.",
+     "alt": "The day's journal with two pumping sessions, 7 oz in all with left and right amounts, above the day's feeds.",
      "frame": "A Today or Home day with two or three pumping sessions on the timeline beside feeds"
     },
     {
@@ -226,7 +226,7 @@
    "crumb": "Formula and bottle tracker",
    "article": {
     "h": "Bottles, countdowns and the Lock Screen",
-    "html": "<p>Log what you made and what your baby took, in ounces. Formula and pumped milk bottles sit beside nursing and pumping, and a little milk left over is normal.</p><p>The countdown runs from when you make the bottle: one hour for formula and two for pumped milk, until you change it in Settings. It is a memory aid, not a sensor. Set the window by the formula label and your pediatrician.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Formula preparation and storage ARROW</a><br><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">How much formula by age ARROW</a><br><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">How paced bottle feeding works ARROW</a><br><a class=\"text-link\" href=\"/guides/switching-formula\">How to switch baby formula ARROW</a>",
+    "html": "<p>Log what you made and what your baby took, in ounces. Formula and pumped milk bottles sit beside nursing and pumping.</p><p>The countdown runs from when you make the bottle: one hour for formula and two for pumped milk, until you change it in Settings. It is a memory aid, not a sensor. Set the window by the formula label and your pediatrician.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Formula preparation and storage ARROW</a><br><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">How much formula by age ARROW</a><br><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">How paced bottle feeding works ARROW</a><br><a class=\"text-link\" href=\"/guides/switching-formula\">How to switch baby formula ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
