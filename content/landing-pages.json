@@ -390,9 +390,7 @@
      "img": "/screens/landing/diapers-1",
      "caption": "Wet, dirty, both or dry",
      "alt": "The diaper sheet with Wet, Dirty, Both and Dry, and a More choices row for color, texture and a photo.",
-     "frame": "Diaper quick log with the four kinds",
-     "h": 384,
-     "bg": "#14434d"
+     "frame": "Diaper quick log with the four kinds"
     },
     {
      "img": "/screens/landing/diapers-2",
