@@ -1188,13 +1188,17 @@
     },
     {
       "url": "https://tryfeedflow.app/es/sueno-del-bebe",
-      "title": "Registro del sueño del bebé: siestas y noches junto a cada toma | Feed Flow",
-      "intent": "Registro del sueño",
+      "title": "Registro del sueño del bebé: siestas y noches | Feed Flow",
+      "intent": "Sueño, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "registro de sueño del bebé app",
-        "app para registrar siestas y noches del bebé",
-        "app de sueño y tomas del bebé iPhone"
+        "registro del sueño del bebé",
+        "app para registrar siestas",
+        "app de sueño para bebés",
+        "registrar despertares del bebé",
+        "control del sueño del recién nacido",
+        "registro de siestas y tomas",
+        "app de sueño del bebé para iPhone"
       ],
       "relatedLinks": [
         "/es/registro-de-panales",
@@ -1204,18 +1208,22 @@
     },
     {
       "url": "https://tryfeedflow.app/es/registro-de-panales",
-      "title": "Registro de pañales: mojados y sucios con un toque | Feed Flow",
-      "intent": "Registro de pañales",
+      "title": "Registro de pañales: mojado o sucio en un toque | Feed Flow",
+      "intent": "Pañales, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "registro de pañales del bebé app",
-        "cuántos pañales mojados al día recién nacido",
-        "app para contar pañales mojados y sucios"
+        "registro de pañales",
+        "app para contar pañales del bebé",
+        "registro de pañales mojados y sucios",
+        "registro de caca del bebé",
+        "contador de cambios de pañal",
+        "color de la caca del bebé registro",
+        "app de pañales para recién nacido"
       ],
       "relatedLinks": [
         "/es/sueno-del-bebe",
         "/es/salud-del-bebe",
-        "/es/lactancia-y-extraccion"
+        "/es/registro-de-lactancia"
       ]
     },
     {
@@ -1230,7 +1238,7 @@
       ],
       "relatedLinks": [
         "/es/alimentacion-con-formula",
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/informe-del-bebe"
       ]
     },
@@ -1278,7 +1286,7 @@
         "registrar lactancia y biberones juntos"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/cuenta-regresiva-del-biberon",
         "/es/flowcast"
       ]
@@ -1369,31 +1377,37 @@
     },
     {
       "url": "https://tryfeedflow.app/es/alimentacion-con-formula",
-      "title": "Registro de fórmula y temporizador de biberón",
-      "intent": "Fórmula y biberón",
+      "title": "Registro de fórmula con cronómetro de biberón | Feed Flow",
+      "intent": "Fórmula, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "registro de biberones de fórmula",
-        "app temporizador de biberón",
-        "comparar marcas de fórmula para bebé",
-        "app para registrar tomas de fórmula"
+        "registro de fórmula del bebé",
+        "app para registrar biberones",
+        "temporizador de biberón",
+        "cuenta regresiva del biberón",
+        "control de tomas de biberón",
+        "registro de biberones y leche extraída",
+        "app de alimentación del bebé para iPhone"
       ],
       "relatedLinks": [
         "/es/guias/seguridad-de-la-formula",
         "/es/guias/vitamina-d-para-bebes",
-        "/es/lactancia-y-extraccion"
+        "/es/registro-de-lactancia"
       ]
     },
     {
       "url": "https://tryfeedflow.app/es/crecimiento-y-desarrollo",
-      "title": "Crecimiento del bebé: percentiles de peso de la OMS",
-      "intent": "Crecimiento y desarrollo",
+      "title": "Crecimiento del bebé: peso en la curva de la OMS | Feed Flow",
+      "intent": "Crecimiento, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "seguimiento del crecimiento del bebé",
-        "app de curvas de crecimiento OMS",
-        "percentil de peso del bebé",
-        "app de talla y perímetro cefálico"
+        "registro de crecimiento del bebé",
+        "peso del bebé curva de la OMS",
+        "app de percentiles del bebé",
+        "tabla de crecimiento del bebé",
+        "registrar peso y talla del bebé",
+        "hitos del bebé app",
+        "gráfica de crecimiento infantil app"
       ],
       "relatedLinks": [
         "/es/guias/percentiles-de-crecimiento-de-la-oms",
@@ -1419,15 +1433,18 @@
       ]
     },
     {
-      "url": "https://tryfeedflow.app/es/lactancia-y-extraccion",
-      "title": "Registro de lactancia, extracción y lactancia mixta",
-      "intent": "Lactancia, extracción y lactancia mixta",
+      "url": "https://tryfeedflow.app/es/registro-de-lactancia",
+      "title": "Registro de lactancia para bebé con cronómetro | Feed Flow",
+      "intent": "Registro de lactancia, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "app para registrar lactancia materna",
-        "registro de extracción de leche",
-        "app lactancia mixta",
-        "app para lactancia y fórmula"
+        "registro de lactancia materna",
+        "app para registrar la lactancia",
+        "cronómetro de lactancia",
+        "temporizador de lactancia para bebé",
+        "registrar lactancia izquierdo y derecho",
+        "control de tomas de pecho",
+        "registro de tomas del recién nacido"
       ],
       "relatedLinks": [
         "/es/alimentacion-con-formula",
@@ -1437,14 +1454,17 @@
     },
     {
       "url": "https://tryfeedflow.app/es/salud-del-bebe",
-      "title": "Salud del bebé: sueño, pañales, medicamentos y reacciones | Feed Flow",
-      "intent": "Registros de salud del bebé",
+      "title": "Registro de salud del bebé: marca qué preguntar | Feed Flow",
+      "intent": "Salud y tomas",
       "role": "hub",
       "primaryQueries": [
+        "registro de salud del bebé",
+        "app de vacunas del bebé",
+        "registro de síntomas del bebé",
+        "qué preguntar al pediatra app",
+        "cronología de salud del bebé",
         "registro de medicamentos del bebé",
-        "app para registrar vacunas del bebé",
-        "app de salud del bebé",
-        "registro de reacciones y síntomas del bebé"
+        "notas para la cita con el pediatra"
       ],
       "relatedLinks": [
         "/es/sueno-del-bebe",
@@ -1454,14 +1474,17 @@
     },
     {
       "url": "https://tryfeedflow.app/es/solidos-y-alergenos",
-      "title": "Registro de sólidos, alérgenos y reacciones del bebé",
-      "intent": "Alimentos sólidos y alérgenos",
+      "title": "Registro de alimentos y alérgenos del bebé | Feed Flow",
+      "intent": "Sólidos, tomas y salud",
       "role": "hub",
       "primaryQueries": [
-        "app para registrar alérgenos del bebé",
-        "registro de alimentos sólidos para bebés",
-        "diario de reacciones alimentarias del bebé",
-        "registro de alergia al huevo en bebés"
+        "registro de alimentos del bebé",
+        "app de alérgenos para bebés",
+        "registrar alimentos nuevos del bebé",
+        "diario de alimentos del bebé",
+        "registro de comida complementaria",
+        "los nueve alérgenos principales",
+        "registro de introducción de alérgenos"
       ],
       "relatedLinks": [
         "/es/guias/diario-de-reacciones-a-alergenos",
@@ -1501,7 +1524,7 @@
       "relatedLinks": [
         "/es/guias/cuando-empezar-alimentos-solidos",
         "/es/guias/seguridad-de-la-formula",
-        "/es/lactancia-y-extraccion"
+        "/es/registro-de-lactancia"
       ]
     },
     {
@@ -1644,7 +1667,7 @@
       ],
       "relatedLinks": [
         "/es/registro-de-lactancia-mixta",
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/mi-bebe-come-lo-suficiente"
       ]
     },
@@ -1868,7 +1891,7 @@
         "es necesario anotar las tomas del bebé"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/seguridad-de-la-formula",
         "/es/flowcast"
       ]
@@ -1884,7 +1907,7 @@
         "app que predice la próxima toma del bebé"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/seguridad-de-la-formula",
         "/es/flowcast"
       ]
@@ -1939,7 +1962,7 @@
         "mi bebé quiere comer cada hora"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/mi-bebe-come-lo-suficiente",
         "/es/guias/cuanto-debe-mamar-un-bebe"
       ]
@@ -1957,7 +1980,7 @@
         "debo cambiar de pecho al amamantar"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/horario-de-alimentacion-del-recien-nacido",
         "/es/guias/tomas-en-racimo"
       ]
@@ -2011,7 +2034,7 @@
         "horario de sacaleches recién nacido"
       ],
       "relatedLinks": [
-        "/es/lactancia-y-extraccion",
+        "/es/registro-de-lactancia",
         "/es/guias/cuanto-dura-la-leche-materna",
         "/es/guias/cuanto-debe-mamar-un-bebe"
       ]
@@ -2140,6 +2163,26 @@
         "/es/guias/por-que-registrar-los-panales-del-bebe",
         "/es/guias/mi-bebe-come-lo-suficiente",
         "/es/app-gratis-para-registrar-tomas"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-extraccion",
+      "title": "Registro de extracción de leche: cada sesión | Feed Flow",
+      "intent": "Registro de extracción, tomas y salud",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de extracción de leche",
+        "app para registrar sacaleches",
+        "registro de sesiones de extracción",
+        "cronómetro de extracción",
+        "control de leche extraída",
+        "extracción izquierdo y derecho app",
+        "app de extracción de leche materna"
+      ],
+      "relatedLinks": [
+        "/nursing-tracker",
+        "/formula-feeding",
+        "/combo-feeding"
       ]
     },
     {
@@ -3174,31 +3217,37 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/alimentation-au-lait-infantile",
-      "title": "Suivi du lait infantile, minuteur de biberon et marques | Feed Flow",
-      "intent": "Lait infantile et biberons",
+      "title": "Suivi du lait infantile avec compte à rebours | Feed Flow",
+      "intent": "Lait infantile, repas et santé",
       "role": "hub",
       "primaryQueries": [
-        "suivi biberon bébé application",
-        "application lait infantile quantité biberon",
+        "suivi lait infantile",
+        "appli suivi biberons",
         "minuteur biberon bébé",
-        "comparer laits infantiles étiquette"
+        "compte à rebours biberon",
+        "suivi des biberons bébé",
+        "suivi lait infantile et lait tiré",
+        "appli alimentation bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/guides/securite-lait-infantile",
         "/fr/guides/vitamine-d-bebe",
-        "/fr/allaitement-et-tirage"
+        "/fr/suivi-de-l-allaitement"
       ]
     },
     {
-      "url": "https://tryfeedflow.app/fr/allaitement-et-tirage",
-      "title": "Suivi de l’allaitement, du tirage et de l’allaitement mixte | Feed Flow",
-      "intent": "Allaitement, tirage et lait infantile",
+      "url": "https://tryfeedflow.app/fr/suivi-de-l-allaitement",
+      "title": "Suivi d’allaitement avec chronomètre de tétée | Feed Flow",
+      "intent": "Suivi de l’allaitement, des repas et de la santé",
       "role": "hub",
       "primaryQueries": [
-        "application suivi allaitement",
-        "suivi tirage lait bébé",
-        "allaitement mixte application",
-        "noter les tétées bébé"
+        "suivi allaitement",
+        "appli suivi allaitement",
+        "chronomètre allaitement",
+        "minuteur tétée bébé",
+        "journal des tétées",
+        "suivi tétées sein gauche droit",
+        "carnet d’allaitement bébé"
       ],
       "relatedLinks": [
         "/fr/alimentation-au-lait-infantile",
@@ -3208,14 +3257,17 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/solides-et-allergenes",
-      "title": "Suivi des solides, des allergènes et des réactions de bébé | Feed Flow",
-      "intent": "Aliments solides et allergènes",
+      "title": "Suivi de la diversification et des allergènes | Feed Flow",
+      "intent": "Solides, repas et santé",
       "role": "hub",
       "primaryQueries": [
-        "suivi diversification alimentaire bébé",
-        "introduction allergènes bébé application",
-        "journal réaction allergique bébé",
-        "noter aliments bébé œuf arachide"
+        "suivi diversification alimentaire",
+        "appli allergènes bébé",
+        "journal alimentaire bébé",
+        "suivre les nouveaux aliments de bébé",
+        "carnet de diversification",
+        "les neuf allergènes majeurs",
+        "DME suivi des aliments"
       ],
       "relatedLinks": [
         "/fr/guides/journal-reactions-allergiques",
@@ -3225,14 +3277,17 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
-      "title": "Suivi de croissance de bébé avec percentiles de poids OMS | Feed Flow",
-      "intent": "Croissance et développement",
+      "title": "Suivi de croissance de bébé : courbe de l’OMS | Feed Flow",
+      "intent": "Croissance, repas et santé",
       "role": "hub",
       "primaryQueries": [
-        "courbe de croissance bébé OMS",
-        "percentile poids bébé",
-        "suivi poids taille périmètre crânien",
-        "application croissance bébé"
+        "suivi croissance bébé",
+        "courbe de poids bébé OMS",
+        "appli percentiles bébé",
+        "courbe de croissance bébé",
+        "noter poids et taille de bébé",
+        "suivi des étapes de bébé",
+        "carnet de croissance bébé appli"
       ],
       "relatedLinks": [
         "/fr/guides/percentiles-croissance-oms",
@@ -3242,14 +3297,17 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/sante-de-bebe",
-      "title": "Suivi de santé de bébé : sommeil, couches, médicaments, réactions | Feed Flow",
-      "intent": "Suivi de santé de bébé",
+      "title": "Suivi santé de bébé : questions pour le pédiatre | Feed Flow",
+      "intent": "Santé et repas",
       "role": "hub",
       "primaryQueries": [
-        "carnet de santé bébé application",
-        "suivi médicaments vaccins bébé",
-        "suivi sommeil couches bébé",
-        "noter les symptômes de bébé"
+        "suivi santé bébé",
+        "appli vaccins bébé",
+        "journal des symptômes bébé",
+        "questions à poser au pédiatre appli",
+        "chronologie santé bébé",
+        "suivi des médicaments bébé",
+        "notes pour la consultation du pédiatre"
       ],
       "relatedLinks": [
         "/fr/suivi-du-sommeil",
@@ -3270,7 +3328,7 @@
       ],
       "relatedLinks": [
         "/fr/alimentation-au-lait-infantile",
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/rapport-de-bebe"
       ]
     },
@@ -3388,7 +3446,7 @@
         "suivi alimentation bébé anxiété"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/securite-lait-infantile",
         "/fr/flowcast"
       ]
@@ -3555,7 +3613,7 @@
         "appli allaitement et biberons"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/compte-a-rebours-biberon",
         "/fr/flowcast"
       ]
@@ -3614,13 +3672,16 @@
     {
       "url": "https://tryfeedflow.app/fr/suivi-du-sommeil",
       "title": "Suivi du sommeil de bébé : siestes et nuits | Feed Flow",
-      "intent": "Suivi du sommeil",
+      "intent": "Sommeil, repas et santé",
       "role": "hub",
       "primaryQueries": [
-        "suivi sommeil bébé application",
-        "appli pour noter les siestes et les nuits de bébé",
-        "noter le sommeil de bébé iPhone",
-        "application suivi biberons et sommeil"
+        "suivi sommeil bébé",
+        "appli suivi des siestes",
+        "appli sommeil bébé",
+        "noter les réveils de bébé",
+        "journal de sommeil nouveau-né",
+        "suivi siestes et repas",
+        "appli sommeil bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/suivi-des-couches",
@@ -3630,19 +3691,22 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/suivi-des-couches",
-      "title": "Suivi des couches : mouillées et sales en un geste | Feed Flow",
-      "intent": "Suivi des couches",
+      "title": "Suivi des couches de bébé en une touche | Feed Flow",
+      "intent": "Couches, repas et santé",
       "role": "hub",
       "primaryQueries": [
-        "suivi des couches bébé application",
-        "compter les couches mouillées de bébé",
-        "combien de couches mouillées par jour nouveau-né appli",
-        "noter les selles de bébé"
+        "suivi des couches",
+        "appli compteur de couches",
+        "couches mouillées et sales suivi",
+        "journal des selles bébé",
+        "compteur de changes de couche",
+        "couleur des selles bébé suivi",
+        "appli couches nouveau-né"
       ],
       "relatedLinks": [
         "/fr/suivi-du-sommeil",
         "/fr/sante-de-bebe",
-        "/fr/allaitement-et-tirage"
+        "/fr/suivi-de-l-allaitement"
       ]
     },
     {
@@ -3742,7 +3806,7 @@
         "est-ce que je manque de lait"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/mon-bebe-mange-t-il-assez",
         "/fr/guides/duree-tetee-nouveau-ne"
       ]
@@ -3760,7 +3824,7 @@
       ],
       "relatedLinks": [
         "/fr/allaitement-mixte",
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/mon-bebe-mange-t-il-assez"
       ]
     },
@@ -3776,7 +3840,7 @@
         "heure du prochain biberon bébé"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/securite-lait-infantile",
         "/fr/flowcast"
       ]
@@ -3793,7 +3857,7 @@
         "faut-il changer de sein pendant la tétée"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/rythme-repas-nouveau-ne",
         "/fr/guides/tetees-groupees"
       ]
@@ -3861,7 +3925,7 @@
         "tirer son lait de façon exclusive combien de fois par jour"
       ],
       "relatedLinks": [
-        "/fr/allaitement-et-tirage",
+        "/fr/suivi-de-l-allaitement",
         "/fr/guides/conservation-du-lait-maternel",
         "/fr/guides/duree-tetee-nouveau-ne"
       ]
@@ -3999,7 +4063,7 @@
       "relatedLinks": [
         "/fr/guides/debuter-la-diversification",
         "/fr/guides/securite-lait-infantile",
-        "/fr/allaitement-et-tirage"
+        "/fr/suivi-de-l-allaitement"
       ]
     },
     {
@@ -4108,6 +4172,26 @@
         "/fr/guides/pourquoi-noter-les-couches-de-bebe",
         "/fr/guides/mon-bebe-mange-t-il-assez",
         "/fr/suivi-repas-bebe-gratuit"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-du-tirage",
+      "title": "Suivi du tirage de lait : séances et quantités | Feed Flow",
+      "intent": "Suivi du tirage, des repas et de la santé",
+      "role": "hub",
+      "primaryQueries": [
+        "suivi tirage de lait",
+        "appli tire-lait suivi",
+        "journal de tirage",
+        "chronomètre tirage lait",
+        "suivre le lait tiré",
+        "tirage gauche et droite appli",
+        "appli tirage lait maternel"
+      ],
+      "relatedLinks": [
+        "/nursing-tracker",
+        "/formula-feeding",
+        "/combo-feeding"
       ]
     },
     {

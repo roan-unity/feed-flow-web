@@ -30,6 +30,8 @@ LANGS = ("es", "de", "fr", "pl", "pt", "it", "sv", "nl", "nb", "da", "fi")  # EN
 TARGETS = ("es", "pt", "fr", "de", "it", "nl", "pl", "sv", "nb", "da", "fi")  # the app's own languages; enable one by moving it into LANGS
 
 # English pages that have no translated twin on purpose, or not yet. Exempt = never expected. Backlog = expected, warned about.
+# The landing pages (content/landing-pages.json) exist in these languages only so far; their translations are the "landing" table of content/i18n/<lang>.json.
+LANDING_LANGS = ("es", "fr")
 EXEMPT_PREFIXES = ("tools/", "no/", "resources")  # tools live in tool_pages; /resources is the guides index each language builds itself
 EXEMPT_SLUGS = {"sv", "da", "de", "es", "fi", "fr", "it", "nl", "pl", "pt"}
 BACKLOG = {}  # {lang: {English slugs}}: pages expected but not blocking the build yet (empty is the goal)
@@ -68,6 +70,25 @@ def qa_ui_source(ui):
     return digest(json.dumps(ui, ensure_ascii=False, sort_keys=True))
 
 
+def landing_source(page, family_alt=""):
+    """Hash of the English text of one landing page (working notes and frame ids left out), plus its family photo alt text."""
+    skip = {"unv", "note", "frame", "page_unv", "use"}
+
+    def clean(obj):
+        if isinstance(obj, dict):
+            return {k: clean(v) for k, v in obj.items() if k not in skip}
+        if isinstance(obj, list):
+            return [clean(v) for v in obj]
+        return obj
+    return digest(json.dumps(clean(page), ensure_ascii=False, sort_keys=True), family_alt)
+
+
+def english_landing_sources():
+    data = json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
+    family = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
+    return {p["slug"]: landing_source(p, family.get(p["slug"], {}).get("alt", "")) for p in data["pages"]}
+
+
 def english_sources(pages_en, questions, roadmap_items, qa_ui):
     """{kind: {id: hash}} for everything translatable."""
     pages = {}
@@ -80,7 +101,11 @@ def english_sources(pages_en, questions, roadmap_items, qa_ui):
         "questions": {r["id"]: question_source(r) for r in questions},
         "roadmap": {c["id"]: roadmap_source(c) for c in roadmap_items},
         "qa_ui": {"all": qa_ui_source(qa_ui)},
+        "landing": english_landing_sources(),
     }
+
+
+_KIND_NAME = {"roadmap": "roadmap item", "landing": "landing page"}
 
 
 def problems(lang, sources):
@@ -88,6 +113,8 @@ def problems(lang, sources):
     data = load(lang)
     missing, stale = [], []
     for kind, ids in sources.items():
+        if kind == "landing" and lang not in LANDING_LANGS:
+            continue
         have = data.get(kind, {})
         for ident, src in ids.items():
             if kind == "pages" and ident in BACKLOG.get(lang, ()):
@@ -101,9 +128,9 @@ def problems(lang, sources):
                 continue
             entry = have.get(ident)
             if not entry:
-                missing.append(f"{kind[:-1] if kind != 'roadmap' else 'roadmap item'} {ident}")
+                missing.append(f"{_KIND_NAME.get(kind, kind[:-1])} {ident}")
             elif entry.get("src") != src:
-                stale.append(f"{kind[:-1] if kind != 'roadmap' else 'roadmap item'} {ident}")
+                stale.append(f"{_KIND_NAME.get(kind, kind[:-1])} {ident}")
     return missing, stale
 
 

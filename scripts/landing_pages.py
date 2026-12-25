@@ -1,4 +1,5 @@
-"""Landing pages, one per App Store custom product page (RELEASE_STRATEGY section 10.3). English only for now.
+"""Landing pages, one per App Store custom product page (RELEASE_STRATEGY section 10.3). English, and Spanish and French
+(i.translations: the "landing" table of content/i18n/<lang>.json, keyed by the English slug, see TRANSLATING.md).
 
 Data: content/landing-pages.json. Template: render() below. build-content.py calls build() after the normal pages are
 written; a landing page replaces the generated page of the same slug (its translated twins and hreflang links are kept).
@@ -8,9 +9,12 @@ analytics.js does not overwrite the page's own campaign token at click time.
 """
 import json
 import re
+import sys
 from html import escape
 from pathlib import Path
 
+import i18n
+import lang_config
 from lang_pages import EN_MOVED
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -132,13 +136,13 @@ def article_from(old_html, slug):
     return layout
 
 
-def short_article(art, arrow):
+def short_article(art, arrow, related_info="Related information"):
     """Round 7 (review item 7, long tails): on the health-type pages the long article is replaced by ONE short section
     (at most 150 words, written in content/landing-pages.json) and the one disclaimer card."""
     d = art["disclaimer"]
     body = art["html"].replace(" ARROW", " " + arrow)
     return (f'<div class="wrap content-layout"><article class="article-body"><section><h2>{escape(art["h"])}</h2>{body}</section></article>'
-            f'<aside class="article-aside" aria-label="Related information"><div class="aside-card"><h2>{escape(d["h"])}</h2><p>{escape(d["p"])}</p></div></aside></div>')
+            f'<aside class="article-aside" aria-label="{escape(related_info)}"><div class="aside-card"><h2>{escape(d["h"])}</h2><p>{escape(d["p"])}</p></div></aside></div>')
 
 
 def with_article_cta(layout, button):
@@ -157,47 +161,52 @@ STYLE = ("<style>.lp-shot-row.lp-n4{grid-template-columns:repeat(4,minmax(0,1fr)
          "@media(max-width:760px){.lp-related .resource-grid.lp-r4{grid-template-columns:1fr}.lp-family figure{max-width:320px}}</style>")
 
 
-def family_section(slug):
+def family_section(slug, alt=None, caption="Illustrative image"):
     """One generated family photo above the closing call to action. Alt text says what it shows and nothing else."""
     fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8"))["family"].get(slug)
     if not fam or not (ROOT / "screens" / "landing" / (fam["asset"] + "-480.webp")).exists():
         return ""
     base = "/screens/landing/" + fam["asset"]
     return (f'<section class="lp-family"><div class="wrap"><figure><img src="{base}-480.webp" srcset="{base}-480.webp 1x, {base}-960.webp 2x" '
-            f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(fam["alt"], quote=True)}"><figcaption>Illustrative image</figcaption></figure></div></section>')
+            f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(alt or fam["alt"], quote=True)}"><figcaption>{escape(caption)}</figcaption></figure></div></section>')
 
 
-def app_node(page, url, shown):
+def app_node(page, url, shown, lang="en", offer="Free to download. Logging is free, forever. Optional purchases are available in the App Store."):
     """The page's SoftwareApplication, copied from the home page's node (same offer wording), without a rating: a count
     that ages is not stated on these pages. Screenshots are this page's own frames."""
     return {"@type": "SoftwareApplication", "@id": "https://tryfeedflow.app/#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",
             "applicationCategory": "HealthApplication", "applicationSubCategory": "Baby & Parenting",
             "installUrl": "https://apps.apple.com/app/id6782075454", "downloadUrl": "https://apps.apple.com/app/id6782075454",
-            "inLanguage": "en",
+            "inLanguage": lang,
             "author": {"@id": "https://tryfeedflow.app/#org"}, "publisher": {"@id": "https://tryfeedflow.app/#org"},
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
-                       "description": "Free to download. Logging is free, forever. Optional purchases are available in the App Store."},
+                       "description": offer},
             "screenshot": [{"@type": "ImageObject", "contentUrl": "https://tryfeedflow.app" + f["img"] + "-720.webp", "caption": f["alt"],
                             "width": 720, "height": 1565} for f in shown]}
 
 
-def render(page, h):
-    """h: helpers from build-content.py (header, footer, icon, L, schema, twins/hreflang of the existing page)."""
-    t = h["L"]["en"]
+def render(page, h, lang="en", ui=None):
+    """h: helpers from build-content.py (header, footer, icon, L, schema, twins/hreflang of the existing page).
+    lang: "en", or a language of i18n.LANDING_LANGS (page then comes from localize(); ui = that language's landing_ui strings)."""
+    t = h["L"][lang]
+    ui = ui or {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": None, "home": "/", "name": "Feed Flow"}
     slug = page["slug"]
+    en_slug = page.get("en_slug", slug)
     url = "https://tryfeedflow.app/" + slug
-    link = store_link(slug, h["ppid"].get(slug, ""))
+    link = store_link(en_slug if lang == "en" else f"{en_slug}-{lang}", h["ppid"].get(en_slug, ""))
     btn = lambda: f'<a class="btn btn-primary" href="{link}" data-keep-ct>{h["icon"]("apple", "apple")}{t["download"]}</a>'
     shots, shown = shot_row(page)
     hero_img = shown[0]["img"] if shown else None
     crumb = page.get("crumb", page["eyebrow"])
     schema_page = {"slug": slug, "title": page["title"], "description": page["description"], "image": (hero_img + "-720.webp") if hero_img else "/og.png",
                    "eyebrow": crumb, "faqs": [(f["q"], f["a"]) for f in page["faqs"]], "related": page["related"], "date": DATE}
+    if lang != "en":
+        schema_page.update(lang=lang, ui=lang, lang_page=lang, translation_of=en_slug)
     graph = json.loads(h["schema"](schema_page))
-    graph["@graph"].append(app_node(page, url, shown))
+    graph["@graph"].append(app_node(page, url, shown, lang, **({"offer": ui["offer"]} if ui["offer"] else {})))
     schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
-    og_img = f"https://tryfeedflow.app/screens/landing/og-{slug}.jpg"
-    og_alt = escape(f"{page['h1']}: Feed Flow! screens on iPhone", quote=True)
+    og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg"
+    og_alt = escape(ui["og_alt"].format(h1=page["h1"]), quote=True)
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
         for i, b in enumerate(page["benefits"]))
@@ -205,55 +214,149 @@ def render(page, h):
     related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in page["related"])
     page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
     hreflang = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in h.get("hreflang", []))
-    header = h["header"](page["active"], "en", "/")
+    header = h["header"](page["active"], lang, "/" + en_slug if lang != "en" else "/")
     # The header store buttons belong to this page's campaign too.
     header = re.sub(r'href="https://apps\.apple\.com/[^"]*"', f'href="{link}" data-keep-ct', header)
     article = ""
     if page.get("article"):
         arrow = '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>'
         article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
-                   f'{escape(page["article_h"])}</h2></div>{short_article(page["article"], arrow)}</section>')
+                   f'{escape(page["article_h"])}</h2></div>{short_article(page["article"], arrow, t.get("related_info", "Related information"))}</section>')
     elif h.get("article"):
         article = (f'<section class="lp-article" aria-labelledby="lp-article-h"><div class="wrap"><h2 class="lp-article-h" id="lp-article-h">'
                    f'{escape(page["article_h"])}</h2></div>{with_article_cta(h["article"], btn())}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
     return f'''<!DOCTYPE html>
-<html lang="en" data-theme="light"><head>
+<html lang="{lang}" data-theme="light"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="apple-itunes-app" content="app-id=6782075454">
 <title>{escape(page['title'])}</title><meta name="description" content="{escape(page['description'], quote=True)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#2F7886">
 <link rel="canonical" href="{url}">{hreflang}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&amp;display=swap"><link rel="stylesheet" href="/site.css">
 {h["head_scripts"]}
 <link rel="icon" href="{h["favicon"]}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="en_US"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{t["locale"]}"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_img}"><meta name="twitter:image:alt" content="{og_alt}">{STYLE}
 <script type="application/ld+json">{schema_json}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
-{page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="/">Feed Flow</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
-<section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap">{shots}</div></section>
+{page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{ui["home"]}">{ui["name"]}</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
+<section class="lp-shots" aria-label="{escape(ui["screens"], quote=True)}"><div class="wrap">{shots}</div></section>
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
 <section class="lp-faq"><div class="wrap"><h2>{escape(page.get('faq_h', t['faq']))}</h2><div class="faq-list">{faqs}</div></div></section>
 {article}
 <section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid{' lp-r4' if len(page['related']) == 4 else ''}">{related}</div></div></section>
-{family_section(slug)}<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"]("en", None)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
+{family_section(en_slug, page.get("family_alt"), ui["illustrative"])}<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"](lang, h.get("twins"))}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
 
 
-def build(helpers, existing):
-    """Write every landing page. existing: slug -> the generated page dict (for hreflang), if there is one."""
-    data = json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
+def localize(page, lang, tr, link_map):
+    """The English landing page dict with every visible text replaced by the translation tr (content/i18n/<lang>.json, "landing").
+    Structure, frames, order and counts come from the English page; a translation that does not match it stops the build."""
+    slug = page["slug"]
+
+    def same(kind, a, b):
+        if len(a) != len(b):
+            sys.exit(f"landing[{lang}] {slug}: {len(b)} {kind} in the translation, {len(a)} in English")
+
+    p = dict(page, slug=tr["slug"], en_slug=slug, family_alt=tr["family_alt"])
+    for key in ("eyebrow", "title", "description", "h1", "hero", "crumb", "faq_h"):
+        p[key] = tr[key]
+    if page.get("article_h"):
+        p["article_h"] = tr["article_h"]
+    same("frames", page["heroes"], tr["heroes"])
+    p["heroes"] = [dict(f, caption=t["caption"], alt=t["alt"]) for f, t in zip(page["heroes"], tr["heroes"])]
+    same("benefits", page["benefits"], tr["benefits"])
+    p["benefits"] = [{"h": t["h"], "p": t["p"]} for t in tr["benefits"]]
+    same("questions", page["faqs"], tr["faqs"])
+    p["faqs"] = [{"q": t["q"], "a": t["a"]} for t in tr["faqs"]]
+    links = [u for u, _ in page["related"]]
+    if set(tr["related"]) != set(links):
+        sys.exit(f"landing[{lang}] {slug}: related links differ from English: {sorted(set(tr['related']) ^ set(links))}")
+    p["related"] = [[link_map(u), tr["related"][u]] for u in links]
+    if page.get("article"):
+        art = tr["article"]
+        html = re.sub(r'href="(/[^"#]*)"', lambda m: f'href="{link_map(m.group(1))}"', art["html"])
+        p["article"] = {"h": art["h"], "html": html, "disclaimer": art["disclaimer"]}
+    p["queries"] = tr["queries"]
+    return p
+
+
+def _landing_data():
+    return json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
+
+
+def extend_lang(lang, pages):
+    """Called by build-content.py right after lang_pages.build(): the language's engine pages take the landing titles (so the home grid,
+    sitemap, llms.txt and the content map carry them), and a landing page that has no engine page (the pumping page) gets one
+    that is only listed, never rendered by the engine (landing_only). Returns {translated slug: queries}."""
+    if lang not in i18n.LANDING_LANGS:
+        return {}
+    table = i18n.load(lang).get("landing", {})
+    conf = lang_config.get(lang)
+    moved_to = {new: old for old, new in EN_MOVED.items()}
+    by_en = {p["translation_of"]: p for p in pages}
+    queries = {}
+    for en in _landing_data()["pages"]:
+        slug = en["slug"]
+        tr = table.get(slug)
+        if tr is None:
+            continue  # reported as MISSING by i18n.check
+        entry = by_en.get(moved_to.get(slug, slug))
+        if entry is None:
+            entry = {"slug": tr["slug"], "file": tr["slug"] + ".html", "lang": conf["html"], "ui": conf["ui"], "lang_page": lang, "active": en["active"],
+                     "translation_of": slug, "image": en["heroes"][0]["img"] + "-720.webp", "srcset": "", "width": 720, "height": 1565, "alt": tr["heroes"][0]["alt"],
+                     "body": "", "faqs": [], "related": [(u, l) for u, l in tr["related"].items()], "landing_only": True}
+            pages.append(entry)
+        entry.update(date=DATE, title=tr["title"], description=tr["description"], eyebrow=tr["eyebrow"], h1=tr["h1"], intro=tr["hero"])
+        queries[entry["slug"]] = tr["queries"]
+    return queries
+
+
+def build(helpers, existing, lang_builds=None):
+    """Write every landing page. existing: slug -> the generated page dict (for hreflang), if there is one.
+    lang_builds: language -> its engine pages (build-content.LANG_BUILDS), for the translated landing pages."""
+    data = _landing_data()
     ref = (ROOT / "baby-report.html").read_text(encoding="utf-8")  # a freshly generated page: reuse its head script line and favicon
     head_scripts = re.search(r"<script defer data-domain=.*", ref).group(0)
     favicon = re.search(r'<link rel="icon" href="([^"]*)">', ref).group(1)
     helpers = dict(helpers, ppid=data.get("ppid", {}), head_scripts=head_scripts, favicon=favicon)
     written = []
+    lang_builds = lang_builds or {}
     moved_to = {new: old for old, new in EN_MOVED.items()}
     for page in data["pages"]:
         slug = page["slug"]
         # A new page that takes over a moved English page also takes over its language versions (hreflang).
         old = existing.get(slug) or existing.get(moved_to.get(slug, ""), {})
+        hreflang = old.get("hreflang") or next((q["hreflang"] for pages in lang_builds.values() for q in pages
+                                                if q.get("translation_of") == slug and q.get("hreflang")), [])
         out = ROOT / (slug + ".html")
         article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
-        out.write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), article=article)), encoding="utf-8")
+        out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
+    for lang, pages in lang_builds.items():
+        if lang not in i18n.LANDING_LANGS:
+            continue
+        conf = lang_config.get(lang)
+        lang_data = i18n.load(lang)
+        table, ui = lang_data["landing"], dict(lang_data["landing_ui"], home=conf["home"], name="Feed Flow")
+        by_en = {q["translation_of"]: q for q in pages}
+        urls = {"/" + q["translation_of"]: "/" + q["slug"] for q in pages}
+        urls.update(conf["url_extra"])
+        urls.update({"/" + en["slug"]: "/" + table[en["slug"]]["slug"] for en in data["pages"]})
+
+        def link_map(path, urls=urls, lang=lang):
+            if path not in urls:
+                sys.exit(f"landing[{lang}]: no {lang} page for the link {path}")
+            return urls[path]
+        for en in data["pages"]:
+            slug = en["slug"]
+            engine = by_en[moved_to.get(slug, slug)]
+            tr = table[slug]
+            if engine["slug"] != tr["slug"]:
+                sys.exit(f"landing[{lang}] {slug}: the slug in content/i18n/{lang}.json ({engine['slug']}) and in its landing entry ({tr['slug']}) differ")
+            page = localize(en, lang, tr, link_map)
+            out = ROOT / (tr["slug"] + ".html")
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui), encoding="utf-8")
+            written.append(tr["slug"])
+            print(f"Built landing {out.relative_to(ROOT)}")
     # New slugs need sitemap and llms.txt lines (sync_article_discovery leaves unknown lines alone).
     sitemap = ROOT / "sitemap.xml"
     text = sitemap.read_text(encoding="utf-8")

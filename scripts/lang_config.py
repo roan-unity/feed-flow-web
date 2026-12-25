@@ -29,7 +29,7 @@ CONFIG = {
         "nav": [("feeding", "/es/alimentacion-con-formula", "Alimentación"), ("growth", "/es/crecimiento-y-desarrollo", "Crecimiento"),
                 ("health", "/es/salud-del-bebe", "Salud"), ("resources", "/es/guias", "Guías"), ("faq", "/es/preguntas-frecuentes", "Preguntas"), ("en", "{en}", "English")],
         "menu_groups": [
-            ("Alimentación", [("/es/alimentacion-con-formula", "Fórmula y biberones"), ("/es/lactancia-y-extraccion", "Lactancia y extracción"), ("/es/solidos-y-alergenos", "Sólidos y alérgenos")]),
+            ("Alimentación", [("/es/alimentacion-con-formula", "Fórmula y biberones"), ("/es/registro-de-lactancia", "Registro de lactancia"), ("/es/registro-de-extraccion", "Registro de extracción"), ("/es/solidos-y-alergenos", "Sólidos y alérgenos")]),
             ("Crecimiento y salud", [("/es/crecimiento-y-desarrollo", "Crecimiento y desarrollo"), ("/es/salud-del-bebe", "Salud del bebé"), ("/es/informe-del-bebe", "Informe del bebé")]),
             ("Sueño, pañales y más", [("/es/sueno-del-bebe", "Sueño del bebé"), ("/es/registro-de-panales", "Registro de pañales"), ("/es/flowcast", "FlowCast"), ("/es/vitamina-d", "Vitamina D"), ("/es/cuenta-regresiva-del-biberon", "Cuenta regresiva del biberón")]),
             ("Guías y ayuda", [("/es/guias", "Guías"), ("/es/comparar", "Comparar apps"), ("/es/preguntas-frecuentes", "Preguntas frecuentes"), ("/es/novedades-y-proximamente", "Novedades y lo que viene"), ("/es/para-profesionales", "Para profesionales"), ("/es#printable", "Registro para imprimir")]),
@@ -38,7 +38,7 @@ CONFIG = {
         "footer_headings": {"product": "Producto", "learn": "Aprende", "company": "Feed Flow", "languages": "Idiomas"},
         "footer_map": {
             "/formula-feeding": ("/es/alimentacion-con-formula", "Fórmula y biberones"),
-            "/breastfeeding-pumping": ("/es/lactancia-y-extraccion", "Lactancia y extracción"),
+            "/breastfeeding-pumping": ("/es/registro-de-lactancia", "Registro de lactancia"),
             "/solids-allergens": ("/es/solidos-y-alergenos", "Sólidos y alérgenos"),
             "/growth-development": ("/es/crecimiento-y-desarrollo", "Crecimiento y desarrollo"),
             "/baby-health": ("/es/salud-del-bebe", "Salud del bebé"),
@@ -165,7 +165,7 @@ CONFIG = {
         "nav": [("feeding", "/fr/alimentation-au-lait-infantile", "Repas"), ("growth", "/fr/croissance-et-developpement", "Croissance"),
                 ("health", "/fr/sante-de-bebe", "Santé"), ("resources", "/fr/guides", "Guides"), ("faq", "/fr/questions", "Questions"), ("en", "{en}", "English")],
         "menu_groups": [
-            ("Repas", [("/fr/alimentation-au-lait-infantile", "Lait infantile et biberons"), ("/fr/allaitement-et-tirage", "Allaitement et tirage"), ("/fr/solides-et-allergenes", "Solides et allergènes")]),
+            ("Repas", [("/fr/alimentation-au-lait-infantile", "Lait infantile et biberons"), ("/fr/suivi-de-l-allaitement", "Suivi de l’allaitement"), ("/fr/suivi-du-tirage", "Suivi du tirage"), ("/fr/solides-et-allergenes", "Solides et allergènes")]),
             ("Croissance et santé", [("/fr/croissance-et-developpement", "Croissance et développement"), ("/fr/sante-de-bebe", "Santé de bébé"), ("/fr/rapport-de-bebe", "Rapport du bébé")]),
             ("Sommeil, couches et plus", [("/fr/suivi-du-sommeil", "Suivi du sommeil"), ("/fr/suivi-des-couches", "Suivi des couches"), ("/fr/flowcast", "FlowCast"), ("/fr/vitamine-d", "Vitamine D"), ("/fr/compte-a-rebours-biberon", "Compte à rebours du biberon")]),
             ("Guides et aide", [("/fr/guides", "Guides"), ("/fr/comparer", "Comparer les applis"), ("/fr/questions", "Questions fréquentes"), ("/fr/feuille-de-route", "Nouveautés et à venir"), ("/fr/pour-les-professionnels", "Pour les professionnels"), ("/fr#printable", "Fiche à imprimer")]),
@@ -174,7 +174,7 @@ CONFIG = {
         "footer_headings": {"product": "Produit", "learn": "En savoir plus", "company": "Feed Flow", "languages": "Langues"},
         "footer_map": {
             "/formula-feeding": ("/fr/alimentation-au-lait-infantile", "Lait infantile et biberons"),
-            "/breastfeeding-pumping": ("/fr/allaitement-et-tirage", "Allaitement et tirage"),
+            "/breastfeeding-pumping": ("/fr/suivi-de-l-allaitement", "Suivi de l’allaitement"),
             "/solids-allergens": ("/fr/solides-et-allergenes", "Solides et allergènes"),
             "/growth-development": ("/fr/croissance-et-developpement", "Croissance et développement"),
             "/baby-health": ("/fr/sante-de-bebe", "Santé de bébé"),

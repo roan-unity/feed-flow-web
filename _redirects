@@ -22,3 +22,9 @@
 # The nursing page is split out of the old combined page (landing pages, 2026-12).
 /breastfeeding-pumping /nursing-tracker 301
 /breastfeeding-pumping.html /nursing-tracker 301
+
+# The combined nursing and pumping pages became the nursing page and a pumping page in Spanish and French (landing pages, 2026-12).
+/es/lactancia-y-extraccion /es/registro-de-lactancia 301
+/es/lactancia-y-extraccion.html /es/registro-de-lactancia 301
+/fr/allaitement-et-tirage /fr/suivi-de-l-allaitement 301
+/fr/allaitement-et-tirage.html /fr/suivi-de-l-allaitement 301

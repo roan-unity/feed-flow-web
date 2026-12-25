@@ -602,6 +602,7 @@ PAGES += COMPARE + QUESTION + KNOWLEDGE + NORDIC + INTL + ARTICLES
 inject_article_links(PAGES)
 import i18n as _i18n
 import lang_pages as _lang_pages
+import landing_pages as _landing_pages
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
 _lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
 _I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI)
@@ -614,6 +615,7 @@ LANG_BUILDS = {}  # lang -> translated pages (feature pages, guides, comparisons
 LANG_QUERIES = {}
 for _lang in _i18n.LANGS:
     _pages, _queries, _urls = _lang_pages.build(_lang, PAGES)
+    _queries.update(_landing_pages.extend_lang(_lang, _pages))  # the landing pages in this language (scripts/landing_pages.py)
     _guides = CONFIG[_lang]["guides"]
     _tool_cards = (percentile_card("es") + tool_card("es")) if _lang == "es" else ""  # tool pages exist in Spanish only so far
     _index = _lang_pages.guides_index(_lang, _pages, _tool_cards)
@@ -677,6 +679,8 @@ def sync_static_pages():
 
 
 for item in PAGES:
+    if item.get("landing_only"):  # a translated landing page: written by landing_pages.build() below
+        continue
     target = ROOT / item["file"]
     target.parent.mkdir(parents=True, exist_ok=True)
     _html = render(item)
@@ -688,7 +692,7 @@ for item in PAGES:
     print(f"Built {target.relative_to(ROOT)}")
 
 import landing_pages as _landing
-_landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES})
+_landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES}, LANG_BUILDS)
 
 query_map = {
     "guides/should-you-use-a-feeding-tracker": ["should I use a baby feeding tracker", "do I need a baby tracker app", "feeding tracker anxiety", "is tracking baby feeds necessary"],

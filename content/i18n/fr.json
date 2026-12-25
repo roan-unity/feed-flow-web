@@ -395,8 +395,8 @@
    "src": "bc44bddd74"
   },
   "breastfeeding-pumping": {
-   "slug": "fr/allaitement-et-tirage",
-   "nav": "Allaitement",
+   "slug": "fr/suivi-de-l-allaitement",
+   "nav": "Suivi de l’allaitement",
    "title": "Suivi de l’allaitement, du tirage et de l’allaitement mixte | Feed Flow",
    "description": "Notez allaitement, tirage, lait tiré et lait infantile au même endroit. Feed Flow offre aux parents et aux consultantes en lactation un historique clair, sans jugement.",
    "eyebrow": "Allaitement, tirage et lait infantile",
@@ -2761,5 +2761,696 @@
    "link_label": "Lire le projet et aider à le définir",
    "src": "79f03162e5"
   }
+ },
+ "landing": {
+  "nursing-tracker": {
+   "slug": "fr/suivi-de-l-allaitement",
+   "eyebrow": "Suivi de l’allaitement, des repas et de la santé",
+   "title": "Suivi d’allaitement avec chronomètre de tétée | Feed Flow",
+   "description": "Suivi d’allaitement pour iPhone : chronométrez chaque tétée d’une touche, gauche et droite en option, pause quand bébé s’arrête. Gratuit à télécharger.",
+   "h1": "Suivi de l’allaitement avec chronomètre en une touche",
+   "hero": "Quel sein, et pendant combien de temps. Ce suivi d’allaitement chronomètre chaque tétée d’une touche, et vous appuyez sur Pause quand bébé fait une pause. Suivez gauche et droite si vous le voulez, ou seulement la tétée. Les minutes et les tétées figurent dans une seule chronologie avec le sommeil et les couches.",
+   "crumb": "Suivi de l’allaitement",
+   "faq_h": "Questions sur le suivi de l’allaitement",
+   "article_h": null,
+   "heroes": [
+    {
+     "caption": "Quel sein, et pendant combien de temps",
+     "alt": "Chronomètre d’allaitement avec un anneau pour chaque côté : 06:32 à gauche, 04:10 à droite, un total de 10:42, et les boutons Pause et Terminer l’allaitement."
+    },
+    {
+     "caption": "Pause quand bébé fait une pause",
+     "alt": "Une séance d’allaitement en pause sur le chronomètre : un anneau à 10:00, en pause depuis 15:17, avec les boutons Reprendre et Terminer l’allaitement."
+    },
+    {
+     "caption": "Des minutes par jour, avec gauche et droite",
+     "alt": "La carte d’allaitement dans les analyses de Maya : 42 minutes par jour sur 3 tétées par jour, des barres des sept derniers jours séparées en gauche et droite, au-dessus d’une grille avec l’heure de chaque tétée."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Les côtés, seulement si vous voulez",
+     "p": "Gauche et droite sont facultatifs. Chronométrez la tétée d’un bloc, ou suivez les côtés et changez d’une touche."
+    },
+    {
+     "h": "Seul le temps de tétée compte",
+     "p": "Un rot, une couche, la sonnette. Mettez le chronomètre en pause, puis reprenez où vous en étiez. Le temps en pause n’est pas compté."
+    },
+    {
+     "h": "Minutes et tétées, additionnées",
+     "p": "Les minutes d’allaitement et les tétées de chaque jour sont additionnées, séparées en gauche et droite quand vous suivez les côtés, avec l’heure de chaque tétée dans une seule grille."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Mesure-t-elle la quantité de lait prise par bébé ?",
+     "a": "Non. Feed Flow chronomètre la tétée et ne mesure jamais le lait. Les minutes restent des minutes. Si un total de lait du jour inclut l’allaitement, cette part utilise une quantité habituelle pour l’âge de bébé et elle est signalée comme une estimation."
+    },
+    {
+     "q": "Est-ce gratuit ?",
+     "a": "La saisie est gratuite : chaque tétée, avec les côtés, les pauses et les totaux du jour."
+    },
+    {
+     "q": "Mon partenaire peut-il voir les tétées ?",
+     "a": "Oui. Invitez votre partenaire ou votre famille à noter les repas du même bébé. C’est gratuit. Les données partagées restent dans les comptes iCloud, pas sur nos serveurs, et nous n’y avons pas accès."
+    },
+    {
+     "q": "Dois-je suivre gauche et droite ?",
+     "a": "Non. Gauche et droite sont facultatifs. Chronométrez la tétée d’un bloc, ou suivez les côtés et changez d’une touche."
+    },
+    {
+     "q": "Que devient le temps quand je mets en pause ?",
+     "a": "Le temps en pause n’est pas compté. Faites une pause pour un rot, une couche ou la sonnette, puis reprenez où vous en étiez."
+    },
+    {
+     "q": "Puis-je noter une tétée que j’ai oublié de chronométrer ?",
+     "a": "Oui. Ouvrez Enregistrement rapide pour ajouter une tétée déjà passée, avec l’heure de fin et sa durée."
+    }
+   ],
+   "related": {
+    "/pumping-tracker": "Suivi du tirage",
+    "/formula-feeding": "Lait infantile et biberon",
+    "/sleep-tracker": "Suivi du sommeil"
+   },
+   "queries": [
+    "suivi allaitement",
+    "appli suivi allaitement",
+    "chronomètre allaitement",
+    "minuteur tétée bébé",
+    "journal des tétées",
+    "suivi tétées sein gauche droit",
+    "carnet d’allaitement bébé"
+   ],
+   "family_alt": "Une mère tient son bébé souriant sur un canapé",
+   "src": "587149a9b5"
+  },
+  "pumping-tracker": {
+   "slug": "fr/suivi-du-tirage",
+   "eyebrow": "Suivi du tirage, des repas et de la santé",
+   "title": "Suivi du tirage de lait : séances et quantités | Feed Flow",
+   "description": "Suivi du tirage pour iPhone : chronométrez chaque séance, notez la quantité sans écrire, en total ou par côté, à côté de chaque repas. Gratuit à télécharger.",
+   "h1": "Suivi du tirage de lait, quantité par quantité",
+   "hero": "Chaque quantité, sans écrire. Ce suivi du tirage chronomètre chaque séance et note la quantité quand vous faites glisser le biberon ou touchez une quantité rapide, en un total ou gauche et droite. Voyez ce que vous avez tiré à côté de ce que bébé a bu.",
+   "crumb": "Suivi du tirage",
+   "faq_h": "Questions sur le suivi du tirage",
+   "article_h": null,
+   "heroes": [
+    {
+     "caption": "Faites glisser le biberon, ou touchez une quantité rapide",
+     "alt": "Chronomètre de tirage sur iPhone : une séance à 10:42, la quantité déjà tirée dans un biberon que vous pouvez faire glisser, et trois quantités rapides."
+    },
+    {
+     "caption": "Chaque séance dans le journal",
+     "alt": "Le journal de Maya du vendredi 25 décembre : le total en biberons, 5 repas et des minutes d’allaitement, une carte Solides avec Banane et Avocat, et une section Lait tiré avec 2 séances, la seconde avec gauche et droite."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Notez sans écrire",
+     "p": "Faites glisser le biberon ou touchez une quantité rapide. Notez un seul chiffre, ou activez gauche et droite et chaque côté garde sa quantité. Mettez le chronomètre en pause quand il le faut."
+    },
+    {
+     "h": "Chaque séance dans le journal",
+     "p": "Chaque séance montre sa quantité, et gauche et droite quand vous les notez. Mauvaise heure ou mauvais côté ? Touchez la séance après coup pour la modifier, ou supprimez-la."
+    },
+    {
+     "h": "Les biberons de lait tiré ont leur propre compte à rebours",
+     "p": "Quand vous donnez du lait tiré au biberon, son compte à rebours dure deux heures, sauf si vous le changez dans les Réglages."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Le tirage compte-t-il comme un repas ?",
+     "a": "Non. Le tirage est noté comme du tirage, jamais comme un repas. Le repas, c’est le biberon que bébé boit."
+    },
+    {
+     "q": "Puis-je voir mon total du jour ?",
+     "a": "Oui. Le journal du jour montre la quantité tirée et le nombre de séances, à côté de ce que bébé a bu."
+    },
+    {
+     "q": "Puis-je voir si un côté donne plus ?",
+     "a": "Oui, dès que vous notez gauche et droite. Chaque séance du journal montre les deux côtés, et la comparaison côte à côte dans les Analyses fait partie de Premium."
+    },
+    {
+     "q": "Puis-je noter gauche et droite ?",
+     "a": "Oui. Activez gauche et droite et chaque côté garde sa quantité. Ou notez un seul chiffre pour toute la séance."
+    },
+    {
+     "q": "Puis-je corriger une mauvaise heure ou un mauvais côté ?",
+     "a": "Oui. Touchez la séance après coup pour la modifier, ou supprimez-la."
+    },
+    {
+     "q": "Combien de temps dure le compte à rebours du lait tiré ?",
+     "a": "Deux heures, comptées à partir du moment où vous démarrez le biberon dans l’appli, sauf si vous le changez dans les Réglages, sous Fenêtre de fraîcheur."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Suivi de l’allaitement",
+    "/formula-feeding": "Lait infantile et biberon",
+    "/combo-feeding": "Allaitement mixte"
+   },
+   "queries": [
+    "suivi tirage de lait",
+    "appli tire-lait suivi",
+    "journal de tirage",
+    "chronomètre tirage lait",
+    "suivre le lait tiré",
+    "tirage gauche et droite appli",
+    "appli tirage lait maternel"
+   ],
+   "family_alt": "Une mère tient son bébé souriant sur un canapé",
+   "src": "f0502dd9ac"
+  },
+  "formula-feeding": {
+   "slug": "fr/alimentation-au-lait-infantile",
+   "eyebrow": "Lait infantile, repas et santé",
+   "title": "Suivi du lait infantile avec compte à rebours | Feed Flow",
+   "description": "Suivi du lait infantile pour iPhone avec compte à rebours du biberon : temps restant, quantité prise, et chaque biberon noté d’une main. Gratuit à télécharger.",
+   "h1": "Suivi du lait infantile avec compte à rebours du biberon",
+   "hero": "Sachez depuis combien de temps ce biberon est sorti. Ce suivi du lait infantile lance un compte à rebours quand vous préparez un biberon, avec le temps restant et la quantité prise. Quand le délai que vous avez fixé est écoulé, le biberon vous le dit et une touche enregistre ce qui a été pris.",
+   "crumb": "Lait infantile et biberon",
+   "faq_h": "Questions sur le suivi du lait infantile",
+   "article_h": "En savoir plus sur le suivi du lait infantile",
+   "heroes": [
+    {
+     "caption": "Depuis combien de temps le biberon est sorti, et la quantité prise",
+     "alt": "Suivi du lait infantile sur iPhone : un biberon en cours avec l’anneau du compte à rebours à 25:51, démarré à 14:45 et jusqu’à 15:45, la quantité prise et celle qui reste, et les boutons Noter · garder et Noter · terminer."
+    },
+    {
+     "caption": "Faites glisser jusqu’à ce qui reste, la quantité prise se calcule",
+     "alt": "Le même biberon avec ce qui reste et ce qui a été pris, avec un curseur qui avance par petits paliers, et les boutons Noter · garder et Noter · terminer."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Un compte à rebours dès que vous démarrez le biberon",
+     "p": "L’anneau décompte le délai que vous avez fixé et montre la quantité prise jusqu’ici. Un biberon de lait tiré a son propre délai."
+    },
+    {
+     "h": "Quand le délai est écoulé, vous le voyez",
+     "p": "L’anneau arrive à 0:00 et un bouton enregistre la quantité prise jusqu’ici. Changez d’abord la quantité si bébé en a pris plus ou moins."
+    },
+    {
+     "h": "Faites glisser jusqu’à ce qui reste",
+     "p": "Faites glisser le biberon jusqu’à ce qui reste et la quantité prise se calcule. Le curseur avance par petits paliers, comme les graduations d’un biberon."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quel délai me donne-t-elle, et puis-je le changer ?",
+     "a": "Une heure pour le lait infantile préparé et deux pour le lait tiré, comptées à partir du moment où vous démarrez le biberon dans l’appli. Vous pouvez changer le délai dans les Réglages, sous Fenêtre de fraîcheur. Feed Flow ne peut pas tester le lait : vérifiez avec l’étiquette ou votre pédiatre."
+    },
+    {
+     "q": "Fonctionne-t-elle avec l’unité que j’utilise ?",
+     "a": "Oui. Choisissez l’unité dans les Réglages et le curseur avance par petits paliers, comme les graduations d’un biberon. Sous Quantités, vous pouvez choisir des paliers plus fins. Les totaux suivent la même unité."
+    },
+    {
+     "q": "Fonctionne-t-elle aussi pour les biberons de lait tiré ?",
+     "a": "Oui. Un biberon de lait tiré a son propre compte à rebours, de deux heures sauf si vous le changez, sous Fenêtre de fraîcheur dans les Réglages. Allaitement, tirage et solides sont dans le même menu."
+    },
+    {
+     "q": "Retient-elle le lait infantile que j’utilise ?",
+     "a": "Oui. Choisissez votre lait avec le bouton Produit, et chaque biberon noté garde le lait que vous avez choisi."
+    },
+    {
+     "q": "Mon partenaire peut-il noter des biberons aussi ?",
+     "a": "Oui. Invitez votre partenaire ou votre famille à noter les repas du même bébé. C’est gratuit. Les données partagées restent dans les comptes iCloud, pas sur nos serveurs, et nous n’y avons pas accès."
+    },
+    {
+     "q": "Le compte à rebours du biberon est-il gratuit ?",
+     "a": "Oui. Noter un biberon et le compte à rebours sont gratuits."
+    }
+   ],
+   "related": {
+    "/guides/how-much-formula-by-age": "Quelle quantité de lait infantile selon l’âge",
+    "/pumping-tracker": "Suivi du tirage",
+    "/nursing-tracker": "Suivi de l’allaitement",
+    "/bottle-countdown": "Compte à rebours du biberon"
+   },
+   "article": {
+    "h": "Biberons et comptes à rebours",
+    "html": "<p>Notez ce que vous avez préparé et ce que bébé a pris. Les biberons de lait infantile et de lait tiré figurent à côté de l’allaitement et du tirage.</p><p>Le compte à rebours part du moment où vous démarrez le biberon dans l’appli : une heure pour le lait infantile et deux pour le lait tiré, jusqu’à ce que vous le changiez dans les Réglages. C’est un aide-mémoire, pas un capteur. Fixez le délai d’après l’étiquette du lait infantile et votre pédiatre.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Préparation et conservation du lait infantile ARROW</a>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi lait infantile",
+    "appli suivi biberons",
+    "minuteur biberon bébé",
+    "compte à rebours biberon",
+    "suivi des biberons bébé",
+    "suivi lait infantile et lait tiré",
+    "appli alimentation bébé iPhone"
+   ],
+   "family_alt": "Une mère donne le biberon à son bébé",
+   "src": "b2ac6a0434"
+  },
+  "solids-allergens": {
+   "slug": "fr/solides-et-allergenes",
+   "eyebrow": "Solides, repas et santé",
+   "title": "Suivi de la diversification et des allergènes | Feed Flow",
+   "description": "Suivi des aliments et allergènes sur iPhone : chaque repas aliment par aliment, les neuf allergènes majeurs rencontrés, et vos notes de réaction. Gratuit.",
+   "h1": "Suivi des aliments et des allergènes, repas par repas",
+   "hero": "Notez le repas, aliment par aliment. Ce suivi des aliments et des allergènes compte combien des neuf allergènes majeurs bébé a rencontrés, et vous laisse noter une réaction quand vous la voyez. Chaque repas figure à côté des repas de lait.",
+   "crumb": "Suivi des solides et allergènes",
+   "faq_h": "Questions sur le suivi des aliments et des allergènes",
+   "article_h": "En savoir plus sur le suivi des aliments et des allergènes",
+   "heroes": [
+    {
+     "caption": "Notez le repas, aliment par aliment",
+     "alt": "Suivi des aliments de bébé : un goûter en cours avec un chronomètre à 12:00, avec Pomme, Avocat, Patate douce et Banane ajoutés, et la quantité au total : une dégustation, un peu, moyen ou beaucoup, avec moyen choisi."
+    },
+    {
+     "caption": "Chaque allergène, avec sa première date. Grille complète avec Premium",
+     "alt": "Carte des allergènes, 6 sur 9 introduits : Lait, Œuf, Arachide, Soja, Blé et Sésame, chacun avec une première date et un nombre de dégustations, Fruits à coque, Poisson et Crustacés pas encore essayés, et un bouton Enregistrer la réaction."
+    },
+    {
+     "caption": "Ce que bébé a déjà goûté",
+     "alt": "Une carte des 18 aliments que Maya a goûtés, le plus récent étant la Myrtille le 24 décembre, avec les allergènes signalés, et une liste Les plus mangés avec Banane, Poire, Flocons d’avoine, Avocat et Patate douce et leurs premières dates."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Des aliments qui ne sont pas dans la liste",
+     "p": "Saisissez votre propre aliment et il est enregistré avec le repas. Un aliment que vous saisissez ne compte pas pour les allergènes."
+    },
+    {
+     "h": "Chaque allergène, son propre historique",
+     "p": "Voyez combien des neuf bébé a rencontrés et toute réaction que vous avez notée. La première date et le nombre de dégustations de chaque allergène font partie de Premium."
+    },
+    {
+     "h": "Des photos sur la réaction",
+     "p": "Notez une réaction avec le moment où elle est apparue, celui où elle est passée et une note, et ajoutez jusqu’à cinq photos à la fois. Elles restent sur le téléphone qui les a prises."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quels allergènes suit-elle ?",
+     "a": "Lait de vache, œuf, arachide, fruits à coque, soja, blé, poisson, crustacés et sésame. Le céleri, la moutarde, le lupin, les mollusques et les sulfites ont leur propre liste, Moins courants."
+    },
+    {
+     "q": "Me dit-elle quand commencer un aliment ?",
+     "a": "Non. Il n’y a ni plan ni calendrier. Elle note ce que bébé a mangé et toute réaction. Les conseils de votre pédiatre passent avant tout."
+    },
+    {
+     "q": "M’avertit-elle en cas de réaction ?",
+     "a": "Elle note ce que vous avez vu et quand, et ne pose jamais de diagnostic. Si vous choisissez un gonflement ou une gêne respiratoire en notant, l’appli affiche un bandeau qui vous dit de chercher des soins médicaux tout de suite."
+    },
+    {
+     "q": "Puis-je ajouter un aliment qui n’est pas dans la liste ?",
+     "a": "Oui. Saisissez votre propre aliment et il est enregistré avec le repas. Un aliment que vous saisissez ne compte pas pour les allergènes."
+    },
+    {
+     "q": "Puis-je noter la quantité que bébé a mangée ?",
+     "a": "Oui. En notant un repas, choisissez la quantité au total : une dégustation, un peu, moyen ou beaucoup."
+    },
+    {
+     "q": "Puis-je ajouter des photos à une réaction ?",
+     "a": "Oui, jusqu’à cinq à la fois. Elles restent sur le téléphone qui les a prises."
+    }
+   ],
+   "related": {
+    "/guides/allergen-reaction-diary": "Journal des réactions aux allergènes",
+    "/baby-health": "Santé de bébé",
+    "/nursing-tracker": "Suivi de l’allaitement"
+   },
+   "article": {
+    "h": "Une réaction, notée",
+    "html": "<p>Après un nouvel aliment, vous notez ce que vous avez vu, quand c’est apparu, quand c’est passé, et l’aliment dont vous vous doutez. Chaque élément garde son heure : quand vous en parlez à votre pédiatre, l’ordre est là.</p><p>Un ordre dans le temps ne prouve pas à lui seul qu’un aliment a causé quelque chose. Un autre aliment, un rhume ou une peau sèche peuvent coïncider. Feed Flow tient le journal ; votre pédiatre le lit.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Comment tenir un journal des réactions aux allergènes ARROW</a>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi diversification alimentaire",
+    "appli allergènes bébé",
+    "journal alimentaire bébé",
+    "suivre les nouveaux aliments de bébé",
+    "carnet de diversification",
+    "les neuf allergènes majeurs",
+    "DME suivi des aliments"
+   ],
+   "family_alt": "Une mère et un père allongés près de leur bébé souriant",
+   "src": "6db0d6a4ef"
+  },
+  "sleep-tracker": {
+   "slug": "fr/suivi-du-sommeil",
+   "eyebrow": "Sommeil, repas et santé",
+   "title": "Suivi du sommeil de bébé : siestes et nuits | Feed Flow",
+   "description": "Suivi du sommeil de bébé pour iPhone : Démarrer au coucher, Réveillé la nuit, siestes et nuits à côté de chaque repas. Gratuit à télécharger.",
+   "h1": "Suivi du sommeil de bébé pour les siestes et les nuits",
+   "hero": "Le temps de sommeil, compté en direct. Choisissez Sommeil dans le menu d’ajout et appuyez sur Démarrer au coucher de bébé : ce suivi compte le temps de sommeil sous un ciel nocturne. Un réveil ne termine pas la nuit, et siestes et nuits figurent à côté de chaque repas.",
+   "crumb": "Suivi du sommeil",
+   "faq_h": "Questions sur le suivi du sommeil de bébé",
+   "article_h": "En savoir plus sur le suivi du sommeil de bébé",
+   "heroes": [
+    {
+     "caption": "Le temps de sommeil, compté en direct",
+     "alt": "Suivi du sommeil de bébé la nuit : le temps de sommeil, 1 h 32 min depuis 19:58, la nuit dessinée en arc, et les boutons Réveillé et Finir la nuit."
+    },
+    {
+     "caption": "Un réveil ne termine pas la nuit",
+     "alt": "La même nuit après un réveil : endormi cette nuit 5 h 37 min, 1 réveil, 2 h 25 min pour cette période, l’arc de la nuit et les boutons Réveillé et Finir la nuit."
+    },
+    {
+     "caption": "Le sommeil du jour, la plus longue période et la nuit dernière",
+     "alt": "L’écran Aujourd’hui de Maya avec le lait du jour, 4 repas au total, et la carte Sommeil : 15 h, 3 sommeils aujourd’hui, une plus longue période de 12 h, et la nuit dernière de 18:30 à 6:30 sur une barre de la journée."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Siestes et nuits, distinguées",
+     "p": "Vous ne marquez jamais un sommeil comme sieste. Feed Flow distingue siestes et nuits d’après l’heure de la journée."
+    },
+    {
+     "h": "Une nuit avec des réveils reste une seule nuit",
+     "p": "Touchez Réveillé quand bébé se réveille et Rendormi quand il se rendort, autant de fois que la nuit l’exige, en mode Rapide ou Séance. Cela reste un seul sommeil jusqu’à ce que vous touchiez Finir la nuit."
+    },
+    {
+     "h": "Le sommeil du jour, en chiffres",
+     "p": "Aujourd’hui montre les heures dormies, la plus longue période et la nuit dernière sur une barre de la journée, à côté des repas."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Prédit-elle les siestes ou les fenêtres d’éveil ?",
+     "a": "Non. Le sommeil dans Feed Flow est un relevé de ce qui s’est passé : quand bébé a dormi, combien de temps, et comment la nuit s’est déroulée. Ni horaires ni plans de sommeil."
+    },
+    {
+     "q": "Les deux parents peuvent-ils terminer un sommeil ?",
+     "a": "Oui. Avec le partage en famille, l’autre parent voit le sommeil en cours sur son téléphone et peut toucher Réveillé ou Finir la nuit."
+    },
+    {
+     "q": "J’ai oublié de le démarrer. Puis-je l’ajouter après ?",
+     "a": "Oui. Ajoutez un sommeil passé avec son heure de début et de réveil, et touchez un sommeil ensuite pour le modifier."
+    },
+    {
+     "q": "Comment distingue-t-elle une sieste d’une nuit ?",
+     "a": "Vous ne marquez jamais un sommeil comme sieste. Feed Flow distingue siestes et nuits d’après l’heure de la journée."
+    },
+    {
+     "q": "Et si bébé se réveille pendant la nuit ?",
+     "a": "Touchez Réveillé quand bébé se réveille et Rendormi quand il se rendort. Cela reste une seule nuit jusqu’à ce que vous touchiez Finir la nuit."
+    },
+    {
+     "q": "Puis-je voir combien de temps bébé met à s’endormir ?",
+     "a": "Oui. Choisissez Séance dans Réglages, Sommeil. Démarrer commence alors quand vous couchez bébé, et S’est endormi marque le moment où il s’endort."
+    }
+   ],
+   "related": {
+    "/diaper-tracker": "Suivi des couches",
+    "/nursing-tracker": "Suivi de l’allaitement",
+    "/baby-health": "Santé de bébé"
+   },
+   "article": {
+    "h": "Les boutons, de nuit et de jour",
+    "html": "<p>Choisissez Sommeil dans le menu d’ajout, puis appuyez sur <strong>Démarrer</strong> au coucher de bébé. Pendant qu’il dort, vous voyez deux boutons : <strong>Réveillé</strong> et <strong>Finir la nuit</strong>, ou <strong>Finir la sieste</strong> le jour. Réveillé garde le sommeil ouvert : quand bébé se rendort, vous touchez <strong>Rendormi</strong> et cela reste une seule nuit.</p><p>Envie de voir combien de temps il a mis à s’endormir ? Choisissez <strong>Séance</strong> dans Réglages, Sommeil. Démarrer commence alors quand vous couchez bébé, et <strong>S’est endormi</strong> marque le moment où il s’endort. Rapide est le mode par défaut.</p>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi sommeil bébé",
+    "appli suivi des siestes",
+    "appli sommeil bébé",
+    "noter les réveils de bébé",
+    "journal de sommeil nouveau-né",
+    "suivi siestes et repas",
+    "appli sommeil bébé iPhone"
+   ],
+   "family_alt": "Un père tient son bébé près d’une fenêtre",
+   "src": "466f74f98f"
+  },
+  "diaper-tracker": {
+   "slug": "fr/suivi-des-couches",
+   "eyebrow": "Couches, repas et santé",
+   "title": "Suivi des couches de bébé en une touche | Feed Flow",
+   "description": "Suivi des couches pour iPhone : mouillée, sale, les deux ou sèche en une touche, avec couleur, consistance ou photo si vous voulez, et les totaux de la semaine. Gratuit.",
+   "h1": "Suivi des couches : mouillée ou sale, en une touche",
+   "hero": "Les couches en une touche. Mouillée, sale, les deux ou sèche, et quand des selles ont un aspect différent, touchez Plus de choix pour ajouter la couleur, la consistance ou une photo. Les totaux de la semaine sont là quand vous les voulez.",
+   "crumb": "Suivi des couches",
+   "faq_h": "Questions sur le suivi des couches",
+   "article_h": "En savoir plus sur le suivi des couches",
+   "heroes": [
+    {
+     "caption": "Mouillée, sale, les deux ou sèche",
+     "alt": "Suivi des couches : la feuille de la couche ouverte sur Aujourd’hui avec les boutons Mouillée, Sale et Les deux, un bouton Sèche, la ligne Un toucher l’enregistre maintenant, et une rangée Plus de choix."
+    },
+    {
+     "caption": "Couleur, consistance et quantité, si vous voulez",
+     "alt": "Les détails d’une couche avec des selles : choix de couleur du noir au pâle ou blanc, consistance de dure à liquide, quantité de trace à grande, et Aussi remarqué avec Mucus, Sang, A fui et Érythème."
+    },
+    {
+     "caption": "Une semaine de couches, en un coup d’œil",
+     "alt": "La carte Couches dans Bébé, onglet Santé de Maya : aujourd’hui 4 mouillées et 1 sale, sur les 7 derniers jours 43 mouillées et 12 sales, et un graphique sur 7 jours des couches mouillées et sales par jour au-dessus d’une rangée de couleurs de selles."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Fait en une touche",
+     "p": "Ouvrez le menu, touchez Couche, touchez ce que vous avez trouvé."
+    },
+    {
+     "h": "Couleur et consistance, quand vous voulez",
+     "p": "Touchez Plus de choix pour la couleur, la consistance, la quantité, ce que vous avez remarqué d’autre et une photo. Tout est facultatif."
+    },
+    {
+     "h": "La semaine en un coup d’œil",
+     "p": "Bébé, Santé affiche les totaux d’aujourd’hui et des 7 derniers jours. Le graphique des couches mouillées et sales par jour fait partie de Premium."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Que puis-je noter en plus de mouillée et sale ?",
+     "a": "Les vérifications de couche sèche, la couleur de l’urine et des selles, la consistance, la quantité, ce que vous avez remarqué, comme un érythème ou une fuite, des photos et une note. Tout est facultatif ; une touche suffit. Une photo reste sur le téléphone qui l’a prise, alors que la couche elle-même se synchronise avec toutes les personnes avec qui vous partagez bébé."
+    },
+    {
+     "q": "Me dira-t-elle si quelque chose ne va pas ?",
+     "a": "Non. Elle montre vos propres saisies et ne juge jamais une couche. Pour quelques couleurs, une ligne calme apparaît pendant la saisie et suggère de la montrer à votre pédiatre. Sa source, l’Académie américaine de pédiatrie, est à une touche."
+    },
+    {
+     "q": "Mon partenaire peut-il noter des couches aussi ?",
+     "a": "Oui. Avec le partage en famille, une couche notée sur un téléphone apparaît sur l’autre."
+    },
+    {
+     "q": "Puis-je noter une couche sèche ?",
+     "a": "Oui. Touchez Sèche dans la même feuille que Mouillée, Sale et Les deux."
+    },
+    {
+     "q": "Où voir la semaine ?",
+     "a": "Sous Bébé, Santé. Elle montre aujourd’hui et les 7 derniers jours en totaux. Le graphique jour par jour fait partie de Premium."
+    }
+   ],
+   "related": {
+    "/sleep-tracker": "Suivi du sommeil",
+    "/baby-health": "Santé de bébé",
+    "/nursing-tracker": "Suivi de l’allaitement"
+   },
+   "article": {
+    "h": "Où apparaissent les couches",
+    "html": "<ul><li><strong>Aujourd’hui :</strong> les totaux de mouillées et de sales, et l’heure du dernier change.</li><li><strong>Chronologie :</strong> chaque change de la journée, à côté des repas et des sommeils.</li><li><strong>Bébé, Santé :</strong> aujourd’hui et les 7 derniers jours en totaux.</li></ul>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi des couches",
+    "appli compteur de couches",
+    "couches mouillées et sales suivi",
+    "journal des selles bébé",
+    "compteur de changes de couche",
+    "couleur des selles bébé suivi",
+    "appli couches nouveau-né"
+   ],
+   "family_alt": "Un père tient son bébé près d’une fenêtre",
+   "src": "536afc8c52"
+  },
+  "growth-development": {
+   "slug": "fr/croissance-et-developpement",
+   "eyebrow": "Croissance, repas et santé",
+   "title": "Suivi de croissance de bébé : courbe de l’OMS | Feed Flow",
+   "description": "Notez poids, taille et tour de tête et voyez le poids de bébé sur la courbe de l’OMS. Cochez les étapes au fil du temps, avec des photos.",
+   "h1": "Suivi de croissance de bébé avec la courbe de l’OMS",
+   "hero": "Chaque pesée sur la courbe de l’OMS. Ce suivi de croissance trace le poids, avec la taille et la tête, et montre où se situe le poids sur la courbe de l’OMS. Cochez les étapes au fil du temps.",
+   "crumb": "Suivi de croissance et développement",
+   "faq_h": "Questions sur le suivi de croissance de bébé",
+   "article_h": "En savoir plus sur le suivi de croissance de bébé",
+   "heroes": [
+    {
+     "caption": "Chaque pesée sur la courbe de l’OMS",
+     "alt": "Suivi de croissance de bébé : la carte de poids de Maya dans l’onglet Croissance, dernière pesée du 23 décembre au 54e percentile, les pesées tracées sur la plage de l’OMS du 3e au 97e percentile, et un tableau des trois dernières pesées."
+    },
+    {
+     "caption": "Ajoutez une pesée depuis la maison ou la clinique",
+     "alt": "La feuille pour enregistrer le poids : la date, un choix Maison ou Clinique, une zone de commentaire, Ajouter des étiquettes, et un poids avec la dernière pesée en dessous."
+    },
+    {
+     "caption": "Les premières fois, cochées avec la date",
+     "alt": "L’onglet Étapes : Bienvenue au monde, Première tétée ou premier biberon et Retour au poids de naissance, puis Suit un visage et Premier sourire social avec une note, chacune cochée avec sa date et un bouton appareil photo."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Des pesées sur la courbe de l’OMS",
+     "p": "Chaque pesée est tracée sur la plage de l’OMS, avec le dernier percentile à côté."
+    },
+    {
+     "h": "Notez avec vos mesures",
+     "p": "Saisissez le poids, la taille et la tête. Indiquez pour chaque mesure si elle vient de la maison ou de la clinique."
+    },
+    {
+     "h": "Les premières fois, gardées au fil du temps",
+     "p": "Cochez une étape quand elle arrive. Ajoutez vos propres moments, avec une note et des photos."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "La courbe de croissance est-elle gratuite ?",
+     "a": "Oui. La courbe de poids et le dernier percentile sont gratuits. La taille et la tête sur la courbe de l’OMS font partie de Premium."
+    },
+    {
+     "q": "Que signifie un percentile ?",
+     "a": "Il compare votre bébé à la référence de l’OMS. Le 25e percentile signifie qu’environ 25 bébés sur 100 du même âge et du même sexe pèsent moins. Il décrit la croissance de votre bébé ; il ne la juge pas."
+    },
+    {
+     "q": "Puis-je noter les mesures de la clinique ?",
+     "a": "Oui. Indiquez pour chaque mesure si elle vient de la maison ou de la clinique, et filtrez la courbe selon l’une ou l’autre."
+    },
+    {
+     "q": "Mon bébé est né prématuré. Utilise-t-elle l’âge corrigé ?",
+     "a": "Oui. Ajoutez la date prévue d’accouchement quand votre bébé est né avant 37 semaines, et les courbes utilisent l’âge corrigé jusqu’à 24 mois."
+    },
+    {
+     "q": "Puis-je l’apporter chez le pédiatre ?",
+     "a": "Oui. Le rapport réunit repas, croissance et étapes dans un seul PDF à apporter à une consultation ou à envoyer avant. Le rapport fait partie de Premium."
+    },
+    {
+     "q": "Puis-je ajouter mes propres étapes ?",
+     "a": "Oui. Ajoutez vos propres moments, avec une note et des photos."
+    }
+   ],
+   "related": {
+    "/guides/who-growth-percentiles": "Les percentiles de l’OMS expliqués",
+    "/baby-report": "Rapport du bébé",
+    "/baby-health": "Santé de bébé",
+    "/solids-allergens": "Solides et allergènes"
+   },
+   "article": {
+    "h": "Une pesée de la clinique",
+    "html": "<p>Vous avez une seule mesure d’une consultation ? Le <a href=\"/tools/baby-growth-percentile-calculator\">calculateur de percentiles de croissance</a> la place sur la courbe de l’OMS, sans rien enregistrer ni envoyer.</p><p>Feed Flow utilise les <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">normes de croissance de l’enfant de l’OMS</a>. Votre pédiatre peut utiliser un autre graphique, et lit une mesure avec un examen et l’historique de votre bébé.</p>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi croissance bébé",
+    "courbe de poids bébé OMS",
+    "appli percentiles bébé",
+    "courbe de croissance bébé",
+    "noter poids et taille de bébé",
+    "suivi des étapes de bébé",
+    "carnet de croissance bébé appli"
+   ],
+   "family_alt": "Une mère et un père allongés près de leur bébé souriant",
+   "src": "eab62d9dff"
+  },
+  "baby-health": {
+   "slug": "fr/sante-de-bebe",
+   "eyebrow": "Santé et repas",
+   "title": "Suivi santé de bébé : questions pour le pédiatre | Feed Flow",
+   "description": "Suivi de la santé de bébé pour iPhone : marquez ce que vous notez, ajoutez un sujet et revenez-y quand vous voulez, à côté de chaque repas. Gratuit à télécharger.",
+   "h1": "Suivi de la santé de bébé : marquez ce qu’il faut demander au pédiatre",
+   "hero": "Ne perdez jamais le fil de ce qui compte. Marquez tout ce que vous notez. Revenez-y quand vous voulez. Vaccins, médicaments et réactions figurent dans la même chronologie que chaque repas, couche et sommeil.",
+   "crumb": "Suivi de la santé de bébé",
+   "faq_h": "Questions sur le suivi de la santé de bébé",
+   "article_h": "En savoir plus sur le suivi de la santé de bébé",
+   "heroes": [
+    {
+     "caption": "Marquez une entrée, avec une note et un sujet",
+     "alt": "Suivi de la santé de bébé : la feuille de commentaire d’une couche avec la note À demander à la prochaine consultation, des puces de sujet de Symptôme à Autre, Ajouter des étiquettes, et la marque activée."
+    },
+    {
+     "caption": "Glissez une ligne pour la marquer ou la commenter",
+     "alt": "La liste Aujourd’hui de Maya sous une carte Vitamine D, avec une séance de tirage glissée pour montrer un bouton marquer et un bouton commenter, puis les repas du jour avec l’écart le plus long et l’écart moyen, et des entrées Mouillée, Sieste et Allaitement."
+    },
+    {
+     "caption": "Apportez le rapport à la consultation. Fait partie de Premium",
+     "alt": "Le rapport du bébé de Maya, un aperçu PDF avec un bouton Partager le PDF : un rapport des repas de la naissance à aujourd’hui, de 7 à 9 repas par jour, et un tableau de l’allaitement, du lait infantile, du lait tiré et des repas."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Se souvenir de quoi demander",
+     "p": "Un érythème, une nuit courte, une couche étrange, une question pour la consultation. Marquez-le en glissant, ou avec l’interrupteur quand vous écrivez un commentaire, et il attend que vous soyez prêt à y revenir."
+    },
+    {
+     "h": "Filtrer selon le sujet",
+     "p": "Chaque marque peut dire de quoi elle parle. Filtrez la liste par sujet quand vous arrivez à la consultation."
+    },
+    {
+     "h": "Chaque date, gardée pour vous",
+     "p": "Notez un vaccin, un médicament donné ou une réaction, et cela rejoint la même chronologie : les dates sont là quand le médecin les demande."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Feed Flow donne-t-elle des conseils médicaux ?",
+     "a": "Non. Elle garde un relevé clair de ce que vous notez. Elle ne pose jamais de diagnostic et ne suggère jamais de dose ; les conseils de votre pédiatre passent avant tout."
+    },
+    {
+     "q": "Où apparaissent mes marques ?",
+     "a": "Dans une seule liste sous Bébé, Santé, avec un petit drapeau sur l’entrée elle-même."
+    },
+    {
+     "q": "Puis-je montrer mes marques au médecin ?",
+     "a": "Oui. Ouvrez la liste pendant la consultation, ou partagez le rapport en PDF, où les marques ont leur propre section. Le rapport fait partie de Premium."
+    },
+    {
+     "q": "Puis-je marquer quelque chose depuis la liste Aujourd’hui ?",
+     "a": "Oui. Glissez une ligne pour la marquer ou ajouter un commentaire."
+    },
+    {
+     "q": "Une marque peut-elle dire de quoi elle parle ?",
+     "a": "Oui. Choisissez un sujet en la marquant, comme Symptôme, Alimentation, Sommeil ou Couche, et filtrez la liste par sujet ensuite."
+    }
+   ],
+   "related": {
+    "/vitamin-d-tracker": "Suivi de la vitamine D",
+    "/solids-allergens": "Solides et allergènes",
+    "/baby-report": "Rapport du bébé",
+    "/growth-development": "Croissance et développement"
+   },
+   "article": {
+    "h": "Médicaments et vitamine D",
+    "html": "<p>Notez quand un médicament a été donné, avec son nom et votre note.</p><p>La vitamine D a sa propre coche quotidienne et un rappel facultatif le soir.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lire le suivi de la vitamine D ARROW</a>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "queries": [
+    "suivi santé bébé",
+    "appli vaccins bébé",
+    "journal des symptômes bébé",
+    "questions à poser au pédiatre appli",
+    "chronologie santé bébé",
+    "suivi des médicaments bébé",
+    "notes pour la consultation du pédiatre"
+   ],
+   "family_alt": "Une mère et un père allongés près de leur bébé souriant",
+   "src": "2e8bbfbf68"
+  }
+ },
+ "landing_ui": {
+  "screens": "Écrans de Feed Flow",
+  "illustrative": "Image d’illustration",
+  "og_alt": "{h1} : écrans de Feed Flow sur iPhone",
+  "offer": "Téléchargement gratuit. La saisie est gratuite, pour toujours. Des achats facultatifs sont disponibles dans l’App Store."
  }
 }
