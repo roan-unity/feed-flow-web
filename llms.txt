@@ -256,7 +256,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Baby-Tracker, in den du und dein Partner beide eintragt: https://tryfeedflow.app/de/babyprotokoll-teilen
 - Beikost- und Allergen-Tracker für dein Baby: https://tryfeedflow.app/de/beikost-allergene-tracker
 - Fläschchen-Countdown: Wann wurde das Fläschchen gemacht?: https://tryfeedflow.app/de/flaschen-countdown
-- Milchnahrung-Tracker mit Fläschchen-Countdown: https://tryfeedflow.app/de/flaschennahrung-tracker
+- Milchnahrungs-Tracker mit Fläschchen-Countdown: https://tryfeedflow.app/de/flaschennahrung-tracker
 - FlowCast: Vorhersage der nächsten Mahlzeit & Planung: https://tryfeedflow.app/de/flowcast
 - Feed Flow: Fragen und Antworten für Eltern und Fachpersonen: https://tryfeedflow.app/de/fragen-und-antworten
 - Feed Flow für Stillberatung und Kinderarztpraxen: https://tryfeedflow.app/de/fuer-fachkraefte
@@ -433,7 +433,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Páginas em português
 - App de Aleitamento Misto: Peito e Fórmula: https://tryfeedflow.app/pt/aleitamento-misto
-- Registro de fórmula com contagem da mamadeira: https://tryfeedflow.app/pt/alimentacao-com-formula
+- Registro de fórmula com timer da mamadeira: https://tryfeedflow.app/pt/alimentacao-com-formula
 - App Grátis de Alimentação do Bebê para iPhone, sem Anúncios: https://tryfeedflow.app/pt/app-gratis-alimentacao-bebe
 - Melhor app de bebê para iPhone: comparação honesta: https://tryfeedflow.app/pt/comparar
 - Alternativa ao Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/pt/comparar/baby-daybook

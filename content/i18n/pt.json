@@ -2833,8 +2833,8 @@
      "alt": "O cartão de amamentação nas análises da Maya: 42 minutos por dia em 3 mamadas por dia, barras dos últimos sete dias divididas em esquerda e direita, acima de uma grade com o horário de cada mamada."
     },
     {
-     "caption": "Os dois pais e um avô ou avó, com o mesmo bebê",
-     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como co-pais, Ingrid como avó ou avô com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
+     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
    "benefits": [
@@ -2974,10 +2974,10 @@
   "formula-feeding": {
    "slug": "pt/alimentacao-com-formula",
    "eyebrow": "Fórmula, mamadas e saúde",
-   "title": "Registro de fórmula com contagem da mamadeira | Feed Flow",
-   "description": "Registro de fórmula para iPhone com contagem da mamadeira: veja o tempo que resta e o que foi tomado e registre cada mamadeira com uma mão. Baixe grátis.",
+   "title": "Registro de fórmula com timer da mamadeira | Feed Flow",
+   "description": "Registro de fórmula para iPhone com contagem regressiva: veja o tempo que resta e o que foi tomado e registre cada mamadeira com uma mão. Baixe grátis.",
    "h1": "Registro de fórmula com contagem regressiva da mamadeira",
-   "hero": "Saiba há quanto tempo esta mamadeira está pronta. Este registro de fórmula inicia uma contagem regressiva quando você prepara uma mamadeira, com o tempo que resta e o que o bebê tomou. Quando o tempo que você definiu termina, a mamadeira avisa e um toque registra o que foi tomado.",
+   "hero": "Saiba há quanto tempo esta mamadeira está pronta. Este registro de fórmula inicia uma contagem regressiva quando você prepara uma mamadeira, com o tempo que resta e o que o bebê tomou. Quando o tempo que você definiu termina, a mamadeira mostra e um toque registra o que foi tomado.",
    "crumb": "Fórmula e mamadeira",
    "faq_h": "Perguntas sobre o registro de fórmula",
    "article_h": "Mais sobre o registro de fórmula",
@@ -3039,7 +3039,7 @@
    },
    "article": {
     "h": "Mamadeiras e contagens regressivas",
-    "html": "<p>Registre o que você preparou e o que o bebê tomou. As mamadeiras de fórmula e de leite extraído ficam ao lado da amamentação e da extração.</p><p>A contagem regressiva corre desde que você inicia a mamadeira no app: uma hora para a fórmula e duas para o leite extraído, até você mudar nas Configurações. É um lembrete, não um sensor. Defina o tempo pelo rótulo da fórmula e pelo seu pediatra.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Preparo e conservação da fórmula ARROW</a>",
+    "html": "<p>Registre o que você preparou e o que o bebê tomou. As mamadeiras de fórmula e de leite extraído ficam ao lado da amamentação e da extração.</p><p>A contagem regressiva corre desde que você inicia a mamadeira no app: uma hora para a fórmula e duas para o leite extraído, até você mudar nas Configurações. É uma ajuda para a memória, não um sensor. Defina o tempo seguindo o rótulo da fórmula e a orientação do seu pediatra.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Preparo e conservação da fórmula ARROW</a>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
@@ -3092,7 +3092,7 @@
     },
     {
      "h": "Fotos na reação",
-     "p": "Anote uma reação com o momento em que apareceu, o momento em que passou e uma nota, e adicione até cinco fotos de uma vez. Elas ficam no telefone que as tirou."
+     "p": "Anote uma reação com o momento em que apareceu, o momento em que passou e uma nota, e adicione até cinco fotos de uma vez. Elas ficam no celular em que foram tiradas."
     }
    ],
    "faqs": [
@@ -3118,7 +3118,7 @@
     },
     {
      "q": "Posso adicionar fotos a uma reação?",
-     "a": "Sim, até cinco de uma vez. Elas ficam no telefone que as tirou."
+     "a": "Sim, até cinco de uma vez. Elas ficam no celular em que foram tiradas."
     }
    ],
    "related": {
@@ -3152,7 +3152,7 @@
    "title": "Registro de sono do bebê: sonecas e noites | Feed Flow",
    "description": "Registro de sono do bebê para iPhone: toque em Iniciar ao deitar o bebê, anote os despertares e veja sonecas e noites ao lado das mamadas. Baixe grátis.",
    "h1": "Registro de sono do bebê para sonecas e noites",
-   "hero": "O tempo de sono, contado ao vivo. Escolha Sono no menu de registro e toque em Iniciar quando o bebê for deitado, e este registro de sono conta o tempo dormindo sob um céu noturno. Um despertar não encerra a noite, e sonecas e noites ficam ao lado de cada mamada.",
+   "hero": "O tempo de sono, contado ao vivo. Escolha Sono no menu de registro e toque em Iniciar quando deitar o bebê, e este registro de sono conta o tempo dormindo sob um céu noturno. Um despertar não encerra a noite, e sonecas e noites ficam ao lado de cada mamada.",
    "crumb": "Registro de sono",
    "faq_h": "Perguntas sobre o registro de sono do bebê",
    "article_h": "Mais sobre o registro de sono do bebê",
@@ -3167,11 +3167,11 @@
     },
     {
      "caption": "O sono de hoje, o trecho mais longo e a noite passada",
-     "alt": "A tela Hoje da Maya com o leite do dia até agora, 4 mamadas no total, e o cartão de Sono: 15 h, 3 sonos hoje, um trecho mais longo de 12 h, e a noite passada das 18:30 às 6:30 em uma barra do dia."
+     "alt": "A tela Hoje da Maya com o leite do dia até agora, 4 mamadas no total, e o cartão de Sono: 15 h, 3 períodos de sono hoje, um trecho mais longo de 12 h, e a noite passada das 18:30 às 6:30 em uma barra do dia."
     },
     {
-     "caption": "Os dois pais e um avô ou avó, com o mesmo bebê",
-     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como co-pais, Ingrid como avó ou avô com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
+     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
    "benefits": [
@@ -3195,7 +3195,7 @@
     },
     {
      "q": "Os dois pais podem encerrar um sono?",
-     "a": "Sim. Com o compartilhamento em família, o outro pai ou mãe vê o sono em andamento no próprio telefone e pode tocar em Acordou ou Encerrar noite."
+     "a": "Sim. Com o compartilhamento em família, o outro pai ou mãe vê o sono em andamento no próprio celular e pode tocar em Acordou ou Encerrar noite."
     },
     {
      "q": "Esqueci de iniciar. Posso adicionar depois?",
@@ -3221,7 +3221,7 @@
    },
    "article": {
     "h": "Os botões, de noite e de dia",
-    "html": "<p>Escolha Sono no menu de registro e toque em <strong>Iniciar</strong> quando o bebê for deitado. Enquanto ele dorme, você vê dois botões: <strong>Acordou</strong> e <strong>Encerrar noite</strong>, ou <strong>Encerrar soneca</strong> durante o dia. Acordou mantém o sono aberto, então, quando o bebê se acalmar, você toca em <strong>Voltou a dormir</strong> e continua sendo uma só noite.</p><p>Quer ver quanto tempo levou para pegar no sono? Escolha <strong>Sessão</strong> em Configurações, Sono. Iniciar começa quando você deita o bebê, e <strong>Adormeceu</strong> marca quando ele pega no sono. Rápido é o padrão.</p>",
+    "html": "<p>Escolha Sono no menu de registro e toque em <strong>Iniciar</strong> quando deitar o bebê. Enquanto ele dorme, você vê dois botões: <strong>Acordou</strong> e <strong>Encerrar noite</strong>, ou <strong>Encerrar soneca</strong> durante o dia. Acordou mantém o sono aberto, então, quando o bebê se acalmar, você toca em <strong>Voltou a dormir</strong> e continua sendo uma só noite.</p><p>Quer ver quanto tempo levou para pegar no sono? Escolha <strong>Sessão</strong> em Configurações, Sono. Iniciar começa quando você deita o bebê, e <strong>Adormeceu</strong> marca quando ele pega no sono. Rápido é o padrão.</p>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
@@ -3263,8 +3263,8 @@
      "alt": "O cartão de Fraldas em Bebê, aba Saúde da Maya: hoje 4 molhadas e 1 suja, nos últimos 7 dias 43 molhadas e 12 sujas, e um gráfico de 7 dias de fraldas molhadas e sujas por dia sobre uma fileira de cores de cocô."
     },
     {
-     "caption": "Os dois pais e um avô ou avó, com o mesmo bebê",
-     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como co-pais, Ingrid como avó ou avô com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
+     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
    "benefits": [
@@ -3284,7 +3284,7 @@
    "faqs": [
     {
      "q": "O que posso registrar além de molhada e suja?",
-     "a": "Verificações de fralda seca, a cor do xixi e do cocô, a textura, a quantidade, coisas que você notou, como uma assadura ou um vazamento, fotos e uma nota. Tudo isso é opcional; um toque basta. Uma foto fica no telefone que a tirou, enquanto a fralda é sincronizada com todos com quem você compartilha o bebê."
+     "a": "Verificações de fralda seca, a cor do xixi e do cocô, a textura, a quantidade, coisas que você notou, como uma assadura ou um vazamento, fotos e uma nota. Tudo isso é opcional; um toque basta. Uma foto fica no celular em que foi tirada, enquanto a fralda é sincronizada com todos com quem você compartilha o bebê."
     },
     {
      "q": "Ele me avisa se algo está errado?",
@@ -3292,7 +3292,7 @@
     },
     {
      "q": "Meu parceiro também pode registrar fraldas?",
-     "a": "Sim. Com o compartilhamento em família, uma fralda registrada em um telefone aparece no outro."
+     "a": "Sim. Com o compartilhamento em família, uma fralda registrada em um celular aparece no outro."
     },
     {
      "q": "Posso registrar uma fralda seca?",
@@ -3332,9 +3332,9 @@
    "slug": "pt/crescimento-desenvolvimento",
    "eyebrow": "Crescimento, mamadas e saúde",
    "title": "Crescimento do bebê: peso na curva da OMS | Feed Flow",
-   "description": "Registre peso, comprimento e perímetro da cabeça e veja o peso do seu bebê na curva da OMS. Marque os marcos conforme eles chegam, com fotos. Baixe grátis.",
+   "description": "Registre peso, comprimento e perímetro cefálico e veja o peso do seu bebê na curva da OMS. Anote os marcos conforme acontecem, com fotos. Baixe grátis.",
    "h1": "Registro de crescimento do bebê com a curva da OMS",
-   "hero": "Cada pesagem na curva da OMS. Este registro de crescimento traça o peso, com o comprimento e o perímetro da cabeça, e mostra onde o peso fica na curva da OMS. Marque os marcos conforme eles chegam.",
+   "hero": "Cada pesagem na curva da OMS. Este registro de crescimento traça o peso, com o comprimento e o perímetro cefálico, e mostra onde o peso fica na curva da OMS. Anote os marcos conforme acontecem.",
    "crumb": "Registro de crescimento e desenvolvimento",
    "faq_h": "Perguntas sobre o registro de crescimento do bebê",
    "article_h": "Mais sobre o registro de crescimento do bebê",
@@ -3349,7 +3349,7 @@
     },
     {
      "caption": "As primeiras vezes, marcadas com a data",
-     "alt": "A aba Marcos: Bem-vindo ao mundo, Primeira mamada ou primeira mamadeira e De volta ao peso do nascimento, depois Acompanha um rosto e Primeiro sorriso social com uma nota, cada um marcado com a data e um botão de câmera."
+     "alt": "A aba Marcos: Bem-vindo ao mundo, Primeira mamada ou primeira mamadeira e De volta ao peso do nascimento, depois Segue um rosto e Primeiro sorriso social com uma nota, cada um marcado com a data e um botão de câmera."
     }
    ],
    "benefits": [
@@ -3358,18 +3358,18 @@
      "p": "Cada pesagem é traçada na faixa da OMS, com o último percentil ao lado."
     },
     {
-     "h": "Registre com as medidas que você usa",
-     "p": "Anote o peso, o comprimento e o perímetro da cabeça. Marque cada medição como de casa ou da clínica."
+     "h": "Registre nas unidades que você usa",
+     "p": "Anote o peso, o comprimento e o perímetro cefálico. Marque cada medição como de casa ou da clínica."
     },
     {
      "h": "As primeiras vezes, guardadas quando acontecem",
-     "p": "Marque um marco quando ele acontecer. Adicione seus próprios momentos, com uma nota e fotos."
+     "p": "Registre cada marco quando ele acontecer. Adicione seus próprios momentos, com uma nota e fotos."
     }
    ],
    "faqs": [
     {
      "q": "O gráfico de crescimento é grátis?",
-     "a": "Sim. O gráfico de peso e o último percentil são grátis. O comprimento e o perímetro da cabeça na curva da OMS fazem parte do Premium."
+     "a": "Sim. O gráfico de peso e o último percentil são grátis. O comprimento e o perímetro cefálico na curva da OMS fazem parte do Premium."
     },
     {
      "q": "O que significa um percentil?",
@@ -3400,7 +3400,7 @@
    },
    "article": {
     "h": "Uma pesagem da clínica",
-    "html": "<p>Tem só uma medição de uma consulta? A <a href=\"/tools/baby-growth-percentile-calculator\">calculadora de percentis de crescimento (em inglês)</a> a coloca na curva da OMS, sem guardar nem enviar nada.</p><p>O Feed Flow usa os <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">Padrões de Crescimento Infantil da OMS</a>. Seu pediatra pode usar outro gráfico, e lê uma medição junto com um exame e o histórico do seu bebê.</p>",
+    "html": "<p>Tem só uma medição de uma consulta? A <a href=\"/tools/baby-growth-percentile-calculator\">calculadora de percentis de crescimento (em inglês)</a> a coloca na curva da OMS, sem guardar nem enviar nada.</p><p>O Feed Flow usa os <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">Padrões de Crescimento Infantil da OMS</a>. Seu pediatra pode usar outro gráfico, e avalia uma medição junto com o exame e o histórico do seu bebê.</p>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
@@ -3424,7 +3424,7 @@
    "title": "Registro de saúde do bebê: o que perguntar | Feed Flow",
    "description": "Registro de saúde do bebê para iPhone: marque o que você registra, adicione um tema e retome quando quiser, em uma só linha do tempo ao lado de cada mamada.",
    "h1": "Registro de saúde do bebê: marque o que perguntar ao pediatra",
-   "hero": "Nunca perca de vista o que importa. Marque qualquer coisa que você registrar. Retome quando estiver pronto. Vacinas, medicamentos e reações ficam na mesma linha do tempo de cada mamada, fralda e sono.",
+   "hero": "Nunca perca de vista o que importa. Marque qualquer coisa que você registrar. Retome quando quiser. Vacinas, medicamentos e reações ficam na mesma linha do tempo de cada mamada, fralda e sono.",
    "crumb": "Registro de saúde do bebê",
    "faq_h": "Perguntas sobre o registro de saúde do bebê",
    "article_h": "Mais sobre o registro de saúde do bebê",
@@ -3444,8 +3444,8 @@
    ],
    "benefits": [
     {
-     "h": "Lembre o que perguntar",
-     "p": "Uma assadura, uma noite curta, uma fralda diferente, uma dúvida para a consulta. Marque com um deslize, ou com o interruptor ao escrever um comentário, e fica esperando até você estar pronto para retomar."
+     "h": "Lembre-se do que perguntar",
+     "p": "Uma assadura, uma noite curta, uma fralda diferente, uma dúvida para a consulta. Marque com um deslize, ou com o interruptor ao escrever um comentário, e fica esperando até você querer retomar."
     },
     {
      "h": "Filtre pelo assunto",
@@ -3490,7 +3490,7 @@
    },
    "article": {
     "h": "Medicamento e vitamina D",
-    "html": "<p>Registre quando um medicamento foi dado, com o nome e a sua nota.</p><p>A vitamina D tem o próprio check diário e um lembrete opcional à noite.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Leia sobre o controle de vitamina D ARROW</a>",
+    "html": "<p>Registre quando um medicamento foi dado, com o nome e a sua nota.</p><p>A vitamina D tem a própria marcação diária e um lembrete opcional à noite.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Leia sobre o controle de vitamina D ARROW</a>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."

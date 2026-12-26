@@ -2332,7 +2332,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/flaschennahrung-tracker",
-      "title": "Milchnahrung-Tracker mit Fläschchen-Countdown | Feed Flow",
+      "title": "Milchnahrungs-Tracker mit Fläschchen-Countdown | Feed Flow",
       "intent": "Milchnahrung, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
@@ -5351,7 +5351,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/alimentacao-com-formula",
-      "title": "Registro de fórmula com contagem da mamadeira | Feed Flow",
+      "title": "Registro de fórmula com timer da mamadeira | Feed Flow",
       "intent": "Fórmula, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [

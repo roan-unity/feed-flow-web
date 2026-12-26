@@ -2796,16 +2796,16 @@
    "slug": "de/still-tracker",
    "eyebrow": "Still-Tracker, Mahlzeiten und Gesundheit",
    "title": "Still-Tracker mit Timer für jede Stillmahlzeit | Feed Flow",
-   "description": "Still-Tracker fürs iPhone: Stoppe jede Stillmahlzeit mit einem Tipp, erfasse links und rechts, wenn du magst, und pausiere nach Bedarf. Gratis laden.",
+   "description": "Still-Tracker fürs iPhone: Miss die Dauer jeder Stillmahlzeit mit einem Tipp, erfasse links und rechts, wenn du magst, und pausiere nach Bedarf. Gratis laden.",
    "h1": "Still-Tracker mit Ein-Tipp-Timer",
-   "hero": "Welche Seite, und wie lange. Dieser Still-Tracker stoppt jede Stillmahlzeit mit einem Tipp, und du tippst auf Pausieren, wenn dein Baby eine Pause macht. Erfasse links und rechts, wenn du magst, oder nur die Mahlzeit. Minuten und Mahlzeiten stehen in einem Zeitverlauf mit Schlaf und Windeln.",
+   "hero": "Welche Seite, und wie lange. Dieser Still-Tracker misst jede Stillmahlzeit mit einem Tipp, und du tippst auf Pausieren, wenn dein Baby eine Pause macht. Erfasse links und rechts, wenn du magst, oder nur die Mahlzeit. Minuten und Mahlzeiten stehen in einem Zeitverlauf mit Schlaf und Windeln.",
    "crumb": "Still-Tracker",
    "faq_h": "Fragen zum Still-Tracker",
    "article_h": null,
    "heroes": [
     {
      "caption": "Welche Seite, und wie lange",
-     "alt": "Stillzeit-Timer mit einem Ring für jede Seite: 06:32 auf Links, 04:10 auf Rechts, insgesamt 10:42, und die Schaltflächen Pausieren und Stillen beenden."
+     "alt": "Stillzeit-Timer mit einem Ring für jede Seite: 06:32 links, 04:10 rechts, insgesamt 10:42, und die Schaltflächen Pausieren und Stillen beenden."
     },
     {
      "caption": "Pausiere, wenn dein Baby pausiert",
@@ -2817,13 +2817,13 @@
     },
     {
      "caption": "Beide Eltern und ein Großelternteil für dasselbe Baby",
-     "alt": "Die Familie-Ansicht von Maya mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid als Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
+     "alt": "Mayas Familienansicht mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid mit der Rolle Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
     }
    ],
    "benefits": [
     {
      "h": "Seiten nur, wenn du sie willst",
-     "p": "Links und rechts sind optional. Stoppe die Mahlzeit als Ganzes, oder erfasse die Seiten und wechsle mit einem Tipp."
+     "p": "Links und rechts sind optional. Miss die Mahlzeit als Ganzes, oder erfasse die Seiten und wechsle mit einem Tipp."
     },
     {
      "h": "Nur die Stillzeit zählt",
@@ -2837,7 +2837,7 @@
    "faqs": [
     {
      "q": "Misst es, wie viel Milch mein Baby getrunken hat?",
-     "a": "Nein. Feed Flow stoppt die Stillmahlzeit und misst nie die Milch. Minuten bleiben Minuten. Wenn eine Tagessumme an Milch das Stillen einschließt, nutzt dieser Teil eine typische Menge für das Alter deines Babys und ist als Schätzung markiert."
+     "a": "Nein. Feed Flow misst die Dauer der Stillmahlzeit, nie die Milch. Minuten bleiben Minuten. Wenn eine Tagessumme an Milch das Stillen einschließt, nutzt dieser Teil eine typische Menge für das Alter deines Babys und ist als Schätzung markiert."
     },
     {
      "q": "Ist es kostenlos?",
@@ -2849,14 +2849,14 @@
     },
     {
      "q": "Muss ich links und rechts erfassen?",
-     "a": "Nein. Links und rechts sind optional. Stoppe die Mahlzeit als Ganzes, oder erfasse die Seiten und wechsle mit einem Tipp."
+     "a": "Nein. Links und rechts sind optional. Miss die Mahlzeit als Ganzes, oder erfasse die Seiten und wechsle mit einem Tipp."
     },
     {
      "q": "Was passiert mit der Zeit, wenn ich pausiere?",
      "a": "Die Pausenzeit wird nicht mitgezählt. Pausiere für ein Bäuerchen, eine Windel oder die Türklingel und mach danach da weiter, wo du aufgehört hast."
     },
     {
-     "q": "Kann ich eine Mahlzeit nachtragen, die ich nicht gestoppt habe?",
+     "q": "Kann ich eine Mahlzeit nachtragen, für die ich den Timer vergessen habe?",
      "a": "Ja. Öffne Schnell erfassen, um eine Mahlzeit nachzutragen, die schon vorbei ist, mit dem Zeitpunkt, an dem sie endete, und ihrer Dauer."
     }
    ],
@@ -2881,9 +2881,9 @@
    "slug": "de/abpump-tracker",
    "eyebrow": "Abpump-Tracker, Mahlzeiten und Gesundheit",
    "title": "Abpump-Tracker: jede Sitzung und Menge erfassen | Feed Flow",
-   "description": "Abpump-Tracker fürs iPhone: Stoppe jede Sitzung, erfasse die Menge ohne Tippen, gesamt oder links und rechts, und sieh sie neben jeder Mahlzeit.",
-   "h1": "Abpump-Tracker für jede Sitzung und jede Menge",
-   "hero": "Jede Menge, ohne Tippen. Dieser Abpump-Tracker stoppt jede Sitzung und erfasst die Menge, wenn du das Fläschchen ziehst oder auf eine Schnellmenge tippst, gesamt oder links und rechts. Sieh, was du abgepumpt hast, neben dem, was dein Baby getrunken hat.",
+   "description": "Abpump-Tracker fürs iPhone: Miss die Dauer jeder Sitzung, erfasse die Menge ohne Eintippen, gesamt oder links und rechts, und sieh sie neben jeder Mahlzeit.",
+   "h1": "Abpump-Tracker für jede Sitzung und ihre Menge",
+   "hero": "Die Menge, ohne Eintippen. Dieser Abpump-Tracker misst jede Sitzung und erfasst die Menge, wenn du das Fläschchen ziehst oder auf eine Schnellmenge tippst, gesamt oder links und rechts. Sieh, was du abgepumpt hast, neben dem, was dein Baby getrunken hat.",
    "crumb": "Abpump-Tracker",
    "faq_h": "Fragen zum Abpump-Tracker",
    "article_h": null,
@@ -2899,7 +2899,7 @@
    ],
    "benefits": [
     {
-     "h": "Erfasse es ohne Tippen",
+     "h": "Ohne Zahlen einzutippen",
      "p": "Zieh das Fläschchen oder tippe auf eine Schnellmenge. Erfasse eine einzige Zahl, oder schalte links und rechts ein, und jede Seite behält ihre eigene Menge. Pausiere den Timer, wenn du es brauchst."
     },
     {
@@ -2957,20 +2957,20 @@
   "formula-feeding": {
    "slug": "de/flaschennahrung-tracker",
    "eyebrow": "Milchnahrung, Mahlzeiten und Gesundheit",
-   "title": "Milchnahrung-Tracker mit Fläschchen-Countdown | Feed Flow",
-   "description": "Milchnahrung-Tracker fürs iPhone mit Fläschchen-Countdown: Sieh die Restzeit und die getrunkene Menge und erfasse jedes Fläschchen einhändig. Gratis laden.",
-   "h1": "Milchnahrung-Tracker mit Fläschchen-Countdown",
-   "hero": "Wisse, wie lange dieses Fläschchen schon bereitsteht. Dieser Milchnahrung-Tracker startet einen Countdown, wenn du ein Fläschchen zubereitest, mit der Restzeit und der getrunkenen Menge. Wenn das von dir eingestellte Zeitfenster abläuft, sagt dir das Fläschchen Bescheid, und ein Tipp erfasst, was getrunken wurde.",
+   "title": "Milchnahrungs-Tracker mit Fläschchen-Countdown | Feed Flow",
+   "description": "Milchnahrungs-Tracker fürs iPhone mit Fläschchen-Countdown: Sieh die Restzeit und die getrunkene Menge und erfasse jedes Fläschchen einhändig. Gratis laden.",
+   "h1": "Milchnahrungs-Tracker mit Fläschchen-Countdown",
+   "hero": "Du siehst, wie lange dieses Fläschchen schon bereitsteht. Dieser Milchnahrungs-Tracker startet einen Countdown, wenn du ein Fläschchen zubereitest, mit der Restzeit und der getrunkenen Menge. Wenn das von dir eingestellte Zeitfenster abläuft, zeigt das Fläschchen es an, und ein Tipp erfasst, was getrunken wurde.",
    "crumb": "Milchnahrung und Fläschchen",
-   "faq_h": "Fragen zum Milchnahrung-Tracker",
-   "article_h": "Mehr zum Milchnahrung-Tracker",
+   "faq_h": "Fragen zum Milchnahrungs-Tracker",
+   "article_h": "Mehr zum Milchnahrungs-Tracker",
    "heroes": [
     {
      "caption": "Wie lange das Fläschchen schon bereitsteht und was getrunken wurde",
-     "alt": "Milchnahrung-Tracker auf dem iPhone: ein laufendes Fläschchen mit dem Countdown-Ring bei 25:51, gestartet um 14:45 Uhr und endend um 15:45 Uhr, mit getrunkener Menge und Rest, und den Schaltflächen Erfassen · behalten und Erfassen · beenden."
+     "alt": "Milchnahrungs-Tracker auf dem iPhone: ein laufendes Fläschchen mit dem Countdown-Ring bei 25:51, gestartet um 14:45 Uhr und endend um 15:45 Uhr, mit getrunkener Menge und Rest, und den Schaltflächen Erfassen · behalten und Erfassen · beenden."
     },
     {
-     "caption": "Zieh auf den Rest, die Mengen rechnen sich",
+     "caption": "Zieh auf den Rest, die getrunkene Menge zählt mit",
      "alt": "Dasselbe Fläschchen mit dem Rest und der getrunkenen Menge, mit einem Regler, der sich in kleinen Schritten bewegt, und den Schaltflächen Erfassen · behalten und Erfassen · beenden."
     }
    ],
@@ -2985,7 +2985,7 @@
     },
     {
      "h": "Zieh auf den Rest",
-     "p": "Schiebe das Fläschchen auf den Rest, und die getrunkene Menge rechnet sich von selbst, ohne Zahlen einzutippen."
+     "p": "Schiebe das Fläschchen auf den Rest, und die getrunkene Menge wird automatisch berechnet, ohne Zahlen einzutippen."
     }
    ],
    "faqs": [
@@ -2994,7 +2994,7 @@
      "a": "Eine Stunde für zubereitete Milchnahrung und zwei für abgepumpte Milch, gezählt ab dem Moment, in dem du das Fläschchen in der App startest. Das Zeitfenster kannst du in den Einstellungen unter Sicheres Zeitfenster ändern. Feed Flow kann die Milch nicht prüfen: Halte dich an das Etikett oder frag deine Kinderärztin oder deinen Kinderarzt."
     },
     {
-     "q": "Funktioniert es mit Milliliter und Unzen?",
+     "q": "Funktioniert es mit Millilitern und Unzen?",
      "a": "Ja. Wähle in den Einstellungen Milliliter oder Unzen. Der Fläschchen-Regler und die Summen folgen dieser Einheit."
     },
     {
@@ -3022,10 +3022,10 @@
    },
    "article": {
     "h": "Fläschchen und Countdowns",
-    "html": "<p>Erfasse, was du zubereitet hast und was dein Baby getrunken hat. Fläschchen mit Milchnahrung und mit abgepumpter Milch stehen neben Stillen und Abpumpen.</p><p>Der Countdown läuft ab dem Moment, in dem du das Fläschchen in der App startest: eine Stunde für Milchnahrung und zwei für abgepumpte Milch, bis du es in den Einstellungen änderst. Er ist eine Gedächtnisstütze, kein Sensor. Stelle das Zeitfenster nach dem Etikett der Milchnahrung und deiner Kinderärztin oder deinem Kinderarzt ein.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Zubereitung und Aufbewahrung von Milchnahrung ARROW</a>",
+    "html": "<p>Erfasse, was du zubereitet hast und was dein Baby getrunken hat. Fläschchen mit Milchnahrung und mit abgepumpter Milch stehen neben Stillen und Abpumpen.</p><p>Der Countdown läuft ab dem Moment, in dem du das Fläschchen in der App startest: eine Stunde für Milchnahrung und zwei für abgepumpte Milch, bis du es in den Einstellungen änderst. Er ist eine Gedächtnisstütze, kein Sensor. Richte das Zeitfenster nach dem Etikett der Milchnahrung und dem Rat deiner Kinderärztin oder deines Kinderarztes.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Zubereitung und Aufbewahrung von Milchnahrung ARROW</a>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Eine Mutter, die ihr Baby mit dem Fläschchen füttert",
@@ -3071,11 +3071,11 @@
     },
     {
      "h": "Jedes Allergen, mit eigenem Verlauf",
-     "p": "Sieh, wie viele der neun du kennengelernt hast und welche Reaktion du notiert hast. Erstes Datum und Anzahl der Kostproben jedes Allergens gehören zu Premium."
+     "p": "Sieh, wie viele der neun dein Baby schon kennt und welche Reaktion du notiert hast. Erstes Datum und Anzahl der Kostproben jedes Allergens gehören zu Premium."
     },
     {
      "h": "Fotos bei der Reaktion",
-     "p": "Notiere eine Reaktion mit dem Zeitpunkt, an dem sie auftrat, dem Zeitpunkt, an dem sie verging, und einer Notiz, und füge bis zu fünf Fotos auf einmal hinzu. Sie bleiben auf dem Telefon, das sie gemacht hat."
+     "p": "Notiere eine Reaktion mit dem Zeitpunkt, an dem sie auftrat, dem Zeitpunkt, an dem sie verging, und einer Notiz, und füge bis zu fünf Fotos auf einmal hinzu. Sie bleiben auf dem iPhone, mit dem sie aufgenommen wurden."
     }
    ],
    "faqs": [
@@ -3101,7 +3101,7 @@
     },
     {
      "q": "Kann ich einer Reaktion Fotos hinzufügen?",
-     "a": "Ja, bis zu fünf auf einmal. Sie bleiben auf dem Telefon, das sie gemacht hat."
+     "a": "Ja, bis zu fünf auf einmal. Sie bleiben auf dem iPhone, mit dem sie aufgenommen wurden."
     }
    ],
    "related": {
@@ -3111,10 +3111,10 @@
    },
    "article": {
     "h": "Eine Reaktion, aufgeschrieben",
-    "html": "<p>Nach einem neuen Lebensmittel schreibst du auf, was du gesehen hast, wann es auftrat, wann es verging und bei welchem Lebensmittel du dich fragst. Jedes hält seine eigene Uhrzeit fest, sodass die Reihenfolge da ist, wenn du es bei deiner Kinderärztin oder deinem Kinderarzt ansprichst.</p><p>Eine zeitliche Reihenfolge allein zeigt nicht, dass ein Lebensmittel etwas ausgelöst hat. Ein anderes Lebensmittel, eine Erkältung oder trockene Haut können sich überschneiden. Feed Flow führt das Tagebuch; deine Kinderärztin oder dein Kinderarzt liest es.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">So führst du ein Tagebuch für Allergen-Reaktionen ARROW</a>",
+    "html": "<p>Nach einem neuen Lebensmittel schreibst du auf, was du gesehen hast, wann es auftrat, wann es verging und welches Lebensmittel du im Verdacht hast. Jeder Eintrag hat seine eigene Uhrzeit, sodass die Reihenfolge da ist, wenn du es bei deiner Kinderärztin oder deinem Kinderarzt ansprichst.</p><p>Eine zeitliche Reihenfolge allein zeigt nicht, dass ein Lebensmittel etwas ausgelöst hat. Ein anderes Lebensmittel, eine Erkältung oder trockene Haut können sich überschneiden. Feed Flow führt das Tagebuch; deine Kinderärztin oder dein Kinderarzt liest es.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">So führst du ein Tagebuch für Allergen-Reaktionen ARROW</a>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Eine Mutter und ein Vater liegen neben ihrem lächelnden Baby",
@@ -3154,7 +3154,7 @@
     },
     {
      "caption": "Beide Eltern und ein Großelternteil für dasselbe Baby",
-     "alt": "Die Familie-Ansicht von Maya mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid als Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
+     "alt": "Mayas Familienansicht mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid mit der Rolle Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
     }
    ],
    "benefits": [
@@ -3178,7 +3178,7 @@
     },
     {
      "q": "Können beide Eltern einen Schlaf beenden?",
-     "a": "Ja. Mit dem Familien-Teilen sieht der andere Elternteil den laufenden Schlaf auf seinem Telefon und kann auf Aufgewacht oder Nacht beenden tippen."
+     "a": "Ja. Wenn ihr das Baby in der Familie teilt, sieht der andere Elternteil den laufenden Schlaf auf seinem iPhone und kann auf Aufgewacht oder Nacht beenden tippen."
     },
     {
      "q": "Ich habe vergessen, es zu starten. Kann ich es nachtragen?",
@@ -3207,7 +3207,7 @@
     "html": "<p>Wähle im Erfassen-Menü Schlaf und drücke dann <strong>Start</strong>, wenn du dein Baby hinlegst. Während es schläft, siehst du zwei Schaltflächen: <strong>Aufgewacht</strong> und <strong>Nacht beenden</strong>, oder tagsüber <strong>Nickerchen beenden</strong>. Aufgewacht hält den Schlaf offen, sodass es eine einzige Nacht bleibt, wenn du auf <strong>Schläft wieder</strong> tippst, sobald sich dein Baby beruhigt hat.</p><p>Willst du sehen, wie lange das Einschlafen gedauert hat? Wähle <strong>Sitzung</strong> unter Einstellungen, Schlaf. Start beginnt dann, wenn du dein Baby hinlegst, und <strong>Eingeschlafen</strong> markiert, wann es einschläft. Schnell ist die Voreinstellung.</p>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Ein Vater mit seinem Baby auf dem Arm an einem Fenster",
@@ -3235,7 +3235,7 @@
    "heroes": [
     {
      "caption": "Nass, voll, beides oder trocken",
-     "alt": "Baby-Windel-Tracker: das Windel-Blatt, geöffnet über Heute, mit den Schaltflächen Nass, Voll und Beides, einer Schaltfläche Trocken, der Zeile Ein Tipp speichert es jetzt und einer Zeile Mehr Optionen."
+     "alt": "Baby-Windel-Tracker: das Windel-Fenster, geöffnet über Heute, mit den Schaltflächen Nass, Voll und Beides, einer Schaltfläche Trocken, der Zeile Ein Tipp speichert es jetzt und einer Zeile Mehr Optionen."
     },
     {
      "caption": "Farbe, Konsistenz und Menge, wenn du sie willst",
@@ -3247,7 +3247,7 @@
     },
     {
      "caption": "Beide Eltern und ein Großelternteil für dasselbe Baby",
-     "alt": "Die Familie-Ansicht von Maya mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid als Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
+     "alt": "Mayas Familienansicht mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid mit der Rolle Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
     }
    ],
    "benefits": [
@@ -3267,7 +3267,7 @@
    "faqs": [
     {
      "q": "Was kann ich außer nass und voll festhalten?",
-     "a": "Kontrollen auf trockene Windeln, Farbe von Urin und Stuhl, Konsistenz, Menge, Dinge, die dir aufgefallen sind, wie ein Ausschlag oder ein Auslaufen, Fotos und eine Notiz. Alles davon ist optional; ein Tipp genügt. Ein Foto bleibt auf dem Telefon, das es gemacht hat, während die Windel mit allen synchronisiert wird, mit denen du das Baby teilst."
+     "a": "Trockene Windeln, Farbe von Urin und Stuhl, Konsistenz, Menge, Dinge, die dir aufgefallen sind, wie ein Ausschlag oder ein Auslaufen, Fotos und eine Notiz. Alles davon ist optional; ein Tipp genügt. Ein Foto bleibt auf dem iPhone, mit dem es aufgenommen wurde, während die Windel mit allen synchronisiert wird, mit denen du das Baby teilst."
     },
     {
      "q": "Sagt es mir, wenn etwas nicht stimmt?",
@@ -3275,11 +3275,11 @@
     },
     {
      "q": "Kann mein Partner auch Windeln erfassen?",
-     "a": "Ja. Mit dem Familien-Teilen erscheint eine Windel, die auf einem Telefon erfasst wurde, auf dem anderen."
+     "a": "Ja. Wenn ihr das Baby in der Familie teilt, erscheint eine Windel, die auf einem iPhone erfasst wurde, auch auf dem anderen."
     },
     {
      "q": "Kann ich eine trockene Windel erfassen?",
-     "a": "Ja. Tippe auf Trocken, im selben Blatt wie Nass, Voll und Beides."
+     "a": "Ja. Tippe auf Trocken, im selben Fenster wie Nass, Voll und Beides."
     },
     {
      "q": "Wo sehe ich die Woche?",
@@ -3296,7 +3296,7 @@
     "html": "<ul><li><strong>Heute:</strong> Zahlen der nassen und vollen Windeln und die Uhrzeit des letzten Wechsels.</li><li><strong>Zeitverlauf:</strong> jeder Wechsel des Tages, neben Mahlzeiten und Schlaf.</li><li><strong>Baby, Gesundheit:</strong> heute und die letzten 7 Tage als Zahlen.</li></ul>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Ein Vater mit seinem Baby auf dem Arm an einem Fenster",
@@ -3317,7 +3317,7 @@
    "title": "Baby-Wachstumstracker: Gewicht auf der WHO-Kurve | Feed Flow",
    "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der WHO-Kurve. Hake Meilensteine ab, sobald sie kommen, mit Fotos.",
    "h1": "Baby-Wachstumstracker mit der WHO-Kurve",
-   "hero": "Jedes Wiegen auf der WHO-Kurve. Dieser Baby-Wachstumstracker zeichnet das Gewicht, mit Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
+   "hero": "Jedes Wiegen auf der WHO-Kurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
    "article_h": "Mehr zum Baby-Wachstumstracker",
@@ -3328,7 +3328,7 @@
     },
     {
      "caption": "Füge ein Wiegen von zu Hause oder aus der Praxis hinzu",
-     "alt": "Das Blatt zum Erfassen des Gewichts: das Datum, eine Auswahl zwischen Zuhause und Klinik, ein Kommentarfeld, Tags hinzufügen, und ein Gewicht mit dem letzten Wiegen darunter."
+     "alt": "Das Fenster zum Erfassen des Gewichts: das Datum, eine Auswahl zwischen Zuhause und Klinik, ein Kommentarfeld, Tags hinzufügen, und ein Gewicht mit dem letzten Wiegen darunter."
     },
     {
      "caption": "Das erste Mal, mit Datum abgehakt",
@@ -3341,7 +3341,7 @@
      "p": "Jedes Wiegen wird auf dem WHO-Bereich eingezeichnet, mit dem letzten Perzentil daneben."
     },
     {
-     "h": "Erfasse mit den Maßen, die du nutzt",
+     "h": "In den Einheiten, die du nutzt",
      "p": "Trage Gewicht, Größe und Kopfumfang ein. Markiere jede Messung als zu Hause oder in der Praxis gemessen."
     },
     {
@@ -3383,10 +3383,10 @@
    },
    "article": {
     "h": "Ein Wiegen aus der Praxis",
-    "html": "<p>Du hast nur einen einzelnen Messwert von einer Vorsorge? Der <a href=\"/tools/baby-growth-percentile-calculator\">Perzentilrechner für das Wachstum (auf Englisch)</a> legt ihn auf die WHO-Kurve, ohne dass etwas gespeichert oder gesendet wird.</p><p>Feed Flow nutzt die <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO-Kinderwachstumsstandards</a>. Deine Kinderärztin oder dein Kinderarzt nutzt vielleicht eine andere Kurve und liest einen Messwert zusammen mit einer Untersuchung und der Vorgeschichte deines Babys.</p>",
+    "html": "<p>Du hast nur einen einzelnen Messwert von einer Vorsorge? Der <a href=\"/tools/baby-growth-percentile-calculator\">Perzentilrechner für das Wachstum (auf Englisch)</a> legt ihn auf die WHO-Kurve, ohne dass etwas gespeichert oder gesendet wird.</p><p>Feed Flow nutzt die <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO-Kinderwachstumsstandards</a>. Deine Kinderärztin oder dein Kinderarzt nutzt vielleicht eine andere Kurve und beurteilt einen Messwert zusammen mit der Untersuchung und der Vorgeschichte deines Babys.</p>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Eine Mutter und ein Vater liegen neben ihrem lächelnden Baby",
@@ -3405,20 +3405,20 @@
    "slug": "de/baby-gesundheit-tracker",
    "eyebrow": "Gesundheits- und Mahlzeiten-Tracker",
    "title": "Baby-Gesundheitstracker: Fragen markieren | Feed Flow",
-   "description": "Baby-Gesundheitstracker fürs iPhone: Markiere, was du erfasst, füge ein Thema hinzu und geh es später nach, neben jeder Mahlzeit. Gratis laden.",
+   "description": "Baby-Gesundheitstracker fürs iPhone: Markiere, was du erfasst, füge ein Thema hinzu und kläre es später, neben jeder Mahlzeit. Gratis laden.",
    "h1": "Baby-Gesundheitstracker: markiere, was du fragen willst",
-   "hero": "Verliere nie aus dem Blick, was wichtig ist. Markiere alles, was du erfasst. Geh es nach, wenn du bereit bist. Impfungen, Medikamente und Reaktionen stehen im selben Zeitverlauf wie jede Mahlzeit, Windel und jeder Schlaf.",
+   "hero": "Verliere nie aus dem Blick, was wichtig ist. Markiere alles, was du erfasst. Kümmere dich darum, wenn du so weit bist. Impfungen, Medikamente und Reaktionen stehen im selben Zeitverlauf wie jede Mahlzeit, jede Windel und jeder Schlaf.",
    "crumb": "Baby-Gesundheitstracker",
    "faq_h": "Fragen zum Baby-Gesundheitstracker",
    "article_h": "Mehr zum Baby-Gesundheitstracker",
    "heroes": [
     {
      "caption": "Markiere einen Eintrag, mit Notiz und Thema",
-     "alt": "Baby-Gesundheitstracker: das Kommentar-Blatt zu einem Windel-Eintrag mit der Notiz „Beim nächsten Termin dazu fragen.“, Thema-Chips von Symptom bis Sonstiges, Tags hinzufügen, und die Markierung eingeschaltet."
+     "alt": "Baby-Gesundheitstracker: das Kommentarfenster zu einem Windel-Eintrag mit der Notiz „Beim nächsten Termin dazu fragen.“, Thema-Chips von Symptom bis Sonstiges, Tags hinzufügen, und die Markierung eingeschaltet."
     },
     {
      "caption": "Wische eine Zeile, um sie zu markieren oder zu kommentieren",
-     "alt": "Mayas Heute-Liste unter einer Vitamin-D-Karte, mit einer Abpump-Sitzung, die aufgewischt ist und eine Schaltfläche zum Markieren und eine zum Kommentieren zeigt, dann die Mahlzeiten von heute mit dem längsten und durchschnittlichen Abstand, und Einträge für Nass, Nickerchen und Stillen."
+     "alt": "Mayas Heute-Liste unter einer Vitamin-D-Karte, mit einer Abpump-Sitzung, die zur Seite gewischt ist und eine Schaltfläche zum Markieren und eine zum Kommentieren zeigt, dann die Mahlzeiten von heute mit dem längsten und durchschnittlichen Abstand, und Einträge für Nass, Nickerchen und Stillen."
     },
     {
      "caption": "Bring den Bericht zum Termin mit. Gehört zu Premium",
@@ -3428,7 +3428,7 @@
    "benefits": [
     {
      "h": "Merke dir, was du fragen willst",
-     "p": "Ein Ausschlag, eine kurze Nacht, eine auffällige Windel, eine Frage für den Termin. Markiere es mit einem Wisch, oder mit dem Schalter, wenn du einen Kommentar schreibst, und es wartet, bis du bereit bist, es nachzugehen."
+     "p": "Ein Ausschlag, eine kurze Nacht, eine auffällige Windel, eine Frage für den Termin. Markiere es mit einem Wisch, oder mit dem Schalter, wenn du einen Kommentar schreibst, und es wartet, bis du dich darum kümmern kannst."
     },
     {
      "h": "Filtere danach, worum es ging",
@@ -3472,11 +3472,11 @@
     "/growth-development": "Wachstum und Entwicklung"
    },
    "article": {
-    "h": "Medikament und Vitamin D",
+    "h": "Medikamente und Vitamin D",
     "html": "<p>Erfasse, wann ein Medikament gegeben wurde, mit seinem Namen und deiner Notiz.</p><p>Vitamin D hat sein eigenes tägliches Häkchen und eine optionale Erinnerung am Abend.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Mehr zum Vitamin-D-Tracking ARROW</a>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",
-     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch Pflegefachkräfte oder Stillberaterinnen."
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
     }
    },
    "family_alt": "Eine Mutter und ein Vater liegen neben ihrem lächelnden Baby",
