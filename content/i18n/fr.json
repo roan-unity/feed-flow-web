@@ -3430,6 +3430,10 @@
     {
      "q": "Une marque peut-elle dire de quoi elle parle ?",
      "a": "Oui. Choisissez un sujet en la marquant, comme Symptôme, Alimentation, Sommeil ou Couche, et filtrez la liste par sujet ensuite."
+    },
+    {
+     "q": "Puis-je suivre les médicaments et les vaccins de mon bébé ?",
+     "a": "Oui. Notez un vaccin, un médicament donné ou une réaction, et cela rejoint la même chronologie : les dates sont là quand le médecin les demande. Pour un médicament, vous notez quand il a été donné, avec son nom et votre note."
     }
    ],
    "related": {
@@ -3456,7 +3460,7 @@
     "notes pour la consultation du pédiatre"
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
-   "src": "2e8bbfbf68"
+   "src": "cefb0420df"
   }
  },
  "landing_ui": {

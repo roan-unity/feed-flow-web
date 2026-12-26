@@ -761,6 +761,10 @@
     {
      "q": "Can a flag say what it is about?",
      "a": "Yes. Pick a topic when you flag it, such as Symptom, Feeding, Sleep or Diaper, and filter the list by topic later."
+    },
+    {
+     "q": "Can I keep track of my baby's medicines and vaccines?",
+     "a": "Yes. Log a vaccine, a medicine given or a reaction, and it joins the same timeline, so the dates are there when the doctor asks. For a medicine, you log when it was given, with its name and your note."
     }
    ],
    "related": [

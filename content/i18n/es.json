@@ -3557,6 +3557,10 @@
     {
      "q": "¿Una marca puede decir de qué trata?",
      "a": "Sí. Elige un tema al marcarla, como Síntoma, Alimentación, Sueño o Pañal, y filtra la lista por tema después."
+    },
+    {
+     "q": "¿Puedo llevar el registro de los medicamentos y las vacunas de mi bebé?",
+     "a": "Sí. Registra una vacuna, un medicamento dado o una reacción, y se une a la misma cronología, así las fechas están ahí cuando el médico las pida. En un medicamento, anotas cuándo se dio, con su nombre y tu nota."
     }
    ],
    "related": {
@@ -3583,7 +3587,7 @@
     "notas para la cita con el pediatra"
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
-   "src": "2e8bbfbf68"
+   "src": "cefb0420df"
   }
  },
  "landing_ui": {
