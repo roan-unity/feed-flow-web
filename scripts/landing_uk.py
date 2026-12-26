@@ -30,12 +30,18 @@ def stale():
            [s for s in us if s not in UK_SLUG]
 
 
-def build(helpers, hreflang, twins):
-    """helpers: as for landing_pages.build; hreflang / twins: {American slug: ...} of the American pages. Returns the slugs written."""
-    import landing_pages
+def check():
+    """Stop the build when a UK page is out of step with its American source. build-content.py calls this before any page is written,
+    so a stale UK page leaves nothing half-written."""
     bad = stale()
     if bad:
         sys.exit(f"landing en-GB: out of step with the American page: {bad}; rewrite content/landing-pages-en-gb.json, then: python3 scripts/landing_uk.py stamp")
+
+
+def build(helpers, hreflang, twins):
+    """helpers: as for landing_pages.build; hreflang / twins: {American slug: ...} of the American pages. Returns the slugs written."""
+    import landing_pages
+    check()
     ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": None,
           "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
     swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}

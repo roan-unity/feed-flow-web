@@ -6,7 +6,7 @@
    "active": "feeding",
    "use": "nursing",
    "eyebrow": "Breastfeeding, feeding and health tracker",
-   "title": "Breastfeeding Tracker and Nursing Timer | Feed Flow!",
+   "title": "Breastfeeding Tracker and Timer for Every Feed | Feed Flow!",
    "description": "Breastfeeding tracker for iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
    "h1": "Breastfeeding tracker with a one-tap timer",
    "hero": "Which side, and for how long. This breastfeeding tracker times every feed with one tap, and you tap Pause when your baby pauses. Track left and right if you want, or just the feed. Minutes and feeds sit on one timeline with sleep and nappies.",
@@ -106,9 +106,9 @@
    "use": "pumping",
    "eyebrow": "Pumping, feeding and health tracker",
    "title": "Pumping and Expressing Tracker: Every Session | Feed Flow!",
-   "description": "Pumping tracker for iPhone: time each session, log the ml without typing as one total or left and right, and see it beside every feed. Free to download.",
+   "description": "Pumping tracker for iPhone: time each session, log the amount without typing as one total or left and right, and see it beside every feed. Free to download.",
    "h1": "Pumping tracker for every session and every ml",
-   "hero": "Every ml, no typing. This pumping tracker (some call it expressing) times each session and logs the amount when you drag the bottle or tap a quick amount, as one total or left and right. See what you pumped next to what your baby drank.",
+   "hero": "Every ml, no typing. Whether you call it pumping or expressing, this tracker times each session and logs the amount when you drag the bottle or tap a quick amount, as one total or left and right. See what you pumped next to what your baby drank.",
    "heroes": [
     {
      "img": "/screens/landing/pumping-1",
@@ -195,7 +195,7 @@
    "use": "formula and bottle",
    "eyebrow": "Formula, feeding and health tracker",
    "title": "Baby Formula Tracker With a Bottle Countdown | Feed Flow!",
-   "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the ml taken, and log each bottle with one hand. Free to download.",
+   "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the amount taken, and log each bottle with one hand. Free to download.",
    "h1": "Baby formula tracker with a bottle countdown",
    "hero": "Know how long this bottle has been out. This formula feeding tracker starts a countdown when you make up a bottle, with the time left and the amount taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
    "article_h": "More about the formula feeding tracker",
@@ -228,11 +228,11 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Safe window. Feed Flow! can't test the milk, so check it against the label or your health visitor or GP."
+     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Safe window. Feed Flow! can't test the milk, so check it against the label, or ask your health visitor or GP."
     },
     {
      "q": "Does it work in millilitres or ounces?",
-     "a": "Yes. The app works in millilitres or ounces, chosen in Settings. Totals follow the same unit."
+     "a": "Both. Choose millilitres or ounces in Settings, and totals follow the same unit."
     },
     {
      "q": "Does it work for pumped milk bottles too?",
@@ -296,10 +296,10 @@
    "active": "feeding",
    "use": "solids and allergens",
    "eyebrow": "Weaning, feeding and health tracker",
-   "title": "Baby Weaning and Allergen Tracker for Solids | Feed Flow!",
-   "description": "Weaning and allergen tracker for iPhone: log each meal food by food, see how many of the nine major allergens your baby has met, and note any reaction.",
+   "title": "Baby Weaning and Allergen Tracker, Meal by Meal | Feed Flow!",
+   "description": "Weaning and allergen tracker for iPhone: log each meal food by food, see how many of nine common allergens your baby has met, and note any reaction.",
    "h1": "Baby weaning and allergen tracker, meal by meal",
-   "hero": "Log the meal, food by food. This weaning tracker counts how many of the nine major allergens your baby has met, and lets you note a reaction when you see it. Every meal sits beside the milk feeds.",
+   "hero": "Log the meal, food by food. This weaning tracker counts how many of nine common allergens your baby has met, and lets you note a reaction when you see it. Every meal sits beside the milk feeds.",
    "article_h": "More about the weaning and allergen tracker",
    "heroes": [
     {
@@ -321,7 +321,7 @@
    "benefits": [
     {
      "h": "Foods that aren't on the list",
-     "p": "Type your own food and it's saved with the meal. A food you type doesn't count toward the allergens."
+     "p": "Type your own food and it's saved with the meal. A food you type doesn't count towards the allergens."
     },
     {
      "h": "Each allergen, its own history",
@@ -347,7 +347,7 @@
     },
     {
      "q": "Can I add a food that isn't on the list?",
-     "a": "Yes. Type your own food and it's saved with the meal. A food you type doesn't count toward the allergens."
+     "a": "Yes. Type your own food and it's saved with the meal. A food you type doesn't count towards the allergens."
     },
     {
      "q": "Can I note how much my baby ate?",
@@ -516,7 +516,7 @@
     {
      "img": "/screens/landing/diapers-1",
      "caption": "Wet, dirty, both or dry",
-     "alt": "Baby nappy tracker: the nappy sheet open over Today with Wet, Dirty and Both buttons, a Dry button, the line One tap saves it now, and a More choices row."
+     "alt": "Baby nappy tracker: the sheet titled Diaper open over Today with Wet, Dirty and Both buttons, a Dry button, the line One tap saves it now, and a More choices row."
     },
     {
      "img": "/screens/landing/diapers-2",
@@ -526,7 +526,7 @@
     {
      "img": "/screens/landing/diapers-3",
      "caption": "A week of nappies, at a glance",
-     "alt": "The nappy card on Maya's Baby, Health tab: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a 7 day chart of wet and dirty nappies per day above a row of poo colours."
+     "alt": "The card titled Diapers on Maya's Baby, Health tab: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a 7 day chart of wet and dirty nappies per day above a row of poo colours."
     },
     {
      "img": "/screens/landing/diapers-4",
@@ -555,7 +555,7 @@
     },
     {
      "q": "Will it tell me if something is wrong?",
-     "a": "No. It shows your own entries and never judges a nappy. For a few colours, one calm line appears while you log it, suggesting you show your GP or health visitor. Its source, the American Academy of Pediatrics, is one tap away."
+     "a": "No. It shows your own entries and never judges a nappy. For a few colours, one calm line appears while you log it, suggesting you show your doctor or midwife. Its source, the American Academy of Pediatrics, is one tap away."
     },
     {
      "q": "Can my partner log nappies too?",
@@ -694,7 +694,7 @@
    "crumb": "Growth and development tracker",
    "article": {
     "h": "One weigh-in from the clinic",
-    "html": "<p>Have a single measurement from a check-up? The <a href=\"/tools/baby-growth-percentile-calculator\">growth percentile calculator</a> places it on the WHO curve, with nothing saved or sent.</p><p>Feed Flow uses the <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO Child Growth Standards</a>. Your GP or health visitor may use a different chart, and reads a measurement alongside an exam and your baby's history.</p>",
+    "html": "<p>Have a single measurement from a check-up? The <a href=\"/tools/baby-growth-percentile-calculator\">growth percentile calculator</a> places it on the WHO curve, with nothing saved or sent.</p><p>Feed Flow uses the <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO Child Growth Standards</a>. Your GP or health visitor may use a different chart, and reads a measurement alongside an examination and your baby's history.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -721,7 +721,7 @@
    "title": "Baby Health Tracker: Flag What to Ask Your GP | Feed Flow!",
    "description": "Baby health tracker for iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed. Free to download.",
    "h1": "Baby health tracker: flag what to ask your GP or health visitor",
-   "hero": "Never lose track of what matters. Flag anything you log. Follow up when you're ready. Vaccines (or jabs), medicines and reactions sit on the same timeline as every feed, nappy and sleep.",
+   "hero": "Never lose track of what matters. Flag anything you log. Follow up when you're ready. Vaccinations, medicines and reactions sit on the same timeline as every feed, nappy and sleep.",
    "article_h": "More about the baby health tracker",
    "heroes": [
     {
@@ -776,8 +776,8 @@
      "a": "Yes. Pick a topic when you flag it, such as Symptom, Feeding or Sleep, and filter the list by topic later."
     },
     {
-     "q": "Can I keep track of my baby's medicines and vaccines?",
-     "a": "Yes. Log a vaccine (or jab), a medicine given or a reaction, and it joins the same timeline, so the dates are there when your GP or health visitor asks. For a medicine, you log when it was given, with its name and your note."
+     "q": "Can I keep track of my baby's medicines and jabs?",
+     "a": "Yes. Log a vaccine, a medicine given or a reaction, and it joins the same timeline, so the dates are there when your GP or health visitor asks. For a medicine, you log when it was given, with its name and your note."
     }
    ],
    "related": [
@@ -820,5 +820,9 @@
    "en_slug": "baby-health",
    "src": "cefb0420df"
   }
- ]
+ ],
+ "frames_owed": {
+  "diapers-1": "shows 10.5 oz and 5 oz; swap for a metric (ml) capture",
+  "diapers-3": "shows 'Dec 19' (US date order); swap for a UK-date capture"
+ }
 }

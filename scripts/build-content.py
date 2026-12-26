@@ -603,6 +603,8 @@ inject_article_links(PAGES)
 import i18n as _i18n
 import lang_pages as _lang_pages
 import landing_pages as _landing_pages
+import landing_uk as _landing_uk
+_landing_uk.check()  # before anything is written: a stale British page stops the build with nothing half-written
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
 _lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
 _I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI)
