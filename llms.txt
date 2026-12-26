@@ -23,7 +23,9 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - **Diapers:** log wet, dirty or both in one tap, or a checked dry diaper. Optional details are color, texture, amount, flags (mucus, blood, leak, rash), photos and a note. The Today card shows wet and dirty counts against your baby's usual range, Baby Health has a Diapers card and the report has a Diapers section.
 
 - How sleep tracking works: https://tryfeedflow.app/sleep-tracker
+- Baby Sleep Tracker: Naps, Nights and Wakings (British English): https://tryfeedflow.app/uk/sleep-tracker
 - How diaper tracking works: https://tryfeedflow.app/diaper-tracker
+- Nappy Tracker: Wet and Dirty in One Tap (British English): https://tryfeedflow.app/uk/nappy-tracker
 - Feed Flow records sleep. It does not predict sleep, give wake windows, set schedules or offer sleep training.
 
 ## What is new, what is coming, and questions
@@ -82,11 +84,17 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 ## Feature and guide pages
 
 - Formula feeding and brands: https://tryfeedflow.app/formula-feeding
+- Baby Formula Tracker With a Bottle Countdown (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
 - Pumping Tracker: Log Every Session: https://tryfeedflow.app/pumping-tracker
+- Pumping and Expressing Tracker: Every Session (British English): https://tryfeedflow.app/uk/pumping-tracker
 - Nursing Tracker: Time Each Side With One Tap: https://tryfeedflow.app/nursing-tracker
+- Breastfeeding Tracker and Nursing Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
+- Baby Weaning and Allergen Tracker for Solids (British English): https://tryfeedflow.app/uk/weaning-tracker
 - WHO growth and development: https://tryfeedflow.app/growth-development
+- Baby Growth Tracker: Weight on the WHO Chart (British English): https://tryfeedflow.app/uk/baby-growth-tracker
 - Medicines, vaccines and health: https://tryfeedflow.app/baby-health
+- Baby Health Tracker: Flag What to Ask Your GP (British English): https://tryfeedflow.app/uk/baby-health-tracker
 - FlowCast next-feed predictions and optional notifications: https://tryfeedflow.app/flowcast
 - Vitamin D drops and formula calculations: https://tryfeedflow.app/vitamin-d-tracker
 - Baby feeding and growth PDF reports: https://tryfeedflow.app/baby-report

@@ -193,17 +193,19 @@ def render(page, h, lang="en", ui=None):
     slug = page["slug"]
     en_slug = page.get("en_slug", slug)
     url = "https://tryfeedflow.app/" + slug
-    link = store_link(en_slug if lang == "en" else f"{en_slug}-{lang}", h["ppid"].get(en_slug, ""))
+    link = store_link((en_slug + ui.get("ct_suffix", "")) if lang == "en" else f"{en_slug}-{lang}", h["ppid"].get(en_slug, ""))
     btn = lambda: f'<a class="btn btn-primary" href="{link}" data-keep-ct>{h["icon"]("apple", "apple")}{t["download"]}</a>'
     shots, shown = shot_row(page)
     hero_img = shown[0]["img"] if shown else None
     crumb = page.get("crumb", page["eyebrow"])
     schema_page = {"slug": slug, "title": page["title"], "description": page["description"], "image": (hero_img + "-720.webp") if hero_img else "/og.png",
                    "eyebrow": crumb, "faqs": [(f["q"], f["a"]) for f in page["faqs"]], "related": page["related"], "date": DATE}
+    if ui.get("html_lang"):  # the British twins (scripts/landing_uk.py)
+        schema_page["lang"] = ui["html_lang"]
     if lang != "en":
         schema_page.update(lang=lang, ui=lang, lang_page=lang, translation_of=en_slug)
     graph = json.loads(h["schema"](schema_page))
-    graph["@graph"].append(app_node(page, url, shown, lang, **({"offer": ui["offer"]} if ui["offer"] else {})))
+    graph["@graph"].append(app_node(page, url, shown, ui.get("html_lang", lang), **({"offer": ui["offer"]} if ui["offer"] else {})))
     schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
     og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg"
     og_alt = escape(ui["og_alt"].format(h1=page["h1"]), quote=True)
@@ -227,13 +229,13 @@ def render(page, h, lang="en", ui=None):
                    f'{escape(page["article_h"])}</h2></div>{with_article_cta(h["article"], btn())}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
     return f'''<!DOCTYPE html>
-<html lang="{lang}" data-theme="light"><head>
+<html lang="{ui.get("html_lang", lang)}" data-theme="light"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="apple-itunes-app" content="app-id=6782075454">
 <title>{escape(page['title'])}</title><meta name="description" content="{escape(page['description'], quote=True)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#2F7886">
 <link rel="canonical" href="{url}">{hreflang}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&amp;display=swap"><link rel="stylesheet" href="/site.css">
 {h["head_scripts"]}
 <link rel="icon" href="{h["favicon"]}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{t["locale"]}"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{ui.get("locale", t["locale"])}"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_img}"><meta name="twitter:image:alt" content="{og_alt}">{STYLE}
 <script type="application/ld+json">{schema_json}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
 {page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{ui["home"]}">{ui["name"]}</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
@@ -317,6 +319,7 @@ def build(helpers, existing, lang_builds=None):
     favicon = re.search(r'<link rel="icon" href="([^"]*)">', ref).group(1)
     helpers = dict(helpers, ppid=data.get("ppid", {}), head_scripts=head_scripts, favicon=favicon)
     written = []
+    us_hreflang, us_twins = {}, {}
     lang_builds = lang_builds or {}
     moved_to = {new: old for old, new in EN_MOVED.items()}
     for page in data["pages"]:
@@ -326,6 +329,7 @@ def build(helpers, existing, lang_builds=None):
         hreflang = old.get("hreflang") or next((q["hreflang"] for pages in lang_builds.values() for q in pages
                                                 if q.get("translation_of") == slug and q.get("hreflang")), [])
         out = ROOT / (slug + ".html")
+        us_hreflang[slug], us_twins[slug] = hreflang, old.get("twins")
         article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
         out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
         written.append(page["slug"])
@@ -357,6 +361,8 @@ def build(helpers, existing, lang_builds=None):
             out.write_text(render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui), encoding="utf-8")
             written.append(tr["slug"])
             print(f"Built landing {out.relative_to(ROOT)}")
+    import landing_uk
+    written += landing_uk.build(helpers, us_hreflang, us_twins)  # the British twins under /uk/
     # New slugs need sitemap and llms.txt lines (sync_article_discovery leaves unknown lines alone).
     sitemap = ROOT / "sitemap.xml"
     text = sitemap.read_text(encoding="utf-8")

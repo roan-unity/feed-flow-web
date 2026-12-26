@@ -1,0 +1,81 @@
+"""British English twins of the eight landing pages (content/landing-pages-en-gb.json), written under /uk/.
+
+Not an i18n language (no whole-site tables): a landing-only copy of the English source. Each entry carries "src", the hash of the
+American page it was written from; the build stops when the American page changed afterwards (stamp after reading both:
+python3 scripts/landing_uk.py stamp). hreflang: en-GB here, en-US + x-default on the American page (lang_pages.link_versions).
+Imports of landing_pages and i18n are lazy: lang_pages imports this module for UK_SLUG.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "content" / "landing-pages-en-gb.json"
+DATE = "2026-12-26"
+
+
+def _load():
+    return json.loads(SRC.read_text(encoding="utf-8")) if SRC.exists() else {"pages": []}
+
+
+UK_SLUG = {p["en_slug"]: p["slug"] for p in _load()["pages"]}  # American slug -> /uk/ slug
+
+
+def stale():
+    import i18n
+    fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
+    us = {p["slug"]: p for p in json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))["pages"]}
+    return [p["slug"] for p in _load()["pages"] if p["src"] != i18n.landing_source(us[p["en_slug"]], fam.get(p["en_slug"], {}).get("alt", ""))] + \
+           [s for s in us if s not in UK_SLUG]
+
+
+def build(helpers, hreflang, twins):
+    """helpers: as for landing_pages.build; hreflang / twins: {American slug: ...} of the American pages. Returns the slugs written."""
+    import landing_pages
+    bad = stale()
+    if bad:
+        sys.exit(f"landing en-GB: out of step with the American page: {bad}; rewrite content/landing-pages-en-gb.json, then: python3 scripts/landing_uk.py stamp")
+    ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": None,
+          "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
+    swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}
+    written = []
+    for page in _load()["pages"]:
+        html = landing_pages.render(page, dict(helpers, hreflang=hreflang[page["en_slug"]], twins=twins.get(page["en_slug"]), article=""), "en", ui)
+        # navigation and footer lead to the British twins of the eight pages (the language switcher keeps its own links)
+        html = re.sub(r'href="(/[^"]+)"(?! hreflang)', lambda m: f'href="{swap.get(m.group(1), m.group(1))}"', html)
+        for us_label, uk_label in (("Diaper tracker", "Nappy tracker"), ("Nursing tracker", "Breastfeeding tracker"), ("Solids &amp; allergens", "Weaning &amp; allergens")):
+            html = re.sub(rf'(<a href="/uk/[^"]+">){us_label}</a>', rf'\g<1>{uk_label}</a>', html)
+        out = ROOT / (page["slug"] + ".html")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html, encoding="utf-8")
+        written.append(page["slug"])
+        print(f"Built landing {out.relative_to(ROOT)}")
+    sitemap = ROOT / "sitemap.xml"
+    text = sitemap.read_text(encoding="utf-8")
+    for slug in written:
+        loc = f"<loc>https://tryfeedflow.app/{slug}</loc>"
+        if loc not in text:
+            at = text.rfind("</urlset>")
+            text = text[:at] + f"  <url>{loc}<lastmod>{DATE}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n" + text[at:]
+    sitemap.write_text(text, encoding="utf-8")
+    llms = ROOT / "llms.txt"
+    lines = llms.read_text(encoding="utf-8").split("\n")
+    for page in _load()["pages"]:
+        if not any(l.endswith(f"tryfeedflow.app/{page['slug']}") for l in lines):
+            at = next(i for i, l in enumerate(lines) if l.endswith("tryfeedflow.app/" + page["en_slug"]))
+            lines.insert(at + 1, f"- {page['title'].rsplit(' | ', 1)[0]} (British English): https://tryfeedflow.app/{page['slug']}")
+    llms.write_text("\n".join(lines), encoding="utf-8")
+    return written
+
+
+if __name__ == "__main__" and sys.argv[1:] == ["stamp"]:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import i18n
+    fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
+    us = {p["slug"]: p for p in json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))["pages"]}
+    data = _load()
+    for p in data["pages"]:
+        p["src"] = i18n.landing_source(us[p["en_slug"]], fam.get(p["en_slug"], {}).get("alt", ""))
+    SRC.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("stamped", len(data["pages"]))

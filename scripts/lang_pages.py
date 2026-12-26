@@ -18,6 +18,7 @@ import sys
 
 import i18n
 import lang_config
+import landing_uk
 
 SITE = "https://tryfeedflow.app"
 DATE = "2026-11-27"
@@ -262,7 +263,8 @@ def link_versions(pages_en, builds):
     for en_slug, langs in versions.items():
         en = by_slug.get(en_slug)
         en_url = EN_MOVED.get(en_slug, en_slug)
-        marks = [("en", f"{SITE}/{en_url}")] + [(cfg(l)["hreflang"], f"{SITE}/{langs[l]['slug']}") for l in order if l in langs] + [("x-default", f"{SITE}/{en_url}")]
+        uk = landing_uk.UK_SLUG.get(en_url)  # a British twin: en-US + en-GB instead of en
+        marks = ([("en-US", f"{SITE}/{en_url}"), ("en-GB", f"{SITE}/{uk}")] if uk else [("en", f"{SITE}/{en_url}")]) + [(cfg(l)["hreflang"], f"{SITE}/{langs[l]['slug']}") for l in order if l in langs] + [("x-default", f"{SITE}/{en_url}")]
         twins = {"en": "/" + en_url, **{cfg(l)["hreflang"]: "/" + langs[l]["slug"] for l in order if l in langs}}
         if en is not None:
             en["hreflang"], en["twins"] = marks, twins
