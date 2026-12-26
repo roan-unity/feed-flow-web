@@ -31,7 +31,7 @@ TARGETS = ("es", "pt", "fr", "de", "it", "nl", "pl", "sv", "nb", "da", "fi")  # 
 
 # English pages that have no translated twin on purpose, or not yet. Exempt = never expected. Backlog = expected, warned about.
 # The landing pages (content/landing-pages.json) exist in these languages only so far; their translations are the "landing" table of content/i18n/<lang>.json.
-LANDING_LANGS = ("es", "fr")
+LANDING_LANGS = ("es", "fr", "de", "pt")
 EXEMPT_PREFIXES = ("tools/", "no/", "resources")  # tools live in tool_pages; /resources is the guides index each language builds itself
 EXEMPT_SLUGS = {"sv", "da", "de", "es", "fi", "fr", "it", "nl", "pl", "pt"}
 BACKLOG = {}  # {lang: {English slugs}}: pages expected but not blocking the build yet (empty is the goal)
