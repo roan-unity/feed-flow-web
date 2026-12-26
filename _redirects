@@ -28,3 +28,9 @@
 /es/lactancia-y-extraccion.html /es/registro-de-lactancia 301
 /fr/allaitement-et-tirage /fr/suivi-de-l-allaitement 301
 /fr/allaitement-et-tirage.html /fr/suivi-de-l-allaitement 301
+
+# The combined nursing and pumping pages became the nursing page and a pumping page in German and Portuguese (landing pages, 2026-12).
+/de/stillen-abpumpen-tracker /de/still-tracker 301
+/de/stillen-abpumpen-tracker.html /de/still-tracker 301
+/pt/amamentacao-e-bombeamento /pt/registro-de-amamentacao 301
+/pt/amamentacao-e-bombeamento.html /pt/registro-de-amamentacao 301

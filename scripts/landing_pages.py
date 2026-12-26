@@ -229,7 +229,7 @@ def render(page, h, lang="en", ui=None):
                    f'{escape(page["article_h"])}</h2></div>{with_article_cta(h["article"], btn())}</section>')
     og = "https://tryfeedflow.app" + ((hero_img + "-720.webp") if hero_img else "/og.png")
     return f'''<!DOCTYPE html>
-<html lang="{ui.get("html_lang", lang)}" data-theme="light"><head>
+<html lang="{ui.get("html_lang") or (lang_config.get(lang)['html'] if lang != 'en' else 'en')}" data-theme="light"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="apple-itunes-app" content="app-id=6782075454">
 <title>{escape(page['title'])}</title><meta name="description" content="{escape(page['description'], quote=True)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#2F7886">
 <link rel="canonical" href="{url}">{hreflang}<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&amp;display=swap"><link rel="stylesheet" href="/site.css">
@@ -346,6 +346,8 @@ def build(helpers, existing, lang_builds=None):
         urls.update({"/" + en["slug"]: "/" + table[en["slug"]]["slug"] for en in data["pages"]})
 
         def link_map(path, urls=urls, lang=lang):
+            if path not in urls and path.startswith("/tools/"):
+                return path  # a tool page that exists in English only: the translation marks the link text (in English)
             if path not in urls:
                 sys.exit(f"landing[{lang}]: no {lang} page for the link {path}")
             return urls[path]

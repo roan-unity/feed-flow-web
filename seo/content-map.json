@@ -2238,15 +2238,17 @@
     },
     {
       "url": "https://tryfeedflow.app/de/baby-gesundheit-tracker",
-      "title": "Baby-Gesundheitstracker: Schlaf, Windeln, Medikamente | Feed Flow",
-      "intent": "Gesundheitsunterlagen deines Babys",
+      "title": "Baby-Gesundheitstracker: Fragen markieren | Feed Flow",
+      "intent": "Gesundheits- und Mahlzeiten-Tracker",
       "role": "hub",
       "primaryQueries": [
-        "baby gesundheit app",
-        "baby medikamente protokollieren",
-        "impfungen baby app erfassen",
-        "baby allergie reaktion tagebuch",
-        "baby gesundheitstagebuch app"
+        "Baby Gesundheitstracker",
+        "Baby Symptome Protokoll",
+        "kranke Tage Baby erfassen",
+        "Fragen an die Kinderärztin App",
+        "Baby Gesundheit Zeitverlauf",
+        "Notizen für den Kinderarzttermin",
+        "Baby Impfungen und kranke Tage Protokoll"
       ],
       "relatedLinks": [
         "/de/baby-schlaf-tracker",
@@ -2256,15 +2258,17 @@
     },
     {
       "url": "https://tryfeedflow.app/de/baby-schlaf-tracker",
-      "title": "Baby-Schlaf-Tracker: Nickerchen und Nächte | Feed Flow",
-      "intent": "Schlaf-Tracker",
+      "title": "Baby-Schlaftracker: Nickerchen und Nächte | Feed Flow",
+      "intent": "Schlaf, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "baby schlaf tracker app",
-        "schlaf baby protokollieren",
-        "baby schlaf und mahlzeiten eine app",
-        "baby nickerchen nacht aufzeichnen",
-        "schlaftagebuch baby iphone"
+        "Baby Schlaftracker",
+        "Schlaftracker Baby App",
+        "Baby Schlafprotokoll",
+        "Nickerchen Tracker",
+        "Baby Nachtschlaf erfassen",
+        "Baby Aufwachen erfassen",
+        "Schlaf und Mahlzeiten Baby iPhone"
       ],
       "relatedLinks": [
         "/de/windel-tracker",
@@ -2291,15 +2295,17 @@
     },
     {
       "url": "https://tryfeedflow.app/de/beikost-allergene-tracker",
-      "title": "Beikost, Allergene & Reaktionen beim Baby erfassen | Feed Flow",
-      "intent": "Beikost & Allergene",
+      "title": "Beikost- und Allergen-Tracker für dein Baby | Feed Flow",
+      "intent": "Beikost, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "beikost tracker app",
-        "allergene einführen protokoll",
-        "baby allergie reaktion dokumentieren",
-        "beikost tagebuch app",
-        "allergen reise baby"
+        "Beikost Tracker",
+        "Allergen Tracker Baby",
+        "Beikost App",
+        "Beikostprotokoll",
+        "neue Lebensmittel Baby erfassen",
+        "neun wichtige Allergene Baby",
+        "Allergene Einführung Baby Protokoll"
       ],
       "relatedLinks": [
         "/de/ratgeber/allergen-reaktionen-tagebuch",
@@ -2326,20 +2332,22 @@
     },
     {
       "url": "https://tryfeedflow.app/de/flaschennahrung-tracker",
-      "title": "Milchnahrung-Tracker & Fläschchen-Timer | Feed Flow",
-      "intent": "Milchnahrung & Fläschchen",
+      "title": "Milchnahrungs-Tracker mit Fläschchen-Countdown | Feed Flow",
+      "intent": "Milchnahrung, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "fläschchen tracker app",
-        "baby flaschennahrung protokollieren",
-        "pre nahrung mengen app",
-        "fläschchen timer baby",
-        "milchnahrung vergleichen etikett"
+        "Milchnahrung Tracker",
+        "Fläschchen Tracker App",
+        "Fläschchen Timer",
+        "Fläschchen Protokoll",
+        "Milchnahrung Countdown",
+        "Pre-Nahrung und abgepumpte Milch erfassen",
+        "Baby Trinkprotokoll iPhone"
       ],
       "relatedLinks": [
         "/de/ratgeber/milchnahrung-sicherheit",
         "/de/ratgeber/vitamin-d-baby",
-        "/de/stillen-abpumpen-tracker"
+        "/de/still-tracker"
       ]
     },
     {
@@ -2356,7 +2364,7 @@
       ],
       "relatedLinks": [
         "/de/flaschennahrung-tracker",
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/baby-bericht"
       ]
     },
@@ -2443,7 +2451,7 @@
         "trinkprotokoll baby app"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/milchnahrung-sicherheit",
         "/de/flowcast"
       ]
@@ -2533,7 +2541,7 @@
       "relatedLinks": [
         "/de/ratgeber/ab-wann-beikost",
         "/de/ratgeber/milchnahrung-sicherheit",
-        "/de/stillen-abpumpen-tracker"
+        "/de/still-tracker"
       ]
     },
     {
@@ -2573,16 +2581,18 @@
       ]
     },
     {
-      "url": "https://tryfeedflow.app/de/stillen-abpumpen-tracker",
-      "title": "Stillen, Abpumpen & Mischernährung erfassen | Feed Flow",
-      "intent": "Stillen, Abpumpen & Mischernährung",
+      "url": "https://tryfeedflow.app/de/still-tracker",
+      "title": "Still-Tracker mit Timer für jede Stillmahlzeit | Feed Flow",
+      "intent": "Still-Tracker, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "stillen app tracker",
-        "abpumpen protokollieren app",
-        "stillen und fläschchen eine app",
-        "stillprotokoll baby",
-        "stilltimer beide seiten app"
+        "Stilltracker",
+        "Still-App",
+        "Stillprotokoll",
+        "Stilltimer",
+        "Stillen links rechts erfassen",
+        "Stillen Timer App",
+        "Stillprotokoll Neugeborene"
       ],
       "relatedLinks": [
         "/de/flaschennahrung-tracker",
@@ -2602,7 +2612,7 @@
         "abpumpen und stillen app baby"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/flaschen-countdown",
         "/de/flowcast"
       ]
@@ -2759,14 +2769,17 @@
     },
     {
       "url": "https://tryfeedflow.app/de/wachstum-entwicklung",
-      "title": "Baby-Wachstumstracker mit WHO-Gewichtsperzentilen",
-      "intent": "Wachstum und Entwicklung",
+      "title": "Baby-Wachstumstracker: Gewicht auf der WHO-Kurve | Feed Flow",
+      "intent": "Wachstum, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "Baby Perzentilen Rechner WHO",
-        "Baby Gewicht Perzentile App",
-        "Wachstumskurve Baby Kopfumfang",
-        "Baby Entwicklung Meilensteine festhalten"
+        "Baby Wachstumstracker",
+        "Baby Gewicht Tracker",
+        "WHO Wachstumskurve Baby",
+        "Baby Perzentilen App",
+        "Baby Meilensteine Tracker",
+        "Baby Gewicht und Größe erfassen",
+        "Wachstumskurve Baby App"
       ],
       "relatedLinks": [
         "/de/ratgeber/who-perzentilen-baby",
@@ -2776,19 +2789,22 @@
     },
     {
       "url": "https://tryfeedflow.app/de/windel-tracker",
-      "title": "Windel-Tracker: nasse und schmutzige Windeln | Feed Flow",
-      "intent": "Windel-Tracker",
+      "title": "Windel-Tracker: Nass oder voll mit einem Tipp | Feed Flow",
+      "intent": "Windeln, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
-        "Windeln zählen Baby App",
-        "nasse Windeln pro Tag Baby",
-        "Stuhlfarbe Baby Tracker",
-        "Windel Tracker iPhone"
+        "Windel Tracker",
+        "Windelprotokoll App",
+        "nasse und volle Windeln erfassen",
+        "Neugeborenen Windeln Tracker",
+        "Stuhlfarbe Baby Protokoll",
+        "Windeln erfassen iPhone",
+        "Windelwechsel zählen"
       ],
       "relatedLinks": [
         "/de/baby-schlaf-tracker",
         "/de/baby-gesundheit-tracker",
-        "/de/stillen-abpumpen-tracker"
+        "/de/still-tracker"
       ]
     },
     {
@@ -2858,7 +2874,7 @@
         "wachstumsschub baby stillen"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/isst-mein-baby-genug",
         "/de/ratgeber/wie-lange-stillen"
       ]
@@ -2877,7 +2893,7 @@
       ],
       "relatedLinks": [
         "/de/stillen-und-flasche-kombinieren",
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/isst-mein-baby-genug"
       ]
     },
@@ -2893,7 +2909,7 @@
         "stillen zeitplan app vorhersage"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/milchnahrung-sicherheit",
         "/de/flowcast"
       ]
@@ -2911,7 +2927,7 @@
         "stillabstände neugeborenes"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/wie-oft-trinken-neugeborene",
         "/de/ratgeber/clusterfeeding-baby"
       ]
@@ -2965,7 +2981,7 @@
         "ausschließlich abpumpen wie oft"
       ],
       "relatedLinks": [
-        "/de/stillen-abpumpen-tracker",
+        "/de/still-tracker",
         "/de/ratgeber/muttermilch-aufbewahren",
         "/de/ratgeber/wie-lange-stillen"
       ]
@@ -3184,6 +3200,26 @@
         "/de/ratgeber/windeln-erfassen-warum",
         "/de/ratgeber/isst-mein-baby-genug",
         "/de/kostenloser-baby-tracker"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/de/abpump-tracker",
+      "title": "Abpump-Tracker: jede Sitzung und Menge erfassen | Feed Flow",
+      "intent": "Abpump-Tracker, Mahlzeiten und Gesundheit",
+      "role": "hub",
+      "primaryQueries": [
+        "Abpump-Tracker",
+        "Abpumpen App",
+        "Abpumpprotokoll",
+        "Milchpumpe Protokoll",
+        "Abpumpen Timer",
+        "abgepumpte Milch erfassen",
+        "Abpumpen links rechts"
+      ],
+      "relatedLinks": [
+        "/nursing-tracker",
+        "/formula-feeding",
+        "/combo-feeding"
       ]
     },
     {
@@ -5179,15 +5215,17 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/saude-do-bebe",
-      "title": "Registro de Saúde do Bebê: Sono, Fraldas, Remédios e Reações | Feed Flow",
-      "intent": "Registros de saúde do bebê",
+      "title": "Registro de saúde do bebê: o que perguntar | Feed Flow",
+      "intent": "Saúde e mamadas",
       "role": "hub",
       "primaryQueries": [
-        "app de saúde do bebê",
-        "registrar remédio do bebê",
-        "caderneta de vacinação digital bebê",
-        "diário de alergia alimentar bebê",
-        "app para levar ao pediatra"
+        "registro de saúde do bebê",
+        "registro de sintomas do bebê",
+        "controle de dias de doença do bebê",
+        "perguntas para o pediatra app",
+        "linha do tempo de saúde do bebê",
+        "anotações para consulta do pediatra",
+        "registro de vacinas e doenças do bebê"
       ],
       "relatedLinks": [
         "/pt/registro-de-sono-do-bebe",
@@ -5196,16 +5234,18 @@
       ]
     },
     {
-      "url": "https://tryfeedflow.app/pt/amamentacao-e-bombeamento",
-      "title": "Registro de Amamentação, Extração e Alimentação Mista | Feed Flow",
-      "intent": "Amamentação, extração e alimentação mista",
+      "url": "https://tryfeedflow.app/pt/registro-de-amamentacao",
+      "title": "Registro de amamentação com cronômetro | Feed Flow",
+      "intent": "Registro de amamentação, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
+        "registro de amamentação",
         "app para registrar amamentação",
-        "cronômetro de amamentação lado esquerdo direito",
-        "registrar extração de leite",
-        "app alimentação mista peito e mamadeira",
-        "registro de mamadas para consultora de amamentação"
+        "cronômetro de amamentação",
+        "timer de amamentação bebê",
+        "registrar amamentação esquerda e direita",
+        "controle de mamadas",
+        "registro de mamadas do recém-nascido"
       ],
       "relatedLinks": [
         "/pt/alimentacao-com-formula",
@@ -5287,7 +5327,7 @@
       ],
       "relatedLinks": [
         "/pt/alimentacao-com-formula",
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/relatorio-do-bebe"
       ]
     },
@@ -5311,20 +5351,22 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/alimentacao-com-formula",
-      "title": "Registro de Fórmula, Timer de Mamadeira e Marcas | Feed Flow",
-      "intent": "Fórmula e mamadeira",
+      "title": "Registro de fórmula com timer da mamadeira | Feed Flow",
+      "intent": "Fórmula, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
-        "app para registrar mamadeira de fórmula",
-        "timer de mamadeira bebê",
-        "quanto tempo a fórmula preparada dura",
-        "comparar marcas de fórmula infantil",
-        "registrar vitamina D bebê fórmula"
+        "registro de fórmula",
+        "app de mamadeira para bebê",
+        "controle de mamadeira",
+        "cronômetro de mamadeira",
+        "contagem regressiva da mamadeira",
+        "registrar fórmula e leite extraído",
+        "app de alimentação do bebê para iPhone"
       ],
       "relatedLinks": [
         "/pt/guias/seguranca-da-formula-infantil",
         "/pt/guias/vitamina-d-para-bebes",
-        "/pt/amamentacao-e-bombeamento"
+        "/pt/registro-de-amamentacao"
       ]
     },
     {
@@ -5394,7 +5436,7 @@
         "cluster feeding em português"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
         "/pt/guias/quanto-tempo-bebe-deve-mamar"
       ]
@@ -5413,7 +5455,7 @@
       ],
       "relatedLinks": [
         "/pt/aleitamento-misto",
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/meu-bebe-esta-mamando-o-suficiente"
       ]
     },
@@ -5430,7 +5472,7 @@
         "horário de mamada do recém-nascido"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/seguranca-da-formula-infantil",
         "/pt/flowcast"
       ]
@@ -5448,7 +5490,7 @@
         "sinais de que o bebê mamou bem"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/frequencia-mamadas-recem-nascido",
         "/pt/guias/mamada-em-cluster"
       ]
@@ -5520,7 +5562,7 @@
         "quanto leite devo tirar na bomba"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/armazenamento-leite-materno",
         "/pt/guias/quanto-tempo-bebe-deve-mamar"
       ]
@@ -5610,7 +5652,7 @@
         "melhor app de amamentação e mamadeira"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/guias/seguranca-da-formula-infantil",
         "/pt/flowcast"
       ]
@@ -5684,7 +5726,7 @@
       "relatedLinks": [
         "/pt/guias/quando-comecar-introducao-alimentar",
         "/pt/guias/seguranca-da-formula-infantil",
-        "/pt/amamentacao-e-bombeamento"
+        "/pt/registro-de-amamentacao"
       ]
     },
     {
@@ -5718,7 +5760,7 @@
         "total de leite do dia bebê"
       ],
       "relatedLinks": [
-        "/pt/amamentacao-e-bombeamento",
+        "/pt/registro-de-amamentacao",
         "/pt/contagem-regressiva-mamadeira",
         "/pt/flowcast"
       ]
@@ -5859,20 +5901,22 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/controle-de-fraldas",
-      "title": "Controle de Fraldas: Molhadas e Sujas em um Toque | Feed Flow",
-      "intent": "Controle de fraldas",
+      "title": "Controle de fraldas: molhada ou suja em um toque | Feed Flow",
+      "intent": "Fraldas, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
         "controle de fraldas do bebê",
-        "quantas fraldas molhadas por dia",
-        "app para anotar xixi e cocô do bebê",
-        "registro de fraldas recém-nascido",
-        "contar fraldas molhadas do bebê"
+        "app de fraldas",
+        "registro de fraldas molhadas e sujas",
+        "controle de fraldas do recém-nascido",
+        "registro da cor do cocô do bebê",
+        "registrar fraldas no iPhone",
+        "contador de trocas de fralda"
       ],
       "relatedLinks": [
         "/pt/registro-de-sono-do-bebe",
         "/pt/saude-do-bebe",
-        "/pt/amamentacao-e-bombeamento"
+        "/pt/registro-de-amamentacao"
       ]
     },
     {
@@ -5895,15 +5939,17 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
-      "title": "Curva de Crescimento do Bebê com Percentis da OMS",
-      "intent": "Crescimento e desenvolvimento",
+      "title": "Crescimento do bebê: peso na curva da OMS | Feed Flow",
+      "intent": "Crescimento, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
-        "curva de crescimento do bebê",
-        "percentil de peso do bebê OMS",
-        "app para acompanhar peso e altura do bebê",
-        "perímetro cefálico do bebê percentil",
-        "marcos do desenvolvimento do bebê"
+        "registro de crescimento do bebê",
+        "controle de peso do bebê",
+        "curva de crescimento da OMS bebê",
+        "percentil do bebê app",
+        "marcos do desenvolvimento do bebê",
+        "registrar peso e altura do bebê",
+        "app de curva de crescimento do bebê"
       ],
       "relatedLinks": [
         "/pt/guias/percentis-de-crescimento-oms",
@@ -6039,15 +6085,17 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/registro-de-sono-do-bebe",
-      "title": "Registro de Sono do Bebê: Sonecas e Noites ao Lado das Mamadas | Feed Flow",
-      "intent": "Registro de sono",
+      "title": "Registro de sono do bebê: sonecas e noites | Feed Flow",
+      "intent": "Sono, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
-        "app para registrar sono do bebê",
-        "registrar soneca do bebê",
-        "app de rotina do bebê sono mamada fralda",
-        "como registrar despertares noturnos do bebê",
-        "app sono bebê tela de bloqueio"
+        "registro de sono do bebê",
+        "app de soneca do bebê",
+        "controle de sono do recém-nascido",
+        "registro do sono noturno do bebê",
+        "registrar despertares do bebê",
+        "app de sono do bebê para iPhone",
+        "registro de sonecas e mamadas"
       ],
       "relatedLinks": [
         "/pt/controle-de-fraldas",
@@ -6057,15 +6105,17 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/introducao-alimentar-alergenos",
-      "title": "Registro de Sólidos, Alérgenos e Reações do Bebê | Feed Flow",
-      "intent": "Sólidos e alérgenos",
+      "title": "Registro de introdução alimentar e alérgenos | Feed Flow",
+      "intent": "Sólidos, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
-        "app introdução alimentar bebê",
-        "registrar alérgenos bebê",
-        "diário de alergia alimentar bebê",
-        "como anotar reação a alimento bebê",
-        "registro de papinhas e novos alimentos"
+        "registro de introdução alimentar",
+        "app de alérgenos para bebê",
+        "app de alimentos sólidos do bebê",
+        "diário alimentar do bebê",
+        "registrar alimentos novos do bebê",
+        "nove principais alérgenos bebê",
+        "registro de introdução de alérgenos"
       ],
       "relatedLinks": [
         "/pt/guias/diario-alergenos-reacoes",
@@ -6179,6 +6229,26 @@
         "/pt/guias/por-que-registrar-as-fraldas-do-bebe",
         "/pt/guias/meu-bebe-esta-mamando-o-suficiente",
         "/pt/app-gratis-alimentacao-bebe"
+      ]
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-de-extracao",
+      "title": "Registro de extração de leite: cada sessão | Feed Flow",
+      "intent": "Registro de extração, mamadas e saúde",
+      "role": "hub",
+      "primaryQueries": [
+        "registro de extração de leite",
+        "app para registrar extração de leite",
+        "controle de extração de leite",
+        "cronômetro de extração de leite",
+        "registrar leite extraído",
+        "registro de bomba de leite",
+        "extração esquerda e direita"
+      ],
+      "relatedLinks": [
+        "/nursing-tracker",
+        "/formula-feeding",
+        "/combo-feeding"
       ]
     },
     {
