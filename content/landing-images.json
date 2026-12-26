@@ -24,14 +24,12 @@
     {"page": "growth-development", "asset": "growth-3", "frame": "growth-8", "crop_bottom": 2301},
     {"page": "baby-health", "asset": "health-1", "frame": "health-4"},
     {"page": "baby-health", "asset": "health-2", "frame": "health-5", "crop_bottom": 2499},
-    {"page": "baby-health", "asset": "health-3", "frame": "shared-7-report", "crop_bottom": 2564}
-  ],
-  "pending": [
+    {"page": "baby-health", "asset": "health-3", "frame": "shared-7-report", "crop_bottom": 2564},
     {"page": "nursing-tracker", "asset": "nursing-4", "frame": "shared-6-family"},
     {"page": "sleep-tracker", "asset": "sleep-4", "frame": "shared-6-family"},
     {"page": "diaper-tracker", "asset": "diapers-4", "frame": "shared-6-family"}
   ],
-  "pending_note": "Held back, not built or shipped: the Family frame shows a sample email address. A recaptured frame comes later; then move these entries back into frames and re-add the slots in landing-pages.json.",
+  "pending": [],
   "unplaced_allowed_frames": ["shared-5-flowcast"],
   "family": {
     "formula-feeding": {"file": "B3", "asset": "family-formula", "alt": "A mother feeding her baby a bottle"},

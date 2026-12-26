@@ -2906,12 +2906,16 @@
      "alt": "Cronómetro de lactancia con un anillo para cada lado: 06:32 en Izquierdo, 04:10 en Derecho, un total de 10:42, y los botones Pausar y Finalizar lactancia."
     },
     {
-     "caption": "Pausa cuando tu bebé pausa",
+     "caption": "Pausa cuando tu bebé hace una pausa",
      "alt": "Una toma en pausa en el cronómetro: un anillo en 10:00, en pausa desde las 3:17 p. m., con los botones Reanudar y Finalizar lactancia."
     },
     {
      "caption": "Minutos al día, con izquierdo y derecho",
      "alt": "La tarjeta de lactancia en las estadísticas de Maya: 42 minutos al día en 3 tomas al día, barras de los últimos siete días divididas en izquierdo y derecho, sobre una cuadrícula con la hora de cada toma."
+    },
+    {
+     "caption": "Los dos padres y un abuelo o abuela, con el mismo bebé",
+     "alt": "La pantalla Familia de Maya con tres cuidadores: Alex y Anna como copadres, Ingrid como abuela con acceso de Registrar y ver, las tomas que registró cada uno esta semana y un botón Invitar a otra persona."
     }
    ],
    "benefits": [
@@ -2931,7 +2935,7 @@
    "faqs": [
     {
      "q": "¿Mide cuánta leche tomó mi bebé?",
-     "a": "No. Feed Flow cronometra la toma y nunca mide la leche. Los minutos son minutos. Si un total diario de leche incluye la lactancia, esa parte usa una cantidad típica para la edad de tu bebé y se marca como estimación."
+     "a": "No. Feed Flow cronometra la toma y nunca mide la leche. Los minutos siguen siendo minutos. Si un total diario de leche incluye la lactancia, esa parte usa una cantidad típica para la edad de tu bebé y se marca como estimación."
     },
     {
      "q": "¿Es gratis?",
@@ -2969,7 +2973,7 @@
     "registro de tomas del recién nacido"
    ],
    "family_alt": "Una madre con su bebé sonriente en brazos, sentados en un sillón",
-   "src": "587149a9b5"
+   "src": "cfed69bdfb"
   },
   "pumping-tracker": {
    "slug": "es/registro-de-extraccion",
@@ -2988,7 +2992,7 @@
     },
     {
      "caption": "Cada sesión en el diario",
-     "alt": "El diario de Maya del viernes 25 de diciembre: el total en biberones, 5 tomas y minutos al pecho, una tarjeta de Sólidos con Plátano y Aguacate, y una sección de Extraído con 2 sesiones, la segunda con izquierdo y derecho."
+     "alt": "El diario de Maya del viernes 25 de diciembre: el total en biberones, 5 tomas y minutos al pecho, una tarjeta de Sólidos con Plátano y Aguacate, y una sección de Extraída con 2 sesiones, la segunda con izquierdo y derecho."
     }
    ],
    "benefits": [
@@ -3038,7 +3042,7 @@
    },
    "queries": [
     "registro de extracción de leche",
-    "app para registrar sacaleches",
+    "app para extractor de leche",
     "registro de sesiones de extracción",
     "cronómetro de extracción",
     "control de leche extraída",
@@ -3054,7 +3058,7 @@
    "title": "Registro de fórmula con cronómetro de biberón | Feed Flow",
    "description": "Registro de fórmula para iPhone con cuenta regresiva del biberón: mira el tiempo que queda y lo tomado, y registra cada biberón con una mano. Descarga gratis.",
    "h1": "Registro de fórmula con cuenta regresiva del biberón",
-   "hero": "Mira cuánto tiempo lleva fuera este biberón. Este registro de fórmula inicia una cuenta regresiva cuando preparas un biberón, con el tiempo que queda y lo que tomó tu bebé. Cuando se acaba el tiempo que fijaste, el biberón te lo dice y un toque registra lo que se tomó.",
+   "hero": "Sabe cuánto tiempo lleva preparado este biberón. Este registro de fórmula inicia una cuenta regresiva cuando preparas un biberón, con el tiempo que queda y lo que tomó tu bebé. Cuando se acaba el tiempo que fijaste, el biberón te lo dice y un toque registra lo que se tomó.",
    "crumb": "Fórmula y biberón",
    "faq_h": "Preguntas sobre el registro de fórmula",
    "article_h": "Más sobre el registro de fórmula",
@@ -3229,7 +3233,7 @@
    "title": "Registro del sueño del bebé: siestas y noches | Feed Flow",
    "description": "Registro del sueño del bebé para iPhone: toca Empezar al acostarlo, anota los despertares y mira siestas y noches junto a cada toma. Descarga gratis.",
    "h1": "Registro del sueño del bebé para siestas y noches",
-   "hero": "El tiempo dormido, contado en vivo. Elige Sueño en el menú de registro y toca Empezar cuando tu bebé se acueste, y este registro cuenta el tiempo dormido bajo un cielo nocturno. Un despertar no termina la noche, y las siestas y las noches quedan junto a cada toma.",
+   "hero": "El tiempo dormido, contado en vivo. Elige Sueño en el menú de registro y toca Empezar cuando acuestes a tu bebé, y este registro cuenta el tiempo dormido bajo un cielo nocturno. Un despertar no termina la noche, y las siestas y las noches quedan junto a cada toma.",
    "crumb": "Registro del sueño",
    "faq_h": "Preguntas sobre el registro del sueño del bebé",
    "article_h": "Más sobre el registro del sueño del bebé",
@@ -3245,6 +3249,10 @@
     {
      "caption": "El sueño de hoy, el tramo más largo y la última noche",
      "alt": "La pantalla Hoy de Maya con la leche del día, 4 tomas en total, y la tarjeta de Sueño: 15 h, 3 sueños hoy, un tramo más largo de 12 h, y la última noche de 6:30 p. m. a 6:30 a. m. en una barra del día."
+    },
+    {
+     "caption": "Los dos padres y un abuelo o abuela, con el mismo bebé",
+     "alt": "La pantalla Familia de Maya con tres cuidadores: Alex y Anna como copadres, Ingrid como abuela con acceso de Registrar y ver, las tomas que registró cada uno esta semana y un botón Invitar a otra persona."
     }
    ],
    "benefits": [
@@ -3268,7 +3276,7 @@
     },
     {
      "q": "¿Los dos padres pueden terminar un sueño?",
-     "a": "Sí. Con el uso compartido en familia, el otro padre ve el sueño en curso en su teléfono y puede tocar Se despertó o Terminar noche."
+     "a": "Sí. Con el uso compartido en familia, tu pareja ve el sueño en curso en su teléfono y puede tocar Se despertó o Terminar noche."
     },
     {
      "q": "Olvidé iniciarlo. ¿Puedo añadirlo después?",
@@ -3284,7 +3292,7 @@
     },
     {
      "q": "¿Puedo ver cuánto tarda mi bebé en dormirse?",
-     "a": "Sí. Elige Sesión en Ajustes, Sueño. Empezar comienza entonces cuando acuestas a tu bebé, y Se durmió marca cuándo se queda dormido."
+     "a": "Sí. Elige Sesión en Ajustes, Sueño. Así, Empezar marca cuándo acuestas a tu bebé, y Se durmió marca cuándo se queda dormido."
     }
    ],
    "related": {
@@ -3294,7 +3302,7 @@
    },
    "article": {
     "h": "Los botones, de noche y de día",
-    "html": "<p>Elige Sueño en el menú de registro y toca <strong>Empezar</strong> cuando tu bebé se acueste. Mientras duerme ves dos botones: <strong>Se despertó</strong> y <strong>Terminar noche</strong>, o <strong>Terminar siesta</strong> de día. Se despertó mantiene el sueño abierto, así que cuando tu bebé se calma tocas <strong>Se durmió de nuevo</strong> y sigue siendo una sola noche.</p><p>¿Quieres ver cuánto tardó en dormirse? Elige <strong>Sesión</strong> en Ajustes, Sueño. Empezar comienza entonces cuando acuestas a tu bebé, y <strong>Se durmió</strong> marca cuándo se queda dormido. Rápido es el modo predeterminado.</p>",
+    "html": "<p>Elige Sueño en el menú de registro y toca <strong>Empezar</strong> cuando acuestes a tu bebé. Mientras duerme ves dos botones: <strong>Se despertó</strong> y <strong>Terminar noche</strong>, o <strong>Terminar siesta</strong> de día. Se despertó mantiene el sueño abierto, así que cuando tu bebé se calma tocas <strong>Se durmió de nuevo</strong> y sigue siendo una sola noche.</p><p>¿Quieres ver cuánto tardó en dormirse? Elige <strong>Sesión</strong> en Ajustes, Sueño. Así, Empezar marca cuándo acuestas a tu bebé, y <strong>Se durmió</strong> marca cuándo se queda dormido. Rápido es el modo predeterminado.</p>",
     "disclaimer": {
      "h": "Un registro, no consejo médico",
      "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
@@ -3310,7 +3318,7 @@
     "app de sueño del bebé para iPhone"
    ],
    "family_alt": "Un padre con su bebé en brazos junto a una ventana",
-   "src": "466f74f98f"
+   "src": "dc12e5cda8"
   },
   "diaper-tracker": {
    "slug": "es/registro-de-panales",
@@ -3325,15 +3333,19 @@
    "heroes": [
     {
      "caption": "Mojado, sucio, ambos o seco",
-     "alt": "Registro de pañales: la hoja del pañal abierta sobre Hoy con los botones Mojado, Sucio y Ambos, un botón Seco, la línea Un toque lo guarda ahora, y una fila de Más opciones."
+     "alt": "Registro de pañales: la ventana del pañal abierta sobre Hoy con los botones Mojado, Sucio y Ambos, un botón Seco, la línea Un toque lo guarda ahora, y una fila de Más opciones."
     },
     {
      "caption": "Color, consistencia y cantidad, si quieres",
-     "alt": "Los detalles del pañal con caca: opciones de color de negro a pálido o blanco, consistencia de dura a líquida, cantidad de mancha a grande, y También noté con Moco, Sangre, Se salió e Irritación."
+     "alt": "Los detalles del pañal con caca: opciones de color de negro a pálido o blanco, consistencia de dura a líquida, cantidad de mancha a grande, y También notaste con Moco, Sangre, Se salió e Irritación."
     },
     {
      "caption": "Una semana de pañales, de un vistazo",
      "alt": "La tarjeta de Pañales en Bebé, pestaña Salud de Maya: hoy 4 mojados y 1 sucio, en los últimos 7 días 43 mojados y 12 sucios, y una gráfica de 7 días de pañales mojados y sucios por día sobre una fila de colores de caca."
+    },
+    {
+     "caption": "Los dos padres y un abuelo o abuela, con el mismo bebé",
+     "alt": "La pantalla Familia de Maya con tres cuidadores: Alex y Anna como copadres, Ingrid como abuela con acceso de Registrar y ver, las tomas que registró cada uno esta semana y un botón Invitar a otra persona."
     }
    ],
    "benefits": [
@@ -3357,7 +3369,7 @@
     },
     {
      "q": "¿Me avisa si algo anda mal?",
-     "a": "No. Muestra tus propios registros y nunca juzga un pañal. Con unos pocos colores, aparece una línea tranquila mientras lo registras, que sugiere mostrárselo a tu pediatra. Su fuente, la Academia Estadounidense de Pediatría, está a un toque."
+     "a": "No. Muestra tus propios registros y nunca juzga un pañal. Con unos pocos colores, aparece un mensaje breve y tranquilo mientras lo registras, que sugiere mostrárselo a tu pediatra. Su fuente, la Academia Estadounidense de Pediatría, está a un toque."
     },
     {
      "q": "¿Mi pareja también puede registrar pañales?",
@@ -3395,7 +3407,7 @@
     "app de pañales para recién nacido"
    ],
    "family_alt": "Un padre con su bebé en brazos junto a una ventana",
-   "src": "536afc8c52"
+   "src": "937a25436a"
   },
   "growth-development": {
    "slug": "es/crecimiento-y-desarrollo",
@@ -3414,11 +3426,11 @@
     },
     {
      "caption": "Añade un pesaje desde casa o la clínica",
-     "alt": "La hoja para registrar el peso: la fecha, una opción de Casa o Clínica, un cuadro de comentario, Añadir etiquetas, y un peso con el último pesaje debajo."
+     "alt": "La hoja para registrar el peso: la fecha, una opción de En casa o Clínica, un cuadro de comentario, Añadir etiquetas, y un peso con el último pesaje debajo."
     },
     {
      "caption": "Las primeras veces, marcadas con su fecha",
-     "alt": "La pestaña Hitos: Bienvenido al mundo, Primer agarre o primer biberón y Volvió al peso del nacimiento, luego Sigue una cara y Primera sonrisa social con una nota, cada uno marcado con su fecha y un botón de cámara."
+     "alt": "La pestaña Hitos: Bienvenido al mundo, Primer agarre o primer biberón y Recupera el peso al nacer, luego Sigue una cara con la mirada y Primera sonrisa social con una nota, cada uno marcado con su fecha y un botón de cámara."
     }
    ],
    "benefits": [
@@ -3493,7 +3505,7 @@
    "title": "Registro de salud del bebé: marca qué preguntar | Feed Flow",
    "description": "Registro de salud del bebé para iPhone: marca lo que registres, añade un tema y retómalo cuando quieras, junto a cada toma. Descarga gratis.",
    "h1": "Registro de salud del bebé: marca qué preguntar a tu pediatra",
-   "hero": "No pierdas el hilo de lo que importa. Marca lo que registres. Retómalo cuando estés listo. Las vacunas, los medicamentos y las reacciones quedan en la misma cronología que cada toma, pañal y sueño.",
+   "hero": "No pierdas el hilo de lo que importa. Marca lo que registres. Retómalo cuando puedas. Las vacunas, los medicamentos y las reacciones quedan en la misma cronología que cada toma, pañal y sueño.",
    "crumb": "Registro de salud del bebé",
    "faq_h": "Preguntas sobre el registro de salud del bebé",
    "article_h": "Más sobre el registro de salud del bebé",

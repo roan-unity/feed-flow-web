@@ -26,6 +26,11 @@
      "img": "/screens/landing/nursing-3",
      "caption": "Minutes a day, with left and right",
      "alt": "The nursing card on Maya's insights: 42 min a day over 3 feeds a day, bars for the last seven days split into left and right, above a grid showing the hour of every feed."
+    },
+    {
+     "img": "/screens/landing/nursing-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers: Alex and Anna as co-parents, Ingrid as a grandparent with Log & view access, the feeds Alex and Anna each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
@@ -407,6 +412,11 @@
      "img": "/screens/landing/sleep-3",
      "caption": "Today's sleep, the longest stretch and last night",
      "alt": "Maya's Today screen with the milk so far at 14 oz, 4 total feeds, and the Sleep card: 15 hr, 3 sleeps today, a longest stretch of 12 hr, and last night from 6:30 PM to 6:30 AM on a bar for the day."
+    },
+    {
+     "img": "/screens/landing/sleep-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers: Alex and Anna as co-parents, Ingrid as a grandparent with Log & view access, the feeds Alex and Anna each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
@@ -508,6 +518,11 @@
      "img": "/screens/landing/diapers-3",
      "caption": "A week of diapers, at a glance",
      "alt": "The Diapers card on Maya's Baby, Health tab: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a 7 day chart of wet and dirty diapers per day above a row of poop colors."
+    },
+    {
+     "img": "/screens/landing/diapers-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers: Alex and Anna as co-parents, Ingrid as a grandparent with Log & view access, the feeds Alex and Anna each logged this week, and an Invite someone else button."
     }
    ],
    "benefits": [
