@@ -353,7 +353,7 @@ MENU_GROUPS = [
     ("Feeding", [("/formula-feeding", "Formula feeding"), ("/nursing-tracker", "Nursing tracker"), ("/pumping-tracker", "Pumping tracker"), ("/solids-allergens", "Solids & allergens"), ("/combo-feeding", "Combo feeding"), ("/bottle-countdown", "Bottle countdown"), ("/flowcast", "FlowCast")]),
     ("Growth & health", [("/growth-development", "Growth & development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
     ("Guides", [("/resources", "All guides"), ("/compare", "Compare apps"), ("/printable-feeding-log", "Printable feeding log"), ("/free-baby-feeding-tracker", "Free tracker")]),
-    ("About & support", [("/questions", "Questions & answers"), ("/roadmap", "What's new & coming"), ("/for-professionals", "For professionals"), ("/support", "Support"), ("/help/sharing-sync", "Sync help"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("/privacy", "Privacy"), ("/terms", "Terms")]),
+    ("About & support", [("/questions", "Questions & answers"), ("/roadmap", "What's new & coming"), ("/for-professionals", "For professionals"), ("/professional-collaborations", "Professional collaborations"), ("/support", "Support"), ("/help/sharing-sync", "Sync help"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("/privacy", "Privacy"), ("/terms", "Terms")]),
 ]
 
 
@@ -438,8 +438,10 @@ def footer(lang="en", twins=None):
     columns = [
         ("product", [("/formula-feeding", "Formula feeding")] + breast + [("/solids-allergens", "Solids &amp; allergens"), ("/growth-development", "Growth &amp; development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/flowcast", "FlowCast"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
         ("learn", learn),
-        ("company", [("/questions", "Questions &amp; answers"), ("/roadmap", "What's new &amp; coming"), ("/for-professionals", "For professionals"), ("/support", "Support"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("https://apps.apple.com/app/id6782075454?action=write-review", "Leave a review"), ("/privacy", privacy), ("/terms", terms)]),
+        ("company", [("/questions", "Questions &amp; answers"), ("/roadmap", "What's new &amp; coming"), ("/for-professionals", "For professionals"), ("/professional-collaborations", "Professional collaborations"), ("/support", "Support"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("https://apps.apple.com/app/id6782075454?action=write-review", "Leave a review"), ("/privacy", privacy), ("/terms", terms)]),
     ]
+    if lang != "en":  # /professional-collaborations is English only for now
+        columns = [(key, [i for i in items if i[0] != "/professional-collaborations"]) for key, items in columns]
     nb = lang == "nb"
     fr = lang == "fr"
     headings = FT_NB_HEADINGS if nb else conf["footer_headings"] if conf else FT_FR_HEADINGS if fr else FT_HEADINGS
@@ -659,7 +661,7 @@ def sync_static_pages():
     """Hand-edited pages keep their body, but their header and footer come from here (between ff: markers)."""
     block = lambda name, html: f"<!--ff:{name}-->{html}<!--/ff:{name}-->"
     # (file, active nav key for the header's aria-current)
-    pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("founding-families.html", ""), ("mom-creator-affiliate-program.html", ""),
+    pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("professional-collaborations.html", ""), ("founding-families.html", ""), ("mom-creator-affiliate-program.html", ""),
              ("support.html", ""), ("privacy.html", ""), ("terms.html", ""),
              ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", "")]
     for name, active in pages:
@@ -690,6 +692,8 @@ for item in PAGES:
     if _ui == "en":  # English links to a moved page go straight to its new address (the old one is a 301)
         for _old, _new in _lang_pages.EN_MOVED.items():
             _html = _html.replace(f'href="/{_old}"', f'href="/{_new}"')
+        if item["slug"] == "for-professionals":  # English only: /professional-collaborations is not translated yet
+            _html = _html.replace('</p></section>\n<section id="professional-edition">', '</p><a class="text-link" href="/professional-collaborations">See how it works and apply ' + icon("arrow") + '</a></section>\n<section id="professional-edition">')
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
 

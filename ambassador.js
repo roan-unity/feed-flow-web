@@ -7,14 +7,16 @@
   var status = document.getElementById('formStatus');
   var submit = document.getElementById('amb-submit');
   var opened = Date.now();
+  var pro = form.getAttribute('data-kind') === 'professional'; // /professional-collaborations uses the same form
 
   function mailtoHref(data) {
     var body = [
-      'Name: ' + data.name, 'Email: ' + data.email, 'Where to see my work: ' + data.work, '',
+      'Name: ' + data.name, 'Email: ' + data.email].concat(pro ? ['Field: ' + data.role] : []).concat(['Where to see my work: ' + data.work, '',
       'Anything else:', data.note || '(nothing)', '',
-      'I will tell my audience I am a Feed Flow ambassador and only share honest opinions: yes'
-    ].join('\n');
-    return 'mailto:support@tryfeedflow.app?subject=' + encodeURIComponent('Ambassador application: ' + data.name) + '&body=' + encodeURIComponent(body);
+      pro ? 'I only recommend Feed Flow if I find it useful, and I tell families if I earn from it: yes'
+        : 'I will tell my audience I am a Feed Flow ambassador and only share honest opinions: yes'
+    ]).join('\n');
+    return 'mailto:support@tryfeedflow.app?subject=' + encodeURIComponent((pro ? 'Professional' : 'Ambassador') + ' application: ' + data.name) + '&body=' + encodeURIComponent(body);
   }
   function showStatus(kind, message, data) {
     status.hidden = false;
@@ -34,8 +36,10 @@
     window.location.href = mailtoHref(data);
   }
   function done(data) {
-    if (window.plausible) window.plausible('Ambassador application');
-    card.innerHTML = '<div class="done-card" role="status" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><h3>Thank you so much, <span data-first></span>. Your application is in.</h3><p>We read every one ourselves and will write to you at <strong></strong>. We are glad you want to be part of this.</p><p>Until then, the best thing you can do is use the app with your own baby. <a href="/">See what Feed Flow does</a></p></div>';
+    if (window.plausible) window.plausible(pro ? 'Professional application' : 'Ambassador application');
+    card.innerHTML = '<div class="done-card" role="status" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><h3>Thank you so much, <span data-first></span>. Your application is in.</h3><p>We read every one ourselves and will write to you at <strong></strong>. We are glad you want to be part of this.</p><p>' + (pro
+      ? 'Until then, have a look at <a href="/examples/FeedFlow-Baby-Report-example-Theo.pdf">an example report</a>.'
+      : 'Until then, the best thing you can do is use the app with your own baby. <a href="/">See what Feed Flow does</a>') + '</p></div>';
     card.querySelector('[data-first]').textContent = data.name.split(' ')[0];
     card.querySelector('strong').textContent = data.email;
     card.querySelector('.done-card').focus();
@@ -47,9 +51,9 @@
     form.querySelectorAll('[aria-invalid]').forEach(function (field) { field.removeAttribute('aria-invalid'); });
     if (!form.checkValidity()) {
       form.querySelectorAll(':invalid').forEach(function (field) { field.setAttribute('aria-invalid', 'true'); });
-      var first = form.querySelector(':invalid');
+      var first = form.querySelector('input:invalid, textarea:invalid');
       if (first) first.focus();
-      showStatus('error', 'Fill in your name, your email and one link to your work, and tick the box.');
+      showStatus('error', pro ? 'Fill in your name, your email, your field and one link, and tick the box.' : 'Fill in your name, your email and one link to your work, and tick the box.');
       return;
     }
     var fields = new FormData(form);
@@ -57,11 +61,13 @@
       name: String(fields.get('name') || '').trim(), email: String(fields.get('email') || '').trim(),
       work: String(fields.get('work') || '').trim(), note: String(fields.get('note') || '').trim()
     };
+    if (pro) data.role = String(fields.get('role') || '');
     submit.disabled = true;
     fetch('/api/ambassador', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
+        kind: pro ? 'professional' : undefined, role: data.role,
         name: data.name, email: data.email, work: data.work, note: data.note, agree: !!fields.get('agree'),
         company: fields.get('company') || '', elapsedMs: Date.now() - opened
       })

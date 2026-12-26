@@ -176,6 +176,32 @@ describe('ambassador function', () => {
   });
 });
 
+describe('professional applications', () => {
+  const pro = { ...valid, kind: 'professional', role: 'lactation' };
+  test('are marked and carry the field', async () => {
+    assert.equal((await post(pro)).status, 200);
+    const sent = JSON.parse(calls[0].init.body);
+    assert.equal(sent.subject, 'Professional application: Sam Rivera');
+    assert.match(sent.text, /^FF-PROFESSIONAL v1\nref: [0-9a-f]{8}\nname: Sam Rivera\nemail: sam@example\.com\nrole: lactation\nwork: /);
+  });
+  test('need a known field', async () => {
+    for (const role of [undefined, '', 'x\nemail: a@b.co']) {
+      const res = await post({ ...pro, role });
+      assert.equal(res.status, 400);
+      assert.equal((await res.json()).code, 'bad_role');
+    }
+    assert.equal(calls.length, 0);
+  });
+  test('the page has the form, and its fields match the function', () => {
+    const html = readFileSync(new URL('../professional-collaborations.html', import.meta.url), 'utf8');
+    const source = readFileSync(new URL('../functions/api/ambassador.js', import.meta.url), 'utf8');
+    const form = html.match(/<form id="ambassadorForm" data-kind="professional"[\s\S]*?<\/form>/)[0];
+    const page = [...form.matchAll(/name="role" id="[^"]+" value="([^"]+)"/g)].map((m) => m[1]);
+    const server = [...source.match(/const ROLES = \[(.*?)\]/)[1].matchAll(/'([^']+)'/g)].map((m) => m[1]);
+    assert.deepEqual(page, server);
+  });
+});
+
 describe('ambassador page and script', () => {
   const html = readFileSync(new URL('../ambassador.html', import.meta.url), 'utf8');
   const js = readFileSync(new URL('../ambassador.js', import.meta.url), 'utf8');
