@@ -184,6 +184,14 @@ describe('professional applications', () => {
     assert.equal(sent.subject, 'Professional application: Sam Rivera');
     assert.match(sent.text, /^FF-PROFESSIONAL v1\nref: [0-9a-f]{8}\nname: Sam Rivera\nemail: sam@example\.com\nrole: lactation\nwork: /);
   });
+  test('carry the partner whose invite link was used, and drop anything odd', async () => {
+    assert.equal((await post({ ...pro, from: 'Milkology' })).status, 200);
+    assert.match(JSON.parse(calls[0].init.body).text, /\nfrom: milkology\ncountry: /);
+    for (const from of [undefined, 7, 'x\nemail: a@b.co', 'a'.repeat(41)]) {
+      assert.equal((await post({ ...pro, from })).status, 200);
+      assert.doesNotMatch(JSON.parse(calls.at(-1).init.body).text, /\nfrom: /);
+    }
+  });
   test('need a known field', async () => {
     for (const role of [undefined, '', 'x\nemail: a@b.co']) {
       const res = await post({ ...pro, role });

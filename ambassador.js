@@ -9,9 +9,14 @@
   var opened = Date.now();
   var pro = form.getAttribute('data-kind') === 'professional'; // /professional-collaborations uses the same form
 
+  // A partner's invite link carries ?ref=<partner>; analytics.js keeps it for the visit. It goes along with the application.
+  function invitedBy() {
+    try { return new URLSearchParams(location.search).get('ref') || sessionStorage.getItem('ff_src') || ''; } catch (e) { return ''; }
+  }
+
   function mailtoHref(data) {
     var body = [
-      'Name: ' + data.name, 'Email: ' + data.email].concat(pro ? ['Field: ' + data.role] : []).concat(['Where to see my work: ' + data.work, '',
+      'Name: ' + data.name, 'Email: ' + data.email].concat(pro ? ['Field: ' + data.role] : []).concat(['Where to see my work: ' + data.work, 'Came from: ' + (invitedBy() || 'direct'), '',
       'Anything else:', data.note || '(nothing)', '',
       pro ? 'I only recommend Feed Flow if I find it useful, and I tell families if I earn from it: yes'
         : 'I will tell my audience I am a Feed Flow ambassador and only share honest opinions: yes'
@@ -67,7 +72,7 @@
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        kind: pro ? 'professional' : undefined, role: data.role,
+        kind: pro ? 'professional' : undefined, role: data.role, from: invitedBy(),
         name: data.name, email: data.email, work: data.work, note: data.note, agree: !!fields.get('agree'),
         company: fields.get('company') || '', elapsedMs: Date.now() - opened
       })

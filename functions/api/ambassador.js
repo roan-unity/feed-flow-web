@@ -72,6 +72,8 @@ export async function onRequestPost({ request, env }) {
   if (pro && !ROLES.includes(body.role)) return fail(400, 'bad_role', 'Choose your field.');
   const note = typeof body.note === 'string' ? body.note.replace(/\r\n?/g, '\n').trim() : '';
   if (note.length > LIMITS.NOTE_CHARS) return fail(400, 'note_too_long', 'Keep the note under 1,000 characters.');
+  // The partner whose invite link was used (?ref=). Never a reason to refuse: anything odd is left out.
+  const from = typeof body.from === 'string' && /^[a-z0-9_.-]{2,40}$/i.test(body.from) ? body.from.toLowerCase() : '';
   if (body.agree !== true) {
     return fail(400, 'not_agreed', pro ? 'Tick the box about recommending honestly and telling families.' : 'Tick the box about telling your audience and sharing honest opinions.');
   }
@@ -92,7 +94,7 @@ export async function onRequestPost({ request, env }) {
 
   const country = (request.cf && typeof request.cf.country === 'string' && request.cf.country) || '??';
   const ref = crypto.randomUUID().slice(0, 8);
-  const text = `${pro ? 'FF-PROFESSIONAL' : 'FF-AMBASSADOR'} v1\nref: ${ref}\nname: ${name}\nemail: ${email}\n${pro ? `role: ${body.role}\n` : ''}work: ${work}\ncountry: ${country}\ndisclosure and honest opinions: agreed\nat: ${new Date().toISOString()}\n\nnote:\n${note || '(none)'}\n`;
+  const text = `${pro ? 'FF-PROFESSIONAL' : 'FF-AMBASSADOR'} v1\nref: ${ref}\nname: ${name}\nemail: ${email}\n${pro ? `role: ${body.role}\n` : ''}work: ${work}\n${from ? `from: ${from}\n` : ''}country: ${country}\ndisclosure and honest opinions: agreed\nat: ${new Date().toISOString()}\n\nnote:\n${note || '(none)'}\n`;
 
   let res;
   try {
