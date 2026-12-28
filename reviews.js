@@ -139,6 +139,18 @@ window.FF_REVIEWS = {
    "name": "Majja89",
    "country": "Norway",
    "language": "nb"
+  },
+  {
+   "text": "L’application en soit est super bien ! Mais j’ai quand même certains points à relever.\nTout d’abord : \n- Depuis la dernière mise à jour, le temps qui sépare 2 biberons n’affiche plus les minutes.\n- L’application calcule aussi l’entre biberon à partir du moment où le biberon est fini et où le prochain commence. \nSauf que ce temps là se calcule du début d’un biberon au début du prochain. Il faut revoir ça. \n- Nous utilisons tous les deux, avec mon conjoint, cette application, et ce que je trouve dommage, c’est le prix d’achat. Mon conjoint l’a acheté pour bénéficier de tout ce qu’elle offre, mais il aurait fallu que je l’achète moi aussi si je voulais avoir et voir tout ce à quoi mon  conjoint a accès.",
+   "name": "Maë97",
+   "country": "France",
+   "language": "en"
+  },
+  {
+   "text": "I really love this app! I’ve compared quite a few baby tracking apps and this one takes the cake. It has so many features and I love the insights it provides. It’s great to be able to see an estimation of calories. Its user friendly and the design is beautiful. We just started solids and it has a great way to track that as well. Very happy with this app!",
+   "name": "Madels",
+   "country": "United States",
+   "language": "en"
   }
  ],
  "translations": {
@@ -165,7 +177,9 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
-   "Really practical!"
+   "Really practical!",
+   null,
+   null
   ],
   "da": [
    null,
@@ -184,6 +198,8 @@ window.FF_REVIEWS = {
    null,
    "Jeg er virkelig glad for den – jeg begyndte at bruge den for bare et par dage siden. Den er en stor hjælp til at strukturere og holde styr på madningerne, så vi altid har godt styr på det.",
    "Superenkel app, der har hjulpet mig med at få styr på amningen. Jeg behøver ikke længere at bekymre mig om, hvorvidt mit barn går sultent rundt! Super ⭐️",
+   null,
+   null,
    null,
    null,
    null,
@@ -215,6 +231,8 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "fi": [
@@ -234,6 +252,8 @@ window.FF_REVIEWS = {
    null,
    "Pidän tästä todella paljon; aloitin käytön vasta muutama päivä sitten. Se auttaa erinomaisesti ruokailujen jäsentämisessä ja seurannassa, joten tilanne pysyy hyvin hallinnassa.",
    "Todella yksinkertainen sovellus, joka on auttanut minua pysymään kärryillä imetyksestä. Ei tarvitse enää murehtia, että lapsi jäisi nälkäiseksi! Mahtava ⭐️",
+   null,
+   null,
    null,
    null,
    null,
@@ -265,6 +285,8 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "de": [
@@ -284,6 +306,8 @@ window.FF_REVIEWS = {
    null,
    "Ich bin wirklich begeistert; ich nutze sie erst seit ein paar Tagen. Sie hilft sehr dabei, die Fütterungen zu strukturieren und zu erfassen, sodass wir immer einen guten Überblick haben.",
    "Eine super einfache App, die mir geholfen hat, den Überblick über das Stillen zu behalten. So muss ich mir keine Sorgen machen, dass mein Kind hungrig bleibt! Super ⭐️",
+   null,
+   null,
    null,
    null,
    null,
@@ -315,6 +339,8 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "nb": [
@@ -340,6 +366,8 @@ window.FF_REVIEWS = {
    "Veldig nyttig og enkel å bruke! 💯",
    "Liker den veldig godt",
    "Flott app",
+   null,
+   null,
    null
   ],
   "pl": [
@@ -359,6 +387,8 @@ window.FF_REVIEWS = {
    null,
    "Jestem bardzo zadowolona – zaczęłam z niej korzystać zaledwie kilka dni temu. Naprawdę pomaga uporządkować i zaplanować karmienia, dzięki czemu zawsze mamy pełną kontrolę nad sytuacją.",
    "Bardzo prosta aplikacja, która pomogła mi zapanować nad karmieniem piersią. Nie muszę się już martwić, że moje dziecko będzie głodne! Super ⭐️",
+   null,
+   null,
    null,
    null,
    null,
@@ -390,6 +420,8 @@ window.FF_REVIEWS = {
    null,
    null,
    null,
+   null,
+   null,
    null
   ],
   "es": [
@@ -415,7 +447,9 @@ window.FF_REVIEWS = {
    null,
    "Me gusta mucho",
    "Gran app",
-   "¡Muy práctica!"
+   "¡Muy práctica!",
+   null,
+   null
   ],
   "sv": [
    "Som mamma till fyra, legitimerad dietist och certifierad amningsrådgivare uppskattar jag hur Feed Flow stöttar olika sätt att mata. Jag älskar att mammor kan logga amning, pumpning och flaskmatning på ett ställe.\n\nJag önskar särskilt att jag hade haft den här appen när min son låg på neonatalavdelningen. Jag pumpade så mycket bröstmjölk och tog med den dit, men jag höll aldrig koll på hur mycket jag pumpade. En app som den här hade varit otroligt hjälpsam under den tiden.\n\nJag ser att den kan bli ett värdefullt stöd för mammor, särskilt under de utmattande första nyföddadagarna.",
@@ -440,7 +474,9 @@ window.FF_REVIEWS = {
    null,
    "Gillar den verkligen",
    "Toppenapp",
-   "Väldigt praktisk!"
+   "Väldigt praktisk!",
+   null,
+   null
   ]
  }
 };

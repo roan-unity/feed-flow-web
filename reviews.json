@@ -1,8 +1,8 @@
 {
  "source": "App Store Connect",
- "updated": "2026-12-21T09:43:48+01:00",
- "average": 4.96,
- "count": 25,
+ "updated": "2026-12-28T08:30:35+01:00",
+ "average": 4.93,
+ "count": 27,
  "reviews": [
   {
    "id": "00000194-3e42-3e03-79a0-1bb800000000",
@@ -187,6 +187,22 @@
    "country": "NOR",
    "date": "2026-09-03",
    "text": "Veldig praktisk!"
+  },
+  {
+   "id": "00000194-3e42-3e03-7ae1-da9100000000",
+   "rating": 4,
+   "nickname": "Maë97",
+   "country": "FRA",
+   "date": "2026-12-22",
+   "text": "L’application en soit est super bien ! Mais j’ai quand même certains points à relever.\nTout d’abord : \n- Depuis la dernière mise à jour, le temps qui sépare 2 biberons n’affiche plus les minutes.\n- L’application calcule aussi l’entre biberon à partir du moment où le biberon est fini et où le prochain commence. \nSauf que ce temps là se calcule du début d’un biberon au début du prochain. Il faut revoir ça. \n- Nous utilisons tous les deux, avec mon conjoint, cette application, et ce que je trouve dommage, c’est le prix d’achat. Mon conjoint l’a acheté pour bénéficier de tout ce qu’elle offre, mais il aurait fallu que je l’achète moi aussi si je voulais avoir et voir tout ce à quoi mon  conjoint a accès."
+  },
+  {
+   "id": "00000194-3e42-3e03-7a95-ad6400000000",
+   "rating": 5,
+   "nickname": "Madels",
+   "country": "USA",
+   "date": "2026-12-21",
+   "text": "I really love this app! I’ve compared quite a few baby tracking apps and this one takes the cake. It has so many features and I love the insights it provides. It’s great to be able to see an estimation of calories. Its user friendly and the design is beautiful. We just started solids and it has a great way to track that as well. Very happy with this app!"
   }
  ]
 }
