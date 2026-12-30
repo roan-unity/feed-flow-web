@@ -375,7 +375,7 @@
   "baby-report": {
    "slug": "de/baby-bericht",
    "nav": "Baby-Bericht",
-   "title": "Baby-Bericht als PDF: Füttern und Wachstum | Feed Flow",
+   "title": "Baby-Protokoll für Kinderarzt und Hebamme | Feed Flow!",
    "description": "Erstelle einen Baby-Bericht mit Mahlzeiten, Windeln, Schlaf, WHO-Wachstumskurven, Allergenen und Reaktionen. Privat in deiner iCloud und bereit zum Teilen.",
    "eyebrow": "Baby-Berichte",
    "h1": "Ein Bericht mit Mahlzeiten, Windeln, Schlaf, Wachstum und Gesundheit.",
@@ -411,7 +411,7 @@
     "Stillprotokoll für Hebamme PDF",
     "Baby App Bericht für Arzt"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "baby-health": {
    "slug": "de/baby-gesundheit-tracker",
@@ -515,7 +515,7 @@
   },
   "share-feeding-log": {
    "nav": "Protokoll teilen",
-   "title": "Baby-Tracker, in den du und dein Partner beide eintragt | Feed Flow",
+   "title": "Baby-Tracker-App mit Partner teilen | Feed Flow!",
    "description": "Teile ein Baby-Protokoll mit Partner, Großeltern oder Babysitter. Alle tragen vom eigenen iPhone ein. Teilen ist kostenlos, ohne Limit für Bezugspersonen.",
    "eyebrow": "Geteiltes Protokoll",
    "h1": "Welcher Baby-Tracker lässt mich und meinen Partner beide eintragen?",
@@ -552,7 +552,7 @@
     "baby app mehrere personen iphone"
    ],
    "slug": "de/babyprotokoll-teilen",
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "solids-allergens": {
    "slug": "de/beikost-allergene-tracker",
@@ -2795,9 +2795,9 @@
   "nursing-tracker": {
    "slug": "de/still-tracker",
    "eyebrow": "Still-Tracker, Mahlzeiten und Gesundheit",
-   "title": "Still-Tracker mit Timer für jede Stillmahlzeit | Feed Flow",
+   "title": "Stillen-Tracker und Stillprotokoll mit Timer | Feed Flow!",
    "description": "Still-Tracker fürs iPhone: Miss die Dauer jeder Stillmahlzeit mit einem Tipp, erfasse links und rechts, wenn du magst, und pausiere nach Bedarf. Gratis laden.",
-   "h1": "Still-Tracker mit Ein-Tipp-Timer",
+   "h1": "Stillen-Tracker mit Ein-Tipp-Timer",
    "hero": "Welche Seite, und wie lange. Dieser Still-Tracker misst jede Stillmahlzeit mit einem Tipp, und du tippst auf Pausieren, wenn dein Baby eine Pause macht. Erfasse links und rechts, wenn du magst, oder nur die Mahlzeit. Minuten und Mahlzeiten stehen in einem Zeitverlauf mit Schlaf und Windeln.",
    "crumb": "Still-Tracker",
    "faq_h": "Fragen zum Still-Tracker",
@@ -2875,14 +2875,14 @@
     "Stillen Timer App",
     "Stillprotokoll Neugeborene"
    ],
-   "src": "cfed69bdfb"
+   "src": "dfc8a6cd11"
   },
   "pumping-tracker": {
    "slug": "de/abpump-tracker",
    "eyebrow": "Abpump-Tracker, Mahlzeiten und Gesundheit",
-   "title": "Abpump-Tracker: jede Sitzung und Menge erfassen | Feed Flow",
+   "title": "Abpumpen-Tracker: Protokoll für Muttermilch | Feed Flow!",
    "description": "Abpump-Tracker fürs iPhone: Miss die Dauer jeder Sitzung, erfasse die Menge ohne Eintippen, gesamt oder links und rechts, und sieh sie neben jeder Mahlzeit.",
-   "h1": "Abpump-Tracker für jede Sitzung und ihre Menge",
+   "h1": "Abpumpen-Tracker für jede Sitzung und Menge",
    "hero": "Die Menge, ohne Eintippen. Dieser Abpump-Tracker misst jede Sitzung und erfasst die Menge, wenn du das Fläschchen ziehst oder auf eine Schnellmenge tippst, gesamt oder links und rechts. Sieh, was du abgepumpt hast, neben dem, was dein Baby getrunken hat.",
    "crumb": "Abpump-Tracker",
    "faq_h": "Fragen zum Abpump-Tracker",
@@ -2952,14 +2952,14 @@
     "abgepumpte Milch erfassen",
     "Abpumpen links rechts"
    ],
-   "src": "f0502dd9ac"
+   "src": "d45bcde9dd"
   },
   "formula-feeding": {
    "slug": "de/flaschennahrung-tracker",
    "eyebrow": "Milchnahrung, Mahlzeiten und Gesundheit",
-   "title": "Milchnahrungs-Tracker mit Fläschchen-Countdown | Feed Flow",
+   "title": "Fläschchen-Tracker mit Trinkprotokoll | Feed Flow!",
    "description": "Milchnahrungs-Tracker fürs iPhone mit Fläschchen-Countdown: Sieh die Restzeit und die getrunkene Menge und erfasse jedes Fläschchen einhändig. Gratis laden.",
-   "h1": "Milchnahrungs-Tracker mit Fläschchen-Countdown",
+   "h1": "Fläschchen-Tracker mit Countdown",
    "hero": "Du siehst, wie lange dieses Fläschchen schon bereitsteht. Dieser Milchnahrungs-Tracker startet einen Countdown, wenn du ein Fläschchen zubereitest, mit der Restzeit und der getrunkenen Menge. Wenn das von dir eingestellte Zeitfenster abläuft, zeigt das Fläschchen es an, und ein Tipp erfasst, was getrunken wurde.",
    "crumb": "Milchnahrung und Fläschchen",
    "faq_h": "Fragen zum Milchnahrungs-Tracker",
@@ -3038,14 +3038,14 @@
     "Pre-Nahrung und abgepumpte Milch erfassen",
     "Baby Trinkprotokoll iPhone"
    ],
-   "src": "b2ac6a0434"
+   "src": "9a9f6a10bd"
   },
   "solids-allergens": {
    "slug": "de/beikost-allergene-tracker",
    "eyebrow": "Beikost, Mahlzeiten und Gesundheit",
-   "title": "Beikost- und Allergen-Tracker für dein Baby | Feed Flow",
+   "title": "Beikost-App mit Allergen-Übersicht | Feed Flow!",
    "description": "Beikost- und Allergen-Tracker fürs iPhone: jede Mahlzeit Lebensmittel für Lebensmittel, wie viele der neun Allergene dein Baby kennt, und Reaktionen.",
-   "h1": "Beikost- und Allergen-Tracker, Mahlzeit für Mahlzeit",
+   "h1": "Beikost-App mit Allergen-Übersicht, Mahlzeit für Mahlzeit",
    "hero": "Erfasse die Mahlzeit, Lebensmittel für Lebensmittel. Dieser Beikost- und Allergen-Tracker zählt, wie viele der neun wichtigen Allergene dein Baby schon kennt, und lässt dich eine Reaktion notieren, wenn du sie siehst. Jede Mahlzeit steht neben den Milchmahlzeiten.",
    "crumb": "Beikost- und Allergen-Tracker",
    "faq_h": "Fragen zum Beikost- und Allergen-Tracker",
@@ -3132,9 +3132,9 @@
   "sleep-tracker": {
    "slug": "de/baby-schlaf-tracker",
    "eyebrow": "Schlaf, Mahlzeiten und Gesundheit",
-   "title": "Baby-Schlaftracker: Nickerchen und Nächte | Feed Flow",
+   "title": "Baby-Schlaf-App für Nickerchen und Nächte | Feed Flow!",
    "description": "Baby-Schlaftracker fürs iPhone: Drücke Start beim Hinlegen, tippe auf Aufgewacht und sieh Nickerchen und Nächte neben jeder Mahlzeit. Gratis laden.",
-   "h1": "Baby-Schlaftracker für Nickerchen und Nächte",
+   "h1": "Baby-Schlaf-App für Nickerchen und Nächte",
    "hero": "Schlafzeit, live gezählt. Wähle im Erfassen-Menü Schlaf und drücke Start, wenn du dein Baby hinlegst, und dieser Baby-Schlaftracker zählt die Schlafzeit unter einem Nachthimmel mit. Ein Aufwachen beendet die Nacht nicht, und Nickerchen und Nächte stehen neben jeder Mahlzeit.",
    "crumb": "Schlaf-Tracker",
    "faq_h": "Fragen zum Baby-Schlaftracker",
@@ -3314,9 +3314,9 @@
   "growth-development": {
    "slug": "de/wachstum-entwicklung",
    "eyebrow": "Wachstum, Mahlzeiten und Gesundheit",
-   "title": "Baby-Wachstumstracker: Gewicht auf der WHO-Kurve | Feed Flow",
+   "title": "Wachstumskurve und Perzentilen fürs Baby | Feed Flow!",
    "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der WHO-Kurve. Hake Meilensteine ab, sobald sie kommen, mit Fotos.",
-   "h1": "Baby-Wachstumstracker mit der WHO-Kurve",
+   "h1": "Wachstumskurve und Perzentilen fürs Baby",
    "hero": "Jedes Wiegen auf der WHO-Kurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
@@ -3399,7 +3399,7 @@
     "Baby Gewicht und Größe erfassen",
     "Wachstumskurve Baby App"
    ],
-   "src": "eab62d9dff"
+   "src": "67e6d8cddb"
   },
   "baby-health": {
    "slug": "de/baby-gesundheit-tracker",
@@ -3490,6 +3490,108 @@
     "Baby Impfungen und kranke Tage Protokoll"
    ],
    "src": "cefb0420df"
+  },
+  "newborn-tracker": {
+   "slug": "de/neugeborenen-tracker",
+   "eyebrow": "Für werdende und frisch gebackene Eltern",
+   "title": "Wochenbett-App fürs Neugeborene | Feed Flow!",
+   "description": "Wochenbett-App für das iPhone. Richte sie vor der Geburt ein, erfasse dann Mahlzeiten, Windeln und Schlaf und teile den Tag mit der Familie. Erfassen ist kostenlos.",
+   "h1": "Tracker fürs Neugeborene: Stillen, Windeln, Schlaf",
+   "hero": "Ihr bereitet euch auf euer Baby vor? In den ersten Wochen verschwimmen die Tage. Erfasse die Mahlzeit, die Windel und den Schlaf, und du musst dir nichts merken.",
+   "crumb": "Neugeborenes",
+   "faq_h": "Fragen zur Wochenbett-App",
+   "article_h": "Nimm die ersten Wochen mit zur Kinderarztpraxis",
+   "heroes": [
+    {
+     "caption": "Welche Seite, und wie lange",
+     "alt": "Stillzeit-Timer mit einem Ring für jede Seite: 06:32 links, 04:10 rechts, insgesamt 10:42, und die Schaltflächen Pausieren und Stillen beenden."
+    },
+    {
+     "caption": "Nass, voll, beides oder trocken",
+     "alt": "Baby-Windel-Tracker: das Windel-Fenster, geöffnet über Heute, mit den Schaltflächen Nass, Voll und Beides, einer Schaltfläche Trocken, der Zeile Ein Tipp speichert es jetzt und einer Zeile Mehr Optionen."
+    },
+    {
+     "caption": "Schlafzeit, live gezählt",
+     "alt": "Baby-Schlaftracker bei Nacht: Geschlafen 1 Std. 32 Min., gezählt seit 19:58 Uhr, die Nacht als Bogen gezeichnet, und die Schaltflächen Aufgewacht und Nacht beenden."
+    },
+    {
+     "caption": "Beide Eltern und ein Großelternteil für dasselbe Baby",
+     "alt": "Mayas Familienansicht mit drei Betreuungspersonen: Alex und Anna jeweils als Mitelternteil, Ingrid mit der Rolle Großeltern mit der Berechtigung Eintragen & ansehen, die Mahlzeiten, die Alex und Anna diese Woche erfasst haben, und eine Schaltfläche Jemand anderen einladen."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Vor der Geburt einrichten",
+     "p": "Wähle Noch nicht geboren und trage den Termin ein. Der Startbildschirm zählt die Tage. Währenddessen kannst du wählen, wie du füttern möchtest, das Aussehen festlegen und Helfer einladen. Erfasst wird ab der Geburt."
+    },
+    {
+     "h": "Wann hat dein Baby zuletzt getrunken?",
+     "p": "Der Startbildschirm zeigt die letzte Mahlzeit und was du heute erfasst hast. Du musst es dir nicht merken."
+    },
+    {
+     "h": "Nass oder voll, ein Tipp",
+     "p": "Öffne Windel und tippe nass, voll oder beides. Heute zeigt die Anzahl. Farbe und Kommentar kannst du ergänzen."
+    },
+    {
+     "h": "Alle, die helfen, sehen den Tag",
+     "p": "Lade Partner, Großeltern oder Babysitter ein. Du legst fest, was jede Person darf. Sie erfassen auf dem eigenen Handy, über iCloud."
+    },
+    {
+     "h": "Welche Seite, und wie lange",
+     "p": "Miss das Stillen links, rechts oder auf beiden Seiten. Pausiere, wenn du es brauchst."
+    },
+    {
+     "h": "Nickerchen und Nächte zusammen",
+     "p": "Tippe Start, wenn dein Baby einschläft, und Wach, wenn es aufwacht. Du kannst Schlaf auch nachtragen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kann ich sie vor der Geburt einrichten?",
+     "a": "Ja. Wähle Noch nicht geboren und gib den Termin ein. Du kannst dich umsehen, erfasst wird ab der Geburt."
+    },
+    {
+     "q": "Was kann ich beim Neugeborenen erfassen?",
+     "a": "Stillen, Fläschchen mit abgepumpter Milch und Milchnahrung, Abpumpen, Windeln, Schlaf, Gewicht und mehr. Wasser und Beikost sind für später da."
+    },
+    {
+     "q": "Ist das Erfassen kostenlos?",
+     "a": "Ja. Erfassen ist für immer kostenlos, bei jeder Art."
+    },
+    {
+     "q": "Kann mein Partner auch eintragen?",
+     "a": "Ja. Lade Partner oder Familie ein, für dasselbe Baby zu erfassen. Das ist kostenlos."
+    },
+    {
+     "q": "Geht es in Millilitern und Kilogramm?",
+     "a": "Ja. Wähle in den Einstellungen die metrischen Einheiten."
+    },
+    {
+     "q": "Sagt sie mir, ob mein Baby genug trinkt?",
+     "a": "Nein. Sie ordnet, was du erfasst. Frag zur Ernährung deine Kinderarztpraxis."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Stillen-Tracker",
+    "/diaper-tracker": "Windel-Tracker",
+    "/share-feeding-log": "Geteiltes Protokoll",
+    "/baby-report": "Baby-Bericht"
+   },
+   "article": {
+    "h": "Ein Bericht aus deinem Protokoll",
+    "html": "<p>Der Baby-Bericht fasst deine Einträge in einem PDF zusammen, das du teilen kannst, mit Mahlzeiten und Windeln an einem Ort. Der vollständige Bericht gehört zu Premium.</p>",
+    "disclaimer": {
+     "h": "Ein Protokoll, keine medizinische Beratung",
+     "p": "Feed Flow stellt keine Diagnosen, empfiehlt keine Medikamentendosierungen und ersetzt weder deine Kinderärztin oder deinen Kinderarzt noch deine Hebamme oder Stillberaterin."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "wochenbett app",
+    "neugeborenes tracker",
+    "neugeborenes wie oft trinken"
+   ],
+   "src": "ddc4fdacd0"
   }
  },
  "landing_ui": {

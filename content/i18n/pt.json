@@ -1897,7 +1897,7 @@
   "share-feeding-log": {
    "slug": "pt/compartilhar-registro-bebe",
    "nav": "Compartilhar o registro do bebê",
-   "title": "App de Bebê que Você e Seu Parceiro Podem Usar Juntos | Feed Flow",
+   "title": "App do bebê compartilhado entre os pais | Feed Flow!",
    "description": "Compartilhe um só diário de mamadas do bebê com seu parceiro, avós ou babá. Cada um registra do próprio iPhone. O compartilhamento é grátis, sem limite de cuidadores.",
    "eyebrow": "Diário de mamadas compartilhado",
    "h1": "Qual app de bebê eu e meu parceiro podemos usar juntos?",
@@ -1934,7 +1934,7 @@
     "compartilhar diário do bebê com avós",
     "app para babá registrar mamadas"
    ],
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "bottle-countdown": {
    "slug": "pt/contagem-regressiva-mamadeira",
@@ -2275,7 +2275,7 @@
   "baby-report": {
    "slug": "pt/relatorio-do-bebe",
    "nav": "Relatório do bebê",
-   "title": "Relatório do Bebê em PDF: Mamadas e Crescimento | Feed Flow",
+   "title": "Relatório do bebê para o pediatra | Feed Flow!",
    "description": "Crie um relatório do bebê com totais de mamadas, fraldas, sono, curvas de crescimento da OMS, alérgenos e reações. Privado no seu iCloud e pronto para compartilhar.",
    "eyebrow": "Relatórios do bebê",
    "h1": "Um relatório com mamadas, fraldas, sono, crescimento e saúde.",
@@ -2312,7 +2312,7 @@
     "relatório de crescimento do bebê",
     "app com relatório para pediatra"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "questions": {
    "slug": "pt/perguntas-e-respostas",
@@ -2892,14 +2892,14 @@
     "controle de mamadas",
     "registro de mamadas do recém-nascido"
    ],
-   "src": "cfed69bdfb"
+   "src": "dfc8a6cd11"
   },
   "pumping-tracker": {
    "slug": "pt/registro-de-extracao",
    "eyebrow": "Registro de extração, mamadas e saúde",
-   "title": "Registro de extração de leite: cada sessão | Feed Flow",
+   "title": "App de ordenha: controle do leite materno | Feed Flow!",
    "description": "Registro de extração para iPhone: cronometre cada sessão, anote a quantidade sem digitar, no total ou por lado, e veja ao lado de cada mamada. Baixe grátis.",
-   "h1": "Registro de extração para cada sessão e cada quantidade",
+   "h1": "Controle de ordenha para cada sessão e quantidade",
    "hero": "Cada quantidade, sem digitar. Este registro de extração cronometra cada sessão e anota a quantidade quando você arrasta a mamadeira ou toca em uma quantidade rápida, no total ou por esquerda e direita. Veja o que você extraiu ao lado do que o bebê tomou.",
    "crumb": "Registro de extração",
    "faq_h": "Perguntas sobre o registro de extração",
@@ -2969,14 +2969,14 @@
     "registro de bomba de leite",
     "extração esquerda e direita"
    ],
-   "src": "f0502dd9ac"
+   "src": "d45bcde9dd"
   },
   "formula-feeding": {
    "slug": "pt/alimentacao-com-formula",
    "eyebrow": "Fórmula, mamadas e saúde",
-   "title": "Registro de fórmula com timer da mamadeira | Feed Flow",
+   "title": "App de mamadeira e controle de fórmula | Feed Flow!",
    "description": "Registro de fórmula para iPhone com contagem regressiva: veja o tempo que resta e o que foi tomado e registre cada mamadeira com uma mão. Baixe grátis.",
-   "h1": "Registro de fórmula com contagem regressiva da mamadeira",
+   "h1": "Registro de mamadeira com contagem regressiva",
    "hero": "Saiba há quanto tempo esta mamadeira está pronta. Este registro de fórmula inicia uma contagem regressiva quando você prepara uma mamadeira, com o tempo que resta e o que o bebê tomou. Quando o tempo que você definiu termina, a mamadeira mostra e um toque registra o que foi tomado.",
    "crumb": "Fórmula e mamadeira",
    "faq_h": "Perguntas sobre o registro de fórmula",
@@ -3055,7 +3055,7 @@
     "registrar fórmula e leite extraído",
     "app de alimentação do bebê para iPhone"
    ],
-   "src": "b2ac6a0434"
+   "src": "9a9f6a10bd"
   },
   "solids-allergens": {
    "slug": "pt/introducao-alimentar-alergenos",
@@ -3416,7 +3416,7 @@
     "registrar peso e altura do bebê",
     "app de curva de crescimento do bebê"
    ],
-   "src": "eab62d9dff"
+   "src": "67e6d8cddb"
   },
   "baby-health": {
    "slug": "pt/saude-do-bebe",
@@ -3507,6 +3507,108 @@
     "registro de vacinas e doenças do bebê"
    ],
    "src": "cefb0420df"
+  },
+  "newborn-tracker": {
+   "slug": "pt/registro-do-recem-nascido",
+   "eyebrow": "Para quem espera um bebê ou acabou de ter",
+   "title": "App para recém-nascido: rotina e mamadas | Feed Flow!",
+   "description": "App para recém-nascido no iPhone. Prepare antes do parto, registre mamadas, fraldas e sono e compartilhe o dia com a família. Registrar é grátis.",
+   "h1": "Rotina do recém-nascido: mamadas, fraldas e sono",
+   "hero": "Está se preparando para a chegada do bebê? Nas primeiras semanas os dias se misturam. Registre a mamada, a fralda e o sono, e você não precisa lembrar de nada.",
+   "crumb": "Recém-nascido",
+   "faq_h": "Perguntas sobre o app para recém-nascido",
+   "article_h": "Leve as primeiras semanas ao pediatra",
+   "heroes": [
+    {
+     "caption": "Qual lado e por quanto tempo",
+     "alt": "Cronômetro de amamentação com um anel para cada lado: 06:32 em Esquerda, 04:10 em Direita, um total de 10:42, e os botões Pausar e Concluir amamentação."
+    },
+    {
+     "caption": "Molhada, suja, ambos ou seca",
+     "alt": "Controle de fraldas do bebê: a janela da fralda aberta sobre Hoje com os botões Molhada, Suja e Ambos, um botão Seca, a linha Um toque salva agora e uma linha de Mais opções."
+    },
+    {
+     "caption": "O tempo de sono, contado ao vivo",
+     "alt": "Registro de sono do bebê à noite: Tempo dormindo 1 h 32 min contando desde as 19:58, a noite desenhada como um arco, e os botões Acordou e Encerrar noite."
+    },
+    {
+     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Prepare antes do parto",
+     "p": "Escolha Ainda não nasceu e informe a data prevista. A tela inicial faz a contagem. Enquanto espera, escolha como pretende alimentar, o visual do app e convide quem vai ajudar. O registro começa quando o bebê nasce."
+    },
+    {
+     "h": "Quando o bebê mamou pela última vez?",
+     "p": "A tela inicial mostra a última mamada e o que você registrou hoje. Você não precisa lembrar."
+    },
+    {
+     "h": "Molhada ou suja, um toque",
+     "p": "Abra Fralda e toque em molhada, suja ou ambos. Hoje mostra a contagem. Se quiser, adicione cor e comentário."
+    },
+    {
+     "h": "Quem ajuda vê o dia",
+     "p": "Convide seu parceiro, um avô ou a babá. Você escolhe o que cada um pode fazer. Cada um registra no próprio telefone, pelo iCloud."
+    },
+    {
+     "h": "Qual lado, e por quanto tempo",
+     "p": "Cronometre a amamentação do lado esquerdo, direito ou dos dois. Pause quando precisar."
+    },
+    {
+     "h": "Sonecas e noites juntas",
+     "p": "Toque em Iniciar quando o bebê dormir e em Acordado quando ele acordar. Você também pode adicionar um sono depois."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Posso preparar antes do nascimento?",
+     "a": "Sim. Escolha Ainda não nasceu e informe a data prevista. Você pode explorar, e o registro começa no nascimento."
+    },
+    {
+     "q": "O que posso registrar de um recém-nascido?",
+     "a": "Amamentação, mamadeiras de leite extraído e de fórmula, ordenhas, fraldas, sono, peso e mais. Água e sólidos ficam para depois."
+    },
+    {
+     "q": "Registrar é grátis?",
+     "a": "Sim. Registrar é grátis, para sempre, em todos os tipos."
+    },
+    {
+     "q": "Meu parceiro também pode registrar?",
+     "a": "Sim. Convide seu parceiro ou a família para registrar o mesmo bebê. É grátis."
+    },
+    {
+     "q": "Funciona em mililitros e quilos?",
+     "a": "Sim. Escolha as unidades métricas em Ajustes."
+    },
+    {
+     "q": "Ele diz se o bebê está mamando o suficiente?",
+     "a": "Não. Ele organiza o que você registra. Pergunte ao pediatra sobre a alimentação."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Registro de amamentação",
+    "/diaper-tracker": "Controle de fraldas",
+    "/share-feeding-log": "Diário compartilhado",
+    "/baby-report": "Relatório do bebê"
+   },
+   "article": {
+    "h": "Um relatório do seu diário",
+    "html": "<p>O relatório do bebê reúne o que você registrou em um PDF para compartilhar, com mamadas e fraldas em um só lugar. O relatório completo faz parte do Premium.</p>",
+    "disclaimer": {
+     "h": "Um registro, não um conselho médico",
+     "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "app recém nascido",
+    "rotina recém nascido",
+    "recém nascido mama de quanto em quanto tempo"
+   ],
+   "src": "ddc4fdacd0"
   }
  },
  "landing_ui": {

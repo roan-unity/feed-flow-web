@@ -48,9 +48,9 @@ QUESTION = [
     },
     {
         "slug": "share-feeding-log", "file": "share-feeding-log.html", "active": "feeding", "date": "2026-11-16",
-        "title": "Baby Tracker You and Your Partner Can Both Log In | Feed Flow",
+        "title": "Baby Tracker App to Share With Your Partner | Feed Flow!",
         "description": "Share one baby feeding log with your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free, with no limit on caregivers.",
-        "eyebrow": "Shared feeding log", "h1": "Which baby tracker can my partner and I both log in?",
+        "eyebrow": "Shared feeding log", "h1": "A shared baby tracker for you and your partner.",
         "intro": "Feed Flow lets you invite everyone who looks after your baby to the same log. Each person logs from their own iPhone through their own iCloud, so nobody has to ask \"did she eat?\" again. Sharing is free and there is no limit on caregivers.",
         "image": "/screens/formula/07-family-360.webp", "srcset": "/screens/formula/07-family-360.webp 1x, /screens/formula/07-family-720.webp 2x", "width": 360, "height": 780,
         "alt": "The Feed Flow activity feed showing bottles logged by different caregivers, with amounts and times.",

@@ -31,7 +31,7 @@ TARGETS = ("es", "pt", "fr", "de", "it", "nl", "pl", "sv", "nb", "da", "fi")  # 
 
 # English pages that have no translated twin on purpose, or not yet. Exempt = never expected. Backlog = expected, warned about.
 # The landing pages (content/landing-pages.json) exist in these languages only so far; their translations are the "landing" table of content/i18n/<lang>.json.
-LANDING_LANGS = ("es", "fr", "de", "pt")
+LANDING_LANGS = ("es", "fr", "de", "pt", "it")  # a page can add more with "extra_langs" in content/landing-pages.json
 EXEMPT_PREFIXES = ("tools/", "no/", "resources")  # tools live in tool_pages; /resources is the guides index each language builds itself
 EXEMPT_SLUGS = {"sv", "da", "de", "es", "fi", "fr", "it", "nl", "pl", "pt"}
 BACKLOG = {}  # {lang: {English slugs}}: pages expected but not blocking the build yet (empty is the goal)
@@ -83,6 +83,11 @@ def landing_source(page, family_alt=""):
     return digest(json.dumps(clean(page), ensure_ascii=False, sort_keys=True), family_alt)
 
 
+def extra_landing_langs(slug):
+    data = json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
+    return next((p.get("extra_langs", []) for p in data["pages"] if p["slug"] == slug), [])
+
+
 def english_landing_sources():
     data = json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
     family = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
@@ -113,10 +118,10 @@ def problems(lang, sources):
     data = load(lang)
     missing, stale = [], []
     for kind, ids in sources.items():
-        if kind == "landing" and lang not in LANDING_LANGS:
-            continue
         have = data.get(kind, {})
         for ident, src in ids.items():
+            if kind == "landing" and lang not in LANDING_LANGS and lang not in extra_landing_langs(ident):
+                continue
             if kind == "pages" and ident in BACKLOG.get(lang, ()):
                 continue
             if kind == "qa_ui":

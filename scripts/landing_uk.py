@@ -69,7 +69,8 @@ def build(helpers, hreflang, twins):
     lines = llms.read_text(encoding="utf-8").split("\n")
     for page in _load()["pages"]:
         if not any(l.endswith(f"tryfeedflow.app/{page['slug']}") for l in lines):
-            at = next(i for i, l in enumerate(lines) if l.endswith("tryfeedflow.app/" + page["en_slug"]))
+            at = next((i for i, l in enumerate(lines) if l.endswith("tryfeedflow.app/" + page["en_slug"])),
+                      next(i for i, l in enumerate(lines) if l.startswith("- Formula feeding and brands:")))
             lines.insert(at + 1, f"- {page['title'].rsplit(' | ', 1)[0]} (British English): https://tryfeedflow.app/{page['slug']}")
     llms.write_text("\n".join(lines), encoding="utf-8")
     return written

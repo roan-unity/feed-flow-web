@@ -161,6 +161,46 @@ STYLE = ("<style>.lp-shot-row.lp-n4{grid-template-columns:repeat(4,minmax(0,1fr)
          "@media(max-width:760px){.lp-related .resource-grid.lp-r4{grid-template-columns:1fr}.lp-family figure{max-width:320px}}</style>")
 
 
+def keep_slides(old, new):
+    """The store slides (screens/landing/p4/) were put into some built pages by hand (commits 04341e76, cdb6189a).
+    A rebuild carries them over: the slide row, its style, the share images and the JSON-LD screenshots."""
+    if "/screens/landing/p4/" not in old:
+        return new
+    for pat in (r'<section class="lp-shots".*?</section>', r'<style>\.lp-shot-row.*?</style>',
+                r'<meta property="og:image" content="[^"]*">', r'<meta property="og:image:alt" content="[^"]*">',
+                r'<meta name="twitter:image" content="[^"]*">', r'<meta name="twitter:image:alt" content="[^"]*">'):
+        m = re.search(pat, old, re.S)
+        if m:
+            new = re.sub(pat, lambda _: m.group(0), new, count=1, flags=re.S)
+    ld = r'(<script type="application/ld\+json">)(.*?)(</script>)'
+    a, b = re.search(ld, old, re.S), re.search(ld, new, re.S)
+    shots = next((n["screenshot"] for n in json.loads(a.group(2))["@graph"] if "screenshot" in n), None)
+    if shots:
+        graph = json.loads(b.group(2))
+        was = {n.get("@type"): n for n in json.loads(a.group(2))["@graph"]}
+        for node in graph["@graph"]:
+            if "screenshot" in node:
+                node["screenshot"] = shots
+            if "/screens/landing/p4/" in str(was.get(node.get("@type"), {}).get("image", "")):
+                node["image"] = was[node["@type"]]["image"]
+        new = new[:b.start(2)] + json.dumps(graph, ensure_ascii=False).replace("</", "<\\/") + new[b.end(2):]
+    return new
+
+
+# Read at import, before build-content writes anything: the engine renders some of these pages first and would lose the slides.
+_BEFORE = {p: t for p in ROOT.rglob("*.html") if "node_modules" not in p.parts
+           for t in [p.read_text(encoding="utf-8")] if "/screens/landing/p4/" in t}
+
+
+def write_page(out, html):
+    out.write_text(keep_slides(_BEFORE.get(out, ""), html), encoding="utf-8")
+
+
+def langs_of(lang, data):
+    """The landing pages that exist in one language: all of them, or those whose "extra_langs" names it."""
+    return [p for p in data["pages"] if lang in i18n.LANDING_LANGS or lang in p.get("extra_langs", [])]
+
+
 def family_section(slug, alt=None, caption="Illustrative image"):
     """One generated family photo above the closing call to action. Alt text says what it shows and nothing else."""
     fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8"))["family"].get(slug)
@@ -207,7 +247,8 @@ def render(page, h, lang="en", ui=None):
     graph = json.loads(h["schema"](schema_page))
     graph["@graph"].append(app_node(page, url, shown, ui.get("html_lang", lang), **({"offer": ui["offer"]} if ui["offer"] else {})))
     schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
-    og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg"
+    has_og = (ROOT / "screens" / "landing" / f"og-{en_slug}.jpg").exists()
+    og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg" if has_og else "https://tryfeedflow.app/og.png"
     og_alt = escape(ui["og_alt"].format(h1=page["h1"]), quote=True)
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
@@ -287,14 +328,15 @@ def extend_lang(lang, pages):
     """Called by build-content.py right after lang_pages.build(): the language's engine pages take the landing titles (so the home grid,
     sitemap, llms.txt and the content map carry them), and a landing page that has no engine page (the pumping page) gets one
     that is only listed, never rendered by the engine (landing_only). Returns {translated slug: queries}."""
-    if lang not in i18n.LANDING_LANGS:
+    wanted = langs_of(lang, _landing_data())
+    if not wanted:
         return {}
     table = i18n.load(lang).get("landing", {})
     conf = lang_config.get(lang)
     moved_to = {new: old for old, new in EN_MOVED.items()}
     by_en = {p["translation_of"]: p for p in pages}
     queries = {}
-    for en in _landing_data()["pages"]:
+    for en in wanted:
         slug = en["slug"]
         tr = table.get(slug)
         if tr is None:
@@ -331,11 +373,12 @@ def build(helpers, existing, lang_builds=None):
         out = ROOT / (slug + ".html")
         us_hreflang[slug], us_twins[slug] = hreflang, old.get("twins")
         article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
-        out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
+        write_page(out, render(page, dict(helpers, hreflang=hreflang, article=article)))
         written.append(page["slug"])
         print(f"Built landing {out.name}")
     for lang, pages in lang_builds.items():
-        if lang not in i18n.LANDING_LANGS:
+        wanted = langs_of(lang, data)
+        if not wanted:
             continue
         conf = lang_config.get(lang)
         lang_data = i18n.load(lang)
@@ -343,7 +386,10 @@ def build(helpers, existing, lang_builds=None):
         by_en = {q["translation_of"]: q for q in pages}
         urls = {"/" + q["translation_of"]: "/" + q["slug"] for q in pages}
         urls.update(conf["url_extra"])
-        urls.update({"/" + en["slug"]: "/" + table[en["slug"]]["slug"] for en in data["pages"]})
+        for old_slug, new_slug in EN_MOVED.items():  # a language without the new landing page links its older one
+            if "/" + old_slug in urls:
+                urls.setdefault("/" + new_slug, urls["/" + old_slug])
+        urls.update({"/" + en["slug"]: "/" + table[en["slug"]]["slug"] for en in wanted})
 
         def link_map(path, urls=urls, lang=lang):
             if path not in urls and path.startswith("/tools/"):
@@ -351,7 +397,7 @@ def build(helpers, existing, lang_builds=None):
             if path not in urls:
                 sys.exit(f"landing[{lang}]: no {lang} page for the link {path}")
             return urls[path]
-        for en in data["pages"]:
+        for en in wanted:
             slug = en["slug"]
             engine = by_en[moved_to.get(slug, slug)]
             tr = table[slug]
@@ -360,7 +406,7 @@ def build(helpers, existing, lang_builds=None):
             page = localize(en, lang, tr, link_map)
             out = ROOT / (tr["slug"] + ".html")
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui), encoding="utf-8")
+            write_page(out, render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui))
             written.append(tr["slug"])
             print(f"Built landing {out.relative_to(ROOT)}")
     import landing_uk

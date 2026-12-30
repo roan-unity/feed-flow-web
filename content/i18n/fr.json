@@ -651,7 +651,7 @@
   "baby-report": {
    "slug": "fr/rapport-de-bebe",
    "nav": "Rapport du bébé",
-   "title": "Rapport PDF d’alimentation et de croissance de bébé | Feed Flow",
+   "title": "Suivi bébé à montrer au pédiatre | Feed Flow!",
    "description": "Créez un rapport du bébé avec totaux de repas, couches, sommeil, courbes de croissance de l’OMS, allergènes et réactions. Privé dans votre iCloud et prêt à partager.",
    "eyebrow": "Rapports du bébé",
    "h1": "Un seul rapport pour l’alimentation, les couches, le sommeil, la croissance et la santé.",
@@ -687,7 +687,7 @@
     "rapport croissance bébé OMS",
     "partager le suivi de bébé avec la puéricultrice"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "guides/formula-safety": {
    "slug": "fr/guides/securite-lait-infantile",
@@ -1256,7 +1256,7 @@
   },
   "share-feeding-log": {
    "slug": "fr/partager-le-suivi-des-repas",
-   "title": "Suivi bébé que vous et votre partenaire utilisez ensemble | Feed Flow",
+   "title": "Application bébé partagée entre parents | Feed Flow!",
    "description": "Partagez un seul journal des repas de bébé avec votre partenaire, les grands-parents ou une baby-sitter. Chacun note depuis son iPhone. Le partage est gratuit, sans limite.",
    "eyebrow": "Journal des repas partagé",
    "h1": "Quel suivi bébé mon partenaire et moi pouvons-nous utiliser tous les deux ?",
@@ -1293,7 +1293,7 @@
     "appli bébé pour deux parents"
    ],
    "nav": "Partage",
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "free-baby-feeding-tracker": {
    "slug": "fr/suivi-repas-bebe-gratuit",
@@ -2846,14 +2846,14 @@
     "carnet d’allaitement bébé"
    ],
    "family_alt": "Une mère tient son bébé souriant sur un canapé",
-   "src": "cfed69bdfb"
+   "src": "dfc8a6cd11"
   },
   "pumping-tracker": {
    "slug": "fr/suivi-du-tirage",
    "eyebrow": "Suivi du tirage, des repas et de la santé",
-   "title": "Suivi du tirage de lait : séances et quantités | Feed Flow",
+   "title": "Suivi tire-lait : séances et quantités | Feed Flow!",
    "description": "Suivi du tirage pour iPhone : chronométrez chaque séance, notez la quantité sans écrire, en total ou par côté, à côté de chaque repas. Gratuit à télécharger.",
-   "h1": "Suivi du tirage de lait, quantité par quantité",
+   "h1": "Suivi du tire-lait, quantité par quantité",
    "hero": "Chaque quantité, sans écrire. Ce suivi du tirage chronomètre chaque séance et note la quantité quand vous faites glisser le biberon ou touchez une quantité rapide, en un total ou gauche et droite. Voyez ce que vous avez tiré à côté de ce que bébé a bu.",
    "crumb": "Suivi du tirage",
    "faq_h": "Questions sur le suivi du tirage",
@@ -2923,14 +2923,14 @@
     "appli tirage lait maternel"
    ],
    "family_alt": "Une mère tient son bébé souriant sur un canapé",
-   "src": "f0502dd9ac"
+   "src": "d45bcde9dd"
   },
   "formula-feeding": {
    "slug": "fr/alimentation-au-lait-infantile",
    "eyebrow": "Lait infantile, repas et santé",
-   "title": "Suivi du lait infantile avec compte à rebours | Feed Flow",
+   "title": "Suivi biberon avec compte à rebours | Feed Flow!",
    "description": "Suivi du lait infantile pour iPhone avec compte à rebours du biberon : temps restant, quantité prise, et chaque biberon noté d’une main. Gratuit à télécharger.",
-   "h1": "Suivi du lait infantile avec compte à rebours du biberon",
+   "h1": "Suivi des biberons avec compte à rebours",
    "hero": "Sachez depuis combien de temps ce biberon est prêt. Ce suivi du lait infantile lance un compte à rebours quand vous préparez un biberon, avec le temps restant et la quantité prise. Quand le délai que vous avez fixé est écoulé, le biberon vous le dit et une touche enregistre ce qui a été pris.",
    "crumb": "Lait infantile et biberon",
    "faq_h": "Questions sur le suivi du lait infantile",
@@ -3009,7 +3009,7 @@
     "appli alimentation bébé iPhone"
    ],
    "family_alt": "Une mère donne le biberon à son bébé",
-   "src": "b2ac6a0434"
+   "src": "9a9f6a10bd"
   },
   "solids-allergens": {
    "slug": "fr/solides-et-allergenes",
@@ -3370,7 +3370,7 @@
     "carnet de croissance bébé appli"
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
-   "src": "eab62d9dff"
+   "src": "67e6d8cddb"
   },
   "baby-health": {
    "slug": "fr/sante-de-bebe",
@@ -3461,6 +3461,108 @@
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
    "src": "cefb0420df"
+  },
+  "newborn-tracker": {
+   "slug": "fr/suivi-du-nouveau-ne",
+   "eyebrow": "Pour les futurs et jeunes parents",
+   "title": "Application de suivi du nouveau-né | Feed Flow!",
+   "description": "Suivi du nouveau-né sur iPhone. Préparez l’app avant la naissance, puis notez tétées, couches et sommeil et partagez la journée en famille. La saisie est gratuite.",
+   "h1": "Suivi du nouveau-né : tétées, couches et sommeil",
+   "hero": "Vous préparez l’arrivée de bébé ? Les premières semaines, les jours se confondent. Notez le repas, la couche et le sommeil, et vous n’avez rien à retenir.",
+   "crumb": "Nouveau-né",
+   "faq_h": "Questions sur le suivi du nouveau-né",
+   "article_h": "Apportez les premières semaines au pédiatre",
+   "heroes": [
+    {
+     "caption": "Quel sein, et pendant combien de temps",
+     "alt": "Chronomètre d’allaitement avec un anneau pour chaque côté : 06:32 à gauche, 04:10 à droite, un total de 10:42, et les boutons Pause et Terminer l’allaitement."
+    },
+    {
+     "caption": "Mouillée, sale, les deux ou sèche",
+     "alt": "Suivi des couches : la fenêtre Couche ouverte sur Aujourd’hui avec les boutons Mouillée, Sale et Les deux, un bouton Sèche, la ligne Un toucher l’enregistre maintenant, et une rangée Plus de choix."
+    },
+    {
+     "caption": "Le temps de sommeil, compté en direct",
+     "alt": "Suivi du sommeil de bébé la nuit : le temps de sommeil, 1 h 32 min depuis 19:58, la nuit dessinée en arc, et les boutons Réveillé et Finir la nuit."
+    },
+    {
+     "caption": "Les deux parents et un grand-parent, sur le même bébé",
+     "alt": "L’écran Famille de Maya avec trois aidants : Alex et Anna comme co-parents, Ingrid comme grand-parent avec l’accès Saisir et consulter, les repas notés par Alex et Anna cette semaine, et un bouton Inviter quelqu’un d’autre."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Préparez avant la naissance",
+     "p": "Choisissez Pas encore né et ajoutez la date prévue. L’écran d’accueil compte les jours. En attendant, choisissez comment vous pensez nourrir bébé, l’apparence de l’app et invitez vos proches. La saisie commence à la naissance."
+    },
+    {
+     "h": "Quand bébé a-t-il mangé ?",
+     "p": "L’écran d’accueil affiche le dernier repas et ce que vous avez noté aujourd’hui. Vous n’avez pas à vous en souvenir."
+    },
+    {
+     "h": "Mouillée ou sale, une touche",
+     "p": "Ouvrez Couche et touchez mouillée, sale ou les deux. Aujourd’hui affiche les totaux. Ajoutez une couleur et un commentaire si vous voulez."
+    },
+    {
+     "h": "Vos proches voient la journée",
+     "p": "Invitez votre partenaire, un grand-parent ou une baby-sitter. Vous choisissez ce que chacun peut faire. Chacun note sur son téléphone, via iCloud."
+    },
+    {
+     "h": "Quel côté, et combien de temps",
+     "p": "Chronométrez une tétée à gauche, à droite ou des deux côtés. Mettez en pause au besoin."
+    },
+    {
+     "h": "Siestes et nuits ensemble",
+     "p": "Touchez Démarrer quand bébé s’endort et Réveillé quand il se réveille. Vous pouvez aussi ajouter un sommeil après coup."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Puis-je la préparer avant la naissance ?",
+     "a": "Oui. Choisissez Pas encore né et saisissez la date prévue. Vous pouvez tout explorer, et la saisie commence à la naissance."
+    },
+    {
+     "q": "Que puis-je noter pour un nouveau-né ?",
+     "a": "Tétées, biberons de lait tiré et de lait infantile, séances de tirage, couches, sommeil, poids et plus. L’eau et les solides sont là pour plus tard."
+    },
+    {
+     "q": "La saisie est-elle gratuite ?",
+     "a": "Oui. La saisie est gratuite, pour toujours, pour chaque type."
+    },
+    {
+     "q": "Mon partenaire peut-il aussi noter ?",
+     "a": "Oui. Invitez votre partenaire ou vos proches à noter pour le même bébé. C’est gratuit."
+    },
+    {
+     "q": "Fonctionne-t-elle en millilitres et en kilos ?",
+     "a": "Oui. Choisissez les unités métriques dans les Réglages."
+    },
+    {
+     "q": "Me dit-elle si bébé mange assez ?",
+     "a": "Non. Elle organise ce que vous notez. Pour l’alimentation, demandez à votre pédiatre."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Suivi de l’allaitement",
+    "/diaper-tracker": "Suivi des couches",
+    "/share-feeding-log": "Journal partagé",
+    "/baby-report": "Rapport du bébé"
+   },
+   "article": {
+    "h": "Un rapport tiré de votre journal",
+    "html": "<p>Le rapport du bébé rassemble vos saisies dans un PDF à partager, avec les repas et les couches au même endroit. Le rapport complet fait partie de Premium.</p>",
+    "disclaimer": {
+     "h": "Un suivi, pas un avis médical",
+     "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "suivi nouveau-né",
+    "application suivi nouveau-né",
+    "tétées nouveau-né"
+   ],
+   "src": "ddc4fdacd0"
   }
  },
  "landing_ui": {

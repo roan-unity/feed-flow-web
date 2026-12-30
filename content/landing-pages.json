@@ -1,6 +1,18 @@
 {
- "_note": "Source: feedflow-318-uke specs/launch/PRODUCT_PAGES_COPY_V2_2026-12-25.md section 5 (V2); round 7 copy follows LANDING_PAGES_FACTCHECK_RC_2026-12-25.md (the release candidate, trunk integration/928). English only. 'unv' = a sentence still not seen on a device; the generator no longer writes it into the page (round 17). A hero with img null renders a deliberate placeholder (OWED screenshot) and a comment naming the app screen and state in 'frame'. ppid stays empty until the custom product page exists in App Store Connect.",
- "ppid": {},
+ "_note": "Source: feedflow-318-uke specs/launch/PRODUCT_PAGES_COPY_V2_2026-12-25.md section 5 (V2); round 7 copy follows LANDING_PAGES_FACTCHECK_RC_2026-12-25.md (the release candidate, trunk integration/928). English only. 'unv' = a sentence still not seen on a device; the generator no longer writes it into the page (round 17). A hero with img null renders a deliberate placeholder (OWED screenshot) and a comment naming the app screen and state in 'frame'. ppid stays empty until the custom product page exists in App Store Connect. 2026-12-30: titles and headlines follow the search words in specs/PRODUCT_PAGES_MATRIX.md section 8.",
+ "ppid": {
+  "formula-feeding": "d476d054-4c01-4e44-9512-e1ceda22c725",
+  "nursing-tracker": "34987bb9-04f8-4de3-8ce8-63f40a7f71a7",
+  "pumping-tracker": "c736c175-93a3-4015-af26-f42bda5bd83e",
+  "solids-allergens": "907b48f0-5c66-4444-9e1d-5f90f3a7ad65",
+  "sleep-tracker": "ef7ffe25-5673-4a32-aa6c-b7cdf0ebe5b4",
+  "diaper-tracker": "b5a3c43f-577b-4f4c-b794-c950c913ccaa",
+  "growth-development": "8ddc9985-c34a-432c-a873-f2a2e47f3b11",
+  "baby-health": "c0884172-d848-4b71-801d-e93172afd6d1",
+  "baby-report": "",
+  "share-feeding-log": "",
+  "newborn-tracker": ""
+ },
  "pages": [
   {
    "slug": "nursing-tracker",
@@ -9,7 +21,7 @@
    "eyebrow": "Nursing, feeding and health tracker",
    "title": "Breastfeeding Tracker and Nursing Timer | Feed Flow!",
    "description": "Breastfeeding tracker for iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
-   "h1": "Baby nursing tracker with a one-tap timer",
+   "h1": "Breastfeeding tracker with a one-tap nursing timer",
    "hero": "Which side, and for how long. This breastfeeding tracker times every session with one tap, and you tap Pause when your baby pauses. Track left and right if you want, or just the feed. Minutes and feeds sit on one timeline with sleep and diapers.",
    "heroes": [
     {
@@ -104,9 +116,9 @@
    "active": "feeding",
    "use": "pumping",
    "eyebrow": "Pumping, feeding and health tracker",
-   "title": "Pumping Tracker: Log Every Session and Ounce | Feed Flow!",
+   "title": "Pumping Tracker and Breast Pump Log | Feed Flow!",
    "description": "Pumping tracker for iPhone: time each session, log the ounces without typing as one total or left and right, and see it beside every feed. Free to download.",
-   "h1": "Pumping tracker for every ounce",
+   "h1": "Pumping tracker and pump log for every ounce",
    "hero": "Every ounce, no typing. This pumping tracker times each session and logs the ounces when you drag the bottle or tap +0.5, +1 or +2 oz, as one total or left and right. See what you pumped next to what your baby drank.",
    "heroes": [
     {
@@ -191,9 +203,9 @@
    "active": "feeding",
    "use": "formula and bottle",
    "eyebrow": "Formula, feeding and health tracker",
-   "title": "Formula Feeding Tracker With Bottle Timer | Feed Flow!",
+   "title": "Bottle Feeding Tracker With Formula Timer | Feed Flow!",
    "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the ounces taken, and log each bottle with one hand. Free to download.",
-   "h1": "Baby formula tracker with a bottle countdown",
+   "h1": "Bottle feeding tracker with a formula countdown",
    "hero": "Know how long this bottle has been out. This formula feeding tracker starts a countdown when you make a bottle, with the time left and the ounces taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
    "article_h": "More about the formula feeding tracker",
    "heroes": [
@@ -600,7 +612,7 @@
    "active": "growth",
    "use": "growth and development",
    "eyebrow": "Growth, feeding and health tracker",
-   "title": "Baby Growth Tracker: Weight on the WHO Curve | Feed Flow!",
+   "title": "Baby Growth Tracker and Growth Chart | Feed Flow!",
    "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
    "h1": "Baby growth tracker with the WHO curve",
    "hero": "Every weigh-in on the WHO curve. This baby growth tracker plots weight in pounds and ounces, with length and head in inches, and shows where the weight sits on the WHO curve. Tick off milestones as they come.",
@@ -804,6 +816,139 @@
     "baby vaccine and sick day log"
    ],
    "faq_h": "Questions about the baby health tracker"
+  },
+  {
+   "slug": "newborn-tracker",
+   "active": "feeding",
+   "use": "newborn",
+   "extra_langs": [
+    "da",
+    "fi",
+    "nl",
+    "nb",
+    "pl",
+    "sv"
+   ],
+   "eyebrow": "For expecting and new parents",
+   "title": "Newborn Tracker App for Feeds and Diapers | Feed Flow!",
+   "description": "Newborn tracker app for iPhone. Set it up before the birth, then log feeds, diapers and sleep and share the day with family. Logging is free.",
+   "h1": "Newborn tracker for feeds, diapers and sleep",
+   "hero": "Getting ready for your baby? In the first weeks the days run together. Log the feed, the diaper and the sleep, and you don’t have to remember any of it.",
+   "heroes": [
+    {
+     "img": "/screens/landing/nursing-1",
+     "caption": "Which side, and for how long",
+     "alt": "Breastfeeding tracker timer with one ring for each side: 06:32 on Left, 04:10 on Right, a total of 10:42, and Pause and Finish nursing buttons."
+    },
+    {
+     "img": "/screens/landing/diapers-1",
+     "caption": "Wet, dirty, both or dry",
+     "alt": "Baby diaper tracker: the diaper sheet open over Today with Wet, Dirty and Both buttons, a Dry button, the line One tap saves it now, and a More choices row."
+    },
+    {
+     "img": "/screens/landing/sleep-1",
+     "caption": "Time asleep, counted live",
+     "alt": "Baby sleep tracker at night: Time asleep 1 hr 32 min counting since 7:58 PM, the night drawn as an arc, and the Woke up and End night buttons."
+    },
+    {
+     "img": "/screens/landing/nursing-4",
+     "caption": "Both parents and a grandparent, on the same baby",
+     "alt": "The Family screen for Maya with three caregivers: Alex and Anna as co-parents, Ingrid as a grandparent with Log & view access, the feeds Alex and Anna each logged this week, and an Invite someone else button."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Set it up before the birth",
+     "p": "Choose “Not born yet” and add your due date. Home counts down to it. While you wait, you can pick how you plan to feed, choose your look and invite your helpers. Logging starts when your baby is born."
+    },
+    {
+     "h": "When did your baby last eat?",
+     "p": "Home shows the last meal and what you have logged today. You don’t have to remember it."
+    },
+    {
+     "h": "Wet or dirty, one tap",
+     "p": "Open Diaper and tap Wet, Dirty or Both. Today shows the counts. You can add color and a comment if you want to."
+    },
+    {
+     "h": "Everyone who helps sees the day",
+     "p": "Invite your partner, a grandparent or a sitter. You choose what each one can do. They log on their own phone, through iCloud."
+    },
+    {
+     "h": "Which side, and for how long",
+     "p": "Time a nursing session on the left, the right or both. Pause it when you need to."
+    },
+    {
+     "h": "Naps and nights together",
+     "p": "Tap Start when your baby falls asleep and Awake when they wake. You can also add a sleep afterwards."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Can I set it up before my baby is born?",
+     "a": "Yes. Choose “Not born yet” and enter your due date. You can look around, and logging starts when your baby is born."
+    },
+    {
+     "q": "What can I log for a newborn?",
+     "a": "Nursing, pumped milk and formula bottles, pumping sessions, diapers, sleep, weight and more. Water and solids are there when you need them later."
+    },
+    {
+     "q": "Is logging free?",
+     "a": "Yes. Logging is free, forever, for every type."
+    },
+    {
+     "q": "Can my partner log too?",
+     "a": "Yes. Invite your partner or family to log on the same baby. It’s free."
+    },
+    {
+     "q": "Does it work in ounces and pounds?",
+     "a": "Yes. Choose imperial units in Settings for ounces and pounds."
+    },
+    {
+     "q": "Does it tell me if my baby is eating enough?",
+     "a": "No. It organizes what you log. Ask your pediatrician about your baby’s feeding."
+    }
+   ],
+   "related": [
+    [
+     "/nursing-tracker",
+     "Nursing tracker"
+    ],
+    [
+     "/diaper-tracker",
+     "Diaper tracker"
+    ],
+    [
+     "/share-feeding-log",
+     "Shared feeding log"
+    ],
+    [
+     "/baby-report",
+     "Baby Report"
+    ]
+   ],
+   "crumb": "Newborn tracker",
+   "faq_h": "Questions about the newborn tracker",
+   "article_h": "Bring the first weeks to your pediatrician",
+   "article": {
+    "h": "One report from your log",
+    "html": "<p>The Baby Report puts what you logged into a PDF you can share, with feeds and diapers in one place. The full report is part of Premium.</p>",
+    "disclaimer": {
+     "h": "A record, not medical advice",
+     "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
+    }
+   },
+   "queries": [
+    "newborn tracker",
+    "newborn log",
+    "newborn feeding tracker",
+    "newborn tracker app",
+    "newborn feeding schedule"
+   ]
   }
- ]
+ ],
+ "ppid_todo": {
+  "baby-report": "TODO: no custom product page for the doctor report in App Store Connect yet; paste its id into ppid and rebuild.",
+  "share-feeding-log": "TODO: no custom product page for family sharing yet; paste its id into ppid and rebuild.",
+  "newborn-tracker": "TODO: no custom product page for newborn yet; paste its id into ppid and rebuild."
+ }
 }

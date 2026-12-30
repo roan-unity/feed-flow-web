@@ -687,7 +687,7 @@
     "/baby-health": "Bebisens hälsouppgifter",
     "/for-professionals": "För yrkespersoner"
    },
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "guides/formula-safety": {
    "slug": "sv/guider/sakerhet-med-ersattning",
@@ -1293,7 +1293,7 @@
     "gemensam logg för bebis",
     "bebisapp för flera vårdnadshavare"
    ],
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "free-baby-feeding-tracker": {
    "slug": "sv/gratis-matningslogg-for-bebis",
@@ -2761,5 +2761,115 @@
    "link_label": "Läs planen och hjälp till att forma den",
    "src": "79f03162e5"
   }
+ },
+ "landing": {
+  "newborn-tracker": {
+   "slug": "sv/nyfodd-logg",
+   "eyebrow": "För er som väntar eller just fått barn",
+   "title": "App för nyfödda: matning och blöjor | Feed Flow!",
+   "description": "App för nyfödda på iPhone. Ställ in före förlossningen, logga måltider, blöjor och sömn och dela dagen med familjen. Det är gratis att logga.",
+   "h1": "Logg för nyfödda: matning, blöjor och sömn",
+   "hero": "Förbereder ni er för bebisen? De första veckorna flyter dagarna ihop. Logga måltiden, blöjan och sömnen så behöver du inte komma ihåg något.",
+   "crumb": "Nyfödd",
+   "faq_h": "Frågor om appen för nyfödda",
+   "article_h": "Ta med de första veckorna till läkaren",
+   "heroes": [
+    {
+     "caption": "Vilken sida och hur länge",
+     "alt": "Amningstimer med en ring för varje sida och knappar för paus och avslut."
+    },
+    {
+     "caption": "Blöt, smutsig eller båda",
+     "alt": "Blöjskärmen med knapparna Blöt, Smutsig och Båda."
+    },
+    {
+     "caption": "Sömntiden räknas live",
+     "alt": "Nattsömn med tiden räknad live och natten ritad som en båge."
+    },
+    {
+     "caption": "Föräldrar och farföräldrar kring samma bebis",
+     "alt": "Familjeskärmen med dem som hjälper till med barnet."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Ställ in före förlossningen",
+     "p": "Välj Inte född än och lägg in beräknat datum. Startskärmen räknar ner. Under tiden kan du välja hur du tänker mata, välja utseende och bjuda in hjälpare. Loggningen börjar när barnet är fött."
+    },
+    {
+     "h": "När åt bebisen senast?",
+     "p": "Startskärmen visar senaste måltiden och det du loggat i dag. Du behöver inte komma ihåg det."
+    },
+    {
+     "h": "Blöt eller smutsig, ett tryck",
+     "p": "Öppna Blöja och tryck på blöt, smutsig eller båda. I dag visar antalet. Lägg till färg och kommentar om du vill."
+    },
+    {
+     "h": "Alla som hjälper ser dagen",
+     "p": "Bjud in din partner, mor- eller farförälder eller barnvakt. Du väljer vad var och en får göra. De loggar på sin egen telefon via iCloud."
+    },
+    {
+     "h": "Vilken sida och hur länge",
+     "p": "Ta tid på amningen på vänster, höger eller båda sidor. Pausa när du behöver."
+    },
+    {
+     "h": "Tupplurar och nätter samlade",
+     "p": "Tryck Start när barnet somnar och Vaken när det vaknar. Du kan också lägga till sömn i efterhand."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kan jag ställa in den före förlossningen?",
+     "a": "Ja. Välj Inte född än och skriv in beräknat datum. Du kan titta runt, och loggningen börjar efter födseln."
+    },
+    {
+     "q": "Vad kan jag logga för en nyfödd?",
+     "a": "Amning, flaskor med pumpad mjölk och ersättning, pumpningar, blöjor, sömn, vikt och mer. Vatten och fast föda finns redo till senare."
+    },
+    {
+     "q": "Är det gratis att logga?",
+     "a": "Ja. Det är alltid gratis att logga, för alla typer."
+    },
+    {
+     "q": "Kan min partner också logga?",
+     "a": "Ja. Bjud in partner eller familj att logga för samma bebis. Det är gratis."
+    },
+    {
+     "q": "Fungerar den i milliliter och kilo?",
+     "a": "Ja. Välj metriska enheter i Inställningar."
+    },
+    {
+     "q": "Säger den om bebisen äter tillräckligt?",
+     "a": "Nej. Den ordnar det du loggar. Fråga läkaren eller BVC om maten."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Amning och pumpning",
+    "/diaper-tracker": "Blöjloggning",
+    "/share-feeding-log": "Delad logg",
+    "/baby-report": "Bebisrapport"
+   },
+   "article": {
+    "h": "En rapport från din logg",
+    "html": "<p>Bebisrapporten samlar det du loggat i en PDF som du kan dela, med måltider och blöjor på ett ställe. Hela rapporten ingår i Premium.</p>",
+    "disclaimer": {
+     "h": "En logg, inte medicinska råd",
+     "p": "Feed Flow ställer inga diagnoser, rekommenderar inga läkemedelsdoser och ersätter inte läkare, BVC-sjuksköterska eller amningsrådgivare."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "app för nyfödda",
+    "nyfödd logg",
+    "amningslogg"
+   ],
+   "src": "ddc4fdacd0"
+  }
+ },
+ "landing_ui": {
+  "screens": "Skärmbilder från Feed Flow",
+  "illustrative": "Illustrationsbild",
+  "og_alt": "{h1}: skärmbilder från Feed Flow på iPhone",
+  "offer": "Gratis att ladda ner. Det är alltid gratis att logga. Valfria köp i App Store."
  }
 }

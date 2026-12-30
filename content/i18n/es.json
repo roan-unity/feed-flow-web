@@ -589,7 +589,7 @@
   "share-feeding-log": {
    "slug": "es/compartir-registro-de-tomas",
    "nav": "Compartir el registro",
-   "title": "App del bebé que tu pareja y tú pueden usar a la vez | Feed Flow",
+   "title": "App del bebé compartida entre papás | Feed Flow!",
    "description": "Comparte un solo registro de tomas del bebé con tu pareja, los abuelos o una niñera. Cada quien registra desde su iPhone. Compartir es gratis, sin límite de cuidadores.",
    "eyebrow": "Registro de tomas compartido",
    "h1": "¿Qué app del bebé pueden usar mi pareja y yo al mismo tiempo?",
@@ -625,7 +625,7 @@
     "app del bebé sincronizada con mi pareja",
     "app para compartir el registro del bebé con la niñera"
    ],
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "free-baby-feeding-tracker": {
    "slug": "es/app-gratis-para-registrar-tomas",
@@ -901,7 +901,7 @@
   "baby-report": {
    "slug": "es/informe-del-bebe",
    "nav": "Informe del bebé",
-   "title": "Informe del bebé en PDF: tomas, pañales, sueño y crecimiento | Feed Flow",
+   "title": "Diario del bebé para el pediatra | Feed Flow!",
    "description": "Crea un informe del bebé con totales de tomas, pañales, sueño, curvas de crecimiento de la OMS, alérgenos y reacciones. Privado en tu iCloud y listo para compartir.",
    "eyebrow": "Informes del bebé",
    "h1": "Un informe con alimentación, pañales, sueño, crecimiento y salud.",
@@ -937,7 +937,7 @@
     "informe del bebé para el pediatra",
     "informe de crecimiento OMS para bebés"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "breastfeeding-pumping": {
    "slug": "es/registro-de-lactancia",
@@ -2973,14 +2973,14 @@
     "registro de tomas del recién nacido"
    ],
    "family_alt": "Una madre con su bebé sonriente en brazos, sentados en un sillón",
-   "src": "cfed69bdfb"
+   "src": "dfc8a6cd11"
   },
   "pumping-tracker": {
    "slug": "es/registro-de-extraccion",
    "eyebrow": "Registro de extracción, tomas y salud",
-   "title": "Registro de extracción de leche: cada sesión | Feed Flow",
+   "title": "Registro de sacaleches: cada extracción | Feed Flow!",
    "description": "Registro de extracción para iPhone: cronometra cada sesión, anota la cantidad sin escribir, en total o por lado, y mírala junto a cada toma. Descarga gratis.",
-   "h1": "Registro de extracción para cada sesión y cada cantidad",
+   "h1": "Registro del sacaleches y de cada extracción",
    "hero": "Cada cantidad, sin escribir. Este registro de extracción cronometra cada sesión y anota la cantidad cuando arrastras el biberón o tocas una cantidad rápida, en total o por izquierdo y derecho. Mira lo que extrajiste junto a lo que bebió tu bebé.",
    "crumb": "Registro de extracción",
    "faq_h": "Preguntas sobre el registro de extracción",
@@ -3050,7 +3050,7 @@
     "app de extracción de leche materna"
    ],
    "family_alt": "Una madre con su bebé sonriente en brazos, sentados en un sillón",
-   "src": "f0502dd9ac"
+   "src": "d45bcde9dd"
   },
   "formula-feeding": {
    "slug": "es/alimentacion-con-formula",
@@ -3136,14 +3136,14 @@
     "app de alimentación del bebé para iPhone"
    ],
    "family_alt": "Una madre dando el biberón a su bebé",
-   "src": "b2ac6a0434"
+   "src": "9a9f6a10bd"
   },
   "solids-allergens": {
    "slug": "es/solidos-y-alergenos",
    "eyebrow": "Sólidos, tomas y salud",
-   "title": "Registro de alimentos y alérgenos del bebé | Feed Flow",
+   "title": "Alimentación complementaria y alérgenos | Feed Flow!",
    "description": "Alimentos y alérgenos del bebé en iPhone: anota cada comida, mira cuántos de los nueve alérgenos principales ha probado y apunta reacciones. Descarga gratis.",
-   "h1": "Registro de alimentos y alérgenos, comida por comida",
+   "h1": "Alimentación complementaria y alérgenos, comida por comida",
    "hero": "Anota la comida, alimento por alimento. Este registro de alimentos y alérgenos cuenta cuántos de los nueve alérgenos principales ha probado tu bebé, y te deja anotar una reacción cuando la ves. Cada comida queda junto a las tomas de leche.",
    "crumb": "Registro de sólidos y alérgenos",
    "faq_h": "Preguntas sobre el registro de alimentos y alérgenos",
@@ -3412,9 +3412,9 @@
   "growth-development": {
    "slug": "es/crecimiento-y-desarrollo",
    "eyebrow": "Crecimiento, tomas y salud",
-   "title": "Crecimiento del bebé: peso en la curva de la OMS | Feed Flow",
+   "title": "Percentiles y curva de crecimiento del bebé | Feed Flow!",
    "description": "Registra peso, talla y perímetro de la cabeza y mira el peso de tu bebé en la curva de la OMS. Marca los hitos a medida que llegan, con fotos.",
-   "h1": "Registro de crecimiento del bebé con la curva de la OMS",
+   "h1": "Percentiles y curva de crecimiento de la OMS para tu bebé",
    "hero": "Cada pesaje en la curva de la OMS. Este registro de crecimiento dibuja el peso, con la talla y el perímetro cefálico, y muestra dónde queda el peso en la curva de la OMS. Marca los hitos a medida que llegan.",
    "crumb": "Registro de crecimiento y desarrollo",
    "faq_h": "Preguntas sobre el registro de crecimiento del bebé",
@@ -3497,7 +3497,7 @@
     "gráfica de crecimiento infantil app"
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
-   "src": "eab62d9dff"
+   "src": "67e6d8cddb"
   },
   "baby-health": {
    "slug": "es/salud-del-bebe",
@@ -3588,6 +3588,108 @@
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
    "src": "cefb0420df"
+  },
+  "newborn-tracker": {
+   "slug": "es/registro-del-recien-nacido",
+   "eyebrow": "Para quienes esperan un bebé o acaban de tenerlo",
+   "title": "App para recién nacidos: tomas y pañales | Feed Flow!",
+   "description": "App para recién nacidos en iPhone. Prepárala antes del parto, anota tomas, pañales y sueño y comparte el día en familia. Registrar es gratis.",
+   "h1": "Registro del recién nacido: tomas, pañales y sueño",
+   "hero": "¿Te estás preparando para la llegada de tu bebé? En las primeras semanas los días se mezclan. Anota la toma, el pañal y el sueño, y no tendrás que acordarte de nada.",
+   "crumb": "Recién nacido",
+   "faq_h": "Preguntas sobre la app para recién nacidos",
+   "article_h": "Lleva las primeras semanas al pediatra",
+   "heroes": [
+    {
+     "caption": "De qué lado y por cuánto tiempo",
+     "alt": "Cronómetro de lactancia con un anillo para cada lado: 06:32 en Izquierdo, 04:10 en Derecho, un total de 10:42, y los botones Pausar y Finalizar lactancia."
+    },
+    {
+     "caption": "Mojado, sucio, ambos o seco",
+     "alt": "Registro de pañales: la ventana del pañal abierta sobre Hoy con los botones Mojado, Sucio y Ambos, un botón Seco, la línea Un toque lo guarda ahora, y una fila de Más opciones."
+    },
+    {
+     "caption": "El tiempo dormido, contado en vivo",
+     "alt": "Registro del sueño del bebé de noche: el tiempo dormido, 1 h 32 min contando desde las 7:58 p. m., la noche dibujada como un arco, y los botones Se despertó y Terminar noche."
+    },
+    {
+     "caption": "Los dos padres y un abuelo o abuela, con el mismo bebé",
+     "alt": "La pantalla Familia de Maya con tres cuidadores: Alex y Anna como copadres, Ingrid con la etiqueta Abuelo/a y acceso de Registrar y ver, las tomas que registraron Alex y Anna esta semana y un botón Invitar a otra persona."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Prepárala antes del parto",
+     "p": "Elige Aún no ha nacido y añade la fecha probable. La pantalla de inicio cuenta los días. Mientras esperas puedes elegir cómo piensas alimentar, el aspecto de la app e invitar a quienes te ayudarán. El registro empieza cuando nace."
+    },
+    {
+     "h": "¿Cuándo comió por última vez?",
+     "p": "La pantalla de inicio muestra la última toma y lo que has anotado hoy. No tienes que recordarlo."
+    },
+    {
+     "h": "Mojado o sucio, un toque",
+     "p": "Abre Pañal y toca mojado, sucio o ambos. Hoy muestra los conteos. Si quieres, añade color y un comentario."
+    },
+    {
+     "h": "Quien ayuda ve el día",
+     "p": "Invita a tu pareja, a un abuelo o a una niñera. Tú eliges qué puede hacer cada quien. Registran desde su teléfono, con iCloud."
+    },
+    {
+     "h": "Qué pecho, y cuánto tiempo",
+     "p": "Cronometra la toma del lado izquierdo, del derecho o de ambos. Haz una pausa cuando la necesites."
+    },
+    {
+     "h": "Siestas y noches juntas",
+     "p": "Toca Empezar cuando se duerma y Despierto cuando despierte. También puedes añadir un sueño después."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "¿Puedo prepararla antes de que nazca?",
+     "a": "Sí. Elige Aún no ha nacido y escribe la fecha probable. Puedes explorar, y el registro empieza cuando nace."
+    },
+    {
+     "q": "¿Qué puedo anotar de un recién nacido?",
+     "a": "Lactancia, biberones de leche extraída y de fórmula, extracciones, pañales, sueño, peso y más. El agua y los sólidos están ahí para más adelante."
+    },
+    {
+     "q": "¿Registrar es gratis?",
+     "a": "Sí. Registrar es gratis, para siempre, en todos los tipos."
+    },
+    {
+     "q": "¿Mi pareja también puede anotar?",
+     "a": "Sí. Invita a tu pareja o a tu familia a registrar al mismo bebé. Es gratis."
+    },
+    {
+     "q": "¿Funciona en mililitros y kilos?",
+     "a": "Sí. Elige las unidades métricas en Ajustes."
+    },
+    {
+     "q": "¿Me dice si mi bebé come suficiente?",
+     "a": "No. Ordena lo que anotas. Pregunta a tu pediatra por la alimentación."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Registro de lactancia",
+    "/diaper-tracker": "Registro de pañales",
+    "/share-feeding-log": "Registro compartido",
+    "/baby-report": "Informe del bebé"
+   },
+   "article": {
+    "h": "Un informe de tu registro",
+    "html": "<p>El informe del bebé reúne lo que anotaste en un PDF que puedes compartir, con tomas y pañales en un solo lugar. El informe completo es parte de Premium.</p>",
+    "disclaimer": {
+     "h": "Un registro, no consejo médico",
+     "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "app para recién nacidos",
+    "registro del recién nacido",
+    "recién nacido cada cuánto come"
+   ],
+   "src": "ddc4fdacd0"
   }
  },
  "landing_ui": {

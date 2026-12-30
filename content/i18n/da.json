@@ -687,7 +687,7 @@
     "del baby data med børnelæge"
    ],
    "nav": "Babyrapport",
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "guides/formula-safety": {
    "slug": "da/guider/modermaelkserstatning-sikkerhed",
@@ -1293,7 +1293,7 @@
     "delt log til baby og bedsteforældre"
    ],
    "nav": "Del optegnelsen",
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "free-baby-feeding-tracker": {
    "slug": "da/gratis-maaltidstracker",
@@ -2761,5 +2761,115 @@
    "link_label": "Læs planen og vær med til at forme den",
    "src": "79f03162e5"
   }
+ },
+ "landing": {
+  "newborn-tracker": {
+   "slug": "da/nyfoedt-tracker",
+   "eyebrow": "Til kommende og nye forældre",
+   "title": "App til nyfødte: mad, bleer og søvn | Feed Flow!",
+   "description": "App til nyfødte på iPhone. Sæt den op før fødslen, log måltider, bleer og søvn, og del dagen med familien. Det er gratis at logge.",
+   "h1": "Log for den nyfødte: mad, bleer og søvn",
+   "hero": "Gør I klar til jeres baby? I de første uger flyder dagene sammen. Log måltidet, bleen og søvnen, så behøver du ikke huske det.",
+   "crumb": "Nyfødt",
+   "faq_h": "Spørgsmål om appen til nyfødte",
+   "article_h": "Tag de første uger med til lægen",
+   "heroes": [
+    {
+     "caption": "Hvilken side, og hvor længe",
+     "alt": "Ammetimer med en ring for hver side og knapper til pause og afslutning."
+    },
+    {
+     "caption": "Våd, beskidt eller begge",
+     "alt": "Bleskærmen med knapperne Våd, Beskidt og Begge."
+    },
+    {
+     "caption": "Søvnen tælles live",
+     "alt": "Natlig søvn med tiden talt live og natten tegnet som en bue."
+    },
+    {
+     "caption": "Forældre og bedsteforældre om samme baby",
+     "alt": "Familieskærmen med de personer, der hjælper med barnet."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Sæt den op før fødslen",
+     "p": "Vælg Ikke født endnu, og tilføj terminsdatoen. Startskærmen tæller ned. Imens kan du vælge, hvordan du vil give mad, vælge udseende og invitere hjælpere. Du begynder at logge, når barnet er født."
+    },
+    {
+     "h": "Hvornår spiste din baby sidst?",
+     "p": "Startskærmen viser det seneste måltid og det, du har logget i dag. Du behøver ikke huske det."
+    },
+    {
+     "h": "Våd eller beskidt, ét tryk",
+     "p": "Åbn Ble, og tryk på våd, beskidt eller begge. I dag viser antallet. Tilføj farve og kommentar, hvis du vil."
+    },
+    {
+     "h": "Alle hjælpere ser dagen",
+     "p": "Invitér din partner, en bedsteforælder eller en barnepige. Du vælger, hvad hver især må. De logger på egen telefon via iCloud."
+    },
+    {
+     "h": "Hvilken side, og hvor længe",
+     "p": "Tag tid på amningen i venstre, højre eller begge sider. Sæt på pause efter behov."
+    },
+    {
+     "h": "Lure og nætter samlet",
+     "p": "Tryk Start, når barnet falder i søvn, og Vågen, når det vågner. Du kan også tilføje søvn bagefter."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kan jeg sætte den op før fødslen?",
+     "a": "Ja. Vælg Ikke født endnu, og indtast terminsdatoen. Du kan se dig omkring, og du logger efter fødslen."
+    },
+    {
+     "q": "Hvad kan jeg logge for en nyfødt?",
+     "a": "Amning, flasker med udmalket mælk og erstatning, pumpninger, bleer, søvn, vægt og mere. Vand og fast føde er klar til senere."
+    },
+    {
+     "q": "Er det gratis at logge?",
+     "a": "Ja. Det er gratis at logge, altid, for alle typer."
+    },
+    {
+     "q": "Kan min partner også logge?",
+     "a": "Ja. Invitér din partner eller familie til at logge på den samme baby. Det er gratis."
+    },
+    {
+     "q": "Virker den i milliliter og kilo?",
+     "a": "Ja. Vælg metriske enheder i Indstillinger."
+    },
+    {
+     "q": "Fortæller den, om min baby spiser nok?",
+     "a": "Nej. Den ordner det, du logger. Spørg din læge eller sundhedsplejerske om maden."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Amning og pumpning",
+    "/diaper-tracker": "Blesporing",
+    "/share-feeding-log": "Delt log",
+    "/baby-report": "Babyrapport"
+   },
+   "article": {
+    "h": "En rapport fra din log",
+    "html": "<p>Babyrapporten samler det, du har logget, i en PDF, du kan dele, med måltider og bleer ét sted. Den fulde rapport er en del af Premium.</p>",
+    "disclaimer": {
+     "h": "En log, ikke lægelig rådgivning",
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "app til nyfødte",
+    "nyfødt log",
+    "spædbarn app"
+   ],
+   "src": "ddc4fdacd0"
+  }
+ },
+ "landing_ui": {
+  "screens": "Skærme fra Feed Flow",
+  "illustrative": "Illustrationsbillede",
+  "og_alt": "{h1}: skærme fra Feed Flow på iPhone",
+  "offer": "Gratis at hente. Det er altid gratis at logge. Valgfrie køb i App Store."
  }
 }

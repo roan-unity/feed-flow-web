@@ -176,9 +176,9 @@ PAGES = [
     },
     {
         "slug": "baby-report", "file": "baby-report.html", "active": "growth",
-        "title": "Baby Feeding & Growth Report PDF | Feed Flow",
+        "title": "Baby Log for Your Pediatrician Visit | Feed Flow!",
         "description": "Create a baby report with feeding totals, diapers, sleep, WHO growth curves, allergens and reactions. Private in your iCloud and ready to share.",
-        "eyebrow": "Baby Reports", "h1": "One report with feeding, diapers, sleep, growth and health.",
+        "eyebrow": "Baby Reports", "h1": "A baby report for your pediatrician, from your own log.",
         "intro": "Turn everyday records into a clear PDF for a health nurse, pediatrician or lactation consultation. Feeding, diapers, sleep, growth and milestones stay private in your own iCloud until you choose to share.",
         "image": "/screens/formula/10-feeding-report-360.webp", "srcset": "/screens/formula/10-feeding-report-360.webp 1x, /screens/formula/10-feeding-report-720.webp 2x", "width": 360, "height": 780,
         "alt": "A real Feed Flow Baby Report with feeding totals, growth since birth, daily averages and percentiles.",
@@ -606,6 +606,8 @@ import i18n as _i18n
 import lang_pages as _lang_pages
 import landing_pages as _landing_pages
 import landing_uk as _landing_uk
+import engine_uk as _engine_uk
+_landing_uk.UK_SLUG.update(_engine_uk.UK_SLUG)
 _landing_uk.check()  # before anything is written: a stale British page stops the build with nothing half-written
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
 _lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
@@ -643,6 +645,7 @@ for _lang in _i18n.LANGS:
     LANG_BUILDS[_lang] = _pages
     LANG_QUERIES.update(_queries)
 _lang_pages.link_versions(PAGES, LANG_BUILDS)
+_UK_ENGINE = _engine_uk.pages(PAGES)  # British twins of the report and sharing pages (scripts/engine_uk.py)
 for _pages in LANG_BUILDS.values():
     PAGES += _pages
 PAGES += TOOLS
@@ -682,12 +685,27 @@ def sync_static_pages():
         print(f"Synced {path.relative_to(ROOT)}")
 
 
+_LANDING = _landing_pages._landing_data()
+_ANGLES = {p["slug"] for p in _LANDING["pages"]} | {"baby-report", "share-feeding-log"}
+
+
+def angle_store_links(page, html):
+    """A feature page that answers one angle opens that angle's product page: ct=<angle>-<lang> and the ppid once it exists."""
+    angle = page.get("angle") or page.get("translation_of") or page["slug"]
+    angle = _lang_pages.EN_MOVED.get(angle, angle)
+    if angle not in _ANGLES:
+        return html
+    lang = page.get("ct_lang") or page.get("lang_page") or page.get("ui") or page.get("lang", "en")
+    link = _landing_pages.store_link(angle + ("" if lang == "en" else f"-{lang}"), _LANDING.get("ppid", {}).get(angle, ""))
+    return re.sub(r'href="https://apps\.apple\.com/app/apple-store/[^"]*"(?: data-keep-ct)?', lambda m: f'href="{link}" data-keep-ct', html)
+
+
 for item in PAGES:
     if item.get("landing_only"):  # a translated landing page: written by landing_pages.build() below
         continue
     target = ROOT / item["file"]
     target.parent.mkdir(parents=True, exist_ok=True)
-    _html = render(item)
+    _html = angle_store_links(item, render(item))
     _ui = item.get("ui", item.get("lang", "en"))
     if _ui == "en":  # English links to a moved page go straight to its new address (the old one is a 301)
         for _old, _new in _lang_pages.EN_MOVED.items():
@@ -696,6 +714,9 @@ for item in PAGES:
             _html = _html.replace('</p></section>\n<section id="professional-edition">', '</p><a class="text-link" href="/professional-collaborations">See how it works and apply ' + icon("arrow") + '</a></section>\n<section id="professional-edition">')
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
+
+for _page in _UK_ENGINE:
+    _engine_uk.write(_page, angle_store_links(_page, render(_page)))
 
 import landing_pages as _landing
 _landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES}, LANG_BUILDS)

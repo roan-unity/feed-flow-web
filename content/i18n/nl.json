@@ -407,7 +407,7 @@
     "voedingsoverzicht baby voor kinderarts",
     "babytracker met pdf export"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "compare/baby-daybook": {
    "slug": "nl/vergelijken/baby-daybook",
@@ -2312,7 +2312,7 @@
     "gedeeld babylogboek iPhone",
     "baby app samen bijhouden"
    ],
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "printable-feeding-log": {
    "slug": "nl/voedingslogboek-printen",
@@ -2807,5 +2807,115 @@
    "link_label": "Lees het plan en denk mee",
    "src": "79f03162e5"
   }
+ },
+ "landing": {
+  "newborn-tracker": {
+   "slug": "nl/pasgeborene-bijhouden",
+   "eyebrow": "Voor aanstaande en kersverse ouders",
+   "title": "App voor pasgeborenen: voeding en luiers | Feed Flow!",
+   "description": "App voor je pasgeborene op iPhone. Stel hem in vóór de geboorte, noteer voedingen, luiers en slaap en deel de dag met je gezin. Noteren is gratis.",
+   "h1": "Pasgeborene bijhouden: voeding, luiers en slaap",
+   "hero": "Bereiden jullie je voor op de baby? In de eerste weken lopen de dagen in elkaar over. Noteer de voeding, de luier en de slaap, en je hoeft niets te onthouden.",
+   "crumb": "Pasgeborene",
+   "faq_h": "Vragen over de app voor pasgeborenen",
+   "article_h": "Neem de eerste weken mee naar de kinderarts",
+   "heroes": [
+    {
+     "caption": "Welke kant, en hoe lang",
+     "alt": "Voedingstimer met een ring per kant en knoppen voor pauze en stoppen."
+    },
+    {
+     "caption": "Nat, vies of beide",
+     "alt": "Het luierscherm met de knoppen Nat, Vies en Beide."
+    },
+    {
+     "caption": "Slaaptijd, live geteld",
+     "alt": "Nachtslaap met de tijd live geteld en de nacht als boog getekend."
+    },
+    {
+     "caption": "Ouders en grootouders bij dezelfde baby",
+     "alt": "Het gezinsscherm met de mensen die voor de baby zorgen."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Instellen vóór de geboorte",
+     "p": "Kies Nog niet geboren en voeg de uitgerekende datum toe. Het beginscherm telt af. Ondertussen kies je hoe je wilt voeden, hoe de app eruitziet en nodig je helpers uit. Noteren begint bij de geboorte."
+    },
+    {
+     "h": "Wanneer dronk je baby voor het laatst?",
+     "p": "Het beginscherm toont de laatste voeding en wat je vandaag noteerde. Je hoeft het niet te onthouden."
+    },
+    {
+     "h": "Nat of vies, één tik",
+     "p": "Open Luier en tik op nat, vies of beide. Vandaag toont de aantallen. Voeg desgewenst kleur en een opmerking toe."
+    },
+    {
+     "h": "Iedereen die helpt ziet de dag",
+     "p": "Nodig je partner, een grootouder of oppas uit. Jij kiest wat ieder mag. Zij noteren op hun eigen telefoon, via iCloud."
+    },
+    {
+     "h": "Welke kant, en hoe lang",
+     "p": "Time een borstvoeding links, rechts of beide. Pauzeer wanneer nodig."
+    },
+    {
+     "h": "Dutjes en nachten samen",
+     "p": "Tik op Start als je baby in slaap valt en op Wakker als hij wakker wordt. Slaap later toevoegen kan ook."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kan ik de app vóór de geboorte instellen?",
+     "a": "Ja. Kies Nog niet geboren en vul de uitgerekende datum in. Je kunt rondkijken, noteren begint bij de geboorte."
+    },
+    {
+     "q": "Wat kan ik noteren voor een pasgeborene?",
+     "a": "Borstvoeding, flesjes met afgekolfde melk en flesvoeding, kolfsessies, luiers, slaap, gewicht en meer. Water en vaste voeding staan klaar voor later."
+    },
+    {
+     "q": "Is noteren gratis?",
+     "a": "Ja. Noteren is altijd gratis, voor elk type."
+    },
+    {
+     "q": "Kan mijn partner ook noteren?",
+     "a": "Ja. Nodig je partner of familie uit om bij dezelfde baby te noteren. Dat is gratis."
+    },
+    {
+     "q": "Werkt het in milliliters en kilo’s?",
+     "a": "Ja. Kies metrische eenheden in Instellingen."
+    },
+    {
+     "q": "Zegt de app of mijn baby genoeg drinkt?",
+     "a": "Nee. Hij ordent wat je noteert. Vraag je kinderarts over de voeding."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Borstvoeding en kolven",
+    "/diaper-tracker": "Luiertracker",
+    "/share-feeding-log": "Gedeeld logboek",
+    "/baby-report": "Babyrapport"
+   },
+   "article": {
+    "h": "Een rapport uit je logboek",
+    "html": "<p>Het babyrapport zet wat je noteerde in een pdf die je kunt delen, met voedingen en luiers op één plek. Het volledige rapport hoort bij Premium.</p>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "app pasgeborene",
+    "pasgeborene bijhouden",
+    "babydagboek"
+   ],
+   "src": "ddc4fdacd0"
+  }
+ },
+ "landing_ui": {
+  "screens": "Schermen van Feed Flow",
+  "illustrative": "Illustratieve afbeelding",
+  "og_alt": "{h1}: schermen van Feed Flow op iPhone",
+  "offer": "Gratis te downloaden. Noteren is altijd gratis. Optionele aankopen in de App Store."
  }
 }

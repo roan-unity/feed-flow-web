@@ -1469,7 +1469,7 @@
     "vauvan kasvukäyrä raportti",
     "vauvan syöttö ja vaippa raportti lääkärille"
    ],
-   "src": "ab051b9a00"
+   "src": "846559cbd6"
   },
   "compare/baby-daybook": {
    "slug": "fi/vertailu/baby-daybook",
@@ -2432,7 +2432,7 @@
     "vauvan syöttöloki useammalle hoitajalle",
     "jaettu vauvaseuranta iphone"
    ],
-   "src": "8cffdca8b9"
+   "src": "76d913eef7"
   },
   "vitamin-d-tracker": {
    "slug": "fi/d-vitamiini-seuranta",
@@ -2802,5 +2802,115 @@
    "link_label": "Lue suunnitelma ja auta muotoilemaan sitä",
    "src": "79f03162e5"
   }
+ },
+ "landing": {
+  "newborn-tracker": {
+   "slug": "fi/vastasyntynyt-seuranta",
+   "eyebrow": "Vauvaa odottaville ja juuri saaneille",
+   "title": "Sovellus vastasyntyneelle: syötöt ja vaipat | Feed Flow!",
+   "description": "Vastasyntyneen seurantasovellus iPhonelle. Ota käyttöön ennen syntymää, kirjaa syötöt, vaipat ja uni ja jaa päivä perheen kanssa. Kirjaaminen on ilmaista.",
+   "h1": "Vastasyntyneen seuranta: syötöt, vaipat ja uni",
+   "hero": "Valmistaudutteko vauvan tuloon? Ensimmäisinä viikkoina päivät sekoittuvat. Kirjaa syöttö, vaippa ja uni, niin sinun ei tarvitse muistaa mitään.",
+   "crumb": "Vastasyntynyt",
+   "faq_h": "Kysymyksiä vastasyntyneen seurannasta",
+   "article_h": "Ota ensimmäiset viikot mukaan lääkäriin",
+   "heroes": [
+    {
+     "caption": "Kumpi puoli ja kuinka kauan",
+     "alt": "Imetysajastin, jossa on rengas kummallekin puolelle sekä tauko ja lopetus."
+    },
+    {
+     "caption": "Märkä, likainen tai molemmat",
+     "alt": "Vaippanäkymä, jossa on painikkeet Märkä, Likainen ja Molemmat."
+    },
+    {
+     "caption": "Uniaika lasketaan livenä",
+     "alt": "Yöuni, jossa aika lasketaan livenä ja yö piirretään kaarena."
+    },
+    {
+     "caption": "Vanhemmat ja isovanhemmat saman vauvan parissa",
+     "alt": "Perhenäkymä, jossa näkyvät vauvaa hoitavat ihmiset."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Ota käyttöön ennen syntymää",
+     "p": "Valitse Ei vielä syntynyt ja lisää laskettu aika. Aloitusnäyttö laskee päiviä. Odottaessa voit valita, miten aiot syöttää, valita ulkoasun ja kutsua auttajia. Kirjaaminen alkaa, kun vauva syntyy."
+    },
+    {
+     "h": "Milloin vauva söi viimeksi?",
+     "p": "Aloitusnäyttö näyttää viimeisimmän syötön ja päivän kirjaukset. Sinun ei tarvitse muistaa niitä."
+    },
+    {
+     "h": "Märkä tai likainen, yksi napautus",
+     "p": "Avaa Vaippa ja napauta märkä, likainen tai molemmat. Tänään näyttää määrät. Voit lisätä värin ja kommentin."
+    },
+    {
+     "h": "Kaikki auttajat näkevät päivän",
+     "p": "Kutsu kumppani, isovanhempi tai lastenhoitaja. Sinä päätät, mitä kukin voi tehdä. He kirjaavat omalla puhelimellaan iCloudin kautta."
+    },
+    {
+     "h": "Kumpi puoli ja kuinka kauan",
+     "p": "Ajasta imetys vasemmalta, oikealta tai molemmilta puolilta. Keskeytä tarvittaessa."
+    },
+    {
+     "h": "Päiväunet ja yöt yhdessä",
+     "p": "Napauta Aloita, kun vauva nukahtaa, ja Heräsi, kun hän herää. Unen voi lisätä myös jälkikäteen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Voinko ottaa sovelluksen käyttöön ennen syntymää?",
+     "a": "Kyllä. Valitse Ei vielä syntynyt ja syötä laskettu aika. Voit tutustua, ja kirjaaminen alkaa syntymän jälkeen."
+    },
+    {
+     "q": "Mitä vastasyntyneestä voi kirjata?",
+     "a": "Imetyksen, pumpatun maidon ja korvikkeen pullot, pumppaukset, vaipat, unen, painon ja muuta. Vesi ja kiinteät ovat valmiina myöhemmäksi."
+    },
+    {
+     "q": "Onko kirjaaminen ilmaista?",
+     "a": "Kyllä. Kirjaaminen on aina ilmaista kaikissa tyypeissä."
+    },
+    {
+     "q": "Voiko kumppanini myös kirjata?",
+     "a": "Kyllä. Kutsu kumppani tai perhe kirjaamaan saman vauvan tietoja. Se on ilmaista."
+    },
+    {
+     "q": "Toimiiko se millilitroina ja kiloina?",
+     "a": "Kyllä. Valitse metriset yksiköt Asetuksista."
+    },
+    {
+     "q": "Kertooko se, syökö vauva tarpeeksi?",
+     "a": "Ei. Se järjestää kirjauksesi. Kysy syömisestä lääkäriltä tai neuvolasta."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Imetys ja pumppaus",
+    "/diaper-tracker": "Vaippaseuranta",
+    "/share-feeding-log": "Jaettu loki",
+    "/baby-report": "Vauvaraportti"
+   },
+   "article": {
+    "h": "Raportti omista kirjauksista",
+    "html": "<p>Vauvaraportti kokoaa kirjauksesi jaettavaksi PDF:ksi, jossa syötöt ja vaipat ovat samassa paikassa. Koko raportti kuuluu Premiumiin.</p>",
+    "disclaimer": {
+     "h": "Kirjanpitoa, ei lääketieteellistä neuvontaa",
+     "p": "Feed Flow ei tee diagnooseja, ei suosittele lääkeannoksia eikä korvaa lääkäriä, terveydenhoitajaa tai imetysohjaajaa."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "vastasyntyneen sovellus",
+    "vauvan seuranta",
+    "syöttöpäiväkirja"
+   ],
+   "src": "ddc4fdacd0"
+  }
+ },
+ "landing_ui": {
+  "screens": "Feed Flow -näytöt",
+  "illustrative": "Kuvituskuva",
+  "og_alt": "{h1}: Feed Flow -näytöt iPhonessa",
+  "offer": "Lataus on ilmainen. Kirjaaminen on aina ilmaista. App Storessa on valinnaisia ostoja."
  }
 }
