@@ -2820,11 +2820,11 @@
      "alt": "Imetysajastin, jossa on rengas kummallekin puolelle sekä tauko ja lopetus."
     },
     {
-     "caption": "Märkä, likainen tai molemmat",
-     "alt": "Vaippanäkymä, jossa on painikkeet Märkä, Likainen ja Molemmat."
+     "caption": "Märkä, kakkainen tai molemmat",
+     "alt": "Vaippanäkymä, jossa on painikkeet Märkä, Kakkainen ja Molemmat."
     },
     {
-     "caption": "Uniaika lasketaan livenä",
+     "caption": "Uniaika näkyy reaaliajassa",
      "alt": "Yöuni, jossa aika lasketaan livenä ja yö piirretään kaarena."
     },
     {
@@ -2842,12 +2842,12 @@
      "p": "Aloitusnäyttö näyttää viimeisimmän syötön ja päivän kirjaukset. Sinun ei tarvitse muistaa niitä."
     },
     {
-     "h": "Märkä tai likainen, yksi napautus",
-     "p": "Avaa Vaippa ja napauta märkä, likainen tai molemmat. Tänään näyttää määrät. Voit lisätä värin ja kommentin."
+     "h": "Märkä tai kakkainen, yksi napautus",
+     "p": "Avaa Vaippa ja napauta märkä, kakkainen tai molemmat. Tänään näyttää määrät. Voit lisätä värin ja kommentin."
     },
     {
      "h": "Kaikki auttajat näkevät päivän",
-     "p": "Kutsu kumppani, isovanhempi tai lastenhoitaja. Sinä päätät, mitä kukin voi tehdä. He kirjaavat omalla puhelimellaan iCloudin kautta."
+     "p": "Kutsu kumppani, isovanhempi tai lastenhoitaja. Sinä päätät, mitä kukin voi tehdä. Jokainen kirjaa omalta iPhoneltaan."
     },
     {
      "h": "Kumpi puoli ja kuinka kauan",
@@ -2869,7 +2869,7 @@
     },
     {
      "q": "Onko kirjaaminen ilmaista?",
-     "a": "Kyllä. Kirjaaminen on aina ilmaista kaikissa tyypeissä."
+     "a": "Kyllä. Kaikki kirjaaminen on aina ilmaista."
     },
     {
      "q": "Voiko kumppanini myös kirjata?",
@@ -2904,7 +2904,7 @@
     "vauvan seuranta",
     "syöttöpäiväkirja"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

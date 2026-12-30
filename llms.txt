@@ -211,7 +211,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - ¿Alternativa a Huckleberry? Feed Flow frente a Huckleberry: https://tryfeedflow.app/es/comparar/huckleberry
 - ¿Alternativa a Nara Baby? Feed Flow frente a Nara Baby: https://tryfeedflow.app/es/comparar/nara-baby
 - ¿Alternativa a Sprout Baby? Feed Flow frente a Sprout Baby: https://tryfeedflow.app/es/comparar/sprout-baby
-- App del bebé compartida entre papás: https://tryfeedflow.app/es/compartir-registro-de-tomas
+- App del bebé compartida con tu pareja: https://tryfeedflow.app/es/compartir-registro-de-tomas
 - Percentiles y curva de crecimiento del bebé: https://tryfeedflow.app/es/crecimiento-y-desarrollo
 - App con cuenta regresiva del biberón: ¿cuándo se preparó?: https://tryfeedflow.app/es/cuenta-regresiva-del-biberon
 - FlowCast: predicción de la próxima toma y planificación de comidas: https://tryfeedflow.app/es/flowcast
@@ -266,7 +266,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Warum Windeln erfassen? Was Zahlen und Farben verraten: https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum
 
 ## Seiten auf Deutsch
-- Abpumpen-Tracker: Protokoll für Muttermilch: https://tryfeedflow.app/de/abpump-tracker
+- Abpump-Tracker: Protokoll für Muttermilch: https://tryfeedflow.app/de/abpump-tracker
 - Baby-Protokoll für Kinderarzt und Hebamme: https://tryfeedflow.app/de/baby-bericht
 - Baby-Gesundheitstracker: Fragen markieren: https://tryfeedflow.app/de/baby-gesundheit-tracker
 - Baby-Schlaf-App für Nickerchen und Nächte: https://tryfeedflow.app/de/baby-schlaf-tracker
@@ -278,9 +278,9 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow: Fragen und Antworten für Eltern und Fachpersonen: https://tryfeedflow.app/de/fragen-und-antworten
 - Feed Flow für Stillberatung und Kinderarztpraxen: https://tryfeedflow.app/de/fuer-fachkraefte
 - Kostenloser Baby-Tracker fürs iPhone, ohne Werbung: https://tryfeedflow.app/de/kostenloser-baby-tracker
-- Wochenbett-App fürs Neugeborene: https://tryfeedflow.app/de/neugeborenen-tracker
+- Neugeborenen-App: Stillen, Windeln, Schlaf: https://tryfeedflow.app/de/neugeborenen-tracker
 - Feed Flow Roadmap: Neues und was kommt: https://tryfeedflow.app/de/roadmap
-- Stillen-Tracker und Stillprotokoll mit Timer: https://tryfeedflow.app/de/still-tracker
+- Still-Tracker und Stillprotokoll mit Timer: https://tryfeedflow.app/de/still-tracker
 - Tracker für Stillen und Fläschchen kombiniert: https://tryfeedflow.app/de/stillen-und-flasche-kombinieren
 - Kostenloses Trinkprotokoll fürs Neugeborene (PDF): https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken
 - Beste Baby-Tracker-App fürs iPhone: ehrlicher Vergleich: https://tryfeedflow.app/de/vergleich
@@ -538,7 +538,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Roadmap di Feed Flow: novità e cosa sta arrivando: https://tryfeedflow.app/it/roadmap
 - App salute del neonato e medicine: https://tryfeedflow.app/it/salute-del-bambino
 - App svezzamento con lista allergeni: https://tryfeedflow.app/it/solidi-e-allergeni
-- Registro pannolini del neonato in app: https://tryfeedflow.app/it/tracker-pannolini
+- App per i pannolini del neonato: https://tryfeedflow.app/it/tracker-pannolini
 - App tiralatte: diario del latte materno: https://tryfeedflow.app/it/tracker-tiralatte
 - Tracker vitamina D per gocce e latte artificiale: https://tryfeedflow.app/it/tracker-vitamina-d
 
@@ -772,7 +772,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Gratis måltidstracker til iPhone, uden reklamer: https://tryfeedflow.app/da/gratis-maaltidstracker
 - Feed Flow køreplan: det nye og det, der kommer: https://tryfeedflow.app/da/hvad-er-nyt
 - Tracker til modermælkserstatning, flaskenedtælling og mærker: https://tryfeedflow.app/da/modermaelkserstatning-flaskemaltider
-- App til nyfødte: mad, bleer og søvn: https://tryfeedflow.app/da/nyfoedt-tracker
+- App til nyfødte: amning, bleer og søvn: https://tryfeedflow.app/da/nyfoedt-tracker
 - Gratis måltidslog til nyfødte at printe (PDF): https://tryfeedflow.app/da/printbar-maaltidslog
 - Bedste babytracker-app til iPhone: ærlig sammenligning: https://tryfeedflow.app/da/sammenlign
 - Alternativ til Baby Daybook? Feed Flow vs Baby Daybook: https://tryfeedflow.app/da/sammenlign/baby-daybook

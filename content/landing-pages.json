@@ -109,7 +109,85 @@
     "breastfeeding log app",
     "newborn feeding log"
    ],
-   "faq_h": "Questions about the breastfeeding tracker"
+   "faq_h": "Questions about the breastfeeding tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4/og-nursing.jpg",
+     "og_alt": "Slide from the breastfeeding tracker: Which side, and for how long",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/nursing-01",
+       "alt": "A nursing timer in progress with two rings, 6:32 on the left side and 4:10 on the right, above a photo of a mother and her baby holding hands."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-02",
+       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-03",
+       "alt": "A paused nursing timer with 5:50 on the left and 4:10 on the right, a total of 10:00, and Resume and Finish nursing buttons."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-04",
+       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-05",
+       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-06",
+       "alt": "The nursing card in Insights: 22 minutes a day over 2 feeds a day, with daily bars split into left and right."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-07",
+       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+      },
+      {
+       "img": "/screens/landing/p4/nursing-08",
+       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+      }
+     ]
+    },
+    "es": {
+     "og": "/screens/landing/p4/es/og-nursing.jpg",
+     "og_alt": "Diapositiva del registro de lactancia: Qué pecho, y cuánto tiempo",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/es/nursing-01",
+       "alt": "Cronómetro de lactancia en curso con dos anillos, 06:32 en el lado izquierdo y 04:10 en el derecho, sobre la foto de una madre y su bebé tomados de la mano."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-02",
+       "alt": "Pantalla Familia con los cuidadores de un bebé, un padre o madre, un abuelo o abuela y una niñera, cada uno con su rol, bajo el título Comparte con quien te ayuda."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-03",
+       "alt": "Cronómetro de lactancia en pausa, con 05:50 a la izquierda y 04:10 a la derecha, un total de 10:00 y los botones Reanudar y Finalizar lactancia."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-04",
+       "alt": "Pantalla de Hoy con la última toma hace 18 minutos, la próxima a las 16:30, una cronología con leche extraída, siesta y almuerzo, y la barra para registrar un biberón."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-05",
+       "alt": "Pantalla de Tendencias de siete días con 7 tomas al día, una barra para cada tipo de toma, y los recuadros de peso y alimentos probados."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-06",
+       "alt": "La tarjeta de lactancia en Tendencias, 22 minutos al día en 2 tomas al día, con barras diarias divididas en izquierdo y derecho."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-07",
+       "alt": "Pantalla con la próxima toma estimada a las 17:10, según el ritmo propio del bebé, y la lista de las siguientes tomas del día."
+      },
+      {
+       "img": "/screens/landing/p4/es/nursing-08",
+       "alt": "Pantalla para crear el informe del bebé, con los temas que se pueden incluir, como alimentación y salud, y el botón Crear informe, listo para compartir."
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "pumping-tracker",
@@ -196,7 +274,10 @@
     "left and right pumping tracker",
     "breast milk pumping app"
    ],
-   "faq_h": "Questions about the pumping tracker"
+   "faq_h": "Questions about the pumping tracker",
+   "extra_langs": [
+    "it"
+   ]
   },
   {
    "slug": "formula-feeding",
@@ -397,7 +478,85 @@
     "nine major allergens tracker",
     "baby allergen introduction log"
    ],
-   "faq_h": "Questions about the baby food and allergen tracker"
+   "faq_h": "Questions about the baby food and allergen tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4/og-solids.jpg",
+     "og_alt": "Slide from the solids tracker: Log the meal, food by food",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/solids-01",
+       "alt": "A snack timer at 12:00 elapsed with a small bowl icon, under the headline Log the meal, food by food."
+      },
+      {
+       "img": "/screens/landing/p4/solids-02",
+       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+      },
+      {
+       "img": "/screens/landing/p4/solids-03",
+       "alt": "The Solids screen with allergen progress, 6 of 9 introduced, each tile showing the date it was first tried."
+      },
+      {
+       "img": "/screens/landing/p4/solids-04",
+       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+      },
+      {
+       "img": "/screens/landing/p4/solids-05",
+       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+      },
+      {
+       "img": "/screens/landing/p4/solids-06",
+       "alt": "A cluster of food icons for the 18 foods a baby has tried, the newest blueberry, with a most eaten list below."
+      },
+      {
+       "img": "/screens/landing/p4/solids-07",
+       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+      },
+      {
+       "img": "/screens/landing/p4/solids-08",
+       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+      }
+     ]
+    },
+    "es": {
+     "og": "/screens/landing/p4/es/og-solids.jpg",
+     "og_alt": "Diapositiva del registro de alimentos y alérgenos: La comida, cada alimento",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/es/solids-01",
+       "alt": "Cronómetro de un tentempié en curso, en 12:00, sobre la foto de una madre y su bebé tomados de la mano."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-02",
+       "alt": "Pantalla Familia con los cuidadores de un bebé, un padre o madre, un abuelo o abuela y una niñera, cada uno con su rol, bajo el título Comparte con quien te ayuda."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-03",
+       "alt": "Pantalla de Sólidos con el progreso de alérgenos, 6 de 9 introducidos, y una cuadrícula con la primera fecha y las veces que se probó cada uno."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-04",
+       "alt": "Pantalla de Hoy con la última toma hace 18 minutos, la próxima a las 16:30, una cronología con leche extraída, siesta y almuerzo, y la barra para registrar un biberón."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-05",
+       "alt": "Pantalla de Tendencias de siete días con 6 a 8 tomas al día, una barra para cada tipo de toma, el peso y 18 alimentos probados."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-06",
+       "alt": "Pantalla de lo que el bebé ya ha probado, 18 alimentos en burbujas, y la lista de lo que más come, con su primera fecha."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-07",
+       "alt": "Pantalla con la próxima toma estimada a las 17:10, según el ritmo propio del bebé, y la lista de las siguientes tomas del día."
+      },
+      {
+       "img": "/screens/landing/p4/es/solids-08",
+       "alt": "Pantalla para crear el informe del bebé, con los temas que se pueden incluir, como alimentación y salud, y el botón Crear informe, listo para compartir."
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "sleep-tracker",
@@ -503,7 +662,85 @@
     "baby sleep tracking app for iPhone",
     "baby nap and feed log"
    ],
-   "faq_h": "Questions about the baby sleep tracker"
+   "faq_h": "Questions about the baby sleep tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4/og-sleep.jpg",
+     "og_alt": "Slide from the sleep tracker: Simple and smart sleep tracking",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/sleep-01",
+       "alt": "A night sleep arc showing asleep tonight at 5 hr 37 min since 11:40 PM, above a photo of a mother and her baby."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-02",
+       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-03",
+       "alt": "A live sleep timer reading 1 hr 32 min asleep since 7:58 PM, with Woke up and End buttons."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-04",
+       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-05",
+       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-06",
+       "alt": "The sleep card for one day: 13 hr in total over 4 sleeps, the longest stretch 6 hr 50 min, a bar for the night and the naps, and a card on how steady the pattern is."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-07",
+       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+      },
+      {
+       "img": "/screens/landing/p4/sleep-08",
+       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+      }
+     ]
+    },
+    "es": {
+     "og": "/screens/landing/p4/es/og-sleep.jpg",
+     "og_alt": "Diapositiva del registro del sueño del bebé: Sueño fácil e inteligente",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/es/sleep-01",
+       "alt": "Sueño de la noche en curso, 5 h 37 min, con un arco que marca cuándo se acostó el bebé y cada despertar, sobre la foto de una madre y su bebé."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-02",
+       "alt": "Pantalla Familia con los cuidadores de un bebé, un padre o madre, un abuelo o abuela y una niñera, cada uno con su rol, bajo el título Comparte con quien te ayuda."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-03",
+       "alt": "Tiempo dormido en vivo, 1 h 32 min desde las 19:58, con un arco de la noche y los botones Se despertó y Terminar."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-04",
+       "alt": "Pantalla de Hoy con la última toma hace 18 minutos, la próxima a las 16:30, una cronología con leche extraída, siesta y almuerzo, y la barra para registrar un biberón."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-05",
+       "alt": "Pantalla de Tendencias de siete días con 7 tomas al día, una barra para cada tipo de toma, y los recuadros de peso y alimentos probados."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-06",
+       "alt": "Pantalla de sueño del día con 12 h 32 min en total, la noche anterior de 10 h 2 min, y debajo qué tan constante es el patrón de los intervalos."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-07",
+       "alt": "Pantalla con la próxima toma estimada a las 17:10, según el ritmo propio del bebé, y la lista de las siguientes tomas del día."
+      },
+      {
+       "img": "/screens/landing/p4/es/sleep-08",
+       "alt": "Pantalla para crear el informe del bebé, con los temas que se pueden incluir, como alimentación y salud, y el botón Crear informe, listo para compartir."
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "diaper-tracker",
@@ -605,7 +842,85 @@
     "track baby diapers on iPhone",
     "diaper change counter"
    ],
-   "faq_h": "Questions about the baby diaper tracker"
+   "faq_h": "Questions about the baby diaper tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4/og-diaper.jpg",
+     "og_alt": "Slide from the diaper tracker: Diapers in one tap",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/diaper-01",
+       "alt": "The Today screen with the diaper log sheet opening at the bottom, under the headline Diapers in one tap."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-02",
+       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-03",
+       "alt": "The diaper history on the Baby tab: 4 wet and 1 dirty today, 43 wet and 12 dirty in the last 7 days, with daily bars and a color strip."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-04",
+       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-05",
+       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-06",
+       "alt": "The diaper entry screen with Wet, Dirty and Both buttons and optional color, texture and amount choices."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-07",
+       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+      },
+      {
+       "img": "/screens/landing/p4/diaper-08",
+       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+      }
+     ]
+    },
+    "es": {
+     "og": "/screens/landing/p4/es/og-diaper.jpg",
+     "og_alt": "Diapositiva del registro de pañales: Pañales con un toque",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/es/diaper-01",
+       "alt": "Pantalla para registrar un pañal sobre el día del bebé, bajo el título Pañales con un toque, junto a la foto de una madre y su bebé."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-02",
+       "alt": "Pantalla Familia con los cuidadores de un bebé, un padre o madre, un abuelo o abuela y una niñera, cada uno con su rol, bajo el título Comparte con quien te ayuda."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-03",
+       "alt": "Pantalla de Salud con los pañales de hoy, 4 mojados y 1 sucio, el total de los últimos 7 días y una gráfica de barras por día."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-04",
+       "alt": "Pantalla de Hoy con la última toma hace 18 minutos, la próxima a las 16:30, una cronología con leche extraída, siesta y almuerzo, y la barra para registrar un biberón."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-05",
+       "alt": "Pantalla de Tendencias de siete días con el resumen del día del bebé, barras por tipo de toma, el peso y los alimentos probados."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-06",
+       "alt": "Pantalla de pañal sucio donde se elige el color, la consistencia y la cantidad, con opciones de color de negra a pálida, y de duras a líquidas."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-07",
+       "alt": "Pantalla con la próxima toma estimada a las 17:10, según el ritmo propio del bebé, y la lista de las siguientes tomas del día."
+      },
+      {
+       "img": "/screens/landing/p4/es/diaper-08",
+       "alt": "Pantalla para crear el informe del bebé, con los temas que se pueden incluir, como alimentación y salud, y el botón Crear informe, listo para compartir."
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "growth-development",
@@ -710,7 +1025,85 @@
     "log baby weight in pounds and ounces",
     "baby growth chart app"
    ],
-   "faq_h": "Questions about the baby growth tracker"
+   "faq_h": "Questions about the baby growth tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4/og-growth.jpg",
+     "og_alt": "Slide from the growth tracker: Every weigh-in on the WHO curve",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/growth-01",
+       "alt": "The Growth view on the Baby tab with a weight card showing the 54th percentile, beside the headline Every weigh-in on the WHO curve."
+      },
+      {
+       "img": "/screens/landing/p4/growth-02",
+       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+      },
+      {
+       "img": "/screens/landing/p4/growth-03",
+       "alt": "The Log Weight screen with the date, a Home or Clinic choice, a comment box and a weight of 16 lb 5 oz."
+      },
+      {
+       "img": "/screens/landing/p4/growth-04",
+       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+      },
+      {
+       "img": "/screens/landing/p4/growth-05",
+       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+      },
+      {
+       "img": "/screens/landing/p4/growth-06",
+       "alt": "A Milestones list with firsts checked off and dated, such as welcome to the world and first social smile."
+      },
+      {
+       "img": "/screens/landing/p4/growth-07",
+       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+      },
+      {
+       "img": "/screens/landing/p4/growth-08",
+       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+      }
+     ]
+    },
+    "es": {
+     "og": "/screens/landing/p4/es/og-growth.jpg",
+     "og_alt": "Diapositiva del registro de crecimiento: Cada pesaje en la curva OMS",
+     "frames": [
+      {
+       "img": "/screens/landing/p4/es/growth-01",
+       "alt": "Pantalla de crecimiento con el peso del bebé en la curva de la OMS, percentil 54, bajo el título Cada pesaje en la curva OMS, sobre la foto de una madre y su bebé."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-02",
+       "alt": "Pantalla Familia con los cuidadores de un bebé, un padre o madre, un abuelo o abuela y una niñera, cada uno con su rol, bajo el título Comparte con quien te ayuda."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-03",
+       "alt": "Pantalla para registrar un peso, con la fecha, si se midió en casa o en la clínica, un comentario, etiquetas y el valor en kilogramos."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-04",
+       "alt": "Pantalla de Hoy con la última toma hace 18 minutos, la próxima a las 16:30, una cronología con leche extraída, siesta y almuerzo, y la barra para registrar un biberón."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-05",
+       "alt": "Pantalla de Tendencias de siete días con 7 tomas al día, una barra para cada tipo de toma, y los recuadros de peso y alimentos probados."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-06",
+       "alt": "Pantalla de Hitos con los hitos marcados y su fecha, como la primera sonrisa social, y la opción de añadir un comentario o una foto a cada uno."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-07",
+       "alt": "Pantalla con la próxima toma estimada a las 17:10, según el ritmo propio del bebé, y la lista de las siguientes tomas del día."
+      },
+      {
+       "img": "/screens/landing/p4/es/growth-08",
+       "alt": "Pantalla para crear el informe del bebé, con los temas que se pueden incluir, como alimentación y salud, y el botón Crear informe, listo para compartir."
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "baby-health",
@@ -822,6 +1215,7 @@
    "active": "feeding",
    "use": "newborn",
    "extra_langs": [
+    "it",
     "da",
     "fi",
     "nl",
@@ -871,7 +1265,7 @@
     },
     {
      "h": "Everyone who helps sees the day",
-     "p": "Invite your partner, a grandparent or a sitter. You choose what each one can do. They log on their own phone, through iCloud."
+     "p": "Invite your partner, a grandparent or a sitter. You choose what each one can do. Everyone logs from their own iPhone."
     },
     {
      "h": "Which side, and for how long",

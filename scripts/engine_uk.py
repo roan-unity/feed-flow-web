@@ -25,16 +25,28 @@ UK_SLUG = {slug: "uk/" + slug for slug in PAGES}
 # Words only, never inside an address (no match after / or -).
 SWAPS = [("diapers", "nappies"), ("diaper", "nappy"), ("pediatricians", "paediatricians"), ("pediatrician", "paediatrician"),
          ("health nurse", "health visitor"), ("colors", "colours"), ("color", "colour"), ("organizes", "organises"),
-         ("organize", "organise"), ("organized", "organised"), ("ounces", "millilitres"),
+         ("organize", "organise"), ("organized", "organised"), ("Combo feeding", "Mixed feeding"),
          ("personalized", "personalised"), ("summarizes", "summarises")]
 
 
+def words(text):
+    for us, uk in SWAPS:
+        text = re.sub(rf"(?<![/\\-])\b{us}\b", uk, text)
+        text = re.sub(rf"(?<![/\\-])\b{us[0].upper() + us[1:]}\b", uk[0].upper() + uk[1:], text)
+    return text
+
+
 def british(value):
+    """Spelling only, never units: a number is not converted here. In HTML only the text between tags and the alt texts change,
+    so no attribute, address or style (color:) is touched."""
     if isinstance(value, str):
-        for us, uk in SWAPS:
-            value = re.sub(rf"(?<![/\\-])\b{us}\b", uk, value)
-            value = re.sub(rf"(?<![/\\-])\b{us.capitalize()}\b", uk.capitalize(), value)
-        return value
+        parts = re.split(r"(<style.*?</style>|<script.*?</script>|<[^>]*>)", value, flags=re.S)
+        for i, part in enumerate(parts):
+            if i % 2 == 0:
+                parts[i] = words(part)
+            elif not part.startswith(("<style", "<script")):
+                parts[i] = re.sub(r'(?<= alt=")[^"]*', lambda m: words(m.group(0)), part)
+        return "".join(parts)
     if isinstance(value, (list, tuple)):
         return type(value)(british(v) for v in value)
     return value
@@ -58,13 +70,14 @@ def write(page, html):
     path.parent.mkdir(parents=True, exist_ok=True)
     import landing_uk
     twin = lambda m: f'href="/{landing_uk.UK_SLUG.get(m.group(1), m.group(1))}"'
-    html = re.sub(r"<main.*?</main>", lambda m: re.sub(r'href="/([a-z-]+)"', twin, m.group(0)), html, flags=re.S)
-    path.write_text(html.replace("midwife, health nurse", "midwife, health visitor"), encoding="utf-8")
+    html = re.sub(r"<main.*?</main>", lambda m: british(re.sub(r'href="/([a-z-]+)"', twin, m.group(0))), html, flags=re.S)
+    path.write_text(html.replace('content="en_US"', 'content="en_GB"'), encoding="utf-8")
     sitemap = ROOT / "sitemap.xml"
     text = sitemap.read_text(encoding="utf-8")
     loc = f"<loc>{SITE}/{page['slug']}</loc>"
     if loc not in text:
+        us = re.search(rf"<loc>{SITE}/{page['angle']}</loc><lastmod>([^<]*)</lastmod>", text)
         at = text.rfind("</urlset>")
-        text = text[:at] + f"  <url>{loc}<lastmod>2026-12-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n" + text[at:]
+        text = text[:at] + f"  <url>{loc}<lastmod>{us.group(1)}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n" + text[at:]
         sitemap.write_text(text, encoding="utf-8")
     print(f"Built {page['file']}")

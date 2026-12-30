@@ -1293,7 +1293,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/compartir-registro-de-tomas",
-      "title": "App del bebé compartida entre papás | Feed Flow!",
+      "title": "App del bebé compartida con tu pareja | Feed Flow!",
       "intent": "Registro de tomas compartido",
       "role": "hub",
       "primaryQueries": [
@@ -2599,7 +2599,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/still-tracker",
-      "title": "Stillen-Tracker und Stillprotokoll mit Timer | Feed Flow!",
+      "title": "Still-Tracker und Stillprotokoll mit Timer | Feed Flow!",
       "intent": "Still-Tracker, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
@@ -3221,7 +3221,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/abpump-tracker",
-      "title": "Abpumpen-Tracker: Protokoll für Muttermilch | Feed Flow!",
+      "title": "Abpump-Tracker: Protokoll für Muttermilch | Feed Flow!",
       "intent": "Abpump-Tracker, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
@@ -3241,11 +3241,11 @@
     },
     {
       "url": "https://tryfeedflow.app/de/neugeborenen-tracker",
-      "title": "Wochenbett-App fürs Neugeborene | Feed Flow!",
+      "title": "Neugeborenen-App: Stillen, Windeln, Schlaf | Feed Flow!",
       "intent": "Für werdende und frisch gebackene Eltern",
       "role": "hub",
       "primaryQueries": [
-        "wochenbett app",
+        "neugeborenen app",
         "neugeborenes tracker",
         "neugeborenes wie oft trinken"
       ],
@@ -6621,12 +6621,14 @@
     {
       "url": "https://tryfeedflow.app/it/alimentazione-latte-artificiale",
       "title": "App biberon e latte artificiale | Feed Flow!",
-      "intent": "Biberon, poppate e salute",
+      "intent": "Latte artificiale e biberon",
       "role": "hub",
       "primaryQueries": [
-        "app biberon",
-        "diario biberon",
-        "app allattamento artificiale"
+        "tracker latte artificiale",
+        "app per segnare i biberon",
+        "timer biberon latte artificiale",
+        "quanto latte artificiale al giorno",
+        "confronto marche latte artificiale"
       ],
       "relatedLinks": [
         "/it/guide/sicurezza-latte-artificiale",
@@ -6637,13 +6639,14 @@
     {
       "url": "https://tryfeedflow.app/it/allattamento-estrazione-latte",
       "title": "App allattamento e registro poppate | Feed Flow!",
-      "intent": "Allattamento, poppate e salute",
+      "intent": "Allattamento, estrazione e alimentazione mista",
       "role": "hub",
       "primaryQueries": [
-        "app allattamento",
-        "diario poppate",
-        "registro poppate",
-        "timer allattamento"
+        "app allattamento al seno timer",
+        "tracker allattamento ed estrazione",
+        "registrare latte estratto e biberon",
+        "alimentazione mista allattamento e latte artificiale",
+        "app per consulente allattamento"
       ],
       "relatedLinks": [
         "/it/alimentazione-latte-artificiale",
@@ -6866,12 +6869,14 @@
     {
       "url": "https://tryfeedflow.app/it/crescita-sviluppo",
       "title": "Percentili e curva di crescita del neonato | Feed Flow!",
-      "intent": "Crescita, poppate e salute",
+      "intent": "Crescita e sviluppo",
       "role": "hub",
       "primaryQueries": [
-        "percentili neonato",
-        "curva di crescita",
-        "crescita neonato"
+        "percentili peso neonato oms",
+        "curva di crescita neonato app",
+        "tracker peso altezza circonferenza cranica",
+        "come leggere i percentili di crescita",
+        "traguardi sviluppo neonato app"
       ],
       "relatedLinks": [
         "/it/guide/percentili-crescita-oms",
@@ -7098,12 +7103,14 @@
     {
       "url": "https://tryfeedflow.app/it/registro-del-sonno",
       "title": "App sonno neonato: pisolini e notti | Feed Flow!",
-      "intent": "Sonno, poppate e salute",
+      "intent": "Registro del sonno",
       "role": "hub",
       "primaryQueries": [
         "app sonno neonato",
-        "diario sonno neonato",
-        "pisolini neonato"
+        "registro pisolini e notti bambino",
+        "tracker sonno e poppate",
+        "come segnare il sonno del neonato",
+        "app per registrare risvegli notturni"
       ],
       "relatedLinks": [
         "/it/tracker-pannolini",
@@ -7150,12 +7157,14 @@
     {
       "url": "https://tryfeedflow.app/it/salute-del-bambino",
       "title": "App salute del neonato e medicine | Feed Flow!",
-      "intent": "Salute e poppate",
+      "intent": "Registro della salute del bambino",
       "role": "hub",
       "primaryQueries": [
-        "salute neonato",
-        "diario medicine neonato",
-        "app salute neonato"
+        "app salute neonato",
+        "registro vaccini bambino",
+        "segnare medicinali neonato",
+        "diario reazioni allergiche bambino",
+        "app per sonno pannolini e poppate"
       ],
       "relatedLinks": [
         "/it/registro-del-sonno",
@@ -7166,12 +7175,14 @@
     {
       "url": "https://tryfeedflow.app/it/solidi-e-allergeni",
       "title": "App svezzamento con lista allergeni | Feed Flow!",
-      "intent": "Svezzamento, poppate e salute",
+      "intent": "Solidi e allergeni",
       "role": "hub",
       "primaryQueries": [
-        "app svezzamento",
-        "diario svezzamento",
-        "lista allergeni svezzamento"
+        "app svezzamento registro alimenti",
+        "tracker allergeni bambino",
+        "diario reazioni allergiche neonato",
+        "introduzione allergeni uovo arachidi",
+        "registro solidi e allergeni"
       ],
       "relatedLinks": [
         "/it/guide/diario-allergeni-reazioni",
@@ -7181,13 +7192,15 @@
     },
     {
       "url": "https://tryfeedflow.app/it/tracker-pannolini",
-      "title": "Registro pannolini del neonato in app | Feed Flow!",
-      "intent": "Pannolini, poppate e salute",
+      "title": "App per i pannolini del neonato | Feed Flow!",
+      "intent": "Tracker dei pannolini",
       "role": "hub",
       "primaryQueries": [
-        "registro pannolini",
-        "diario pannolini",
-        "app pannolini neonato"
+        "app per contare i pannolini del neonato",
+        "quanti pannolini bagnati al giorno neonato",
+        "registro pannolini sporchi e bagnati",
+        "tracker pannolini iphone",
+        "colore delle feci neonato app"
       ],
       "relatedLinks": [
         "/it/registro-del-sonno",
@@ -11348,7 +11361,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/nyfoedt-tracker",
-      "title": "App til nyfødte: mad, bleer og søvn | Feed Flow!",
+      "title": "App til nyfødte: amning, bleer og søvn | Feed Flow!",
       "intent": "Til kommende og nye forældre",
       "role": "hub",
       "primaryQueries": [

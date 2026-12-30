@@ -2853,7 +2853,7 @@
    "eyebrow": "Suivi du tirage, des repas et de la santé",
    "title": "Suivi tire-lait : séances et quantités | Feed Flow!",
    "description": "Suivi du tirage pour iPhone : chronométrez chaque séance, notez la quantité sans écrire, en total ou par côté, à côté de chaque repas. Gratuit à télécharger.",
-   "h1": "Suivi du tire-lait, quantité par quantité",
+   "h1": "Suivi du tire-lait, séance par séance",
    "hero": "Chaque quantité, sans écrire. Ce suivi du tirage chronomètre chaque séance et note la quantité quand vous faites glisser le biberon ou touchez une quantité rapide, en un total ou gauche et droite. Voyez ce que vous avez tiré à côté de ce que bébé a bu.",
    "crumb": "Suivi du tirage",
    "faq_h": "Questions sur le suivi du tirage",
@@ -3466,7 +3466,7 @@
    "slug": "fr/suivi-du-nouveau-ne",
    "eyebrow": "Pour les futurs et jeunes parents",
    "title": "Application de suivi du nouveau-né | Feed Flow!",
-   "description": "Suivi du nouveau-né sur iPhone. Préparez l’app avant la naissance, puis notez tétées, couches et sommeil et partagez la journée en famille. La saisie est gratuite.",
+   "description": "Suivi du nouveau-né sur iPhone. Préparez l’app avant la naissance, notez tétées, couches et sommeil et partagez la journée en famille. La saisie est gratuite.",
    "h1": "Suivi du nouveau-né : tétées, couches et sommeil",
    "hero": "Vous préparez l’arrivée de bébé ? Les premières semaines, les jours se confondent. Notez le repas, la couche et le sommeil, et vous n’avez rien à retenir.",
    "crumb": "Nouveau-né",
@@ -3496,7 +3496,7 @@
      "p": "Choisissez Pas encore né et ajoutez la date prévue. L’écran d’accueil compte les jours. En attendant, choisissez comment vous pensez nourrir bébé, l’apparence de l’app et invitez vos proches. La saisie commence à la naissance."
     },
     {
-     "h": "Quand bébé a-t-il mangé ?",
+     "h": "À quand remonte le dernier repas ?",
      "p": "L’écran d’accueil affiche le dernier repas et ce que vous avez noté aujourd’hui. Vous n’avez pas à vous en souvenir."
     },
     {
@@ -3505,7 +3505,7 @@
     },
     {
      "h": "Vos proches voient la journée",
-     "p": "Invitez votre partenaire, un grand-parent ou une baby-sitter. Vous choisissez ce que chacun peut faire. Chacun note sur son téléphone, via iCloud."
+     "p": "Invitez votre partenaire, un grand-parent ou une baby-sitter. Vous choisissez ce que chacun peut faire. Chacun note depuis son iPhone."
     },
     {
      "h": "Quel côté, et combien de temps",
@@ -3527,7 +3527,7 @@
     },
     {
      "q": "La saisie est-elle gratuite ?",
-     "a": "Oui. La saisie est gratuite, pour toujours, pour chaque type."
+     "a": "Oui. La saisie reste gratuite, quoi que vous notiez."
     },
     {
      "q": "Mon partenaire peut-il aussi noter ?",
@@ -3562,7 +3562,7 @@
     "application suivi nouveau-né",
     "tétées nouveau-né"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

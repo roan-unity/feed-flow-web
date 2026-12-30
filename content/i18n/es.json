@@ -589,7 +589,7 @@
   "share-feeding-log": {
    "slug": "es/compartir-registro-de-tomas",
    "nav": "Compartir el registro",
-   "title": "App del bebé compartida entre papás | Feed Flow!",
+   "title": "App del bebé compartida con tu pareja | Feed Flow!",
    "description": "Comparte un solo registro de tomas del bebé con tu pareja, los abuelos o una niñera. Cada quien registra desde su iPhone. Compartir es gratis, sin límite de cuidadores.",
    "eyebrow": "Registro de tomas compartido",
    "h1": "¿Qué app del bebé pueden usar mi pareja y yo al mismo tiempo?",
@@ -2980,7 +2980,7 @@
    "eyebrow": "Registro de extracción, tomas y salud",
    "title": "Registro de sacaleches: cada extracción | Feed Flow!",
    "description": "Registro de extracción para iPhone: cronometra cada sesión, anota la cantidad sin escribir, en total o por lado, y mírala junto a cada toma. Descarga gratis.",
-   "h1": "Registro del sacaleches y de cada extracción",
+   "h1": "Registro de cada extracción de leche",
    "hero": "Cada cantidad, sin escribir. Este registro de extracción cronometra cada sesión y anota la cantidad cuando arrastras el biberón o tocas una cantidad rápida, en total o por izquierdo y derecho. Mira lo que extrajiste junto a lo que bebió tu bebé.",
    "crumb": "Registro de extracción",
    "faq_h": "Preguntas sobre el registro de extracción",
@@ -3632,7 +3632,7 @@
     },
     {
      "h": "Quien ayuda ve el día",
-     "p": "Invita a tu pareja, a un abuelo o a una niñera. Tú eliges qué puede hacer cada quien. Registran desde su teléfono, con iCloud."
+     "p": "Invita a tu pareja, a un abuelo o a una niñera. Tú eliges qué puede hacer cada quien. Cada quien registra desde su iPhone."
     },
     {
      "h": "Qué pecho, y cuánto tiempo",
@@ -3658,7 +3658,7 @@
     },
     {
      "q": "¿Mi pareja también puede anotar?",
-     "a": "Sí. Invita a tu pareja o a tu familia a registrar al mismo bebé. Es gratis."
+     "a": "Sí. Invita a tu pareja o a tu familia a anotar en el registro del mismo bebé. Es gratis."
     },
     {
      "q": "¿Funciona en mililitros y kilos?",
@@ -3689,7 +3689,7 @@
     "registro del recién nacido",
     "recién nacido cada cuánto come"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

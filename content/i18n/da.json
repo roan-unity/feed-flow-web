@@ -2766,9 +2766,9 @@
   "newborn-tracker": {
    "slug": "da/nyfoedt-tracker",
    "eyebrow": "Til kommende og nye forældre",
-   "title": "App til nyfødte: mad, bleer og søvn | Feed Flow!",
+   "title": "App til nyfødte: amning, bleer og søvn | Feed Flow!",
    "description": "App til nyfødte på iPhone. Sæt den op før fødslen, log måltider, bleer og søvn, og del dagen med familien. Det er gratis at logge.",
-   "h1": "Log for den nyfødte: mad, bleer og søvn",
+   "h1": "Log for den nyfødte: amning, bleer og søvn",
    "hero": "Gør I klar til jeres baby? I de første uger flyder dagene sammen. Log måltidet, bleen og søvnen, så behøver du ikke huske det.",
    "crumb": "Nyfødt",
    "faq_h": "Spørgsmål om appen til nyfødte",
@@ -2783,7 +2783,7 @@
      "alt": "Bleskærmen med knapperne Våd, Beskidt og Begge."
     },
     {
-     "caption": "Søvnen tælles live",
+     "caption": "Se søvntiden løbe",
      "alt": "Natlig søvn med tiden talt live og natten tegnet som en bue."
     },
     {
@@ -2806,7 +2806,7 @@
     },
     {
      "h": "Alle hjælpere ser dagen",
-     "p": "Invitér din partner, en bedsteforælder eller en barnepige. Du vælger, hvad hver især må. De logger på egen telefon via iCloud."
+     "p": "Invitér din partner, en bedsteforælder eller en barnepige. Du vælger, hvad hver især må. Alle logger fra deres egen iPhone."
     },
     {
      "h": "Hvilken side, og hvor længe",
@@ -2832,7 +2832,7 @@
     },
     {
      "q": "Kan min partner også logge?",
-     "a": "Ja. Invitér din partner eller familie til at logge på den samme baby. Det er gratis."
+     "a": "Ja. Invitér din partner eller familie til at logge for den samme baby. Det er gratis."
     },
     {
      "q": "Virker den i milliliter og kilo?",
@@ -2863,7 +2863,7 @@
     "nyfødt log",
     "spædbarn app"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

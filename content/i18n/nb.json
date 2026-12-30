@@ -2789,7 +2789,7 @@
      "alt": "Nattesøvn med tiden talt direkte og natten tegnet som en bue."
     },
     {
-     "caption": "Foreldre og besteforeldre om samme baby",
+     "caption": "Foreldre og besteforeldre følger samme baby",
      "alt": "Familieskjermen med dem som hjelper til med barnet."
     }
    ],
@@ -2808,7 +2808,7 @@
     },
     {
      "h": "Alle som hjelper ser dagen",
-     "p": "Inviter partneren, en besteforelder eller barnevakt. Du velger hva hver enkelt kan gjøre. De loggfører på egen telefon, via iCloud."
+     "p": "Inviter partneren, en besteforelder eller barnevakt. Du velger hva hver enkelt kan gjøre. Alle logger fra sin egen iPhone."
     },
     {
      "h": "Hvilken side, og hvor lenge",
@@ -2865,7 +2865,7 @@
     "ammedagbok",
     "nyfødt logg"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

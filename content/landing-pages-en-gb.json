@@ -172,7 +172,7 @@
     ],
     [
      "/combo-feeding",
-     "Combo feeding"
+     "Mixed feeding"
     ]
    ],
    "crumb": "Pumping tracker",
@@ -843,7 +843,7 @@
     },
     {
      "h": "Everyone who helps sees the day",
-     "p": "Invite your partner, a grandparent or a sitter. You choose what each one can do. They log on their own phone, through iCloud."
+     "p": "Invite your partner, a grandparent or a sitter. You choose what each one can do. Everyone logs from their own iPhone."
     },
     {
      "h": "Which side, and for how long",
@@ -940,7 +940,7 @@
    ],
    "slug": "uk/newborn-tracker",
    "en_slug": "newborn-tracker",
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  ],
  "frames_owed": {

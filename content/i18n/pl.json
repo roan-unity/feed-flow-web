@@ -2772,7 +2772,7 @@
    "hero": "Szykujecie się na dziecko? W pierwszych tygodniach dni się zlewają. Zapisz karmienie, pieluchę i sen, a nie musisz nic pamiętać.",
    "crumb": "Noworodek",
    "faq_h": "Pytania o dziennik noworodka",
-   "article_h": "Zabierz pierwsze tygodnie do pediatry",
+   "article_h": "Pokaż pediatrze pierwsze tygodnie",
    "heroes": [
     {
      "caption": "Która pierś i jak długo",
@@ -2806,7 +2806,7 @@
     },
     {
      "h": "Każdy pomocnik widzi dzień",
-     "p": "Zaproś partnera, dziadków lub opiekunkę. Ty wybierasz, co kto może. Zapisują na swoich telefonach, przez iCloud."
+     "p": "Zaproś partnera, dziadków lub opiekunkę. Ty wybierasz, co kto może. Każdy zapisuje z własnego iPhone’a."
     },
     {
      "h": "Która pierś i jak długo",
@@ -2840,7 +2840,7 @@
     },
     {
      "q": "Czy powie, czy dziecko je wystarczająco?",
-     "a": "Nie. Porządkuje to, co zapisujesz. O karmienie zapytaj pediatrę."
+     "a": "Nie. Porządkuje to, co zapisujesz. W sprawie karmienia zapytaj pediatrę."
     }
    ],
    "related": {
@@ -2863,7 +2863,7 @@
     "dziennik noworodka",
     "karmienie noworodka"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

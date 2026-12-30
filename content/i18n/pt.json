@@ -2833,7 +2833,7 @@
      "alt": "O cartão de amamentação nas análises da Maya: 42 minutos por dia em 3 mamadas por dia, barras dos últimos sete dias divididas em esquerda e direita, acima de uma grade com o horário de cada mamada."
     },
     {
-     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "caption": "Os pais e a avó, no mesmo diário",
      "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
@@ -3170,7 +3170,7 @@
      "alt": "A tela Hoje da Maya com o leite do dia até agora, 4 mamadas no total, e o cartão de Sono: 15 h, 3 períodos de sono hoje, um trecho mais longo de 12 h, e a noite passada das 18:30 às 6:30 em uma barra do dia."
     },
     {
-     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "caption": "Os pais e a avó, no mesmo diário",
      "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
@@ -3243,15 +3243,15 @@
    "slug": "pt/controle-de-fraldas",
    "eyebrow": "Fraldas, mamadas e saúde",
    "title": "Controle de fraldas: molhada ou suja em um toque | Feed Flow",
-   "description": "Controle de fraldas do bebê para iPhone: registre molhada, suja, ambos ou seca em um toque, com cor, textura ou foto se quiser, e veja a contagem da semana.",
+   "description": "Controle de fraldas do bebê para iPhone: registre molhada, suja, as duas ou seca em um toque, com cor, textura ou foto se quiser, e veja a contagem da semana.",
    "h1": "Controle de fraldas do bebê: molhada ou suja, um toque",
-   "hero": "Fraldas em um toque. Molhada, suja, ambos ou seca, e quando um cocô parece diferente, toque em Mais opções para adicionar a cor, a textura ou uma foto. A contagem da semana está lá quando você quiser.",
+   "hero": "Fraldas em um toque. Molhada, suja, as duas ou seca, e quando um cocô parece diferente, toque em Mais opções para adicionar a cor, a textura ou uma foto. A contagem da semana está lá quando você quiser.",
    "crumb": "Controle de fraldas",
    "faq_h": "Perguntas sobre o controle de fraldas do bebê",
    "article_h": "Mais sobre o controle de fraldas do bebê",
    "heroes": [
     {
-     "caption": "Molhada, suja, ambos ou seca",
+     "caption": "Molhada, suja, as duas ou seca",
      "alt": "Controle de fraldas do bebê: a janela da fralda aberta sobre Hoje com os botões Molhada, Suja e Ambos, um botão Seca, a linha Um toque salva agora e uma linha de Mais opções."
     },
     {
@@ -3263,7 +3263,7 @@
      "alt": "O cartão de Fraldas em Bebê, aba Saúde da Maya: hoje 4 molhadas e 1 suja, nos últimos 7 dias 43 molhadas e 12 sujas, e um gráfico de 7 dias de fraldas molhadas e sujas por dia sobre uma fileira de cores de cocô."
     },
     {
-     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "caption": "Os pais e a avó, no mesmo diário",
      "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
@@ -3524,7 +3524,7 @@
      "alt": "Cronômetro de amamentação com um anel para cada lado: 06:32 em Esquerda, 04:10 em Direita, um total de 10:42, e os botões Pausar e Concluir amamentação."
     },
     {
-     "caption": "Molhada, suja, ambos ou seca",
+     "caption": "Molhada, suja, as duas ou seca",
      "alt": "Controle de fraldas do bebê: a janela da fralda aberta sobre Hoje com os botões Molhada, Suja e Ambos, um botão Seca, a linha Um toque salva agora e uma linha de Mais opções."
     },
     {
@@ -3532,7 +3532,7 @@
      "alt": "Registro de sono do bebê à noite: Tempo dormindo 1 h 32 min contando desde as 19:58, a noite desenhada como um arco, e os botões Acordou e Encerrar noite."
     },
     {
-     "caption": "Os pais e um dos avós, cuidando do mesmo bebê",
+     "caption": "Os pais e a avó, no mesmo diário",
      "alt": "A tela Família da Maya com três cuidadores: Alex e Anna como pais, Ingrid como avó com acesso de Registrar e ver, as mamadas que Alex e Anna registraram esta semana e um botão Convidar outra pessoa."
     }
    ],
@@ -3551,7 +3551,7 @@
     },
     {
      "h": "Quem ajuda vê o dia",
-     "p": "Convide seu parceiro, um avô ou a babá. Você escolhe o que cada um pode fazer. Cada um registra no próprio telefone, pelo iCloud."
+     "p": "Convide seu parceiro, um avô ou a babá. Você escolhe o que cada um pode fazer. Cada um registra do próprio iPhone."
     },
     {
      "h": "Qual lado, e por quanto tempo",
@@ -3559,7 +3559,7 @@
     },
     {
      "h": "Sonecas e noites juntas",
-     "p": "Toque em Iniciar quando o bebê dormir e em Acordado quando ele acordar. Você também pode adicionar um sono depois."
+     "p": "Toque em Iniciar quando o bebê dormir e em Acordou quando ele acordar. Você também pode adicionar um sono depois."
     }
    ],
    "faqs": [
@@ -3577,7 +3577,7 @@
     },
     {
      "q": "Meu parceiro também pode registrar?",
-     "a": "Sim. Convide seu parceiro ou a família para registrar o mesmo bebê. É grátis."
+     "a": "Sim. Convide seu parceiro ou a família para registrar no diário do mesmo bebê. É grátis."
     },
     {
      "q": "Funciona em mililitros e quilos?",
@@ -3608,7 +3608,7 @@
     "rotina recém nascido",
     "recém nascido mama de quanto em quanto tempo"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

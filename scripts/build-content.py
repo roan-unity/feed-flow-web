@@ -720,6 +720,7 @@ for _page in _UK_ENGINE:
 
 import landing_pages as _landing
 _landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES}, LANG_BUILDS)
+_landing.link_newborn()
 
 query_map = {
     "guides/should-you-use-a-feeding-tracker": ["should I use a baby feeding tracker", "do I need a baby tracker app", "feeding tracker anxiety", "is tracking baby feeds necessary"],

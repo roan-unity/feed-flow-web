@@ -2852,11 +2852,11 @@
     },
     {
      "h": "Iedereen die helpt ziet de dag",
-     "p": "Nodig je partner, een grootouder of oppas uit. Jij kiest wat ieder mag. Zij noteren op hun eigen telefoon, via iCloud."
+     "p": "Nodig je partner, een grootouder of oppas uit. Jij kiest wat ieder mag. Iedereen logt vanaf de eigen iPhone."
     },
     {
      "h": "Welke kant, en hoe lang",
-     "p": "Time een borstvoeding links, rechts of beide. Pauzeer wanneer nodig."
+     "p": "Houd bij hoe lang je links, rechts of aan beide kanten voedt. Pauzeer wanneer nodig."
     },
     {
      "h": "Dutjes en nachten samen",
@@ -2909,7 +2909,7 @@
     "pasgeborene bijhouden",
     "babydagboek"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

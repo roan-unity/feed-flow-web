@@ -2779,15 +2779,15 @@
      "alt": "Amningstimer med en ring för varje sida och knappar för paus och avslut."
     },
     {
-     "caption": "Blöt, smutsig eller båda",
-     "alt": "Blöjskärmen med knapparna Blöt, Smutsig och Båda."
+     "caption": "Blöt, bajs eller båda",
+     "alt": "Blöjskärmen med knapparna Blöt, Bajs och Båda."
     },
     {
      "caption": "Sömntiden räknas live",
      "alt": "Nattsömn med tiden räknad live och natten ritad som en båge."
     },
     {
-     "caption": "Föräldrar och farföräldrar kring samma bebis",
+     "caption": "Föräldrar och en mormor eller farmor kring samma bebis",
      "alt": "Familjeskärmen med dem som hjälper till med barnet."
     }
    ],
@@ -2801,12 +2801,12 @@
      "p": "Startskärmen visar senaste måltiden och det du loggat i dag. Du behöver inte komma ihåg det."
     },
     {
-     "h": "Blöt eller smutsig, ett tryck",
-     "p": "Öppna Blöja och tryck på blöt, smutsig eller båda. I dag visar antalet. Lägg till färg och kommentar om du vill."
+     "h": "Blöt eller bajs, ett tryck",
+     "p": "Öppna Blöja och tryck på blöt, bajs eller båda. I dag visar antalet. Lägg till färg och kommentar om du vill."
     },
     {
      "h": "Alla som hjälper ser dagen",
-     "p": "Bjud in din partner, mor- eller farförälder eller barnvakt. Du väljer vad var och en får göra. De loggar på sin egen telefon via iCloud."
+     "p": "Bjud in din partner, mor- eller farförälder eller barnvakt. Du väljer vad var och en får göra. Alla loggar från sin egen iPhone."
     },
     {
      "h": "Vilken sida och hur länge",
@@ -2863,7 +2863,7 @@
     "nyfödd logg",
     "amningslogg"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {

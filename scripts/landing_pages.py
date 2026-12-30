@@ -161,39 +161,18 @@ STYLE = ("<style>.lp-shot-row.lp-n4{grid-template-columns:repeat(4,minmax(0,1fr)
          "@media(max-width:760px){.lp-related .resource-grid.lp-r4{grid-template-columns:1fr}.lp-family figure{max-width:320px}}</style>")
 
 
-def keep_slides(old, new):
-    """The store slides (screens/landing/p4/) were put into some built pages by hand (commits 04341e76, cdb6189a).
-    A rebuild carries them over: the slide row, its style, the share images and the JSON-LD screenshots."""
-    if "/screens/landing/p4/" not in old:
-        return new
-    for pat in (r'<section class="lp-shots".*?</section>', r'<style>\.lp-shot-row.*?</style>',
-                r'<meta property="og:image" content="[^"]*">', r'<meta property="og:image:alt" content="[^"]*">',
-                r'<meta name="twitter:image" content="[^"]*">', r'<meta name="twitter:image:alt" content="[^"]*">'):
-        m = re.search(pat, old, re.S)
-        if m:
-            new = re.sub(pat, lambda _: m.group(0), new, count=1, flags=re.S)
-    ld = r'(<script type="application/ld\+json">)(.*?)(</script>)'
-    a, b = re.search(ld, old, re.S), re.search(ld, new, re.S)
-    shots = next((n["screenshot"] for n in json.loads(a.group(2))["@graph"] if "screenshot" in n), None)
-    if shots:
-        graph = json.loads(b.group(2))
-        was = {n.get("@type"): n for n in json.loads(a.group(2))["@graph"]}
-        for node in graph["@graph"]:
-            if "screenshot" in node:
-                node["screenshot"] = shots
-            if "/screens/landing/p4/" in str(was.get(node.get("@type"), {}).get("image", "")):
-                node["image"] = was[node["@type"]]["image"]
-        new = new[:b.start(2)] + json.dumps(graph, ensure_ascii=False).replace("</", "<\\/") + new[b.end(2):]
-    return new
+STYLE_SLIDES = ("<style>.lp-shot-row.lp-n8{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;max-width:1100px;padding:4px 4px 16px;scrollbar-width:thin}"
+                ".lp-shot-row.lp-n8>li{flex:0 0 250px;scroll-snap-align:start}@media(max-width:760px){.lp-shot-row.lp-n8{padding:4px 20px 10px;margin-inline:-20px}.lp-shot-row.lp-n8>li{flex:0 0 62%}}")
 
 
-# Read at import, before build-content writes anything: the engine renders some of these pages first and would lose the slides.
-_BEFORE = {p: t for p in ROOT.rglob("*.html") if "node_modules" not in p.parts
-           for t in [p.read_text(encoding="utf-8")] if "/screens/landing/p4/" in t}
-
-
-def write_page(out, html):
-    out.write_text(keep_slides(_BEFORE.get(out, ""), html), encoding="utf-8")
+def slide_row(slides):
+    """The composed store slides of one page and language (content/landing-pages.json, "slides"); the slides carry their own captions."""
+    items = "".join(
+        f'<li><figure class="lp-shot"><div class="lp-frame"><img src="{f["img"]}-430.webp" srcset="{f["img"]}-430.webp 430w, {f["img"]}-860.webp 860w" '
+        f'sizes="(max-width: 760px) 62vw, 250px" width="430" height="932" {"fetchpriority=\"high\"" if i == 0 else "loading=\"lazy\""} decoding="async" '
+        f'alt="{escape(f["alt"], quote=True)}"></div></figure></li>' for i, f in enumerate(slides["frames"]))
+    dots = '<span class="on"></span>' + "<span></span>" * (len(slides["frames"]) - 1)
+    return f'<ul class="lp-shot-row lp-n{len(slides["frames"])}">{items}</ul><div class="lp-dots" aria-hidden="true">{dots}</div>'
 
 
 def langs_of(lang, data):
@@ -236,6 +215,10 @@ def render(page, h, lang="en", ui=None):
     link = store_link((en_slug + ui.get("ct_suffix", "")) if lang == "en" else f"{en_slug}-{lang}", h["ppid"].get(en_slug, ""))
     btn = lambda: f'<a class="btn btn-primary" href="{link}" data-keep-ct>{h["icon"]("apple", "apple")}{t["download"]}</a>'
     shots, shown = shot_row(page)
+    slides = None if ui.get("html_lang") else page.get("slides", {}).get(lang)
+    style = STYLE
+    if slides:
+        shots, style = slide_row(slides), STYLE.replace("<style>", STYLE_SLIDES)
     hero_img = shown[0]["img"] if shown else None
     crumb = page.get("crumb", page["eyebrow"])
     schema_page = {"slug": slug, "title": page["title"], "description": page["description"], "image": (hero_img + "-720.webp") if hero_img else "/og.png",
@@ -244,12 +227,16 @@ def render(page, h, lang="en", ui=None):
         schema_page["lang"] = ui["html_lang"]
     if lang != "en":
         schema_page.update(lang=lang, ui=lang, lang_page=lang, translation_of=en_slug)
+    if page.get("slides", {}).get(lang) and not ui.get("html_lang"):
+        schema_page["image"] = page["slides"][lang]["frames"][0]["img"] + "-860.webp"
     graph = json.loads(h["schema"](schema_page))
     graph["@graph"].append(app_node(page, url, shown, ui.get("html_lang", lang), **({"offer": ui["offer"]} if ui["offer"] else {})))
     schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
     has_og = (ROOT / "screens" / "landing" / f"og-{en_slug}.jpg").exists()
     og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg" if has_og else "https://tryfeedflow.app/og.png"
     og_alt = escape(ui["og_alt"].format(h1=page["h1"]), quote=True)
+    if slides:
+        og_img, og_alt = "https://tryfeedflow.app" + slides["og"], escape(slides["og_alt"], quote=True)
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
         for i, b in enumerate(page["benefits"]))
@@ -277,7 +264,7 @@ def render(page, h, lang="en", ui=None):
 {h["head_scripts"]}
 <link rel="icon" href="{h["favicon"]}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{ui.get("locale", t["locale"])}"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{og_alt}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_img}"><meta name="twitter:image:alt" content="{og_alt}">{STYLE}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_img}"><meta name="twitter:image:alt" content="{og_alt}">{style}
 <script type="application/ld+json">{schema_json}</script></head><body class="lp-page"><a class="skip-link" href="#main">{t['skip']}</a>{header}
 {page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{ui["home"]}">{ui["name"]}</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
 <section class="lp-shots" aria-label="{escape(ui["screens"], quote=True)}"><div class="wrap">{shots}</div></section>
@@ -352,6 +339,39 @@ def extend_lang(lang, pages):
     return queries
 
 
+def link_newborn():
+    """The newborn page is reached from the guides index and the nursing, diaper and sharing pages of its own language."""
+    data = _landing_data()
+    newborn = next(p for p in data["pages"] if p["slug"] == "newborn-tracker")
+    gb = {p["en_slug"]: p for p in json.loads((ROOT / "content" / "landing-pages-en-gb.json").read_text(encoding="utf-8"))["pages"]}
+    groups = [(["resources", "nursing-tracker", "diaper-tracker", "share-feeding-log"], "newborn-tracker", newborn["crumb"], "Explore", newborn["crumb"]),
+              ([gb["nursing-tracker"]["slug"], gb["diaper-tracker"]["slug"], "uk/share-feeding-log"], gb["newborn-tracker"]["slug"], gb["newborn-tracker"]["crumb"], "Explore", gb["newborn-tracker"]["crumb"])]
+    for lang in newborn["extra_langs"] + list(i18n.LANDING_LANGS):
+        table = i18n.load(lang)
+        slugs = {k: v["slug"] for k, v in table["pages"].items()}
+        page = table["landing"]["newborn-tracker"]
+        groups.append(([lang_config.get(lang)["guides"]["slug"], slugs["breastfeeding-pumping"], slugs["diaper-tracker"], slugs["share-feeding-log"]],
+                       page["slug"], page["crumb"], None, page["title"].rsplit(" | ", 1)[0]))
+    for sources, target, label, tag, headline in groups:
+        for source in sources:
+            path = ROOT / (source + ".html")
+            text = path.read_text(encoding="utf-8")
+            if f'class="resource-card" href="/{target}"' in text:
+                continue
+            found = re.search(r'<span class="tag">([^<]*)</span>', text[text.find('class="related-section'):]) if 'class="related-section' in text else None
+            card = (f'<a class="resource-card" href="/{target}"><span class="tag">{tag or (found.group(1) if found else escape(label))}</span><h3>{escape(label if tag or found else headline)}</h3>'
+                    '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>')
+            at = text.find('class="related-section')
+            at = text.find('<div class="resource-grid', at if at != -1 else text.find("<main"))
+            if at == -1:
+                sys.exit(f"newborn link: no card grid on {source}")
+            at = text.index(">", at) + 1
+            text = text[:at] + card + text[at:]
+            if source in ("nursing-tracker", "diaper-tracker") or "lp-page" in text:
+                text = text.replace('<div class="resource-grid">' + card, '<div class="resource-grid lp-r4">' + card)
+            path.write_text(text, encoding="utf-8")
+
+
 def build(helpers, existing, lang_builds=None):
     """Write every landing page. existing: slug -> the generated page dict (for hreflang), if there is one.
     lang_builds: language -> its engine pages (build-content.LANG_BUILDS), for the translated landing pages."""
@@ -373,7 +393,7 @@ def build(helpers, existing, lang_builds=None):
         out = ROOT / (slug + ".html")
         us_hreflang[slug], us_twins[slug] = hreflang, old.get("twins")
         article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
-        write_page(out, render(page, dict(helpers, hreflang=hreflang, article=article)))
+        out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
     for lang, pages in lang_builds.items():
@@ -406,7 +426,7 @@ def build(helpers, existing, lang_builds=None):
             page = localize(en, lang, tr, link_map)
             out = ROOT / (tr["slug"] + ".html")
             out.parent.mkdir(parents=True, exist_ok=True)
-            write_page(out, render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui))
+            out.write_text(render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui), encoding="utf-8")
             written.append(tr["slug"])
             print(f"Built landing {out.relative_to(ROOT)}")
     import landing_uk
@@ -429,7 +449,7 @@ def build(helpers, existing, lang_builds=None):
     lines = llms.read_text(encoding="utf-8").split("\n")
     for p in data["pages"]:
         if not any(l.endswith(f"tryfeedflow.app/{p['slug']}") for l in lines):
-            at = next(i for i, l in enumerate(lines) if l.startswith("- Formula feeding and brands:")) + 1
+            at = next((i for i, l in enumerate(lines) if l.startswith("- Formula feeding and brands:")), len(lines) - 1) + 1
             lines.insert(at, f"- {p['title'].rsplit(' | ', 1)[0]}: https://tryfeedflow.app/{p['slug']}")
     lines = [l for l in lines if not any(l.endswith(f"tryfeedflow.app/{old_slug}") for old_slug in EN_MOVED)]
     llms.write_text("\n".join(lines), encoding="utf-8")

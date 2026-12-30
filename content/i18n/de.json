@@ -2795,9 +2795,9 @@
   "nursing-tracker": {
    "slug": "de/still-tracker",
    "eyebrow": "Still-Tracker, Mahlzeiten und Gesundheit",
-   "title": "Stillen-Tracker und Stillprotokoll mit Timer | Feed Flow!",
+   "title": "Still-Tracker und Stillprotokoll mit Timer | Feed Flow!",
    "description": "Still-Tracker fürs iPhone: Miss die Dauer jeder Stillmahlzeit mit einem Tipp, erfasse links und rechts, wenn du magst, und pausiere nach Bedarf. Gratis laden.",
-   "h1": "Stillen-Tracker mit Ein-Tipp-Timer",
+   "h1": "Still-Tracker mit Ein-Tipp-Timer",
    "hero": "Welche Seite, und wie lange. Dieser Still-Tracker misst jede Stillmahlzeit mit einem Tipp, und du tippst auf Pausieren, wenn dein Baby eine Pause macht. Erfasse links und rechts, wenn du magst, oder nur die Mahlzeit. Minuten und Mahlzeiten stehen in einem Zeitverlauf mit Schlaf und Windeln.",
    "crumb": "Still-Tracker",
    "faq_h": "Fragen zum Still-Tracker",
@@ -2880,9 +2880,9 @@
   "pumping-tracker": {
    "slug": "de/abpump-tracker",
    "eyebrow": "Abpump-Tracker, Mahlzeiten und Gesundheit",
-   "title": "Abpumpen-Tracker: Protokoll für Muttermilch | Feed Flow!",
+   "title": "Abpump-Tracker: Protokoll für Muttermilch | Feed Flow!",
    "description": "Abpump-Tracker fürs iPhone: Miss die Dauer jeder Sitzung, erfasse die Menge ohne Eintippen, gesamt oder links und rechts, und sieh sie neben jeder Mahlzeit.",
-   "h1": "Abpumpen-Tracker für jede Sitzung und Menge",
+   "h1": "Abpump-Tracker für jede Sitzung und Menge",
    "hero": "Die Menge, ohne Eintippen. Dieser Abpump-Tracker misst jede Sitzung und erfasst die Menge, wenn du das Fläschchen ziehst oder auf eine Schnellmenge tippst, gesamt oder links und rechts. Sieh, was du abgepumpt hast, neben dem, was dein Baby getrunken hat.",
    "crumb": "Abpump-Tracker",
    "faq_h": "Fragen zum Abpump-Tracker",
@@ -3494,12 +3494,12 @@
   "newborn-tracker": {
    "slug": "de/neugeborenen-tracker",
    "eyebrow": "Für werdende und frisch gebackene Eltern",
-   "title": "Wochenbett-App fürs Neugeborene | Feed Flow!",
-   "description": "Wochenbett-App für das iPhone. Richte sie vor der Geburt ein, erfasse dann Mahlzeiten, Windeln und Schlaf und teile den Tag mit der Familie. Erfassen ist kostenlos.",
+   "title": "Neugeborenen-App: Stillen, Windeln, Schlaf | Feed Flow!",
+   "description": "Neugeborenen-App für das iPhone. Vor der Geburt einrichten, dann Mahlzeiten, Windeln und Schlaf erfassen und mit der Familie teilen. Erfassen ist kostenlos.",
    "h1": "Tracker fürs Neugeborene: Stillen, Windeln, Schlaf",
    "hero": "Ihr bereitet euch auf euer Baby vor? In den ersten Wochen verschwimmen die Tage. Erfasse die Mahlzeit, die Windel und den Schlaf, und du musst dir nichts merken.",
    "crumb": "Neugeborenes",
-   "faq_h": "Fragen zur Wochenbett-App",
+   "faq_h": "Fragen zur Neugeborenen-App",
    "article_h": "Nimm die ersten Wochen mit zur Kinderarztpraxis",
    "heroes": [
     {
@@ -3534,7 +3534,7 @@
     },
     {
      "h": "Alle, die helfen, sehen den Tag",
-     "p": "Lade Partner, Großeltern oder Babysitter ein. Du legst fest, was jede Person darf. Sie erfassen auf dem eigenen Handy, über iCloud."
+     "p": "Lade Partner, Großeltern oder Babysitter ein. Du legst fest, was jede Person darf. Alle tragen vom eigenen iPhone ein."
     },
     {
      "h": "Welche Seite, und wie lange",
@@ -3560,7 +3560,7 @@
     },
     {
      "q": "Kann mein Partner auch eintragen?",
-     "a": "Ja. Lade Partner oder Familie ein, für dasselbe Baby zu erfassen. Das ist kostenlos."
+     "a": "Ja. Lade Partner oder Familie ein, beim selben Baby mit einzutragen. Das ist kostenlos."
     },
     {
      "q": "Geht es in Millilitern und Kilogramm?",
@@ -3572,7 +3572,7 @@
     }
    ],
    "related": {
-    "/nursing-tracker": "Stillen-Tracker",
+    "/nursing-tracker": "Still-Tracker",
     "/diaper-tracker": "Windel-Tracker",
     "/share-feeding-log": "Geteiltes Protokoll",
     "/baby-report": "Baby-Bericht"
@@ -3587,11 +3587,11 @@
    },
    "family_alt": "",
    "queries": [
-    "wochenbett app",
+    "neugeborenen app",
     "neugeborenes tracker",
     "neugeborenes wie oft trinken"
    ],
-   "src": "ddc4fdacd0"
+   "src": "1d757ed8b2"
   }
  },
  "landing_ui": {
