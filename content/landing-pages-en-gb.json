@@ -203,7 +203,7 @@
     {
      "img": "/screens/landing/formula-1",
      "caption": "How long the bottle has been out, and the amount taken",
-     "alt": "Formula feeding tracker on iPhone: a live bottle with the countdown ring at 25:51, the start and end of the window, the amount taken and the amount left, and the Log and keep bottle and Log and finish buttons."
+     "alt": "Formula feeding tracker on iPhone: a live bottle with the countdown ring at 39:52, the start and end of the window, the amount taken and the amount left, and the Log and keep bottle and Log and finish buttons."
     },
     {
      "img": "/screens/landing/formula-2",
@@ -289,7 +289,7 @@
    ],
    "faq_h": "Questions about the formula feeding tracker",
    "en_slug": "formula-feeding",
-   "src": "3bc4d927aa"
+   "src": "fb25b2650b"
   },
   {
    "slug": "uk/weaning-tracker",
