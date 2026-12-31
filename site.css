@@ -992,3 +992,19 @@ html[data-theme="dark"] { --bar-track: #5a7d89; --gp-line: #9fb6bc; --gp-band: r
 .lp-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border); background: var(--chip-bg); color: var(--ink); font-size: 18px; cursor: pointer; }
 .lp-arrows button:disabled { opacity: .4; cursor: default; }
 @media (max-width: 760px) { .lp-arrows { display: none; } }
+
+/* When to get help, first in every guide: the note style, two links open, the rest folded (native details, no script). */
+.article-body .help-note { margin-top: 0; padding: 18px 20px 8px; }
+.article-body .help-note h2 { margin-bottom: 8px; font-size: 22px; }
+.article-body .help-note p { color: var(--ink); font-size: 16px; line-height: 1.55; }
+.article-body .help-note p + p { margin-top: 10px; }
+.article-body .help-note ul { gap: 8px; margin-top: 10px; padding-left: 20px; font-size: 16px; line-height: 1.5; }
+.article-body .help-note details { margin-top: 12px; border-top: 1px solid var(--border); }
+.article-body .help-note summary { position: relative; display: flex; align-items: center; min-height: 48px; padding-right: 24px; color: var(--ink); font-size: 15px; font-weight: 700; line-height: 1.4; cursor: pointer; list-style: none; }
+.article-body .help-note summary::-webkit-details-marker { display: none; }
+.article-body .help-note summary::after { content: "+"; position: absolute; right: 2px; color: var(--accent); font-size: 24px; font-weight: 400; }
+.article-body .help-note details[open] summary::after { content: "−"; }
+.article-body .help-note details p { margin-top: 12px; font-weight: 650; }
+.article-body .help-note details summary + p { margin-top: 6px; }
+.article-body .help-note details ul { margin-top: 6px; }
+.article-body .help-note details ul:last-child { padding-bottom: 14px; }

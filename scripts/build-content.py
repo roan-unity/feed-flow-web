@@ -568,7 +568,9 @@ for _slug in ("flowcast", "questions", "combo-feeding", "bottle-countdown", "fre
 SOURCES_NOTE = "We name and link to these organizations so you can check the facts yourself. They have not reviewed, approved or endorsed Feed Flow, and we are not connected to them. Links to CDC, HHS or other US government pages do not imply endorsement by CDC, ATSDR, HHS or the United States Government of Feed Flow, our company or our products."
 
 # One block, word for word the same in every English guide: our own text, no sign and no figure from a source. Only the linked pages differ. Text and rule: change both only together.
-HELP_TEXT = "This guide is for keeping a record. It cannot tell you whether your baby is well. If you think your baby may be in danger, call 911 (999 in the UK) now. If you are worried, call your baby's doctor; you do not need a reason from a list. These pages from the health sources say which signs mean call now, and which mean go to the emergency room:"
+HELP_TEXT = "This guide is for keeping a record. It cannot tell you whether your baby is well. If you think your baby may be in danger, call 911 (999 in the UK) now. If you are worried, call your baby's doctor; you do not need a reason from a list."
+HELP_LINE = "These pages say which signs mean call now, and which mean go to the emergency room:"
+HELP_FIRST = ("ems", "nhsurgent")  # always visible, in this order; the rest is folded, grouped by source
 HELP_PAGES = {
     "bloodin": ("American Academy of Pediatrics (AAP)", "blood in stools (symptom checker)", "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"),
     "bfq": ("American Academy of Pediatrics (AAP)", "breastfeeding questions (symptom checker)", "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions"),
@@ -634,8 +636,24 @@ GUIDE_HELP = {
 
 
 def help_block(slug):
-    rows = "".join(f'<li>{org}: <a href="{escape(url, quote=True)}" target="_blank" rel="noopener">{escape(topic, quote=False)}</a></li>' for org, topic, url in (HELP_PAGES[key] for key in GUIDE_HELP[slug].split()))
-    return f'<section id="when-to-get-help"><h2>When to get help</h2><p>{escape(HELP_TEXT, quote=False)}</p><ul>{rows}</ul></section>'
+    keys = GUIDE_HELP[slug].split()
+    missing = [key for key in HELP_FIRST if key not in keys]
+    if missing:
+        raise SystemExit(f"{slug}: the help block lacks {missing}")
+
+    def link(key):
+        _, topic, url = HELP_PAGES[key]
+        return f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener">{escape(topic, quote=False)}</a>'
+
+    first = "".join(f"<li>{HELP_PAGES[key][0]}: {link(key)}</li>" for key in HELP_FIRST)
+    groups = {}
+    for key in keys:
+        if key not in HELP_FIRST:
+            groups.setdefault(HELP_PAGES[key][0], []).append(key)
+    more = "".join(f'<p>{org}</p><ul>{"".join(f"<li>{link(key)}</li>" for key in group)}</ul>' for org, group in groups.items())
+    more = f"<details><summary>More pages from the health sources</summary>{more}</details>" if more else ""
+    return (f'<section id="when-to-get-help"><div class="note help-note"><h2>When to get help</h2><p>{escape(HELP_TEXT, quote=False)}</p>'
+            f'<p>{escape(HELP_LINE, quote=False)}</p><ul>{first}</ul>{more}</div></section>')
 
 
 def render(page):
