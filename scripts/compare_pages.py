@@ -112,7 +112,7 @@ NIGHP = vs("baby-tracker-nighp", "Baby Tracker (Nighp)", "Baby Tracker alternati
     BOTH_STD + ["export a PDF report for a doctor"],
     ["you want the broadest all-in-one logger, including a body temperature log", "you want widgets, an Apple Watch app or Siri logging", "you want on-device timing cues for the next nap or feed", "you need Android"],
     ["you formula feed, pump or combo feed and want every bottle to count down on your Lock Screen", "you want vitamin D from drops and formula added up for you", "you want a night kept as one sleep, with allergens and reactions next to feeds", "you want logging free of ads, with your data in your own iCloud"],
-    alt_faqs("Baby Tracker by Nighp", ["Both log feeds, sleep and diapers. Baby Tracker is a broad all-in-one logger with an Android app. Feed Flow is a calm baby tracker, with a free Lock Screen bottle countdown, an allergen journey and vitamin D tracking. If you need Android, a watch app or widgets today, Baby Tracker fits better.",
+    alt_faqs("Baby Tracker by Nighp", ["Both log feeds, sleep and diapers. Baby Tracker is a broad all-in-one logger with an Android app. Feed Flow is a calm baby tracker, with a free Lock Screen bottle countdown, an allergen journey and, with Premium, vitamin D tracking. If you need Android, a watch app or widgets today, Baby Tracker fits better.",
      ("How is Feed Flow different from Baby Tracker?", "Baby Tracker is an all-in-one logger with an Android app and, per its listing, widgets and an Apple Watch app. Feed Flow is an iPhone only baby tracker, with a countdown on every prepared bottle, the allergen journey and vitamin D tracking.")]),
     "Baby Tracker (Nighp) alternative? Feed Flow vs Baby Tracker: an all-in-one logger and a calm baby tracker. The core differences, honestly.",
     title="Baby Tracker Alternative? Feed Flow vs Baby Tracker (Nighp)")
@@ -124,7 +124,7 @@ NARA = vs("nara-baby", "Nara Baby", "Nara Baby alternative? Feed Flow or Nara Ba
     BOTH_STD + ["have a breastfeeding and pumping timer, a solids log and a vaccine and medicine record"],
     ["you want pregnancy and postpartum tracking for yourself too", "you want an Apple Watch app, or routines such as tummy time and baths", "you want wake windows and nap routines", "you need Android"],
     ["bottles are the stress point and you want a countdown on every prepared bottle", "you want allergens, reactions and vitamin D next to feeds", "you want the night as one sleep with wakings and a doctor-ready PDF report", "you want your data in your own iCloud, with no ads"],
-    alt_faqs("Nara Baby", ["Both log feeds, sleep and diapers. Nara also covers pregnancy and postpartum and has Android and Apple Watch apps. Feed Flow is a calm baby tracker, with a free bottle countdown, the allergen journey and vitamin D tracking. If you need those extras, keep Nara.",
+    alt_faqs("Nara Baby", ["Both log feeds, sleep and diapers. Nara also covers pregnancy and postpartum and has Android and Apple Watch apps. Feed Flow is a calm baby tracker, with a free bottle countdown, the allergen journey and, with Premium, vitamin D tracking. If you need those extras, keep Nara.",
      ("How is Feed Flow different from Nara Baby?", "Nara is a calm all-in-one tracker that also looks after the parent. Feed Flow is an iPhone only baby tracker, with the Lock Screen countdown on every prepared bottle, a stool color record and a night kept as one sleep.")]),
     "Nara Baby alternative? Feed Flow vs Nara Baby: an all-in-one tracker and a calm baby tracker. The core differences, honestly.")
 
@@ -134,7 +134,7 @@ DAYBOOK = vs("baby-daybook", "Baby Daybook", "Baby Daybook alternative? Feed Flo
      "Feed Flow is a calm baby tracker for feeding, sleep, diapers, growth and health in the same timeline, on iPhone, with fewer settings on purpose."],
     BOTH_STD + ["show growth against WHO standards", "export a report for a doctor"],
     ["you want to customize every activity you log, including potty training and teething", "you want sleep predictions, widgets or an Apple Watch app", "you need Android"],
-    ["you want a calm baby tracker", "you want a free bottle countdown and vitamin D from formula counted for you", "you want the night kept as one sleep with its wakings", "you want your data in your own iCloud, with no ads"],
+    ["you want a calm baby tracker", "you want a free bottle countdown and, with Premium, vitamin D from formula counted for you", "you want the night kept as one sleep with its wakings", "you want your data in your own iCloud, with no ads"],
     alt_faqs("Baby Daybook", ["Both log feeds, sleep and diapers. Baby Daybook does more customizing and adds predictions, widgets and Android. Feed Flow is a simpler baby tracker, on purpose. If you want custom activities or a watch app, keep Baby Daybook.",
      ("Is Feed Flow simpler than Baby Daybook?", "Yes, on purpose: it is a baby tracker, with sleep, diapers, growth and health in one timeline and few settings. If you want custom activities, Baby Daybook does more.")]),
     "Baby Daybook alternative? Feed Flow vs Baby Daybook: a configurable all-in-one tracker and a calm baby tracker. The core differences, honestly.")

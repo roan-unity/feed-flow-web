@@ -6,7 +6,7 @@ that is not live. The questions hub is generated from content/questions.json (ex
 
 HEALTH_IMG = {
     "image": "/screens/how/health-360.webp", "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x", "width": 360, "height": 783,
-    "alt": "Feed Flow's Baby screen on the Health tab, with the 'How is Theo now?' card and the allergen journey.",
+    "alt": "Feed Flow's Baby screen on the Health tab for Maya, with sick spells, medicine and vaccines, and diaper counts.",
 }
 ARROW = '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>'
 

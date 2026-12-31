@@ -147,7 +147,7 @@ PAGES = [
         "faqs": [
             ("When does FlowCast start predicting the next feed?", "After about four days of feeding history, FlowCast can begin showing likely windows from your baby's own logged rhythm. More consistent history gives it a clearer basis."),
             ("Can FlowCast notify me before the next feed?", "Yes. Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a quiet reminder before the next window. It stays silent overnight. It is a planning nudge, not an alarm you need to follow."),
-            ("Is FlowCast free?", "Logging is free, and so is the next feed window on Home once your baby's rhythm is learned. The rest of the day ahead, the 7-day forecast and the likely amounts are part of Premium. Current options are shown in the App Store."),
+            ("Is FlowCast free?", "Logging is free. The next feed window on Home, the rest of the day ahead, the 7-day forecast and the likely amounts are part of Premium. Current options are shown in the App Store."),
             ("Should I feed my baby only inside the FlowCast window?", "No. Always respond to your baby's cues and professional guidance. A predicted window is a useful estimate, not a rule or a medical recommendation.")
         ],
         "related": [("/formula-feeding", "Formula & smart meal planning"), ("/breastfeeding-pumping", "Breastfeeding & mixed feeding"), ("/baby-report", "Feeding & growth reports")]
@@ -157,7 +157,7 @@ PAGES = [
         "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
         "description": "Track baby vitamin D drops and formula. Feed Flow calculates formula-label vitamin D and shows the total remaining toward the 400 IU (10 µg) reference.",
         "eyebrow": "Vitamin D tracker", "h1": "Vitamin D drops and formula, calculated together.",
-        "intro": "See how much vitamin D you have logged, how much today’s formula contributes, and what remains toward the daily reference. Feed Flow does the arithmetic without deciding your baby's supplement dose.",
+        "intro": "See how much vitamin D you have logged, how much today’s formula contributes, and what remains toward the daily reference. Feed Flow does the arithmetic without deciding your baby's supplement dose. Vitamin D tracking comes with Premium.",
         "image": "/screens/vitamin-d-detail-450.webp", "srcset": "/screens/vitamin-d-detail-450.webp 1x, /screens/vitamin-d-detail-900.webp 2x", "width": 450, "height": 410,
         "alt": "A real Feed Flow screen showing vitamin D from formula and the contribution today's planned drops make toward the reference.",
         "body": """

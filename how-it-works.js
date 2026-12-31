@@ -543,12 +543,17 @@
   function kick() { if (!running) { running = true; window.requestAnimationFrame(tick); } }
 
   if (demo === null) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var seq = sequences.filter(function (s) { return s.figure === entry.target; })[0];
-        if (seq && entry.isIntersecting) { seq.visible = true; observer.unobserve(entry.target); kick(); }
-      });
-    }, { threshold: 0.4 });
-    sequences.forEach(function (seq) { observer.observe(seq.figure); });
+    var watch = function (threshold) {
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          var seq = sequences.filter(function (s) { return s.figure === entry.target; })[0];
+          if (seq && entry.isIntersecting) { seq.visible = true; observer.unobserve(entry.target); kick(); }
+        });
+      }, { threshold: threshold });
+      return observer;
+    };
+    /* A card in the grid is empty until it starts, so it starts as soon as its picture shows. */
+    var steady = watch(0.4), early = watch(0.05);
+    sequences.forEach(function (seq) { (seq.figure.closest('.hiw-beat') ? early : steady).observe(seq.figure); });
   }
 })();
