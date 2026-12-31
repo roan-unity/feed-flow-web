@@ -79,6 +79,42 @@
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet.",
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Can I start solids at 4 months?",
+        "The sources point to about 6 months, and the CDC does not recommend foods before 4 months. Some babies show signs of readiness before 6 months. The AAP looks at development and size together, so ask your pediatrician first."
+      ],
+      [
+        "What are the signs my baby is ready for solids?",
+        "The NHS names three signs that count when they appear together, from around 6 months: your baby can sit and hold their head steady, can look at food, pick it up and bring it to their mouth, and can swallow food instead of spitting it out. Chewing fists, waking more at night and wanting extra milk do not have to mean your baby is ready."
+      ],
+      [
+        "Do babies still need milk after starting solids?",
+        "Yes. At first, most of your baby's nutrition still comes from breast milk, formula or both, says the AAP. The NHS says breast milk or infant formula should be the main drink in the first year."
+      ],
+      [
+        "Why can't babies have honey?",
+        "The CDC says honey given before 12 months may cause a severe food poisoning called botulism. The AAP and the NHS also say no honey before the first birthday."
+      ],
+      [
+        "Is gagging normal when starting solids?",
+        "The NHS says babies may gag when solids start. Their eyes may water, they might push their tongue forward, and they might retch or vomit. Choking is different and needs help right away. Call 911 immediately if your baby cannot breathe, passes out, or has something stuck that you cannot get loose."
+      ]
+    ],
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Botulism.aspx",
+      "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+      "https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
+    ]
   }
 }

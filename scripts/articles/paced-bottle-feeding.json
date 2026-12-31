@@ -73,23 +73,45 @@
   "en_only": {
     "citations": [
       "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
-      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Bottle-Feeding-How-Its-Done.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/",
-      "https://www.unicef.org.uk/babyfriendly/baby-friendly-resources/bottle-feeding-resources/infant-formula-responsive-bottle-feeding-guide-for-parents/",
-      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2019/04/Infant-formula-and-responsive-bottle-feeding.pdf",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Bottle-Feeding-How-Its-Done.aspx",
       "https://fns-prod.azureedge.us/sites/default/files/resource-files/FI_Ch5_BottleandCup.pdf",
+      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2019/04/Infant-formula-and-responsive-bottle-feeding.pdf",
+      "https://www.unicef.org.uk/babyfriendly/baby-friendly-resources/bottle-feeding-resources/infant-formula-responsive-bottle-feeding-guide-for-parents/",
       "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
-      "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html"
+      "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
     ],
     "image": "/screens/guides/formula-bottle-360.webp",
     "srcset": "/screens/guides/formula-bottle-360.webp 1x, /screens/guides/formula-bottle-720.webp 2x",
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s formula bottle: 2.5 oz taken and 3 oz left, with arrows on each side to set the level, and 27:50 left on the countdown.",
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Is paced bottle feeding only for breastfed babies?",
+        "The sources differ. The USDA says it is sometimes used with breastfed babies. The Academy of Breastfeeding Medicine, in a hospital policy on breastfed babies who need supplements, prefers a cup and says to consider paced feeding when bottles are used. UNICEF UK describes responsive bottle feeding for formula, and the NHS gives similar advice for any bottle feed."
+      ],
+      [
+        "How long should a bottle feed take?",
+        "The USDA says a typical bottle feed takes 15 to 20 minutes, and that your baby's signs of fullness decide. The NHS says to give your baby plenty of time."
+      ],
+      [
+        "Is it okay if my baby does not finish the bottle?",
+        "The NHS says not to worry if your baby does not finish the bottle, and the CDC says to stop when your baby shows signs of fullness, even if the bottle is not empty. If your baby often wants less formula than the amounts the AAP gives, talk with your pediatrician."
+      ],
+      [
+        "What nipple should I use for paced bottle feeding?",
+        "The USDA suggests a slow flow nipple. To check it, turn the filled bottle upside down. The drops should follow each other closely without running in a stream."
+      ],
+      [
+        "Can I save the milk my baby did not drink?",
+        "Not formula. The CDC says to throw out any formula left in the bottle after a feed. Leftover breast milk can be used within 2 hours after the feed, the CDC says. The NHS says to throw away both."
+      ]
+    ]
   }
 }

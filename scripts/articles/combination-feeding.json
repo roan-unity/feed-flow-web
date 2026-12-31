@@ -8,7 +8,7 @@
   "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
-  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. For parents who choose it, the UK's National Health Service (NHS) says: “it's recommended that you breastfeed exclusively for 6 to 8 weeks after the birth (to allow you time to get the hang of it).” The American Academy of Pediatrics (AAP) says: “Don't offer your baby any bottles of formula before 3 to 4 weeks old.” If your baby's doctor has told you to supplement, follow that plan.",
+  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. If you choose it, the UK's National Health Service (NHS) recommends breastfeeding only for the first 6 to 8 weeks after birth. The American Academy of Pediatrics (AAP) says no bottles of formula before 3 to 4 weeks old. If your baby's doctor has told you to supplement, follow that plan.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -105,21 +105,21 @@
       "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/top-up-feeds/",
       "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/adjusting-your-milk-supply/",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
-      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
-      "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
-      "https://www.cdc.gov/hygiene/faq/index.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
-      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Where-We-Stand-Breastfeeding.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
-      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "https://www.cdc.gov/hygiene/faq/index.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html"
     ],
     "faqs": [
       [
         "What if my breastfed baby refuses the bottle?",
-        "The CDC says: “If you are breastfeeding, your baby may be more willing to take a bottle from someone other than you.” It also says to pick a time “when your baby is calm and not too hungry or full.”"
+        "The CDC suggests letting someone other than you give it, because a breastfed baby may take it more easily from them. It also says to pick a time when your baby is calm, and not too hungry or too full."
       ]
     ],
     "date": "2026-12-31"

@@ -8,7 +8,7 @@
   "description": "Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.",
   "eyebrow": "Spit-up and reflux guide",
   "h1": "Is it normal for my baby to spit up?",
-  "intro": "Most babies do it. The American Academy of Pediatrics (AAP) says: “All babies spit up. Some babies spit up more than others, or at certain times.” The UK's National Health Service (NHS) says reflux is “very common and usually gets better on its own.” Some signs need a call or the ER, and you will find them below in the sources' own words.",
+  "intro": "Most babies do it. The American Academy of Pediatrics (AAP) says all babies spit up, some more than others. The UK's National Health Service (NHS) says reflux is very common and usually gets better on its own. Vomiting is different, and some signs need a call or the ER. You will find where they are listed below.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -85,7 +85,7 @@
     "faqs": [
       [
         "Is it normal for a baby to spit up after every feed?",
-        "For a baby who “spits up a little after most feedings”, the AAP names the possible cause as “Gastroesophageal reflux (normal if mild)”. The NHS says: “It's common for a baby under the age of 1 to bring up a little bit of milk during or shortly after a feed, without being distressed.” Vomiting is different. The AAP says: “Always contact your pediatrician if your baby vomits forcefully after every feeding or if there is ever blood in your baby's vomit.”"
+        "The AAP describes a baby who spits up a little after most feedings as having reflux that is normal if mild. The NHS says it is common for a baby under 1 to bring up a little milk during or shortly after a feed, without being distressed. Vomiting is different. The AAP says to call your pediatrician every time there is blood in the vomit, and also if forceful vomiting follows every feeding."
       ]
     ],
     "date": "2026-12-31"

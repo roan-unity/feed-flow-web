@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "Can You Switch Baby Formula? | Feed Flow",
-  "description": "The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, and what to do if you can't find yours.",
+  "description": "Talk with your child's doctor before you switch formula. What the AAP, CDC, FDA and NHS say about brands, types, symptoms and what to do if yours is sold out.",
   "eyebrow": "Switching formula guide",
   "h1": "Can you switch baby formula?",
-  "intro": "Talk with your child's doctor first, says the American Academy of Pediatrics (AAP). For most babies, it says, switching between milk-based formulas is OK, store brands included. The exception it names is a baby on a special formula where the milk protein is already broken down (called hydrolyzed).",
+  "intro": "Talk with your child's doctor first, says the American Academy of Pediatrics (AAP). For most babies, it says, switching between milk-based formulas is OK, store brands included. The exception is a baby on a specific, highly hydrolyzed formula, where the milk protein is already broken down into small pieces. In that case, do not switch without your pediatrician.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -81,26 +81,26 @@
     "height": 783,
     "alt": "Feed Flow’s formula screen, with the Product button at the top where you pick which formula it is, and a bottle with 5 oz left.",
     "citations": [
-      "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/how-should-we-feed-our-baby-if-running-low-on-money.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html",
       "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/What-should-I-know-about-the-infant-formula-recall.aspx",
+      "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/how-should-we-feed-our-baby-if-running-low-on-money.aspx",
+      "https://www.fda.gov/food/people-risk-foodborne-illness/questions-answers-consumers-concerning-infant-formula",
       "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/choosing-an-infant-formula.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/types-of-formula/",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
-      "https://www.healthychildren.org/English/ages-stages/baby/Pages/babys-first-days-bowel-movements-and-urination.aspx",
       "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Abdominal-Pains-in-Infants.aspx",
       "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Infant-Vomiting.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Is-Homemade-Baby-Formula-Safe.aspx",
-      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html",
-      "https://archive.cdc.gov/www_cdc_gov/infant-toddler-nutrition/formula-feeding/infant-formula-shortages.html",
-      "https://www.fda.gov/food/people-risk-foodborne-illness/questions-answers-consumers-concerning-infant-formula",
-      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/types-of-formula/",
       "https://www.nhs.uk/conditions/food-allergy/",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://archive.cdc.gov/www_cdc_gov/infant-toddler-nutrition/formula-feeding/infant-formula-shortages.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Is-Homemade-Baby-Formula-Safe.aspx"
     ],
     "date": "2026-12-31",
     "faqs": [
       [
         "Is it OK to switch baby formula brands?",
-        "Talk with your child's doctor first. For most babies it is OK, the AAP says, as long as both formulas are milk based. A baby on a hydrolyzed formula is the exception."
+        "Talk with your child's doctor first. For most babies, the AAP says it is OK to switch between milk-based formulas. A baby on a specific, highly hydrolyzed formula, where the milk protein is already broken down into small pieces, is the exception."
       ],
       [
         "Is store brand formula OK?",
@@ -108,15 +108,15 @@
       ],
       [
         "Will switching formula help with gas or spitting up?",
-        "Rarely, according to the AAP. Its bottle-feeding page says switching formulas for frequent crying, spitting up or gas is rarely helpful, and that moving from one milk-based formula to another is not helpful for any symptom. It also says not to switch without talking with your child's doctor."
+        "Rarely, according to the AAP. Going from one milk-based formula to another does not help any symptom. Talk with your child's doctor before you switch."
       ],
       [
         "Can I water down formula to make it last longer?",
-        "No. The AAP says never water down formula, because it is dangerous and can cause nutritional imbalances and serious health problems. The AAP, CDC and FDA also warn against homemade formula."
+        "No. The AAP says it is dangerous and can cause serious health problems. The AAP, CDC and FDA also warn against homemade formula."
       ],
       [
         "When should I call the doctor after changing formula?",
-        "The AAP says to call your pediatrician immediately for large amounts of blood, mucus or water in the stool, blood or green bile in vomit, repeated forceful vomiting, or signs of dehydration. It says to contact the doctor within 24 hours if your baby does not seem to be gaining enough weight."
+        "Call your pediatrician immediately for large amounts of blood, mucus or water in the stool, blood or green bile in vomit, or any other sign on the AAP's vomiting list, which is linked above. If your baby does not seem to gain enough weight, contact the doctor within 24 hours. Call 911 for a serious allergic reaction, or if your baby cannot breathe."
       ]
     ]
   }

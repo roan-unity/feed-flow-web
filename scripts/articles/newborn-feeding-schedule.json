@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "How Often Should a Newborn Eat? Feeding by Age | Feed Flow",
-  "description": "Most newborns eat 8 to 12 times in 24 hours, every 1 to 3 hours at first. What the CDC, AAP, NHS and WHO say about cues, cluster feeds and night feeds.",
+  "description": "Most newborns eat 8 to 12 times in 24 hours. See how often by age, for breastfed and formula-fed babies, when to wake them and when to call.",
   "eyebrow": "Newborn feeding guide",
   "h1": "How often should a newborn eat?",
-  "intro": "Most newborns eat 8 to 12 times in 24 hours, the US Centers for Disease Control and Prevention (CDC) says, for breastfed and formula-fed babies alike. Breastfed newborns may want to eat every 1 to 3 hours in the first days. The American Academy of Pediatrics (AAP) says to feed whenever your baby seems hungry.",
+  "intro": "Most newborns eat 8 to 12 times in 24 hours, the US Centers for Disease Control and Prevention (CDC) says, for breastfed and formula-fed babies alike. Breastfed newborns may want to eat every 1 to 3 hours in the first days. In general, the American Academy of Pediatrics (AAP) says, feed your baby when they seem hungry. For babies born early, or with certain medical conditions, it says a feeding schedule from their pediatrician is best.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -81,35 +81,51 @@
     "citations": [
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/amount-and-schedule-of-formula-feedings.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
       "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
+      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2019/04/Infant-formula-and-responsive-bottle-feeding.pdf"
     ],
     "faqs": [
       [
         "Should I wake my newborn to feed?",
-        "In the first weeks, sometimes. How long is too long depends on how your baby is fed. The AAP gives hours for breastfed and formula-fed babies, and both are in the section on waking above."
+        "In the first weeks, sometimes yes. For a breastfed newborn, the AAP says no longer than about two to three hours by day, or four hours at night, without a feed. For a formula-fed baby in the first few weeks, it says to wake them if they sleep longer than 4 to 5 hours and start to miss feeds. If your baby will not wake up to eat, call the doctor. If your baby is difficult to wake or cannot be woken, call 911."
       ],
       [
         "How many times a day should a newborn eat?",
-        "The CDC says most breastfed and formula-fed newborns feed 8 to 12 times in 24 hours. The AAP describes 10 to 12 sessions as the norm for breastfed newborns and at least 8 for bottle-fed newborns. The NHS says 8 to 12 times or more every 24 hours in the first few weeks."
+        "The CDC says most breastfed and formula-fed newborns feed 8 to 12 times in 24 hours. The AAP describes 10 to 12 sessions as the norm for breastfed newborns and at least 8 for bottle-fed newborns. For breastfed babies, the NHS says 8 to 12 times or more every 24 hours in the first few weeks."
       ],
       [
         "When do babies stop eating at night?",
-        "For formula-fed babies, the AAP says most no longer need a middle-of-the-night feeding between 2 and 4 months, or once they weigh more than 12 lb. The sources give no set age for breastfed babies. The NHS says breastfed babies may feed more and for longer at night."
+        "For formula-fed babies, the AAP says most no longer need a middle of the night feed by 2 to 4 months, or above 12 lb. It varies, so ask your pediatrician before you stop. The NHS says breastfed babies may feed more, and for longer, at night."
       ],
       [
         "What are the first signs a newborn is hungry?",
-        "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering or licking the lips, and clenched hands. The AAP adds rooting, sticking the tongue out and fussiness."
+        "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering, smacking or licking the lips, and clenched hands. The AAP also names rooting. Crying is a late sign."
       ]
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "related": [
+      [
+        "/flowcast",
+        "FlowCast next-feed windows"
+      ],
+      [
+        "/newborn-tracker",
+        "Newborn tracker"
+      ],
+      [
+        "/guides/is-my-baby-eating-enough",
+        "Is my baby eating enough?"
+      ]
+    ]
   }
 }

@@ -8,7 +8,7 @@
   "description": "How to log feeds, diapers and sleep without letting the numbers take over: what to log, what you can skip, and when to put the phone down for a while.",
   "eyebrow": "Calm tracking guide",
   "h1": "Tracking your baby without the anxiety",
-  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. The American Academy of Pediatrics (AAP) says that “for most healthy, full-term infants, parents can look to their baby rather than the clock for hunger cues.” A log is useful when it remembers things for you. It stops being useful when it feels like a test. Here is how to keep it useful.",
+  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. For most healthy, full-term babies, the American Academy of Pediatrics (AAP) says to look to your baby and not the clock for signs of hunger. A log is useful when it remembers things for you. It stops being useful when it feels like a test. Here is how to keep it useful.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -66,8 +66,8 @@
   "hero": "/images/guides/baby-tracking-without-anxiety-1200.webp",
   "en_only": {
     "citations": [
-      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
       "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"

@@ -90,36 +90,36 @@
         "Formula preparation and storage"
       ],
       [
-        "/newborn-tracker",
-        "Newborn tracker"
+        "/solids-allergens",
+        "Solid foods & allergen tracker"
       ]
     ],
     "citations": [
-      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-encourage.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
       "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Choose-Water-for-Healthy-Hydration.aspx",
-      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/How-to-Safely-Prepare-Formula-with-Water.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
-      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Where-We-Stand-Fruit-Juice.aspx",
-      "https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/",
-      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
-      "https://www.nhs.uk/conditions/dehydration/",
-      "https://www.who.int/tools/elena/interventions/exclusive-breastfeeding",
       "https://www.who.int/health-topics/breastfeeding",
+      "https://www.who.int/tools/elena/interventions/exclusive-breastfeeding",
+      "https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
+      "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Protecting-Children-from-Extreme-Heat-Information-for-Parents.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
+      "https://www.nhs.uk/conditions/dehydration/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
+      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Where-We-Stand-Fruit-Juice.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html"
     ],
     "date": "2026-12-31",
     "faqs": [
       [
         "Can I give my newborn water?",
-        "No, unless your pediatrician tells you to. The AAP says babies under 6 months should only drink breast milk or formula."
+        "No, unless your pediatrician tells you to. The AAP says babies under 6 months should only have breast milk or formula."
       ],
       [
         "How much water can a 6-month-old have?",
-        "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. The AAP also writes this as half a cup to 1 cup a day. The NHS gives no amount and says to offer sips from a cup with meals."
+        "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. That is half a cup to 1 cup. The NHS says to offer sips from a cup with meals."
       ],
       [
         "Why is water bad for babies under 6 months?",
@@ -127,11 +127,11 @@
       ],
       [
         "Should I give my baby water in hot weather?",
-        "In the US, the AAP says no extra water under 6 months, and to call your pediatrician immediately if you are worried that your baby is not drinking enough. The UK's NHS says formula-fed babies under 6 months may need small sips of cooled boiled water in hot weather. Ask your pediatrician before you give any."
+        "In the US, the AAP says not to give babies water on hot days, especially in the first 6 months. A baby who drinks from a bottle can have more breast milk or formula instead. Call your pediatrician immediately if you are worried that your baby is not getting enough to drink. The UK's NHS says formula-fed babies under 6 months may need small sips of cooled boiled water in hot weather. Ask your pediatrician before you give any."
       ],
       [
         "Can babies have juice before 12 months?",
-        "The AAP recommends no fruit juice under 12 months, and the CDC says children younger than 12 months should not drink any fruit or vegetable juice."
+        "In the US, no. The AAP says no fruit juice before 12 months, and the CDC says no fruit or vegetable juice. The NHS says babies under 12 months do not need juice. If parents choose to give it, it says one part juice to 10 parts water, and only at mealtimes."
       ]
     ]
   }
