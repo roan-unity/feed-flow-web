@@ -11,7 +11,11 @@ This kit online (logos, app screens and the key facts about the app)
 https://tryfeedflow.app/creator-kit
 
 Feature pages
-Breastfeeding and pumping: https://tryfeedflow.app/nursing-tracker
+Nursing: https://tryfeedflow.app/nursing-tracker
+Pumping: https://tryfeedflow.app/pumping-tracker
+Sleep: https://tryfeedflow.app/sleep-tracker
+Diapers: https://tryfeedflow.app/diaper-tracker
+Health: https://tryfeedflow.app/baby-health
 Solids and allergens: https://tryfeedflow.app/solids-allergens
 
 Social

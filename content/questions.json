@@ -13,7 +13,7 @@
     "professional"
    ],
    "q": "Is Feed Flow on Android?",
-   "a": "No. Feed Flow is an iPhone app today. We started on iPhone because of its privacy and security: a baby's feeding and health record can be sensitive, and on iPhone it stays on the phone and in the family's own iCloud.",
+   "a": "No. Feed Flow is an iPhone app. We chose iPhone because of its privacy and security: a baby's feeding and health record can be sensitive, and on iPhone it stays on the phone and in the family's own iCloud.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -93,7 +93,7 @@
     "parent"
    ],
    "q": "Does it support ounces and milliliters?",
-   "a": "Yes. Choose ounces or milliliters, and a 12-hour or 24-hour clock, in Settings. Energy can be shown in kcal or kJ (kJ since version 1.68.0).",
+   "a": "Yes. Choose ounces or milliliters, and a 12-hour or 24-hour clock, in Settings. Energy can be shown in kcal or kJ.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -119,7 +119,7 @@
     "professional",
     "parent"
    ],
-   "q": "Doesn't counting every milliliter make feeding stressful?",
+   "q": "Doesn't counting every ounce make feeding stressful?",
    "a": "It can, and we take that seriously. Some families do better with no tracking at all, and a good app should be easy to put down. In Feed Flow nursing is a timer, with no amount to enter. You choose what to track, and the app never tells you your baby has had enough or too little.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
@@ -188,7 +188,7 @@
     "parent"
    ],
    "q": "How is it different from Huckleberry, Nara or Baby Tracker?",
-   "a": "Those are good apps. Huckleberry is built around sleep plans and nap timing. Feed Flow is built around feeding, with the health record and the report beside it, and it does not build sleep schedules. If sleep coaching is what you need, choose a sleep app. If you want to see how eating, diapers, growth and reactions fit together, that is what we built. The compare pages go through each app fairly.",
+   "a": "Those are good apps. Huckleberry is built around sleep plans and nap timing. Feed Flow keeps feeding, sleep, diapers, growth and health in one record, and it does not build sleep schedules. If sleep coaching is what you need, choose a sleep app. If you want to see how eating, diapers, growth and reactions fit together, that is what we built. The compare pages go through each app fairly.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -322,7 +322,7 @@
     "professional"
    ],
    "q": "Is Feed Flow only for feeding?",
-   "a": "No. Feeding is what it is built around, and next to it you can log sleep, diapers, solids and allergens, vitamin D, growth, milestones, sick days, medicine and vaccines. It all sits on one timeline and can be gathered in one report. Use the parts you need and leave the rest alone.",
+   "a": "No. You can log feeding, sleep, diapers, solids and allergens, vitamin D, growth, milestones, sick days, medicine and vaccines. It all sits on one timeline and can be gathered in one report. Use the parts you need and leave the rest alone.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -349,7 +349,7 @@
     "professional"
    ],
    "q": "What does the Home screen show?",
-   "a": "Today's counts sit around your baby's picture, with the last and next meal in the corners, so one look tells you how the day is going. The log button is at the bottom, and the type above it opens the log menu for feeds, sleep, diapers and health. A new Home arrived in version 1.68.0.",
+   "a": "Today's counts sit around your baby's picture, with the last and next meal in the corners, so one look tells you how the day is going. The log button is at the bottom, and the type above it opens the log menu for feeds, sleep, diapers and health.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -456,7 +456,7 @@
     "professional"
    ],
    "q": "Can I pause the nursing or pumping timer?",
-   "a": "Yes. Pause when you burp, switch, or need a break, and resume when you carry on. It stays one session, and each side keeps its own time. This arrived in version 1.68.0.",
+   "a": "Yes. Pause when you burp, switch, or need a break, and resume when you carry on. It stays one session, and each side keeps its own time.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -470,7 +470,7 @@
     "professional"
    ],
    "q": "Can I change the nutrition values of a formula?",
-   "a": "Yes. Change the figures of a listed formula and keep them as your own, for example when the label on your formula can says something different. You can also add your own product with the values from the label. Every bottle of that product then uses your values. Feed Flow shows what the label says and does not judge which formula is right for your baby. This arrived in version 1.68.0.",
+   "a": "Yes. Change the figures of a listed formula and keep them as your own, for example when the label on your formula can says something different. You can also add your own product with the values from the label. Every bottle of that product then uses your values. Feed Flow shows what the label says and does not judge which formula is right for your baby.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -484,7 +484,7 @@
     "professional"
    ],
    "q": "Can I see energy in kJ instead of kcal?",
-   "a": "Yes, since version 1.68.0. Settings has an Energy choice, kcal or kJ, next to the unit and clock choices. The app picks a default for your region and you can change it any time.",
+   "a": "Yes. Settings has an Energy choice, kcal or kJ, next to the unit and clock choices. The app picks a default for your region and you can change it any time.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -497,7 +497,7 @@
     "parent"
    ],
    "q": "How does the app predict the next feed?",
-   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit.",
+   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit. FlowCast is part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -549,7 +549,7 @@
     "parent"
    ],
    "q": "What is the countdown on a prepared bottle?",
-   "a": "Prepared formula and expressed milk are only good for a limited time. Feed Flow starts a calm countdown when you make a bottle, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor: follow the label and your local health guidance.",
+   "a": "When you make a bottle and log it, Feed Flow starts a calm countdown, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor: follow the label and your local health guidance. How long formula keeps, with the source: https://tryfeedflow.app/guides/formula-safety",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -576,7 +576,7 @@
     "professional"
    ],
    "q": "How does allergen tracking work?",
-   "a": "When you log a food, the app recognizes the major allergens in it and adds them to your baby's allergen journey by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
+   "a": "When you log a food, the app recognizes the major allergens in it and adds them to the list of allergens your baby has tried by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -589,7 +589,7 @@
     "professional"
    ],
    "q": "Can I log texture, like purée, mashed or soft pieces?",
-   "a": "There is no separate texture field. You can add a comment to the meal, such as purée, mashed or soft pieces, and up to six photos.",
+   "a": "There is no separate texture field. You can add a comment to the meal, such as purée, mashed or soft pieces, and photos.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -630,7 +630,7 @@
     "parent"
    ],
    "q": "Can the app tell me if my baby is getting enough?",
-   "a": "No, and we think that is the honest answer. The app shows what you logged: feeds, wet and dirty diapers, weight on the WHO curve. Whether it is enough is a judgment for your midwife, health nurse, lactation consultant or pediatrician, and the record makes that conversation easier.",
+   "a": "No, and we think that is the honest answer. The app shows what you logged: feeds, wet and dirty diapers, weight on the WHO curve. Whether it is enough is a judgment for your pediatrician, midwife or lactation consultant, and the record makes that conversation easier.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -644,7 +644,7 @@
     "professional"
    ],
    "q": "What happens when my baby wakes in the night?",
-   "a": "Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. The night is drawn as an arc with its wakings and feeds, and you can open any earlier night afterwards. This arrived in version 1.68.0.",
+   "a": "Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. The night is drawn as an arc with its wakings and feeds, and you can open any earlier night afterwards.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -714,20 +714,10 @@
     "professional"
    ],
    "q": "What does the report look like?",
-   "a": "It is a PDF of sixteen to twenty pages for the visit: feeds, milk per day, breast, formula and pumping, solids and allergens, vitamin D, sick days, medicines, vaccines, growth on the WHO curves and milestones. Two example reports, made with the app's own share button from example babies and not real families, are here: Theo, English, 3 months, https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf and Maya, Spanish, 6 months, https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf",
+   "a": "It is a PDF made for the visit: feeds, milk per day, breast, formula and pumping, solids and allergens, vitamin D, sick days, medicines, vaccines, growth on the WHO curves and milestones. The example babies in Settings let you see one before you log anything. The report is part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
-   "status": "live",
-   "links": [
-    {
-     "label": "Example report, Theo (English)",
-     "href": "/examples/FeedFlow-Baby-Report-example-Theo.pdf"
-    },
-    {
-     "label": "Informe de ejemplo, Maya (español)",
-     "href": "/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf"
-    }
-   ]
+   "status": "live"
   },
   {
    "id": "see-first",
@@ -750,7 +740,7 @@
     "professional"
    ],
    "q": "Is there a professional edition?",
-   "a": "No. Today families share their report with you as a PDF.",
+   "a": "No. Families share their report with you as a PDF.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -763,7 +753,7 @@
     "professional"
    ],
    "q": "Can my clinic collect data from many families?",
-   "a": "Not today. Each family owns its record and shares the report with you by choice.",
+   "a": "No. Each family owns its record and shares the report with you by choice.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"

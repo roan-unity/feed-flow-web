@@ -50,8 +50,8 @@
   var form = doc.getElementById("gpForm"), out = doc.getElementById("gpResult"), chart = doc.getElementById("gpChart"), tabs = doc.getElementById("gpTabs");
   var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
   var loc = langs.filter(function (l) { return l.slice(0, 2) === u.lang; })[0] || u.locale;
-  var units = "metric", mode = "dates", active = "weight", allowed = {}, hadDot = false, SVGNS = "http://www.w3.org/2000/svg";
-  langs.some(function (l) { var r = (l.split("-")[1] || "").toUpperCase(); if (r) { if (u.imperial.indexOf(r) >= 0) units = "us"; return true; } });
+  var units = u.defaultUnits || "metric", mode = "dates", active = "weight", allowed = {}, hadDot = false, SVGNS = "http://www.w3.org/2000/svg";
+  langs.some(function (l) { var r = (l.split("-")[1] || "").toUpperCase(); if (r) { units = u.imperial.indexOf(r) >= 0 ? "us" : "metric"; return true; } });
   var KG_LB = 0.45359237, IN = 2.54;
 
   function $(id) { return doc.getElementById(id); }

@@ -65,7 +65,7 @@ def _fr(v):
 
 UI = {
     "en": {
-        "lang": "en", "locale": "en-US", "imperial": ["US", "LR", "MM"],
+        "lang": "en", "locale": "en-US", "imperial": ["US", "LR", "MM"], "defaultUnits": "us",
         "ord": "en", "lines": ["3rd", "15th", "50th", "85th", "97th"],
         "metric": {"weight": "weight", "length": "length", "head": "head size"},
         "tab": {"weight": "Weight", "length": "Length", "head": "Head"},
@@ -194,7 +194,7 @@ COPY = {
         "info": "How this is worked out",
         "resp": "This compares one measurement with the WHO's reference tables. It is not an assessment of your baby. Check the measurement and talk to your own health professional.",
         "leadH": "One measurement is one dot.",
-        "lead": "Feed Flow keeps every weigh-in on the same curve, next to how much your baby eats and how your baby grows week by week. You see the line, not only the dot, and you can hand it to your doctor as a report.",
+        "lead": "Feed Flow keeps every weigh-in on the same curve, next to how much your baby eats and how your baby grows week by week. You see the line, not only the dot, and you can hand it to your doctor as a report. Length and head on the WHO curve are part of Premium. The report is part of Premium.",
         "download": "Download on the App Store",
         "shotAlt": "Feed Flow's Growth tab: a baby's weight at the 54th percentile, drawn as a line of weigh-ins inside the WHO range from the 3rd to the 97th percentile, birth to 6 months.",
         "noscript": "This calculator needs JavaScript. The WHO tables it uses are linked under Sources.",
@@ -248,8 +248,8 @@ COPY = {
 STORE_TAG = {"en": "website_tool_percentile", "es": "website_tool_percentile", "fr": "website_tool_percentile_fr"}
 
 INFO = {
-    "en": f'''<p>For each day from birth to 24 months, the WHO's tables give three numbers: L, M and S. The calculator takes the row for your baby's age in days and turns the measurement into a z-score with them, then into a percentile. It uses the WHO's <a href="{STANDARDS}" target="_blank" rel="noopener">expanded tables</a>, the precise ones it publishes for <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproducing its charts</a>.</p>
-<p><strong>Age.</strong> From two dates, the age is counted in days. An age typed in months counts 30.4375 days a month, the conversion the WHO's instructions give.</p>
+    "en": f'''<p>The WHO publishes a table for each day of age, from birth to 24 months. We find your baby's day in the table and see where the measurement falls. The calculator uses the WHO's <a href="{STANDARDS}" target="_blank" rel="noopener">expanded tables</a>, the precise ones it publishes for <a href="{INSTRUCTIONS}" target="_blank" rel="noopener">reproducing its charts</a>.</p>
+<p><strong>Age.</strong> From two dates, the age is counted in days. An age typed in months is turned into days the way the WHO's instructions say.</p>
 <p><strong>Born early.</strong> If your baby came more than 3 weeks before the due date (before 37 weeks of pregnancy, counting from a due date at 40 weeks), the calculator uses corrected age, counted from the due date, until 24 months from birth. For a measurement taken more than 3 weeks before the due date it draws no percentile, because the curves begin at day 0 and the baby has not reached it yet. One taken in the last 3 weeks before the due date is read at day 0. This is the rule Feed Flow uses.</p>
 <p><strong>The number.</strong> It is rounded to a whole percentile. Below the 3rd line it never shows more than 2, and above the 97th never less than 98, so a number and the line it sits beside always agree.</p>
 <p><strong>Home and clinic.</strong> A home scale, clothes or a feed just before can change a weight. Measuring the same way each time makes two measurements easier to compare.</p>
@@ -286,7 +286,7 @@ def _select(name, values, selected, label):
 
 def _field(key, label, unit, c, optional=False):
     extra = f' <span class="gp-opt">({c["optional"]})</span>' if optional else ""
-    oz = f'<span class="gp-num gp-oz" hidden><input id="gpWoz" type="text" inputmode="decimal" autocomplete="off" aria-label="{c["weight"]}, oz"><span>oz</span></span>' if key == "weight" else ""
+    oz = f'<span class="gp-num gp-oz"{"" if unit == "lb" else " hidden"}><input id="gpWoz" type="text" inputmode="decimal" autocomplete="off" aria-label="{c["weight"]}, oz"><span>oz</span></span>' if key == "weight" else ""
     return (f'<div class="gp-field"><label for="gp-{key}">{label}{extra}</label><div class="gp-nums"><span class="gp-num">'
             f'<input id="gp-{key}" type="text" inputmode="decimal" autocomplete="off"><span class="gp-unit" data-unit="{key}">{unit}</span></span>{oz}</div></div>')
 
@@ -295,6 +295,11 @@ def _tool_html(lang):
     c = COPY[lang]
     colon = "\u00a0:" if lang == "fr" else ":"
     data = _client_data(lang)
+    us = UI[lang].get("defaultUnits") == "us"  # the English page starts in pounds and inches; the script switches to metric for a region that uses it
+    uw, ul = ("lb", "in") if us else ("kg", "cm")
+    order = [("us", c["usUnits"]), ("metric", c["metricUnits"])] if us else [("metric", c["metricUnits"]), ("us", c["usUnits"])]
+    units = "".join(f'<button type="button" data-units="{k}" aria-pressed="{str(i == 0).lower()}">{label}</button>' for i, (k, label) in enumerate(order))
+    table_name = f'{TABLE_NAMES[lang]["weight"]}, {TABLE_NAMES[lang]["girls"]}'
     local = f'<p class="gp-source">{c["localNote"]}</p>' if c.get("localNote") else ""
     ga = _select("gpGaW", list(range(22, 38)), 34, c["gaLabel"] + ", " + c["gaW"])
     gad = _select("gpGaD", list(range(0, 7)), 0, c["gaLabel"] + ", " + c["gaD"])
@@ -308,14 +313,14 @@ def _tool_html(lang):
 <div class="gp-age" id="gpAge" hidden><span class="gp-num"><input id="gpAgeN" type="text" inputmode="decimal" autocomplete="off" aria-label="{c["ageN"]}"></span><div class="mt-chips"><label class="mt-chip"><input type="radio" name="ageUnit" value="weeks"><span>{c["weeks"]}</span></label><label class="mt-chip"><input type="radio" name="ageUnit" value="months" checked><span>{c["months"]}</span></label></div></div></fieldset>
 <fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">3</span>{c["q3"]}</legend><label class="gp-switch"><input type="checkbox" id="gpEarly" role="switch"><span class="gp-track" aria-hidden="true"></span><span>{c["early"]}</span></label>
 <div class="gp-ga" id="gpGa" hidden><p class="gp-ga-label">{c["gaLabel"]}</p><div class="gp-ga-row">{ga}<span>{c["gaW"]}</span>{gad}<span>{c["gaD"]}</span></div><p class="mt-hint">{c["earlyHint"]}</p></div></fieldset>
-<fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">4</span>{c["q4"]}</legend><div class="gp-seg gp-units" role="group" aria-label="{c["unitsLabel"]}"><button type="button" data-units="metric" aria-pressed="true">{c["metricUnits"]}</button><button type="button" data-units="us" aria-pressed="false">{c["usUnits"]}</button></div>
-{_field("weight", c["weight"], "kg", c)}{_field("length", c["length"], "cm", c, True)}{_field("head", c["head"], "cm", c, True)}
+<fieldset class="mt-q"><legend><span class="mt-n" aria-hidden="true">4</span>{c["q4"]}</legend><div class="gp-seg gp-units" role="group" aria-label="{c["unitsLabel"]}">{units}</div>
+{_field("weight", c["weight"], uw, c)}{_field("length", c["length"], ul, c, True)}{_field("head", c["head"], ul, c, True)}
 <p class="gp-private">{c["privacy"]}</p></fieldset>
 </form>
 <div class="gp-answer"><div class="gp-tabs" id="gpTabs" role="tablist" hidden></div><p class="gp-chart-title" id="gpChartTitle"></p><div class="gp-chart" id="gpChart"></div>
 <div class="gp-result" id="gpResult" aria-live="polite"><noscript><p class="mt-empty">{c["noscript"]}</p></noscript></div>
 <p class="gp-orient">{c["orient"]}</p>
-<p class="gp-source">{c["source"]}{colon} <a href="{STANDARDS}" target="_blank" rel="noopener">{c["standards"]}</a>. {c["tableUsed"]} <a id="gpTableLink" href="{WHO["tables"]["weight-girls"]["page"]}" target="_blank" rel="noopener"><span id="gpTableName"></span></a>, {c["tableNote"]}</p>{local}
+<p class="gp-source">{c["source"]}{colon} <a href="{STANDARDS}" target="_blank" rel="noopener">{c["standards"]}</a>. {c["tableUsed"]} <a id="gpTableLink" href="{WHO["tables"]["weight-girls"]["page"]}" target="_blank" rel="noopener"><span id="gpTableName">{table_name}</span></a>, {c["tableNote"]}</p>{local}
 <details class="gp-info"><summary><span class="gp-i" aria-hidden="true">i</span>{c["info"]}</summary><div>{INFO[lang]}</div></details>
 <p class="mt-resp">{c["resp"]}</p></div>
 </div>
@@ -334,7 +339,10 @@ def _sources(lang):
     for key, t in WHO["tables"].items():
         metric, sex = key.split("-")
         name = f'{TABLE_NAMES[lang][metric]}, {TABLE_NAMES[lang][sex]}'
-        fetched = {"es": f', descargada el {t["fetched"]}.', "fr": f', téléchargé le {_fr_date(t["fetched"])}.'}.get(lang, f', downloaded {t["fetched"]}.')
+        fetched = {"es": f', descargada el {t["fetched"]}.', "fr": f', téléchargé le {_fr_date(t["fetched"])}.'}.get(lang, "")
+        if lang == "en":
+            rows.append(f'<li><a href="{t["url"]}" target="_blank" rel="noopener">{escape(name)}</a></li>')
+            continue
         rows.append(f'<li>{escape(name)}{"\u00a0:" if lang == "fr" else ":"} <a href="{t["url"]}" target="_blank" rel="noopener">{t["file"]}</a>' + fetched + '</li>')
     if lang == "fr":
         head = f'<p>Toutes les tables viennent des <a href="{STANDARDS}" target="_blank" rel="noopener">Normes de croissance de l\'enfant de l\'OMS</a> (en anglais), de la naissance à 730 jours.</p>'
