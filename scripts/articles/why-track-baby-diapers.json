@@ -8,7 +8,7 @@
   "description": "Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.",
   "eyebrow": "Diaper logging guide",
   "h1": "Why log your baby's diapers? What the counts and colors are good for",
-  "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going, and a color you wrote down is easier to describe to a nurse than one you remember. The AAP, CDC and NHS all treat diapers as part of the picture, and all say to ask your midwife or pediatrician when you are worried.",
+  "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going, and a color you wrote down is easier to describe to a nurse than one you remember. The AAP, CDC and NHS all treat diapers as part of the picture. If you are worried, ask your pediatrician.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -17,11 +17,11 @@
   "faqs": [
     [
       "Why should I track my baby's diapers?",
-      "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and dirty diapers and a baby who seems satisfied. A written record lets you and your midwife look at the same days instead of trusting memory."
+      "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and dirty diapers and a baby who seems satisfied. A written record lets you and your pediatrician look at the same days instead of trusting memory."
     ],
     [
       "How many wet diapers should I be writing down?",
-      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. If you are worried, ask your midwife or pediatrician."
+      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. If you are worried, ask your pediatrician."
     ],
     [
       "Is it worth writing down the color?",
@@ -73,7 +73,13 @@
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx"
-    ]
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+    ],
+    "image": "/screens/guides/diaper-sheet-360.webp",
+    "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s diaper sheet, with Wet, Dirty, Both and Dry buttons, the time set to now, and a More choices row below."
   }
 }

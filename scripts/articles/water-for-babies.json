@@ -43,7 +43,7 @@
     ],
     [
       "/guides/formula-safety",
-      "Formula safety guide"
+      "Formula preparation and storage"
     ],
     [
       "/breastfeeding-pumping",
@@ -73,13 +73,13 @@
     "https://www.who.int/health-topics/breastfeeding"
   ],
   "hero": "/images/guides/water-for-babies-1200.webp",
-  "hero_alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a sippy cup behind it.",
+  "hero_alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a cup with two handles behind it.",
   "en_only": {
     "image": "/images/guides/water-for-babies-1200.webp",
     "srcset": "/images/guides/water-for-babies-1200.webp 1x",
     "width": 1200,
     "height": 670,
-    "alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a sippy cup behind it.",
+    "alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a cup with two handles behind it.",
     "related": [
       [
         "/guides/starting-solids",
@@ -87,7 +87,7 @@
       ],
       [
         "/guides/formula-safety",
-        "Formula safety guide"
+        "Formula preparation and storage"
       ],
       [
         "/newborn-tracker",

@@ -4,10 +4,10 @@
   "active": "resources",
   "guide": true,
   "date": "2026-11-17",
-  "title": "How to Switch Baby Formula | Feed Flow",
-  "description": "The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms matter, and shortage rules.",
+  "title": "Can You Switch Baby Formula? | Feed Flow",
+  "description": "The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms need a call, and what to do if you can't find your formula.",
   "eyebrow": "Switching formula guide",
-  "h1": "How do you switch baby formula?",
+  "h1": "Can you switch baby formula?",
   "intro": "For most babies, switching between milk-based formulas, store brands included, is OK, says the American Academy of Pediatrics. The exception it names is a baby on a specific, highly hydrolyzed formula, and the CDC lists wanting to switch infant formula brands or types as a reason to talk with your child's doctor or nurse. The AAP says never to water formula down, and the AAP, CDC and FDA all warn against homemade formula.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
@@ -79,6 +79,22 @@
     "srcset": "/screens/guides/bottle-product-360.webp 1x, /screens/guides/bottle-product-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s formula screen, with the Product button at the top where you pick which formula it is, and a bottle with 5 oz left."
+    "alt": "Feed Flow’s formula screen, with the Product button at the top where you pick which formula it is, and a bottle with 5 oz left.",
+    "citations": [
+      "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/how-should-we-feed-our-baby-if-running-low-on-money.aspx",
+      "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/What-should-I-know-about-the-infant-formula-recall.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/choosing-an-infant-formula.aspx",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/babys-first-days-bowel-movements-and-urination.aspx",
+      "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Abdominal-Pains-in-Infants.aspx",
+      "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Infant-Vomiting.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Is-Homemade-Baby-Formula-Safe.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html",
+      "https://archive.cdc.gov/www_cdc_gov/infant-toddler-nutrition/formula-feeding/infant-formula-shortages.html",
+      "https://www.fda.gov/food/people-risk-foodborne-illness/questions-answers-consumers-concerning-infant-formula",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/types-of-formula/",
+      "https://www.nhs.uk/conditions/food-allergy/",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+    ]
   }
 }
