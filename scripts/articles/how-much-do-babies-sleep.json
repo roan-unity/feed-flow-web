@@ -8,7 +8,7 @@
   "description": "How many hours a newborn or baby sleeps varies a lot. Figures by age with their sources, why babies differ, naps and safe sleep basics.",
   "eyebrow": "Baby sleep guide",
   "h1": "How many hours should a newborn or baby sleep?",
-  "intro": "It varies a lot. The US Centers for Disease Control and Prevention (CDC) gives 14 to 17 hours a day for a newborn up to 3 months, and 12 to 16 hours, naps included, from 4 to 12 months. The UK's National Health Service (NHS) says a newborn's total varies, but can be around 18 hours. If your baby's sleep worries you, ask your pediatrician.",
+  "intro": "It varies a lot. The US Centers for Disease Control and Prevention (CDC) gives 14 to 17 hours a day for a newborn up to 3 months, and 12 to 16 hours, naps included, from 4 to 12 months. The UK's National Health Service (NHS) says a newborn's total varies, but can be around 18 hours. If your baby's sleep worries you, call your pediatrician. See When to get help.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -88,7 +88,8 @@
       "https://www.cdc.gov/sleep/about/index.html",
       "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
-      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html"
     ],
     "faqs": [],
     "date": "2026-12-31"

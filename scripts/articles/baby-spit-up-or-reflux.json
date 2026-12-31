@@ -8,7 +8,7 @@
   "description": "Is baby spit-up normal? What the health sources say about spit-up vs vomit, why babies spit up, burping, and holding your baby upright.",
   "eyebrow": "Spit-up and reflux guide",
   "h1": "Is it normal for my baby to spit up?",
-  "intro": "Most babies do it. The American Academy of Pediatrics (AAP) says all babies spit up, some more than others. The UK's National Health Service (NHS) says reflux happens to many babies and usually passes by itself. Vomiting is different. See When to get help.",
+  "intro": "Most babies do it. The American Academy of Pediatrics (AAP) says all babies spit up, some more than others. The UK's National Health Service (NHS) says reflux happens to many babies and tends to begin in the first 8 weeks. Vomiting is different. See When to get help.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -86,7 +86,7 @@
     "faqs": [
       [
         "Is it normal for a baby to spit up after every feed?",
-        "The AAP describes a baby who spits up a little after most feedings as having reflux that is normal if mild. The NHS says many babies under 1 bring up a little milk around a feed and are not upset by it. Vomiting is different. See When to get help at the top of this page."
+        "For a baby who spits up a little after most feedings, the AAP page gives reflux as the possible cause, and calls it normal if it is mild. This page cannot tell you whether it is mild. Vomiting is different. See When to get help at the top of this page."
       ]
     ],
     "date": "2026-12-31"

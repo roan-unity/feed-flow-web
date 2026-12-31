@@ -5,7 +5,7 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "When Can Babies Start Solid Foods? | Feed Flow",
-  "description": "The health sources point to about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.",
+  "description": "The health sources point to about 6 months. The signs of readiness, first foods, what to avoid in year one, and where to learn the choking steps.",
   "eyebrow": "Starting solids guide",
   "h1": "When can babies start solid foods?",
   "intro": "At about 6 months. The US Centers for Disease Control and Prevention (CDC), the World Health Organization (WHO) and the UK's National Health Service (NHS) all point there, and the CDC adds that solids before 4 months are not recommended. Readiness also depends on what your baby can do, like sitting with head control and swallowing food instead of pushing it out.",
@@ -99,7 +99,7 @@
       ],
       [
         "Is gagging normal when starting solids?",
-        "The NHS says babies may gag when solids start. You may see watery eyes, the tongue pushing forward, or your baby retching or vomiting. Choking is different. See When to get help at the top of this page."
+        "The NHS says babies may gag when solids start, and that it is not the same as choking. You may see watery eyes, the tongue pushing forward, or your baby retching or vomiting. This list only describes gagging. It cannot tell you that your baby is not choking. If you think your baby may be choking, do not wait to compare signs: get help now. See When to get help at the top of this page."
       ]
     ],
     "citations": [
@@ -116,7 +116,8 @@
       "https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Anaphylaxis.aspx",
       "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
-      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.nhs.uk/conditions/food-allergy/"
     ]
   }
 }
