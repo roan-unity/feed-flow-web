@@ -1,7 +1,33 @@
 /* Feed Flow milk timer. Reads the times from the JSON in the page (built from scripts/tools/milk-times.json).
  * Nothing is stored or sent anywhere: no cookie, no storage, no request. */
-(function () {
-  var data = JSON.parse(document.getElementById("mtData").textContent), u = data.ui;
+(function (root) {
+  // The sums, on their own so scripts/tools/test_milk_timer.py can run them without a page.
+  function addMonths(d, n) { // January 31 plus one month is the last day of February, never March 3
+    var e = new Date(d), dom = e.getDate();
+    e.setDate(1); e.setMonth(e.getMonth() + n);
+    e.setDate(Math.min(dom, new Date(e.getFullYear(), e.getMonth() + 1, 0).getDate()));
+    return e;
+  }
+  function addTime(made, n, unit) {
+    var d = new Date(made);
+    if (unit === "hours") d.setTime(d.getTime() + n * 36e5);
+    else if (unit === "days") d.setDate(d.getDate() + n);
+    else if (unit === "weeks") d.setDate(d.getDate() + 7 * n);
+    else if (unit === "months") return addMonths(made, n);
+    return d;
+  }
+  function spanParts(e, now) { // 14 days or more: [months, weeks, days left over]
+    var mo = Math.max(0, (e.getFullYear() - now.getFullYear()) * 12 + e.getMonth() - now.getMonth());
+    if (mo > 0 && addMonths(now, mo) - e >= 6e4) mo--; // under a minute short still reads as the whole month
+    var rest = Math.max(0, Math.floor((e - addMonths(now, mo) + 6e4) / 864e5));
+    return [mo, Math.floor(rest / 7), rest % 7];
+  }
+  function needsDate(n, unit) { return unit === "days" || unit === "weeks" || unit === "months" || (unit === "hours" && n >= 24); }
+  root.FFMilk = { addTime: addTime, spanParts: spanParts, needsDate: needsDate };
+
+  var document = root.document, el = document && document.getElementById("mtData");
+  if (!el) return;
+  var data = JSON.parse(el.textContent), u = data.ui;
   var form = document.getElementById("mtForm"), out = document.getElementById("mtResult");
   var timeInput = document.getElementById("mtTime"), nowBtn = document.getElementById("mtNow");
   var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
@@ -19,25 +45,16 @@
     var n = Math.round((a - b) / 864e5);
     return n === 0 ? "" : n === 1 ? u.tomorrow : n === -1 ? u.yesterday : d.toLocaleDateString(loc, { weekday: "long", day: "numeric", month: "long" });
   }
-  function end(r) {
-    var d = new Date(made);
-    if (r.u === "hours") d.setTime(d.getTime() + r.n * 36e5);
-    else if (r.u === "days") d.setDate(d.getDate() + r.n);
-    else if (r.u === "weeks") d.setDate(d.getDate() + 7 * r.n);
-    else if (r.u === "months") d.setMonth(d.getMonth() + r.n);
-    return d;
-  }
+  function end(r) { return addTime(made, r.n, r.u); }
   function long(r) { return r.u === "days" || r.u === "weeks" || r.u === "months"; }
+  function clockDay(d, now) { var x = day(d, now); return clock(d) + (x ? " " + x : ""); }
   function unit(n, k) { return n + " " + u.unit[k][n === 1 ? 0 : 1]; }
   function left(e, now) { // under 14 days: days and hours; from 14 days: months and weeks (weeks and days before the first month)
     var ms = e - now, m = Math.floor(ms / 6e4), h = Math.floor(m / 60), dd = Math.floor(ms / 864e5), t;
     if (dd >= 14) {
-      var mo = (e.getFullYear() - now.getFullYear()) * 12 + e.getMonth() - now.getMonth(), at = new Date(now);
-      at.setMonth(at.getMonth() + mo);
-      if (at > e) { mo--; at = new Date(now); at.setMonth(at.getMonth() + mo); }
-      var rest = Math.floor((e - at) / 864e5), parts = [];
-      if (mo > 0) { parts.push(unit(mo, "mo")); if (Math.floor(rest / 7)) parts.push(unit(Math.floor(rest / 7), "w")); }
-      else { parts.push(unit(Math.floor(rest / 7), "w")); if (rest % 7) parts.push(unit(rest % 7, "d")); }
+      var s = spanParts(e, now), parts = [];
+      if (s[0] > 0) { parts.push(unit(s[0], "mo")); if (s[1]) parts.push(unit(s[1], "w")); }
+      else { parts.push(unit(s[1], "w")); if (s[2]) parts.push(unit(s[2], "d")); }
       t = parts.join(" ");
     } else if (dd >= 1) {
       t = unit(dd, "d") + (h % 24 ? " " + (h % 24) + " h" : "");
@@ -72,7 +89,7 @@
     var key = milk && place ? milk + "-" + place : milk || "";
     $("mtWhenLegend").textContent = u.whenQ[key] || u.whenQ[milk] || u.when;
     var note = $("mtWhenNote"); note.hidden = !u.whenNote[key]; note.textContent = u.whenNote[key] || "";
-    var rs = rows(), type = rs.some(long) ? "datetime-local" : "time";
+    var rs = rows(), type = rs.some(function (r) { return needsDate(r.n, r.u); }) ? "datetime-local" : "time";
     if (timeInput.type !== type) { timeInput.type = type; timeInput.value = ""; if (!useNow) made = null; }
   }
 
@@ -97,8 +114,10 @@
       html += '<p class="mt-hero"><span class="mt-verb">' + esc(u.verb[h.k]) + '</span> <strong class="mt-time' + (h.u === "months" ? " is-date" : "") + '">' + esc(big) + "</strong>" + (dd ? ' <span class="mt-day">' + esc(dd) + "</span>" : "") + "</p>";
       html += '<p class="mt-who">' + who(h) + ": " + esc(h.l) + "</p>";
       var pct = (gone * 100).toFixed(2) + "%", status = past ? u.past[h.a] : left(e, now);
+      // The CDC's 6 freezer months are its "best" time, not its limit: until its 12 months end, say so.
+      if (past && h.k === "best" && u.pastBest && rs.some(function (r) { return r.a === h.a && r.k === "acceptable" && now < end(r); })) status = u.pastBest;
       html += '<div class="mt-bar' + (past ? " is-past" : "") + '" role="img" aria-label="' + esc(status) + '"><span class="mt-fill" style="left:' + pct + '">' + (past || gone > .75 ? "" : "<span>" + esc(u.timeLeft) + "</span>") + '</span><span class="mt-now' + (gone < .1 ? " is-start" : gone > .9 ? " is-end" : "") + '" style="left:' + pct + '"><span>' + esc(u.now) + "</span></span></div>";
-      html += '<div class="mt-ends"><span>' + esc(u.from) + " " + esc(long(h) ? d2(made) : clock(made)) + "</span><span>" + esc(long(h) && h.u !== "months" ? d2(e) : big) + "</span></div>";
+      html += '<div class="mt-ends"><span>' + esc(u.from) + " " + esc(long(h) ? d2(made) : clockDay(made, now)) + "</span><span>" + esc(h.u === "months" ? big : long(h) ? d2(e) : clockDay(e, now)) + "</span></div>";
       html += '<p class="mt-left">' + esc(status) + "</p>";
     }
     if (h.k === "now") html += '<p class="mt-who">' + who(h) + ": " + esc(h.l) + "</p>";
@@ -148,4 +167,4 @@
   setInterval(function () { if (made && !document.hidden) render(); }, 15000);
   document.addEventListener("visibilitychange", function () { if (!document.hidden) render(); });
   setupPlaces(); setupWhen(); render();
-})();
+})(typeof window !== "undefined" ? window : globalThis);

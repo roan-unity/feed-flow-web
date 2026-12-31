@@ -44,10 +44,10 @@ WHO_PICKS = [
 ]
 
 # Corrected age: expected curve day for (chronological days, weeks + days of pregnancy at birth), derived by hand
-# from CorrectedAge.swift (applies: >= 21 days before the due date and chronological age <= 730 days; corrected
+# from CorrectedAge.swift (applies: >= 22 days before the due date, which is before 37 completed weeks, and chronological age <= 730 days; corrected
 # age = days since the due date; more than 21 days before term -> no percentile; within 21 days -> day 0).
 CORRECTED = [
-    (100, None, 100), (100, (39, 0), 100), (100, (37, 1), 100), (100, (37, 0), 79), (100, (32, 0), 44),
+    (100, None, 100), (100, (39, 0), 100), (100, (37, 1), 100), (100, (37, 0), 100), (100, (36, 6), 78), (100, (32, 0), 44),
     (20, (32, 0), None), (40, (32, 0), 0), (34, (32, 0), None), (35, (32, 0), 0), (36, (32, 0), 0), (56, (32, 0), 0),
     (730, (30, 0), 660), (731, (30, 0), 731), (0, (40, 0), 0),
 ]
