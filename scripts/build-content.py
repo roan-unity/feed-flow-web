@@ -348,10 +348,11 @@ def wordmark():
 
 # English header. The desktop bar stays short; the hamburger menu is the one complete, grouped list.
 # Every English page (generated or hand-edited, see sync_static_pages) gets this same header from here.
-DESKTOP_NAV = [("feeding", "/formula-feeding", "Feeding"), ("growth", "/growth-development", "Growth"), ("health", "/baby-health", "Health"), ("resources", "/resources", "Guides"), ("ambassador", "/ambassador", "Ambassadors")]
+DESKTOP_NAV = [("feeding", "/formula-feeding", "Feeding"), ("sleep", "/sleep-tracker", "Sleep"), ("diapers", "/diaper-tracker", "Diapers"), ("growth", "/growth-development", "Growth"), ("health", "/baby-health", "Health"), ("resources", "/resources", "Guides"), ("ambassador", "/ambassador", "Ambassadors")]
 MENU_GROUPS = [
     ("Feeding", [("/formula-feeding", "Formula feeding"), ("/nursing-tracker", "Nursing tracker"), ("/pumping-tracker", "Pumping tracker"), ("/solids-allergens", "Solids & allergens"), ("/combo-feeding", "Combo feeding"), ("/bottle-countdown", "Bottle countdown"), ("/flowcast", "FlowCast")]),
-    ("Growth & health", [("/growth-development", "Growth & development"), ("/baby-health", "Baby health"), ("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
+    ("Sleep & diapers", [("/sleep-tracker", "Sleep tracker"), ("/diaper-tracker", "Diaper tracker"), ("/newborn-tracker", "Newborn tracker")]),
+    ("Growth & health", [("/growth-development", "Growth & development"), ("/baby-health", "Baby health"), ("/vitamin-d-tracker", "Vitamin D tracker"), ("/baby-report", "Baby Reports"), ("/share-feeding-log", "Shared feeding log")]),
     ("Guides", [("/resources", "All guides"), ("/compare", "Compare apps"), ("/printable-feeding-log", "Printable feeding log"), ("/free-baby-feeding-tracker", "Free tracker")]),
     ("About & support", [("/questions", "Questions & answers"), ("/roadmap", "What's new & coming"), ("/for-professionals", "For professionals"), ("/professional-collaborations", "Professional collaborations"), ("/support", "Support"), ("/help/sharing-sync", "Sync help"), ("/ambassador", "Ambassadors"), ("/mom-creator-affiliate-program", "Earn as a creator"), ("/privacy", "Privacy"), ("/terms", "Terms")]),
 ]
@@ -415,7 +416,7 @@ def footer(lang="en", twins=None):
     """The one footer: four labelled columns, used on every page (generated pages, index and the four legacy pages)."""
     social = [("linkedin", "https://www.linkedin.com/company/feedflow-babyfeedingapp/", "LinkedIn", "Feed Flow on LinkedIn"), ("instagram", "https://www.instagram.com/feedflow_babyfeedingapp", "Instagram", "Feed Flow on Instagram"), ("tiktok", "https://www.tiktok.com/@feedflow_babyfeedingapp", "TikTok", "Feed Flow on TikTok"), ("youtube", "https://www.youtube.com/@FeedFlow-BabyFeedingApp", "YouTube", "Feed Flow on YouTube"), ("facebook", "https://www.facebook.com/feedflowapp", "Facebook", "Feed Flow on Facebook"), ("reddit", "https://www.reddit.com/r/FeedFlowParents/", "Reddit", "Feed Flow Parents on Reddit")]
     icons = "".join(f'<a class="social-link" href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{label}" title="{name}">{icon(key)}</a>' for key, url, name, label in social)
-    blurb = "Feed Flow! is the complete baby tracker for iPhone, built in Norway by Zeolite. Feeding, growth and health in one calm, privacy-first app."
+    blurb = "Feed Flow! is the baby tracker for iPhone, built in Norway by Zeolite. Feeding, sleep, diapers, growth and health in one calm, privacy-first app."
     privacy, terms, pdf = "Privacy", "Terms", None
     if lang in FT_NORDIC:
         n = FT_NORDIC[lang]
@@ -442,6 +443,8 @@ def footer(lang="en", twins=None):
     ]
     if lang != "en":  # /professional-collaborations is English only for now
         columns = [(key, [i for i in items if i[0] != "/professional-collaborations"]) for key, items in columns]
+    if lang == "en":  # the newborn page is in the English product column; other languages have their own links to it
+        columns[0][1].insert(0, ("/newborn-tracker", "Newborn tracker"))
     nb = lang == "nb"
     fr = lang == "fr"
     headings = FT_NB_HEADINGS if nb else conf["footer_headings"] if conf else FT_FR_HEADINGS if fr else FT_HEADINGS
@@ -458,7 +461,7 @@ def footer(lang="en", twins=None):
     cols = "".join(f'<nav class="ft-col" aria-labelledby="ft-h-{key}"><h2 class="ft-h" id="ft-h-{key}">{headings[key]}</h2><ul>' + "".join(f'<li><a href="{url}">{label}</a></li>' for url, label in items) + '</ul></nav>' for key, items in columns)
     lang_items = "".join(f'<li><a href="{(twins or {}).get(code, path)}" hreflang="{code}" lang="{code}">{name}</a></li>' for path, name, code, _ in LANGS)
     cols += f'<nav class="ft-col" aria-labelledby="ft-h-languages"><h2 class="ft-h" id="ft-h-languages">{headings["languages"]}</h2><ul>{lang_items}</ul></nav>'
-    return f'''<footer class="ft" id="support"><div class="wrap"><div class="ft-inner"><div class="ft-left">{wordmark()}<p>{blurb}</p><a class="ft-mail" href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a><nav class="social-list" aria-label="{"Feed Flow i sosiale medier" if nb else conf["footer_social"][0] if conf else "Feed Flow sur les réseaux sociaux" if fr else "Feed Flow on social media"}">{icons}</nav></div><div class="ft-cols">{cols}</div></div>{f'<p class="ft-note">{NB_NOTE}</p>' if nb else f'<p class="ft-note">{FT_FR_NOTE}</p>' if fr else ""}<div class="ft-bottom">&copy; 2026 Feed Flow!</div></div></footer>'''
+    return f'''<footer class="ft" id="support"><div class="wrap"><div class="ft-inner"><div class="ft-left">{wordmark()}<p>{blurb}</p><a class="ft-mail" href="mailto:support@tryfeedflow.app">support@tryfeedflow.app</a><nav class="social-list" aria-label="{"Feed Flow i sosiale medier" if nb else conf["footer_social"][0] if conf else "Feed Flow sur les réseaux sociaux" if fr else "Feed Flow on social media"}">{icons}</nav></div><div class="ft-cols">{cols}</div></div>{f'<p class="ft-note">{NB_NOTE}</p>' if nb else f'<p class="ft-note">{FT_FR_NOTE}</p>' if fr else ""}<div class="ft-bottom">&copy; Feed Flow!</div></div></footer>'''
 
 
 def schema(page):
@@ -665,7 +668,7 @@ def sync_static_pages():
     block = lambda name, html: f"<!--ff:{name}-->{html}<!--/ff:{name}-->"
     # (file, active nav key for the header's aria-current)
     pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("professional-collaborations.html", ""), ("founding-families.html", ""), ("mom-creator-affiliate-program.html", ""),
-             ("support.html", ""), ("privacy.html", ""), ("terms.html", ""),
+             ("support.html", ""), ("privacy.html", ""), ("terms.html", ""), ("features.html", ""),
              ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", "")]
     for name, active in pages:
         path = ROOT / name

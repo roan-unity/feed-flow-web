@@ -273,7 +273,9 @@ def render(page, h, lang="en", ui=None):
     related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in page["related"])
     page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
     hreflang = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in h.get("hreflang", []))
-    header = h["header"](page["active"], lang, "/" + en_slug if lang != "en" else "/")
+    # English has its own Sleep and Diapers menu items; other languages keep the key in the content file.
+    active = {"sleep-tracker": "sleep", "diaper-tracker": "diapers"}.get(page["slug"], page["active"]) if lang == "en" else page["active"]
+    header = h["header"](active, lang, "/" + en_slug if lang != "en" else "/")
     # The header store buttons belong to this page's campaign too.
     header = re.sub(r'href="https://apps\.apple\.com/[^"]*"', f'href="{link}" data-keep-ct', header)
     article = ""
