@@ -158,7 +158,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/formula-safety",
-      "title": "Formula Safety: Prep, Storage & Bottle Timers | Feed Flow!",
+      "title": "Formula Safety: Prep, Storage & Bottle Timers | Feed Flow",
       "intent": "Formula safety guide",
       "role": "guide",
       "primaryQueries": [
@@ -174,7 +174,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/who-growth-percentiles",
-      "title": "WHO Baby Growth Percentiles: Weight & Height | Feed Flow!",
+      "title": "WHO Baby Growth Percentiles: Weight & Height | Feed Flow",
       "intent": "WHO growth guide",
       "role": "guide",
       "primaryQueries": [
@@ -190,7 +190,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/allergen-reaction-diary",
-      "title": "Baby Allergen & Reaction Diary: What to Record | Feed Flow!",
+      "title": "Baby Allergen & Reaction Diary: What to Record | Feed Flow",
       "intent": "Allergen & reaction guide",
       "role": "guide",
       "primaryQueries": [
@@ -206,7 +206,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/vitamin-d-for-babies",
-      "title": "Vitamin D for Babies: Track Drops & Formula | Feed Flow!",
+      "title": "Does My Baby Need Vitamin D Drops? | Feed Flow",
       "intent": "Vitamin D tracking guide",
       "role": "guide",
       "primaryQueries": [
@@ -222,7 +222,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker",
-      "title": "Should You Use a Baby Feeding Tracker? | Feed Flow!",
+      "title": "Should You Use a Baby Feeding Tracker? | Feed Flow",
       "intent": "Should you track feeds?",
       "role": "guide",
       "primaryQueries": [
@@ -757,7 +757,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/baby-spit-up-or-reflux",
-      "title": "Is Baby Spit-Up Normal? Reflux and Red Flags | Feed Flow!",
+      "title": "Is Baby Spit-Up Normal? Reflux and Red Flags | Feed Flow",
       "intent": "Spit-up and reflux guide",
       "role": "guide",
       "primaryQueries": [
@@ -848,7 +848,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/how-accurate-is-flowcast",
-      "title": "How Accurate Is FlowCast? Feed Estimates | Feed Flow!",
+      "title": "How Accurate Is FlowCast? Feed Estimates | Feed Flow",
       "intent": "FlowCast predictions",
       "role": "guide",
       "primaryQueries": [
@@ -936,7 +936,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/how-often-to-pump",
-      "title": "How Often Should I Pump? CDC, NHS and AAP | Feed Flow!",
+      "title": "How Often Should I Pump? CDC, NHS and AAP | Feed Flow",
       "intent": "Pumping guide",
       "role": "guide",
       "primaryQueries": [
@@ -1026,7 +1026,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/share-baby-log-with-partner",
-      "title": "Sharing a Baby Log With a Partner or Caregiver | Feed Flow!",
+      "title": "Sharing a Baby Log With a Partner or Caregiver | Feed Flow",
       "intent": "Sharing guide",
       "role": "guide",
       "primaryQueries": [
@@ -1080,7 +1080,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/switching-formula",
-      "title": "How to Switch Baby Formula Safely | Feed Flow",
+      "title": "How to Switch Baby Formula | Feed Flow",
       "intent": "Switching formula guide",
       "role": "guide",
       "primaryQueries": [
@@ -1116,7 +1116,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/what-to-bring-to-pediatrician-visit",
-      "title": "What to Bring to a Baby's Pediatrician Visit | Feed Flow!",
+      "title": "What to Bring to a Baby's Pediatrician Visit | Feed Flow",
       "intent": "Doctor visit guide",
       "role": "guide",
       "primaryQueries": [
@@ -1134,7 +1134,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks",
-      "title": "What to Track in a Newborn's First Weeks | Feed Flow!",
+      "title": "What to Track in a Newborn's First Weeks | Feed Flow",
       "intent": "Newborn tracking guide",
       "role": "guide",
       "primaryQueries": [
@@ -1152,7 +1152,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/why-track-baby-diapers",
-      "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow!",
+      "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow",
       "intent": "Diaper logging guide",
       "role": "guide",
       "primaryQueries": [
@@ -1170,7 +1170,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/why-track-baby-sleep",
-      "title": "Should You Track Your Baby's Sleep? | Feed Flow!",
+      "title": "Should You Track Your Baby's Sleep? | Feed Flow",
       "intent": "Sleep logging guide",
       "role": "guide",
       "primaryQueries": [

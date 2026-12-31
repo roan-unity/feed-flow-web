@@ -4,7 +4,7 @@
   "active": "resources",
   "guide": true,
   "date": "2026-12-12",
-  "title": "Should You Track Your Baby's Sleep? | Feed Flow!",
+  "title": "Should You Track Your Baby's Sleep? | Feed Flow",
   "description": "What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the NHS and AAP say.",
   "eyebrow": "Sleep logging guide",
   "h1": "Should you track your baby's sleep? What a log shows you",
@@ -25,11 +25,11 @@
     ],
     [
       "Does Feed Flow predict naps or tell me wake windows?",
-      "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little. The sources we read give no nap lengths we could cite, so we leave them out."
+      "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little. The sources give no nap lengths, so we leave them out."
     ],
     [
       "Do I have to say whether it was a nap or night sleep?",
-      "No. A sleep whose midpoint falls between 19:00 and 06:00 is counted as night sleep, and anything else as a nap."
+      "No. If the middle of the sleep falls between 7 PM and 6 AM it counts as night sleep, and anything else is a nap."
     ],
     [
       "Is sleep tracking free?",
@@ -57,7 +57,7 @@
     "how to track newborn sleep",
     "baby sleep tracker without schedule"
   ],
-  "hero_alt": "Illustration of a nursery window at dusk with an empty cot, a plain fitted sheet, a soft night light, a muslin cloth over a chair and a phone resting on a shelf.",
+  "hero_alt": "Illustration of a nursery window at dusk with an empty crib, a plain fitted sheet, a soft night light, and a muslin cloth over a rocking chair.",
   "citations": [
     "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
     "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
@@ -65,5 +65,20 @@
     "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx"
   ],
-  "hero": "/images/guides/why-track-baby-sleep-1200.webp"
+  "hero": "/images/guides/why-track-baby-sleep-1200.webp",
+  "en_only": {
+    "image": "/screens/guides/night-arc-360.webp",
+    "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and the Woke up and End night buttons.",
+    "citations": [
+      "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
+      "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+    ]
+  }
 }

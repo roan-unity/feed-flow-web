@@ -72,5 +72,12 @@
     "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
   ],
   "hero": "/images/guides/starting-solids-1200.webp",
-  "hero_alt": "Illustration of a baby sitting upright in a high chair, leaning toward a small spoon of puree held by an adult."
+  "hero_alt": "Illustration of a baby sitting upright in a high chair, leaning toward a small spoon of puree held by an adult.",
+  "en_only": {
+    "image": "/screens/guides/allergens-360.webp",
+    "srcset": "/screens/guides/allergens-360.webp 1x, /screens/guides/allergens-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet."
+  }
 }

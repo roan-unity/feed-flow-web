@@ -5,7 +5,7 @@
   "guide": true,
   "date": "2026-12-12",
   "updated": "December 2026",
-  "title": "Sharing a Baby Log With a Partner or Caregiver | Feed Flow!",
+  "title": "Sharing a Baby Log With a Partner or Caregiver | Feed Flow",
   "description": "How a shared baby log cuts the did-she-eat texts: one record on every phone, each caregiver on their own iPhone, and what stays private.",
   "eyebrow": "Sharing guide",
   "h1": "Sharing a baby log with your partner, grandparent or sitter",
@@ -26,7 +26,7 @@
     ],
     [
       "What is not shared with the other caregiver?",
-      "A diaper photo stays on the phone that took it, and a comment can be marked so only you see it. The log itself syncs to everyone you share the baby with."
+      "A diaper photo stays on the phone that took it, and a comment can be marked so only you see it. Milestones, saved solids presets and a pumping session that is still running also stay on the phone that logged them. Everything else in the day syncs to everyone you share the baby with."
     ],
     [
       "Does sharing cost extra?",
@@ -59,5 +59,12 @@
     "did she eat baby tracker"
   ],
   "hero_alt": "Illustration of a kitchen counter at the end of the day with two mugs, a baby bottle on a drying rack, and two phones leaning against each other showing the same list.",
-  "hero": "/images/guides/share-baby-log-with-partner-1200.webp"
+  "hero": "/images/guides/share-baby-log-with-partner-1200.webp",
+  "en_only": {
+    "image": "/screens/guides/family-roles-360.webp",
+    "srcset": "/screens/guides/family-roles-360.webp 1x, /screens/guides/family-roles-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s Family screen for Maya with three caregivers, and a choice of role for the next one: Co-parent, or Log and view."
+  }
 }

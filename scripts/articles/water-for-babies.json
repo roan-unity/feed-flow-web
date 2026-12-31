@@ -8,7 +8,7 @@
   "description": "The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz of water a day.",
   "eyebrow": "Water for babies guide",
   "h1": "When can babies drink water?",
-  "intro": "Around 6 months. The AAP says babies younger than that should only drink breast milk or formula, the WHO says exclusive breastfeeding means only breast milk, not even water, and the NHS says fully breastfed babies need no water until they start solid foods. From 6 to 12 months, the CDC and the AAP both give 4 to 8 ounces of water a day (about 120 to 240 ml).",
+  "intro": "Around 6 months. The AAP says babies younger than that should only drink breast milk or formula, the WHO says exclusive breastfeeding means only breast milk, not even water, and the NHS says fully breastfed babies need no water until they start solid foods. From 6 to 12 months, the CDC and the AAP both give 4 to 8 ounces of water a day.",
   "image": "/screens/how/start-360.webp",
   "srcset": "/screens/how/start-360.webp 1x, /screens/how/start-720.webp 2x",
   "width": 360,
@@ -21,7 +21,7 @@
     ],
     [
       "How much water can a 6 month old have?",
-      "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old, about 120 to 240 ml. The AAP also writes this as half a cup to 1 cup a day. The NHS gives no amount and says to offer sips from a cup with meals."
+      "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. The AAP also writes this as half a cup to 1 cup a day. The NHS gives no amount and says to offer sips from a cup with meals."
     ],
     [
       "Why is water bad for babies under 6 months?",
@@ -73,5 +73,42 @@
     "https://www.who.int/health-topics/breastfeeding"
   ],
   "hero": "/images/guides/water-for-babies-1200.webp",
-  "hero_alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a sippy cup behind it."
+  "hero_alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a sippy cup behind it.",
+  "en_only": {
+    "image": "/images/guides/water-for-babies-1200.webp",
+    "srcset": "/images/guides/water-for-babies-1200.webp 1x",
+    "width": 1200,
+    "height": 670,
+    "alt": "Illustration of a baby hand reaching for a small open cup of water on a high chair tray, with a sippy cup behind it.",
+    "related": [
+      [
+        "/guides/starting-solids",
+        "Starting solids"
+      ],
+      [
+        "/guides/formula-safety",
+        "Formula safety guide"
+      ],
+      [
+        "/newborn-tracker",
+        "Newborn tracker"
+      ]
+    ],
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-encourage.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Choose-Water-for-Healthy-Hydration.aspx",
+      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/How-to-Safely-Prepare-Formula-with-Water.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
+      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Where-We-Stand-Fruit-Juice.aspx",
+      "https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.who.int/tools/elena/interventions/exclusive-breastfeeding",
+      "https://www.who.int/health-topics/breastfeeding",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+    ]
+  }
 }

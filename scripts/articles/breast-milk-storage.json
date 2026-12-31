@@ -8,7 +8,7 @@
   "description": "The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, 6 months is best and 12 acceptable. Leftovers differ.",
   "eyebrow": "Breast milk storage guide",
   "h1": "How long can breast milk sit out?",
-  "intro": "The CDC says freshly pumped breast milk can sit out for up to 4 hours at 77°F (25°C) or colder, keep up to 4 days in the fridge, and keep about 6 months in the freezer (up to 12 is acceptable). Thawed milk that has been warmed, and milk left in the bottle after a feed, should be used within 2 hours. The UK's NHS is stricter on leftovers (1 hour) and allows longer in a fridge at 4°C or lower (up to 8 days).",
+  "intro": "The CDC says freshly pumped breast milk can sit out for up to 4 hours at 77°F or colder, keep up to 4 days in the fridge, and keep about 6 months in the freezer (up to 12 is acceptable). Thawed milk that has been warmed, and milk left in the bottle after a feed, should be used within 2 hours. The UK's NHS is stricter on leftovers (1 hour) and allows longer in a fridge at 39°F (4°C) or lower (up to 8 days).",
   "image": "/screens/formula/02-lock-screen-360.webp",
   "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x",
   "width": 360,
@@ -25,7 +25,7 @@
     ],
     [
       "How long is breast milk good in the fridge?",
-      "The CDC says up to 4 days. The NHS says up to 8 days at 4°C or lower, or within 3 days if you are unsure of your fridge's temperature or it runs between 5 and 10°C."
+      "The CDC says up to 4 days. The NHS says up to 8 days at 39°F (4°C) or lower, or within 3 days if you are unsure of your fridge's temperature or it runs between 41 and 50°F (5 and 10°C)."
     ],
     [
       "Can you refreeze thawed breast milk?",

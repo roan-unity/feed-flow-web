@@ -8,7 +8,7 @@
   "description": "Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC, AAP and UNICEF UK say about growth spurts, supply and when to ask for help.",
   "eyebrow": "Cluster feeding guide",
   "h1": "What is cluster feeding, and is it a sign of low milk supply?",
-  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. The NHS says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The CDC says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried about intake, the NHS and CDC say to ask a midwife, health visitor, doctor or lactation provider.",
+  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. The NHS says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The CDC says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried about intake, the NHS and CDC say to ask your doctor, midwife or a lactation provider.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -21,11 +21,11 @@
     ],
     [
       "How long does cluster feeding last?",
-      "The NHS says cluster feeding usually happens during the first 3 to 4 months, and that your baby may cluster feed for a few days during a growth spurt. It does not give a length for a single episode, and the other sources we read give none either."
+      "The NHS says cluster feeding usually happens during the first 3 to 4 months, and that your baby may cluster feed for a few days during a growth spurt. It gives no length for a single stretch."
     ],
     [
       "Is cluster feeding a sign of low milk supply?",
-      "The sources we read do not link the two. The CDC says frequent feeding helps increase your milk supply. The AAP says a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
+      "The sources we read do not say that it is. The CDC says frequent feeding helps increase your milk supply. The AAP says a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
     ],
     [
       "When do growth spurts happen?",
@@ -70,5 +70,26 @@
     "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf"
   ],
   "hero": "/images/guides/cluster-feeding-1200.webp",
-  "hero_alt": "Illustration of a parent in an armchair at dusk, nursing a baby under a soft blanket, with a cup of tea and a window showing the evening sky."
+  "hero_alt": "Illustration of a parent sitting on a bed at dusk, nursing a baby, with a glass of water, a small bowl and folded cloths on the bed.",
+  "en_only": {
+    "image": "/screens/guides/today-nursing-360.webp",
+    "srcset": "/screens/guides/today-nursing-360.webp 1x, /screens/guides/today-nursing-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s Today screen for Maya: two nursing sessions of 14 and 19 minutes with a 37 minute gap between them, a wet diaper and a nap.",
+    "related": [
+      [
+        "/nursing-tracker",
+        "Nursing tracker"
+      ],
+      [
+        "/guides/is-my-baby-eating-enough",
+        "Is my baby eating enough?"
+      ],
+      [
+        "/guides/how-long-should-a-baby-nurse",
+        "How long should a baby nurse?"
+      ]
+    ]
+  }
 }

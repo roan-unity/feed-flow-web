@@ -17,7 +17,7 @@
   "faqs": [
     [
       "Is green poop normal for a baby?",
-      "The AAP says green stools are not unusual and should not cause alarm. The NHS says some infant formulas can make a baby's poo dark green. If green comes with large amounts of blood, mucus or water, the AAP says to call your pediatrician right away."
+      "The AAP says green stools are not unusual and should not cause alarm. The NHS says some infant formulas can make a baby's poop dark green. If green comes with large amounts of blood, mucus or water, the AAP says to call your pediatrician right away."
     ],
     [
       "Is black poop normal for a newborn?",
@@ -25,15 +25,15 @@
     ],
     [
       "What does white or pale baby poop mean?",
-      "The AAP says white poop is rare but needs a doctor's attention as soon as possible, and that pale poop can be caused by an underlying liver problem. The NHS lists pale creamy poo among the reasons to ask for an urgent appointment or call NHS 111."
+      "The AAP says white poop is rare but needs a doctor's attention as soon as possible, and that pale poop can be caused by an underlying liver problem. The NHS lists pale creamy poop among the reasons to ask for an urgent appointment, or to call NHS 111 in the UK."
     ],
     [
       "What color should breastfed and formula-fed baby poop be?",
-      "The AAP says mustardy yellow is the color of choice for most breastfed babies, and yellow-tan with hints of green for formula-fed babies. The NHS says formula-fed poo is firmer and darker brown. The AAP counts the range of yellow, brown and green shades as acceptable."
+      "The AAP says mustardy yellow is the color of choice for most breastfed babies, and yellow-tan with hints of green for formula-fed babies. The NHS says formula-fed poop is firmer and darker brown. The AAP counts the range of yellow, brown and green shades as acceptable."
     ],
     [
       "Should I take a photo or the diaper to the doctor?",
-      "The NHS says to keep a sample of a pale poo to show a midwife or doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
+      "The NHS says to keep a sample of a pale poop to show a midwife or doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
     ]
   ],
   "related": [
@@ -65,5 +65,14 @@
     "https://www.nhs.uk/conditions/jaundice-newborn/"
   ],
   "hero": "/images/guides/baby-poop-color-chart-1200.webp",
-  "hero_alt": "Illustration of a changing mat with a neatly folded diaper, a row of plain colored dots, a soft cloth and a small plant."
+  "hero_alt": "Illustration of a changing mat with a neatly folded diaper, a row of plain colored dots, a soft cloth and a small plant.",
+  "en_only": {
+    "citations": [
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
+      "https://www.nhs.uk/conditions/jaundice-in-babies/"
+    ]
+  }
 }

@@ -4,7 +4,7 @@
   "active": "resources",
   "guide": true,
   "date": "2026-12-12",
-  "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow!",
+  "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow",
   "description": "Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.",
   "eyebrow": "Diaper logging guide",
   "h1": "Why log your baby's diapers? What the counts and colors are good for",
@@ -17,15 +17,15 @@
   "faqs": [
     [
       "Why should I track my baby's diapers?",
-      "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and stool diapers and a baby who seems satisfied. A written record lets you and your midwife look at the same days instead of trusting memory."
+      "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and dirty diapers and a baby who seems satisfied. A written record lets you and your midwife look at the same days instead of trusting memory."
     ],
     [
       "How many wet diapers should I be writing down?",
-      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. We give no figure of our own. If you are worried, ask your midwife or pediatrician."
+      "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. If you are worried, ask your midwife or pediatrician."
     ],
     [
       "Is it worth writing down the color?",
-      "Yes, when it is different. The AAP says white poop needs a doctor's attention as soon as possible and that any amount of bloody poop should be evaluated. The NHS says to keep a sample to show a midwife or doctor for a pale, creamy poo. A photo or a note with the time helps you describe it later."
+      "Yes, when it is different. The AAP says white poop needs a doctor's attention as soon as possible and that any amount of bloody poop should be evaluated. The NHS says to keep a sample to show a midwife or doctor for a pale, creamy poop. A photo or a note with the time helps you describe it later."
     ],
     [
       "Does Feed Flow tell me if my baby has enough diapers?",
@@ -66,5 +66,14 @@
     "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx"
   ],
-  "hero": "/images/guides/why-track-baby-diapers-1200.webp"
+  "hero": "/images/guides/why-track-baby-diapers-1200.webp",
+  "en_only": {
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx"
+    ]
+  }
 }

@@ -5,7 +5,7 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "Combination Feeding: Breast Milk and Formula | Feed Flow",
-  "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, what it does to milk supply and how to tell baby gets enough, per NHS and AAP.",
+  "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
   "intro": "Combination feeding means your baby gets some breast milk and some formula. The NHS suggests breastfeeding only for the first 6 to 8 weeks if you can, and says you could then start by replacing 1 breastfeed a day with a bottle feed, giving your body around 5 to 7 days to adjust. The AAP says that when you supplement, start with the breast milk you have, then give formula if needed.",
@@ -77,5 +77,26 @@
     "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf"
   ],
   "hero": "/images/guides/combination-feeding-1200.webp",
-  "hero_alt": "Illustration of a nursing chair with a feeding pillow, beside a small table holding a bottle and a breast pump."
+  "hero_alt": "Illustration of a nursing chair with a feeding pillow, beside a small table holding a bottle and a breast pump.",
+  "en_only": {
+    "image": "/screens/guides/today-mixed-360.webp",
+    "srcset": "/screens/guides/today-mixed-360.webp 1x, /screens/guides/today-mixed-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s Today screen for Maya: pumped milk, two pumping sessions and a diaper on one timeline, 9 minutes of nursing counted at the top, and the nursing button with Left, Right and Both.",
+    "related": [
+      [
+        "/combo-feeding",
+        "Combo feeding tracker"
+      ],
+      [
+        "/nursing-tracker",
+        "Nursing tracker"
+      ],
+      [
+        "/guides/is-my-baby-eating-enough",
+        "Is my baby eating enough?"
+      ]
+    ]
+  }
 }

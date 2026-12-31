@@ -29,11 +29,11 @@
     ],
     [
       "When do babies stop eating at night?",
-      "For formula-fed babies, the AAP says most no longer need a middle-of-the-night feeding between 2 and 4 months, or once they weigh more than 12 lb (5.4 kg). The sources give no set age for breastfed babies. The NHS says breastfed babies may feed more and for longer at night."
+      "For formula-fed babies, the AAP says most no longer need a middle-of-the-night feeding between 2 and 4 months, or once they weigh more than 12 lb. The sources give no set age for breastfed babies. The NHS says breastfed babies may feed more and for longer at night."
     ],
     [
       "What are the first signs a newborn is hungry?",
-      "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering or licking the lips, and clenched hands. The AAP adds rooting, sticking the tongue out and fussiness. The CDC says crying is often a late sign of hunger, and the AAP calls it a late sign."
+      "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering or licking the lips, and clenched hands. The AAP adds rooting, sticking the tongue out and fussiness. The CDC and the AAP both call crying a late sign of hunger."
     ]
   ],
   "related": [
@@ -71,5 +71,12 @@
     "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding"
   ],
   "hero": "/images/guides/newborn-feeding-schedule-1200.webp",
-  "hero_alt": "Illustration of a parent holding a swaddled newborn in an armchair at night, with a lamp and a bottle on the side table."
+  "hero_alt": "Illustration of a parent holding a swaddled newborn in an armchair at night, with a lamp and a bottle on the side table.",
+  "en_only": {
+    "image": "/screens/guides/day-ahead-360.webp",
+    "srcset": "/screens/guides/day-ahead-360.webp 1x, /screens/guides/day-ahead-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "FlowCast in Feed Flow, with a likely time for Maya’s next feed, about 4:25 PM, and the feeds after it."
+  }
 }

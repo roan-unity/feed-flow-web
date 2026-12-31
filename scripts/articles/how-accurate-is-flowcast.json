@@ -4,11 +4,11 @@
   "active": "resources",
   "guide": true,
   "date": "2026-11-26",
-  "title": "How Accurate Is FlowCast? Feed Estimates | Feed Flow!",
-  "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, and when they are less sure. An honest answer from the dad who built Feed Flow.",
+  "title": "How Accurate Is FlowCast? Feed Estimates | Feed Flow",
+  "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.",
   "eyebrow": "FlowCast predictions",
   "h1": "How accurate is FlowCast?",
-  "intro": "Generally quite accurate. The longer answer comes down to two things: how complete your logging is, and how settled your baby's feeding pattern is. Here is what that means in practice.",
+  "intro": "Generally quite accurate. FlowCast is the part of Feed Flow that estimates when your baby’s next feed is likely. The longer answer comes down to two things: how complete your logging is, and how settled your baby's feeding pattern is. Here is what that means in practice.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -50,5 +50,26 @@
     "how accurate is FlowCast",
     "next feed prediction accuracy",
     "baby feeding prediction app accuracy"
-  ]
+  ],
+  "en_only": {
+    "image": "/screens/guides/day-ahead-360.webp",
+    "srcset": "/screens/guides/day-ahead-360.webp 1x, /screens/guides/day-ahead-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "FlowCast in Feed Flow: Maya’s next feed at about 4:25 PM, and the feeds after it at about 6:55 PM, 9:35 PM and 7:05 AM.",
+    "related": [
+      [
+        "/combo-feeding",
+        "Combo feeding tracker"
+      ],
+      [
+        "/guides/formula-safety",
+        "Formula preparation & storage"
+      ],
+      [
+        "/flowcast",
+        "FlowCast predictions"
+      ]
+    ]
+  }
 }

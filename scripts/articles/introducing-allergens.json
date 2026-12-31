@@ -8,7 +8,7 @@
   "description": "What the AAP, CDC, NIAID and NHS say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.",
   "eyebrow": "Allergen introduction guide",
   "h1": "When and how do you introduce allergens like peanut and egg to a baby?",
-  "intro": "The US Dietary Guidelines say to introduce allergenic foods like peanut and egg with other complementary foods at about 6 months, and the CDC says to introduce them when you introduce other foods. For babies with severe eczema, egg allergy or both, an NIAID expert panel says peanut as early as 4 to 6 months, with allergy testing strongly considered first, and the AAP says to talk with the pediatrician first. The NHS asks families with eczema, an allergy or a family history to talk to a GP or health visitor first.",
+  "intro": "The US Dietary Guidelines say to introduce allergenic foods like peanut and egg with other complementary foods at about 6 months, and the CDC says to introduce them when you introduce other foods. For babies with severe eczema, egg allergy or both, an NIAID expert panel says peanut as early as 4 to 6 months, with allergy testing strongly considered first, and the AAP says to talk with the pediatrician first. The NHS asks families with eczema, an allergy or a family history to talk to a doctor first.",
   "image": "/screens/health-allergens-360.webp",
   "srcset": "/screens/health-allergens-360.webp 1x, /screens/health-allergens-720.webp 2x",
   "width": 360,
@@ -68,5 +68,12 @@
     "https://www.nhs.uk/conditions/anaphylaxis/"
   ],
   "hero": "/images/guides/introducing-allergens-1200.webp",
-  "hero_alt": "Illustration of a divided baby plate with scrambled egg, yogurt and flaked fish, a spoon of peanut butter beside it and a baby hand reaching in."
+  "hero_alt": "Illustration of a divided baby plate with scrambled egg, yogurt and flaked fish, a spoon of peanut butter beside it and a baby hand reaching in.",
+  "en_only": {
+    "image": "/screens/guides/allergens-360.webp",
+    "srcset": "/screens/guides/allergens-360.webp 1x, /screens/guides/allergens-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet."
+  }
 }

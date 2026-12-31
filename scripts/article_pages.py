@@ -106,6 +106,7 @@ def _load():
             "active": data.get("active", "resources"),
             "guide": True,
             "article": True,
+            "en_only": data.get("en_only"),
             "body": data["_body"],
             "faqs": [tuple(item) for item in data.get("faqs", [])],
             "related": [tuple(item) for item in data.get("related", [])],

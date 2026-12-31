@@ -4,7 +4,7 @@
   "active": "resources",
   "guide": true,
   "date": "2026-11-17",
-  "title": "How to Switch Baby Formula Safely | Feed Flow",
+  "title": "How to Switch Baby Formula | Feed Flow",
   "description": "The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms matter, and shortage rules.",
   "eyebrow": "Switching formula guide",
   "h1": "How do you switch baby formula?",
@@ -21,7 +21,7 @@
     ],
     [
       "Is store brand formula OK?",
-      "The FDA says every infant formula sold in the United States must meet its nutrient specifications, with minimum amounts for 29 nutrients. The AAP says most babies can switch between milk-based formulas, store brands included. The CDC says no brand of infant formula is best."
+      "The FDA says every infant formula sold in the United States must meet its nutrient specifications, with minimum amounts for the nutrients a baby needs. The AAP says most babies can switch between milk-based formulas, store brands included. The CDC says no brand of infant formula is best."
     ],
     [
       "Will switching formula help with gas or spitting up?",
@@ -73,5 +73,12 @@
     "https://www.nhs.uk/conditions/food-allergy/"
   ],
   "hero": "/images/guides/switching-formula-1200.webp",
-  "hero_alt": "Illustration of two different tins of formula on a kitchen counter with a prepared bottle and a scoop between them."
+  "hero_alt": "Illustration of two different cans of formula on a kitchen counter with a prepared bottle and a scoop between them.",
+  "en_only": {
+    "image": "/screens/guides/bottle-product-360.webp",
+    "srcset": "/screens/guides/bottle-product-360.webp 1x, /screens/guides/bottle-product-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s formula screen, with the Product button at the top where you pick which formula it is, and a bottle with 5 oz left."
+  }
 }

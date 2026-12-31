@@ -8,7 +8,7 @@
   "description": "No source gives a set time per side. What the NHS, CDC, AAP, WHO and UNICEF UK say about how often to nurse, switching sides, signs of a good feed and help.",
   "eyebrow": "Nursing length guide",
   "h1": "How long should a newborn nurse, and how often?",
-  "intro": "None of the sources we read sets a number of minutes. The NHS says to let your baby guide you as to how often and how long, and the AAP says to let them nurse until they seem full. For how often, the CDC and AAP both say about 8 to 12 times in 24 hours, and the NHS says at least 8 a day in the first few weeks. If you are worried about feeding, the CDC and NHS say to ask your baby's provider, midwife or health visitor.",
+  "intro": "Let your baby guide you, the NHS says, on how often and how long, and the AAP says to let them nurse until they seem full. For how often, the CDC and AAP both say about 8 to 12 times in 24 hours, and the NHS says at least 8 a day in the first few weeks. If you are worried about feeding, the CDC and NHS say to ask your baby's doctor or midwife.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -17,7 +17,7 @@
   "faqs": [
     [
       "How long should a newborn nurse on each side?",
-      "No source we read gives minutes per side. The NHS says to let your baby guide you on how long, and the AAP says to let them nurse until they seem full, often when they come off the breast on their own. The NHS says to encourage feeding fully from each breast."
+      "There is no set number of minutes per side. The NHS says to let your baby guide you on how long, and the AAP says to let them nurse until they seem full, often when they come off the breast on their own. The NHS says to encourage feeding fully from each breast."
     ],
     [
       "How often should a newborn breastfeed?",
@@ -69,5 +69,26 @@
     "https://www.who.int/health-topics/breastfeeding"
   ],
   "hero": "/images/guides/how-long-should-a-baby-nurse-1200.webp",
-  "hero_alt": "Illustration of a parent and baby resting together on a sofa with a cushion and a plain hourglass shape on a side table."
+  "hero_alt": "Illustration of a parent nursing a baby on a sofa, with an hourglass and a glass of water on a side table.",
+  "en_only": {
+    "image": "/screens/guides/nursing-timer-360.webp",
+    "srcset": "/screens/guides/nursing-timer-360.webp 1x, /screens/guides/nursing-timer-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s nursing timer with one ring for each side, 06:32 on Left and 04:10 on Right, a total of 10:42, and the Pause and Finish nursing buttons.",
+    "related": [
+      [
+        "/nursing-tracker",
+        "Nursing tracker"
+      ],
+      [
+        "/guides/newborn-feeding-schedule",
+        "Newborn feeding schedule"
+      ],
+      [
+        "/guides/cluster-feeding",
+        "What is cluster feeding?"
+      ]
+    ]
+  }
 }

@@ -17,7 +17,7 @@
   "faqs": [
     [
       "How many wet diapers should a newborn have?",
-      "The CDC's minimums for a breastfed baby are 1 on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4. The AAP says 6 or more a day with pale urine by 5 to 7 days old. The NHS says at least 6 heavy, wet nappies every 24 hours from day 5."
+      "The CDC's minimums for a breastfed baby are 1 on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4. The AAP says 6 or more a day with pale urine by 5 to 7 days old. The NHS says at least 6 heavy, wet diapers every 24 hours from day 5."
     ],
     [
       "How do I know if my breastfed baby is getting enough milk?",
@@ -29,11 +29,11 @@
     ],
     [
       "What are signs of dehydration in a baby?",
-      "The NHS lists a sunken soft spot on top of the head, sunken eyes, few or no tears when crying, fewer wet nappies than usual, and being drowsy or irritable. The AAP says to notify the pediatrician immediately if any warning sign of dehydration develops."
+      "The NHS lists a sunken soft spot on top of the head, sunken eyes, few or no tears when crying, fewer wet diapers than usual, and being drowsy or irritable. The AAP says to notify the pediatrician immediately if any warning sign of dehydration develops."
     ],
     [
       "Does Feed Flow tell me if my baby is eating enough?",
-      "No. Feed Flow keeps the record: the day's feeds, growth against the WHO Child Growth Standards and a Baby Report you can bring to a check-up. It does not judge whether your baby is eating enough. You can log wet and dirty diapers too, but those counts are a record, not a verdict. Your baby's doctor makes that call."
+      "No. Feed Flow keeps the record: the day's feeds, growth against the WHO Child Growth Standards and a Baby Report you can bring to a checkup. It does not judge whether your baby is eating enough. You can log wet and dirty diapers too, but those counts are a record, not a verdict. Your baby's doctor makes that call."
     ]
   ],
   "related": [
@@ -47,7 +47,7 @@
     ],
     [
       "/baby-report",
-      "Baby Reports for check-ups"
+      "Baby Reports for checkups"
     ]
   ],
   "queries": [
@@ -75,5 +75,12 @@
     "https://www.who.int/tools/child-growth-standards/standards"
   ],
   "hero": "/images/guides/is-my-baby-eating-enough-1200.webp",
-  "hero_alt": "Illustration of a parent in an armchair with a content baby resting on their shoulder after a feed."
+  "hero_alt": "Illustration of a parent in an armchair with a content baby resting on their shoulder after a feed.",
+  "en_only": {
+    "image": "/screens/guides/report-growth-360.webp",
+    "srcset": "/screens/guides/report-growth-360.webp 1x, /screens/guides/report-growth-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s Baby Report for Maya, with growth curves for weight and length on the WHO range: 16 lb 5 oz and 25.9 in at 6 months."
+  }
 }
