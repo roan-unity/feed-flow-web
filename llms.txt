@@ -166,7 +166,7 @@ Lactation consultants, pediatricians, nurses, midwives, doulas, dietitians, feed
 
 ## Privacy and medical boundary
 
-Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, pharmacist, nurse or lactation consultant. Baby data lives on the phone and in the parent's own iCloud. Website analytics are separate from baby records.
+Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, pharmacist, midwife, health nurse or lactation professional. Baby data lives on the phone and in the parent's own iCloud. Website analytics are separate from baby records.
 
 ## Guías en español
 - Guías para alimentar a tu bebé: https://tryfeedflow.app/es/guias
