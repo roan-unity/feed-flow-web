@@ -667,7 +667,7 @@ def sync_static_pages():
     """Hand-edited pages keep their body, but their header and footer come from here (between ff: markers)."""
     block = lambda name, html: f"<!--ff:{name}-->{html}<!--/ff:{name}-->"
     # (file, active nav key for the header's aria-current)
-    pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("professional-collaborations.html", ""), ("founding-families.html", ""), ("mom-creator-affiliate-program.html", ""),
+    pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("professional-collaborations.html", ""), ("mom-creator-affiliate-program.html", ""),
              ("support.html", ""), ("privacy.html", ""), ("terms.html", ""), ("features.html", ""),
              ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", "")]
     for name, active in pages:

@@ -1,6 +1,6 @@
 # Internal files are not public. Cloudflare Pages applies a redirect even when a file
 # exists at that path, so these send visitors to the not found page. The JSON files the
-# pages and tools read at the root (founding, ratings, reviews, roadmap, releases) stay public.
+# pages and tools read at the root (ratings, reviews, roadmap, releases) stay public.
 /TRANSLATING.md /404 302
 /ANALYTICS.md /404 302
 /SEO_CHECK.md /404 302
@@ -29,8 +29,12 @@
 # The app is live, so the pre-launch beta page is retired.
 /beta / 301
 /beta.html / 301
-/founding /founding-families 301
-/founders /founding-families 301
+
+# Founding families is retired.
+/founding / 301
+/founders / 301
+/founding-families / 301
+/founding-families.html / 301
 
 # Spanish pages: English-style paths lead to the Spanish slugs.
 /es/faq /es/preguntas-frecuentes 301
