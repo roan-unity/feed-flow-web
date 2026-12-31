@@ -141,7 +141,8 @@ def short_article(art, arrow, related_info="Related information"):
     (at most 150 words, written in content/landing-pages.json) and the one disclaimer card."""
     d = art["disclaimer"]
     body = art["html"].replace(" ARROW", " " + arrow)
-    return (f'<div class="wrap content-layout"><article class="article-body"><section><h2>{escape(art["h"])}</h2>{body}</section></article>'
+    h2 = f'<h2>{escape(art["h"])}</h2>' if art.get("h") else ""  # none when the band heading above already says it
+    return (f'<div class="wrap content-layout"><article class="article-body"><section>{h2}{body}</section></article>'
             f'<aside class="article-aside" aria-label="{escape(related_info)}"><div class="aside-card"><h2>{escape(d["h"])}</h2><p>{escape(d["p"])}</p></div></aside></div>')
 
 
@@ -216,7 +217,7 @@ def family_section(slug, alt=None, caption="Illustrative image"):
             f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(alt or fam["alt"], quote=True)}"><figcaption>{escape(caption)}</figcaption></figure></div></section>')
 
 
-def app_node(page, url, shown, lang="en", offer="Free to download. Logging is free, forever. Optional purchases are available in the App Store.", size=("-720.webp", 720, 1565)):
+def app_node(page, url, shown, lang="en", offer="Free to download. Logging feeds, sleep and diapers is free. Optional purchases are available in the App Store.", size=("-720.webp", 720, 1565)):
     """The page's SoftwareApplication, copied from the home page's node (same offer wording), without a rating: a count
     that ages is not stated on these pages. Screenshots are this page's own frames."""
     return {"@type": "SoftwareApplication", "@id": "https://tryfeedflow.app/#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",

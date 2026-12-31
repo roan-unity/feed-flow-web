@@ -15,7 +15,7 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. A prep
 - **Today at a glance:** nursing, bottles, pumping, water and solids all appear in the day's timeline. The milk total counts formula, pumped milk and nursing (nursing as an estimate). Solids and water are shown separately.
 - **Formula products:** each product shows its milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
 - **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the FlowCast card on Home. The next meal beside the baby's picture, the rest of the day ahead and the likely amounts are part of Premium. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
-- **Caregiver sharing:** invite everyone who looks after your baby. They log through their own iCloud and can change their own entries for 48 hours. Roles are labels that say who is who. Premium adds a detailed activity feed.
+- **Caregiver sharing:** invite everyone who looks after your baby. They log through their own iCloud and can change the feeds, sleeps and diapers they logged for 48 hours. Roles are labels that say who is who. Premium adds a detailed activity feed.
 
 ## Sleep and diapers
 

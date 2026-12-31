@@ -99,7 +99,7 @@ COPY = {
     "en": {
         "q1": "What is it?", "q2": "Where is it?", "q3": "When?", "pick_first": "Choose what it is first.", "now": "Now", "or_at": "or at",
         "region": "Show times for", "resp": "These are the times the named authority publishes. Check them against the source and with your own health professional. Your room, your fridge and your baby may differ.",
-        "app": "This page does not remind you, and it keeps nothing. When you start the bottle in Feed Flow, a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. One hour is the time the CDC gives once a formula feed has begun. It does not cover milk in the fridge or freezer.",
+        "app": "This page does not remind you, and it keeps nothing. When you start the bottle in Feed Flow, a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. One hour is the time the CDC gives once a formula feed has begun. The countdown in the app is for a bottle in use, not for milk in the fridge or freezer.",
         "download": "Download on the App Store",
         "guides": [("/guides/breast-milk-storage", "Full guide: how long breast milk keeps"), ("/guides/formula-safety", "Full guide: formula preparation and storage")],
         "noscript": "This tool needs JavaScript. The times are in the table below.",
@@ -208,8 +208,6 @@ BODY = {
 FAQS = {
     "en": [
         ("How long can breast milk sit out?", "The CDC says freshly pumped breast milk can stay at room temperature, 77°F or colder, for up to 4 hours. The NHS page gives no room temperature time."),
-        ("How long is a bottle good for once my baby has drunk from it?", "For breast milk, the CDC says to use what is left within 2 hours, and the NHS says within 1 hour. For formula, the CDC says to use the bottle within 1 hour from when the feed begins, and the NHS says to throw away any formula left after a feed."),
-        ("How long does thawed breast milk last in the fridge?", "The CDC says to use it within 24 hours, counted from when it is completely thawed. The NHS says to use defrosted milk right away."),
         ("Does this page save my times or remind me?", "No. If you want a countdown you can see without opening anything, start the bottle in Feed Flow and it shows on your Lock Screen."),
     ],
     "es": [

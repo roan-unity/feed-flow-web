@@ -175,7 +175,7 @@
     "parent"
    ],
    "q": "Isn't this just another feeding app?",
-   "a": "It tracks much more than feeds. The record holds feeding, sleep, diapers, solids with allergens and reactions, medicines, vaccines, vitamin D, growth on the WHO curves and milestones, and it all meets in one report. Feeding is where it started and what we know best, and the rest was added because parents asked for one app in place of several.",
+   "a": "It tracks much more than feeds. The record holds feeding, sleep, diapers, solids with allergens and reactions, medicines, vaccines, growth on the WHO curves and milestones. With Premium it also adds up vitamin D and gathers it all in one report. Feeding is where it started and what we know best, and the rest was added because parents asked for one app in place of several.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -201,7 +201,7 @@
     "professional"
    ],
    "q": "Families already use the notes app. Why change?",
-   "a": "Notes work, until someone asks how the last five days went. Then you scroll. Feed Flow is as quick as a note to write, and it adds up the days for you: feeds, wet and dirty diapers, weight, and a report you can hand over in a visit.",
+   "a": "Notes work, until someone asks how the last five days went. Then you scroll. Feed Flow is as quick as a note to write, and it adds up the days for you: feeds, wet and dirty diapers, weight, and a report you can hand over at a visit.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -281,7 +281,7 @@
     "professional"
    ],
    "q": "How do I log a feed?",
-   "a": "Tap the type above the big log button to choose what to log: formula, pumped milk, nursing, solids or water, and also diapers, sleep and health. For a bottle, set the amount with the slider or the size buttons and tap to log. Nursing and bottles can run as a live timer, you can adjust the start time, and an entry on a baby you added can be edited or deleted later. People you invite can change their own entries for 48 hours. Everything works with one hand.",
+   "a": "Tap the type above the big log button to choose what to log: formula, pumped milk, nursing, solids or water, and also diapers, sleep and health. For a bottle, set the amount with the slider or the size buttons and tap to log. Nursing and bottles can run as a live timer, you can adjust the start time, and an entry on a baby you added can be edited or deleted later. People you invite can change the feeds, sleeps and diapers they logged for 48 hours. Everything works with one hand.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -322,7 +322,7 @@
     "professional"
    ],
    "q": "Is Feed Flow only for feeding?",
-   "a": "No. You can log feeding, sleep, diapers, solids and allergens, vitamin D, growth, milestones, sick days, medicine and vaccines. It is all kept in one record. Feeds, sleep, diapers, medicine and vaccines share one timeline, and the report, part of Premium, gathers what you logged. Use the parts you need and leave the rest alone.",
+   "a": "No. You can log feeding, sleep, diapers, solids and allergens, growth, milestones, sick days, medicine and vaccines, and vitamin D with Premium. It is all kept in one record. Feeds, sleep, diapers, medicine and vaccines share one timeline, and the report, part of Premium, gathers what you logged. Use the parts you need and leave the rest alone.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -402,7 +402,7 @@
     "parent"
    ],
    "q": "My partner's logs do not show on my phone. What do I do?",
-   "a": "It is nearly always iCloud catching up or one phone being signed out of iCloud. The app has a Troubleshooting page in Settings, and our help article walks through it step by step: https://tryfeedflow.app/help/sharing-sync If that does not solve it, write to support and we will help you.",
+   "a": "Most often your partner is logging on their own copy of the baby, not the shared one. After that, check the invite and iCloud on both phones. Our help article goes through it step by step: https://tryfeedflow.app/help/sharing-sync If that does not solve it, write to support and we will help you.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -442,7 +442,7 @@
     "parent"
    ],
    "q": "Does Feed Flow promote formula?",
-   "a": "No. There are no ads, no sponsored placements and no paid ranking, and we have no commercial agreement with any maker of formula, bottles or nipples. Breastfeeding, pumped milk, formula and solids are treated the same. The product list exists so you can record what your own baby has and so the app can count nutrients such as vitamin D from that product. Feed Flow does not make or sell formula, bottles or nipples, so the WHO International Code of Marketing of Breast-milk Substitutes does not formally apply to it. We still care about what the code is for: parents should get information, not marketing.",
+   "a": "No. There are no ads, no sponsored placements and no paid ranking, and we have no commercial agreement with any maker of formula, bottles or nipples. Breastfeeding, pumped milk, formula and solids are treated the same. The product list exists so you can record what your own baby has and so the app can count nutrients such as vitamin D from that product. Feed Flow has no certification from the WHO or any breastfeeding organization and claims none.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -576,7 +576,7 @@
     "professional"
    ],
    "q": "How does allergen tracking work?",
-   "a": "When you log a food, the app recognizes the major allergens in it and adds them for you to the list of allergens your baby has tried. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
+   "a": "When you log a food, the app recognizes the major allergens in it and counts how many of the nine your baby has tried. The list of which ones, with first dates, comes with Premium. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -589,7 +589,7 @@
     "professional"
    ],
    "q": "Can I log texture, like purée, mashed or soft pieces?",
-   "a": "There is no separate texture field. You can add a comment to the meal, such as purée, mashed or soft pieces, and photos.",
+   "a": "There is no separate texture field. You can add a comment to the meal, such as purée, mashed or soft pieces.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -617,7 +617,7 @@
     "professional"
    ],
    "q": "Does Feed Flow track diapers?",
-   "a": "Yes. Wet, Dirty, Both or Dry in one tap, with color, consistency and a photo when you want. Today shows wet and dirty counts, and the report shows the daily counts for the person who looks after your baby's health.",
+   "a": "Yes. Wet, Dirty, Both or Dry in one tap, with color, consistency and a photo when you want. Today shows wet and dirty counts, and the report, part of Premium, shows the daily counts for your pediatrician.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -658,7 +658,7 @@
     "professional"
    ],
    "q": "Can I look back at how a night went?",
-   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. Your own entries stay open on every day. Totals and comparisons older than 14 days are part of Premium.",
+   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. You can always open your own entries, however old they are. Totals and comparisons older than 14 days are part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -686,7 +686,7 @@
     "professional"
    ],
    "q": "Can I share the record with my doctor or lactation consultant?",
-   "a": "Yes. The baby report gathers feeding, sleep, diapers, growth, solids, allergens, reactions and your own comments into one PDF that you can send or show in the visit. The report is part of Premium.",
+   "a": "Yes. The baby report gathers feeding, sleep, diapers, growth, solids, allergens, reactions and your own comments into one PDF that you can send ahead or show at the visit. The report is part of Premium.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -714,7 +714,7 @@
     "professional"
    ],
    "q": "What does the report look like?",
-   "a": "It is a PDF made for the visit: feeds, milk per day, breast, formula and pumping, solids and allergens, vitamin D, sick days, medicines, vaccines, growth on the WHO curves and milestones. The example babies in Settings let you see one before you log anything. The report is part of Premium.",
+   "a": "It is a PDF made for the visit: feeds, milk per day, breast, formula and pumping, solids and allergens, vitamin D, sick days, medicines, vaccines, growth on the WHO curves and milestones. The example babies in Settings let you see one before you log anything.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"

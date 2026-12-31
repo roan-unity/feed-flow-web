@@ -22,7 +22,7 @@
     },
     {
      "h": "Minutes and feeds, added up",
-     "p": "Each day's breastfeeding minutes and feeds are added up, with left and right when you track sides. A chart shows what time each feed was."
+     "p": "See each day's total, with left and right when you track sides. A chart shows the time of day for each feed."
     }
    ],
    "faqs": [
@@ -32,7 +32,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Logging is free: every feed, with sides, pauses and the day's totals. Your own entries stay open on every day. Totals and comparisons older than 14 days are part of Premium."
+     "a": "Logging is free: every feed, with sides, pauses and the day's totals. You can always open your own entries, however old they are. Totals and comparisons older than 14 days are part of Premium."
     },
     {
      "q": "Can my partner see the feeds?",
@@ -40,7 +40,7 @@
     },
     {
      "q": "Can I log a feed I forgot to time?",
-     "a": "Yes. Open Quick log to add a feed that already happened, with when it ended and how long it lasted."
+     "a": "Yes. Open Quick log, then set when the feed ended and how long it lasted."
     }
    ],
    "related": [
@@ -69,7 +69,7 @@
    ],
    "faq_h": "Questions about the breastfeeding tracker",
    "en_slug": "nursing-tracker",
-   "src": "0a1e3ed4d3",
+   "src": "262e68cbac",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-nursing.jpg",
@@ -85,7 +85,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-03",
-       "alt": "Breastfeeding minutes, day by day. Left and right, added up"
+       "alt": "Nursing minutes, day by day. Left and right, added up"
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-04",
@@ -128,11 +128,11 @@
     },
     {
      "h": "Every session in the journal",
-     "p": "Each session shows its amount, and left and right when you log them. Wrong time or wrong side? Tap the session later to change it or delete it. If someone shared the baby with you, you can change your own sessions for 48 hours."
+     "p": "Each session shows its amount, and left and right when you log them. Wrong time or wrong side? Tap the session later to change it or delete it."
     },
     {
      "h": "Pumped milk bottles get their own countdown",
-     "p": "The countdown begins when you start the bottle in the app, so you can see how much time is left."
+     "p": "The countdown begins when you start the bottle in the app, so you can see how much time is left on the milk."
     }
    ],
    "faqs": [
@@ -146,7 +146,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. When those sessions reach back more than about two weeks, the comparison is part of Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. If those sessions go back further than two weeks, the comparison needs Premium."
     },
     {
      "q": "How long is the countdown for pumped milk?",
@@ -163,8 +163,8 @@
      "Formula and bottle tracker"
     ],
     [
-     "/combo-feeding",
-     "Mixed feeding"
+     "/uk/newborn-tracker",
+     "Newborn tracker"
     ]
    ],
    "crumb": "Pumping tracker",
@@ -179,7 +179,7 @@
    ],
    "faq_h": "Questions about the pumping tracker",
    "en_slug": "pumping-tracker",
-   "src": "ed2cc7e56f",
+   "src": "d5fe9a7527",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-pumping.jpg",
@@ -229,16 +229,16 @@
    "title": "Formula Feeding Tracker With Bottle Timer | Feed Flow!",
    "description": "Track bottles of formula or pumped milk on iPhone. See the time left on each bottle and how much your baby took, in millilitres or ounces. Free to download.",
    "h1": "Bottle feeding tracker with a formula countdown",
-   "hero": "See how much time is left on this bottle. This formula feeding tracker counts down from when you start the bottle in the app, and keeps the amount taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
+   "hero": "See how much time is left on this bottle. This formula feeding tracker counts down for you and keeps the amount taken. When the time you set runs out, the app tells you.",
    "article_h": "More about the formula feeding tracker",
    "heroes": [],
    "benefits": [
     {
      "h": "A countdown from the moment you start the bottle",
-     "p": "The ring counts down your window, and the amount taken so far stands below it. A bottle of pumped milk gets a window of its own."
+     "p": "The ring counts down the time you set, and the amount taken so far stands below it."
     },
     {
-     "h": "When the window runs out, you see it",
+     "h": "When the time runs out, you see it",
      "p": "The ring reaches 0:00 and one button logs the amount taken so far. Change the amount first if your baby took more or less."
     },
     {
@@ -249,7 +249,7 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Bottle window. Feed Flow can't test the milk, so check it against the label, or ask your health visitor or GP."
+     "a": "One hour for prepared formula and two for pumped milk. You can change it in Settings, under Bottle window. Feed Flow can't test the milk, so check the time against the formula label, or ask your health visitor or GP."
     },
     {
      "q": "Does it work in millilitres or ounces?",
@@ -274,10 +274,6 @@
    ],
    "related": [
     [
-     "/guides/how-much-formula-by-age",
-     "How much formula by age"
-    ],
-    [
      "/uk/pumping-tracker",
      "Pumping tracker"
     ],
@@ -286,14 +282,14 @@
      "Breastfeeding tracker"
     ],
     [
-     "/bottle-countdown",
-     "Bottle countdown"
+     "/uk/share-feeding-log",
+     "Shared feeding log"
     ]
    ],
    "crumb": "Formula and bottle tracker",
    "article": {
     "h": "Bottles and countdowns",
-    "html": "<p>Log what you made up and what your baby took. Formula and pumped milk bottles sit beside breastfeeding and pumping.</p><p>The countdown is a memory aid, not a sensor. Set the window by the formula label and your health visitor or GP.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Formula preparation and storage ARROW</a>",
+    "html": "<p>Log what you made up and what your baby took. Formula and pumped milk bottles sit beside breastfeeding and pumping.</p><p>The countdown is a memory aid, not a sensor. Set the window by the formula label and your health visitor or GP.</p><a class=\"text-link\" href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/\" target=\"_blank\" rel=\"noopener\">NHS: how to make up baby formula ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -397,22 +393,22 @@
    ],
    "related": [
     [
-     "/guides/allergen-reaction-diary",
-     "Allergen reaction diary"
-    ],
-    [
      "/uk/baby-health-tracker",
      "Baby health"
     ],
     [
      "/uk/breastfeeding-tracker",
      "Breastfeeding tracker"
+    ],
+    [
+     "/uk/baby-growth-tracker",
+     "Growth and development"
     ]
    ],
    "crumb": "Weaning and allergens tracker",
    "article": {
     "h": "A reaction, written down",
-    "html": "<p>After a new food, you write down what you saw, when it showed, when it passed, and which food you wonder about. Each note keeps its own time, so the order is clear when you talk to your GP or health visitor.</p><p>An order in time alone doesn't show that a food caused anything. Your baby may also have a cold, dry skin or another new food on the same day. Feed Flow keeps the diary; your GP or health visitor reads it.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">How to keep an allergen reaction diary ARROW</a>",
+    "html": "<p>Each note keeps its own time and the food you wonder about, so the order is clear when you talk to your GP or health visitor.</p><p>An order in time alone doesn't show that a food caused anything. Your baby may also have a cold, dry skin or another new food on the same day. Feed Flow keeps the diary, and you can show it to your GP or health visitor.</p><a class=\"text-link\" href=\"https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/\" target=\"_blank\" rel=\"noopener\">NHS: food allergies in babies and young children ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -489,7 +485,7 @@
     },
     {
      "h": "A night with wakings stays one night",
-     "p": "Slide to Woke up when your baby wakes and to Asleep again when they settle, as often as the night needs. It stays one night until you slide to End night. If you forget that after a waking, the night ends at that waking by itself."
+     "p": "Slide to Woke up when your baby wakes and to Asleep again when they settle, as often as the night needs. It stays one night until you slide to End night. If your baby wakes for the day and you forget End night, the app ends the night at the last waking."
     },
     {
      "h": "Today's sleep, in numbers",
@@ -511,11 +507,11 @@
     },
     {
      "q": "How far back can I see?",
-     "a": "Your own entries stay open on every day. Totals and comparisons older than 14 days are part of Premium. The list of nights and naps by day is part of Premium too."
+     "a": "You can always open your own entries, however old they are. Totals and comparisons older than 14 days are part of Premium, and so is the week view of nights and naps."
     },
     {
      "q": "Can I see how long it takes my baby to fall asleep?",
-     "a": "Yes. Choose Session under Settings, Sleep. Start then begins when you put your baby down, and Fell asleep marks when they drop off. The app starts in Quick, which counts from when your baby falls asleep."
+     "a": "Yes. Choose Session under Settings, Sleep. Then press Start when you put your baby down, and Fell asleep when they drop off. The app starts in Quick, which counts from when your baby falls asleep."
     }
    ],
    "related": [
@@ -534,8 +530,8 @@
    ],
    "crumb": "Sleep tracker",
    "article": {
-    "h": "The handle, night and day",
-    "html": "<p>While your baby sleeps there is one handle at the bottom of the screen. Slide it left for <strong>Woke up</strong>, or right for <strong>End night</strong> (<strong>End nap</strong> by day). After a waking, the left side says <strong>Asleep again</strong>. A tap alone saves nothing, so you can't end the night by accident.</p>",
+    "h": "You slide to end a sleep",
+    "html": "<p>A tap alone saves nothing, so you can't end the night by accident.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -552,7 +548,7 @@
    ],
    "faq_h": "Questions about the baby sleep tracker",
    "en_slug": "sleep-tracker",
-   "src": "1b92307195",
+   "src": "da1e7999c2",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-sleep.jpg",
@@ -608,7 +604,7 @@
    "benefits": [
     {
      "h": "Saved the moment you tap",
-     "p": "Open the menu, tap the nappy button, tap what you found."
+     "p": "Open Nappy and tap what you found. That one tap saves it."
     },
     {
      "h": "Colour and texture, when you want them",
@@ -616,7 +612,7 @@
     },
     {
      "h": "The week at a glance",
-     "p": "How many were wet and how many were dirty, today and over the last 7 days. The chart of wet and dirty nappies per day is part of Premium."
+     "p": "Under Baby, then Health, you see how many were wet and how many were dirty, today and over the last 7 days."
     }
    ],
    "faqs": [
@@ -634,7 +630,7 @@
     },
     {
      "q": "Where do I see the week?",
-     "a": "Open Baby, then Health. Your own entries stay open on every day. The day by day chart is part of Premium, and so are totals and comparisons older than 14 days."
+     "a": "Open Baby, then Health. You can always open your own entries, however old they are. The day by day chart is part of Premium, and so are totals and comparisons older than 14 days."
     }
    ],
    "related": [
@@ -671,7 +667,7 @@
    ],
    "faq_h": "Questions about the baby nappy tracker",
    "en_slug": "diaper-tracker",
-   "src": "ebcf8f43b0",
+   "src": "b5713fff48",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-diaper.jpg",
@@ -721,7 +717,7 @@
    "title": "Baby Growth Tracker and Centile Chart | Feed Flow!",
    "description": "Log weight in kg, length and head size in cm, and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
    "h1": "Baby growth tracker with the WHO curve",
-   "hero": "Every weigh-in on the WHO curve. This baby growth tracker plots weight in kilograms, with length and head in centimetres, and shows where the weight sits on the WHO curve. Tick off milestones as they come.",
+   "hero": "Every weigh-in on the WHO curve. Log weight, length and head size at home or after the clinic, and tick off milestones as they come.",
    "article_h": "More about the baby growth tracker",
    "heroes": [],
    "benefits": [
@@ -745,7 +741,7 @@
     },
     {
      "q": "What does a centile mean?",
-     "a": "The app calls it a percentile. It compares your baby with the WHO reference. The 25th centile means about 25 of 100 babies of the same age and sex weigh less. It describes your baby's growth; it doesn't judge it."
+     "a": "A centile compares your baby with the WHO reference. The 25th centile means about 25 of 100 babies of the same age and sex weigh less. It describes growth; it doesn't judge it. In the app it is called a percentile."
     },
     {
      "q": "Can I log readings from the clinic?",
@@ -769,16 +765,12 @@
     },
     {
      "q": "Can I add my own milestones?",
-     "a": "Yes. They stay on the phone you add them on."
+     "a": "Yes. All milestones, yours and the ones on the list, stay on the phone you add them on."
     }
    ],
    "related": [
     [
-     "/guides/who-growth-percentiles",
-     "WHO centiles explained"
-    ],
-    [
-     "/baby-report",
+     "/uk/baby-report",
      "Baby Report"
     ],
     [
@@ -810,7 +802,7 @@
    ],
    "faq_h": "Questions about the baby growth tracker",
    "en_slug": "growth-development",
-   "src": "8885e800f4",
+   "src": "b8533b529f",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-growth.jpg",
@@ -858,7 +850,7 @@
    "use": "health",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Health Tracker: Flag What to Ask Your GP | Feed Flow!",
-   "description": "Baby health tracker for iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed.",
+   "description": "Flag anything you log and find it again at the GP. Jabs, medicines, reactions and sick days, with their dates, in one iPhone app.",
    "h1": "Baby health tracker: flag what to ask your GP or health visitor",
    "hero": "Flag anything you log and come back to it when you see your GP or health visitor. Vaccinations, medicines and reactions sit on the same timeline as every feed, nappy and sleep.",
    "article_h": "More about the baby health tracker",
@@ -874,7 +866,7 @@
     },
     {
      "h": "Every date, kept for you",
-     "p": "Jabs, medicines and reactions show up in the day, next to the feeds. Sick days are listed under Baby, then Health."
+     "p": "Sick days are listed under Baby, then Health. Jabs, medicines and reactions also show up in the day."
     }
    ],
    "faqs": [
@@ -891,10 +883,6 @@
      "a": "Yes. Open the list at the appointment, or share the report as a PDF, where flags have their own section. The report is part of Premium."
     },
     {
-     "q": "Can I flag something from the Today list?",
-     "a": "Yes. Swipe a row to flag it or add a comment."
-    },
-    {
      "q": "Can I keep track of my baby's medicines and jabs?",
      "a": "Yes. A vaccine is saved with its date, and a medicine with its name, the time you gave it and your note, so the dates are there when your GP or health visitor asks."
     },
@@ -905,15 +893,11 @@
    ],
    "related": [
     [
-     "/vitamin-d-tracker",
-     "Vitamin D tracker"
-    ],
-    [
      "/uk/weaning-tracker",
      "Weaning and allergens"
     ],
     [
-     "/baby-report",
+     "/uk/baby-report",
      "Baby Report"
     ],
     [
@@ -924,7 +908,7 @@
    "crumb": "Baby health tracker",
    "article": {
     "h": "Vitamin D",
-    "html": "<p>Vitamin D has its own daily tick and an optional evening reminder. Vitamin D tracking comes with Premium.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Read about vitamin D tracking ARROW</a>",
+    "html": "<p>Vitamin D tracking comes with Premium and is off until you turn it on in Settings. Then you get a daily tick and an evening reminder, which you can turn off.</p><a class=\"text-link\" href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">NHS: vitamins for children ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -941,7 +925,7 @@
    ],
    "faq_h": "Questions about the baby health tracker",
    "en_slug": "baby-health",
-   "src": "6d9b4d91f2",
+   "src": "af11be9206",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-health.jpg",
@@ -1006,7 +990,7 @@
     },
     {
      "h": "Everyone who helps sees the day",
-     "p": "Invite your partner, a grandparent or a babysitter. Give each person a role, so everyone knows who is who. Everyone logs from their own iPhone."
+     "p": "Invite your partner, a grandparent or a babysitter. Give each person a role, so everyone knows who is who. Everyone logs from their own iPhone. It's free."
     },
     {
      "h": "Which side, and for how long",
@@ -1019,20 +1003,12 @@
    ],
    "faqs": [
     {
-     "q": "Can I set it up before my baby is born?",
-     "a": "Yes. You can look around while you wait, and logging starts when your baby is born."
-    },
-    {
      "q": "What can I log for a newborn?",
      "a": "Breastfeeding, pumped milk and formula bottles, pumping sessions, nappies, sleep, weight and more. Water and solids are there when you need them later."
     },
     {
      "q": "Is logging free?",
      "a": "Yes. Logging feeds, sleep and nappies is free. Vitamin D tracking comes with Premium."
-    },
-    {
-     "q": "Can my partner log too?",
-     "a": "Yes. Invite your partner or family to log on the same baby. It's free."
     },
     {
      "q": "Does it work in millilitres and kilograms?",
@@ -1047,11 +1023,10 @@
    "faq_h": "Questions about the newborn tracker",
    "article_h": "Bring the first weeks to your midwife or health visitor",
    "article": {
-    "h": "One report from your log",
     "html": "<p>The Baby Report puts what you logged into a PDF you can share, with feeds and nappies in one place. The report is part of Premium.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
-     "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your paediatrician, nurse or lactation consultant."
+     "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
     }
    },
    "queries": [
@@ -1082,7 +1057,7 @@
    ],
    "slug": "uk/newborn-tracker",
    "en_slug": "newborn-tracker",
-   "src": "0918dbcbe0",
+   "src": "07c1313343",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-newborn.jpg",
@@ -1129,7 +1104,7 @@
    "active": "growth",
    "crumb": "Baby Reports",
    "eyebrow": "Baby Reports",
-   "title": "Baby Feeding Log for Your Health Visitor | Feed Flow!",
+   "title": "Baby Report for Your Health Visitor or GP | Feed Flow!",
    "description": "A baby report for your health visitor or GP: feeds, nappies, sleep, WHO growth curves, allergens and reactions. Private in your iCloud and ready to share.",
    "h1": "A baby report for your health visitor, from your own log",
    "hero": "Turn what you log into one clear PDF for your health visitor, GP or lactation consultant. Your log stays private, on your phone and in your own iCloud, until you choose to share. The report is part of Premium.",
@@ -1151,11 +1126,11 @@
    "faqs": [
     {
      "q": "What is included in the Baby Report?",
-     "a": "Feeding totals and patterns, wet and dirty nappies, sleep, solids with allergens and reactions, WHO growth curves and centiles for weight, length and head circumference, and developmental milestones from your own records."
+     "a": "Feeding totals and patterns, wet and dirty nappies, sleep, solids with allergens and reactions, WHO growth curves and centiles for weight, length and head circumference, developmental milestones, sick days, vaccines, and anything you flagged, with your comments."
     },
     {
      "q": "Can I share the report with my GP, health visitor or lactation consultant?",
-     "a": "Yes. It is a conversation aid, not a diagnosis."
+     "a": "Yes. Print it, or send the PDF."
     },
     {
      "q": "Is my baby's report stored on Feed Flow's servers?",
@@ -1163,13 +1138,13 @@
     },
     {
      "q": "Do I need full Premium for reports?",
-     "a": "Reports are included with Premium, and a separate Reports Pass is available. The App Store shows current options and prices."
+     "a": "No. Premium includes the report, and a Reports Pass opens the report alone. The App Store shows the prices."
     }
    ],
    "article_h": "More about the Baby Report",
    "article": {
     "h": "Bring it to the appointment",
-    "html": "<p>Print the report, share the PDF or open it during an appointment. A health visitor can see how things have gone, a GP can see the wider picture, and a lactation consultant can go through the feeds with real amounts and times. Feed Flow does not diagnose from the report or replace an examination.</p><p>Nothing is sent until you share it.</p><p>You can also download your data as files from Settings, and delete it at any time.</p><p>Everyday feed logging remains free. See the current purchase options and regional pricing in the App Store.</p><a class=\"text-link\" href=\"/privacy\">Read the privacy policy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
+    "html": "<p>Print the report, share the PDF or open it during an appointment. A health visitor can see how things have gone, a GP can see the wider picture, and a lactation consultant can go through the feeds with real amounts and times.</p><p>You can also download your data as files from Settings, and delete it at any time.</p><a class=\"text-link\" href=\"/privacy\">Read the privacy policy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your paediatrician, midwife, health visitor or lactation professional."
@@ -1195,7 +1170,7 @@
    ],
    "en_slug": "baby-report",
    "use": "",
-   "src": "c05d36e2b2",
+   "src": "3b5554a299",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-doctor-report.jpg",
@@ -1245,7 +1220,7 @@
    "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
    "description": "A shared baby tracker for you, your partner, grandparents or a babysitter. Everyone logs from their own iPhone. Sharing is free.",
    "h1": "A shared baby tracker for you and your partner",
-   "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone through their own iCloud, so you can look instead of asking \"has the baby been fed?\" Sharing is free for everyone who helps.",
+   "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone through their own iCloud, so you can look instead of asking \"has the baby been fed?\"",
    "heroes": [],
    "benefits": [
     {
@@ -1254,25 +1229,21 @@
     },
     {
      "h": "Hand over until tonight",
-     "p": "Hand the baby over, and feed reminders go to whoever has the baby."
+     "p": "Pick who has the baby and for how long. They get the feed reminders while you rest."
     },
     {
      "h": "Everyone sees the same day",
-     "p": "Logged on one phone, there on the others, with the time. A bottle's countdown stays on the phone that made the bottle."
+     "p": "Logged on one phone, there on the others, with the time. A bottle's countdown stays on the phone that started it."
     }
    ],
    "faqs": [
-    {
-     "q": "Can my partner and I both log feeds?",
-     "a": "Yes. Invite your partner to the same baby log and both of you log from your own iPhone."
-    },
     {
      "q": "Who can I invite?",
      "a": "The people who help you look after your baby, such as a partner, a grandparent, a nanny or a babysitter."
     },
     {
      "q": "Does everyone I invite get the same access?",
-     "a": "Yes. Everyone you invite can log, see the day and change their own entries for 48 hours. The person who added the baby can change everything."
+     "a": "Yes. Everyone you invite can log and see the day, and change the feeds, sleeps and nappies they logged for 48 hours. The person who added the baby can change everything."
     },
     {
      "q": "Does sharing cost extra?",
@@ -1286,7 +1257,7 @@
    "article_h": "More about sharing",
    "article": {
     "h": "How sharing works",
-    "html": "<p>Invite them from the app. Once they accept, everyone sees and adds to the same log.</p><p>The night shift, the morning at grandma's, the babysitter on a night out: with one shared log, everyone's phone already shows when the baby last fed and how much. Solids and allergen introductions are shared the same way.</p><p>The baby log lives on your phones and in your own iCloud accounts. Feed Flow has no ads. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
+    "html": "<p>Invite your partner or anyone else who helps from the Family tab. Once they accept, everyone sees and adds to the same log.</p><p>The night shift, the morning at grandma's, the babysitter on a night out: with one shared log, everyone's phone already shows when the baby last fed and how much. Solids and allergen introductions are shared the same way.</p><p>The baby log lives on your phones and in your own iCloud accounts. Feed Flow has no ads. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your paediatrician, midwife, health visitor or lactation professional."
@@ -1294,12 +1265,12 @@
    },
    "related": [
     [
-     "/combo-feeding",
-     "Mixed feeding tracker"
+     "/uk/newborn-tracker",
+     "Newborn tracker"
     ],
     [
-     "/bottle-countdown",
-     "Bottle countdown"
+     "/uk/formula-feeding-tracker",
+     "Formula and bottle tracker"
     ],
     [
      "/uk/baby-report",
@@ -1308,7 +1279,7 @@
    ],
    "en_slug": "share-feeding-log",
    "use": "",
-   "src": "6c2c543e97",
+   "src": "0e3b56913f",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-family-sharing.jpg",
@@ -1328,7 +1299,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/family-sharing-04",
-       "alt": "Choosing a role for someone you invite: co-parent, or log and view"
+       "alt": "Give everyone a role. Co-parent, grandparent, nanny and more"
       },
       {
        "img": "/screens/landing/p4-1690-gb/family-sharing-05",
