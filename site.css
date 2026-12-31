@@ -686,6 +686,10 @@ html[data-theme="dark"] .form-status.error { background: #40231f; color: #ffb8aa
 .hiw-beat .hiw-copy .hiw-soon { margin-top: 12px; font-size: 14px; color: var(--ink-2); }
 .hiw-medlist { gap: 10px; }
 
+/* A card picture that is wide and short sits under its text, so its words stay readable. */
+.hiw-beat.hiw-beat-stack { grid-template-columns: minmax(0, 1fr); align-content: center; }
+.hiw-beat.hiw-beat-stack .hiw-device { justify-self: center; max-width: 360px; }
+
 /* Reviews banner right under the hero (Nov 2026): one scroll row, best review first; then the app areas, then the logging steps. */
 .proof { padding: 30px 0 36px; }
 .proof-heading { margin-bottom: 14px; align-items: center; }
