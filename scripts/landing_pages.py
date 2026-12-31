@@ -231,6 +231,11 @@ def app_node(page, url, shown, lang="en", offer="Free to download. Logging feeds
                             "width": size[1], "height": size[2]} for f in shown]}
 
 
+# The topic on the questions page that belongs to each English landing page.
+QA_TOPIC = {"formula-feeding": "#feeding", "nursing-tracker": "#feeding", "pumping-tracker": "#feeding", "solids-allergens": "#solids", "sleep-tracker": "#sleep-diapers", "diaper-tracker": "#sleep-diapers",
+            "growth-development": "#growth-health", "baby-health": "#growth-health", "newborn-tracker": "#newborn-family", "share-feeding-log": "#newborn-family", "baby-report": "#report"}
+
+
 def render(page, h, lang="en", ui=None):
     """h: helpers from build-content.py (header, footer, icon, L, schema, twins/hreflang of the existing page).
     lang: "en", or a language of i18n.LANDING_LANGS (page then comes from localize(); ui = that language's landing_ui strings)."""
@@ -269,9 +274,13 @@ def render(page, h, lang="en", ui=None):
         og_img, og_alt = "https://tryfeedflow.app" + slides["og"], escape(slides["og_alt"], quote=True)
     benefits = "".join(
         f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h2>{escape(b["h"])}</h2><p>{escape(b["p"])}</p></div>'
-        for i, b in enumerate(page["benefits"]))
+        for i, b in enumerate(page["benefits"] + (page.get("en_benefits", []) if lang == "en" else [])))
+    if lang == "en" and len(page["benefits"]) + len(page.get("en_benefits", [])) == 4:  # two by two instead of three and one
+        style += "<style>@media(min-width:761px){.lp-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>"
     faqs = "".join(f'<details>{comment(f["unv"]) if f.get("unv") else ""}<summary>{escape(f["q"])}</summary><div>{escape(f["a"])}</div></details>' for f in page["faqs"])
-    related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in page["related"])
+    related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in ([r for r in page["related"] if lang != "en" or r[0] not in page.get("en_related_drop", [])] + (page.get("en_related", []) if lang == "en" else [])))
+    # English: every question block ends with the way to the questions page, at the matching topic where there is one.
+    more_questions = f'<p style="margin-top:20px"><a class="text-link" href="/questions{QA_TOPIC.get(en_slug, "")}">More questions and answers {h["icon"]("arrow")}</a></p>' if lang == "en" else ""
     page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
     hreflang = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in h.get("hreflang", []))
     # English has its own Sleep and Diapers menu items; other languages keep the key in the content file.
@@ -301,7 +310,7 @@ def render(page, h, lang="en", ui=None):
 {page_notes}<main id="main"><section class="content-hero lp-hero"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{ui["home"]}">{ui["name"]}</a><span>/</span><span>{escape(crumb)}</span></nav><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['hero'])}</p><div class="hero-cta">{btn()}</div><p class="meta">{t["meta"]}</p></div></section>
 <section class="lp-shots" aria-label="{escape(ui["screens"], quote=True)}"><div class="wrap">{shots}</div></section>
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
-<section class="lp-faq"><div class="wrap"><h2>{escape(page.get('faq_h', t['faq']))}</h2><div class="faq-list">{faqs}</div></div></section>
+<section class="lp-faq"><div class="wrap"><h2>{escape(page.get('faq_h', t['faq']))}</h2><div class="faq-list">{faqs}</div>{more_questions}</div></section>
 {article}
 <section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid{' lp-r4' if len(page['related']) == 4 else ''}">{related}</div></div></section>
 {family_section(en_slug, page.get("family_alt"), ui["illustrative"])}<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"](lang, h.get("twins"))}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
@@ -401,6 +410,10 @@ def link_newborn():
             text = text[:at] + card + text[at:]
             if source in ("nursing-tracker", "diaper-tracker") or "lp-page" in text:
                 text = text.replace('<div class="resource-grid">' + card, '<div class="resource-grid lp-r4">' + card)
+            if "lp-page" in text and re.match(r'<!DOCTYPE html>\s*<html lang="en', text):  # four in a row only when the rows come out even
+                at = text.find('<div class="resource-grid')
+                cards = text.count('class="resource-card"', at)
+                text = text[:at] + re.sub(r'^<div class="resource-grid[^"]*">', f'<div class="resource-grid{" lp-r4" if cards % 4 == 0 else ""}">', text[at:])
             path.write_text(text, encoding="utf-8")
 
 
@@ -434,7 +447,7 @@ def build(helpers, existing, lang_builds=None):
         page = dict(page, slides={"en": data["engine_slides"][slug]})
         old = existing[slug]
         us_hreflang[slug], us_twins[slug] = old.get("hreflang", []), old.get("twins")
-        (ROOT / (slug + ".html")).write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), twins=old.get("twins"))), encoding="utf-8")
+        (ROOT / (slug + ".html")).write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), twins=landing_uk._twins("/" + slug, old.get("hreflang", []), old.get("twins")))), encoding="utf-8")
         print(f"Built landing {slug}.html")
     for lang, pages in lang_builds.items():
         wanted = langs_of(lang, data)

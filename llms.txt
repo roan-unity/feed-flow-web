@@ -6,15 +6,15 @@ Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Trac
 
 Feed Flow! is built in Norway by Zeolite and is available on the App Store: https://apps.apple.com/app/id6782075454
 
-Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start a bottle in the app and it counts down on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's log stays in the parent's own iCloud.
+Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start a bottle in the app and it counts down on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's log lives on the phones and in the iCloud of the person who added the baby.
 
 ## Feeding
 
 - **Breastfeeding and pumping:** log nursing, pumping, expressed milk and formula together without judgment.
-- **Bottle countdown:** the countdown runs from when you start the bottle in the app. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that made the bottle. It is a memory aid, not a safety sensor.
+- **Bottle countdown:** the countdown runs from when you start the bottle in the app. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that started the bottle. It is a memory aid, not a safety sensor.
 - **Today at a glance:** nursing, bottles, pumping, water and solids all appear in the day's timeline. The milk total counts formula, pumped milk and nursing (nursing as an estimate). Solids and water are shown separately.
 - **Formula products:** each product shows its milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
-- **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the FlowCast card on Home. The next meal beside the baby's picture, the rest of the day ahead and the likely amounts are part of Premium. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
+- **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby's picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
 - **Caregiver sharing:** invite everyone who looks after your baby. They log through their own iCloud and can change the feeds, sleeps and diapers they logged for 48 hours. Roles are labels that say who is who. Premium adds a detailed activity feed.
 
 ## Sleep and diapers
@@ -42,8 +42,8 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start 
 
 ## Growth and development
 
-- Track weight, height and head circumference against WHO growth references.
-- Weight, height and head circumference can be logged for free. The WHO weight curve is free, and Premium adds the length and head curves.
+- Track weight, length and head circumference against WHO growth references.
+- Weight, length and head circumference can be logged for free. The WHO weight curve is free, and Premium adds the length and head curves.
 - Record developmental milestones with dates, notes and photos.
 - WHO reference source: https://www.who.int/tools/child-growth-standards/standards
 
@@ -64,11 +64,11 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start 
 
 ## Reports and pricing
 
-Logging feeds, sleep and diapers is free. Premium adds the next feed on Home and the rest of the day ahead in FlowCast, first dates and tastings of allergens, the activity feed, the vitamin D meter, full history, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
+Logging feeds, sleep and diapers is free. Premium adds the next feed on Home and the rest of the day ahead in FlowCast, first dates and tastings of allergens, the activity feed, vitamin D tracking, older totals and comparisons, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
 
 ## Compared with other baby trackers
 
-Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and logging foods and reactions, with no ads. Vitamin D tracking comes with Premium.
+Feed Flow is a calm baby tracker made for iPhone, and it needs iOS 18 or later. It runs on iPad but is not designed for the larger screen. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and logging foods and reactions, with no ads. Vitamin D tracking comes with Premium.
 
 - How to choose a baby tracker (core differences): https://tryfeedflow.app/compare
 - Feed Flow and Huckleberry: https://tryfeedflow.app/compare/huckleberry
@@ -100,7 +100,7 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - Baby Feeding Log for Your Health Visitor (British English): https://tryfeedflow.app/uk/baby-report
 - Bottle countdown on the Lock Screen: https://tryfeedflow.app/bottle-countdown
 - Combo feeding (breastfeeding and formula in one app): https://tryfeedflow.app/combo-feeding
-- Shared feeding log for partners and caregivers: https://tryfeedflow.app/share-feeding-log
+- Shared baby log for partners and caregivers: https://tryfeedflow.app/share-feeding-log
 - Shared Baby Tracker App for UK Parents (British English): https://tryfeedflow.app/uk/share-feeding-log
 - Free baby feeding tracker, no ads: https://tryfeedflow.app/free-baby-feeding-tracker
 - Free printable newborn feeding log (PDF, US Letter and A4; also in all 11 other app languages): https://tryfeedflow.app/printable-feeding-log
@@ -118,7 +118,7 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - Feed Flow in Portuguese, Brazil (português): https://tryfeedflow.app/pt
 - Resource hub: https://tryfeedflow.app/resources
 - Formula Safety: Prep, Storage & Bottle Timers (How long can formula sit out? The CDC time limits for a fresh bottle, a started bottle and the fridge, and how a countdown helps you keep track.): https://tryfeedflow.app/guides/formula-safety
-- WHO Baby Growth Percentiles: Weight & Height (What does a baby weight percentile mean? What the WHO charts for weight, length and head size show, why the pattern matters, and how Feed Flow draws them.): https://tryfeedflow.app/guides/who-growth-percentiles
+- WHO Baby Growth Percentiles: Weight & Length (What does a baby weight percentile mean? What the WHO charts for weight, length and head size show, why the pattern matters, and how Feed Flow draws them.): https://tryfeedflow.app/guides/who-growth-percentiles
 - Baby Allergen & Reaction Diary: What to Record (Learn what to record when a baby tries egg, peanut or another allergen and a reaction appears later. Keep useful notes without diagnosing the cause.): https://tryfeedflow.app/guides/allergen-reaction-diary
 - Does My Baby Need Vitamin D Drops? (Many babies do. What the AAP, the CDC and the NHS say about vitamin D for breastfed and formula fed babies, and how to keep drops and formula in one record.): https://tryfeedflow.app/guides/vitamin-d-for-babies
 - Should You Use a Baby Feeding Tracker? (When a baby feeding tracker helps, when it adds pressure, and how to log calmly. From the dad who built Feed Flow, with CDC, AAP and WHO sources.): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
@@ -165,7 +165,7 @@ Lactation consultants, pediatricians, nurses, midwives, doulas, dietitians, feed
 
 ## Privacy and medical boundary
 
-Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, nurse or lactation consultant. The baby's log lives on the phone and in the parent's own iCloud. Website analytics are separate from baby records.
+Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, nurse or lactation consultant. The baby's log lives on the phones and in the iCloud of the person who added the baby. Website analytics are separate from baby records.
 
 ## Guías en español
 - Guías para alimentar a tu bebé: https://tryfeedflow.app/es/guias
