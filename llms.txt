@@ -83,21 +83,21 @@ Feed Flow is a calm baby tracker made for iPhone, and it needs iOS 18 or later. 
 - Formula feeding and brands: https://tryfeedflow.app/formula-feeding
 - Newborn Tracker App for Feeds and Diapers: https://tryfeedflow.app/newborn-tracker
 - Newborn Tracker App for Feeds and Nappies (British English): https://tryfeedflow.app/uk/newborn-tracker
-- Baby Formula Tracker With a Bottle Countdown (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
+- Formula Feeding Tracker With Bottle Timer (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
 - Pumping Tracker and Breast Pump Log: https://tryfeedflow.app/pumping-tracker
-- Pumping and Expressing Tracker: Every Session (British English): https://tryfeedflow.app/uk/pumping-tracker
+- Expressing Tracker and Pumping Log (British English): https://tryfeedflow.app/uk/pumping-tracker
 - Breastfeeding Tracker and Nursing Timer: https://tryfeedflow.app/nursing-tracker
-- Breastfeeding Tracker and Nursing Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
+- Breastfeeding Tracker App and Feed Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
-- Baby Weaning and Allergen Tracker for Solids (British English): https://tryfeedflow.app/uk/weaning-tracker
+- Baby Weaning and Allergen Tracker, Meal by Meal (British English): https://tryfeedflow.app/uk/weaning-tracker
 - WHO growth and development: https://tryfeedflow.app/growth-development
-- Baby Growth Tracker: Weight on the WHO Chart (British English): https://tryfeedflow.app/uk/baby-growth-tracker
+- Baby Growth Tracker and Centile Chart (British English): https://tryfeedflow.app/uk/baby-growth-tracker
 - Medicines, vaccines and health: https://tryfeedflow.app/baby-health
 - Baby Health Tracker: Flag What to Ask Your GP (British English): https://tryfeedflow.app/uk/baby-health-tracker
 - FlowCast next-feed predictions and optional notifications: https://tryfeedflow.app/flowcast
 - Vitamin D drops and formula calculations: https://tryfeedflow.app/vitamin-d-tracker
 - Baby feeding and growth PDF reports: https://tryfeedflow.app/baby-report
-- Baby Feeding Log for Your Health Visitor (British English): https://tryfeedflow.app/uk/baby-report
+- Baby Report for Your Health Visitor or GP (British English): https://tryfeedflow.app/uk/baby-report
 - Bottle countdown on the Lock Screen: https://tryfeedflow.app/bottle-countdown
 - Combo feeding (breastfeeding and formula in one app): https://tryfeedflow.app/combo-feeding
 - Shared baby log for partners and caregivers: https://tryfeedflow.app/share-feeding-log

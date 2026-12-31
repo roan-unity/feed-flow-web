@@ -279,6 +279,7 @@ def render(page, h, lang="en", ui=None):
         style += "<style>@media(min-width:761px){.lp-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>"
     faqs = "".join(f'<details>{comment(f["unv"]) if f.get("unv") else ""}<summary>{escape(f["q"])}</summary><div>{escape(f["a"])}</div></details>' for f in page["faqs"])
     related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in ([r for r in page["related"] if lang != "en" or r[0] not in page.get("en_related_drop", [])] + (page.get("en_related", []) if lang == "en" else [])))
+    cards = related.count('class="resource-card"') if lang == "en" else 4 * (len(page["related"]) == 4)
     # English: every question block ends with the way to the questions page, at the matching topic where there is one.
     more_questions = f'<p style="margin-top:20px"><a class="text-link" href="/questions{QA_TOPIC.get(en_slug, "")}">More questions and answers {h["icon"]("arrow")}</a></p>' if lang == "en" else ""
     page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
@@ -312,7 +313,7 @@ def render(page, h, lang="en", ui=None):
 <section class="lp-benefits"><div class="wrap"><div class="lp-benefit-grid">{benefits}</div></div></section>
 <section class="lp-faq"><div class="wrap"><h2>{escape(page.get('faq_h', t['faq']))}</h2><div class="faq-list">{faqs}</div>{more_questions}</div></section>
 {article}
-<section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid{' lp-r4' if len(page['related']) == 4 else ''}">{related}</div></div></section>
+<section class="related-section related-compact lp-related"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid{' lp-r4' if cards and cards % 4 == 0 else ''}">{related}</div></div></section>
 {family_section(en_slug, page.get("family_alt"), ui["illustrative"])}<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{btn()}</div></div></section></main>{h["footer"](lang, h.get("twins"))}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script>{DOTS_JS}</body></html>'''
 
 

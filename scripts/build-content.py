@@ -793,7 +793,7 @@ def sync_static_pages():
         path = ROOT / name
         ui = "nb" if name == "no.html" or name.startswith("no/") else "es" if name.startswith("es/") else "en"
         en_twin = "/"
-        twins = {"en": "/" + name.removesuffix(".html")} if ui == "en" and name not in ("index.html", "404.html") else None
+        twins = {"en": "/" + name.removesuffix(".html")} if ui == "en" and name not in ("index.html", "404.html", "features.html") else None
         text = path.read_text(encoding="utf-8")
         if "<!--ff:header-->" not in text:
             text = _re.sub(r'<header class="nav">.*?</header>', lambda m: block("header", m.group(0)), text, count=1, flags=_re.S)
