@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, totals and comparisons older than 14 days, length and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, older totals and comparisons, length and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -161,9 +161,9 @@
     "professional"
    ],
    "q": "Why does the app show an amount for nursing when nobody can measure it?",
-   "a": "You are right that nobody can measure it. When you nurse, you log time only. Where the day's milk total includes nursing, each session counts as one typical amount for your baby, never converted from minutes, and it is marked as an estimate. It is there so the day adds up for families who combine breast and bottle. If that number worries more than it helps, you can leave nursing out of what you track.",
+   "a": "You are right that nobody can measure it. When you nurse, you log time only. Where the day's milk total includes nursing, each session counts as one typical amount for your baby's age, never converted from minutes, and it is marked as an estimate. It is there so the day adds up for families who combine breast and bottle. If that number worries more than it helps, you can leave nursing out of what you track.",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -389,9 +389,9 @@
     "parent"
    ],
    "q": "Can both parents and a nanny log the same baby?",
-   "a": "Yes. Invite everyone who looks after your baby. Each person logs from their own iPhone, and sharing is free. There is no extra account to set up: sharing goes through your own iCloud, and each person sees the same feeds on their own phone.",
+   "a": "Yes. Invite everyone who looks after your baby. Each person logs from their own iPhone, and sharing is free. There is no extra account to set up: sharing goes through your own iCloud, and each person sees the same feeds on their own phone. With Premium, you can let a helper see other people's feeds only while they have the baby.",
    "added": "2026-12-04",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -523,7 +523,7 @@
     "parent"
    ],
    "q": "Will Feed Flow save me money?",
-   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals help you pour closer to what your baby takes, so less goes down the sink. How much depends on your feeding. The app shows the milk left over, and with Premium how it changed from the week before. It does not promise a saving.",
+   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals help you pour closer to what your baby takes, so less goes down the sink. How much depends on your feeding. The app shows the milk left over, and with Premium how it changed from the week before.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -658,7 +658,7 @@
     "professional"
    ],
    "q": "Can I look back at how a night went?",
-   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. You can always open your own entries, however old they are. Totals and comparisons older than 14 days are part of Premium.",
+   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -686,9 +686,9 @@
     "professional"
    ],
    "q": "Can I share the record with my doctor or lactation consultant?",
-   "a": "Yes. The baby report gathers feeding, sleep, diapers, growth, solids, allergens, reactions and your own comments into one PDF that you can send ahead or show at the visit. The report is part of Premium.",
+   "a": "Yes. The baby report is one PDF that you can send ahead or show at the visit. The report is part of Premium.",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
