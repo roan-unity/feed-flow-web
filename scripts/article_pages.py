@@ -113,6 +113,8 @@ def _load():
         queries[data["slug"]] = data.get("queries", [])
         if data.get("citations"):
             citations[data["slug"]] = data["citations"]
+        if data.get("updated"):
+            page["updated"] = data["updated"]
         if _hero_ok(data.get("hero"), data["slug"]):
             page["hero"], page["hero_alt"] = data["hero"], data.get("hero_alt", "")
         pages_en.append(page)
