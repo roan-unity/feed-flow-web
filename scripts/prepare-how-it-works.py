@@ -132,9 +132,13 @@ save(health, "solids")   # the home page's solids card; health-*.webp (other pag
 save(family, "family")
 save(load("report-top"), "hero-report")
 save(load("report-detail"), "report-detail", widths=(720,))
-save(report_scroll(), "report-scroll", quality=74)
+# English: cut above the Close row, where the sheet behind shows as a torn corner at the top right (how-it-works.js measures this crop).
+save(report_scroll().crop((0, 250 if LANG == "en" else 0, 1206, REPORT_SHEET_PX)), "report-scroll", quality=74)
 vitamin = load("vitamin-d")
-save(vitamin.crop((0, VITAMIN_D_CROP_TOP, vitamin.width, VITAMIN_D_CROP_TOP + 1360)), "vitamin-d", widths=(450, 900))
+if LANG == "en":  # English: the vitamin D card alone, a plain crop with no amount in it
+    save(vitamin.crop((24, 1684, 1182, 1920)), "vitamin-d-card", widths=(450, 900), quality=80)
+else:
+    save(vitamin.crop((0, VITAMIN_D_CROP_TOP, vitamin.width, VITAMIN_D_CROP_TOP + 1360)), "vitamin-d", widths=(450, 900))
 for theme in ("ocean", "forest", "lavender", "midnight"):
     if (CAPTURES / f"theme-{theme}.png").exists():
         save(load(f"theme-{theme}"), f"theme-{theme}", quality=74)

@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next feed and the rest of the day ahead in FlowCast, full history, the full health record, height and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next feed and the rest of the day ahead in FlowCast, full history, height and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -66,7 +66,7 @@
     "parent"
    ],
    "q": "Does it work on iPad or Apple Watch?",
-   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet.",
+   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen, and there is no Apple Watch app. On iPhone, the bottle countdown also shows live on the Lock Screen.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -92,8 +92,8 @@
    "audience": [
     "parent"
    ],
-   "q": "Does it support ounces and millilitres?",
-   "a": "Yes. Choose ounces or millilitres, and a 12-hour or 24-hour clock, in Settings. Energy can be shown in kcal or kJ (kJ since version 1.68.0).",
+   "q": "Does it support ounces and milliliters?",
+   "a": "Yes. Choose ounces or milliliters, and a 12-hour or 24-hour clock, in Settings. Energy can be shown in kcal or kJ (kJ since version 1.68.0).",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -119,7 +119,7 @@
     "professional",
     "parent"
    ],
-   "q": "Doesn't counting every millilitre make feeding stressful?",
+   "q": "Doesn't counting every milliliter make feeding stressful?",
    "a": "It can, and we take that seriously. Some families do better with no tracking at all, and a good app should be easy to put down. In Feed Flow nursing is a timer, with no amount to enter. You choose what to track, and the app never tells you your baby has had enough or too little.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
@@ -161,7 +161,7 @@
     "professional"
    ],
    "q": "Why does the app show an amount for nursing when nobody can measure it?",
-   "a": "You are right that nobody can measure it. When you nurse, you log time only. Where the day's milk total includes nursing, each session counts as one typical amount for your baby, never converted from minutes, and it is marked as an estimate. It is there so the day adds up for families who combine breast and bottle. If that number worries more than it helps, you can leave nursing out of what you track, and we are still working on how this is shown.",
+   "a": "You are right that nobody can measure it. When you nurse, you log time only. Where the day's milk total includes nursing, each session counts as one typical amount for your baby, never converted from minutes, and it is marked as an estimate. It is there so the day adds up for families who combine breast and bottle. If that number worries more than it helps, you can leave nursing out of what you track.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -428,7 +428,7 @@
     "parent"
    ],
    "q": "Can I track twins?",
-   "a": "Yes, each baby has their own record and you switch between them. A second baby of your own needs Premium. Logging one nursing session for both babies at once is not there yet; we have noted it as a wish.",
+   "a": "Yes, each baby has their own record and you switch between them. A second baby of your own needs Premium. A nursing session is logged for one baby at a time.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -442,7 +442,7 @@
     "parent"
    ],
    "q": "Does Feed Flow promote formula?",
-   "a": "No. There are no ads, no sponsored placements and no paid ranking, and we have no commercial agreement with any maker of formula, bottles or teats. Breastfeeding, pumped milk, formula and solids are treated the same. The product list exists so you can record what your own baby has and so the app can count nutrients such as vitamin D from that product. Feed Flow does not make or sell formula, bottles or teats, so the WHO International Code of Marketing of Breast-milk Substitutes does not formally apply to it. We still care about what the code is for: parents should get information, not marketing.",
+   "a": "No. There are no ads, no sponsored placements and no paid ranking, and we have no commercial agreement with any maker of formula, bottles or nipples. Breastfeeding, pumped milk, formula and solids are treated the same. The product list exists so you can record what your own baby has and so the app can count nutrients such as vitamin D from that product. Feed Flow does not make or sell formula, bottles or nipples, so the WHO International Code of Marketing of Breast-milk Substitutes does not formally apply to it. We still care about what the code is for: parents should get information, not marketing.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -470,7 +470,7 @@
     "professional"
    ],
    "q": "Can I change the nutrition values of a formula?",
-   "a": "Yes. Change the figures of a listed formula and keep them as your own, for example when the label on your tin says something different. You can also add your own product with the values from the label. Every bottle of that product then uses your values. Feed Flow shows what the label says and does not judge which formula is right for your baby. This arrived in version 1.68.0.",
+   "a": "Yes. Change the figures of a listed formula and keep them as your own, for example when the label on your formula can says something different. You can also add your own product with the values from the label. Every bottle of that product then uses your values. Feed Flow shows what the label says and does not judge which formula is right for your baby. This arrived in version 1.68.0.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -589,7 +589,7 @@
     "professional"
    ],
    "q": "Can I log texture, like purée, mashed or soft pieces?",
-   "a": "Not yet. Feeding therapists and nutritionists have asked for it and it is on our list. We give no date for things that are not in the app.",
+   "a": "There is no separate texture field. You can add a comment to the meal, such as purée, mashed or soft pieces, and up to six photos.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"

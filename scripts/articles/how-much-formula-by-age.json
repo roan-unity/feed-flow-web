@@ -13,7 +13,7 @@
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
   "height": 780,
-  "alt": "The Feed Flow Today screen with the day's formula total so far, each bottle's amount in the timeline, and one-tap buttons for usual bottle sizes.",
+  "alt": "Feed Flow's Today screen: last and next meal, the milk total so far, and formula bottles, a diaper and a nap in one timeline, with the log button at the bottom.",
   "faqs": [
     [
       "How many ounces should a newborn drink?",

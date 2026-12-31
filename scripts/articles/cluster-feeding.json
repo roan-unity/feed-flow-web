@@ -13,7 +13,7 @@
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
   "height": 780,
-  "alt": "Feed Flow's Today screen listing the day's feeds with the gap between each one, the baby's picture and last and next meal at the top, and the log button below.",
+  "alt": "Feed Flow's Today screen: last and next meal, the milk total so far, and formula bottles, a diaper and a nap in one timeline, with the log button at the bottom.",
   "faqs": [
     [
       "What is cluster feeding?",
