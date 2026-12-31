@@ -223,7 +223,7 @@
     {
       "url": "https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker",
       "title": "Should You Use a Baby Feeding Tracker? | Feed Flow",
-      "intent": "Should you track feeds?",
+      "intent": "Feeding tracker guide",
       "role": "guide",
       "primaryQueries": [
         "should I use a baby feeding tracker",
