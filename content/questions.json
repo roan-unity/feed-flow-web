@@ -133,7 +133,7 @@
     "professional"
    ],
    "q": "Will tired parents really keep logging?",
-   "a": "Only if it takes seconds. A feed is one tap to start, a diaper is one tap, and Awake can be tapped from the Lock Screen. When two people care for the baby, both log into the same record, so nobody has to remember for the other.",
+   "a": "Only if it takes seconds. A feed is one tap to start, a diaper is one tap, and a sleep can be ended from the Lock Screen. When two people care for the baby, both log into the same record, so nobody has to remember for the other.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -603,7 +603,7 @@
     "professional"
    ],
    "q": "Does Feed Flow track sleep?",
-   "a": "Yes. Tap Start when your baby goes down and Awake when they wake, also from the Lock Screen. A night with wakings stays one sleep: tap Woke up and Asleep again, and the night is drawn as an arc with its feeds. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
+   "a": "Yes. Tap Start when your baby goes down, and End nap or End night when they are up, also from the Lock Screen. A night with wakings stays one sleep: tap Woke up and Asleep again, and the night is drawn as an arc with its feeds. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"

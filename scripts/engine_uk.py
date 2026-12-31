@@ -14,11 +14,11 @@ PAGES = {
     "baby-report": {
         "title": "Baby Feeding Log for Your Health Visitor | Feed Flow!",
         "description": "A baby report for your health visitor: feeds, nappies, sleep, WHO growth curves, allergens and reactions. Private in your iCloud and ready to share.",
-        "h1": "A baby report for your health visitor, from your own log."},
+        "h1": "A baby report for your health visitor, from your own log"},
     "share-feeding-log": {
         "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
-        "description": "A shared baby tracker for you, your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free, with no limit on caregivers.",
-        "h1": "A shared baby tracker for you and your partner."},
+        "description": "A shared baby tracker for you, your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free. Invite everyone who looks after your baby.",
+        "h1": "A shared baby tracker for you and your partner"},
 }
 UK_SLUG = {slug: "uk/" + slug for slug in PAGES}
 

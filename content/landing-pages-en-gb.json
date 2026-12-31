@@ -5,7 +5,7 @@
    "slug": "uk/breastfeeding-tracker",
    "active": "feeding",
    "use": "nursing",
-   "eyebrow": "Breastfeeding, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Breastfeeding Tracker App and Feed Timer | Feed Flow!",
    "description": "Breastfeeding tracker for UK parents on iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
    "h1": "Breastfeeding tracker with a one-tap feed timer",
@@ -98,13 +98,13 @@
    ],
    "faq_h": "Questions about the breastfeeding tracker",
    "en_slug": "nursing-tracker",
-   "src": "dfc8a6cd11"
+   "src": "6630eb7ed3"
   },
   {
    "slug": "uk/pumping-tracker",
    "active": "feeding",
    "use": "pumping",
-   "eyebrow": "Pumping, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Expressing Tracker and Pumping Log | Feed Flow!",
    "description": "Pumping tracker for iPhone: time each session, log the amount without typing as one total or left and right, and see it beside every feed. Free to download.",
    "h1": "Expressing and pumping tracker for every session",
@@ -146,7 +146,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and the side by side comparison in Insights is part of Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions."
     },
     {
      "q": "Can I log left and right?",
@@ -158,7 +158,7 @@
     },
     {
      "q": "How long does pumped milk count down?",
-     "a": "Two hours, counted from when you start the bottle in the app, unless you change it under Safe window in Settings."
+     "a": "Two hours, counted from when you start the bottle in the app, unless you change it in Settings, under Bottle window."
     }
    ],
    "related": [
@@ -187,13 +187,13 @@
    ],
    "faq_h": "Questions about the pumping tracker",
    "en_slug": "pumping-tracker",
-   "src": "a4ff2882f4"
+   "src": "57d04d69d0"
   },
   {
    "slug": "uk/formula-feeding-tracker",
    "active": "feeding",
    "use": "formula and bottle",
-   "eyebrow": "Formula, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "UK Bottle Feeding Tracker With Formula Timer | Feed Flow",
    "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the amount taken, and log each bottle with one hand. Free to download.",
    "h1": "Bottle feeding tracker with a formula countdown",
@@ -228,7 +228,7 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Safe window. Feed Flow! can't test the milk, so check it against the label, or ask your health visitor or GP."
+     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Bottle window. Feed Flow! can't test the milk, so check it against the label, or ask your health visitor or GP."
     },
     {
      "q": "Does it work in millilitres or ounces?",
@@ -236,7 +236,7 @@
     },
     {
      "q": "Does it work for pumped milk bottles too?",
-     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it, under Safe window in Settings. Breastfeeding, pumping and solids are in the same menu."
+     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it in Settings, under Bottle window. Breastfeeding, pumping and solids are in the same menu."
     },
     {
      "q": "Does it remember which formula I use?",
@@ -289,13 +289,13 @@
    ],
    "faq_h": "Questions about the formula feeding tracker",
    "en_slug": "formula-feeding",
-   "src": "9a9f6a10bd"
+   "src": "3bc4d927aa"
   },
   {
    "slug": "uk/weaning-tracker",
    "active": "feeding",
    "use": "solids and allergens",
-   "eyebrow": "Weaning, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Weaning and Allergen Tracker, Meal by Meal | Feed Flow!",
    "description": "Weaning and allergen tracker for iPhone: log each meal food by food, see how many of nine common allergens your baby has met, and note any reaction.",
    "h1": "Baby weaning and allergen tracker, meal by meal",
@@ -392,13 +392,13 @@
    ],
    "faq_h": "Questions about the weaning and allergen tracker",
    "en_slug": "solids-allergens",
-   "src": "2c3da9a487"
+   "src": "071ef46d18"
   },
   {
    "slug": "uk/sleep-tracker",
    "active": "health",
    "use": "sleep",
-   "eyebrow": "Sleep, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Sleep Tracker: Naps, Nights and Wakings | Feed Flow!",
    "description": "Baby sleep tracker for UK parents on iPhone: press Start when your baby goes down, tap Woke up in the night, and see naps and nights beside every feed.",
    "h1": "Baby sleep tracker for naps and nights",
@@ -500,13 +500,13 @@
    ],
    "faq_h": "Questions about the baby sleep tracker",
    "en_slug": "sleep-tracker",
-   "src": "b38a92d503"
+   "src": "477c1ce77a"
   },
   {
    "slug": "uk/nappy-tracker",
    "active": "health",
    "use": "diaper",
-   "eyebrow": "Nappy, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Nappy Tracker: Wet and Dirty in One Tap | Feed Flow!",
    "description": "Baby nappy tracker for iPhone: log wet, dirty, both or dry in one tap, add colour or a photo if you like, and see the week's counts. Free to download.",
    "h1": "Baby nappy tracker: wet or dirty, one tap",
@@ -604,13 +604,13 @@
    ],
    "faq_h": "Questions about the baby nappy tracker",
    "en_slug": "diaper-tracker",
-   "src": "937a25436a"
+   "src": "edba746d90"
   },
   {
    "slug": "uk/baby-growth-tracker",
    "active": "growth",
    "use": "growth and development",
-   "eyebrow": "Growth, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Growth Tracker and Centile Chart | Feed Flow!",
    "description": "Log weight in kg and g, length and head size in cm, and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
    "h1": "Baby growth tracker with the WHO curve",
@@ -711,13 +711,13 @@
    ],
    "faq_h": "Questions about the baby growth tracker",
    "en_slug": "growth-development",
-   "src": "1954292762"
+   "src": "2f45794444"
   },
   {
    "slug": "uk/baby-health-tracker",
    "active": "health",
    "use": "health",
-   "eyebrow": "Health and feeding tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Health Tracker: Flag What to Ask Your GP | Feed Flow!",
    "description": "Baby health tracker for UK parents on iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed.",
    "h1": "Baby health tracker: flag what to ask your GP or health visitor",
@@ -818,7 +818,7 @@
    ],
    "faq_h": "Questions about the baby health tracker",
    "en_slug": "baby-health",
-   "src": "0f4a8715bc"
+   "src": "ab2bcfc061"
   },
   {
    "active": "feeding",

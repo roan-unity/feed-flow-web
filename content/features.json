@@ -74,7 +74,7 @@
       "first_in": "1.65.8",
       "aliases": [
         "pumped milk countdown",
-        "safe window"
+        "bottle window"
       ]
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "id": "sleep",
-      "name": "Sleep tracking: Start and Awake, also from the Lock Screen",
+      "name": "Sleep tracking: Start, End nap and End night, also from the Lock Screen",
       "first_in": "1.67.3",
       "aliases": [
         "sleep tracking",

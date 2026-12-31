@@ -8,17 +8,17 @@
   "eyebrow": "Baby Reports",
   "title": "Baby Log for Your Pediatrician Visit | Feed Flow!",
   "description": "Create a baby report with feeding totals, diapers, sleep, WHO growth curves, allergens and reactions. Private in your iCloud and ready to share.",
-  "h1": "A baby report for your pediatrician, from your own log.",
+  "h1": "A baby report for your pediatrician, from your own log",
   "hero": "Bring the full picture to the doctor, in one clear PDF. Feeding, diapers, sleep, growth and milestones stay private in your own iCloud until you choose to share.",
   "heroes": [],
   "benefits": [
    {
     "h": "Pick what the doctor needs",
-    "p": "Pick the topics the doctor needs. The report does the rest."
+    "p": "Choose feeding, sleep, health or growth, or include everything."
    },
    {
     "h": "What you flagged, in its own section",
-    "p": "Mark an entry and add a comment. What you flagged has its own section."
+    "p": "Mark an entry and add a comment, and it is there when you sit down with the doctor."
    },
    {
     "h": "Your log in one PDF",
@@ -75,11 +75,11 @@
   "slug": "share-feeding-log",
   "active": "feeding",
   "crumb": "Shared feeding log",
-  "eyebrow": "Shared feeding log",
+  "eyebrow": "Feed Flow! Baby Tracker",
   "title": "Baby Tracker App to Share With Your Partner | Feed Flow!",
-  "description": "Share one baby tracker with your partner: feeds, sleep and diapers. Everyone logs from their own iPhone. Sharing is free, with no limit on caregivers.",
-  "h1": "A shared baby tracker for you and your partner.",
-  "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone through their own iCloud, so nobody has to ask \"did she eat?\" again. Sharing is free and there is no limit on caregivers.",
+  "description": "Share one baby tracker with your partner: feeds, sleep and diapers. Everyone logs from their own iPhone. Sharing is free. Invite everyone who looks after your baby.",
+  "h1": "A shared baby tracker for you and your partner",
+  "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone through their own iCloud, so nobody has to ask \"did she eat?\" again. Sharing is free for everyone who helps.",
   "heroes": [],
   "benefits": [
    {
@@ -101,8 +101,8 @@
     "a": "Yes. Invite your partner to the same baby log and both of you log from your own iPhone."
    },
    {
-    "q": "Is there a limit on how many caregivers I can add?",
-    "a": "No. You can invite everyone who looks after your baby."
+    "q": "Who can I invite?",
+    "a": "The people who help you look after your baby, such as a partner, a grandparent, a nanny or a sitter."
    },
    {
     "q": "Does sharing cost extra?",
@@ -116,7 +116,7 @@
   "article_h": "More about sharing",
   "article": {
    "h": "How sharing works",
-   "html": "<p>Invite a partner, grandparent, nanny or sitter from the app. Once they accept, you both see and add to the same baby log.</p><ul><li><strong>No caregiver limit.</strong> Add as many people as look after your baby.</li><li><strong>Free.</strong> Family sharing is part of free logging. Premium adds a detailed activity feed of who logged what.</li></ul><p>The night shift, the morning at grandma's, the sitter on date night: with one shared log, when the baby last ate and how much is already on everyone's phone. Solids and allergen introductions are shared the same way.</p><p>The baby log lives on your phones and in your own iCloud accounts, not on an advertising platform. Feed Flow has no ads. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
+   "html": "<p>Invite a partner, grandparent, nanny or sitter from the app. Once they accept, you both see and add to the same baby log.</p><ul><li><strong>Your helpers.</strong> Share with the people who help you look after your baby.</li><li><strong>Free.</strong> Family sharing is part of free logging. Premium adds a detailed activity feed of who logged what.</li></ul><p>The night shift, the morning at grandma's, the sitter on date night: with one shared log, when the baby last ate and how much is already on everyone's phone. Solids and allergen introductions are shared the same way.</p><p>The baby log lives on your phones and in your own iCloud accounts, not on an advertising platform. Feed Flow has no ads. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
    "disclaimer": {
     "h": "A record, not medical advice",
     "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, midwife, health nurse or lactation professional."
@@ -158,7 +158,7 @@
    "slug": "nursing-tracker",
    "active": "feeding",
    "use": "nursing",
-   "eyebrow": "Nursing, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Breastfeeding Tracker and Nursing Timer | Feed Flow!",
    "description": "Breastfeeding tracker for iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
    "h1": "Breastfeeding tracker with a one-tap nursing timer",
@@ -333,7 +333,7 @@
    "slug": "pumping-tracker",
    "active": "feeding",
    "use": "pumping",
-   "eyebrow": "Pumping, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Pumping Tracker and Breast Pump Log | Feed Flow!",
    "description": "Pumping tracker for iPhone: time each session, log the ounces without typing as one total or left and right, and see it beside every feed. Free to download.",
    "h1": "Pumping tracker and pump log for every ounce",
@@ -375,7 +375,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and the side by side comparison in Insights is part of Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions."
     },
     {
      "q": "Can I log left and right?",
@@ -387,7 +387,7 @@
     },
     {
      "q": "How long does pumped milk count down?",
-     "a": "Two hours, counted from when you start the bottle in the app, unless you change it under Safe window in Settings."
+     "a": "Two hours, counted from when you start the bottle in the app, unless you change it in Settings, under Bottle window."
     }
    ],
    "related": [
@@ -463,7 +463,7 @@
    "slug": "formula-feeding",
    "active": "feeding",
    "use": "formula and bottle",
-   "eyebrow": "Formula, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Bottle Feeding Tracker With Formula Timer | Feed Flow!",
    "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the ounces taken, and log each bottle with one hand. Free to download.",
    "h1": "Bottle feeding tracker with a formula countdown",
@@ -498,7 +498,7 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Safe window. Feed Flow! can't test the milk, so check it against the label or your pediatrician."
+     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The window is yours to change in Settings, under Bottle window. Feed Flow! can't test the milk, so check it against the label or your pediatrician."
     },
     {
      "q": "Does it work in ounces?",
@@ -506,7 +506,7 @@
     },
     {
      "q": "Does it work for pumped milk bottles too?",
-     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it, under Safe window in Settings. Nursing, pumping and solids are in the same menu."
+     "a": "Yes. A bottle of pumped milk gets its own countdown, two hours unless you change it in Settings, under Bottle window. Nursing, pumping and solids are in the same menu."
     },
     {
      "q": "Does it remember which formula I use?",
@@ -603,7 +603,7 @@
    "slug": "solids-allergens",
    "active": "feeding",
    "use": "solids and allergens",
-   "eyebrow": "Solids, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Food and Allergen Tracker for Solids | Feed Flow!",
    "description": "Baby food and allergen tracker for iPhone: log each meal food by food, see which of the nine major allergens your baby has met, and note any reaction.",
    "h1": "Baby food and allergen tracker, meal by meal",
@@ -782,7 +782,7 @@
    "slug": "sleep-tracker",
    "active": "health",
    "use": "sleep",
-   "eyebrow": "Sleep, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Sleep Tracker: Naps, Nights and Wake Ups | Feed Flow!",
    "description": "Baby sleep tracker for iPhone: press Start when your baby goes down, tap Woke up in the night, and see naps and nights beside every feed. Free to download.",
    "h1": "Baby sleep tracker for naps and nights",
@@ -966,7 +966,7 @@
    "slug": "diaper-tracker",
    "active": "health",
    "use": "diaper",
-   "eyebrow": "Diaper, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Diaper Tracker: Wet and Dirty in One Tap | Feed Flow!",
    "description": "Baby diaper tracker for iPhone: log wet, dirty, both or dry in one tap, add color, texture or a photo if you like, and see the week's counts. Free to download.",
    "h1": "Baby diaper tracker: wet or dirty, one tap",
@@ -1146,7 +1146,7 @@
    "slug": "growth-development",
    "active": "growth",
    "use": "growth and development",
-   "eyebrow": "Growth, feeding and health tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Growth Tracker and Growth Chart | Feed Flow!",
    "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
    "h1": "Baby growth tracker with the WHO curve",
@@ -1329,7 +1329,7 @@
    "slug": "baby-health",
    "active": "health",
    "use": "health",
-   "eyebrow": "Health and feeding tracker",
+   "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Health Tracker: Flag What to Ask | Feed Flow!",
    "description": "Baby health tracker for iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed. Free to download.",
    "h1": "Baby health tracker: flag what to ask your pediatrician",

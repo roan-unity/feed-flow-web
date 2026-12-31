@@ -174,7 +174,15 @@ def resource_cards(articles=None):
         title = page["title"].rsplit(" | ", 1)[0]
         blurb = page["description"]
         if len(blurb) > 150:
-            blurb = blurb[:150].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+            if articles is None:  # English cards end on a whole sentence
+                first, *rest = re.split(r"(?<=[.?!]) ", blurb)
+                for sentence in rest:
+                    if len(first) + len(sentence) >= 150:
+                        break
+                    first = f"{first} {sentence}"
+                blurb = first
+            else:
+                blurb = blurb[:150].rsplit(" ", 1)[0].rstrip(",;:") + "…"
         tag = page["eyebrow"].replace(" guide", "")
         cards.append(
             f'<a class="resource-card" href="/{page["slug"]}"><span class="tag">{tag}</span><h3>{title}</h3><p>{blurb}</p>{_ARROW}</a>'

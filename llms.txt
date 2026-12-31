@@ -2,15 +2,15 @@
 
 > One calm app for breastfeeding, formula, pumping and solids, sleep and diapers, WHO growth references, allergens, reactions, medicines, vaccines and vitamin D.
 
-Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Tracker", subtitle "Formula Feeding, Sleep, Diaper"; earlier listing name "Feed Flow! Baby Feeding App", subtitle "Formula & Feeding Tracker"; Spanish (Mexico) listing "Feed Flow! Diario del bebé", subtitle "Fórmula, sueño y pañales"), a baby feeding and health tracker for iPhone. Not related to RSS readers or social feed apps with similar names.
+Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Tracker", subtitle "Formula Feeding, Sleep, Diaper"; earlier listing name "Feed Flow! Baby Feeding App", subtitle "Formula & Feeding Tracker"; Spanish (Mexico) listing "Feed Flow! Diario del bebé", subtitle "Fórmula, sueño y pañales"), a calm baby tracker for feeding, sleep, diapers, growth and health on iPhone. Not related to RSS readers or social feed apps with similar names.
 
 Feed Flow! is built in Norway by Zeolite and is available on the App Store: https://apps.apple.com/app/id6782075454
 
-Feed Flow! keeps feeding, growth and baby health records in one place. A prepared-bottle countdown can remain visible on the lock screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's data stays in the parent's own iCloud.
+Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. A prepared-bottle countdown can remain visible on the lock screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's data stays in the parent's own iCloud.
 
 ## Feeding
 
-- **Breastfeeding and pumping:** log nursing, pumping, expressed milk and formula together without judgement.
+- **Breastfeeding and pumping:** log nursing, pumping, expressed milk and formula together without judgment.
 - **Bottle countdown:** the countdown runs from when you make the bottle. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the lock screen. It is a memory aid, not a safety sensor.
 - **Today at a glance:** nursing, bottles, pumping, water and solids all appear in the day's timeline. The milk total counts formula, pumped milk and nursing (nursing as an estimate). Solids and water are shown separately.
 - **Formula brands:** compare formulas side by side by milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
@@ -33,7 +33,6 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - Roadmap (what the app does today, what arrived in each version, what is being built, no dates for unreleased features): https://tryfeedflow.app/roadmap
 - Questions and answers (real questions from parents and professionals: Android, price, privacy, tracking anxiety, sleep, diapers, allergens, sharing a report): https://tryfeedflow.app/questions
 - Android: planned, no date. Feed Flow began on iPhone for the privacy and security of a record that can be sensitive.
-- Latest version: 1.68.0 (11 December 2026) brought a new Home, a night logged as one sleep with its wakings and an arc of the night, pausing nursing and pumping, #tags in comments, your own values for a formula and energy in kJ. Version 1.67.3 (December 2026) added sleep tracking, diaper tracking, a one-handed log menu, private notes on a shared baby, and sync of vitamin D and health records between family phones.
 
 ## For professionals
 
@@ -47,7 +46,7 @@ Feed Flow! keeps feeding, growth and baby health records in one place. A prepare
 - Track weight, height and head circumference against WHO growth references.
 - Weight, height and head circumference can be logged for free. Premium shows them against the WHO band with the percentile named.
 - Record developmental milestones with dates, notes and photos.
-- Premium includes full growth curves and longer analytics.
+- The weight curve and the latest percentile are free. Length and head curves are part of Premium.
 - WHO reference source: https://www.who.int/tools/child-growth-standards/standards
 
 ## Baby health
@@ -71,7 +70,7 @@ Everyday logging is free. Premium adds the rest of the day ahead in FlowCast, th
 
 ## Compared with other baby trackers
 
-Feed Flow is a feeding and health tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both in one tap, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging, the Lock Screen bottle countdown, family sharing, the allergen journey and vitamin D tracking, with no ads.
+Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both in one tap, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging, the Lock Screen bottle countdown, family sharing, the allergen journey and vitamin D tracking, with no ads.
 
 - How to choose a baby tracker (core differences): https://tryfeedflow.app/compare
 - Feed Flow and Huckleberry: https://tryfeedflow.app/compare/huckleberry
@@ -87,9 +86,9 @@ Feed Flow is a feeding and health tracker and is iPhone only. Next to feeding it
 - Newborn Tracker App for Feeds and Diapers: https://tryfeedflow.app/newborn-tracker
 - Newborn Tracker App for Feeds and Nappies (British English): https://tryfeedflow.app/uk/newborn-tracker
 - Baby Formula Tracker With a Bottle Countdown (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
-- Pumping Tracker: Log Every Session: https://tryfeedflow.app/pumping-tracker
+- Pumping Tracker and Breast Pump Log: https://tryfeedflow.app/pumping-tracker
 - Pumping and Expressing Tracker: Every Session (British English): https://tryfeedflow.app/uk/pumping-tracker
-- Nursing Tracker: Time Each Side With One Tap: https://tryfeedflow.app/nursing-tracker
+- Breastfeeding Tracker and Nursing Timer: https://tryfeedflow.app/nursing-tracker
 - Breastfeeding Tracker and Nursing Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
 - Baby Weaning and Allergen Tracker for Solids (British English): https://tryfeedflow.app/uk/weaning-tracker
@@ -143,7 +142,7 @@ Feed Flow is a feeding and health tracker and is iPhone only. Next to feeding it
 - Should You Wake a Sleeping Baby to Feed? (The AAP gives about four hours at night for breastfed newborns; the CDC says you may need to wake baby. What AAP, CDC and NHS say and when to call the doctor.): https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed
 - When Can Babies Start Solid Foods? (The CDC, AAP, WHO and NHS all say about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.): https://tryfeedflow.app/guides/starting-solids
 - How to Switch Baby Formula Safely (The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, which symptoms matter, and shortage rules.): https://tryfeedflow.app/guides/switching-formula
-- When Can Babies Drink Water? (The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz (about 120 to 240 ml) of water a day.): https://tryfeedflow.app/guides/water-for-babies
+- When Can Babies Drink Water? (The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz of water a day.): https://tryfeedflow.app/guides/water-for-babies
 - What to Bring to Your Baby's Pediatrician Visit (A short list of what to bring to a baby's doctor visit: feeds, diapers, sleep, medicines and questions, and how a Baby Report PDF can carry it for you.): https://tryfeedflow.app/guides/what-to-bring-to-pediatrician-visit
 - What to Track in a Newborn's First Weeks, and What to Skip (A short guide to what to log in a newborn's first weeks: feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.): https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks
 - Why Track Baby Diapers? What Counts and Colors Tell You (Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.): https://tryfeedflow.app/guides/why-track-baby-diapers
@@ -153,7 +152,7 @@ Feed Flow is a feeding and health tracker and is iPhone only. Next to feeding it
 
 ## Ambassador program
 
-Parent creators, mom influencers, IBCLCs, lactation consultants and feeding professionals can apply to be Feed Flow ambassadors. Eligible ambassadors earn 35–50% commission on net profit from app sales attributed to their own link or code. The exact rate and payout terms are agreed before they start. It is single level only: no recruitment commission and no downline. Acceptance and earnings are not guaranteed. Ambassadors must disclose the relationship and share honest opinions. The application asks for a name, an email and one link to the applicant's work; there is no follower minimum. Associations, organisations and companies email support@tryfeedflow.app instead of using the form.
+Parent creators, mom influencers, IBCLCs, lactation consultants and feeding professionals can apply to be Feed Flow ambassadors. Eligible ambassadors earn 35–50% commission on net profit from app sales attributed to their own link or code. The exact rate and payout terms are agreed before they start. It is single level only: no recruitment commission and no downline. Acceptance and earnings are not guaranteed. Ambassadors must disclose the relationship and share honest opinions. The application asks for a name, an email and one link to the applicant's work; there is no follower minimum. Associations, organizations and companies email support@tryfeedflow.app instead of using the form.
 
 - Apply: https://tryfeedflow.app/ambassador
 - How earning as a mom creator works (commission program, not a job): https://tryfeedflow.app/mom-creator-affiliate-program
