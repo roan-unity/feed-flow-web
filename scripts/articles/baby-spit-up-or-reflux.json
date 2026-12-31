@@ -75,8 +75,8 @@
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
       "https://www.nhs.uk/conditions/reflux-in-babies/",
-      "https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Infant-Vomiting.aspx",
-      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Vomiting+Without+Diarrhea"
     ],
     "image": "/screens/guides/flags-list-360.webp",
     "srcset": "/screens/guides/flags-list-360.webp 1x, /screens/guides/flags-list-720.webp 2x",
@@ -86,7 +86,7 @@
     "faqs": [
       [
         "Is it normal for a baby to spit up after every feed?",
-        "For a baby who spits up a little after most feedings, the AAP page gives reflux as the possible cause, and calls it normal if it is mild. This page cannot tell you whether it is mild. Vomiting is different. See When to get help at the top of this page."
+        "For a baby who spits up a little after most feedings, the AAP page on why babies spit up gives reflux as the possible cause, and calls it normal if it is mild. This page cannot tell you whether it is mild. Vomiting is different. See When to get help at the top of this page."
       ]
     ],
     "date": "2026-12-31"

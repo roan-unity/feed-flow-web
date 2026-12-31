@@ -812,7 +812,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/cluster-feeding",
-      "title": "What Is Cluster Feeding? How Long It Lasts | Feed Flow",
+      "title": "What Is Cluster Feeding? What the Sources Say | Feed Flow",
       "intent": "Cluster feeding guide",
       "role": "guide",
       "primaryQueries": [
@@ -936,7 +936,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/how-often-to-pump",
-      "title": "How Often Should I Pump? Times and Amounts | Feed Flow",
+      "title": "How Often Should I Pump? What the Sources Say | Feed Flow",
       "intent": "Pumping guide",
       "role": "guide",
       "primaryQueries": [
