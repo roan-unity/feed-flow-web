@@ -153,7 +153,7 @@ PAGES = [
         "related": [("/formula-feeding", "Formula & smart meal planning"), ("/breastfeeding-pumping", "Breastfeeding & mixed feeding"), ("/baby-report", "Feeding & growth reports")]
     },
     {
-        "slug": "vitamin-d-tracker", "file": "vitamin-d-tracker.html", "active": "health",
+        "slug": "vitamin-d-tracker", "file": "vitamin-d-tracker.html", "tiers": "Download Feed Flow and start logging today. Logging feeds, sleep and diapers is free.", "active": "health",
         "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
         "description": "Track baby vitamin D drops and formula. Feed Flow calculates formula-label vitamin D and shows the total remaining toward the 400 IU (10 µg) reference.",
         "eyebrow": "Vitamin D tracker", "h1": "Vitamin D drops and formula, calculated together.",
@@ -279,7 +279,7 @@ PAGES = [
         "related": [("/solids-allergens", "Solid foods & allergen tracker"), ("/baby-health", "Baby health tracker"), ("/resources", "All health guides")]
     },
     {
-        "slug": "guides/vitamin-d-for-babies", "file": "guides/vitamin-d-for-babies.html", "active": "resources", "guide": True,
+        "slug": "guides/vitamin-d-for-babies", "file": "guides/vitamin-d-for-babies.html", "tiers": "Download Feed Flow and start logging today. Logging feeds, sleep and diapers is free.", "active": "resources", "guide": True,
         "title": "Vitamin D for Babies: Track Drops & Formula Intake",
         "description": "Keep baby vitamin D drops and formula-label vitamin D together. Learn why recommendations vary and how Feed Flow supports records without giving dosing advice.",
         "eyebrow": "Vitamin D tracking guide", "h1": "Vitamin D drops and formula belong in the same record.",
@@ -583,7 +583,7 @@ def render(page):
 <main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page['eyebrow'].replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p>{"" if page.get("tool") else hero_cta + f'<p class="meta">{t["meta"]}</p>'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
 <div class="wrap content-layout"><article class="article-body">{body_html}{faqs}</article><aside class="article-aside" aria-label="{t.get('related_info', 'Related information')}"><div class="aside-card"><h2>{t['aside1']}</h2><p>{t['aside1p']}</p><div class="aside-links">{aside_links}</div></div><div class="aside-card"><h2>{t['aside2']}</h2><p>{t['aside2p']}</p></div></aside></div>
 <section class="related-section{" related-compact" if page.get("tool") and html_lang == "fr" else ""}"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
-<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{"" if page.get("no_tiers") else f'<p class="tiers">{t["tiers"]}</p>'}{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
+<section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{"" if page.get("no_tiers") else f'<p class="tiers">{page.get("tiers") or t["tiers"]}</p>'}{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
 
 
 import sys as _sys

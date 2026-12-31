@@ -45,7 +45,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 TRANSCODER = Path(os.environ.get("TRANSCODE_VIDEO", "/tmp/transcode-video"))
 REPORT_HEADER_PX = 590   # the pinned report header (Close / Baby Report / Share PDF) in every report frame
 REPORT_SHEET_PX = 4062   # the stitched report's height: 360x1213, the slot the page already has
-VITAMIN_D_CROP_TOP = 1066  # the Today screen around the vitamin D card (the crop is 1206x1360)
+VITAMIN_D_CROP_TOP = 955  # from the gap above the "How steady" card, so no heading is cut (the crop is 1206x1360)
 
 
 def load(name: str) -> Image.Image:

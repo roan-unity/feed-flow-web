@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the rest of the day ahead in FlowCast, full history, the full health record, height and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next feed and the rest of the day ahead in FlowCast, full history, the full health record, height and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-12",
    "status": "live"
@@ -576,7 +576,7 @@
     "professional"
    ],
    "q": "How does allergen tracking work?",
-   "a": "When you log a food, the app recognises the major allergens in it and adds them to your baby's allergen journey by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
+   "a": "When you log a food, the app recognizes the major allergens in it and adds them to your baby's allergen journey by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -630,7 +630,7 @@
     "parent"
    ],
    "q": "Can the app tell me if my baby is getting enough?",
-   "a": "No, and we think that is the honest answer. The app shows what you logged: feeds, wet and dirty diapers, weight on the WHO curve. Whether it is enough is a judgement for your midwife, health nurse, lactation consultant or pediatrician, and the record makes that conversation easier.",
+   "a": "No, and we think that is the honest answer. The app shows what you logged: feeds, wet and dirty diapers, weight on the WHO curve. Whether it is enough is a judgment for your midwife, health nurse, lactation consultant or pediatrician, and the record makes that conversation easier.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"

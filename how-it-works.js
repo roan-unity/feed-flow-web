@@ -171,7 +171,7 @@
   };
   SCRIPTS.report169 = {
     duration: 11000,
-    scroll: { header: 590 / 4062, travel: (4062 - 2622) / 4062, down: [900, 8400], back: [9100, 10700] }
+    scroll: { header: 490 / 4062, travel: (4062 - 2622) / 4062, down: [900, 8400], back: [9100, 10700] }
   };
   SCRIPTS.growth169 = {
     duration: 5200,

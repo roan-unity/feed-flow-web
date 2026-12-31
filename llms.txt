@@ -66,11 +66,11 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. A prep
 
 ## Reports and pricing
 
-Everyday logging is free. Premium adds the rest of the day ahead in FlowCast, the activity feed, the vitamin D meter, full history, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
+Everyday logging is free. Premium adds the next feed on Home and the rest of the day ahead in FlowCast, first dates and tastings of allergens, the activity feed, the vitamin D meter, full history, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
 
 ## Compared with other baby trackers
 
-Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both in one tap, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and the allergen journey, with no ads. Vitamin D tracking comes with Premium.
+Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both in one tap, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and logging foods and reactions, with no ads. Vitamin D tracking comes with Premium.
 
 - How to choose a baby tracker (core differences): https://tryfeedflow.app/compare
 - Feed Flow and Huckleberry: https://tryfeedflow.app/compare/huckleberry
