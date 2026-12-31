@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "When Can Babies Start Solid Foods? | Feed Flow",
-  "description": "The CDC, AAP, WHO and NHS all say about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.",
+  "description": "The health sources point to about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.",
   "eyebrow": "Starting solids guide",
   "h1": "When can babies start solid foods?",
-  "intro": "At about 6 months. The US Centers for Disease Control and Prevention (CDC), the American Academy of Pediatrics (AAP), the World Health Organization (WHO) and the UK's National Health Service (NHS) all point there, and the CDC adds that solids before 4 months are not recommended. Readiness also depends on what your baby can do, like sitting with head control and swallowing food instead of pushing it out.",
+  "intro": "At about 6 months. The US Centers for Disease Control and Prevention (CDC), the World Health Organization (WHO) and the UK's National Health Service (NHS) all point there, and the CDC adds that solids before 4 months are not recommended. Readiness also depends on what your baby can do, like sitting with head control and swallowing food instead of pushing it out.",
   "image": "/screens/health-allergens-360.webp",
   "srcset": "/screens/health-allergens-360.webp 1x, /screens/health-allergens-720.webp 2x",
   "width": 360,
@@ -95,11 +95,11 @@
       ],
       [
         "Why can't babies have honey?",
-        "The CDC says honey given before 12 months may cause a severe food poisoning called botulism. The AAP and the NHS also say no honey before the first birthday."
+        "The CDC says honey given before 12 months may cause a severe food poisoning called botulism. The NHS gives the same limit."
       ],
       [
         "Is gagging normal when starting solids?",
-        "The NHS says babies may gag when solids start. Their eyes may water, they might push their tongue forward, and they might retch or vomit. Choking is different and needs help right away. Call 911 immediately if your baby cannot breathe, passes out, or has something stuck that you cannot get loose."
+        "The NHS says babies may gag when solids start. You may see watery eyes, the tongue pushing forward, or your baby retching or vomiting. Choking is different and needs help right away. Call 911 immediately if your baby cannot breathe, passes out, or has something stuck that you cannot get loose."
       ]
     ],
     "citations": [
@@ -108,11 +108,9 @@
       "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
       "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
       "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
-      "https://www.healthychildren.org/English/health-issues/conditions/infections/Pages/Botulism.aspx",
       "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
       "https://www.nhs.uk/baby/weaning-and-feeding/drinks-and-cups-for-babies-and-young-children/",
       "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/"
     ]

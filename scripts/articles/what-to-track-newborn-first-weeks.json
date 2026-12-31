@@ -79,12 +79,12 @@
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
       "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
-      "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
-      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Discontinuing-the-Bottle.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html"
     ],
     "date": "2026-12-31",
     "faqs": [
@@ -102,7 +102,7 @@
       ],
       [
         "Do I need to track sleep in the first weeks?",
-        "No. Newborn sleep often comes in short pieces, though some babies sleep longer at a time. There is no target to hit. Log it if you want to see the pattern. If your newborn does not wake up for feeds, call the doctor."
+        "You do not need to log it, but watch the time between feeds. The CDC says babies need to eat every 2 to 4 hours at first, and you may need to wake your baby to feed. If your baby is difficult to wake or cannot be woken, call 911 immediately. If your baby wakes but is too sleepy to feed, call the doctor right away."
       ],
       [
         "When can I stop tracking?",

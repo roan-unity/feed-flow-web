@@ -5,7 +5,7 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow",
-  "description": "Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.",
+  "description": "Why a log of wet and dirty diapers helps in the first weeks: what the health sources say about counts and stool color, and what to show your doctor.",
   "eyebrow": "Diaper logging guide",
   "h1": "Why log your baby's diapers? What the counts and colors are good for",
   "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going. The American Academy of Pediatrics (AAP), the US Centers for Disease Control and Prevention (CDC) and the UK's National Health Service (NHS) all treat diapers as part of the picture. If you are worried about your baby's health, or that they are not getting enough to eat, speak to your pediatrician right away.",
@@ -76,7 +76,8 @@
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
-      "https://www.nhs.uk/conditions/jaundice-in-babies/"
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "image": "/screens/guides/diaper-sheet-360.webp",
     "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",
@@ -91,11 +92,11 @@
       ],
       [
         "How many wet diapers should I be writing down?",
-        "For a breastfed baby, the CDC gives at least 6 wet diapers a day from day 4, and the NHS at least 6 from day 5. There are fewer before that. If your baby has fewer than the figure for their age, or you are worried, call your pediatrician right away. Our guide on wet and dirty diapers shows each source by name."
+        "For a breastfed baby, the CDC gives at least 6 wet diapers a day from day 4, and the NHS at least 6 heavy, wet ones from day 5. There are fewer before that. If your baby has fewer than the figure for their age, or you are worried, call your pediatrician right away. Our guide on wet and dirty diapers shows each source by name."
       ],
       [
         "Is it worth writing down the color?",
-        "Yes, when it is different. White poop needs a doctor as soon as possible, the AAP says, and red poop, or black poop after the first days, always means a talk with your baby's doctor. For a pale, creamy poop in a baby over 24 hours old, the NHS asks for an urgent appointment and says to keep a sample to show. In the US, call your pediatrician right away."
+        "Yes, when it is different. White poop needs a doctor as soon as possible, the AAP says, and red poop, or black poop after the first days, always means a talk with your baby's doctor. If there is a lot of blood, mucus or water in the poop, call immediately. For a pale, creamy poop in a baby over 24 hours old, the NHS asks for an urgent appointment and says to keep a sample to show. In the US, call your pediatrician right away."
       ],
       [
         "Does Feed Flow tell me if my baby has enough diapers?",

@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "What Is Cluster Feeding? How Long It Lasts | Feed Flow",
-  "description": "Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC and AAP say about growth spurts, supply and when to ask for help.",
+  "description": "Cluster feeding is a stretch of much more frequent feeds. What the health sources say about growth spurts, supply and when to ask for help.",
   "eyebrow": "Cluster feeding guide",
   "h1": "What is cluster feeding, and is it a sign of low milk supply?",
-  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while. The UK's National Health Service (NHS) calls it very normal. The Academy of Breastfeeding Medicine (ABM) also calls it normal in newborns, and says it should lead to a feeding evaluation, so that someone checks the latch. If you worry that your baby is not getting enough, the US Centers for Disease Control and Prevention (CDC) says to call your baby's health care provider “right away”.",
+  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while. The US Centers for Disease Control and Prevention (CDC) says that in the first weeks and months some babies may feed as often as every hour at times. For healthy, full-term breastfed newborns, the Academy of Breastfeeding Medicine (ABM) calls it normal, and says it should lead to a feeding evaluation, so that someone checks the latch. If you worry that your baby is not getting enough, the CDC says to call your baby's health care provider “right away”.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -92,22 +92,22 @@
       ]
     ],
     "citations": [
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
-      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
       "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/"
     ],
     "faqs": [
       [
         "Can a fussy baby mean low milk supply?",
-        "It can have other causes. The AAP says some babies are fussy because of colic or other things that may have nothing to do with how much they eat. If you are worried about your supply, it says to see your pediatrician. If your baby still seems hungry after most feedings, the AAP says they may not be getting enough milk. It says to talk to your pediatrician and get the baby weighed right away."
+        "It can. The CDC lists a baby who seems fussy after breastfeeding among the signs that a baby might not be getting enough to eat. If you are worried about that, speak to your baby's health care provider right away. If your baby still seems hungry after most feedings, the AAP says to talk to your pediatrician and get the baby weighed right away. The AAP says fussiness can also have other causes, such as colic. Your pediatrician can help find out."
       ]
     ],
     "date": "2026-12-31"

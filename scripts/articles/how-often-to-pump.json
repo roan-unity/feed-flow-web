@@ -4,11 +4,11 @@
   "active": "resources",
   "guide": true,
   "date": "2026-12-12",
-  "title": "How Often Should I Pump? CDC, NHS and AAP | Feed Flow",
-  "description": "How often to pump, how long a session takes and how much milk to expect, from the CDC, NHS and AAP, plus when to ask for help.",
+  "title": "How Often Should I Pump? Times and Amounts | Feed Flow",
+  "description": "How often to pump, how long a session takes and how much milk to expect, from health sources in the US and the UK, plus when to ask for help.",
   "eyebrow": "Pumping guide",
   "h1": "How often should I pump?",
-  "intro": "When you are away from your baby, or only pump, try to pump as often as your baby drinks breast milk. That is what the US Centers for Disease Control and Prevention (CDC) says. If your baby is too small or sick to breastfeed, the UK's National Health Service (NHS) says to aim for 8 to 12 times in 24 hours, including once at night. To make more milk, the American Academy of Pediatrics (AAP) says to pump more often, for at least 10 minutes each time.",
+  "intro": "When you are away from your baby, or only pump, try to pump as often as your baby drinks breast milk. That is what the US Centers for Disease Control and Prevention (CDC) says. If your baby was born early or is in the hospital, ask the hospital staff right away how often to pump. To make more milk, the American Academy of Pediatrics (AAP) says to pump more often, for at least 10 minutes each time.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -78,8 +78,8 @@
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/expressing-your-breast-milk/hints-tips-and-more-help/",
-      "https://www.nhs.uk/conditions/mastitis/"
+      "https://www.nhs.uk/conditions/mastitis/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/"
     ]
   }
 }

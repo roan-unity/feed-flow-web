@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "Combination Feeding: Breast Milk and Formula | Feed Flow",
-  "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.",
+  "description": "How to combine breastfeeding and formula: when to start, how to add bottles, what it does to milk supply, and how to tell your baby gets enough.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
-  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. If you choose it, the UK's National Health Service (NHS) recommends breastfeeding only for the first 6 to 8 weeks after birth. The American Academy of Pediatrics (AAP) says no bottles of formula before 3 to 4 weeks old. If your baby's doctor has told you to supplement, follow that plan.",
+  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. The UK's National Health Service (NHS) says it can take several weeks to get comfortable with breastfeeding, and that bottles usually work alongside it after that. The American Academy of Pediatrics (AAP) says to hold off on bottles of formula until 3 to 4 weeks, except for medical reasons listed on its page. If your newborn seems very hungry, has few wet or dirty diapers or looks yellow, call your baby's doctor right away. If the doctor has told you to supplement, follow that plan.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -99,14 +99,7 @@
       ]
     ],
     "citations": [
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/introduction-to-mixed-feeding/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/introducing-formula-feeds/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/mixed-feeding-challenges/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/top-up-feeds/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/adjusting-your-milk-supply/",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Where-We-Stand-Breastfeeding.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
       "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -114,7 +107,8 @@
       "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
       "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
       "https://www.cdc.gov/hygiene/faq/index.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html"
+      "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/"
     ],
     "faqs": [
       [

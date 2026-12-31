@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "When Can Babies Drink Water? | Feed Flow",
-  "description": "The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz of water a day.",
+  "description": "Babies under 6 months need only breast milk or formula. From 6 to 12 months, 4 to 8 oz of water a day. What the health sources say, with links.",
   "eyebrow": "Water for babies guide",
   "h1": "When can babies drink water?",
-  "intro": "Around 6 months. The American Academy of Pediatrics (AAP) says babies younger than that should only drink breast milk or formula. From 6 to 12 months, the US Centers for Disease Control and Prevention (CDC) and the AAP both give 4 to 8 ounces of water a day.",
+  "intro": "Around 6 months. The American Academy of Pediatrics (AAP) says babies younger than that should only drink breast milk or formula. From 6 to 12 months, the US Centers for Disease Control and Prevention (CDC) gives 4 to 8 ounces of water a day.",
   "image": "/screens/how/start-360.webp",
   "srcset": "/screens/how/start-360.webp 1x, /screens/how/start-720.webp 2x",
   "width": 360,
@@ -108,8 +108,8 @@
       "https://www.nhs.uk/conditions/dehydration/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/",
-      "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Where-We-Stand-Fruit-Juice.aspx",
-      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html"
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-encourage.html"
     ],
     "date": "2026-12-31",
     "faqs": [
@@ -119,11 +119,11 @@
       ],
       [
         "How much water can a 6-month-old have?",
-        "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. That is half a cup to 1 cup. The NHS says to offer sips from a cup with meals."
+        "The CDC says 4 to 8 ounces of water a day for babies 6 to 12 months old. That is half a cup to 1 cup. The NHS says to offer sips from a cup with meals."
       ],
       [
         "Why is water bad for babies under 6 months?",
-        "The AAP warns that extra water can lead to water intoxication, which can be dangerous. The risk is explained near the top of this page."
+        "The AAP warns that extra water can lead to water intoxication, a dangerous condition that can cause seizures. The risk is explained near the top of this page."
       ],
       [
         "Should I give my baby water in hot weather?",
@@ -131,7 +131,7 @@
       ],
       [
         "Can babies have juice before 12 months?",
-        "In the US, no. The AAP says no fruit juice before 12 months, and the CDC says no fruit or vegetable juice. The NHS says babies under 12 months do not need juice. If parents choose to give it, it says one part juice to 10 parts water, and only at mealtimes."
+        "In the US, no. The CDC says no fruit or vegetable juice before 12 months. The NHS says babies under 12 months do not need juice. If parents choose to give it, it says one part juice to 10 parts water, and only at mealtimes."
       ]
     ]
   }

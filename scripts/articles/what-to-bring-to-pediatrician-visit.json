@@ -8,7 +8,7 @@
   "description": "A short list of what to bring to a baby's doctor visit: feeds, diapers, sleep, medicines and questions, and how a Baby Report PDF can carry it for you.",
   "eyebrow": "Doctor visit guide",
   "h1": "What to bring to your baby's pediatrician visit",
-  "intro": "A visit is short and the questions come quickly. A few notes written when things happened make the answers easy: how feeding has gone, the diapers, the sleep, anything you gave. Bring your questions, a short record of the last week, and a photo of any diaper that worried you. With Premium, the Baby Report puts it in one PDF.",
+  "intro": "A visit is short and the questions come quickly. A few notes written when things happened make the answers easy: how feeding has gone, the diapers, the sleep, anything you gave. Bring your questions and a short record of the last week. If a diaper worries you, do not save it for the visit: call your baby's doctor first. With Premium, the Baby Report puts it in one PDF.",
   "image": "/screens/formula/10-feeding-report-360.webp",
   "srcset": "/screens/formula/10-feeding-report-360.webp 1x, /screens/formula/10-feeding-report-720.webp 2x",
   "width": 360,
@@ -88,7 +88,7 @@
       ],
       [
         "What does the Feed Flow Baby Report contain?",
-        "Feeds and daily averages, wet and dirty diapers, naps and nights, solids with allergens and reactions, vitamin D, medicines and vaccines, growth on the WHO curves and milestones. Two example reports, one in English and one in Spanish, are linked on this page."
+        "Feeds and daily averages, wet and dirty diapers, naps and nights, solids with allergens and reactions, vitamin D, medicines and vaccines, growth percentile charts and milestones. Two example reports, one in English and one in Spanish, are linked on this page."
       ],
       [
         "Can I send the report to my doctor before the visit?",
