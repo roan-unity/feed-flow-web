@@ -37,11 +37,13 @@
     }
     return { day: chrono, corrected: false, early: early };
   }
+  // 24 months typed as months is 730.5 days, and a second birthday is 731 days away across a leap day: both are day 730.
+  function upToTwo(chrono, twoOrUnder) { return twoOrUnder && chrono > LAST ? LAST : chrono; }
   function measure(table, nodes, day, value) {
     var p = lms(table, nodes, day), z = zOf(value, p), pct = cdf(z) * 100;
     return { z: z, pct: pct, shown: printed(pct) };
   }
-  var api = { lms: lms, zOf: zOf, valAt: valAt, cdf: cdf, printed: printed, curveAge: curveAge, measure: measure, ZS: ZS };
+  var api = { lms: lms, zOf: zOf, valAt: valAt, cdf: cdf, printed: printed, curveAge: curveAge, upToTwo: upToTwo, measure: measure, ZS: ZS };
   root.FFGrowth = api;
 
   var doc = root.document, el = doc && doc.getElementById("gpData");
@@ -66,6 +68,7 @@
     });
   }
   function num(id) { var v = $(id).value.trim().replace(",", "."); return v === "" || isNaN(+v) ? null : +v; }
+  function badNum(id) { var v = $(id).value.trim(), n = num(id); return v !== "" && (n == null || n < 0); } // letters, or below zero
   function fmt(v, d) { return v.toLocaleString(loc, { minimumFractionDigits: d, maximumFractionDigits: d }); }
   function ord(n) {
     if (u.ord === "fr") return n === 1 ? "1er" : n + "e";
@@ -77,6 +80,7 @@
   function today() { var d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   function ageText(days, long) {
     var a = long ? u.ageLong : u.age, d = Math.round(days);
+    if (d === 0 && u.birth) return long ? u.birth[1] : u.birth[0];
     if (!long && d >= 91) return fill(u.age.m, { m: fmt(Math.round(days / MONTH * 10) / 10, days / MONTH >= 10 ? 0 : 1) });
     if (d < 14 && long) return fill(a.d, { d: d });
     var w = Math.floor(d / 7), r = d % 7;
@@ -93,7 +97,9 @@
   }
   function toDisplay(metric, v) { return metric === "weight" ? (units === "metric" ? v : v / KG_LB) : (units === "metric" ? v : v / IN); }
 
+  var held = null; // what was typed before a units switch: the exact values and the parent's own digits
   function readValue(metric) {
+    if (held) return held.v[metric];
     if (metric === "weight") {
       var a = num("gp-weight"), oz = units === "us" ? num("gpWoz") : null;
       if (a == null && oz == null) return null;
@@ -107,11 +113,15 @@
     if (mode === "dates") {
       var b = dayNum($("gpBorn").value), m = dayNum($("gpMeasured").value);
       if (b == null || m == null) return null;
-      return m < b ? { bad: true } : { chrono: m - b };
+      if (m > dayNum(today())) return { bad: true, future: true };
+      if (m < b) return { bad: true };
+      var bd = new Date(b * 864e5), two = Date.UTC(bd.getUTCFullYear() + 2, bd.getUTCMonth(), bd.getUTCDate()) / 864e5;
+      return { chrono: upToTwo(m - b, m <= two) };
     }
     var n = num("gpAgeN"), unit = form.querySelector('input[name="ageUnit"]:checked');
     if (n == null || n < 0) return null;
-    return { chrono: n * (unit && unit.value === "weeks" ? 7 : MONTH) };
+    var weeks = unit && unit.value === "weeks";
+    return { chrono: upToTwo(n * (weeks ? 7 : MONTH), !weeks && n <= 24) };
   }
 
   function draw(metric, sex, dot) {
@@ -128,7 +138,7 @@
     function X(d) { return pl + d / maxDay * iw; }
     function Y(v) { return pt + (hi - v) / (hi - lo) * ih; }
     var s = [];
-    for (var v = lo; v <= hi + 1e-9; v += step) s.push('<line class="gp-gl" x1="' + pl + '" x2="' + (pl + iw) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/><text class="gp-tick" x="' + (pl - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">' + fmt(v, step < 1 ? 1 : 0) + "</text>");
+    for (var v = lo; v <= hi + 1e-9; v += step) s.push('<line class="gp-gl" x1="' + pl + '" x2="' + (pl + iw) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '"/><text class="gp-tick" x="' + (pl - 7) + '" y="' + (Y(v) + 4).toFixed(1) + '" text-anchor="end">' + fmt(v, step % 1 ? 1 : 0) + "</text>");
     var unitLabel = metric === "weight" ? (units === "metric" ? U.kg : U.lb) : (units === "metric" ? U.cm : U["in"]);
     s.push('<text class="gp-tick gp-unit-lab" x="' + (pl - 7) + '" y="' + (pt - 14) + '" text-anchor="end">' + unitLabel + "</text>");
     var tickEnd = -1e9, tickStep = maxM === 24 ? 3 : 1, every = maxM === 24 ? (W < 480 ? 6 : 3) : (W < 480 ? 2 : 1);
@@ -221,7 +231,7 @@
     if (!sex || !age || !entered.length) {
       html.push('<p class="mt-empty">' + (!sex && !age && !entered.length ? u.need : !sex ? u.needSex : !age ? u.needAge : u.needValue) + "</p>");
     } else if (age.bad) {
-      html.push('<p class="mt-empty">' + u.badDates + "</p>");
+      html.push('<p class="mt-empty">' + (age.future && u.futureDate ? u.futureDate : u.badDates) + "</p>");
     } else {
       cAge = curveAge(age.chrono, ga);
       var earlyText = cAge.early ? ageText(cAge.early, true) : "";
@@ -253,14 +263,18 @@
       }
       if (!cAge.corrected && cAge.early > 0 && cAge.early < PRETERM) html.push('<p class="gp-note">' + fill(u.notCorrected, { e: ageText(cAge.early, true) }) + "</p>");
     }
+    var fields = ["gp-weight", "gpWoz", "gp-length", "gp-head"].concat(mode === "age" ? ["gpAgeN"] : []);
+    if (u.notNumber && fields.some(badNum)) { if (!dot) html = []; html.unshift('<p class="mt-empty">' + u.notNumber + "</p>"); }
     out.innerHTML = html.join("");
     draw(active, sex || "girls", dot);
   }
 
   function convert(to) { // keep what is typed when the units switch
     if (to === units) return;
-    var w = readValue("weight"), l = readValue("length"), h = readValue("head");
+    var w = readValue("weight"), l = readValue("length"), h = readValue("head"), ids = ["gp-weight", "gpWoz", "gp-length", "gp-head"];
+    if (!held) held = { units: units, raw: ids.map(function (id) { return $(id).value; }), v: { weight: w, length: l, head: h } };
     units = to;
+    if (held.units === to) { ids.forEach(function (id, i) { $(id).value = held.raw[i]; }); held = null; return; }
     function put(id, v) { $(id).value = v == null ? "" : String(Math.round(v * 10) / 10); }
     if (w != null) {
       if (units === "us") { var oz = w / KG_LB * 16, lb = Math.floor(oz / 16 + 1e-9); put("gp-weight", lb); put("gpWoz", oz - lb * 16); }
@@ -271,7 +285,10 @@
   }
   function press(group, attr, value) { form.querySelectorAll("[" + attr + "]").forEach(function (b) { if (b.closest(group)) b.setAttribute("aria-pressed", String(b.getAttribute(attr) === value)); }); }
 
-  form.addEventListener("input", render);
+  form.addEventListener("input", function (e) {
+    if (/^gp(-weight|Woz|-length|-head)$/.test(e.target.id)) held = null;
+    render();
+  });
   form.addEventListener("change", function (e) { if (e.target.type !== "text") render(); }); // text fields already render on input; a re-render on blur would swallow the tap that caused it
   form.addEventListener("click", function (e) {
     var b = e.target.closest("button");

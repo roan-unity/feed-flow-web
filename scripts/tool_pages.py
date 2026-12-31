@@ -52,14 +52,16 @@ UI = {
                   "thawed-counter": "When did it reach room temperature or get warmed?", "formula": "When did you make it?",
                   "started": "When did your baby start drinking from it?"},
         "extra": {"formula": "Once your baby starts drinking, the CDC gives 1 hour from when the feed begins. Choose A bottle the baby has started."},
-        "whenNote": {"thawed-fridge": "The CDC counts the 24 hours from when the milk is completely thawed, not from when you took it out of the freezer."},
+        "whenNote": {"thawed-fridge": "The CDC counts the 24 hours from when the milk is completely thawed, not from when you took it out of the freezer.",
+                     "started-breast": "The CDC page does not say when its 2 hours begin. This tool counts from the start of the feed."},
         "placeNote": {"thawed": "Thawed milk does not go back in the freezer. The CDC and the NHS both say never to refreeze it."},
         "fallback": {"fresh-counter": "The NHS page gives no room temperature time, so the CDC time leads here.",
-                     "formula": "Our sources have no NHS time for formula, so the CDC time leads here.",
-                     "started-formula": "Our sources have no NHS time for formula, so the CDC time leads here.",
+                     "formula-cooler": "The CDC page gives no cooler time for formula, so the NHS time leads here.",
+                     "started-formula": "The NHS page gives no number of hours here, so the CDC time leads.",
                      "other": "The other authority gives no time for this, so this one leads here."},
         "verb": {"use": "Use by", "best": "Best by", "acceptable": "Acceptable until"},
         "past": {"CDC": "Past the time the CDC gives", "NHS": "Past the time the NHS gives"},
+        "pastBest": "Past the 6 months the CDC calls best. The CDC says up to 12 months is acceptable.",
         "straightAway": "Use right away", "now": "now", "from": "From",
         "hLeft": "{h} h {m} min left", "mLeft": "{m} min left", "tLeft": "{t} left", "timeLeft": "time left", "unit": {"d": ["day", "days"], "w": ["week", "weeks"], "mo": ["month", "months"]},
         "tomorrow": "tomorrow", "yesterday": "yesterday",
@@ -77,11 +79,12 @@ UI = {
         "whenNote": {"thawed-fridge": "Los CDC cuentan las 24 horas desde que la leche está descongelada por completo, no desde que la sacaste del congelador."},
         "placeNote": {"thawed": "La leche descongelada no vuelve al congelador. Los CDC y el NHS dicen que nunca se vuelve a congelar."},
         "fallback": {"fresh-counter": "La página del NHS no da un tiempo a temperatura ambiente, así que aquí manda el tiempo de los CDC.",
-                     "formula": "Nuestras fuentes no tienen un tiempo del NHS para la fórmula, así que aquí manda el tiempo de los CDC.",
-                     "started-formula": "Nuestras fuentes no tienen un tiempo del NHS para la fórmula, así que aquí manda el tiempo de los CDC.",
+                     "formula-cooler": "La página de los CDC no da un tiempo para la fórmula en una hielera, así que aquí manda el tiempo del NHS.",
+                     "started-formula": "La página del NHS no da un número de horas para este caso, así que aquí manda el tiempo de los CDC.",
                      "other": "La otra autoridad no da un tiempo para esto, así que aquí manda esta."},
         "verb": {"use": "Úsala antes de", "best": "Lo ideal, antes de", "acceptable": "Aceptable hasta"},
         "past": {"CDC": "Ya pasó el tiempo que dan los CDC", "NHS": "Ya pasó el tiempo que da el NHS"},
+        "pastBest": "Ya pasaron los 6 meses que los CDC consideran lo ideal. Los CDC dicen que hasta 12 meses es aceptable.",
         "straightAway": "Úsala de inmediato", "now": "ahora", "from": "Desde",
         "hLeft": "Quedan {h} h {m} min", "mLeft": "Quedan {m} min", "tLeft": "Quedan {t}", "quoteNote": "(texto original en inglés)", "timeLeft": "tiempo restante", "unit": {"d": ["día", "días"], "w": ["semana", "semanas"], "mo": ["mes", "meses"]},
         "tomorrow": "mañana", "yesterday": "ayer",
@@ -96,7 +99,7 @@ COPY = {
     "en": {
         "q1": "What is it?", "q2": "Where is it?", "q3": "When?", "pick_first": "Choose what it is first.", "now": "Now", "or_at": "or at",
         "region": "Show times for", "resp": "These are the times the named authority publishes. Check them against the source and with your own health professional. Your room, your fridge and your baby may differ.",
-        "app": "This page does not remind you, and it keeps nothing. In Feed Flow you log the bottle when you make it, and a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. It does not cover milk in the fridge or freezer.",
+        "app": "This page does not remind you, and it keeps nothing. In Feed Flow you log the bottle when you make it, and a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. One hour is the time the CDC gives once a formula feed has begun. It does not cover milk in the fridge or freezer.",
         "download": "Download on the App Store",
         "guides": [("/guides/breast-milk-storage", "Full guide: how long breast milk keeps"), ("/guides/formula-safety", "Full guide: formula preparation and storage")],
         "noscript": "This tool needs JavaScript. The times are in the table below.",
@@ -152,11 +155,11 @@ def _table(lang):
     if lang == "es":
         milk_names["started"] = "Biberón empezado"
         head = ("Leche", "Dónde", "CDC (EE. UU.)", "NHS (Reino Unido)")
-        none = "Sin tiempo en nuestras fuentes"
+        none = "La página no da un tiempo"
     else:
         milk_names["started"] = "Started bottle"
         head = ("Milk", "Where", "CDC (US)", "NHS (UK)")
-        none = "No time in our sources"
+        none = "No time on its page"
     combos = []
     for row in DATA["rows"]:
         if (row["milk"], row["place"]) not in combos:
@@ -168,7 +171,7 @@ def _table(lang):
             labels = [r["label"][lang] for r in DATA["rows"] if r["milk"] == milk and r["place"] == place and r["authority"] == authority]
             text = "; ".join(labels) if labels else none
             cells.append(escape(text[:1].upper() + text[1:]))
-        body.append(f"<tr><td>{escape(milk_names[milk])}</td><td>{escape(place_names[place])}</td><td>{cells[0]}</td><td>{cells[1]}</td></tr>")
+        body.append("<tr>" + "".join(f'<td data-label="{h}">{v}</td>' for h, v in zip(head, (escape(milk_names[milk]), escape(place_names[place]), *cells))) + "</tr>")
     return f'<table class="data-table"><thead><tr>{"".join(f"<th>{h}</th>" for h in head)}</tr></thead><tbody>{"".join(body)}</tbody></table>'
 
 
@@ -177,10 +180,12 @@ def _sources(lang):
     if lang == "es":
         return (f'<ul><li>Centros para el Control y la Prevención de Enfermedades (CDC): <a href="{s["cdc_bm"]["url"]}" target="_blank" rel="noopener">{s["cdc_bm"]["title"]}</a> (en inglés), revisada en noviembre de 2026.</li>'
                 f'<li>NHS: <a href="{s["nhs_bm"]["url"]}" target="_blank" rel="noopener">{s["nhs_bm"]["title"]}</a> (en inglés), revisada en noviembre de 2026.</li>'
-                f'<li>CDC, preparar y guardar la fórmula: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">la página que cita nuestra guía de fórmula</a> (en inglés).</li></ul>')
+                f'<li>CDC, preparar y guardar la fórmula: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">{s["cdc_formula"]["title"]}</a> (en inglés).</li>'
+                f'<li>NHS, la fórmula: <a href="{s["nhs_formula"]["url"]}" target="_blank" rel="noopener">{s["nhs_formula"]["title"]}</a> (en inglés).</li></ul>')
     return (f'<ul><li>Centers for Disease Control and Prevention (CDC): <a href="{s["cdc_bm"]["url"]}" target="_blank" rel="noopener">{s["cdc_bm"]["title"]}</a>.</li>'
             f'<li>NHS: <a href="{s["nhs_bm"]["url"]}" target="_blank" rel="noopener">{s["nhs_bm"]["title"]}</a>.</li>'
-            f'<li>CDC on formula preparation and storage: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">the page our formula safety guide cites</a>.</li></ul>')
+            f'<li>CDC on formula preparation and storage: <a href="{s["cdc_formula"]["url"]}" target="_blank" rel="noopener">{s["cdc_formula"]["title"]}</a>.</li>'
+            f'<li>NHS on formula: <a href="{s["nhs_formula"]["url"]}" target="_blank" rel="noopener">{s["nhs_formula"]["title"]}</a>.</li></ul>')
 
 
 BODY = {
@@ -188,22 +193,22 @@ BODY = {
 <p>You tell it what the milk is, where it is and when it was made. It adds the time the authority gives and shows you the clock time, not a number of hours to work out.</p>
 <ul><li><strong>Thawed milk in the fridge</strong> counts from when it is fully thawed, as the CDC says.</li><li><strong>Freezer times</strong> are months, so you get a date with the month. The CDC says those times are about quality.</li><li><strong>Where the CDC and the NHS differ</strong>, you see both. The switch only decides which one leads.</li></ul>
 <p>The page picks no winner and adds no advice of its own. It does not know how warm your room is or how cold your fridge runs.</p></section>
-<section id="all-times"><h2>Where the times come from</h2><p>Each time comes from a page listed under Sources, and for breast milk the tool shows that page's own words beside it. If a place is missing for a milk, the sources give no time for it, so the tool does not offer it.</p>{_table("en")}</section>
-<section id="left-out"><h2>What this page does not cover</h2><ul><li><strong>Thawed milk back in the freezer.</strong> The CDC and the NHS both say never to refreeze thawed breast milk.</li><li><strong>Formula in the freezer or a cooler.</strong> We found no official time for either.</li><li><strong>A started bottle in the fridge.</strong> Our formula safety guide says not to save a bottle your baby has drunk from, and the breast milk sources give a leftover time only.</li><li><strong>NHS times for formula.</strong> The formula times here come from the CDC only.</li></ul><p>The Academy of Breastfeeding Medicine gives its own times too. They are in the <a href="/guides/breast-milk-storage">breast milk storage guide</a>.</p></section>
+<section id="all-times"><h2>Where the times come from</h2><p>Each time comes from a page listed under Sources, and the tool shows that page's own words beside it. If a place is missing for a milk, the pages we read give no time for it, so the tool does not offer it.</p>{_table("en")}</section>
+<section id="left-out"><h2>What this page does not cover</h2><ul><li><strong>Thawed milk back in the freezer.</strong> The CDC and the NHS both say never to refreeze thawed breast milk.</li><li><strong>Formula in the freezer.</strong> The CDC and NHS pages we read give no time for it.</li><li><strong>A started bottle in the fridge.</strong> The CDC and the NHS both say to throw away formula left in the bottle after a feed. For breast milk, both pages give a time for what is left, not a fridge time.</li></ul><p>The Academy of Breastfeeding Medicine gives its own times too. They are in the <a href="/guides/breast-milk-storage">breast milk storage guide</a>.</p></section>
 <section id="sources"><h2>Sources</h2>{_sources("en")}</section>''',
     "es": lambda: f'''<section id="como-cuenta"><h2>Cómo cuenta la calculadora</h2>
 <p>Le dices qué leche es, dónde está y cuándo se preparó. Suma el tiempo que da la autoridad y te muestra la hora, no un número de horas que tengas que calcular.</p>
 <ul><li><strong>La leche descongelada en el refrigerador</strong> cuenta desde que está descongelada por completo, como dicen los CDC.</li><li><strong>Los tiempos del congelador</strong> son meses, así que ves una fecha con el mes. Los CDC dicen que esos tiempos son de calidad.</li><li><strong>Cuando los CDC y el NHS no coinciden</strong>, ves los dos. El selector solo decide cuál va primero.</li></ul>
 <p>La página no elige un ganador ni da consejos propios. No sabe qué tan caliente está tu habitación ni qué tan frío está tu refrigerador.</p></section>
-<section id="todos-los-tiempos"><h2>Todos los tiempos que usa</h2><p>Cada tiempo sale de una página que aparece en Fuentes, y para la leche materna la calculadora muestra al lado las palabras de esa página, en inglés. Si falta un lugar para una leche, las fuentes no dan un tiempo para ese caso y la calculadora no lo ofrece.</p>{_table("es")}</section>
-<section id="lo-que-no-incluye"><h2>Lo que no incluye, y por qué</h2><ul><li><strong>Volver a congelar la leche descongelada.</strong> Los CDC y el NHS dicen que nunca se vuelve a congelar.</li><li><strong>Fórmula en el congelador o en una hielera.</strong> Nuestra guía de fórmula no da un tiempo para ninguno de los dos.</li><li><strong>Un biberón empezado en el refrigerador.</strong> Nuestra guía de fórmula dice que no guardes un biberón del que el bebé ya tomó, y las fuentes de leche materna solo dan un tiempo para lo que sobra.</li><li><strong>Tiempos del NHS para la fórmula.</strong> Todavía no tenemos una página del NHS sobre fórmula en nuestras fuentes, así que para la fórmula ves el tiempo de los CDC.</li></ul><p>La Academia de Medicina de la Lactancia Materna también da sus propios tiempos. Están en la <a href="/es/guias/cuanto-dura-la-leche-materna">guía sobre cuánto dura la leche materna</a>.</p></section>
+<section id="todos-los-tiempos"><h2>Todos los tiempos que usa</h2><p>Cada tiempo sale de una página que aparece en Fuentes, y la calculadora muestra al lado las palabras de esa página, en inglés. Si falta un lugar para una leche, las fuentes no dan un tiempo para ese caso y la calculadora no lo ofrece.</p>{_table("es")}</section>
+<section id="lo-que-no-incluye"><h2>Lo que no incluye, y por qué</h2><ul><li><strong>Volver a congelar la leche descongelada.</strong> Los CDC y el NHS dicen que nunca se vuelve a congelar.</li><li><strong>Fórmula en el congelador.</strong> Las páginas de los CDC y del NHS que leímos no dan un tiempo.</li><li><strong>Un biberón empezado en el refrigerador.</strong> El NHS dice que tires la fórmula que quede en el biberón después de la toma. Para la leche materna, las dos páginas solo dan un tiempo para lo que sobra.</li></ul><p>La Academia de Medicina de la Lactancia Materna también da sus propios tiempos. Están en la <a href="/es/guias/cuanto-dura-la-leche-materna">guía sobre cuánto dura la leche materna</a>.</p></section>
 <section id="sources"><h2>Fuentes</h2>{_sources("es")}</section>''',
 }
 
 FAQS = {
     "en": [
         ("How long can breast milk sit out?", "The CDC says freshly pumped breast milk can stay at room temperature, 77°F or colder, for up to 4 hours. The NHS page gives no room temperature time."),
-        ("How long is a bottle good for once my baby has drunk from it?", "For breast milk, the CDC says to use what is left within 2 hours, and the NHS says within 1 hour. For formula, the CDC says to use the bottle within 1 hour from when the feed begins, then throw away what is left."),
+        ("How long is a bottle good for once my baby has drunk from it?", "For breast milk, the CDC says to use what is left within 2 hours, and the NHS says within 1 hour. For formula, the CDC says to use the bottle within 1 hour from when the feed begins, and the NHS says to throw away any formula left after a feed."),
         ("How long does thawed breast milk last in the fridge?", "The CDC says to use it within 24 hours, counted from when it is completely thawed. The NHS says to use defrosted milk right away."),
         ("Does this page save my times or remind me?", "No. What you choose stays on your phone and nothing is saved. The page sets no reminder. In Feed Flow you log the bottle when you make it, and a countdown runs on your Lock Screen."),
     ],
@@ -222,14 +227,14 @@ TOOLS = [
     {
         "slug": EN_SLUG, "file": EN_SLUG + ".html", "active": "resources", "guide": True, "tool": True, "date": DATE,
         "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
-        "description": "Three taps give you a use-by clock time for breast milk or formula, with the CDC and NHS times side by side and a link to each source page.",
+        "description": "Three taps give you a use-by time for breast milk or formula from the CDC, with the NHS time beside it where there is one, and a link to each source.",
         "eyebrow": "Milk timer", "h1": "How long is this milk good for?",
         "intro": "Three taps, and you get a clock time from the CDC or the NHS, with a link to the page it comes from.",
         **_IMAGE, "alt": "An iPhone Lock Screen showing Feed Flow's bottle countdown with 49:48 left, a 6.5 oz bottle, 4.5 oz taken and 2 oz left.",
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
         "related": [("/guides/breast-milk-storage", "How long breast milk keeps"), ("/guides/formula-safety", "Formula preparation & storage"), ("/bottle-countdown", "Bottle countdown on the Lock Screen")],
         "hreflang": _PAIR, "es_twin": "/" + ES_SLUG,
-        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula")],
+        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula", "nhs_formula")],
     },
     {
         "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "resources", "lang": "es", "ui": "es", "guide": True, "tool": True, "date": DATE,
@@ -241,7 +246,7 @@ TOOLS = [
         "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
         "related": [("/es/guias/cuanto-dura-la-leche-materna", "Cuánto dura la leche materna"), ("/es/guias/lactancia-mixta", "Lactancia mixta"), ("/es", "Feed Flow en español")],
         "hreflang": _PAIR, "translation_of": EN_SLUG,
-        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula")],
+        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula", "nhs_formula")],
     },
 ]
 
@@ -262,7 +267,7 @@ def tool_card(lang="en"):
 
 # Pages that link to the tool: slug -> link text. Appended once as a text link to the page's last section.
 TOOL_LINKS = {
-    "bottle-countdown": ("/" + EN_SLUG, "Work out when a bottle has to go: the milk timer"),
+    "bottle-countdown": ("/" + EN_SLUG, "See the storage times: the milk timer"),
     "combo-feeding": ("/" + EN_SLUG, "How long breast milk and formula keep: the milk timer"),
     "free-baby-feeding-tracker": ("/" + EN_SLUG, "How long is this milk good for? The milk timer"),
 }
