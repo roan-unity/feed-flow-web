@@ -146,7 +146,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and the side by side comparison in Analytics is part of Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and the side by side comparison in Insights is part of Premium."
     },
     {
      "q": "Can I log left and right?",
@@ -187,7 +187,7 @@
    ],
    "faq_h": "Questions about the pumping tracker",
    "en_slug": "pumping-tracker",
-   "src": "d45bcde9dd"
+   "src": "a4ff2882f4"
   },
   {
    "slug": "uk/formula-feeding-tracker",
@@ -402,7 +402,7 @@
    "title": "Baby Sleep Tracker: Naps, Nights and Wakings | Feed Flow!",
    "description": "Baby sleep tracker for iPhone: press Start when your baby goes down, tap Woke up in the night, and see naps and nights beside every feed. Free to download.",
    "h1": "Baby sleep tracker for naps and nights",
-   "hero": "Time asleep, counted live. Choose Sleep in the log menu and press Start when your baby goes down, and this baby sleep tracker counts the time asleep under a night sky. A night waking doesn't end the night, and naps and nights sit beside every feed.",
+   "hero": "Simple and smart sleep tracking, with the time asleep counted live. Choose Sleep in the log menu and press Start when your baby goes down, and this baby sleep tracker counts the time asleep under a night sky. A night waking doesn't end the night, and naps and nights sit beside every feed.",
    "article_h": "More about the baby sleep tracker",
    "heroes": [
     {
@@ -500,7 +500,7 @@
    ],
    "faq_h": "Questions about the baby sleep tracker",
    "en_slug": "sleep-tracker",
-   "src": "dc12e5cda8"
+   "src": "b38a92d503"
   },
   {
    "slug": "uk/nappy-tracker",
@@ -650,7 +650,7 @@
    "faqs": [
     {
      "q": "Is the growth chart free?",
-     "a": "Yes. The weight chart and the latest percentile are free. Height and head on the WHO curve are part of Premium."
+     "a": "Yes. The weight chart and the latest percentile are free. Length and head on the WHO curve are part of Premium."
     },
     {
      "q": "What does a percentile (or centile) mean?",
@@ -711,7 +711,7 @@
    ],
    "faq_h": "Questions about the baby growth tracker",
    "en_slug": "growth-development",
-   "src": "67e6d8cddb"
+   "src": "1954292762"
   },
   {
    "slug": "uk/baby-health-tracker",
@@ -751,7 +751,7 @@
     },
     {
      "h": "Every date, kept for you",
-     "p": "Log a vaccine, a medicine given or a reaction, and it joins the same timeline, so the dates are there when your GP or health visitor asks."
+     "p": "Log a sick day, a vaccine, a medicine given or a reaction, and it joins the same timeline, so the dates are there when your GP or health visitor asks."
     }
    ],
    "faqs": [
@@ -818,7 +818,7 @@
    ],
    "faq_h": "Questions about the baby health tracker",
    "en_slug": "baby-health",
-   "src": "cefb0420df"
+   "src": "0f4a8715bc"
   },
   {
    "active": "feeding",
@@ -827,7 +827,7 @@
    "title": "Newborn Tracker App for Feeds and Nappies | Feed Flow!",
    "description": "Newborn tracker app for iPhone. Set it up before the birth, then log feeds, nappies and sleep and share the day with family. Logging is free.",
    "h1": "Newborn tracker for feeds, nappies and sleep",
-   "hero": "Getting ready for your baby? In the first weeks the days run together. Log the feed, the nappy and the sleep, and you don’t have to remember any of it.",
+   "hero": "Be ready before your baby arrives. Set it up while you wait. In the first weeks the days run together. Log the feed, the nappy and the sleep, and you don’t have to remember any of it.",
    "benefits": [
     {
      "h": "Set it up before the birth",
@@ -851,7 +851,7 @@
     },
     {
      "h": "Naps and nights together",
-     "p": "Tap Start when your baby falls asleep and Awake when they wake. You can also add a sleep afterwards."
+     "p": "Tap Start when your baby falls asleep, and End nap or End night when they are up. You can also add a sleep afterwards."
     }
    ],
    "faqs": [
@@ -940,7 +940,7 @@
    ],
    "slug": "uk/newborn-tracker",
    "en_slug": "newborn-tracker",
-   "src": "1d757ed8b2"
+   "src": "b6501a0119"
   }
  ],
  "frames_owed": {

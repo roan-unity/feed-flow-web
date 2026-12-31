@@ -32,8 +32,8 @@ NAMES = {"us": ("United States", "USA"), "gb": ("United Kingdom", "Storbritannia
          "il": ("Israel", "Israel"), "tr": ("Türkiye", "Tyrkia"), "gr": ("Greece", "Hellas"),
          "is": ("Iceland", "Island"), "ee": ("Estonia", "Estland"), "cz": ("Czechia", "Tsjekkia")}
 MONTHS_NB = "januar februar mars april mai juni juli august september oktober november desember".split()
-TEXT = {"en": {"label": "App Store ratings by country", "line": "{n} ratings from {c} countries",
-               "one": "1 rating from 1 country", "date": "Counted in the App Store on {d}.", "of": "out of 5"},
+TEXT = {"en": {"label": "App Store ratings by country", "line": "Ratings and reviews from the App Store",
+               "one": "Ratings and reviews from the App Store", "date": "", "of": "out of 5"},
         "nb": {"label": "Vurderinger i App Store per land", "line": "{n} vurderinger fra {c} land",
                "one": "1 vurdering fra 1 land", "date": "Talt i App Store {d}.", "of": "av 5"}}
 
@@ -75,7 +75,7 @@ def block(data, lang, today):
     return (f'<div class="rating-summary"><div class="rating-score"><strong>{score}</strong>'
             f'<div><div class="stars" aria-label="{score} {t["of"]}">{stars}</div><p>{line}</p></div></div>'
             f'<ul class="rating-countries" aria-label="{t["label"]}">{items}</ul>'
-            f'<p class="rating-date">{t["date"].format(d=date)}</p></div>')
+            (f'<p class="rating-date">{t["date"].format(d=date)}</p>' if t["date"] else "") + '</div>')
 
 
 def apply(html, data, lang, today):

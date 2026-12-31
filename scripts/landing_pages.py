@@ -427,6 +427,12 @@ def build(helpers, existing, lang_builds=None):
         out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
+    # Feature pages first built by the normal build, redrawn in English with the landing design (same slides as the store).
+    for slug, page in data.get("engine_redesign", {}).items():
+        page = dict(page, slides={"en": data["engine_slides"][slug]})
+        old = existing[slug]
+        (ROOT / (slug + ".html")).write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), twins=old.get("twins"))), encoding="utf-8")
+        print(f"Built landing {slug}.html")
     for lang, pages in lang_builds.items():
         wanted = langs_of(lang, data)
         if not wanted:
