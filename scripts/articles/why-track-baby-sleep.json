@@ -21,7 +21,7 @@
     ],
     [
       "How do I log a night with a lot of wakings?",
-      "In Feed Flow you slide to Woke up when your baby wakes and to Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, drawn as an arc with the feeds in between."
+      "In Feed Flow you slide to Woke up when your baby wakes and to Asleep again when they settle. The night stays one sleep until you end it, drawn as an arc with the feeds in between."
     ],
     [
       "Does Feed Flow predict naps or tell me wake windows?",
@@ -71,17 +71,16 @@
     "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and the Woke up and End night buttons.",
+    "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and a slider with Woke up at one end and End night at the other.",
     "citations": [
       "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
-      "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
       "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
       "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx"
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

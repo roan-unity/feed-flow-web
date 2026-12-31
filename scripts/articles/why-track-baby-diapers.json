@@ -25,7 +25,7 @@
     ],
     [
       "Is it worth writing down the color?",
-      "Yes, when it is different. For a pale, creamy poop, the NHS says to keep a sample to show a midwife or doctor. A photo or a note with the time helps you describe it later."
+      "Yes, when it is different. The AAP says white, red, or black after the first days always means a talk with your baby's doctor. For a pale, creamy poop, the NHS says to keep a sample to show a midwife or doctor. A photo or a note with the time helps you describe it later."
     ],
     [
       "Does Feed Flow tell me if my baby has enough diapers?",
@@ -80,6 +80,7 @@
     "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s diaper sheet, with Wet, Dirty, Both and Dry buttons, the time set to now, and a More choices row below."
+    "alt": "Feed Flow’s diaper sheet, with Wet, Dirty, Both and Dry buttons, the time set to now, and a More choices row below.",
+    "date": "2026-12-31"
   }
 }

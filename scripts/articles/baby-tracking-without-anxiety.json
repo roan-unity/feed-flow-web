@@ -70,12 +70,28 @@
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
-      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Understanding-Motherhood-and-Mood-Baby-Blues-and-Beyond.aspx"
+      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Understanding-Motherhood-and-Mood-Baby-Blues-and-Beyond.aspx",
+      "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"
     ],
     "image": "/screens/guides/today-few-360.webp",
     "srcset": "/screens/guides/today-few-360.webp 1x, /screens/guides/today-few-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Today screen for Maya with four entries: two nursing sessions and two naps, each with its time."
+    "alt": "Feed Flow’s Home screen for Maya with four entries: two nursing sessions and two naps, each with its time.",
+    "faqs": [
+      [
+        "Does tracking my baby make me more anxious?",
+        "It can, for some parents, and it is fair to stop if it does. Some families do better with no tracking at all."
+      ],
+      [
+        "What should I track, and what can I skip?",
+        "Track what you would otherwise have to remember: feed times when two people share the nights, diapers in the first weeks when the pediatrician asks, a new food, a sick spell. Skip whatever makes you feel behind. You choose what to track in Feed Flow, and everything is optional."
+      ],
+      [
+        "Does Feed Flow tell me if my baby is doing well?",
+        "No. It shows what you logged, your baby's usual range from your own logs, and what named references say."
+      ]
+    ],
+    "date": "2026-12-31"
   }
 }

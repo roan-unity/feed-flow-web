@@ -96,6 +96,7 @@
     "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and the Woke up and End night buttons."
+    "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and a slider with Woke up at one end and End night at the other.",
+    "date": "2026-12-31"
   }
 }

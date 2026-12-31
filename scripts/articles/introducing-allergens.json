@@ -17,7 +17,7 @@
   "faqs": [
     [
       "Can I give my baby peanut butter at 4 months?",
-      "Often, yes, in the right form. The AAP says babies with no reason to suspect a higher allergy risk should ideally have peanut as early as 4 to 6 months, after a few first foods. If your baby has severe eczema or an egg allergy, talk to your pediatrician first, because a US expert panel says to strongly consider an allergy test before peanut. Never give it straight from a spoon. The AAP describes thinning a little with breast milk or formula."
+      "Ask your pediatrician first. The AAP says babies with no reason to suspect a higher allergy risk should ideally have peanut as early as 4 to 6 months, once they are ready for solids and have had a few first foods. If your baby has severe eczema or an egg allergy, a US expert panel says to strongly consider an allergy test before peanut. Never give peanut butter straight from a spoon. The AAP describes thinning a little with breast milk or formula."
     ],
     [
       "Does my baby need an allergy test before trying peanut?",
@@ -29,7 +29,7 @@
     ],
     [
       "How soon after eating does an allergic reaction show?",
-      "The NHS says reactions usually happen within a few minutes but can take up to 2 hours, and up to 3 days with cow's milk allergy. The AAP says anaphylaxis can start within minutes or several hours, and that for its signs you give epinephrine immediately if it is available, then call 911 and go to the emergency department."
+      "The NHS says reactions usually happen within a few minutes but can take up to 2 hours, and up to 3 days with cow's milk allergy. The AAP says anaphylaxis can start within minutes or several hours. If you see signs of anaphylaxis, it says to give epinephrine right away if you have it, then call 911 and go to the emergency department."
     ],
     [
       "Should I wait a few days between new allergens?",
@@ -83,6 +83,7 @@
       "https://www.realfood.gov/documents/DGA.pdf",
       "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
       "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

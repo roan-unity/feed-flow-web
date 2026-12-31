@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Baby Poop Color Chart: What Each Color Means | Feed Flow",
-  "description": "Black, green, yellow, brown, red or white: what the AAP, NHS and CDC say each baby poop color means, and which ones to show a doctor without waiting.",
+  "description": "Black, green, yellow, brown, red or white: what the AAP and NHS say each baby poop color means, and which ones to show a doctor without waiting.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "The American Academy of Pediatrics (AAP) says shades of yellow, brown and green are fine once the first dark poops have passed. Black or dark green is expected in the first days. Three colors need attention: white or pale poop, which the AAP says to bring to a doctor as soon as possible, red poop, which can mean blood, and black poop after the first days. The UK's National Health Service (NHS) and the US Centers for Disease Control and Prevention (CDC) describe the same early colors.",
+  "intro": "The American Academy of Pediatrics (AAP) says shades of yellow, brown and green are fine once the first dark poops have passed. Black or dark green is expected in the first days. Three colors mean you should talk to your baby's doctor: white or pale poop, which the AAP says to bring to a doctor as soon as possible, red poop, which can mean blood, and black poop after the first days. The UK's National Health Service (NHS) and the US Centers for Disease Control and Prevention (CDC) describe the same early colors.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -65,7 +65,7 @@
     "https://www.nhs.uk/conditions/jaundice-newborn/"
   ],
   "hero": "/images/guides/baby-poop-color-chart-1200.webp",
-  "hero_alt": "Illustration of a changing mat with an open diaper, two rows of plain colored dots, a soft cloth and a small plant.",
+  "hero_alt": "Illustration of a changing mat with a clean, fastened diaper, two rows of plain colored dots, a soft cloth and a small plant.",
   "en_only": {
     "citations": [
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
@@ -85,13 +85,10 @@
         "The AAP says most breastfed babies have mustard yellow poop, and formula-fed babies have yellow-tan poop with hints of green. The NHS says formula-fed poop is firmer and darker brown."
       ],
       [
-        "Should I take a photo or the diaper to the doctor?",
-        "The NHS says to keep a sample of a pale poop to show the doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
-      ],
-      [
         "Can a newborn girl have blood in the diaper?",
         "The AAP says a newborn girl may have a small spot of blood in the diaper, usually in the first week, caused by the birth parent's hormones. After that, it says to tell your pediatrician about blood in the urine or a bloody spot on the diaper."
       ]
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

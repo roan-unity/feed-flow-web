@@ -21,7 +21,7 @@
     ],
     [
       "Should I take a photo of a diaper?",
-      "If a stool looked pale or red, yes, with the time. The NHS says to keep a sample of a pale, creamy poop to show a midwife or doctor. If you can't, take a photo. If you are worried, do not wait for the appointment: the CDC and NHS both say to ask for help early."
+      "If a stool looked white, pale or red, or black after the first days, yes, with the time. The NHS says to keep a sample of a pale, creamy poop to show a midwife or doctor. If you can't, take a photo. If you are worried, do not wait for the appointment: the CDC and NHS both say to ask for help early."
     ],
     [
       "What does the Feed Flow baby report contain?",
@@ -74,6 +74,7 @@
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx"
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

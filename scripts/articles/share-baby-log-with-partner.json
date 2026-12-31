@@ -18,7 +18,7 @@
   "faqs": [
     [
       "Which baby tracker can my partner and I both log in?",
-      "Feed Flow lets you do this. You invite your partner from the app, they accept, and you both see and add to the same baby log, each from your own iPhone. Sharing is free, and you can share with the people who help."
+      "Feed Flow lets you do this. You invite your partner from the app, they accept, and you both see and add to the same baby log, each from your own iPhone. Sharing is free."
     ],
     [
       "Does everyone need an iPhone?",
@@ -26,7 +26,7 @@
     ],
     [
       "What is not shared with the other caregiver?",
-      "You can mark a comment so only you see it. Photos, including diaper photos, milestones and saved solids presets stay on one phone. The other phone does not show a bottle, nursing or pumping session until it is finished. The rest of the day syncs to everyone you share the baby with."
+      "You can mark a comment so only you see it. Some things stay on one phone: photos you add to an entry, such as a diaper photo, milestones, and saved solids presets. Your baby's profile photo is shared with the people you invite. The other phone does not show a bottle, nursing or pumping session until it is finished. The rest of the day syncs to everyone you share the baby with."
     ],
     [
       "Does sharing cost extra?",
@@ -65,6 +65,7 @@
     "srcset": "/screens/guides/family-roles-360.webp 1x, /screens/guides/family-roles-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Family screen for Maya with three caregivers, and a choice of role for the next one: Co-parent, or Log and view."
+    "alt": "Feed Flow’s Family screen for Maya with three caregivers, and a choice of role for the next one: Co-parent, or Log and view.",
+    "date": "2026-12-31"
   }
 }

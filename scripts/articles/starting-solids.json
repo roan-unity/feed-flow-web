@@ -78,6 +78,7 @@
     "srcset": "/screens/guides/allergens-360.webp 1x, /screens/guides/allergens-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet."
+    "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet.",
+    "date": "2026-12-31"
   }
 }

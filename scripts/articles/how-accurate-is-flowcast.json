@@ -8,7 +8,7 @@
   "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.",
   "eyebrow": "FlowCast predictions",
   "h1": "How accurate is FlowCast?",
-  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the windows land closer, and in a growth spurt they are a rougher guide. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely.",
+  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the estimated times land closer. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -21,11 +21,11 @@
     ],
     [
       "Does FlowCast work for breastfed babies?",
-      "Yes. It learns from the feeds you log, whether bottles or nursing, so it follows your own baby's rhythm."
+      "Yes. It learns from the feeds you log, whether bottles or nursing, so it follows your own baby's rhythm. If you only nurse, the next feed is part of Premium."
     ],
     [
       "Is FlowCast free?",
-      "Partly. When you track bottles, Today shows the next likely feed for free. The next feed on Home, the feeds through tomorrow and the likely amounts are part of Premium. Current options are shown in the App Store."
+      "Partly. When you log bottles, the FlowCast card on the Today page shows the time of the next feed for free. The next meal beside your baby's picture on Home and the rest of the day ahead are part of Premium. Current options are shown in the App Store."
     ],
     [
       "Should I feed only inside the predicted window?",
@@ -70,6 +70,7 @@
         "/flowcast",
         "FlowCast predictions"
       ]
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

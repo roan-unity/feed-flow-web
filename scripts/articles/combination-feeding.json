@@ -8,7 +8,7 @@
   "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
-  "intro": "Combination feeding means your baby gets some breast milk and some formula. The UK's National Health Service (NHS) suggests breastfeeding only for the first 6 to 8 weeks if you can, and says you could then start by replacing one nursing session a day with a bottle, giving your body around 5 to 7 days to adjust. The American Academy of Pediatrics (AAP) says that when you supplement, start with the breast milk you have, then give formula if needed.",
+  "intro": "Combination feeding means your baby gets some breast milk and some formula. The UK's National Health Service (NHS) suggests breastfeeding only for the first 6 to 8 weeks if you can, and says you could then start by replacing one nursing session a day with a bottle, giving your body around 5 to 7 days to adjust. The American Academy of Pediatrics (AAP) says that when you add formula, offer the breast milk you have first.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -117,17 +117,10 @@
     ],
     "faqs": [
       [
-        "Will giving formula reduce my milk supply?",
-        "The NHS says introducing formula will probably reduce the amount of breast milk you make, because longer gaps between nursing sessions signal that less milk is needed. If you want to keep breastfeeding, the NHS says pumping helps maintain your supply while you add formula."
-      ],
-      [
-        "How do I know my combo fed baby is getting enough?",
-        "The NHS lists signs written for breastfed babies: from day 5, at least 6 heavy, wet diapers every 24 hours, and steady weight gain after the first 3 to 4 days. The NHS says to ask for help early if you are worried about how much milk your baby gets."
-      ],
-      [
         "What if my breastfed baby refuses the bottle?",
         "The CDC says a breastfed baby may take a bottle more willingly from someone other than you. The NHS suggests trying when your baby is calm, not tired or hungry."
       ]
-    ]
+    ],
+    "date": "2026-12-31"
   }
 }

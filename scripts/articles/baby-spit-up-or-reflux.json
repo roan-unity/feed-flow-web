@@ -74,12 +74,24 @@
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Why-Babies-Spit-Up.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Reflux+%28Spitting+Up%29",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx"
     ],
     "image": "/screens/guides/flags-list-360.webp",
     "srcset": "/screens/guides/flags-list-360.webp 1x, /screens/guides/flags-list-720.webp 2x",
     "width": 360,
     "height": 567,
-    "alt": "Feed Flow’s list of flags for Maya. One is a formula bottle of 1.5 oz with the comment “Spit up a little after this one.”"
+    "alt": "Feed Flow’s list of flags for Maya. One is a formula bottle of 1.5 oz with the comment “Spit up a little after this one.”",
+    "faqs": [
+      [
+        "Is it normal for a baby to spit up after every feed?",
+        "The AAP and NHS do not say how often is normal, so ask your pediatrician if it happens at every feed. The AAP describes normal spit-up as one or two mouthfuls with no effort or crying. If your baby is not gaining weight, the NHS says to see a doctor."
+      ],
+      [
+        "When should I call the doctor about spit-up?",
+        "Call for any sign on the list above, and for any other worry. Green (bile) in the spit-up is the one the AAP says to take to the ER now."
+      ]
+    ],
+    "date": "2026-12-31"
   }
 }
