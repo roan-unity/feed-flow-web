@@ -175,6 +175,32 @@ def slide_row(slides):
     return f'<ul class="lp-shot-row lp-n{len(slides["frames"])}">{items}</ul><div class="lp-dots" aria-hidden="true">{dots}</div>'
 
 
+def add_slides(html, page, url):
+    """A feature page built by build-content.render() takes its composed store slides (content/landing-pages.json,
+    "engine_slides"): the slide row replaces the single app frame, the social card and structured data follow."""
+    slides = _landing_data().get("engine_slides", {}).get(page["slug"])
+    if not slides:
+        return html
+    html, n = re.subn(r'<figure class="shot">.*?</figure>', "", html, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"slides {page['slug']}: no app frame to replace")
+    og = "https://tryfeedflow.app" + slides["og"]
+    html = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*', lambda m: m.group(1) + og, html)
+    html = re.sub(r'(<meta (?:property="og:image:alt"|name="twitter:image:alt") content=")[^"]*', lambda m: m.group(1) + escape(slides["og_alt"], quote=True), html)
+    html = re.sub(r'(<meta property="og:image:height" content=")\d+', r"\g<1>630", html)
+    node = app_node(page, url, slides["frames"], size=("-860.webp", 860, 1864))
+
+    def with_app(m):
+        graph = json.loads(m.group(1))
+        graph["@graph"].append(node)
+        return '<script type="application/ld+json">' + json.dumps(graph, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+    html = re.sub(r'<script type="application/ld\+json">(.*?)</script>', with_app, html, count=1, flags=re.S)
+    html = html.replace("</head>", STYLE.replace("<style>", STYLE_SLIDES) + "<style>.content-hero-grid{grid-template-columns:1fr}</style></head>", 1)
+    row = f'<section class="lp-shots" aria-label="Feed Flow! screens"><div class="wrap">{slide_row(slides)}</div></section>\n'
+    html = html.replace('<div class="wrap content-layout">', row + '<div class="wrap content-layout">', 1)
+    return html.replace("</body>", DOTS_JS + "</body>", 1)
+
+
 def langs_of(lang, data):
     """The landing pages that exist in one language: all of them, or those whose "extra_langs" names it."""
     return [p for p in data["pages"] if lang in i18n.LANDING_LANGS or lang in p.get("extra_langs", [])]
@@ -190,7 +216,7 @@ def family_section(slug, alt=None, caption="Illustrative image"):
             f'width="480" height="640" loading="lazy" decoding="async" alt="{escape(alt or fam["alt"], quote=True)}"><figcaption>{escape(caption)}</figcaption></figure></div></section>')
 
 
-def app_node(page, url, shown, lang="en", offer="Free to download. Logging is free, forever. Optional purchases are available in the App Store."):
+def app_node(page, url, shown, lang="en", offer="Free to download. Logging is free, forever. Optional purchases are available in the App Store.", size=("-720.webp", 720, 1565)):
     """The page's SoftwareApplication, copied from the home page's node (same offer wording), without a rating: a count
     that ages is not stated on these pages. Screenshots are this page's own frames."""
     return {"@type": "SoftwareApplication", "@id": "https://tryfeedflow.app/#app", "name": "Feed Flow! Baby Tracker", "operatingSystem": "iOS 18.0+",
@@ -200,8 +226,8 @@ def app_node(page, url, shown, lang="en", offer="Free to download. Logging is fr
             "author": {"@id": "https://tryfeedflow.app/#org"}, "publisher": {"@id": "https://tryfeedflow.app/#org"},
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
                        "description": offer},
-            "screenshot": [{"@type": "ImageObject", "contentUrl": "https://tryfeedflow.app" + f["img"] + "-720.webp", "caption": f["alt"],
-                            "width": 720, "height": 1565} for f in shown]}
+            "screenshot": [{"@type": "ImageObject", "contentUrl": "https://tryfeedflow.app" + f["img"] + size[0], "caption": f["alt"],
+                            "width": size[1], "height": size[2]} for f in shown]}
 
 
 def render(page, h, lang="en", ui=None):
@@ -230,7 +256,10 @@ def render(page, h, lang="en", ui=None):
     if page.get("slides", {}).get(lang) and not ui.get("html_lang"):
         schema_page["image"] = page["slides"][lang]["frames"][0]["img"] + "-860.webp"
     graph = json.loads(h["schema"](schema_page))
-    graph["@graph"].append(app_node(page, url, shown, ui.get("html_lang", lang), **({"offer": ui["offer"]} if ui["offer"] else {})))
+    extra = {"offer": ui["offer"]} if ui["offer"] else {}
+    if slides and lang == "en":  # the structured data shows the same pictures as the page
+        shown, extra["size"] = slides["frames"], ("-860.webp", 860, 1864)
+    graph["@graph"].append(app_node(page, url, shown, ui.get("html_lang", lang), **extra))
     schema_json = json.dumps(graph, ensure_ascii=False).replace("</", "<\\/")
     has_og = (ROOT / "screens" / "landing" / f"og-{en_slug}.jpg").exists()
     og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg" if has_og else "https://tryfeedflow.app/og.png"

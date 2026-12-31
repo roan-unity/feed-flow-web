@@ -112,40 +112,40 @@
    "faq_h": "Questions about the breastfeeding tracker",
    "slides": {
     "en": {
-     "og": "/screens/landing/p4/og-nursing.jpg",
-     "og_alt": "Slide from the breastfeeding tracker: Which side, and for how long",
+     "og": "/screens/landing/p4-1690/og-nursing.jpg",
+     "og_alt": "Slide from the nursing tracker: Which side, and for how long",
      "frames": [
       {
-       "img": "/screens/landing/p4/nursing-01",
-       "alt": "A nursing timer in progress with two rings, 6:32 on the left side and 4:10 on the right, above a photo of a mother and her baby holding hands."
+       "img": "/screens/landing/p4-1690/nursing-01",
+       "alt": "Which side, and for how long. Track left, right or both, if you want"
       },
       {
-       "img": "/screens/landing/p4/nursing-02",
-       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+       "img": "/screens/landing/p4-1690/nursing-02",
+       "alt": "Pause when baby pauses. Only the feeding time counts"
       },
       {
-       "img": "/screens/landing/p4/nursing-03",
-       "alt": "A paused nursing timer with 5:50 on the left and 4:10 on the right, a total of 10:00, and Resume and Finish nursing buttons."
+       "img": "/screens/landing/p4-1690/nursing-03",
+       "alt": "Nursing minutes, day by day. Left and right, added up"
       },
       {
-       "img": "/screens/landing/p4/nursing-04",
-       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+       "img": "/screens/landing/p4-1690/nursing-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
       },
       {
-       "img": "/screens/landing/p4/nursing-05",
-       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+       "img": "/screens/landing/p4-1690/nursing-05",
+       "alt": "Your baby’s day, at a glance. Feeds and sleep in one calm place"
       },
       {
-       "img": "/screens/landing/p4/nursing-06",
-       "alt": "The nursing card in Insights: 22 minutes a day over 2 feeds a day, with daily bars split into left and right."
+       "img": "/screens/landing/p4-1690/nursing-06",
+       "alt": "See the pattern in your baby’s days. Clear charts from what you log"
       },
       {
-       "img": "/screens/landing/p4/nursing-07",
-       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+       "img": "/screens/landing/p4-1690/nursing-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
       },
       {
-       "img": "/screens/landing/p4/nursing-08",
-       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+       "img": "/screens/landing/p4-1690/nursing-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
       }
      ]
     },
@@ -277,7 +277,47 @@
    "faq_h": "Questions about the pumping tracker",
    "extra_langs": [
     "it"
-   ]
+   ],
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4-1690/og-pumping.jpg",
+     "og_alt": "Slide from the pumping tracker: Every ounce, no typing",
+     "frames": [
+      {
+       "img": "/screens/landing/p4-1690/pumping-01",
+       "alt": "Every ounce, no typing. Drag the bottle or tap to add"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-02",
+       "alt": "Pumped milk, fed to your baby. Logged as a feed, with the ounces taken"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-03",
+       "alt": "Every session through the day. Ounces for each, with the time"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-06",
+       "alt": "See what a session gives. Your last 14 sessions, left and right"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
+      },
+      {
+       "img": "/screens/landing/p4-1690/pumping-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "formula-feeding",
@@ -377,7 +417,47 @@
     "formula and pumped milk bottle tracker",
     "baby feeding tracker app for iPhone"
    ],
-   "faq_h": "Questions about the formula feeding tracker"
+   "faq_h": "Questions about the formula feeding tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4-1690/og-formula.jpg",
+     "og_alt": "Slide from the formula feeding tracker: Know how long the bottle’s been out",
+     "frames": [
+      {
+       "img": "/screens/landing/p4-1690/formula-01",
+       "alt": "Know how long the bottle’s been out. Time left in the hour, and ounces left"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-02",
+       "alt": "Drag to what’s left, the ounces add up. Then keep the bottle or finish it"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-03",
+       "alt": "How much milk today. Ounces so far, beside a usual day"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-06",
+       "alt": "See the pattern in your baby’s days. Clear charts from what you log"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
+      },
+      {
+       "img": "/screens/landing/p4-1690/formula-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "solids-allergens",
@@ -481,40 +561,40 @@
    "faq_h": "Questions about the baby food and allergen tracker",
    "slides": {
     "en": {
-     "og": "/screens/landing/p4/og-solids.jpg",
-     "og_alt": "Slide from the solids tracker: Log the meal, food by food",
+     "og": "/screens/landing/p4-1690/og-solids.jpg",
+     "og_alt": "Slide from the solids and allergen tracker: Log the meal, food by food",
      "frames": [
       {
-       "img": "/screens/landing/p4/solids-01",
-       "alt": "A snack timer at 12:00 elapsed with a small bowl icon, under the headline Log the meal, food by food."
+       "img": "/screens/landing/p4-1690/solids-01",
+       "alt": "Log the meal, food by food. Then how much, from a taste to a lot"
       },
       {
-       "img": "/screens/landing/p4/solids-02",
-       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+       "img": "/screens/landing/p4-1690/solids-02",
+       "alt": "Each allergen, with its first date. And how often it has been tasted. Premium"
       },
       {
-       "img": "/screens/landing/p4/solids-03",
-       "alt": "The Solids screen with allergen progress, 6 of 9 introduced, each tile showing the date it was first tried."
+       "img": "/screens/landing/p4-1690/solids-03",
+       "alt": "What your baby has tried so far. Foods counted, with their first dates. Premium"
       },
       {
-       "img": "/screens/landing/p4/solids-04",
-       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+       "img": "/screens/landing/p4-1690/solids-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
       },
       {
-       "img": "/screens/landing/p4/solids-05",
-       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+       "img": "/screens/landing/p4-1690/solids-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
       },
       {
-       "img": "/screens/landing/p4/solids-06",
-       "alt": "A cluster of food icons for the 18 foods a baby has tried, the newest blueberry, with a most eaten list below."
+       "img": "/screens/landing/p4-1690/solids-06",
+       "alt": "See the pattern in your baby’s days. Clear charts from what you log"
       },
       {
-       "img": "/screens/landing/p4/solids-07",
-       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+       "img": "/screens/landing/p4-1690/solids-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
       },
       {
-       "img": "/screens/landing/p4/solids-08",
-       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+       "img": "/screens/landing/p4-1690/solids-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
       }
      ]
     },
@@ -665,40 +745,40 @@
    "faq_h": "Questions about the baby sleep tracker",
    "slides": {
     "en": {
-     "og": "/screens/landing/p4/og-sleep.jpg",
+     "og": "/screens/landing/p4-1690/og-sleep.jpg",
      "og_alt": "Slide from the sleep tracker: Simple and smart sleep tracking",
      "frames": [
       {
-       "img": "/screens/landing/p4/sleep-01",
-       "alt": "A night sleep arc showing asleep tonight at 5 hr 37 min since 11:40 PM, above a photo of a mother and her baby."
+       "img": "/screens/landing/p4-1690/sleep-01",
+       "alt": "Simple and smart sleep tracking. How long your baby has slept tonight"
       },
       {
-       "img": "/screens/landing/p4/sleep-02",
-       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+       "img": "/screens/landing/p4-1690/sleep-02",
+       "alt": "The whole night, wakings included. One waking, still one night"
       },
       {
-       "img": "/screens/landing/p4/sleep-03",
-       "alt": "A live sleep timer reading 1 hr 32 min asleep since 7:58 PM, with Woke up and End buttons."
+       "img": "/screens/landing/p4-1690/sleep-03",
+       "alt": "Naps and nights on one day. The night and every nap, added up"
       },
       {
-       "img": "/screens/landing/p4/sleep-04",
-       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+       "img": "/screens/landing/p4-1690/sleep-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
       },
       {
-       "img": "/screens/landing/p4/sleep-05",
-       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+       "img": "/screens/landing/p4-1690/sleep-05",
+       "alt": "Your baby’s day, at a glance. Feeds and sleep in one calm place"
       },
       {
-       "img": "/screens/landing/p4/sleep-06",
-       "alt": "The sleep card for one day: 13 hr in total over 4 sleeps, the longest stretch 6 hr 50 min, a bar for the night and the naps, and a card on how steady the pattern is."
+       "img": "/screens/landing/p4-1690/sleep-06",
+       "alt": "Nights and naps, listed by day. A week at a time, with each day’s total. Premium"
       },
       {
-       "img": "/screens/landing/p4/sleep-07",
-       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+       "img": "/screens/landing/p4-1690/sleep-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
       },
       {
-       "img": "/screens/landing/p4/sleep-08",
-       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+       "img": "/screens/landing/p4-1690/sleep-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
       }
      ]
     },
@@ -845,40 +925,40 @@
    "faq_h": "Questions about the baby diaper tracker",
    "slides": {
     "en": {
-     "og": "/screens/landing/p4/og-diaper.jpg",
+     "og": "/screens/landing/p4-1690/og-diaper.jpg",
      "og_alt": "Slide from the diaper tracker: Diapers in one tap",
      "frames": [
       {
-       "img": "/screens/landing/p4/diaper-01",
-       "alt": "The Today screen with the diaper log sheet opening at the bottom, under the headline Diapers in one tap."
+       "img": "/screens/landing/p4-1690/diaper-01",
+       "alt": "Diapers in one tap. Wet, dirty or both"
       },
       {
-       "img": "/screens/landing/p4/diaper-02",
-       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+       "img": "/screens/landing/p4-1690/diaper-02",
+       "alt": "Add the color, texture and more. Only if you want to"
       },
       {
-       "img": "/screens/landing/p4/diaper-03",
-       "alt": "The diaper history on the Baby tab: 4 wet and 1 dirty today, 43 wet and 12 dirty in the last 7 days, with daily bars and a color strip."
+       "img": "/screens/landing/p4-1690/diaper-03",
+       "alt": "A week of diapers, day by day. Wet and dirty by day, with the color. Premium"
       },
       {
-       "img": "/screens/landing/p4/diaper-04",
-       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+       "img": "/screens/landing/p4-1690/diaper-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
       },
       {
-       "img": "/screens/landing/p4/diaper-05",
-       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+       "img": "/screens/landing/p4-1690/diaper-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
       },
       {
-       "img": "/screens/landing/p4/diaper-06",
-       "alt": "The diaper entry screen with Wet, Dirty and Both buttons and optional color, texture and amount choices."
+       "img": "/screens/landing/p4-1690/diaper-06",
+       "alt": "Flag what you want to ask about. Mark an entry and add a comment"
       },
       {
-       "img": "/screens/landing/p4/diaper-07",
-       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+       "img": "/screens/landing/p4-1690/diaper-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
       },
       {
-       "img": "/screens/landing/p4/diaper-08",
-       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+       "img": "/screens/landing/p4-1690/diaper-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
       }
      ]
     },
@@ -1028,40 +1108,40 @@
    "faq_h": "Questions about the baby growth tracker",
    "slides": {
     "en": {
-     "og": "/screens/landing/p4/og-growth.jpg",
+     "og": "/screens/landing/p4-1690/og-growth.jpg",
      "og_alt": "Slide from the growth tracker: Every weigh-in on the WHO curve",
      "frames": [
       {
-       "img": "/screens/landing/p4/growth-01",
-       "alt": "The Growth view on the Baby tab with a weight card showing the 54th percentile, beside the headline Every weigh-in on the WHO curve."
+       "img": "/screens/landing/p4-1690/growth-01",
+       "alt": "Every weigh-in on the WHO curve. With the latest percentile. Premium"
       },
       {
-       "img": "/screens/landing/p4/growth-02",
-       "alt": "The Family screen listing a baby's caregivers, a co-parent, a grandparent and a nanny, each with their own role, under the headline Share with everyone who helps."
+       "img": "/screens/landing/p4-1690/growth-02",
+       "alt": "Add a weigh-in from home or the clinic. In pounds and ounces, with a comment if you like"
       },
       {
-       "img": "/screens/landing/p4/growth-03",
-       "alt": "The Log Weight screen with the date, a Home or Clinic choice, a comment box and a weight of 16 lb 5 oz."
+       "img": "/screens/landing/p4-1690/growth-03",
+       "alt": "Firsts, checked off with the date. Add a comment or a photo to any moment"
       },
       {
-       "img": "/screens/landing/p4/growth-04",
-       "alt": "The Today screen with the last feed 18 minutes ago, the next feed at 4:30 PM, a timeline of a bottle, a nap and lunch, and the bottle logging bar below."
+       "img": "/screens/landing/p4-1690/growth-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
       },
       {
-       "img": "/screens/landing/p4/growth-05",
-       "alt": "The Insights screen for seven days: about 7 feeds a day, with a bar for nursing, formula, pumped milk and meals."
+       "img": "/screens/landing/p4-1690/growth-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
       },
       {
-       "img": "/screens/landing/p4/growth-06",
-       "alt": "A Milestones list with firsts checked off and dated, such as welcome to the world and first social smile."
+       "img": "/screens/landing/p4-1690/growth-06",
+       "alt": "See the pattern in your baby’s days. Clear charts from what you log"
       },
       {
-       "img": "/screens/landing/p4/growth-07",
-       "alt": "The day ahead screen with the next feed estimated near 5:10 PM and a plan for the coming hours."
+       "img": "/screens/landing/p4-1690/growth-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
       },
       {
-       "img": "/screens/landing/p4/growth-08",
-       "alt": "The first page of a baby report with feeds per day and totals, ready to share with a doctor."
+       "img": "/screens/landing/p4-1690/growth-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
       }
      ]
     },
@@ -1208,7 +1288,47 @@
     "flag notes for pediatrician visit",
     "baby vaccine and sick day log"
    ],
-   "faq_h": "Questions about the baby health tracker"
+   "faq_h": "Questions about the baby health tracker",
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4-1690/og-health.jpg",
+     "og_alt": "Slide from the baby health tracker: Never lose track of what matters",
+     "frames": [
+      {
+       "img": "/screens/landing/p4-1690/health-01",
+       "alt": "Never lose track of what matters. Flag a sick day, or anything else you log"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-02",
+       "alt": "Sick days, with their dates. Ready for the next visit"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-03",
+       "alt": "Everything flagged, in one place. Open it before the next visit"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-04",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-05",
+       "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-06",
+       "alt": "Feeds, day by day. A sick day gets a small mark"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-07",
+       "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
+      },
+      {
+       "img": "/screens/landing/p4-1690/health-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+      }
+     ]
+    }
+   }
   },
   {
    "slug": "newborn-tracker",
@@ -1337,12 +1457,168 @@
     "newborn feeding tracker",
     "newborn tracker app",
     "newborn feeding schedule"
-   ]
+   ],
+   "slides": {
+    "en": {
+     "og": "/screens/landing/p4-1690/og-newborn.jpg",
+     "og_alt": "Slide from the newborn tracker: Ready before your baby arrives",
+     "frames": [
+      {
+       "img": "/screens/landing/p4-1690/newborn-01",
+       "alt": "Ready before your baby arrives. Set it up while you wait"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-02",
+       "alt": "Everything a newborn day needs. Feeds, diapers and sleep, in one menu"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-03",
+       "alt": "Which side, and for how long. Track left, right or both, if you want"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-04",
+       "alt": "When did your baby last eat?. The last feed and today’s count, always on Home"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-05",
+       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-06",
+       "alt": "Wet or dirty, in one tap. Saved the moment you tap"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-07",
+       "alt": "Nights and naps, listed by day. A week at a time, with each day’s total. Premium"
+      },
+      {
+       "img": "/screens/landing/p4-1690/newborn-08",
+       "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+      }
+     ]
+    }
+   }
   }
  ],
  "ppid_todo": {
   "baby-report": "TODO: no custom product page for the doctor report in App Store Connect yet; paste its id into ppid and rebuild.",
   "share-feeding-log": "TODO: no custom product page for family sharing yet; paste its id into ppid and rebuild.",
   "newborn-tracker": "TODO: no custom product page for newborn yet; paste its id into ppid and rebuild."
+ },
+ "engine_slides": {
+  "index": {
+   "og": "/screens/landing/p4-1690/og-main.jpg",
+   "og_alt": "Slide from Feed Flow: Log anything in one tap",
+   "frames": [
+    {
+     "img": "/screens/landing/p4-1690/main-01",
+     "alt": "Log anything in one tap. Feeds, sleep, diapers and health"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-02",
+     "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-03",
+     "alt": "Simple and smart sleep tracking. How long your baby has slept tonight"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-04",
+     "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-05",
+     "alt": "See the pattern in your baby’s days. Clear charts from what you log"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-06",
+     "alt": "Watch your baby grow. Weight on the growth curve. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-07",
+     "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/main-08",
+     "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+    }
+   ]
+  },
+  "baby-report": {
+   "og": "/screens/landing/p4-1690/og-doctor-report.jpg",
+   "og_alt": "Slide from the baby report: Bring the full picture to the doctor",
+   "frames": [
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-01",
+     "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-02",
+     "alt": "Pick what the doctor needs. Choose the topics, the report does the rest. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-03",
+     "alt": "Flag what you want to ask about. Mark an entry and add a comment"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-04",
+     "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-05",
+     "alt": "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-06",
+     "alt": "Sick days, with their dates. Ready for the next visit"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-07",
+     "alt": "Diapers, week by week. Wet and dirty, in the same report. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/doctor-report-08",
+     "alt": "Watch your baby grow. Weight on the growth curve. Premium"
+    }
+   ]
+  },
+  "share-feeding-log": {
+   "og": "/screens/landing/p4-1690/og-family-sharing.jpg",
+   "og_alt": "Slide from family sharing: One baby, one shared log",
+   "frames": [
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-01",
+     "alt": "One baby, one shared log. Parents, grandparents and sitters, each with a role"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-02",
+     "alt": "See who logged what, and when. Everyone’s feeds and drinks, in one list"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-03",
+     "alt": "Hand over until tonight. Feed reminders go to whoever has the baby"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-04",
+     "alt": "You choose what each one can do. Co-parent, or log and view"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-05",
+     "alt": "Everyone sees the same day. Logged on one phone, there on the others"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-06",
+     "alt": "See the pattern in your baby’s days. Clear charts from what you log"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-07",
+     "alt": "See when the next feed is likely. An estimate from your baby’s own rhythm. Premium"
+    },
+    {
+     "img": "/screens/landing/p4-1690/family-sharing-08",
+     "alt": "Bring the full picture to the doctor. A clear report, ready to share. Premium"
+    }
+   ]
+  }
  }
 }

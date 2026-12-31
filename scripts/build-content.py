@@ -710,6 +710,8 @@ for item in PAGES:
     if _ui == "en":  # English links to a moved page go straight to its new address (the old one is a 301)
         for _old, _new in _lang_pages.EN_MOVED.items():
             _html = _html.replace(f'href="/{_old}"', f'href="/{_new}"')
+        if not item.get("translation_of"):
+            _html = _landing_pages.add_slides(_html, item, "https://tryfeedflow.app/" + item["slug"])
         if item["slug"] == "for-professionals":  # English only: /professional-collaborations is not translated yet
             _html = _html.replace('</p></section>\n<section id="professional-edition">', '</p><a class="text-link" href="/professional-collaborations">See how it works and apply ' + icon("arrow") + '</a></section>\n<section id="professional-edition">')
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
