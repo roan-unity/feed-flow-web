@@ -23,6 +23,10 @@
 /marketing/* /404 302
 /seo/* /404 302
 
+# The old feature list: the roadmap page does the same job.
+/features /roadmap 301
+/features.html /roadmap 301
+
 # Retired affiliate and portal surfaces now lead to the single-level program.
 /affiliate /ambassador 301
 /affiliate.html /ambassador 301

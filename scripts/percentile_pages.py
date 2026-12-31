@@ -196,9 +196,9 @@ COPY = {
         "info": "How this is worked out",
         "resp": "This compares one measurement with the WHO's reference tables. It is not an assessment of your baby. Check the measurement and talk to your own health professional.",
         "leadH": "One measurement is one dot.",
-        "lead": "Feed Flow keeps every weigh-in on the same curve. You see the line, not only the dot. The weight curve is free. With Premium, you also see how much milk your baby drank beneath it. Length and head on the WHO curve are part of Premium, and so is the report you can hand to your doctor.",
+        "lead": "Feed Flow keeps every weigh-in on the same curve. You see the line, not only the dot. The weight curve is free. With Premium, you also see how much milk your baby drank beneath it. Length and head on the growth curve are part of Premium, and so is the report you can hand to your doctor.",
         "download": "Download on the App Store",
-        "shotAlt": "Feed Flow's Growth tab: Maya's weight at the 54th percentile, drawn as a line of weigh-ins inside the WHO range from the 3rd to the 97th percentile, birth to 6 months.",
+        "shotAlt": "Feed Flow's Growth tab: Maya's weight at the 54th percentile, drawn as a line of weigh-ins inside the range from the 3rd to the 97th percentile, birth to 6 months.",
         "noscript": "This calculator needs JavaScript. The WHO tables it uses are linked under Sources.",
         "aria": "Growth percentile calculator",
     },
@@ -413,9 +413,9 @@ _CITES = [STANDARDS] + [WHO["tables"][k]["page"] for k in ("weight-girls", "leng
 PERCENTILE_TOOLS = [
     {
         "slug": EN_SLUG, "file": EN_SLUG + ".html", "active": "growth", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
-        "title": "Baby Growth Percentile Calculator (WHO) | Feed Flow",
-        "description": "Enter your baby's weight, length or head size and age to see the WHO percentile on the curve. Corrected age for early babies. Nothing leaves the page.",
-        "eyebrow": "Growth percentile calculator", "h1": "Where does this measurement sit on the WHO curve?",
+        "title": "Baby Growth Percentile Calculator | Feed Flow",
+        "description": "Enter your baby's weight, length or head size and age to see the percentile on the growth curve. Corrected age for early babies. Nothing leaves the page.",
+        "eyebrow": "Growth percentile calculator", "h1": "Where does this measurement sit on the growth curve?",
         "intro": "Weight, length and head size against the WHO Child Growth Standards, from birth to 24 months.",
         **_IMAGE, "alt": COPY["en"]["shotAlt"],
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
@@ -455,8 +455,8 @@ PERCENTILE_QUERIES = {
 
 # Short paragraphs that lead to the calculator, placed after the first paragraph of each page's body.
 PERCENTILE_LINKS = {
-    "guides/who-growth-percentiles": f'<p>To place one measurement on the WHO curve, use the <a href="/{EN_SLUG}">growth percentile calculator</a>. It draws the dot on the WHO lines for weight, length or head size, from birth to 24 months.</p>',
-    "growth-development": f'<p>Have a single measurement from a check-up? The <a href="/{EN_SLUG}">growth percentile calculator</a> places it on the WHO curve, with nothing saved or sent.</p>',
+    "guides/who-growth-percentiles": f'<p>To place one measurement on the growth curve, use the <a href="/{EN_SLUG}">growth percentile calculator</a>. It draws the dot on the percentile lines for weight, length or head size, from birth to 24 months.</p>',
+    "growth-development": f'<p>Have a single measurement from a check-up? The <a href="/{EN_SLUG}">growth percentile calculator</a> places it on the growth curve, with nothing saved or sent.</p>',
     "es/crecimiento-y-desarrollo": f'<p>¿Tienes una sola medida de una revisión? La <a href="/{ES_SLUG}">calculadora de percentiles</a> la sitúa en la curva de la OMS, sin guardar ni enviar nada.</p>',
 }
 

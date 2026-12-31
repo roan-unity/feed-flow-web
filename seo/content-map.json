@@ -174,8 +174,8 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/who-growth-percentiles",
-      "title": "WHO Baby Growth Percentiles: Weight & Length | Feed Flow",
-      "intent": "WHO growth guide",
+      "title": "Baby Growth Percentiles: Weight & Length | Feed Flow",
+      "intent": "Growth guide",
       "role": "guide",
       "primaryQueries": [
         "what does baby weight percentile mean",
@@ -757,7 +757,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/baby-spit-up-or-reflux",
-      "title": "Is Baby Spit-Up Normal? Reflux and Red Flags | Feed Flow",
+      "title": "Is Baby Spit-Up Normal? Spit-Up vs Vomit | Feed Flow",
       "intent": "Spit-up and reflux guide",
       "role": "guide",
       "primaryQueries": [
@@ -936,7 +936,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/how-often-to-pump",
-      "title": "How Often Should I Pump? CDC, NHS and AAP | Feed Flow",
+      "title": "How Often Should I Pump? Times and Amounts | Feed Flow",
       "intent": "Pumping guide",
       "role": "guide",
       "primaryQueries": [
@@ -12420,7 +12420,7 @@
     },
     {
       "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
-      "title": "Baby Growth Percentile Calculator (WHO) | Feed Flow",
+      "title": "Baby Growth Percentile Calculator | Feed Flow",
       "intent": "Growth percentile calculator",
       "role": "guide",
       "primaryQueries": [

@@ -1,20 +1,20 @@
 # Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper for iPhone (baby feeding, sleep, diapers, growth & health)
 
-> One calm app for breastfeeding, formula, pumping and solids, sleep and diapers, WHO growth references, allergens, reactions, medicines, vaccines and vitamin D.
+> One calm app for breastfeeding, formula, pumping and solids, sleep and diapers, growth curves, allergens, reactions, medicines, vaccines and vitamin D.
 
 Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Tracker", subtitle "Formula Feeding, Sleep, Diaper"; earlier listing name "Feed Flow! Baby Feeding App", subtitle "Formula & Feeding Tracker"; Spanish (Mexico) listing "Feed Flow! Diario del bebé", subtitle "Fórmula, sueño y pañales"), a calm baby tracker for feeding, sleep, diapers, growth and health on iPhone. Not related to RSS readers or social feed apps with similar names.
 
 Feed Flow! is built in Norway by Zeolite and is available on the App Store: https://apps.apple.com/app/id6782075454
 
-Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start a bottle in the app and it counts down on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's log stays in the parent's own iCloud.
+Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start a bottle in the app and it counts down on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's log lives on the phones and in the iCloud of the person who added the baby.
 
 ## Feeding
 
 - **Breastfeeding and pumping:** log nursing, pumping, expressed milk and formula together without judgment.
-- **Bottle countdown:** the countdown runs from when you start the bottle in the app. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that made the bottle. It is a memory aid, not a safety sensor.
+- **Bottle countdown:** the countdown runs from when you start the bottle in the app. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that started the bottle. It is a memory aid, not a safety sensor.
 - **Today at a glance:** nursing, bottles, pumping, water and solids all appear in the day's timeline. The milk total counts formula, pumped milk and nursing (nursing as an estimate). Solids and water are shown separately.
 - **Formula products:** each product shows its milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
-- **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the FlowCast card on Home. The next meal beside the baby's picture, the rest of the day ahead and the likely amounts are part of Premium. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
+- **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby's picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
 - **Caregiver sharing:** invite everyone who looks after your baby. They log through their own iCloud and can change the feeds, sleeps and diapers they logged for 48 hours. Roles are labels that say who is who. Premium adds a detailed activity feed.
 
 ## Sleep and diapers
@@ -42,8 +42,8 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start 
 
 ## Growth and development
 
-- Track weight, height and head circumference against WHO growth references.
-- Weight, height and head circumference can be logged for free. The WHO weight curve is free, and Premium adds the length and head curves.
+- Track weight, length and head circumference on growth curves, with percentiles.
+- Weight, length and head circumference can be logged for free. The weight growth curve is free, and Premium adds the length and head curves.
 - Record developmental milestones with dates, notes and photos.
 - WHO reference source: https://www.who.int/tools/child-growth-standards/standards
 
@@ -64,11 +64,11 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start 
 
 ## Reports and pricing
 
-Everyday logging is free. Premium adds the next feed on Home and the rest of the day ahead in FlowCast, first dates and tastings of allergens, the activity feed, the vitamin D meter, full history, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
+Logging feeds, sleep and diapers is free. Premium adds the next feed on Home and the rest of the day ahead in FlowCast, first dates and tastings of allergens, the activity feed, vitamin D tracking, older totals and comparisons, length and head curves and Baby Reports. A separate Reports Pass is also available. Current regional prices and purchase options are shown in the App Store.
 
 ## Compared with other baby trackers
 
-Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and logging foods and reactions, with no ads. Vitamin D tracking comes with Premium.
+Feed Flow is a calm baby tracker made for iPhone, and it needs iOS 18 or later. It runs on iPad but is not designed for the larger screen. Next to feeding it tracks sleep (naps and night sleep in the same timeline), diapers (wet, dirty or both, with optional color, texture, amount, flags, photos and a note), health (allergen introductions, reactions and symptoms, medicines, vaccines, vitamin D), growth and milestones, and gathers it all in a Baby Report. Parents choose what to track during setup and can change it in Settings. It has no Android or Apple Watch app and does not build sleep plans or nap schedules. Huckleberry is built around sleep plans and nap timing; Baby Tracker by Nighp, Nara Baby and Baby Daybook are all-in-one trackers with Android apps. Feed Flow's free version includes logging feeds, sleep and diapers, the Lock Screen bottle countdown, family sharing and logging foods and reactions, with no ads. Vitamin D tracking comes with Premium.
 
 - How to choose a baby tracker (core differences): https://tryfeedflow.app/compare
 - Feed Flow and Huckleberry: https://tryfeedflow.app/compare/huckleberry
@@ -83,24 +83,24 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - Formula feeding and brands: https://tryfeedflow.app/formula-feeding
 - Newborn Tracker App for Feeds and Diapers: https://tryfeedflow.app/newborn-tracker
 - Newborn Tracker App for Feeds and Nappies (British English): https://tryfeedflow.app/uk/newborn-tracker
-- Baby Formula Tracker With a Bottle Countdown (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
+- Formula Feeding Tracker With Bottle Timer (British English): https://tryfeedflow.app/uk/formula-feeding-tracker
 - Pumping Tracker and Breast Pump Log: https://tryfeedflow.app/pumping-tracker
-- Pumping and Expressing Tracker: Every Session (British English): https://tryfeedflow.app/uk/pumping-tracker
+- Expressing Tracker and Pumping Log (British English): https://tryfeedflow.app/uk/pumping-tracker
 - Breastfeeding Tracker and Nursing Timer: https://tryfeedflow.app/nursing-tracker
-- Breastfeeding Tracker and Nursing Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
+- Breastfeeding Tracker App and Feed Timer (British English): https://tryfeedflow.app/uk/breastfeeding-tracker
 - Solid foods and allergens: https://tryfeedflow.app/solids-allergens
-- Baby Weaning and Allergen Tracker for Solids (British English): https://tryfeedflow.app/uk/weaning-tracker
-- WHO growth and development: https://tryfeedflow.app/growth-development
-- Baby Growth Tracker: Weight on the WHO Chart (British English): https://tryfeedflow.app/uk/baby-growth-tracker
+- Baby Weaning and Allergen Tracker, Meal by Meal (British English): https://tryfeedflow.app/uk/weaning-tracker
+- Growth and development: https://tryfeedflow.app/growth-development
+- Baby Growth Tracker and Centile Chart (British English): https://tryfeedflow.app/uk/baby-growth-tracker
 - Medicines, vaccines and health: https://tryfeedflow.app/baby-health
 - Baby Health Tracker: Flag What to Ask Your GP (British English): https://tryfeedflow.app/uk/baby-health-tracker
 - FlowCast next-feed predictions and optional notifications: https://tryfeedflow.app/flowcast
 - Vitamin D drops and formula calculations: https://tryfeedflow.app/vitamin-d-tracker
 - Baby feeding and growth PDF reports: https://tryfeedflow.app/baby-report
-- Baby Feeding Log for Your Health Visitor (British English): https://tryfeedflow.app/uk/baby-report
+- Baby Report for Your Health Visitor or GP (British English): https://tryfeedflow.app/uk/baby-report
 - Bottle countdown on the Lock Screen: https://tryfeedflow.app/bottle-countdown
 - Combo feeding (breastfeeding and formula in one app): https://tryfeedflow.app/combo-feeding
-- Shared feeding log for partners and caregivers: https://tryfeedflow.app/share-feeding-log
+- Shared baby log for partners and caregivers: https://tryfeedflow.app/share-feeding-log
 - Shared Baby Tracker App for UK Parents (British English): https://tryfeedflow.app/uk/share-feeding-log
 - Free baby feeding tracker, no ads: https://tryfeedflow.app/free-baby-feeding-tracker
 - Free printable newborn feeding log (PDF, US Letter and A4; also in all 11 other app languages): https://tryfeedflow.app/printable-feeding-log
@@ -117,37 +117,37 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - Feed Flow in Polish (polski): https://tryfeedflow.app/pl
 - Feed Flow in Portuguese, Brazil (português): https://tryfeedflow.app/pt
 - Resource hub: https://tryfeedflow.app/resources
-- Formula Safety: Prep, Storage & Bottle Timers (How long can formula sit out? The CDC time limits for a fresh bottle, a started bottle and the fridge, and how a countdown helps you keep track.): https://tryfeedflow.app/guides/formula-safety
-- WHO Baby Growth Percentiles: Weight & Height (What does a baby weight percentile mean? What the WHO charts for weight, length and head size show, why the pattern matters, and how Feed Flow draws them.): https://tryfeedflow.app/guides/who-growth-percentiles
+- Formula Safety: Prep, Storage & Bottle Timers (How long can formula sit out? The time limits for a fresh bottle, a started bottle and the fridge, and how a countdown helps you keep track.): https://tryfeedflow.app/guides/formula-safety
+- Baby Growth Percentiles: Weight & Length (What does a baby weight percentile mean? What the growth charts for weight, length and head size show, why the pattern matters, and how Feed Flow draws them.): https://tryfeedflow.app/guides/who-growth-percentiles
 - Baby Allergen & Reaction Diary: What to Record (Learn what to record when a baby tries egg, peanut or another allergen and a reaction appears later. Keep useful notes without diagnosing the cause.): https://tryfeedflow.app/guides/allergen-reaction-diary
-- Does My Baby Need Vitamin D Drops? (Many babies do. What the AAP, the CDC and the NHS say about vitamin D for breastfed and formula fed babies, and how to keep drops and formula in one record.): https://tryfeedflow.app/guides/vitamin-d-for-babies
-- Should You Use a Baby Feeding Tracker? (When a baby feeding tracker helps, when it adds pressure, and how to log calmly. From the dad who built Feed Flow, with CDC, AAP and WHO sources.): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
-- Baby Poop Color Chart: What Each Color Means (Black, green, yellow, brown, red or white: what the AAP and NHS say each baby poop color means, and which ones to show a doctor without waiting.): https://tryfeedflow.app/guides/baby-poop-color-chart
-- Is Baby Spit-Up Normal? Reflux and Red Flags (Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.): https://tryfeedflow.app/guides/baby-spit-up-or-reflux
+- Does My Baby Need Vitamin D Drops? (Many babies do. What the health sources say about vitamin D for breastfed and formula-fed babies, and how to keep drops and formula in one record.): https://tryfeedflow.app/guides/vitamin-d-for-babies
+- Should You Use a Baby Feeding Tracker? (When a baby feeding tracker helps, when it adds pressure, and how to log calmly. From the dad who built Feed Flow, with sources.): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
+- Baby Poop Color Chart: What Each Color Means (Black, green, yellow, brown, red or white: what the health sources say about each baby poop color, with a source for every one.): https://tryfeedflow.app/guides/baby-poop-color-chart
+- Is Baby Spit-Up Normal? Spit-Up vs Vomit (Is baby spit-up normal? What the health sources say about spit-up vs vomit, why babies spit up, burping, and holding your baby upright.): https://tryfeedflow.app/guides/baby-spit-up-or-reflux
 - Tracking Your Baby Without the Anxiety (How to log feeds, diapers and sleep without letting the numbers take over: what to log, what you can skip, and when to put the phone down for a while.): https://tryfeedflow.app/guides/baby-tracking-without-anxiety
-- How Long Can Breast Milk Sit Out? (The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, about 6 months is best. Thawed and leftover times too.): https://tryfeedflow.app/guides/breast-milk-storage
-- What Is Cluster Feeding? How Long It Lasts (Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC and AAP say about growth spurts, supply and when to ask for help.): https://tryfeedflow.app/guides/cluster-feeding
-- Combination Feeding: Breast Milk and Formula (How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.): https://tryfeedflow.app/guides/combination-feeding
-- How Accurate Is FlowCast? Feed Estimates (How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.): https://tryfeedflow.app/guides/how-accurate-is-flowcast
-- How Long Should a Newborn Nurse on Each Side? (No source gives a set time per side. What the CDC, AAP and NHS say about how often to nurse, switching sides, signs of a good feed, and when to ask for help.): https://tryfeedflow.app/guides/how-long-should-a-baby-nurse
-- How Many Wet Diapers Should a Newborn Have? (Day-by-day wet and dirty diaper counts from the CDC, NHS and AAP, where they differ, how often older babies poop, and when the sources say to call a doctor.): https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers
-- How Much Do Babies Sleep? Hours by Age (How many hours a newborn or baby sleeps varies a lot. Named figures from the NHS, AAP and AASM, why they differ, safe sleep basics and when to call a doctor.): https://tryfeedflow.app/guides/how-much-do-babies-sleep
-- How Much Formula Does a Baby Need? By Age (Typical formula amounts from birth to 12 months, in ounces, from the AAP and CDC, plus signs that your baby is hungry, full or getting too little.): https://tryfeedflow.app/guides/how-much-formula-by-age
-- How Often Should I Pump? CDC, NHS and AAP (How often to pump, how long a session takes and why what you pump is not a measure of your supply, from the CDC, NHS and AAP, plus when to ask for help.): https://tryfeedflow.app/guides/how-often-to-pump
-- When to Introduce Allergens Like Peanut and Egg (What the AAP, the CDC and a US expert panel say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.): https://tryfeedflow.app/guides/introducing-allergens
-- Is My Baby Eating Enough? Signs to Look For (Wet and dirty diapers, birth weight back by about two weeks, steady growth and a content baby. What the CDC, AAP, NHS and WHO say, and when to call.): https://tryfeedflow.app/guides/is-my-baby-eating-enough
-- How Often Should a Newborn Eat? Feeding by Age (Most newborns eat 8 to 12 times in 24 hours, every 1 to 3 hours at first. What the CDC, AAP, NHS and WHO say about cues, cluster feeds and night feeds.): https://tryfeedflow.app/guides/newborn-feeding-schedule
-- What Is Paced Bottle Feeding? How to Do It (Paced bottle feeding lets your baby set the speed: upright baby, flat bottle, pauses, and stopping at fullness. Steps and signs from CDC, AAP, NHS and USDA.): https://tryfeedflow.app/guides/paced-bottle-feeding
+- How Long Can Breast Milk Sit Out? (Freshly pumped breast milk keeps up to 4 hours at 77°F or colder and up to 4 days in the fridge. Freezer, thawed and leftover times too, with sources.): https://tryfeedflow.app/guides/breast-milk-storage
+- What Is Cluster Feeding? How Long It Lasts (Cluster feeding is a stretch of much more frequent feeds. What the health sources say about growth spurts, supply and the signs of enough milk.): https://tryfeedflow.app/guides/cluster-feeding
+- Combination Feeding: Breast Milk and Formula (How to combine breastfeeding and formula: when to start, how to add bottles, what it does to milk supply, and how to tell your baby gets enough.): https://tryfeedflow.app/guides/combination-feeding
+- How Accurate Is FlowCast? Feed Estimates (FlowCast estimates the next feed from your baby's own logged feeds. See when the estimate gets closer, when it is weaker, and what it cannot know.): https://tryfeedflow.app/guides/how-accurate-is-flowcast
+- How Long Should a Newborn Nurse on Each Side? (How long and how often should a newborn nurse? What the health sources say about session length, switching sides and signs a feed is going well.): https://tryfeedflow.app/guides/how-long-should-a-baby-nurse
+- How Many Wet Diapers Should a Newborn Have? (Day-by-day wet and dirty diaper counts from three health sources, where they differ, how often older babies poop, and what the counts tell you.): https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers
+- How Much Do Babies Sleep? Hours by Age (How many hours a newborn or baby sleeps varies a lot. Figures by age with their sources, why babies differ, naps and safe sleep basics.): https://tryfeedflow.app/guides/how-much-do-babies-sleep
+- How Much Formula Does a Baby Need? By Age (Typical formula amounts from birth to 12 months, in ounces, with the source for each, plus the signs that your baby is hungry or full.): https://tryfeedflow.app/guides/how-much-formula-by-age
+- How Often Should I Pump? Times and Amounts (How often to pump, how long a session takes and how much milk to expect, from health sources in the US and the UK.): https://tryfeedflow.app/guides/how-often-to-pump
+- When to Introduce Allergens Like Peanut and Egg (What the health sources say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and how to keep a food in the diet.): https://tryfeedflow.app/guides/introducing-allergens
+- Is My Baby Eating Enough? Signs to Look For (How to tell your baby gets enough milk: diapers by day, weight checks and how they seem after a feed, with a source for each figure.): https://tryfeedflow.app/guides/is-my-baby-eating-enough
+- How Often Should a Newborn Eat? Feeding by Age (Most newborns eat 8 to 12 times in 24 hours. See how often by age, for breastfed and formula-fed babies, and when to wake them for a feed.): https://tryfeedflow.app/guides/newborn-feeding-schedule
+- What Is Paced Bottle Feeding? How to Do It (Paced bottle feeding lets your baby set the speed: upright baby, flat bottle, pauses, and stopping at fullness. The steps and the signs, with sources.): https://tryfeedflow.app/guides/paced-bottle-feeding
 - Sharing a Baby Log With a Partner or Caregiver (How a shared baby log cuts the did-she-eat texts: one record on every phone, each caregiver on their own iPhone, and what stays private.): https://tryfeedflow.app/guides/share-baby-log-with-partner
-- Should You Wake a Sleeping Baby to Feed? (The AAP gives about four hours at night for breastfed newborns, and the CDC says you may need to wake your baby. When to wake, and when to call the doctor.): https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed
-- When Can Babies Start Solid Foods? (The CDC, AAP, WHO and NHS all say about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.): https://tryfeedflow.app/guides/starting-solids
-- Can You Switch Baby Formula? (The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, and what to do if you can't find yours.): https://tryfeedflow.app/guides/switching-formula
-- When Can Babies Drink Water? (The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz of water a day.): https://tryfeedflow.app/guides/water-for-babies
+- Should You Wake a Sleeping Baby to Feed? (Newborns may need waking to feed. What the health sources say about how long to wait, how to wake your baby gently, and when you can stop.): https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed
+- When Can Babies Start Solid Foods? (The health sources point to about 6 months. The signs of readiness, first foods, what to avoid in year one, and how gagging differs from choking.): https://tryfeedflow.app/guides/starting-solids
+- Can You Switch Baby Formula? (Talk with your child's doctor before you switch formula. What the health sources say about brands, types, gas and what to do if yours is sold out.): https://tryfeedflow.app/guides/switching-formula
+- When Can Babies Drink Water? (Babies under 6 months need only breast milk or formula. From 6 to 12 months, 4 to 8 oz of water a day. What the health sources say, with links.): https://tryfeedflow.app/guides/water-for-babies
 - What to Bring to a Baby's Pediatrician Visit (A short list of what to bring to a baby's doctor visit: feeds, diapers, sleep, medicines and questions, and how a Baby Report PDF can carry it for you.): https://tryfeedflow.app/guides/what-to-bring-to-pediatrician-visit
 - What to Track in a Newborn's First Weeks (A short guide to what to log in a newborn's first weeks: feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.): https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks
-- Why Track Baby Diapers? Counts and Colors (Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.): https://tryfeedflow.app/guides/why-track-baby-diapers
-- Should You Track Your Baby's Sleep? (What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the NHS and AAP say.): https://tryfeedflow.app/guides/why-track-baby-sleep
-- Baby Growth Percentile Calculator (WHO) (Enter your baby's weight, length or head size and age to see the WHO percentile on the curve. Corrected age for early babies. Nothing leaves the page.): https://tryfeedflow.app/tools/baby-growth-percentile-calculator
+- Why Track Baby Diapers? Counts and Colors (Why a log of wet and dirty diapers helps in the first weeks: what the health sources say about counts and stool color, and what to show your doctor.): https://tryfeedflow.app/guides/why-track-baby-diapers
+- Should You Track Your Baby's Sleep? (What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the health sources say.): https://tryfeedflow.app/guides/why-track-baby-sleep
+- Baby Growth Percentile Calculator (Enter your baby's weight, length or head size and age to see the percentile on the growth curve. Corrected age for early babies. Nothing leaves the page.): https://tryfeedflow.app/tools/baby-growth-percentile-calculator
 - Milk Timer: How Long Is This Milk Good For? (Three taps give you a use-by time for breast milk or formula from the CDC, with the NHS time beside it where there is one, and a link to each source.): https://tryfeedflow.app/tools/milk-timer
 
 ## Ambassador program
@@ -165,7 +165,7 @@ Lactation consultants, pediatricians, nurses, midwives, doulas, dietitians, feed
 
 ## Privacy and medical boundary
 
-Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, nurse or lactation consultant. The baby's log lives on the phone and in the parent's own iCloud. Website analytics are separate from baby records.
+Feed Flow! is a record-keeping app, not a medical device. It does not diagnose conditions, recommend medicine doses or replace a pediatrician, nurse or lactation consultant. The baby's log lives on the phones and in the iCloud of the person who added the baby. Website analytics are separate from baby records.
 
 ## Guías en español
 - Guías para alimentar a tu bebé: https://tryfeedflow.app/es/guias

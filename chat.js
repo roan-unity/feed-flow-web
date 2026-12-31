@@ -1311,7 +1311,7 @@
      ================================================================= */
   var DEMO_TEXT = {
     track: 'Feeds first: bottle, breast, pumping and solids. Then the things around them: growth, vitamin D, medicines, vaccines and allergens.\n\nIt all stays on your phone and in your own iCloud.',
-    free: 'Logging is free on iPhone. Premium adds the deeper views, like the full report and the analytics. The yearly plan starts with a 14-day free trial.',
+    free: 'Logging feeds, sleep and diapers is free on iPhone. Premium adds the deeper views, like the full report and the analytics. The yearly plan starts with a 14-day free trial.',
     two: 'Yes. Family sharing lets both parents log to the same baby from their own phones.\n\nEach feed shows up on both phones, so nobody has to ask when she last ate.',
     german: 'Ja. Mit der Familienfreigabe können beide Eltern von ihrem eigenen iPhone aus dasselbe Baby eintragen. Jede Mahlzeit erscheint auf beiden Geräten, und Änderungen werden über iCloud abgeglichen, sodass niemand nachfragen muss, wann das Baby zuletzt getrunken hat. Die Kinderernährungsprotokollsynchronisierung läuft im Hintergrund, auch nachts.',
     url: 'Here is the guide: https://tryfeedflow.app/guides/how-to-keep-track-of-feeds-across-two-parents-and-a-grandparent-with-family-sharing-and-icloud-sync-2026 and you can also write to support@tryfeedflow.app.',

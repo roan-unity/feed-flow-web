@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Why Track Baby Diapers? Counts and Colors | Feed Flow",
-  "description": "Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.",
+  "description": "Why a log of wet and dirty diapers helps in the first weeks: what the health sources say about counts and stool color, and what to show your doctor.",
   "eyebrow": "Diaper logging guide",
   "h1": "Why log your baby's diapers? What the counts and colors are good for",
-  "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going. The American Academy of Pediatrics (AAP), the US Centers for Disease Control and Prevention (CDC) and the UK's National Health Service (NHS) all treat diapers as part of the picture. If you are worried, ask your pediatrician.",
+  "intro": "Logging diapers sounds like the least glamorous job in the house, and it is quietly one of the most useful. A count of wet and dirty diapers is one of the few things you can see about how feeding is going. The American Academy of Pediatrics (AAP), the US Centers for Disease Control and Prevention (CDC) and the UK's National Health Service (NHS) all treat diapers as part of the picture. See When to get help.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -69,13 +69,19 @@
   "hero": "/images/guides/why-track-baby-diapers-1200.webp",
   "en_only": {
     "citations": [
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
-      "https://www.nhs.uk/conditions/jaundice-in-babies/",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.nhs.uk/conditions/dehydration/"
     ],
     "image": "/screens/guides/diaper-sheet-360.webp",
     "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",
@@ -86,19 +92,19 @@
     "faqs": [
       [
         "Why should I track my baby's diapers?",
-        "Because feeding and diapers are two halves of one picture. The AAP says you cannot measure exactly how much milk a breastfed newborn takes, so it points to weight gain, wet and dirty diapers and a baby who seems satisfied. A written record lets you and your pediatrician look at the same days instead of trusting memory."
+        "Because feeding and diapers are two halves of one picture. You cannot see how much a breastfed newborn takes, so the AAP points to weight gain, wet and dirty diapers and a baby who seems satisfied. With a written record, you and your pediatrician look at the same days instead of trusting memory."
       ],
       [
         "How many wet diapers should I be writing down?",
-        "The CDC and NHS both give 6 or more wet diapers a day from about day 4 or 5 for a breastfed baby, and fewer before that. Sources differ in places, so our guide on wet and dirty diapers shows each one by name. If you are worried, ask your pediatrician."
+        "For a breastfed baby, the CDC gives at least 6 wet diapers a day from day 4, and the NHS at least 6 heavy, wet ones from day 5. There are fewer before that. See When to get help at the top of this page. Our guide on wet and dirty diapers shows each source by name."
       ],
       [
         "Is it worth writing down the color?",
-        "Yes, when it is different. The AAP says white, red, or black after the first days always means a talk with your baby's doctor. For a pale, creamy poop, the NHS says to keep a sample to show a midwife or doctor."
+        "Yes, when it is different. A color is hard to describe a day later, and a note with the time is something you can show. See When to get help at the top of this page."
       ],
       [
         "Does Feed Flow tell me if my baby has enough diapers?",
-        "No. It shows your counts and, behind an info button, reference figures with their source. It shows one calm line in only a few cases: a pale or white stool, a red stool, blood, or a black stool after day 4. The line says it is worth showing to your doctor or midwife."
+        "No. It shows your counts and, behind an info button, reference figures with their source. It shows one line in only a few cases: a pale or white stool, a red stool, blood, or a black stool after day 4. The line is about showing it to your doctor or midwife. Do not go by that line alone. See When to get help at the top of this page."
       ],
       [
         "Is diaper tracking free in Feed Flow?",

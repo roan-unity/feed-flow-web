@@ -36,13 +36,13 @@ LEAD = "One calm record for feeding, sleep, nappies, growth and health."
 
 
 def _twins(url, hreflang, twins):
-    """The footer's language list: this page in the other languages where it exists, and English stays on the British page."""
+    """The footer's language list: this page in the other languages where it exists, and the American and the British page of the pair."""
     out = dict(twins or {})
     for code, address in hreflang:
         if code not in ("x-default", "en", "en-US", "en-GB"):
             out.setdefault(code, address.replace("https://tryfeedflow.app", ""))
             out.setdefault({"pt": "pt-BR"}.get(code, code), address.replace("https://tryfeedflow.app", ""))
-    return {**out, "en": url}
+    return {**out, "en": url, **({"en-GB": "/" + UK_SLUG[url[1:]]} if url[1:] in UK_SLUG else {})}
 
 
 def stale():
@@ -67,11 +67,11 @@ def build(helpers, hreflang, twins):
     check()
     ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": "Free to download. Logging feeds, sleep and nappies is free. Optional purchases are available in the App Store.",
           "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
-    helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD)))
+    helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD, meta=helpers["L"]["en"]["meta"].replace("diapers", "nappies"))))
     swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}
     written = []
     for page in _load()["pages"]:
-        html = landing_pages.render(page, dict(helpers, hreflang=hreflang[page["en_slug"]], twins=_twins("/" + page["slug"], hreflang[page["en_slug"]], twins.get(page["en_slug"])), article=""), "en", ui)
+        html = landing_pages.render(page, dict(helpers, hreflang=hreflang[page["en_slug"]], twins=_twins("/" + page["en_slug"], hreflang[page["en_slug"]], twins.get(page["en_slug"])), article=""), "en", ui)
         # navigation and footer lead to the British twins of the eight pages (the language switcher keeps its own links)
         html = re.sub(r'href="(/[^"]+)"(?! hreflang)', lambda m: f'href="{swap.get(m.group(1), m.group(1))}"', html)
         for us_label, uk_label in (("Diaper tracker", "Nappy tracker"), ("Nursing tracker", "Breastfeeding tracker"), ("Solids &amp; allergens", "Weaning &amp; allergens")):
@@ -79,7 +79,8 @@ def build(helpers, hreflang, twins):
         for us_label, uk_label in CHROME:
             html = html.replace(us_label, uk_label)
         html = html.replace('"priceCurrency": "USD"', '"priceCurrency": "GBP"')
-        html = html.replace('hreflang="en" lang="en">English', 'hreflang="en-GB" lang="en-GB">English')
+        # Until there is a British start page the logo stays inside the British pages.
+        html = html.replace('<a href="/" class="wordmark"', '<a href="/uk/newborn-tracker" class="wordmark"')
         out = ROOT / (page["slug"] + ".html")
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
@@ -97,6 +98,9 @@ def build(helpers, hreflang, twins):
     llms = ROOT / "llms.txt"
     lines = llms.read_text(encoding="utf-8").split("\n")
     for page in _load()["pages"]:
+        # the label always follows the title of the page
+        label = f"- {page['title'].rsplit(' | ', 1)[0]} (British English): https://tryfeedflow.app/{page['slug']}"
+        lines = [label if l.endswith(f"(British English): https://tryfeedflow.app/{page['slug']}") else l for l in lines]
         if not any(l.endswith(f"tryfeedflow.app/{page['slug']}") for l in lines):
             at = next((i for i, l in enumerate(lines) if l.endswith("tryfeedflow.app/" + page["en_slug"])),
                       next((i for i, l in enumerate(lines) if l.startswith("- Formula feeding and brands:")), len(lines) - 1))

@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "What Is Cluster Feeding? How Long It Lasts | Feed Flow",
-  "description": "Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC and AAP say about growth spurts, supply and when to ask for help.",
+  "description": "Cluster feeding is a stretch of much more frequent feeds. What the health sources say about growth spurts, supply and the signs of enough milk.",
   "eyebrow": "Cluster feeding guide",
   "h1": "What is cluster feeding, and is it a sign of low milk supply?",
-  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. None of the health pages below calls it a sign of low supply. The UK's National Health Service (NHS) says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The US Centers for Disease Control and Prevention (CDC) says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried your baby is not getting enough, the NHS and CDC say to ask your doctor, midwife or a lactation provider.",
+  "intro": "In the first weeks and months, some babies may feed as often as every hour at times. The US Centers for Disease Control and Prevention (CDC) says this is often called cluster feeding. For healthy, full-term breastfed newborns, the Academy of Breastfeeding Medicine (ABM) calls it normal, and says it should lead to a feeding evaluation, so that someone checks the latch. See When to get help.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -92,22 +92,24 @@
       ]
     ],
     "citations": [
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
-      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
-      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf",
-      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf"
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "faqs": [
       [
         "Can a fussy baby mean low milk supply?",
-        "Not always. The AAP says fussiness can come from colic or other things that have nothing to do with the amount of milk, and that a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
+        "It can, and it can have other causes too, such as colic, the AAP says. Your pediatrician can help find out. See When to get help at the top of this page."
       ]
     ],
     "date": "2026-12-31"

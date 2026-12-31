@@ -7,7 +7,7 @@
    "crumb": "Baby Reports",
    "eyebrow": "Baby Reports",
    "title": "Baby Log for Your Pediatrician Visit | Feed Flow!",
-   "description": "Create a baby report with feeding totals, diapers, sleep, WHO growth curves, allergens and reactions. Part of Premium, and private in your iCloud.",
+   "description": "Create a baby report with feeding totals, diapers, sleep, growth curves, allergens and reactions. Part of Premium, and private in your iCloud.",
    "h1": "A baby report for your pediatrician, from your own log",
    "hero": "Bring the full picture to the doctor, in one clear PDF. Your log stays private, on your phone and in your own iCloud, until you choose to share. The report is part of Premium, and a Reports Pass opens the report alone.",
    "heroes": [],
@@ -28,7 +28,7 @@
    "faqs": [
     {
      "q": "What is included in the Baby Report?",
-     "a": "Feeding totals and patterns, pumping, vitamin D, wet and dirty diapers, sleep, solids with allergens and reactions, WHO growth curves and percentiles for weight, length and head circumference, developmental milestones, sick days, medicines, vaccines, and anything you flagged, with your comments."
+     "a": "Feeding totals and patterns, pumping, vitamin D, wet and dirty diapers, sleep, solids with allergens and reactions, growth curves and percentiles for weight, length and head circumference, developmental milestones, sick days, medicines, vaccines, and anything you flagged, with your comments."
     },
     {
      "q": "Can I share the report with my pediatrician or lactation consultant?",
@@ -36,7 +36,7 @@
     },
     {
      "q": "Is my baby's report stored on Feed Flow's servers?",
-     "a": "No. Your baby's log stays on your device and in your own iCloud. You decide when to export or share a report. You can download your data as files from Settings, and delete it at any time."
+     "a": "No. The log lives on your phones and in the iCloud of the person who added the baby. You decide when to export or share a report. You can download your data as files from Settings, and delete it at any time."
     },
     {
      "q": "Do I need full Premium for reports?",
@@ -55,7 +55,7 @@
    "related": [
     [
      "/growth-development",
-     "WHO growth & development"
+     "Growth & development"
     ],
     [
      "/baby-health",
@@ -68,13 +68,17 @@
     [
      "/newborn-tracker",
      "Newborn tracker"
+    ],
+    [
+     "/guides/what-to-bring-to-pediatrician-visit",
+     "What to bring to a pediatrician visit"
     ]
    ]
   },
   "share-feeding-log": {
    "slug": "share-feeding-log",
    "active": "feeding",
-   "crumb": "Shared feeding log",
+   "crumb": "Shared baby log",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Tracker App to Share With Your Partner | Feed Flow!",
    "description": "Share one baby tracker with your partner: feeds, sleep and diapers. Everyone logs from their own iPhone. Sharing is free. Invite all your baby's caregivers.",
@@ -101,18 +105,34 @@
      "a": "The people who help you take care of your baby, such as a partner, a grandparent or a nanny."
     },
     {
+     "q": "Does everyone I invite get the same access?",
+     "a": "Yes, to begin with. They can all change the feeds, sleeps and diapers they logged for 48 hours. With Premium, you can let a helper see other people's feeds only while they have the baby. The person who added the baby can change everything."
+    },
+    {
      "q": "Does sharing cost extra?",
-     "a": "No. Family sharing is free. Premium adds a detailed activity feed showing who logged what."
+     "a": "No, sharing is free, and free users get an alert when someone logs a feed. Premium adds a detailed activity feed of who logged what."
     },
     {
      "q": "Does everyone need an iPhone?",
-     "a": "Yes. Feed Flow is an iPhone app, so everyone who logs needs one."
+     "a": "Yes. Feed Flow is made for iPhone and needs iOS 18 or later. Everyone who logs needs one."
+    },
+    {
+     "q": "Will I be told when my partner logs a feed?",
+     "a": "Yes, if you allow notifications. An alert can land a little after the feed itself. You can turn alerts on or off under Feed alerts in Family."
+    },
+    {
+     "q": "What is not shared with the other caregivers?",
+     "a": "Milestones, saved solids presets, photos on an entry, and any comment you mark as private. A feed or pumping session shows up once it is finished."
+    },
+    {
+     "q": "How do I stop sharing?",
+     "a": "If you added the baby, open Family and tap Stop sharing this child. Everyone you invited loses access. You can share again at any time."
     }
    ],
    "article_h": "More about sharing",
    "article": {
     "h": "How sharing works",
-    "html": "<p>Invite your partner or another caregiver from the Family tab. Once they accept, they are in.</p><p>The night shift, the morning at grandma's, the sitter on date night: everyone's phone already shows when the baby last ate and how much. Solids and allergens are shared the same way.</p><p>The baby log lives on your phones and in your own iCloud accounts. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
+    "html": "<p>Invite your partner or another caregiver from the Family tab. Once they accept, they are in.</p><p>The night shift, the morning at grandma's, the sitter on date night: everyone's phone already shows when the baby last ate and how much. Solids and allergens are shared the same way.</p><p>The baby log lives on your phones and in the iCloud of the person who added the baby. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
@@ -130,6 +150,10 @@
     [
      "/baby-report",
      "Baby Reports"
+    ],
+    [
+     "/guides/share-baby-log-with-partner",
+     "How to share a baby log with your partner"
     ]
    ]
   }
@@ -201,11 +225,11 @@
     },
     {
      "q": "Is it free?",
-     "a": "Logging is free: every feed, with sides, pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
+     "a": "Logging feeds, sleep and diapers is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
     },
     {
      "q": "Can my partner see the feeds?",
-     "a": "Yes. Invite your partner or family, and you all log feeds for the same baby. It's free. The shared log lives in your family's own iCloud accounts, not on our servers, and we have no access to it."
+     "a": "Yes. Invite your partner or family, and you all log feeds for the same baby. It's free. The shared log lives on your phones and in the iCloud of the person who added the baby, not on our servers, and we have no access to it."
     },
     {
      "q": "Can I log a feed I forgot to time?",
@@ -314,7 +338,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/how-long-should-a-baby-nurse",
+     "How long should a baby nurse?"
+    ],
+    [
+     "/guides/cluster-feeding",
+     "Cluster feeding"
+    ]
+   ]
   },
   {
    "slug": "pumping-tracker",
@@ -436,7 +470,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/how-often-to-pump",
+     "How often to pump"
+    ],
+    [
+     "/guides/breast-milk-storage",
+     "Breast milk storage"
+    ]
+   ]
   },
   {
    "slug": "formula-feeding",
@@ -477,7 +521,7 @@
    "faqs": [
     {
      "q": "How long does it give me, and can I change it?",
-     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. You can change both in Settings, under Bottle window. The app can't test the milk. You decide, with the label and your pediatrician."
+     "a": "One hour for prepared formula and two for pumped milk, counted from when you start the bottle in the app. The CDC says to use formula within 2 hours of making it, and within 1 hour from when the feed begins. You can change both times in Settings, under Bottle window. The app can't test the milk. You decide, with the label and your pediatrician."
     },
     {
      "q": "Does it work in ounces?",
@@ -493,7 +537,7 @@
     },
     {
      "q": "Can my partner log bottles too?",
-     "a": "Yes. Invite your partner or family, and you all log feeds for the same baby. It's free. The shared log lives in your family's own iCloud accounts, not on our servers, and we have no access to it."
+     "a": "Yes. Invite your partner or family, and you all log feeds for the same baby. It's free. The shared log lives on your phones and in the iCloud of the person who added the baby, not on our servers, and we have no access to it."
     },
     {
      "q": "Is the bottle countdown free?",
@@ -576,7 +620,13 @@
       }
      ]
     }
-   }
+   },
+   "en_benefits": [
+    {
+     "h": "How much milk today",
+     "p": "Today shows the ounces your baby has had so far. After some days of logging, you also see what is usual by this time of day."
+    }
+   ]
   },
   {
    "slug": "solids-allergens",
@@ -584,7 +634,7 @@
    "use": "solids and allergens",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Food and Allergen Tracker for Solids | Feed Flow!",
-   "description": "Baby food and allergen tracker for iPhone: log each meal food by food, see which of the nine major allergens your baby has tried, and note any reaction.",
+   "description": "Baby food and allergen tracker for iPhone: log each meal food by food, see how many of the nine major allergens your baby has tried, and note any reaction.",
    "h1": "Baby food and allergen tracker, meal by meal",
    "hero": "Log the meal, food by food. This baby food and allergen tracker counts how many of the nine major allergens your baby has tried, and lets you note a reaction when you see it. Every meal sits beside the milk feeds.",
    "article_h": "More about the baby food and allergen tracker",
@@ -612,7 +662,7 @@
     },
     {
      "h": "Each allergen, its own history",
-     "p": "Each allergen's first date and number of tastings are part of Premium. The reactions you wrote down are always free to see."
+     "p": "The count of allergens tried is free. The list of which ones, with first dates and tastings, is part of Premium. The reactions you wrote down are always free to see."
     },
     {
      "h": "Add photos of a reaction",
@@ -747,7 +797,26 @@
       }
      ]
     }
-   }
+   },
+   "en_benefits": [
+    {
+     "h": "What your baby has tried so far",
+     "p": "Every food you log is counted. Insights shows the foods from this week and the two before it for free, and older ones are part of Premium."
+    }
+   ],
+   "en_related": [
+    [
+     "/guides/starting-solids",
+     "When can babies start solid foods?"
+    ],
+    [
+     "/guides/introducing-allergens",
+     "When and how do you introduce allergens like peanut and egg to a baby?"
+    ]
+   ],
+   "en_related_drop": [
+    "/guides/allergen-reaction-diary"
+   ]
   },
   {
    "slug": "sleep-tracker",
@@ -755,9 +824,9 @@
    "use": "sleep",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Sleep Tracker: Naps, Nights and Wake-Ups | Feed Flow!",
-   "description": "Baby sleep tracker for iPhone: press Start when your baby falls asleep, mark each waking in the night, and see naps and nights beside every feed.",
+   "description": "Baby sleep tracker for iPhone: press Start sleep when your baby falls asleep, mark each waking in the night, and see naps and nights beside every feed.",
    "h1": "Baby sleep tracker for naps and nights",
-   "hero": "Choose Sleep in the log menu and press Start when your baby falls asleep. The screen shows how long your baby has been asleep, and naps and nights sit beside every feed.",
+   "hero": "Choose Sleep in the log menu and press Start sleep when your baby falls asleep. The screen shows how long your baby has been asleep, and naps and nights sit beside every feed.",
    "article_h": "More about the baby sleep tracker",
    "heroes": [
     {
@@ -931,7 +1000,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/how-much-do-babies-sleep",
+     "How much do babies sleep?"
+    ],
+    [
+     "/guides/should-you-wake-a-sleeping-baby-to-feed",
+     "Should you wake a sleeping baby to feed?"
+    ]
+   ]
   },
   {
    "slug": "diaper-tracker",
@@ -976,7 +1055,7 @@
     },
     {
      "h": "The week at a glance",
-     "p": "Under Baby, then Health, you see how many were wet and how many were dirty, today and over the last 7 days."
+     "p": "Under Baby, then Health, you see how many were wet and how many were dirty, today and over the last 7 days. The day by day chart is part of Premium."
     }
    ],
    "faqs": [
@@ -1107,7 +1186,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/how-many-wet-and-dirty-diapers",
+     "How many wet and dirty diapers?"
+    ],
+    [
+     "/guides/baby-poop-color-chart",
+     "Baby poop color chart"
+    ]
+   ]
   },
   {
    "slug": "growth-development",
@@ -1115,15 +1204,15 @@
    "use": "growth and development",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Baby Growth Tracker and Growth Chart | Feed Flow!",
-   "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the WHO curve. Check off milestones as they come, with photos.",
-   "h1": "Baby growth tracker with the WHO curve",
-   "hero": "Every weigh-in on the WHO curve. This baby growth tracker plots weight in pounds and ounces, with length and head in inches, and shows where the weight sits on the WHO curve. Check off milestones as they come.",
+   "description": "Log weight, length and head size in pounds and inches and see your baby's weight on the growth curve. Check off milestones as they come, with photos.",
+   "h1": "Baby growth tracker with percentiles",
+   "hero": "Every weigh-in on the growth curve. This baby growth tracker plots weight in pounds and ounces, with length and head in inches, and shows where the weight sits on the growth curve. Check off milestones as they come.",
    "article_h": "More about the baby growth tracker",
    "heroes": [
     {
      "img": "/screens/landing/growth-1",
-     "caption": "Every weigh-in on the WHO curve",
-     "alt": "Baby growth tracker: Maya's weight card on the Growth tab, latest weigh-in Dec 23 at the 54th percentile, the weigh-ins plotted in pounds on the WHO range from the 3rd to the 97th percentile, and a table of the last three weigh-ins."
+     "caption": "Every weigh-in on the growth curve",
+     "alt": "Baby growth tracker: Maya's weight card on the Growth tab, latest weigh-in Dec 23 at the 54th percentile, the weigh-ins plotted in pounds on the growth range from the 3rd to the 97th percentile, and a table of the last three weigh-ins."
     },
     {
      "img": "/screens/landing/growth-2",
@@ -1138,8 +1227,8 @@
    ],
    "benefits": [
     {
-     "h": "Weigh-ins on the WHO curve",
-     "p": "Each weigh-in is plotted in pounds on the WHO range, with the latest percentile beside it."
+     "h": "Weigh-ins on the growth curve",
+     "p": "Each weigh-in is plotted in pounds on the growth range, with the latest percentile beside it."
     },
     {
      "h": "Log in pounds and ounces",
@@ -1153,7 +1242,7 @@
    "faqs": [
     {
      "q": "Is the growth chart free?",
-     "a": "Yes. The weight chart and the latest percentile are free. Length and head on the WHO curve are part of Premium."
+     "a": "Yes. The weight chart and the latest percentile are free. Length and head on the growth curve are part of Premium."
     },
     {
      "q": "What does a percentile mean?",
@@ -1175,7 +1264,7 @@
    "related": [
     [
      "/guides/who-growth-percentiles",
-     "WHO percentiles explained"
+     "Growth percentiles explained"
     ],
     [
      "/baby-report",
@@ -1193,7 +1282,7 @@
    "crumb": "Growth and development tracker",
    "article": {
     "h": "One weigh-in from the clinic",
-    "html": "<p>Have a single measurement from a checkup? The <a href=\"/tools/baby-growth-percentile-calculator\">growth percentile calculator</a> places it on the WHO curve, with nothing saved or sent.</p><p>Feed Flow uses the <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO Child Growth Standards</a>. Your pediatrician may use a different chart, and reads a measurement alongside an exam and your baby's history.</p>",
+    "html": "<p>Have a single measurement from a checkup? The <a href=\"/tools/baby-growth-percentile-calculator\">growth percentile calculator</a> places it on the growth curve, with nothing saved or sent.</p><p>Feed Flow uses the <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO Child Growth Standards</a>. Your pediatrician may use a different chart, and reads a measurement alongside an exam and your baby's history.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
@@ -1344,7 +1433,7 @@
     },
     {
      "q": "Can I keep track of my baby's medicines and vaccines?",
-     "a": "Yes. A vaccine is saved with its date, and a medicine with its name, the time you gave it and your note."
+     "a": "Yes. A vaccine is saved with its date, and a medicine with its name, the time you gave it and your note. It is a record. It does not remind you of doses or vaccine dates."
     }
    ],
    "related": [
@@ -1423,7 +1512,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/what-to-bring-to-pediatrician-visit",
+     "What to bring to a pediatrician visit"
+    ],
+    [
+     "/guides/baby-spit-up-or-reflux",
+     "Spit-up or reflux?"
+    ]
+   ]
   },
   {
    "slug": "newborn-tracker",
@@ -1440,7 +1539,7 @@
    ],
    "eyebrow": "For expecting and new parents",
    "title": "Newborn Tracker App for Feeds and Diapers | Feed Flow!",
-   "description": "Newborn tracker app for iPhone. Set it up before the birth, then log feeds, diapers and sleep and share the day with family. Logging is free.",
+   "description": "Newborn tracker app for iPhone. Set it up before the birth, then share the day with family. Logging feeds, sleep and diapers is free.",
    "h1": "Newborn tracker for feeds, diapers and sleep",
    "hero": "Set it up while you wait. Then, when the first weeks run together, log the feed, the diaper and the sleep, and you don’t have to remember any of it.",
    "heroes": [
@@ -1488,7 +1587,7 @@
     },
     {
      "h": "Naps and nights together",
-     "p": "Tap Start when your baby falls asleep, and slide to End nap or End night when they are up. You can also add a sleep afterward."
+     "p": "Tap Start sleep when your baby falls asleep, and slide to End nap or End night when they are up. You can also add a sleep afterward. The week view of sleep is part of Premium."
     }
    ],
    "faqs": [
@@ -1520,7 +1619,7 @@
     ],
     [
      "/share-feeding-log",
-     "Shared feeding log"
+     "Shared baby log"
     ],
     [
      "/baby-report",
@@ -1531,7 +1630,7 @@
    "faq_h": "Questions about the newborn tracker",
    "article_h": "Bring the first weeks to your pediatrician",
    "article": {
-    "html": "<p>The Baby Report puts what you logged into a PDF you can share, with feeds and diapers in one place.</p>",
+    "html": "<p>The Baby Report puts what you logged into a PDF you can share, with feeds and diapers in one place. The report is part of Premium.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, nurse or lactation consultant."
@@ -1583,7 +1682,17 @@
       }
      ]
     }
-   }
+   },
+   "en_related": [
+    [
+     "/guides/what-to-track-newborn-first-weeks",
+     "What to track in the first weeks"
+    ],
+    [
+     "/guides/newborn-feeding-schedule",
+     "Newborn feeding schedule"
+    ]
+   ]
   }
  ],
  "ppid_todo": {

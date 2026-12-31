@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Should You Wake a Sleeping Baby to Feed? | Feed Flow",
-  "description": "The AAP gives about four hours at night for breastfed newborns, and the CDC says you may need to wake your baby. When to wake, and when to call the doctor.",
+  "description": "Newborns may need waking to feed. What the health sources say about how long to wait, how to wake your baby gently, and when you can stop.",
   "eyebrow": "Night feeding guide",
   "h1": "Should I wake my newborn to feed?",
-  "intro": "It depends on your baby's age, weight gain and how they feed. The American Academy of Pediatrics (AAP) says a breastfed newborn should not go longer than about four hours at night without a feed, and the US Centers for Disease Control and Prevention (CDC) says you may need to wake your baby to feed. The AAP also says healthy, growing babies usually do not need to be woken. The UK's National Health Service (NHS) gives no hours limit. Your baby's doctor decides what fits your baby.",
+  "intro": "In the first weeks, sometimes yes. The American Academy of Pediatrics (AAP) says a breastfed newborn should not go longer than about four hours at night without a feed, and the US Centers for Disease Control and Prevention (CDC) says you may need to wake your baby to feed. Once a baby is healthy and growing well, the AAP says waking is usually not needed. A baby born early, or with a medical condition, may need feeds on a schedule. Your baby's doctor decides what fits your baby. See When to get help.",
   "image": "/screens/how/log-360.webp",
   "srcset": "/screens/how/log-360.webp 1x, /screens/how/log-720.webp 2x",
   "width": 360,
@@ -80,25 +80,43 @@
       "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
       "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleeping-Through-the-Night.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
-      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
-      "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleeping-Through-the-Night.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions"
     ],
     "image": "/screens/guides/night-arc-360.webp",
     "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and a slider with Woke up at one end and End night at the other.",
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "How long can a newborn sleep without eating?",
+        "For a breastfed newborn, the AAP says no longer than about two to three hours by day, or four hours at night, without a feed. For a formula-fed baby in the first few weeks, it says to wake them if they sleep longer than 4 to 5 hours and start to miss feeds."
+      ],
+      [
+        "Do I need to wake my baby to eat at night?",
+        "In the first weeks, sometimes yes. The CDC says breastfed babies need to eat every 2 to 4 hours at first, so you may need to wake your baby. The AAP says a healthy baby who is growing well usually does not need to be woken. Babies born early, or with certain medical conditions, may need scheduled feeds. Ask your baby's doctor which applies."
+      ],
+      [
+        "When can I stop waking my baby to feed?",
+        "Ask your baby's doctor before you stop. There is no single age for every baby. For most formula-fed babies, the AAP says the middle of the night feed is no longer needed by 2 to 4 months, or above 12 lb. See When to get help at the top of this page."
+      ],
+      [
+        "How do I wake a sleepy newborn to feed?",
+        "Try what the CDC suggests: patting, stroking, undressing or a diaper change. If a breastfed newborn still does not feed, the AAP says to wait half an hour, wake them again and try once more. See When to get help at the top of this page."
+      ]
+    ]
   }
 }

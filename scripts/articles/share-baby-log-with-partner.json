@@ -40,7 +40,7 @@
   "related": [
     [
       "/share-feeding-log",
-      "Shared feeding log"
+      "Shared baby log"
     ],
     [
       "/help/sharing-sync",
@@ -88,6 +88,13 @@
         "My partner's logs do not show up on my phone. What now?",
         "Check first that both phones are signed in to iCloud. The sync help page linked above has the rest of the steps."
       ]
+    ],
+    "citations": [
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ]
   }
 }

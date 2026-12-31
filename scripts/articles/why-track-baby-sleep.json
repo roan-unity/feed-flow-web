@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Should You Track Your Baby's Sleep? | Feed Flow",
-  "description": "What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the NHS and AAP say.",
+  "description": "What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the health sources say.",
   "eyebrow": "Sleep logging guide",
   "h1": "Should you track your baby's sleep? What a log shows you",
-  "intro": "A sleep log will not make your baby sleep, and we will not pretend it does. What it does is show you what actually happened: the naps, the night, the wakings and the feeds in between, next to each other. Your own record is a better thing to look at than anyone's average.",
+  "intro": "A sleep log will not make your baby sleep, and we will not pretend it does. What it does is show you what actually happened: the naps, the night, the wakings and the feeds in between, next to each other. Every baby is different, and your own record shows what happened with yours.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -73,19 +73,23 @@
     "height": 783,
     "alt": "Feed Flow’s sleep screen for a whole night, drawn as an arc with one waking, 5 hr 37 min asleep, and a slider with Woke up at one end and End night at the other.",
     "citations": [
-      "https://www.nhs.uk/best-start-in-life/baby/baby-basics/newborn-and-baby-sleeping-advice-for-parents/your-babys-sleep-patterns/",
-      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
       "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
-      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx"
+      "https://www.cdc.gov/sleep/about/index.html",
+      "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+      "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions"
     ],
     "date": "2026-12-31",
     "faqs": [
       [
         "Is it worth tracking my baby's sleep?",
-        "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner or pediatrician the same picture. If tracking adds stress, leaving it is a fine choice."
+        "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner or pediatrician the same picture. If tracking adds stress, you can leave it, unless your baby's doctor asked you to keep a record. Then talk with them first."
       ],
       [
         "How do I log a night with a lot of wakings?",

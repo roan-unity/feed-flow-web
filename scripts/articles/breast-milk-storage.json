@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "How Long Can Breast Milk Sit Out? | Feed Flow",
-  "description": "The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, about 6 months is best. Thawed and leftover times too.",
+  "description": "Freshly pumped breast milk keeps up to 4 hours at 77°F or colder and up to 4 days in the fridge. Freezer, thawed and leftover times too, with sources.",
   "eyebrow": "Breast milk storage guide",
   "h1": "How long can breast milk sit out?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) says freshly pumped breast milk can sit out for up to 4 hours at 77°F or colder, keep up to 4 days in the fridge, and keep about 6 months in the freezer (up to 12 is acceptable). It says to use thawed milk that has been warmed, and milk left in the bottle after a feed, within 2 hours. The UK's National Health Service (NHS) is stricter on leftovers (1 hour) and allows longer in a fridge at 39°F or lower (up to 8 days).",
+  "intro": "Freshly pumped milk keeps up to 4 hours at room temperature (77°F or colder) and up to 4 days in the refrigerator, says the US Centers for Disease Control and Prevention (CDC). In the freezer, about 6 months is best and up to 12 months is acceptable. The UK's National Health Service (NHS) and the Academy of Breastfeeding Medicine (ABM) give other times, so all three are below.",
   "image": "/screens/formula/02-lock-screen-360.webp",
   "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x",
   "width": 360,
@@ -72,6 +72,15 @@
     "height": 783,
     "alt": "Feed Flow’s countdown on a bottle of pumped milk: 1:51:48 left of 2 hours, 2 oz left in the bottle and 3 oz taken.",
     "faqs": [],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "citations": [
+      "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/8-human-milk-storage-protocol-english.pdf",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+    ]
   }
 }

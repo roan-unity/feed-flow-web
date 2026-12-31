@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Baby Poop Color Chart: What Each Color Means | Feed Flow",
-  "description": "Black, green, yellow, brown, red or white: what the AAP and NHS say each baby poop color means, and which ones to show a doctor without waiting.",
+  "description": "Black, green, yellow, brown, red or white: what the health sources say about each baby poop color, with a source for every one.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "The American Academy of Pediatrics (AAP) says shades of yellow, brown and green are fine once the first dark poops have passed. Black or dark green is expected in the first days. Three colors mean you should talk to your baby's doctor: white or pale (as soon as possible), red, and black after the first days. The UK's National Health Service (NHS) and the US Centers for Disease Control and Prevention (CDC) describe the same early colors.",
+  "intro": "Once the first dark poops have passed, the American Academy of Pediatrics (AAP) counts the shades of yellow, brown and green as fine. The first poops, called meconium, are black or dark green. White and red poop, and black poop later on, are not among those shades. See When to get help.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -70,9 +70,13 @@
     "citations": [
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
-      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
-      "https://www.nhs.uk/conditions/jaundice-in-babies/"
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "image": "/screens/guides/diaper-colors-360.webp",
     "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",
