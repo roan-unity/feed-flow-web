@@ -1511,8 +1511,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/agua-para-bebes",
-      "title": "Agua para bebés: cuándo pueden tomarla | Feed Flow",
-      "intent": "Guía de agua para bebés",
+      "title": "¿Cuándo pueden los bebés beber agua? | Feed Flow",
+      "intent": "Guía del agua para bebés",
       "role": "guide",
       "primaryQueries": [
         "cuándo pueden tomar agua los bebés",
@@ -1529,8 +1529,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/alimentacion-con-biberon-pausada",
-      "title": "Alimentación con biberón pausada: cómo hacerla | Feed Flow",
-      "intent": "Guía de alimentación con biberón pausada",
+      "title": "¿Qué es el biberón a ritmo pausado? Cómo darlo | Feed Flow",
+      "intent": "Guía del biberón a ritmo pausado",
       "role": "guide",
       "primaryQueries": [
         "qué es la alimentación con biberón pausada",
@@ -1547,7 +1547,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cambiar-de-formula",
-      "title": "Cambiar de fórmula al bebé: lo que dice la AAP | Feed Flow",
+      "title": "¿Se puede cambiar la fórmula del bebé? | Feed Flow",
       "intent": "Guía para cambiar de fórmula",
       "role": "guide",
       "primaryQueries": [
@@ -1565,8 +1565,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos",
-      "title": "Cuándo empezar alimentos sólidos con tu bebé | Feed Flow",
-      "intent": "Guía para empezar los sólidos",
+      "title": "¿Cuándo puede un bebé empezar con alimentos sólidos? | Feed Flow",
+      "intent": "Guía para empezar con sólidos",
       "role": "guide",
       "primaryQueries": [
         "cuándo empezar a dar sólidos al bebé",
@@ -1583,7 +1583,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cuanta-formula-por-edad",
-      "title": "Cuánta fórmula necesita un bebé por edad | Feed Flow",
+      "title": "¿Cuánta fórmula necesita un bebé? Por edad | Feed Flow",
       "intent": "Guía de cantidades de fórmula",
       "role": "guide",
       "primaryQueries": [
@@ -1601,8 +1601,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna",
-      "title": "Cuánto dura la leche materna extraída | Feed Flow",
-      "intent": "Guía para guardar la leche materna",
+      "title": "¿Cuánto dura la leche materna fuera del frigorífico? | Feed Flow",
+      "intent": "Guía para conservar la leche materna",
       "role": "guide",
       "primaryQueries": [
         "cuánto dura la leche materna",
@@ -1619,7 +1619,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido",
-      "title": "Horario de alimentación del recién nacido | Feed Flow",
+      "title": "¿Cada cuánto debe comer un recién nacido? Por edad | Feed Flow",
       "intent": "Guía de alimentación del recién nacido",
       "role": "guide",
       "primaryQueries": [
@@ -1637,7 +1637,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/introducir-alergenos",
-      "title": "Introducir alérgenos al bebé: cacahuate y huevo | Feed Flow",
+      "title": "Cuándo introducir alérgenos como el cacahuete y el huevo | Feed Flow",
       "intent": "Guía para introducir alérgenos",
       "role": "guide",
       "primaryQueries": [
@@ -1673,8 +1673,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/mi-bebe-come-lo-suficiente",
-      "title": "¿Mi bebé come lo suficiente? Señales a observar | Feed Flow",
-      "intent": "Guía de señales de alimentación",
+      "title": "¿Mi bebé come lo suficiente? Señales en las que fijarte | Feed Flow",
+      "intent": "Guía de señales de las tomas",
       "role": "guide",
       "primaryQueries": [
         "cómo saber si mi bebé está comiendo lo suficiente",
@@ -1818,8 +1818,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/seguridad-de-la-formula",
-      "title": "Seguridad de la fórmula: preparación, conservación y temporizador | Feed Flow",
-      "intent": "Guía de seguridad de la fórmula",
+      "title": "Fórmula infantil: preparación, conservación y tiempos | Feed Flow",
+      "intent": "Guía sobre la fórmula",
       "role": "guide",
       "primaryQueries": [
         "cuánto tiempo puede estar fuera la fórmula",
@@ -1834,8 +1834,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms",
-      "title": "Percentiles de crecimiento del bebé de la OMS: peso, talla y cabeza | Feed Flow",
-      "intent": "Guía de crecimiento de la OMS",
+      "title": "Percentiles de crecimiento del bebé: peso y longitud | Feed Flow",
+      "intent": "Guía de crecimiento",
       "role": "guide",
       "primaryQueries": [
         "qué significa el percentil de peso del bebé",
@@ -1866,8 +1866,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/vitamina-d-para-bebes",
-      "title": "Vitamina D para bebés: registra las gotas y la fórmula | Feed Flow",
-      "intent": "Guía de registro de vitamina D",
+      "title": "¿Mi bebé necesita gotas de vitamina D? | Feed Flow",
+      "intent": "Guía para registrar la vitamina D",
       "role": "guide",
       "primaryQueries": [
         "vitamina D para bebés",
@@ -1882,8 +1882,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas",
-      "title": "¿Necesito una app para registrar las tomas del bebé? Una respuesta honesta | Feed Flow",
-      "intent": "¿Registrar las tomas?",
+      "title": "¿Conviene usar una app para registrar las tomas del bebé? | Feed Flow",
+      "intent": "Guía sobre el registro de tomas",
       "role": "guide",
       "primaryQueries": [
         "necesito una app para registrar las tomas del bebé",
@@ -1898,7 +1898,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast",
-      "title": "¿Qué tan precisa es FlowCast? Qué hace confiable la predicción de una toma | Feed Flow",
+      "title": "¿Qué precisión tiene FlowCast? Estimación de tomas | Feed Flow",
       "intent": "Predicciones de FlowCast",
       "role": "guide",
       "primaryQueries": [
@@ -1915,7 +1915,7 @@
     {
       "url": "https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe",
       "title": "Color de la caca del bebé: qué significa cada uno | Feed Flow",
-      "intent": "Guía del color de la caca del bebé",
+      "intent": "Guía de colores de la caca",
       "role": "guide",
       "primaryQueries": [
         "color de la caca del bebé",
@@ -1932,7 +1932,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo",
-      "title": "¿Es normal que el bebé regurgite? Reflujo, eructos y señales de alerta | Feed Flow",
+      "title": "¿Es normal que el bebé regurgite? Regurgitación o vómito | Feed Flow",
       "intent": "Guía de regurgitación y reflujo",
       "role": "guide",
       "primaryQueries": [
@@ -1951,8 +1951,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/tomas-en-racimo",
-      "title": "¿Qué son las tomas en racimo? Cuánto duran | Feed Flow",
-      "intent": "Guía de tomas en racimo",
+      "title": "¿Qué son las tomas en racimo? Qué dicen las fuentes | Feed Flow",
+      "intent": "Guía sobre las tomas en racimo",
       "role": "guide",
       "primaryQueries": [
         "qué son las tomas en racimo",
@@ -1970,7 +1970,7 @@
     {
       "url": "https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe",
       "title": "¿Cuánto debe mamar un recién nacido de cada lado? | Feed Flow",
-      "intent": "Guía de duración de las tomas",
+      "intent": "Guía sobre la duración de las tomas de pecho",
       "role": "guide",
       "primaryQueries": [
         "cuánto debe mamar un recién nacido de cada lado",
@@ -2023,8 +2023,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche",
-      "title": "¿Cada cuánto debo extraerme leche? Qué dicen los CDC, el NHS y la AAP | Feed Flow",
-      "intent": "Guía de extracción de leche",
+      "title": "¿Cada cuánto debo extraerme leche? Qué dicen las fuentes | Feed Flow",
+      "intent": "Guía de extracción",
       "role": "guide",
       "primaryQueries": [
         "cada cuánto debo extraerme leche",
@@ -2042,7 +2042,7 @@
     {
       "url": "https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer",
       "title": "¿Hay que despertar a un bebé dormido para darle de comer? | Feed Flow",
-      "intent": "Guía de tomas de noche",
+      "intent": "Guía de tomas nocturnas",
       "role": "guide",
       "primaryQueries": [
         "debo despertar a mi recién nacido para darle de comer",
@@ -2059,8 +2059,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/por-que-registrar-los-panales-del-bebe",
-      "title": "¿Por qué registrar los pañales del bebé? Qué dicen los conteos y los colores | Feed Flow",
-      "intent": "Guía del registro de pañales",
+      "title": "¿Por qué registrar los pañales del bebé? Número y color | Feed Flow",
+      "intent": "Guía para registrar pañales",
       "role": "guide",
       "primaryQueries": [
         "por qué registrar los pañales del bebé",
@@ -2077,8 +2077,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/conviene-registrar-el-sueno-del-bebe",
-      "title": "¿Conviene registrar el sueño del bebé? Qué muestra un registro | Feed Flow",
-      "intent": "Guía del registro de sueño",
+      "title": "¿Conviene registrar el sueño de tu bebé? | Feed Flow",
+      "intent": "Guía para registrar el sueño",
       "role": "guide",
       "primaryQueries": [
         "debo registrar el sueño de mi bebé",
@@ -2095,8 +2095,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/que-llevar-a-la-cita-con-el-pediatra",
-      "title": "Qué llevar a la cita del bebé con el pediatra | Feed Flow",
-      "intent": "Guía de la cita con el médico",
+      "title": "Qué llevar a la visita del bebé al pediatra | Feed Flow",
+      "intent": "Guía para la visita al médico",
       "role": "guide",
       "primaryQueries": [
         "qué llevar a la cita del bebé con el pediatra",
@@ -2113,7 +2113,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/compartir-el-registro-del-bebe-con-tu-pareja",
-      "title": "Cómo compartir el registro del bebé con tu pareja o cuidador | Feed Flow",
+      "title": "Compartir el registro del bebé con tu pareja o cuidador | Feed Flow",
       "intent": "Guía para compartir",
       "role": "guide",
       "primaryQueries": [
@@ -2132,7 +2132,7 @@
     {
       "url": "https://tryfeedflow.app/es/guias/registrar-al-bebe-sin-ansiedad",
       "title": "Cómo registrar a tu bebé sin ansiedad | Feed Flow",
-      "intent": "Guía del registro tranquilo",
+      "intent": "Guía para registrar con calma",
       "role": "guide",
       "primaryQueries": [
         "registrar las tomas del bebé causa ansiedad",
@@ -2149,8 +2149,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/guias/que-registrar-del-recien-nacido-primeras-semanas",
-      "title": "Qué registrar de tu recién nacido las primeras semanas (y qué dejar) | Feed Flow",
-      "intent": "Guía del registro del recién nacido",
+      "title": "Qué registrar en las primeras semanas del recién nacido | Feed Flow",
+      "intent": "Guía de registro del recién nacido",
       "role": "guide",
       "primaryQueries": [
         "qué registrar de un recién nacido",
@@ -2423,7 +2423,7 @@
     {
       "url": "https://tryfeedflow.app/de/ratgeber/ab-wann-beikost",
       "title": "Ab wann dürfen Babys Beikost essen? | Feed Flow",
-      "intent": "Ratgeber Beikost-Start",
+      "intent": "Ratgeber Beikost einführen",
       "role": "guide",
       "primaryQueries": [
         "ab wann beikost baby",
@@ -2440,8 +2440,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch",
-      "title": "Allergen- und Reaktionstagebuch fürs Baby: Was notieren",
-      "intent": "Ratgeber Allergene & Reaktionen",
+      "title": "Allergen- und Reaktionstagebuch: Was notieren? | Feed Flow",
+      "intent": "Ratgeber Allergene und Reaktionen",
       "role": "guide",
       "primaryQueries": [
         "allergen reaktion baby tagebuch",
@@ -2457,8 +2457,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll",
-      "title": "Brauchst du einen Baby-Fütterungs-Tracker? Eine ehrliche Antwort",
-      "intent": "Mahlzeiten erfassen?",
+      "title": "Brauchst du einen Tracker für Babys Mahlzeiten? | Feed Flow",
+      "intent": "Ratgeber Mahlzeiten erfassen",
       "role": "guide",
       "primaryQueries": [
         "brauche ich einen baby tracker",
@@ -2475,7 +2475,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug",
-      "title": "Isst mein Baby genug? Woran du es erkennst | Feed Flow",
+      "title": "Trinkt mein Baby genug? Woran du es erkennst | Feed Flow",
       "intent": "Ratgeber Anzeichen beim Füttern",
       "role": "guide",
       "primaryQueries": [
@@ -2493,8 +2493,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit",
-      "title": "Milchnahrung: Zubereitung, Lagerung und Fläschchen-Timer",
-      "intent": "Ratgeber Milchnahrung-Sicherheit",
+      "title": "Milchnahrung: Zubereitung, Lagerung und Timer | Feed Flow",
+      "intent": "Ratgeber Sicherheit bei Milchnahrung",
       "role": "guide",
       "primaryQueries": [
         "wie lange darf Milchnahrung stehen",
@@ -2511,7 +2511,7 @@
     {
       "url": "https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby",
       "title": "Stuhlfarbe beim Baby: Was jede Farbe bedeutet | Feed Flow",
-      "intent": "Ratgeber zur Stuhlfarbe beim Baby",
+      "intent": "Ratgeber Stuhlfarbe beim Baby",
       "role": "guide",
       "primaryQueries": [
         "stuhlfarbe baby",
@@ -2528,8 +2528,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/vitamin-d-baby",
-      "title": "Vitamin D beim Baby: Tropfen & Milchnahrung erfassen",
-      "intent": "Ratgeber Vitamin D",
+      "title": "Braucht mein Baby Vitamin-D-Tropfen? | Feed Flow",
+      "intent": "Ratgeber Vitamin D erfassen",
       "role": "guide",
       "primaryQueries": [
         "vitamin d baby tropfen",
@@ -2563,8 +2563,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes",
-      "title": "Wie viele nasse Windeln braucht ein Neugeborenes? | Feed Flow",
-      "intent": "Ratgeber zu nassen und vollen Windeln",
+      "title": "Wie viele nasse Windeln hat ein Neugeborenes? | Feed Flow",
+      "intent": "Ratgeber nasse und volle Windeln",
       "role": "guide",
       "primaryQueries": [
         "wie viele nasse windeln neugeborenes",
@@ -2844,7 +2844,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux",
-      "title": "Ist Spucken beim Baby normal? Reflux und Warnzeichen | Feed Flow",
+      "title": "Ist Spucken beim Baby normal? Spucken und Erbrechen | Feed Flow",
       "intent": "Ratgeber Spucken und Reflux",
       "role": "guide",
       "primaryQueries": [
@@ -2862,7 +2862,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren",
-      "title": "Wie lange darf Muttermilch stehen? Lagerzeiten | Feed Flow",
+      "title": "Wie lange hält Muttermilch ungekühlt? | Feed Flow",
       "intent": "Ratgeber Muttermilch aufbewahren",
       "role": "guide",
       "primaryQueries": [
@@ -2880,7 +2880,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby",
-      "title": "Was ist Clusterfeeding? Wie lange es dauert | Feed Flow",
+      "title": "Was ist Clusterfeeding? Was die Quellen sagen | Feed Flow",
       "intent": "Ratgeber Clusterfeeding",
       "role": "guide",
       "primaryQueries": [
@@ -2898,8 +2898,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren",
-      "title": "Stillen und Flasche kombinieren: Zufüttern | Feed Flow",
-      "intent": "Ratgeber Mischernährung",
+      "title": "Gemischt füttern: Muttermilch und Milchnahrung | Feed Flow",
+      "intent": "Ratgeber gemischt füttern",
       "role": "guide",
       "primaryQueries": [
         "stillen und flasche kombinieren",
@@ -2916,7 +2916,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast",
-      "title": "Wie genau ist FlowCast? Was Vorhersagen zuverlässig macht",
+      "title": "Wie genau ist FlowCast? Mahlzeiten schätzen | Feed Flow",
       "intent": "FlowCast-Vorhersagen",
       "role": "guide",
       "primaryQueries": [
@@ -2933,7 +2933,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-lange-stillen",
-      "title": "Wie lange Neugeborene pro Seite stillen | Feed Flow",
+      "title": "Wie lange trinkt ein Neugeborenes pro Seite? | Feed Flow",
       "intent": "Ratgeber Stilldauer",
       "role": "guide",
       "primaryQueries": [
@@ -2969,8 +2969,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter",
-      "title": "Wie viel Milchnahrung braucht mein Baby? Nach Alter | Feed Flow",
-      "intent": "Ratgeber Mengen Milchnahrung",
+      "title": "Wie viel Milchnahrung braucht ein Baby? | Feed Flow",
+      "intent": "Ratgeber Mengen an Milchnahrung",
       "role": "guide",
       "primaryQueries": [
         "wie viel milchnahrung braucht ein baby",
@@ -2987,7 +2987,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen",
-      "title": "Wie oft abpumpen? Das sagen CDC, NHS und AAP | Feed Flow",
+      "title": "Wie oft solltest du abpumpen? | Feed Flow",
       "intent": "Ratgeber Abpumpen",
       "role": "guide",
       "primaryQueries": [
@@ -3005,7 +3005,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/allergene-einfuehren",
-      "title": "Erdnuss, Ei & Co.: Wann Allergene einführen? | Feed Flow",
+      "title": "Allergene wie Erdnuss und Ei: Wann einführen? | Feed Flow",
       "intent": "Ratgeber Allergene einführen",
       "role": "guide",
       "primaryQueries": [
@@ -3024,7 +3024,7 @@
     {
       "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene",
       "title": "Wie oft trinkt ein Neugeborenes? Nach Alter | Feed Flow",
-      "intent": "Ratgeber Neugeborene füttern",
+      "intent": "Ratgeber Mahlzeiten beim Neugeborenen",
       "role": "guide",
       "primaryQueries": [
         "wie oft muss ein neugeborenes trinken",
@@ -3041,7 +3041,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding",
-      "title": "Paced Bottle Feeding: Fläschchen im Baby-Tempo | Feed Flow",
+      "title": "Was ist Paced Bottle Feeding? So geht es | Feed Flow",
       "intent": "Ratgeber Paced Bottle Feeding",
       "role": "guide",
       "primaryQueries": [
@@ -3059,8 +3059,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken",
-      "title": "Baby zum Trinken wecken? Was AAP, CDC, NHS sagen | Feed Flow",
-      "intent": "Ratgeber Nachtmahlzeiten",
+      "title": "Schlafendes Baby zum Füttern wecken? | Feed Flow",
+      "intent": "Ratgeber nächtliche Mahlzeiten",
       "role": "guide",
       "primaryQueries": [
         "neugeborenes zum trinken wecken",
@@ -3077,7 +3077,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln",
-      "title": "Milchnahrung fürs Baby sicher wechseln | Feed Flow",
+      "title": "Kann man die Milchnahrung wechseln? | Feed Flow",
       "intent": "Ratgeber Milchnahrung wechseln",
       "role": "guide",
       "primaryQueries": [
@@ -3095,8 +3095,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby",
-      "title": "WHO-Perzentilen beim Baby: Gewicht, Länge, Kopf",
-      "intent": "Ratgeber WHO-Wachstum",
+      "title": "Perzentilen beim Baby: Gewicht und Länge | Feed Flow",
+      "intent": "Ratgeber Wachstum",
       "role": "guide",
       "primaryQueries": [
         "perzentilen baby verstehen",
@@ -3113,7 +3113,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum",
-      "title": "Warum Windeln erfassen? Was Zahlen und Farben verraten",
+      "title": "Warum Babys Windeln erfassen? Zahl und Farbe | Feed Flow",
       "intent": "Ratgeber Windeln erfassen",
       "role": "guide",
       "primaryQueries": [
@@ -3131,7 +3131,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/baby-schlaf-aufschreiben",
-      "title": "Baby-Schlaf aufschreiben? Was ein Protokoll zeigt",
+      "title": "Solltest du den Schlaf deines Babys erfassen? | Feed Flow",
       "intent": "Ratgeber Schlaf erfassen",
       "role": "guide",
       "primaryQueries": [
@@ -3149,7 +3149,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/was-zum-kinderarzt-mitbringen",
-      "title": "Was du zum Termin beim Kinderarzt mitbringen solltest",
+      "title": "Was du zum Kinderarzttermin mitbringst | Feed Flow",
       "intent": "Ratgeber Arzttermin",
       "role": "guide",
       "primaryQueries": [
@@ -3167,7 +3167,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/babyprotokoll-mit-partner-teilen",
-      "title": "Ein Baby-Protokoll mit Partner oder Betreuungsperson teilen",
+      "title": "Ein Baby-Protokoll mit Partner oder Babysitter teilen | Feed Flow",
       "intent": "Ratgeber Teilen",
       "role": "guide",
       "primaryQueries": [
@@ -3185,8 +3185,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/baby-tracking-ohne-stress",
-      "title": "Dein Baby erfassen, ohne dass es dich ängstlich macht | Feed Flow",
-      "intent": "Ratgeber ruhig erfassen",
+      "title": "Baby-Tracking ohne Stress und Sorgen | Feed Flow",
+      "intent": "Ratgeber ruhiges Erfassen",
       "role": "guide",
       "primaryQueries": [
         "macht baby tracking ängstlich",
@@ -3203,8 +3203,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/ratgeber/was-notieren-erste-wochen-neugeborenes",
-      "title": "Was du in den ersten Wochen mit deinem Neugeborenen erfassen solltest (und was nicht)",
-      "intent": "Ratgeber Neugeborenes erfassen",
+      "title": "Neugeborenes: Was du in den ersten Wochen erfasst | Feed Flow",
+      "intent": "Ratgeber Neugeborene",
       "role": "guide",
       "primaryQueries": [
         "was bei neugeborenem notieren",
@@ -3438,7 +3438,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/securite-lait-infantile",
-      "title": "Sécurité du lait infantile : préparation et biberons | Feed Flow",
+      "title": "Lait infantile : préparation, conservation et durée | Feed Flow",
       "intent": "Guide de sécurité du lait infantile",
       "role": "guide",
       "primaryQueries": [
@@ -3455,8 +3455,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/percentiles-croissance-oms",
-      "title": "Percentiles de croissance de bébé (OMS) : poids, taille | Feed Flow",
-      "intent": "Guide de croissance OMS",
+      "title": "Percentiles de croissance de bébé : poids et taille | Feed Flow",
+      "intent": "Guide de croissance",
       "role": "guide",
       "primaryQueries": [
         "percentile poids bébé signification",
@@ -3472,7 +3472,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/journal-reactions-allergiques",
-      "title": "Journal des allergènes et réactions de bébé : quoi noter | Feed Flow",
+      "title": "Journal des allergènes et réactions : quoi noter | Feed Flow",
       "intent": "Guide allergènes et réactions",
       "role": "guide",
       "primaryQueries": [
@@ -3489,7 +3489,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/vitamine-d-bebe",
-      "title": "Vitamine D du bébé : suivre gouttes et lait infantile | Feed Flow",
+      "title": "Mon bébé a-t-il besoin de gouttes de vitamine D ? | Feed Flow",
       "intent": "Guide de suivi de la vitamine D",
       "role": "guide",
       "primaryQueries": [
@@ -3506,8 +3506,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas",
-      "title": "Faut-il utiliser une appli de suivi des repas de bébé ? Réponse honnête | Feed Flow",
-      "intent": "Faut-il suivre les repas ?",
+      "title": "Faut-il une appli de suivi des repas de bébé ? | Feed Flow",
+      "intent": "Guide du suivi des repas",
       "role": "guide",
       "primaryQueries": [
         "faut-il utiliser une application de suivi des repas bébé",
@@ -3815,7 +3815,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe",
-      "title": "Couleur des selles de bébé : ce que chacune signifie | Feed Flow",
+      "title": "Couleur des selles de bébé : que veut dire chacune ? | Feed Flow",
       "intent": "Guide des couleurs des selles de bébé",
       "role": "guide",
       "primaryQueries": [
@@ -3832,7 +3832,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe",
-      "title": "Bébé régurgite : est-ce normal ? Reflux et alertes | Feed Flow",
+      "title": "Bébé régurgite : normal ? Régurgitation ou vomi | Feed Flow",
       "intent": "Guide régurgitations et reflux",
       "role": "guide",
       "primaryQueries": [
@@ -3849,8 +3849,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel",
-      "title": "Combien de temps le lait maternel se conserve-t-il ? | Feed Flow",
-      "intent": "Guide conservation du lait maternel",
+      "title": "Combien de temps se garde le lait maternel ? | Feed Flow",
+      "intent": "Guide de conservation du lait maternel",
       "role": "guide",
       "primaryQueries": [
         "combien de temps conserver le lait maternel",
@@ -3866,8 +3866,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/tetees-groupees",
-      "title": "Tétées groupées : durée et sens, quand demander de l'aide | Feed Flow",
-      "intent": "Guide tétées groupées",
+      "title": "Que sont les tétées groupées ? L’avis des sources | Feed Flow",
+      "intent": "Guide des tétées groupées",
       "role": "guide",
       "primaryQueries": [
         "tétées groupées bébé combien de temps",
@@ -3883,7 +3883,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/allaitement-mixte",
-      "title": "Allaitement mixte : lait maternel et lait infantile | Feed Flow",
+      "title": "Allaitement mixte : lait maternel et lait infantile | Feed Flow",
       "intent": "Guide de l’allaitement mixte",
       "role": "guide",
       "primaryQueries": [
@@ -3900,7 +3900,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/precision-flowcast",
-      "title": "Quelle est la précision de FlowCast ? | Feed Flow",
+      "title": "Quelle est la précision de FlowCast ? | Feed Flow",
       "intent": "Prévisions FlowCast",
       "role": "guide",
       "primaryQueries": [
@@ -3917,7 +3917,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne",
-      "title": "Combien de temps un nouveau-né doit-il téter ? | Feed Flow",
+      "title": "Combien de temps un nouveau-né tète-t-il par sein ? | Feed Flow",
       "intent": "Guide de la durée des tétées",
       "role": "guide",
       "primaryQueries": [
@@ -3934,7 +3934,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne",
-      "title": "Combien de couches mouillées par jour pour un nouveau-né ? | Feed Flow",
+      "title": "Combien de couches mouillées pour un nouveau-né ? | Feed Flow",
       "intent": "Guide des couches mouillées et sales",
       "role": "guide",
       "primaryQueries": [
@@ -3951,7 +3951,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe",
-      "title": "Combien de temps un bébé dort-il ? Heures par âge | Feed Flow",
+      "title": "Combien de temps dort un bébé ? Heures par âge | Feed Flow",
       "intent": "Guide du sommeil du bébé",
       "role": "guide",
       "primaryQueries": [
@@ -3968,7 +3968,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age",
-      "title": "Quelle quantité de lait infantile pour un bébé ? Par âge | Feed Flow",
+      "title": "Quelle quantité de lait infantile ? Par âge | Feed Flow",
       "intent": "Guide des quantités de lait infantile",
       "role": "guide",
       "primaryQueries": [
@@ -3985,7 +3985,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/frequence-tirage-lait",
-      "title": "À quelle fréquence tirer son lait ? CDC, NHS et AAP | Feed Flow",
+      "title": "À quelle fréquence tirer son lait ? | Feed Flow",
       "intent": "Guide du tirage",
       "role": "guide",
       "primaryQueries": [
@@ -4002,8 +4002,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/introduire-les-allergenes",
-      "title": "Quand introduire les allergènes : arachide, œuf | Feed Flow",
-      "intent": "Guide d'introduction des allergènes",
+      "title": "Quand introduire l’arachide, l’œuf et autres allergènes | Feed Flow",
+      "intent": "Guide d’introduction des allergènes",
       "role": "guide",
       "primaryQueries": [
         "quand introduire l'arachide chez bébé",
@@ -4019,8 +4019,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez",
-      "title": "Mon bébé mange-t-il assez ? Les signes à repérer | Feed Flow",
-      "intent": "Guide des signes de bonne alimentation",
+      "title": "Mon bébé mange-t-il assez ? Les signes à observer | Feed Flow",
+      "intent": "Guide des signes liés aux repas",
       "role": "guide",
       "primaryQueries": [
         "comment savoir si mon bébé mange assez",
@@ -4036,8 +4036,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne",
-      "title": "Combien de repas par jour pour un nouveau-né ? | Feed Flow",
-      "intent": "Guide du repas du nouveau-né",
+      "title": "À quelle fréquence nourrir un nouveau-né ? Par âge | Feed Flow",
+      "intent": "Guide des repas du nouveau-né",
       "role": "guide",
       "primaryQueries": [
         "combien de fois un nouveau-né doit manger par jour",
@@ -4053,7 +4053,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte",
-      "title": "Biberon à rythme adapté : comment faire ? | Feed Flow",
+      "title": "Biberon à rythme adapté : comment faire ? | Feed Flow",
       "intent": "Guide du biberon à rythme adapté",
       "role": "guide",
       "primaryQueries": [
@@ -4070,7 +4070,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger",
-      "title": "Faut-il réveiller un bébé endormi pour manger ? | Feed Flow",
+      "title": "Faut-il réveiller un bébé endormi pour le nourrir ? | Feed Flow",
       "intent": "Guide des repas de nuit",
       "role": "guide",
       "primaryQueries": [
@@ -4087,7 +4087,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/debuter-la-diversification",
-      "title": "Diversification : à quel âge commencer ? | Feed Flow",
+      "title": "Diversification : à quel âge commencer ? | Feed Flow",
       "intent": "Guide de la diversification",
       "role": "guide",
       "primaryQueries": [
@@ -4104,7 +4104,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/changer-de-lait-infantile",
-      "title": "Changer de lait infantile sans risque | Feed Flow",
+      "title": "Peut-on changer de lait infantile ? | Feed Flow",
       "intent": "Guide du changement de lait infantile",
       "role": "guide",
       "primaryQueries": [
@@ -4121,8 +4121,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/eau-pour-bebe",
-      "title": "À partir de quand un bébé peut-il boire de l’eau ? | Feed Flow",
-      "intent": "Guide : l’eau pour bébé",
+      "title": "Quand un bébé peut-il boire de l’eau ? | Feed Flow",
+      "intent": "Guide de l’eau pour bébé",
       "role": "guide",
       "primaryQueries": [
         "quand donner de l’eau à bébé",
@@ -4138,7 +4138,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/pourquoi-noter-les-couches-de-bebe",
-      "title": "Pourquoi noter les couches de bébé ? Ce que disent les nombres et les couleurs | Feed Flow",
+      "title": "Pourquoi noter les couches de bébé ? | Feed Flow",
       "intent": "Guide du suivi des couches",
       "role": "guide",
       "primaryQueries": [
@@ -4156,7 +4156,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/faut-il-suivre-le-sommeil-de-bebe",
-      "title": "Faut-il suivre le sommeil de bébé ? Ce que montre un journal | Feed Flow",
+      "title": "Faut-il suivre le sommeil de votre bébé ? | Feed Flow",
       "intent": "Guide du suivi du sommeil",
       "role": "guide",
       "primaryQueries": [
@@ -4192,7 +4192,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/partager-le-journal-de-bebe-avec-son-partenaire",
-      "title": "Partager le journal de bébé avec votre partenaire ou un autre aidant | Feed Flow",
+      "title": "Partager le journal de bébé avec son partenaire | Feed Flow",
       "intent": "Guide du partage",
       "role": "guide",
       "primaryQueries": [
@@ -4228,7 +4228,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne",
-      "title": "Que noter les premières semaines du nouveau-né (et que laisser de côté) | Feed Flow",
+      "title": "Que noter les premières semaines d’un nouveau-né ? | Feed Flow",
       "intent": "Guide du suivi du nouveau-né",
       "role": "guide",
       "primaryQueries": [
@@ -4450,8 +4450,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
-      "title": "Bezpieczne mleko modyfikowane: przygotowanie i czas | Feed Flow",
-      "intent": "Poradnik: bezpieczeństwo mleka modyfikowanego",
+      "title": "Mleko modyfikowane: przygotowanie, przechowywanie, czas | Feed Flow",
+      "intent": "Poradnik: mleko modyfikowane",
       "role": "guide",
       "primaryQueries": [
         "jak długo mleko modyfikowane może stać",
@@ -4467,8 +4467,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who",
-      "title": "Centyle wzrostu niemowlaka WHO: waga, długość, głowa | Feed Flow",
-      "intent": "Poradnik: wzrost według WHO",
+      "title": "Centyle wzrostu dziecka: waga i długość | Feed Flow",
+      "intent": "Poradnik: wzrost",
       "role": "guide",
       "primaryQueries": [
         "centyle niemowlaka WHO",
@@ -4484,7 +4484,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji",
-      "title": "Dziennik alergenów i reakcji u niemowlaka: co zapisać | Feed Flow",
+      "title": "Dziennik alergenów i reakcji dziecka: co zapisać | Feed Flow",
       "intent": "Poradnik: alergeny i reakcje",
       "role": "guide",
       "primaryQueries": [
@@ -4501,8 +4501,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat",
-      "title": "Witamina D dla niemowląt: krople i mleko modyfikowane | Feed Flow",
-      "intent": "Poradnik: zapis witaminy D",
+      "title": "Czy moje dziecko potrzebuje kropli z witaminą D? | Feed Flow",
+      "intent": "Poradnik: zapisywanie witaminy D",
       "role": "guide",
       "primaryQueries": [
         "witamina D dla niemowląt",
@@ -4518,8 +4518,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia",
-      "title": "Czy warto zapisywać karmienia w aplikacji? Szczera odpowiedź | Feed Flow",
-      "intent": "Czy zapisywać karmienia?",
+      "title": "Czy warto używać dziennika karmień dziecka? | Feed Flow",
+      "intent": "Poradnik: dziennik karmień",
       "role": "guide",
       "primaryQueries": [
         "czy warto zapisywać karmienia niemowlaka",
@@ -4821,8 +4821,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka",
-      "title": "Kolor kupki niemowlaka: co oznacza każdy kolor | Feed Flow",
-      "intent": "Poradnik o kolorze kupki",
+      "title": "Kolor kupki niemowlaka: co oznacza każdy odcień | Feed Flow",
+      "intent": "Poradnik: kolor kupki dziecka",
       "role": "guide",
       "primaryQueries": [
         "jaki kolor kupki u niemowlaka jest normalny",
@@ -4838,8 +4838,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat",
-      "title": "Czy ulewanie u niemowlęcia jest normalne? | Feed Flow",
-      "intent": "Poradnik o ulewaniu i refluksie",
+      "title": "Czy ulewanie u niemowląt jest normalne? Ulewanie a wymioty | Feed Flow",
+      "intent": "Poradnik: ulewanie i refluks",
       "role": "guide",
       "primaryQueries": [
         "czy ulewanie u niemowlaka jest normalne",
@@ -4856,7 +4856,7 @@
     {
       "url": "https://tryfeedflow.app/pl/poradniki/przechowywanie-mleka-mamy",
       "title": "Jak długo mleko mamy może stać poza lodówką? | Feed Flow",
-      "intent": "Poradnik o przechowywaniu mleka mamy",
+      "intent": "Poradnik: przechowywanie mleka mamy",
       "role": "guide",
       "primaryQueries": [
         "jak długo mleko mamy może stać w temperaturze pokojowej",
@@ -4872,8 +4872,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe",
-      "title": "Czym jest karmienie klastrowe i jak długo trwa | Feed Flow",
-      "intent": "Poradnik o karmieniu klastrowym",
+      "title": "Czym jest karmienie klastrowe? Co mówią źródła | Feed Flow",
+      "intent": "Poradnik: karmienie klastrowe",
       "role": "guide",
       "primaryQueries": [
         "karmienie klastrowe co to jest",
@@ -4889,8 +4889,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
-      "title": "Karmienie mieszane: pierś i mleko modyfikowane | Feed Flow",
-      "intent": "Poradnik o karmieniu mieszanym",
+      "title": "Karmienie mieszane: mleko mamy i modyfikowane | Feed Flow",
+      "intent": "Poradnik: karmienie mieszane",
       "role": "guide",
       "primaryQueries": [
         "karmienie mieszane piersią i mlekiem modyfikowanym",
@@ -4906,7 +4906,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast",
-      "title": "Jak dokładny jest FlowCast? Co sprawia, że prognoza karmień jest trafna",
+      "title": "Jak dokładny jest FlowCast? Szacowanie karmień | Feed Flow",
       "intent": "Prognozy FlowCast",
       "role": "guide",
       "primaryQueries": [
@@ -4923,8 +4923,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka",
-      "title": "Jak długo noworodek powinien ssać z każdej piersi? | Feed Flow",
-      "intent": "Poradnik o długości karmienia piersią",
+      "title": "Jak długo noworodek powinien ssać każdą pierś? | Feed Flow",
+      "intent": "Poradnik: długość karmienia piersią",
       "role": "guide",
       "primaryQueries": [
         "jak długo noworodek powinien ssać pierś",
@@ -4940,8 +4940,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych",
-      "title": "Ile pieluszek powinien mieć noworodek? | Feed Flow",
-      "intent": "Poradnik o mokrych i brudnych pieluszkach",
+      "title": "Ile mokrych pieluszek powinien mieć noworodek? | Feed Flow",
+      "intent": "Poradnik: mokre i brudne pieluszki",
       "role": "guide",
       "primaryQueries": [
         "ile pieluszek dziennie noworodek",
@@ -4957,8 +4957,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta",
-      "title": "Ile śpią niemowlęta? Godziny snu według wieku | Feed Flow",
-      "intent": "Poradnik o śnie dziecka",
+      "title": "Ile śpią dzieci? Godziny snu według wieku | Feed Flow",
+      "intent": "Poradnik: sen dziecka",
       "role": "guide",
       "primaryQueries": [
         "ile śpi niemowlę",
@@ -4974,8 +4974,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku",
-      "title": "Ile mleka modyfikowanego potrzebuje dziecko? | Feed Flow",
-      "intent": "Poradnik o ilościach mleka modyfikowanego",
+      "title": "Ile mleka modyfikowanego dla dziecka? Według wieku | Feed Flow",
+      "intent": "Poradnik: ilości mleka modyfikowanego",
       "role": "guide",
       "primaryQueries": [
         "ile mleka modyfikowanego powinno pić niemowlę",
@@ -4991,8 +4991,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko",
-      "title": "Jak często odciągać mleko? Co mówią CDC, NHS i AAP",
-      "intent": "Poradnik o odciąganiu",
+      "title": "Jak często odciągać mleko? Co mówią źródła | Feed Flow",
+      "intent": "Poradnik: odciąganie",
       "role": "guide",
       "primaryQueries": [
         "jak często odciągać mleko",
@@ -5008,8 +5008,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow",
-      "title": "Kiedy wprowadzić alergeny, np. orzeszki i jajko | Feed Flow",
-      "intent": "Poradnik o wprowadzaniu alergenów",
+      "title": "Kiedy podać orzeszki ziemne, jajko i inne alergeny? | Feed Flow",
+      "intent": "Poradnik: wprowadzanie alergenów",
       "role": "guide",
       "primaryQueries": [
         "kiedy wprowadzić alergeny niemowlę",
@@ -5025,8 +5025,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada",
-      "title": "Czy moje dziecko się naje? Na co zwracać uwagę | Feed Flow",
-      "intent": "Poradnik o oznakach najedzenia",
+      "title": "Czy moje dziecko się najada? Na co patrzeć | Feed Flow",
+      "intent": "Poradnik: oznaki przy karmieniu",
       "role": "guide",
       "primaryQueries": [
         "czy moje dziecko się naje",
@@ -5042,8 +5042,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka",
-      "title": "Jak często karmić noworodka? Karmienie wg wieku | Feed Flow",
-      "intent": "Poradnik o karmieniu noworodka",
+      "title": "Jak często powinien jeść noworodek? Według wieku | Feed Flow",
+      "intent": "Poradnik: karmienie noworodka",
       "role": "guide",
       "primaryQueries": [
         "jak często karmić noworodka",
@@ -5060,7 +5060,7 @@
     {
       "url": "https://tryfeedflow.app/pl/poradniki/karmienie-butelka-w-tempie-dziecka",
       "title": "Karmienie butelką w tempie dziecka: jak to robić | Feed Flow",
-      "intent": "Poradnik o karmieniu butelką w tempie dziecka",
+      "intent": "Poradnik: karmienie butelką w tempie dziecka",
       "role": "guide",
       "primaryQueries": [
         "karmienie butelką w tempie dziecka",
@@ -5076,8 +5076,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia",
-      "title": "Czy budzić śpiące dziecko do karmienia? | Feed Flow",
-      "intent": "Poradnik o nocnym karmieniu",
+      "title": "Czy budzić śpiące dziecko na karmienie? | Feed Flow",
+      "intent": "Poradnik: karmienie nocne",
       "role": "guide",
       "primaryQueries": [
         "czy budzić noworodka do karmienia",
@@ -5093,8 +5093,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety",
-      "title": "Kiedy zacząć podawać dziecku pokarmy stałe? | Feed Flow",
-      "intent": "Poradnik: rozszerzanie diety",
+      "title": "Kiedy dziecko może zacząć jeść pokarmy stałe? | Feed Flow",
+      "intent": "Poradnik: pierwsze pokarmy stałe",
       "role": "guide",
       "primaryQueries": [
         "kiedy zacząć rozszerzanie diety niemowlaka",
@@ -5110,7 +5110,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego",
-      "title": "Jak bezpiecznie zmienić mleko modyfikowane | Feed Flow",
+      "title": "Czy można zmienić mleko modyfikowane? | Feed Flow",
       "intent": "Poradnik: zmiana mleka modyfikowanego",
       "role": "guide",
       "primaryQueries": [
@@ -5127,8 +5127,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat",
-      "title": "Od kiedy niemowlę może pić wodę? | Feed Flow",
-      "intent": "Poradnik o wodzie dla niemowląt",
+      "title": "Kiedy dziecko może pić wodę? | Feed Flow",
+      "intent": "Poradnik: woda dla dziecka",
       "role": "guide",
       "primaryQueries": [
         "od kiedy niemowlę może pić wodę",
@@ -5144,8 +5144,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/po-co-zapisywac-pieluszki",
-      "title": "Po co zapisywać pieluszki dziecka? Co mówią liczby i kolory",
-      "intent": "Poradnik o zapisywaniu pieluszek",
+      "title": "Po co zapisywać pieluszki? Liczby i kolory | Feed Flow",
+      "intent": "Poradnik: zapisywanie pieluszek",
       "role": "guide",
       "primaryQueries": [
         "po co zapisywać pieluszki dziecka",
@@ -5162,8 +5162,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/czy-sledzic-sen-dziecka",
-      "title": "Czy zapisywać sen dziecka? Co pokazuje dziennik snu",
-      "intent": "Poradnik o zapisywaniu snu",
+      "title": "Czy zapisywać sen dziecka? | Feed Flow",
+      "intent": "Poradnik: zapisywanie snu",
       "role": "guide",
       "primaryQueries": [
         "czy zapisywać sen niemowlaka",
@@ -5180,8 +5180,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/co-zabrac-na-wizyte-u-pediatry",
-      "title": "Co zabrać na wizytę dziecka u pediatry",
-      "intent": "Poradnik o wizycie u lekarza",
+      "title": "Co zabrać na wizytę dziecka u pediatry | Feed Flow",
+      "intent": "Poradnik: wizyta u lekarza",
       "role": "guide",
       "primaryQueries": [
         "co zabrać na wizytę niemowlaka u pediatry",
@@ -5198,8 +5198,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/wspolny-dziennik-dziecka-z-partnerem",
-      "title": "Wspólny dziennik dziecka z partnerem lub opiekunem",
-      "intent": "Poradnik o udostępnianiu",
+      "title": "Wspólny dziennik dziecka z partnerem i opiekunami | Feed Flow",
+      "intent": "Poradnik: udostępnianie",
       "role": "guide",
       "primaryQueries": [
         "wspólny dziennik karmienia dla rodziców",
@@ -5216,8 +5216,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/zapisywanie-dziecka-bez-leku",
-      "title": "Zapisywanie dziecka bez lęku | Feed Flow",
-      "intent": "Poradnik o spokojnym zapisywaniu",
+      "title": "Jak zapisywać dzień dziecka bez lęku | Feed Flow",
+      "intent": "Poradnik: spokojne zapisywanie",
       "role": "guide",
       "primaryQueries": [
         "czy zapisywanie karmień dziecka powoduje lęk",
@@ -5234,8 +5234,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka",
-      "title": "Co zapisywać w pierwszych tygodniach noworodka (a co pominąć)",
-      "intent": "Poradnik o zapisywaniu u noworodka",
+      "title": "Co zapisywać w pierwszych tygodniach noworodka | Feed Flow",
+      "intent": "Poradnik: zapisywanie u noworodka",
       "role": "guide",
       "primaryQueries": [
         "co zapisywać u noworodka",
@@ -5439,7 +5439,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe",
-      "title": "Cor do Cocô do Bebê: o que Cada Cor Significa | Feed Flow",
+      "title": "Cor do Cocô do Bebê: Tabela com o Que Cada Cor Significa | Feed Flow",
       "intent": "Guia de cores do cocô do bebê",
       "role": "guide",
       "primaryQueries": [
@@ -5457,8 +5457,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo",
-      "title": "Bebê golfando é normal? Refluxo, arroto e sinais de alerta",
-      "intent": "Guia sobre golfada e refluxo",
+      "title": "É Normal o Bebê Golfar? Golfada ou Vômito | Feed Flow",
+      "intent": "Guia de golfada e refluxo",
       "role": "guide",
       "primaryQueries": [
         "bebê golfando muito é normal",
@@ -5475,7 +5475,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/armazenamento-leite-materno",
-      "title": "Quanto tempo o leite materno dura fora da geladeira? | Feed Flow",
+      "title": "Quanto Tempo o Leite Materno Dura Fora da Geladeira? | Feed Flow",
       "intent": "Guia de armazenamento do leite materno",
       "role": "guide",
       "primaryQueries": [
@@ -5493,7 +5493,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/mamada-em-cluster",
-      "title": "O que é mamada em cluster? Quanto tempo dura | Feed Flow",
+      "title": "O Que É Mamada em Cluster? O Que Dizem as Fontes | Feed Flow",
       "intent": "Guia de mamada em cluster",
       "role": "guide",
       "primaryQueries": [
@@ -5511,7 +5511,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas",
-      "title": "Amamentação e fórmula juntas: guia prático | Feed Flow",
+      "title": "Alimentação Combinada: Leite Materno e Fórmula | Feed Flow",
       "intent": "Guia de alimentação combinada",
       "role": "guide",
       "primaryQueries": [
@@ -5529,7 +5529,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/precisao-do-flowcast",
-      "title": "Qual a Precisão do FlowCast? O Que Torna a Previsão Confiável",
+      "title": "Qual a Precisão do FlowCast? Estimativas de Mamadas | Feed Flow",
       "intent": "Previsões do FlowCast",
       "role": "guide",
       "primaryQueries": [
@@ -5547,7 +5547,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar",
-      "title": "Quanto tempo o recém-nascido deve mamar em cada peito? | Feed Flow",
+      "title": "Quanto Tempo o Recém-nascido Deve Mamar em Cada Peito? | Feed Flow",
       "intent": "Guia sobre a duração da mamada",
       "role": "guide",
       "primaryQueries": [
@@ -5565,7 +5565,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas",
-      "title": "Quantas Fraldas Molhadas um Recém-nascido Faz? | Feed Flow",
+      "title": "Quantas Fraldas Molhadas um Recém-nascido Deve Ter? | Feed Flow",
       "intent": "Guia de fraldas molhadas e sujas",
       "role": "guide",
       "primaryQueries": [
@@ -5583,7 +5583,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme",
-      "title": "Quantas horas o bebê dorme? Por idade | Feed Flow",
+      "title": "Quantas Horas o Bebê Dorme? Horas por Idade | Feed Flow",
       "intent": "Guia de sono do bebê",
       "role": "guide",
       "primaryQueries": [
@@ -5601,7 +5601,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/quanta-formula-por-idade",
-      "title": "Quanta fórmula o bebê precisa? Por idade | Feed Flow",
+      "title": "De Quanta Fórmula o Bebê Precisa? Quantidades por Idade | Feed Flow",
       "intent": "Guia de quantidades de fórmula",
       "role": "guide",
       "primaryQueries": [
@@ -5619,7 +5619,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite",
-      "title": "Com que frequência tirar leite? O que CDC, NHS e AAP dizem",
+      "title": "Com Que Frequência Tirar Leite? O Que Dizem as Fontes | Feed Flow",
       "intent": "Guia de extração",
       "role": "guide",
       "primaryQueries": [
@@ -5655,8 +5655,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente",
-      "title": "Meu bebê está mamando o suficiente? Sinais | Feed Flow",
-      "intent": "Guia de sinais de alimentação",
+      "title": "Meu Bebê Está Mamando o Suficiente? Sinais | Feed Flow",
+      "intent": "Guia de sinais da alimentação",
       "role": "guide",
       "primaryQueries": [
         "meu bebê está mamando o suficiente",
@@ -5673,7 +5673,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido",
-      "title": "Com que frequência o recém-nascido mama? | Feed Flow",
+      "title": "Com Que Frequência o Recém-nascido Mama? Por Idade | Feed Flow",
       "intent": "Guia de alimentação do recém-nascido",
       "role": "guide",
       "primaryQueries": [
@@ -5691,8 +5691,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo",
-      "title": "O Que É Mamada com Ritmo (Paced Feeding)? Como Fazer | Feed Flow",
-      "intent": "Guia da mamada com ritmo",
+      "title": "O Que É Mamadeira com Ritmo (Paced Feeding)? Como Fazer | Feed Flow",
+      "intent": "Guia da mamadeira com ritmo",
       "role": "guide",
       "primaryQueries": [
         "o que é mamada com ritmo",
@@ -5709,8 +5709,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas",
-      "title": "Vale a Pena Usar um App de Mamadas? Uma Resposta Honesta",
-      "intent": "Vale registrar as mamadas?",
+      "title": "Vale a Pena Usar um App para Registrar as Mamadas? | Feed Flow",
+      "intent": "Guia do registro de mamadas",
       "role": "guide",
       "primaryQueries": [
         "app para registrar mamadas do bebê vale a pena",
@@ -5727,8 +5727,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar",
-      "title": "Acordar o bebê dormindo para mamar? | Feed Flow",
-      "intent": "Guia da mamada noturna",
+      "title": "Acordar o Bebê para Mamar? O Que Dizem as Fontes | Feed Flow",
+      "intent": "Guia das mamadas da noite",
       "role": "guide",
       "primaryQueries": [
         "devo acordar o bebê para mamar",
@@ -5745,7 +5745,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar",
-      "title": "Quando o bebê pode começar a comer sólidos? | Feed Flow",
+      "title": "Quando o Bebê Pode Começar os Sólidos? | Feed Flow",
       "intent": "Guia de introdução alimentar",
       "role": "guide",
       "primaryQueries": [
@@ -5763,7 +5763,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe",
-      "title": "Como trocar a fórmula do bebê com segurança | Feed Flow",
+      "title": "Pode Trocar a Fórmula do Bebê? | Feed Flow",
       "intent": "Guia para trocar de fórmula",
       "role": "guide",
       "primaryQueries": [
@@ -5781,8 +5781,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua",
-      "title": "Quando o bebê pode beber água? | Feed Flow",
-      "intent": "Guia de água para bebês",
+      "title": "Quando o Bebê Pode Beber Água? | Feed Flow",
+      "intent": "Guia sobre água para bebês",
       "role": "guide",
       "primaryQueries": [
         "quando o bebê pode beber água",
@@ -5799,8 +5799,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms",
-      "title": "Percentis de crescimento do bebê (OMS): peso, altura e cabeça",
-      "intent": "Guia de crescimento da OMS",
+      "title": "Percentis de Crescimento do Bebê: Peso e Comprimento | Feed Flow",
+      "intent": "Guia de crescimento",
       "role": "guide",
       "primaryQueries": [
         "o que significa percentil do bebê",
@@ -6045,7 +6045,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes",
-      "title": "Diário de Alérgenos e Reações do Bebê: o que Anotar",
+      "title": "Diário de Alérgenos e Reações do Bebê: O Que Anotar | Feed Flow",
       "intent": "Guia de alérgenos e reações",
       "role": "guide",
       "primaryQueries": [
@@ -6063,8 +6063,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil",
-      "title": "Segurança da Fórmula: Preparo, Armazenamento e Timer",
-      "intent": "Guia de segurança da fórmula",
+      "title": "Fórmula: Preparo, Armazenamento e Tempo da Mamadeira | Feed Flow",
+      "intent": "Guia de preparo e armazenamento da fórmula",
       "role": "guide",
       "primaryQueries": [
         "quanto tempo a fórmula pode ficar fora da geladeira",
@@ -6081,8 +6081,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes",
-      "title": "Vitamina D para Bebês: Registre Gotas e Fórmula",
-      "intent": "Guia de controle da vitamina D",
+      "title": "Meu Bebê Precisa de Gotas de Vitamina D? | Feed Flow",
+      "intent": "Guia do registro de vitamina D",
       "role": "guide",
       "primaryQueries": [
         "vitamina D para bebê quanto dar",
@@ -6193,7 +6193,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/por-que-registrar-as-fraldas-do-bebe",
-      "title": "Por que registrar as fraldas do bebê? O que contagens e cores dizem | Feed Flow",
+      "title": "Por Que Registrar as Fraldas do Bebê? | Feed Flow",
       "intent": "Guia do registro de fraldas",
       "role": "guide",
       "primaryQueries": [
@@ -6211,7 +6211,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-registrar-o-sono-do-bebe",
-      "title": "Vale a pena registrar o sono do bebê? O que um registro mostra | Feed Flow",
+      "title": "Vale a Pena Registrar o Sono do Bebê? | Feed Flow",
       "intent": "Guia do registro de sono",
       "role": "guide",
       "primaryQueries": [
@@ -6229,7 +6229,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/o-que-levar-na-consulta-do-pediatra",
-      "title": "O que levar na consulta do bebê com o pediatra | Feed Flow",
+      "title": "O Que Levar à Consulta do Bebê com o Pediatra | Feed Flow",
       "intent": "Guia da consulta médica",
       "role": "guide",
       "primaryQueries": [
@@ -6247,7 +6247,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/compartilhar-registro-do-bebe-com-parceiro",
-      "title": "Como compartilhar o registro do bebê com o parceiro ou cuidador | Feed Flow",
+      "title": "Compartilhar o Registro do Bebê com Quem Ajuda a Cuidar | Feed Flow",
       "intent": "Guia de compartilhamento",
       "role": "guide",
       "primaryQueries": [
@@ -6265,7 +6265,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/acompanhar-o-bebe-sem-ansiedade",
-      "title": "Como acompanhar o seu bebê sem ansiedade | Feed Flow",
+      "title": "Como Acompanhar o Seu Bebê sem Ansiedade | Feed Flow",
       "intent": "Guia do registro tranquilo",
       "role": "guide",
       "primaryQueries": [
@@ -6283,8 +6283,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido",
-      "title": "O que registrar nas primeiras semanas do recém-nascido (e o que deixar de lado) | Feed Flow",
-      "intent": "Guia do registro do recém-nascido",
+      "title": "O Que Registrar nas Primeiras Semanas do Recém-nascido | Feed Flow",
+      "intent": "Guia de registro do recém-nascido",
       "role": "guide",
       "primaryQueries": [
         "o que registrar de um recém-nascido",
@@ -6440,7 +6440,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast",
-      "title": "Quanto è accurato FlowCast? Cosa rende affidabile la previsione",
+      "title": "Quanto è accurato FlowCast? Le stime | Feed Flow",
       "intent": "Previsioni di FlowCast",
       "role": "guide",
       "primaryQueries": [
@@ -6458,7 +6458,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi",
-      "title": "Quanti pannolini bagnati al giorno ha un neonato? | Feed Flow",
+      "title": "Quanti pannolini bagnati deve fare un neonato? | Feed Flow",
       "intent": "Guida ai pannolini bagnati e sporchi",
       "role": "guide",
       "primaryQueries": [
@@ -6476,7 +6476,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta",
-      "title": "Quanto latte artificiale per un neonato? Per età | Feed Flow",
+      "title": "Quanto latte artificiale serve a un bambino? Per età | Feed Flow",
       "intent": "Guida alle quantità di latte artificiale",
       "role": "guide",
       "primaryQueries": [
@@ -6530,8 +6530,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate",
-      "title": "Serve un tracker delle poppate del neonato? Risposta onesta",
-      "intent": "Conviene tracciare le poppate?",
+      "title": "Conviene usare un tracker delle poppate? | Feed Flow",
+      "intent": "Guida al tracker delle poppate",
       "role": "guide",
       "primaryQueries": [
         "serve un tracker delle poppate",
@@ -6566,7 +6566,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento",
-      "title": "Quando può iniziare i solidi il neonato? | Feed Flow",
+      "title": "Quando un bambino può iniziare i cibi solidi? | Feed Flow",
       "intent": "Guida ai primi solidi",
       "role": "guide",
       "primaryQueries": [
@@ -6584,7 +6584,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/cambiare-latte-artificiale",
-      "title": "Come cambiare latte artificiale in sicurezza | Feed Flow",
+      "title": "Si può cambiare latte artificiale? | Feed Flow",
       "intent": "Guida al cambio di latte artificiale",
       "role": "guide",
       "primaryQueries": [
@@ -6602,8 +6602,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/percentili-crescita-oms",
-      "title": "Percentili di crescita OMS: peso, altezza, testa | Feed Flow",
-      "intent": "Guida alla crescita OMS",
+      "title": "Percentili di crescita del bambino: peso e lunghezza | Feed Flow",
+      "intent": "Guida alla crescita",
       "role": "guide",
       "primaryQueries": [
         "percentili crescita neonato oms",
@@ -6904,8 +6904,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/acqua-per-neonati",
-      "title": "Quando i neonati possono bere acqua? | Feed Flow",
-      "intent": "Guida all'acqua per i neonati",
+      "title": "Quando i bambini possono bere acqua? | Feed Flow",
+      "intent": "Guida all'acqua per i bambini",
       "role": "guide",
       "primaryQueries": [
         "quando può bere acqua un neonato",
@@ -6922,7 +6922,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate",
-      "title": "Cos'è il cluster feeding? Quanto dura | Feed Flow",
+      "title": "Cos'è il cluster feeding? Cosa dicono le fonti | Feed Flow",
       "intent": "Guida al cluster feeding",
       "role": "guide",
       "primaryQueries": [
@@ -6940,7 +6940,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/diario-allergeni-reazioni",
-      "title": "Diario di allergeni e reazioni del bambino: cosa annotare",
+      "title": "Diario di allergeni e reazioni: cosa annotare | Feed Flow",
       "intent": "Guida ad allergeni e reazioni",
       "role": "guide",
       "primaryQueries": [
@@ -6976,7 +6976,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte",
-      "title": "Ogni quanto tirare il latte? Cosa dicono CDC, NHS e AAP",
+      "title": "Ogni quanto tirare il latte? Cosa dicono le fonti | Feed Flow",
       "intent": "Guida all'estrazione",
       "role": "guide",
       "primaryQueries": [
@@ -6995,7 +6995,7 @@
     {
       "url": "https://tryfeedflow.app/it/guide/quanto-deve-durare-una-poppata-al-seno",
       "title": "Quanto deve poppare un neonato per seno? | Feed Flow",
-      "intent": "Guida alla durata dell'allattamento",
+      "intent": "Guida alla durata delle poppate",
       "role": "guide",
       "primaryQueries": [
         "quanto deve durare una poppata al seno",
@@ -7030,7 +7030,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato",
-      "title": "Quanto spesso deve mangiare un neonato? Per età | Feed Flow",
+      "title": "Ogni quanto deve mangiare un neonato? Per età | Feed Flow",
       "intent": "Guida alle poppate del neonato",
       "role": "guide",
       "primaryQueries": [
@@ -7048,7 +7048,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso",
-      "title": "Il rigurgito del neonato è normale? Reflusso, ruttino e segnali",
+      "title": "Il rigurgito del neonato è normale? Rigurgito o vomito | Feed Flow",
       "intent": "Guida a rigurgito e reflusso",
       "role": "guide",
       "primaryQueries": [
@@ -7066,7 +7066,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale",
-      "title": "Sicurezza del latte artificiale: preparazione, conservazione e timer",
+      "title": "Latte artificiale: preparazione, conservazione, timer | Feed Flow",
       "intent": "Guida alla sicurezza del latte artificiale",
       "role": "guide",
       "primaryQueries": [
@@ -7084,7 +7084,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/vitamina-d-neonati",
-      "title": "Vitamina D per neonati: registra gocce e latte artificiale",
+      "title": "Al mio bambino servono le gocce di vitamina D? | Feed Flow",
       "intent": "Guida al monitoraggio della vitamina D",
       "role": "guide",
       "primaryQueries": [
@@ -7246,7 +7246,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/perche-registrare-i-pannolini",
-      "title": "Perché registrare i pannolini? Cosa dicono conteggi e colori",
+      "title": "Perché registrare i pannolini? Numeri e colori | Feed Flow",
       "intent": "Guida alla registrazione dei pannolini",
       "role": "guide",
       "primaryQueries": [
@@ -7264,7 +7264,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/registrare-il-sonno-del-neonato",
-      "title": "Conviene registrare il sonno del neonato? Cosa mostra un registro",
+      "title": "Conviene registrare il sonno del bambino? | Feed Flow",
       "intent": "Guida alla registrazione del sonno",
       "role": "guide",
       "primaryQueries": [
@@ -7282,8 +7282,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/cosa-portare-alla-visita-dal-pediatra",
-      "title": "Cosa portare alla visita dal pediatra del tuo bambino",
-      "intent": "Guida alla visita dal medico",
+      "title": "Cosa portare alla visita dal pediatra | Feed Flow",
+      "intent": "Guida alla visita medica",
       "role": "guide",
       "primaryQueries": [
         "cosa portare alla visita dal pediatra neonato",
@@ -7300,7 +7300,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/condividere-il-diario-del-bambino",
-      "title": "Condividere il diario del bambino con il partner o chi lo accudisce",
+      "title": "Condividere il diario del bambino con chi ti aiuta | Feed Flow",
       "intent": "Guida alla condivisione",
       "role": "guide",
       "primaryQueries": [
@@ -7319,7 +7319,7 @@
     {
       "url": "https://tryfeedflow.app/it/guide/monitorare-il-bambino-senza-ansia",
       "title": "Registrare i dati del tuo bambino senza ansia | Feed Flow",
-      "intent": "Guida alla registrazione serena",
+      "intent": "Guida per registrare con calma",
       "role": "guide",
       "primaryQueries": [
         "registrare le poppate del neonato causa ansia",
@@ -7336,8 +7336,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/guide/cosa-registrare-prime-settimane-neonato",
-      "title": "Cosa registrare nelle prime settimane del neonato (e cosa saltare)",
-      "intent": "Guida alla registrazione del neonato",
+      "title": "Cosa registrare nelle prime settimane del neonato | Feed Flow",
+      "intent": "Guida al diario del neonato",
       "role": "guide",
       "primaryQueries": [
         "cosa registrare per un neonato",
@@ -7552,8 +7552,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/sakerhet-med-ersattning",
-      "title": "Ersättning och säkerhet: hur länge får flaskan stå framme? | Feed Flow",
-      "intent": "Guide: säkerhet med ersättning",
+      "title": "Ersättning: tillagning, förvaring och timer | Feed Flow",
+      "intent": "Guide om att hantera ersättning",
       "role": "guide",
       "primaryQueries": [
         "hur länge håller ersättning efter blandning",
@@ -7569,8 +7569,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/who-tillvaxtkurvor-percentiler",
-      "title": "WHO:s tillväxtkurvor för bebisar: vikt, längd och huvud | Feed Flow",
-      "intent": "Guide: WHO:s tillväxt",
+      "title": "Bebisens tillväxtpercentil: vikt och längd | Feed Flow",
+      "intent": "Guide om tillväxt",
       "role": "guide",
       "primaryQueries": [
         "viktpercentil bebis vad betyder det",
@@ -7587,7 +7587,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner",
       "title": "Allergendagbok för bebisar: vad du ska skriva ner | Feed Flow",
-      "intent": "Guide: allergen och reaktioner",
+      "intent": "Guide om allergen och reaktioner",
       "role": "guide",
       "primaryQueries": [
         "allergidagbok bebis",
@@ -7603,8 +7603,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/d-vitamin-till-bebisar",
-      "title": "D-vitamin till bebisar: logga droppar och ersättning | Feed Flow",
-      "intent": "Guide: logga D-vitamin",
+      "title": "Behöver min bebis D-vitamindroppar? | Feed Flow",
+      "intent": "Guide om att logga D-vitamin",
       "role": "guide",
       "primaryQueries": [
         "D-vitamin bebis droppar",
@@ -7620,8 +7620,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/behover-du-en-matningslogg",
-      "title": "Behöver du en app för bebisens matning? Ett ärligt svar | Feed Flow",
-      "intent": "Ska du logga matningar?",
+      "title": "Behöver du en app för bebisens matning? | Feed Flow",
+      "intent": "Guide om matningsloggar",
       "role": "guide",
       "primaryQueries": [
         "behöver man en app för bebisens matning",
@@ -7923,8 +7923,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/bebisbajs-farg",
-      "title": "Bebisbajs färg: vad varje färg betyder | Feed Flow",
-      "intent": "Guide: bebisbajsets färg",
+      "title": "Bebisbajs: vad varje färg betyder, i en färgkarta | Feed Flow",
+      "intent": "Guide om bebisbajsets färg",
       "role": "guide",
       "primaryQueries": [
         "bebisbajs färg",
@@ -7940,7 +7940,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/uppstotningar-och-reflux",
-      "title": "Uppstötningar hos bebisar: normalt? Reflux | Feed Flow",
+      "title": "Är det normalt att bebisen stöter upp? Uppstötning eller kräkning | Feed Flow",
       "intent": "Guide om uppstötningar och reflux",
       "role": "guide",
       "primaryQueries": [
@@ -7957,8 +7957,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/forvara-brostmjolk",
-      "title": "Hur länge håller bröstmjölk? Förvaring | Feed Flow",
-      "intent": "Guide om förvaring av bröstmjölk",
+      "title": "Hur länge kan bröstmjölk stå framme? | Feed Flow",
+      "intent": "Guide om att förvara bröstmjölk",
       "role": "guide",
       "primaryQueries": [
         "hur länge håller bröstmjölk",
@@ -7974,7 +7974,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/klustermatning",
-      "title": "Vad är klustermatning? Hur länge det varar | Feed Flow",
+      "title": "Vad är klustermatning? Det här säger källorna | Feed Flow",
       "intent": "Guide om klustermatning",
       "role": "guide",
       "primaryQueries": [
@@ -7992,7 +7992,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/amning-och-ersattning",
       "title": "Blandad matning: bröstmjölk och ersättning | Feed Flow",
-      "intent": "Guide till blandad matning",
+      "intent": "Guide om blandad matning",
       "role": "guide",
       "primaryQueries": [
         "blandad matning bröstmjölk och ersättning",
@@ -8008,7 +8008,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-traffsaker-ar-flowcast",
-      "title": "Hur träffsäker är FlowCast? Vad gör en prognos pålitlig",
+      "title": "Hur träffsäker är FlowCast? Så uppskattas nästa måltid | Feed Flow",
       "intent": "FlowCast-prognoser",
       "role": "guide",
       "primaryQueries": [
@@ -8026,7 +8026,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-lange-ska-en-bebis-amma",
       "title": "Hur länge ska en nyfödd amma på varje sida? | Feed Flow",
-      "intent": "Guide till amningstid",
+      "intent": "Guide om amningens längd",
       "role": "guide",
       "primaryQueries": [
         "hur länge ska bebisen amma",
@@ -8042,8 +8042,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-manga-blojor-nyfodd",
-      "title": "Hur många blöjor ska en nyfödd ha per dag? | Feed Flow",
-      "intent": "Guide om blöta och bajsblöjor",
+      "title": "Hur många blöta blöjor ska en nyfödd ha? | Feed Flow",
+      "intent": "Guide om blöta blöjor och bajsblöjor",
       "role": "guide",
       "primaryQueries": [
         "hur många blöjor ska en nyfödd ha",
@@ -8060,7 +8060,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-mycket-sover-bebisar",
       "title": "Hur mycket sover bebisar? Timmar per ålder | Feed Flow",
-      "intent": "Guide om bebissömn",
+      "intent": "Guide om bebisens sömn",
       "role": "guide",
       "primaryQueries": [
         "hur mycket sover en bebis",
@@ -8077,7 +8077,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-mycket-ersattning-per-alder",
       "title": "Hur mycket ersättning behöver en bebis? Per ålder | Feed Flow",
-      "intent": "Guide om mängder ersättning",
+      "intent": "Guide om mängder av ersättning",
       "role": "guide",
       "primaryQueries": [
         "hur mycket ersättning ska en bebis ha",
@@ -8093,8 +8093,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-ofta-ska-man-pumpa",
-      "title": "Hur ofta ska jag pumpa? Vad CDC, NHS och AAP säger | Feed Flow",
-      "intent": "Pumpningsguide",
+      "title": "Hur ofta ska jag pumpa? Det här säger källorna | Feed Flow",
+      "intent": "Guide om pumpning",
       "role": "guide",
       "primaryQueries": [
         "hur ofta ska man pumpa",
@@ -8110,7 +8110,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/introducera-allergener",
-      "title": "När ska man introducera allergener som jordnöt och ägg | Feed Flow",
+      "title": "När ska man introducera allergener som jordnöt och ägg? | Feed Flow",
       "intent": "Guide om att introducera allergener",
       "role": "guide",
       "primaryQueries": [
@@ -8128,7 +8128,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/ater-bebisen-tillrackligt",
       "title": "Äter min bebis tillräckligt? Tecken att titta efter | Feed Flow",
-      "intent": "Guide om tecken på att bebisen äter nog",
+      "intent": "Guide om tecken vid måltiderna",
       "role": "guide",
       "primaryQueries": [
         "äter min bebis tillräckligt",
@@ -8144,8 +8144,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/hur-ofta-ska-en-nyfodd-ata",
-      "title": "Hur ofta ska en nyfödd äta? Matning efter ålder | Feed Flow",
-      "intent": "Guide: matning av nyfödda",
+      "title": "Hur ofta ska en nyfödd äta? Måltider efter ålder | Feed Flow",
+      "intent": "Guide om nyföddas måltider",
       "role": "guide",
       "primaryQueries": [
         "hur ofta ska en nyfödd äta",
@@ -8162,7 +8162,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/flaskmatning-i-barnets-takt",
       "title": "Vad är flaskmatning i barnets takt? Så gör du | Feed Flow",
-      "intent": "Guide: flaskmatning i barnets takt",
+      "intent": "Guide om flaskmatning i barnets takt",
       "role": "guide",
       "primaryQueries": [
         "flaskmatning i barnets takt",
@@ -8179,7 +8179,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata",
       "title": "Ska man väcka en sovande bebis för att mata? | Feed Flow",
-      "intent": "Guide: nattmatning",
+      "intent": "Guide om nattmåltider",
       "role": "guide",
       "primaryQueries": [
         "ska man väcka en sovande bebis för att amma",
@@ -8196,7 +8196,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/borja-med-fast-foda",
       "title": "När kan bebisar börja äta fast föda? | Feed Flow",
-      "intent": "Guide: börja med fast föda",
+      "intent": "Guide om att börja med fast föda",
       "role": "guide",
       "primaryQueries": [
         "när kan bebisen börja äta fast föda",
@@ -8212,8 +8212,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/byta-ersattning",
-      "title": "Så byter du bebisens ersättning tryggt | Feed Flow",
-      "intent": "Guide: byta ersättning",
+      "title": "Kan man byta ersättning? | Feed Flow",
+      "intent": "Guide om att byta ersättning",
       "role": "guide",
       "primaryQueries": [
         "byta ersättning bebis",
@@ -8230,7 +8230,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/vatten-till-bebisar",
       "title": "När kan bebisar dricka vatten? | Feed Flow",
-      "intent": "Guide: vatten till bebisar",
+      "intent": "Guide om vatten till bebisar",
       "role": "guide",
       "primaryQueries": [
         "när kan bebisar dricka vatten",
@@ -8246,8 +8246,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/varfor-logga-bebisens-blojor",
-      "title": "Varför logga bebisens blöjor? Vad antal och färger säger",
-      "intent": "Guide om blöjloggning",
+      "title": "Varför logga bebisens blöjor? Antal och färger | Feed Flow",
+      "intent": "Guide om att logga blöjor",
       "role": "guide",
       "primaryQueries": [
         "varför logga bebisens blöjor",
@@ -8264,8 +8264,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/ska-man-logga-bebisens-somn",
-      "title": "Ska du logga bebisens sömn? Vad en logg visar",
-      "intent": "Guide om sömnloggning",
+      "title": "Ska du logga bebisens sömn? | Feed Flow",
+      "intent": "Guide om att logga sömn",
       "role": "guide",
       "primaryQueries": [
         "ska jag logga bebisens sömn",
@@ -8282,7 +8282,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/vad-ta-med-till-barnlakaren",
-      "title": "Vad du ska ta med till bebisens besök hos barnläkaren",
+      "title": "Vad ska du ta med till bebisens läkarbesök? | Feed Flow",
       "intent": "Guide om läkarbesök",
       "role": "guide",
       "primaryQueries": [
@@ -8300,8 +8300,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/dela-bebisloggen-med-partner",
-      "title": "Dela bebisloggen med din partner eller omsorgsperson",
-      "intent": "Guide om delning",
+      "title": "Dela bebisloggen med en partner eller omsorgsperson | Feed Flow",
+      "intent": "Guide om att dela",
       "role": "guide",
       "primaryQueries": [
         "dela bebisens matningslogg med partner",
@@ -8319,7 +8319,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/logga-bebisen-utan-oro",
       "title": "Logga bebisen utan oro | Feed Flow",
-      "intent": "Guide om lugn loggning",
+      "intent": "Guide om att logga lugnt",
       "role": "guide",
       "primaryQueries": [
         "orsakar loggning av bebisens matning oro",
@@ -8336,8 +8336,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/guider/vad-logga-nyfodd-forsta-veckorna",
-      "title": "Vad du ska logga de första veckorna med en nyfödd (och vad du kan hoppa över)",
-      "intent": "Guide om loggning av nyfödda",
+      "title": "Vad ska du logga de första veckorna med en nyfödd? | Feed Flow",
+      "intent": "Guide om att logga en nyfödd",
       "role": "guide",
       "primaryQueries": [
         "vad ska man logga för en nyfödd",
@@ -8591,8 +8591,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren",
-      "title": "Hoe lang mag afgekolfde melk blijven staan? | Feed Flow",
-      "intent": "Gids over borstvoeding bewaren",
+      "title": "Hoelang mag moedermelk buiten de koelkast staan? | Feed Flow",
+      "intent": "Gids over moedermelk bewaren",
       "role": "guide",
       "primaryQueries": [
         "hoe lang mag afgekolfde melk blijven staan",
@@ -8609,8 +8609,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/clustervoeden",
-      "title": "Wat is clustervoeden? Hoe lang duurt het? | Feed Flow",
-      "intent": "Gids clustervoeden",
+      "title": "Wat is clustervoeden? Wat de bronnen zeggen | Feed Flow",
+      "intent": "Gids over clustervoeden",
       "role": "guide",
       "primaryQueries": [
         "wat is clustervoeden",
@@ -8627,8 +8627,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding",
-      "title": "Veilige flesvoeding: bereiden, bewaren en timers voor flesvoeding | Feed Flow",
-      "intent": "Gids over veilige flesvoeding",
+      "title": "Flesvoeding bereiden en bewaren: de tijdslimieten | Feed Flow",
+      "intent": "Gids over flesvoeding bereiden en bewaren",
       "role": "guide",
       "primaryQueries": [
         "hoe lang mag flesvoeding blijven staan",
@@ -8645,7 +8645,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby",
-      "title": "Hoeveel natte luiers moet een pasgeboren baby hebben? | Feed Flow",
+      "title": "Hoeveel natte luiers heeft een pasgeborene per dag? | Feed Flow",
       "intent": "Gids over natte en vieze luiers",
       "role": "guide",
       "primaryQueries": [
@@ -8664,7 +8664,7 @@
     {
       "url": "https://tryfeedflow.app/nl/gidsen/hoeveel-uur-slaapt-een-baby",
       "title": "Hoeveel slapen baby's? Uren per leeftijd | Feed Flow",
-      "intent": "Gids baby slaap",
+      "intent": "Gids over babyslaap",
       "role": "guide",
       "primaryQueries": [
         "hoeveel uur slaapt een baby",
@@ -8699,7 +8699,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg",
-      "title": "Eet mijn baby genoeg? Tekenen om op te letten | Feed Flow",
+      "title": "Drinkt mijn baby genoeg? Tekenen om op te letten | Feed Flow",
       "intent": "Gids over voedingstekenen",
       "role": "guide",
       "primaryQueries": [
@@ -8718,7 +8718,7 @@
     {
       "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-pasgeborene-voeding",
       "title": "Hoe vaak drinkt een pasgeborene? Voeden per leeftijd | Feed Flow",
-      "intent": "Gids voeden van je pasgeborene",
+      "intent": "Gids over voeding van pasgeborenen",
       "role": "guide",
       "primaryQueries": [
         "hoe vaak moet een pasgeborene drinken",
@@ -8735,8 +8735,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig",
-      "title": "Moet je een babyvoedingstracker gebruiken? Een eerlijk antwoord",
-      "intent": "Moet je voedingen bijhouden?",
+      "title": "Moet je een babyvoedingstracker gebruiken? | Feed Flow",
+      "intent": "Gids over voedingstrackers",
       "role": "guide",
       "primaryQueries": [
         "babyvoedingstracker nodig",
@@ -8753,7 +8753,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding",
-      "title": "Moet je een slapende baby wakker maken voor een voeding? | Feed Flow",
+      "title": "Moet je een slapende baby wakker maken om te voeden? | Feed Flow",
       "intent": "Gids over nachtvoedingen",
       "role": "guide",
       "primaryQueries": [
@@ -8771,8 +8771,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding",
-      "title": "Wanneer mogen baby's starten met vaste voeding? | Feed Flow",
-      "intent": "Gids vaste voeding starten",
+      "title": "Wanneer mogen baby's beginnen met vaste voeding? | Feed Flow",
+      "intent": "Gids over starten met vaste voeding",
       "role": "guide",
       "primaryQueries": [
         "wanneer starten met vaste voeding baby",
@@ -8861,8 +8861,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/allergenen-introduceren",
-      "title": "Pinda en ei introduceren bij je baby: wanneer? | Feed Flow",
-      "intent": "Gids allergenen introduceren",
+      "title": "Allergenen zoals pinda en ei introduceren: wanneer? | Feed Flow",
+      "intent": "Gids over allergenen introduceren",
       "role": "guide",
       "primaryQueries": [
         "wanneer pinda geven baby",
@@ -8879,8 +8879,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/allergie-reactiedagboek",
-      "title": "Allergeen- en reactiedagboek voor je baby: wat noteer je?",
-      "intent": "Gids allergenen en reacties",
+      "title": "Allergeen- en reactiedagboek voor je baby: wat noteer je? | Feed Flow",
+      "intent": "Gids over allergenen en reacties",
       "role": "guide",
       "primaryQueries": [
         "allergie dagboek baby",
@@ -8897,8 +8897,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux",
-      "title": "Is spugen bij baby's normaal? Reflux, boertjes en alarmtekens",
-      "intent": "Gids spugen en reflux",
+      "title": "Is spugen bij baby's normaal? Spugen of overgeven | Feed Flow",
+      "intent": "Gids over spugen en reflux",
       "role": "guide",
       "primaryQueries": [
         "is spugen bij baby normaal",
@@ -8915,7 +8915,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren",
-      "title": "Borstvoeding en flesvoeding combineren | Feed Flow",
+      "title": "Combinatievoeding: moedermelk en flesvoeding | Feed Flow",
       "intent": "Gids over combinatievoeding",
       "role": "guide",
       "primaryQueries": [
@@ -8933,8 +8933,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo",
-      "title": "Flesvoeden op tempo van je baby: zo doe je het | Feed Flow",
-      "intent": "Gids flesvoeden op tempo",
+      "title": "Wat is flesvoeden op tempo van je baby? Zo doe je het | Feed Flow",
+      "intent": "Gids over flesvoeden op tempo",
       "role": "guide",
       "primaryQueries": [
         "flesvoeden op tempo",
@@ -8951,8 +8951,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst",
-      "title": "Hoe lang moet een pasgeborene per kant drinken? | Feed Flow",
-      "intent": "Gids borstvoedingsduur",
+      "title": "Hoelang moet een pasgeborene per kant drinken? | Feed Flow",
+      "intent": "Gids over de duur van borstvoeding",
       "role": "guide",
       "primaryQueries": [
         "hoe lang moet een baby drinken aan de borst",
@@ -8969,7 +8969,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast",
-      "title": "Hoe nauwkeurig is FlowCast? Wat een voedingsvoorspelling betrouwbaar maakt",
+      "title": "Hoe nauwkeurig is FlowCast? Voedingen schatten | Feed Flow",
       "intent": "FlowCast-voorspellingen",
       "role": "guide",
       "primaryQueries": [
@@ -8987,8 +8987,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven",
-      "title": "Hoe vaak moet ik kolven? Wat CDC, NHS en AAP zeggen",
-      "intent": "Gids kolven",
+      "title": "Hoe vaak moet ik kolven? Wat de bronnen zeggen | Feed Flow",
+      "intent": "Gids over kolven",
       "role": "guide",
       "primaryQueries": [
         "hoe vaak moet ik kolven",
@@ -9005,8 +9005,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding",
-      "title": "Overstappen op andere flesvoeding: zo doe je het veilig | Feed Flow",
-      "intent": "Gids over overstappen op andere flesvoeding",
+      "title": "Kun je van flesvoeding wisselen? | Feed Flow",
+      "intent": "Gids over wisselen van flesvoeding",
       "role": "guide",
       "primaryQueries": [
         "overstappen op andere flesvoeding",
@@ -9023,8 +9023,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden",
-      "title": "Vitamine D voor baby's: druppels en flesvoeding bijhouden",
-      "intent": "Gids vitamine D bijhouden",
+      "title": "Heeft mijn baby vitamine D-druppels nodig? | Feed Flow",
+      "intent": "Gids over vitamine D bijhouden",
       "role": "guide",
       "primaryQueries": [
         "vitamine D baby druppels",
@@ -9041,8 +9041,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby",
-      "title": "WHO-groeipercentielen baby: gewicht, lengte en hoofd | Feed Flow",
-      "intent": "WHO-gids over groei",
+      "title": "Groeipercentielen baby: gewicht en lengte | Feed Flow",
+      "intent": "Gids over groei",
       "role": "guide",
       "primaryQueries": [
         "groeipercentiel baby betekenis",
@@ -9281,8 +9281,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/waarom-luiers-bijhouden",
-      "title": "Waarom luiers bijhouden? Wat aantallen en kleuren je vertellen",
-      "intent": "Gids luiers bijhouden",
+      "title": "Waarom luiers bijhouden? Aantallen en kleuren | Feed Flow",
+      "intent": "Gids over luiers loggen",
       "role": "guide",
       "primaryQueries": [
         "waarom luiers van baby bijhouden",
@@ -9299,8 +9299,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/slaap-baby-bijhouden",
-      "title": "Moet je de slaap van je baby bijhouden? Wat een logboek laat zien",
-      "intent": "Gids slaap bijhouden",
+      "title": "Moet je de slaap van je baby bijhouden? | Feed Flow",
+      "intent": "Gids over slaap loggen",
       "role": "guide",
       "primaryQueries": [
         "moet ik de slaap van mijn baby bijhouden",
@@ -9317,8 +9317,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/wat-meenemen-naar-de-kinderarts",
-      "title": "Wat neem je mee naar het bezoek aan de kinderarts van je baby?",
-      "intent": "Gids doktersbezoek",
+      "title": "Wat neem je mee naar de kinderarts? | Feed Flow",
+      "intent": "Gids voor het doktersbezoek",
       "role": "guide",
       "primaryQueries": [
         "wat meenemen naar de kinderarts baby",
@@ -9335,8 +9335,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/babylogboek-delen-met-partner",
-      "title": "Een babylogboek delen met je partner of verzorger",
-      "intent": "Gids delen",
+      "title": "Een babylogboek delen met partner of verzorger | Feed Flow",
+      "intent": "Gids over delen",
       "role": "guide",
       "primaryQueries": [
         "babylogboek delen met partner",
@@ -9353,8 +9353,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/baby-bijhouden-zonder-stress",
-      "title": "Je baby bijhouden zonder angst | Feed Flow",
-      "intent": "Gids rustig bijhouden",
+      "title": "Je baby bijhouden zonder de stress | Feed Flow",
+      "intent": "Gids over rustig bijhouden",
       "role": "guide",
       "primaryQueries": [
         "maakt baby bijhouden onrustig",
@@ -9371,8 +9371,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene",
-      "title": "Wat houd je bij in de eerste weken van je pasgeborene (en wat sla je over)",
-      "intent": "Gids pasgeborene bijhouden",
+      "title": "Wat houd je bij in de eerste weken met een pasgeborene? | Feed Flow",
+      "intent": "Gids over bijhouden bij pasgeborenen",
       "role": "guide",
       "primaryQueries": [
         "wat bijhouden pasgeborene",
@@ -9571,8 +9571,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning",
-      "title": "Trygg morsmelkerstatning: tilberedning og oppbevaring | Feed Flow",
-      "intent": "Guide: trygg morsmelkerstatning",
+      "title": "Morsmelkerstatning: tilberedning, oppbevaring og tid | Feed Flow",
+      "intent": "Guide til bruk av morsmelkerstatning",
       "role": "guide",
       "primaryQueries": [
         "hvor lenge kan morsmelkerstatning stå ute",
@@ -9588,8 +9588,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/vekstpersentiler-who",
-      "title": "WHO-persentiler for baby: vekt, høyde og hode | Feed Flow",
-      "intent": "Guide: WHO-vekst",
+      "title": "Vekstpersentiler for baby: vekt og lengde | Feed Flow",
+      "intent": "Guide til vekst",
       "role": "guide",
       "primaryQueries": [
         "hva betyr persentil baby",
@@ -9605,8 +9605,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/allergendagbok",
-      "title": "Allergendagbok for baby: hva du bør notere | Feed Flow",
-      "intent": "Guide: allergener og reaksjoner",
+      "title": "Allergen- og reaksjonsdagbok for baby: hva du noterer | Feed Flow",
+      "intent": "Guide til allergener og reaksjoner",
       "role": "guide",
       "primaryQueries": [
         "allergendagbok baby",
@@ -9622,8 +9622,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/d-vitamin-til-babyer",
-      "title": "D-vitamin til babyer: logg dråper og morsmelkerstatning | Feed Flow",
-      "intent": "Guide: D-vitamin",
+      "title": "Trenger babyen min D-vitamindråper? | Feed Flow",
+      "intent": "Guide til logging av D-vitamin",
       "role": "guide",
       "primaryQueries": [
         "d-vitamin baby",
@@ -9639,8 +9639,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating",
-      "title": "Bør du bruke en app til å logge babyens mating? | Feed Flow",
-      "intent": "Bør du logge måltidene?",
+      "title": "Bør du bruke en app til å logge babyens måltider? | Feed Flow",
+      "intent": "Guide til måltidslogging",
       "role": "guide",
       "primaryQueries": [
         "trenger jeg en app for babyens mating",
@@ -9943,7 +9943,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/farger-pa-babybaesj",
       "title": "Farger på babybæsj: hva hver farge betyr | Feed Flow",
-      "intent": "Guide til babybæsjens farger",
+      "intent": "Guide til farger på babybæsj",
       "role": "guide",
       "primaryQueries": [
         "farge på babybæsj",
@@ -9959,8 +9959,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/spytting-eller-refluks",
-      "title": "Er det normalt at babyen spytter opp? | Feed Flow",
-      "intent": "Guide om spytting og refluks",
+      "title": "Er det normalt at babyen gulper? Gulp eller oppkast | Feed Flow",
+      "intent": "Guide til gulping og refluks",
       "role": "guide",
       "primaryQueries": [
         "er det normalt at babyen spytter opp",
@@ -9995,7 +9995,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/klyngemating",
-      "title": "Hva er klyngemating? Hvor lenge varer det? | Feed Flow",
+      "title": "Hva er klyngemating? Dette sier kildene | Feed Flow",
       "intent": "Guide til klyngemating",
       "role": "guide",
       "primaryQueries": [
@@ -10013,7 +10013,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning",
-      "title": "Kombinere amming og morsmelkerstatning | Feed Flow",
+      "title": "Kombinert mating: morsmelk og morsmelkerstatning | Feed Flow",
       "intent": "Guide til kombinert mating",
       "role": "guide",
       "primaryQueries": [
@@ -10030,8 +10030,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast",
-      "title": "Hvor treffsikker er FlowCast? Hva gjør en prognose pålitelig",
-      "intent": "FlowCast-prognoser",
+      "title": "Hvor treffsikker er FlowCast? Anslag for måltider | Feed Flow",
+      "intent": "Prognoser fra FlowCast",
       "role": "guide",
       "primaryQueries": [
         "hvor treffsikker er flowcast",
@@ -10048,7 +10048,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/hvor-lenge-skal-babyen-die",
       "title": "Hvor lenge bør en nyfødt die på hver side? | Feed Flow",
-      "intent": "Guide til ammelengde",
+      "intent": "Guide til lengden på ammingen",
       "role": "guide",
       "primaryQueries": [
         "hvor lenge skal babyen die",
@@ -10064,8 +10064,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/vate-og-skitne-bleier",
-      "title": "Hvor mange våte bleier bør en nyfødt ha? | Feed Flow",
-      "intent": "Guide: våte og skitne bleier",
+      "title": "Hvor mange våte bleier skal en nyfødt ha? | Feed Flow",
+      "intent": "Guide til våte og skitne bleier",
       "role": "guide",
       "primaryQueries": [
         "hvor mange våte bleier skal en nyfødt ha",
@@ -10082,7 +10082,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/hvor-mye-sover-babyer",
       "title": "Hvor mye sover babyer? Timer etter alder | Feed Flow",
-      "intent": "Guide: babysøvn",
+      "intent": "Guide til babysøvn",
       "role": "guide",
       "primaryQueries": [
         "hvor mye sover en baby",
@@ -10098,8 +10098,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder",
-      "title": "Hvor mye morsmelkerstatning trenger en baby? | Feed Flow",
-      "intent": "Guide: mengder morsmelkerstatning",
+      "title": "Hvor mye morsmelkerstatning? Mengder etter alder | Feed Flow",
+      "intent": "Guide til mengder morsmelkerstatning",
       "role": "guide",
       "primaryQueries": [
         "hvor mye morsmelkerstatning skal en baby ha",
@@ -10115,7 +10115,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hvor-ofte-pumpe",
-      "title": "Hvor ofte bør jeg pumpe? Det sier CDC, NHS og AAP | Feed Flow",
+      "title": "Hvor ofte bør jeg pumpe? Dette sier kildene | Feed Flow",
       "intent": "Guide til pumping",
       "role": "guide",
       "primaryQueries": [
@@ -10132,8 +10132,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/introdusere-allergener",
-      "title": "Når bør du gi allergener som peanøtt og egg? | Feed Flow",
-      "intent": "Guide til allergener",
+      "title": "Når kan babyen få allergener som peanøtt og egg? | Feed Flow",
+      "intent": "Guide til å introdusere allergener",
       "role": "guide",
       "primaryQueries": [
         "når kan baby få peanøtt og egg",
@@ -10150,7 +10150,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/spiser-babyen-nok",
       "title": "Får babyen min nok mat? Tegn du kan se etter | Feed Flow",
-      "intent": "Guide til tegn på at babyen spiser nok",
+      "intent": "Guide til tegn på nok mat",
       "role": "guide",
       "primaryQueries": [
         "spiser babyen min nok",
@@ -10166,8 +10166,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise",
-      "title": "Hvor ofte skal en nyfødt spise? Mating etter alder | Feed Flow",
-      "intent": "Guide til mating av nyfødt",
+      "title": "Hvor ofte skal en nyfødt spise? Måltider etter alder | Feed Flow",
+      "intent": "Guide til mating av nyfødte",
       "role": "guide",
       "primaryQueries": [
         "hvor ofte skal en nyfødt spise",
@@ -10199,7 +10199,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating",
-      "title": "Skal du vekke en baby som sover for å mate? | Feed Flow",
+      "title": "Bør du vekke en sovende baby for å gi mat? | Feed Flow",
       "intent": "Guide til nattmating",
       "role": "guide",
       "primaryQueries": [
@@ -10234,7 +10234,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning",
-      "title": "Slik bytter du morsmelkerstatning trygt | Feed Flow",
+      "title": "Kan du bytte morsmelkerstatning? | Feed Flow",
       "intent": "Guide til å bytte morsmelkerstatning",
       "role": "guide",
       "primaryQueries": [
@@ -10251,7 +10251,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/vann-til-babyer",
       "title": "Når kan babyer drikke vann? | Feed Flow",
-      "intent": "Guide: vann til babyer",
+      "intent": "Guide til vann for babyer",
       "role": "guide",
       "primaryQueries": [
         "når kan babyer drikke vann",
@@ -10267,8 +10267,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hvorfor-logge-babyens-bleier",
-      "title": "Hvorfor logge babyens bleier? Hva antall og farger forteller",
-      "intent": "Guide: bleielogging",
+      "title": "Hvorfor logge babyens bleier? Antall og farger | Feed Flow",
+      "intent": "Guide til bleielogging",
       "role": "guide",
       "primaryQueries": [
         "hvorfor logge babyens bleier",
@@ -10285,8 +10285,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/bor-du-logge-babyens-sovn",
-      "title": "Bør du logge babyens søvn? Hva en logg viser",
-      "intent": "Guide: søvnlogging",
+      "title": "Bør du logge babyens søvn? | Feed Flow",
+      "intent": "Guide til søvnlogging",
       "role": "guide",
       "primaryQueries": [
         "bør jeg logge babyens søvn",
@@ -10303,8 +10303,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hva-ta-med-til-barnelegen",
-      "title": "Hva du bør ta med til babyens time hos barnelegen",
-      "intent": "Guide: legetime",
+      "title": "Hva du bør ta med til barnelegen | Feed Flow",
+      "intent": "Guide til legetimen",
       "role": "guide",
       "primaryQueries": [
         "hva ta med til barnelegen baby",
@@ -10321,8 +10321,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/dele-babyloggen-med-partner",
-      "title": "Dele babyloggen med partneren eller omsorgspersonen din",
-      "intent": "Guide: deling",
+      "title": "Del babyloggen med partner eller omsorgsperson | Feed Flow",
+      "intent": "Guide til deling",
       "role": "guide",
       "primaryQueries": [
         "dele babyens matlogg med partner",
@@ -10340,7 +10340,7 @@
     {
       "url": "https://tryfeedflow.app/no/guider/logge-baby-uten-bekymring",
       "title": "Logge babyen uten bekymring | Feed Flow",
-      "intent": "Guide: rolig logging",
+      "intent": "Guide til rolig logging",
       "role": "guide",
       "primaryQueries": [
         "gir logging av babyens mating bekymring",
@@ -10357,8 +10357,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/guider/hva-logge-nyfodt-forste-ukene",
-      "title": "Hva du bør logge de første ukene med en nyfødt (og hva du kan hoppe over)",
-      "intent": "Guide: logging av nyfødte",
+      "title": "Hva du bør logge de første ukene med en nyfødt | Feed Flow",
+      "intent": "Guide til logging av nyfødte",
       "role": "guide",
       "primaryQueries": [
         "hva bør man logge for en nyfødt",
@@ -10559,8 +10559,8 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/modermaelkserstatning-sikkerhed",
-      "title": "Sikker modermælkserstatning: tilberedning og tid | Feed Flow",
-      "intent": "Guide til sikker modermælkserstatning",
+      "title": "Hvor længe må en flaske med erstatning stå fremme? | Feed Flow",
+      "intent": "Guide til tilberedning af modermælkserstatning",
       "role": "guide",
       "primaryQueries": [
         "hvor længe kan en flaske stå fremme",
@@ -10576,8 +10576,8 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/who-vaekstpercentiler",
-      "title": "WHO-percentiler for babyer: vægt, højde og hoved | Feed Flow",
-      "intent": "Guide til WHO-vækst",
+      "title": "Babys vækstpercentiler: vægt og længde | Feed Flow",
+      "intent": "Guide til vækst",
       "role": "guide",
       "primaryQueries": [
         "hvad betyder percentil baby",
@@ -10593,7 +10593,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/allergen-og-reaktionsdagbog",
-      "title": "Allergen- og reaktionsdagbog for baby: hvad du skriver ned | Feed Flow",
+      "title": "Allergen- og reaktionsdagbog: hvad du skal notere | Feed Flow",
       "intent": "Guide til allergener og reaktioner",
       "role": "guide",
       "primaryQueries": [
@@ -10610,7 +10610,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/d-vitamin-til-babyer",
-      "title": "D-vitamin til babyer: følg dråber og modermælkserstatning | Feed Flow",
+      "title": "Har min baby brug for D-vitamindråber? | Feed Flow",
       "intent": "Guide til D-vitamin",
       "role": "guide",
       "primaryQueries": [
@@ -10627,8 +10627,8 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/skal-du-bruge-en-fodringstracker",
-      "title": "Skal du bruge en babytracker til måltider? Et ærligt svar | Feed Flow",
-      "intent": "Skal du følge måltiderne?",
+      "title": "Skal du bruge en babytracker til måltider? | Feed Flow",
+      "intent": "Guide til babytrackere",
       "role": "guide",
       "primaryQueries": [
         "skal jeg bruge en babytracker",
@@ -10947,7 +10947,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/gylp-og-refluks",
-      "title": "Er det normalt, at babyen gylper? Refluks og advarselstegn | Feed Flow",
+      "title": "Er det normalt, at babyen gylper? Gylp og opkast | Feed Flow",
       "intent": "Guide til gylp og refluks",
       "role": "guide",
       "primaryQueries": [
@@ -10981,7 +10981,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/cluster-feeding",
-      "title": "Hvad er klyngeamning, og hvor længe varer det? | Feed Flow",
+      "title": "Hvad er klyngeamning? Hvad kilderne siger | Feed Flow",
       "intent": "Guide til klyngeamning",
       "role": "guide",
       "primaryQueries": [
@@ -11015,7 +11015,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvor-praecis-er-flowcast",
-      "title": "Hvor præcis er FlowCast? Hvad gør en prognose pålidelig | Feed Flow",
+      "title": "Hvor præcis er FlowCast? Skøn over måltider | Feed Flow",
       "intent": "FlowCast-prognoser",
       "role": "guide",
       "primaryQueries": [
@@ -11032,7 +11032,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvor-laenge-skal-en-baby-amme",
-      "title": "Hvor længe skal en nyfødt die på hver side? | Feed Flow",
+      "title": "Hvor længe skal en nyfødt die ved hvert bryst? | Feed Flow",
       "intent": "Guide til amningens længde",
       "role": "guide",
       "primaryQueries": [
@@ -11100,7 +11100,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvor-ofte-skal-jeg-pumpe",
-      "title": "Hvor ofte skal jeg pumpe? Hvad CDC, NHS og AAP siger | Feed Flow",
+      "title": "Hvor ofte skal jeg pumpe? Hvad kilderne siger | Feed Flow",
       "intent": "Guide til pumpning",
       "role": "guide",
       "primaryQueries": [
@@ -11219,7 +11219,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/skift-af-modermaelkserstatning",
-      "title": "Sådan skifter du babys modermælkserstatning sikkert | Feed Flow",
+      "title": "Kan du skifte babys modermælkserstatning? | Feed Flow",
       "intent": "Guide til skift af modermælkserstatning",
       "role": "guide",
       "primaryQueries": [
@@ -11253,7 +11253,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvorfor-logge-babys-bleer",
-      "title": "Hvorfor logge din babys bleer? Hvad antal og farver fortæller",
+      "title": "Hvorfor logge babys bleer? Antal og farver | Feed Flow",
       "intent": "Guide til blelogning",
       "role": "guide",
       "primaryQueries": [
@@ -11271,7 +11271,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/skal-du-logge-babys-soevn",
-      "title": "Skal du logge din babys søvn? Hvad en log viser",
+      "title": "Skal du logge din babys søvn? | Feed Flow",
       "intent": "Guide til søvnlogning",
       "role": "guide",
       "primaryQueries": [
@@ -11289,7 +11289,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-have-med-til-boernelaegen",
-      "title": "Hvad du skal have med til din babys besøg hos børnelægen",
+      "title": "Hvad skal du have med til børnelægen? | Feed Flow",
       "intent": "Guide til lægebesøget",
       "role": "guide",
       "primaryQueries": [
@@ -11307,7 +11307,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/del-babyens-log-med-din-partner",
-      "title": "Del babyens log med din partner eller omsorgsperson",
+      "title": "Del babyens log med partner eller omsorgsperson | Feed Flow",
       "intent": "Guide til deling",
       "role": "guide",
       "primaryQueries": [
@@ -11343,7 +11343,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-logge-de-foerste-uger",
-      "title": "Hvad du skal logge de første uger med en nyfødt (og hvad du kan springe over)",
+      "title": "Hvad skal du logge de første uger med en nyfødt? | Feed Flow",
       "intent": "Guide til logning af nyfødte",
       "role": "guide",
       "primaryQueries": [
@@ -11538,7 +11538,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle",
-      "title": "Milloin vauvalle voi antaa maapähkinää ja kananmunaa | Feed Flow",
+      "title": "Milloin vauvalle annetaan maapähkinää ja kananmunaa? | Feed Flow",
       "intent": "Opas allergeenien aloittamiseen",
       "role": "guide",
       "primaryQueries": [
@@ -11556,8 +11556,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus",
-      "title": "Korvikkeen turvallisuus: valmistus, säilytys ja pullon ajastin",
-      "intent": "Korvikkeen turvallisuusopas",
+      "title": "Korvikkeen valmistus, säilytys ja ajastin | Feed Flow",
+      "intent": "Korvikkeen valmistus ja säilytys",
       "role": "guide",
       "primaryQueries": [
         "kuinka kauan korvike säilyy",
@@ -11574,7 +11574,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on",
-      "title": "Kuinka tarkka FlowCast on? Mikä tekee syöttöennusteesta luotettavan",
+      "title": "Kuinka tarkka FlowCast on? Syöttöarviot | Feed Flow",
       "intent": "FlowCast-ennusteet",
       "role": "guide",
       "primaryQueries": [
@@ -11628,7 +11628,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu",
-      "title": "Paljonko vauvat nukkuvat? Unen määrä iän mukaan | Feed Flow",
+      "title": "Kuinka paljon vauvat nukkuvat? Tunnit iän mukaan | Feed Flow",
       "intent": "Vauvan uniopas",
       "role": "guide",
       "primaryQueries": [
@@ -11664,7 +11664,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin",
-      "title": "Mitä on pullonsyöttö vauvan tahtiin? Näin se tehdään | Feed Flow",
+      "title": "Mitä on pullonsyöttö vauvan tahtiin? | Feed Flow",
       "intent": "Opas pullonsyöttöön vauvan tahtiin",
       "role": "guide",
       "primaryQueries": [
@@ -11700,7 +11700,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi",
-      "title": "Syökö vauva tarpeeksi? Merkit, joita kannattaa seurata | Feed Flow",
+      "title": "Syökö vauvani tarpeeksi? Merkit, joita seurata | Feed Flow",
       "intent": "Opas syömisen merkeistä",
       "role": "guide",
       "primaryQueries": [
@@ -11718,7 +11718,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva",
-      "title": "Mitä on tiheä imetys? Kuinka kauan se kestää | Feed Flow",
+      "title": "Mitä on tiheä imetys? Mitä lähteet sanovat | Feed Flow",
       "intent": "Tiheän imetyksen opas",
       "role": "guide",
       "primaryQueries": [
@@ -11736,7 +11736,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali",
-      "title": "Kuinka usein vastasyntynyt syö? Syöttö iän mukaan | Feed Flow",
+      "title": "Kuinka usein vastasyntyneen pitäisi syödä? | Feed Flow",
       "intent": "Vastasyntyneen syöttöopas",
       "role": "guide",
       "primaryQueries": [
@@ -11995,7 +11995,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja",
-      "title": "Vauvan allergia- ja reaktiopäiväkirja: mitä kirjata",
+      "title": "Vauvan allergeeni- ja reaktiopäiväkirja | Feed Flow",
       "intent": "Allergeeni- ja reaktio-opas",
       "role": "guide",
       "primaryQueries": [
@@ -12013,7 +12013,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari",
-      "title": "Vauvan kakan väritaulukko: mitä kukin väri tarkoittaa | Feed Flow",
+      "title": "Vauvan kakan väritaulukko: mitä värit tarkoittavat | Feed Flow",
       "intent": "Vauvan kakan värien opas",
       "role": "guide",
       "primaryQueries": [
@@ -12031,8 +12031,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi",
-      "title": "Onko vauvan pulauttelu normaalia? Refluksi ja röyhtäytys | Feed Flow",
-      "intent": "Pulauttelu ja refluksi -opas",
+      "title": "Onko vauvan pulauttelu normaalia? Pulauttelu ja oksentelu | Feed Flow",
+      "intent": "Pulauttelun ja refluksin opas",
       "role": "guide",
       "primaryQueries": [
         "vauva pulauttelee paljon",
@@ -12050,12 +12050,12 @@
     {
       "url": "https://tryfeedflow.app/fi/oppaat/imetys-ja-korvike-yhdessa",
       "title": "Yhdistelmäruokinta: äidinmaito ja korvike | Feed Flow",
-      "intent": "Yhdistetyn ruokinnan opas",
+      "intent": "Yhdistelmäruokinnan opas",
       "role": "guide",
       "primaryQueries": [
         "imetys ja korvike yhdessä",
         "yhdistelmäruokinta vauva",
-        "yhdistelmäruokinta vauva",
+        "osittaisimetys",
         "miten aloittaa korvike imetyksen rinnalla",
         "vähentääkö korvike maidoneritystä"
       ],
@@ -12067,8 +12067,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee",
-      "title": "Kuinka kauan vastasyntynyt imee per puoli? | Feed Flow",
-      "intent": "Imetyksen kesto -opas",
+      "title": "Kuinka kauan vastasyntynyt imee kummaltakin puolelta? | Feed Flow",
+      "intent": "Imetyksen keston opas",
       "role": "guide",
       "primaryQueries": [
         "kuinka kauan vauva imee kerrallaan",
@@ -12085,8 +12085,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara",
-      "title": "Montako märkää vaippaa vastasyntyneellä on? | Feed Flow",
-      "intent": "Märkien ja kakkavaippojen opas",
+      "title": "Montako märkää vaippaa vastasyntyneellä pitäisi olla? | Feed Flow",
+      "intent": "Märkien vaippojen ja kakkavaippojen opas",
       "role": "guide",
       "primaryQueries": [
         "montako märkää vaippaa vastasyntyneellä",
@@ -12103,7 +12103,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata",
-      "title": "Kuinka usein pitäisi pumpata? CDC, NHS ja AAP | Feed Flow",
+      "title": "Kuinka usein pitäisi pumpata? Mitä lähteet sanovat | Feed Flow",
       "intent": "Pumppausopas",
       "role": "guide",
       "primaryQueries": [
@@ -12121,8 +12121,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja",
-      "title": "Kannattaako käyttää vauvan syöttöseurantaa? Rehellinen vastaus",
-      "intent": "Kannattaako seurata syöttöjä?",
+      "title": "Kannattaako käyttää vauvan syöttöseurantaa? | Feed Flow",
+      "intent": "Syöttöseurannan opas",
       "role": "guide",
       "primaryQueries": [
         "kannattaako käyttää vauvan syöttöseurantaa",
@@ -12157,7 +12157,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen",
-      "title": "Vauvan korvikkeen vaihtaminen turvallisesti | Feed Flow",
+      "title": "Voiko vauvan korviketta vaihtaa? | Feed Flow",
       "intent": "Korvikkeen vaihtamisen opas",
       "role": "guide",
       "primaryQueries": [
@@ -12175,7 +12175,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle",
-      "title": "D-vitamiini vauvalle: seuraa tippoja ja korvikkeen määrää",
+      "title": "Tarvitseeko vauvani D-vitamiinitippoja? | Feed Flow",
       "intent": "D-vitamiinin seurantaopas",
       "role": "guide",
       "primaryQueries": [
@@ -12193,8 +12193,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit",
-      "title": "WHO:n vauvan kasvupersentiilit: paino, pituus ja pää",
-      "intent": "WHO:n kasvuopas",
+      "title": "Vauvan kasvupersentiilit: paino ja pituus | Feed Flow",
+      "intent": "Kasvuopas",
       "role": "guide",
       "primaryQueries": [
         "vauvan painopersentiili mitä tarkoittaa",
@@ -12283,7 +12283,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/miksi-seurata-vauvan-vaippoja",
-      "title": "Miksi seurata vauvan vaippoja? Mitä määrät ja värit kertovat",
+      "title": "Miksi kirjata vauvan vaipat? Määrät ja värit | Feed Flow",
       "intent": "Vaippakirjauksen opas",
       "role": "guide",
       "primaryQueries": [
@@ -12301,7 +12301,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-vauvan-unta",
-      "title": "Kannattaako vauvan unta seurata? Mitä kirjaus näyttää",
+      "title": "Kannattaako vauvan unta seurata? | Feed Flow",
       "intent": "Unikirjauksen opas",
       "role": "guide",
       "primaryQueries": [
@@ -12319,7 +12319,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/mita-ottaa-mukaan-lastenlaakarille",
-      "title": "Mitä ottaa mukaan vauvan käynnille lastenlääkärillä",
+      "title": "Mitä ottaa mukaan vauvan lastenlääkärikäynnille | Feed Flow",
       "intent": "Lääkärikäynnin opas",
       "role": "guide",
       "primaryQueries": [
@@ -12337,7 +12337,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa",
-      "title": "Vauvan lokin jakaminen kumppanin tai hoitajan kanssa",
+      "title": "Vauvan kirjausten jakaminen kumppanin tai hoitajan kanssa | Feed Flow",
       "intent": "Jakamisen opas",
       "role": "guide",
       "primaryQueries": [
@@ -12373,7 +12373,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina",
-      "title": "Mitä seurata vastasyntyneen ensimmäisinä viikkoina (ja mitä jättää väliin)",
+      "title": "Mitä seurata vastasyntyneen ensimmäisinä viikkoina | Feed Flow",
       "intent": "Vastasyntyneen seurannan opas",
       "role": "guide",
       "primaryQueries": [

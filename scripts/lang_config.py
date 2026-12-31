@@ -11,8 +11,9 @@ and add the code to i18n.LANGS. Everything a page needs that is not its own text
   nav, menu_groups  header: the short desktop bar and the grouped hamburger menu. "{en}" = the English twin of the page
   footer_headings   the four column titles; footer_map = {English path: (translated path, label)}; footer_labels = {English label: label}
   footer_social     (nav label, "Feed Flow on" replacement, Reddit label)
-  guide_meta        (updated line, read-time line with {n}, sources line) under a guide's title
+  guide_meta        (read-time line with {n}, sources line) under a guide's title, as English shows them: no month that ages
   crumb_guides, crumb_compare   breadcrumb labels
+  h1_breaks         optional: {word: the same word with a soft hyphen} for a word too long for a phone heading (widest: 350 px at 38 px type)
   months, date      how a date is written ("{day} de {month} de {year}"); months come from content/i18n/<lang>.json
   guides            the guides index page: slug + copy; it lists every translated guide
   compare_slug      slug of the translated /compare hub (the other compare pages hang under it)
@@ -50,7 +51,7 @@ CONFIG = {
         },
         "footer_labels": {},
         "footer_social": ("Feed Flow en redes sociales", "Feed Flow en ", "Feed Flow Parents en Reddit"),
-        "guide_meta": ("Actualizado en noviembre de 2026", "{n} min de lectura", "Cada dato enlaza a su fuente"),
+        "guide_meta": ("{n} min de lectura", "Todas las fuentes están en esta página"),
         "crumb_guides": "Guías", "crumb_compare": "Comparar apps",
         "date": "{day} de {month} de {year}",
         "guides": {
@@ -132,7 +133,7 @@ CONFIG = {
                     '/resources': ('/de/ratgeber', 'Ratgeber')},
      'footer_labels': {},
      'footer_social': ('Feed Flow in den sozialen Medien', 'Feed Flow auf ', 'Feed Flow Parents auf Reddit'),
-     'guide_meta': ('Aktualisiert im November 2026', '{n} Min. Lesezeit', 'Jede Zahl verlinkt auf ihre Quelle'),
+     'guide_meta': ('{n} Min. Lesezeit', 'Alle Quellen stehen auf dieser Seite'),
      'crumb_guides': 'Ratgeber',
      'crumb_compare': 'Apps vergleichen',
      'date': '{day}. {month} {year}',
@@ -185,7 +186,7 @@ CONFIG = {
         },
         "footer_labels": {},
         "footer_social": ("Feed Flow sur les réseaux sociaux", "Feed Flow sur ", "Feed Flow Parents sur Reddit"),
-        "guide_meta": ("Mis à jour en novembre 2026", "{n} min de lecture", "Chaque chiffre renvoie à sa source"),
+        "guide_meta": ("{n} min de lecture", "Toutes les sources sont indiquées sur cette page"),
         "crumb_guides": "Guides", "crumb_compare": "Comparer les applis",
         "date": "{day} {month} {year}",
         "guides": {
@@ -217,7 +218,7 @@ CONFIG = {
         "footer_map": {"/formula-feeding": ["/pl/karmienie-mlekiem-modyfikowanym", "Mleko modyfikowane i butelki"], "/breastfeeding-pumping": ["/pl/karmienie-piersia-i-odciaganie", "Karmienie piersią i odciąganie"], "/solids-allergens": ["/pl/pokarmy-stale-i-alergeny", "Pokarmy stałe i alergeny"], "/growth-development": ["/pl/wzrost-i-rozwoj-dziecka", "Wzrost i rozwój"], "/baby-health": ["/pl/zdrowie-dziecka", "Zdrowie dziecka"], "/baby-report": ["/pl/raport-dziecka", "Raport dziecka"], "/compare": ["/pl/porownanie", "Porównanie aplikacji"], "/questions": ["/pl/pytania-i-odpowiedzi", "Pytania i odpowiedzi"]},
         "footer_labels": {},
         "footer_social": ["Feed Flow w mediach społecznościowych", "Feed Flow na ", "Feed Flow Parents na Reddicie"],
-        "guide_meta": ["Zaktualizowano w listopadzie 2026", "{n} min czytania", "Każda liczba prowadzi do źródła"],
+        "guide_meta": ("{n} min czytania", "Wszystkie źródła są podane na tej stronie"),
         "crumb_guides": "Poradniki", "crumb_compare": "Porównanie aplikacji",
         "date": "{day} {month} {year}",
         "guides": {"slug": "pl/poradniki", "label": "Poradniki", "title": "Poradniki o karmieniu dziecka | Feed Flow", "description": "Jasne poradniki o karmieniu piersią, mleku modyfikowanym, butelce, pokarmach stałych i alergenach, z linkami do źródeł zdrowotnych i liczbami wyjaśnionymi krok po kroku.", "eyebrow": "Poradniki po polsku", "h1": "Poradniki o karmieniu dziecka", "intro": "Krótkie odpowiedzi na pytania przy każdym karmieniu, a przy każdej liczbie oficjalne źródło.", "image": "/screens/nordic/pl-03-360.webp", "srcset": "/screens/nordic/pl-03-360.webp 1x, /screens/nordic/pl-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow po polsku: karmienia, sen, pieluszki i zdrowie, z jednego menu.", "related": [["/pl", "Feed Flow po polsku"]], "card_tag": "Poradniki", "card_title": "Poradniki o karmieniu dziecka", "card_text": "Krótkie odpowiedzi na pytania przy każdym karmieniu, a przy każdej liczbie oficjalne źródło.", "tool_label": "Narzędzie", "queries": ["poradniki karmienie niemowlaka", "poradnik karmienie piersią i mlekiem modyfikowanym", "karmienie dziecka poradnik"]},
@@ -285,7 +286,7 @@ CONFIG = {
                     '/resources': ('/pt/guias', 'Guias')},
      'footer_labels': {},
      'footer_social': ('Feed Flow nas redes sociais', 'Feed Flow no ', 'Feed Flow Parents no Reddit'),
-     'guide_meta': ('Atualizado em novembro de 2026', '{n} min de leitura', 'Cada dado leva à sua fonte'),
+     'guide_meta': ('{n} min de leitura', 'Todas as fontes estão nesta página'),
      'crumb_guides': 'Guias',
      'crumb_compare': 'Comparar apps',
      'date': '{day} de {month} de {year}',
@@ -371,7 +372,7 @@ CONFIG = {
                     '/resources': ('/it/guide', 'Guide')},
      'footer_labels': {},
      'footer_social': ('Feed Flow sui social', 'Feed Flow su ', 'Feed Flow Parents su Reddit'),
-     'guide_meta': ('Aggiornato a novembre 2026', '{n} min di lettura', 'Ogni dato rimanda alla sua fonte'),
+     'guide_meta': ('{n} min di lettura', 'Tutte le fonti sono elencate in questa pagina'),
      'crumb_guides': 'Guide',
      'crumb_compare': 'Confronta le app',
      'date': '{day} {month} {year}',
@@ -408,7 +409,7 @@ CONFIG = {
         "footer_map": {"/formula-feeding": ["/sv/matning-med-ersattning", "Ersättning och flaskor"], "/breastfeeding-pumping": ["/sv/amning-och-pumpning", "Amning och pumpning"], "/solids-allergens": ["/sv/fast-foda-och-allergener", "Fast föda och allergener"], "/growth-development": ["/sv/tillvaxt-och-utveckling", "Tillväxt och utveckling"], "/baby-health": ["/sv/bebisens-halsa", "Bebisens hälsa"], "/baby-report": ["/sv/bebisrapport", "Bebisrapport"], "/compare": ["/sv/jamfor", "Jämför appar"], "/questions": ["/sv/vanliga-fragor", "Vanliga frågor"]},
         "footer_labels": {},
         "footer_social": ["Feed Flow i sociala medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
-        "guide_meta": ["Uppdaterad i november 2026", "{n} min läsning", "Varje siffra länkar till sin källa"],
+        "guide_meta": ("{n} min läsning", "Alla källor finns listade på den här sidan"),
         "crumb_guides": "Guider", "crumb_compare": "Jämför appar",
         "date": "{day} {month} {year}",
         "guides": {"slug": "sv/guider", "label": "Guider", "title": "Guider om att mata din bebis | Feed Flow", "description": "Tydliga guider om amning, ersättning, flaska, fast föda och allergener, med länkar till hälsokällorna och siffrorna förklarade steg för steg.", "eyebrow": "Guider på svenska", "h1": "Guider om att mata din bebis", "intro": "Korta svar på frågorna vid varje måltid, med den officiella källan bredvid varje siffra.", "image": "/screens/nordic/sv-03-360.webp", "srcset": "/screens/nordic/sv-03-360.webp 1x, /screens/nordic/sv-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på svenska: måltider, sömn, blöjor och hälsa, från en enda meny.", "related": [["/sv", "Feed Flow på svenska"]], "card_tag": "Guider", "card_title": "Guider om att mata din bebis", "card_text": "Korta svar på frågorna vid varje måltid, med den officiella källan bredvid varje siffra.", "tool_label": "Verktyg", "queries": ["guider om bebis matning", "guide amning och ersättning", "mata bebis guide"]},
@@ -475,7 +476,7 @@ CONFIG = {
                     '/resources': ('/nl/gidsen', 'Gidsen')},
      'footer_labels': {},
      'footer_social': ('Feed Flow op social media', 'Feed Flow op ', 'Feed Flow Parents op Reddit'),
-     'guide_meta': ('Bijgewerkt in november 2026', '{n} min leestijd', 'Elk cijfer verwijst naar de bron'),
+     'guide_meta': ('{n} min leestijd', 'Alle bronnen staan op deze pagina'),
      'crumb_guides': 'Gidsen',
      'crumb_compare': 'Apps vergelijken',
      'date': '{day} {month} {year}',
@@ -512,7 +513,7 @@ CONFIG = {
         "footer_map": {"/formula-feeding": ["/no/morsmelkerstatning", "Morsmelkerstatning og flaske"], "/breastfeeding-pumping": ["/no/amming-og-pumping", "Amming og pumping"], "/solids-allergens": ["/no/fast-fode-og-allergener", "Fast føde og allergener"], "/growth-development": ["/no/vekst-og-utvikling", "Vekst og utvikling"], "/baby-health": ["/no/babyhelse", "Babyhelse"], "/baby-report": ["/no/babyrapport", "Babyrapport"], "/compare": ["/no/sammenlign", "Sammenlign apper"], "/questions": ["/no/sporsmal-og-svar", "Spørsmål og svar"]},
         "footer_labels": {},
         "footer_social": ["Feed Flow i sosiale medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
-        "guide_meta": ["Oppdatert i november 2026", "{n} min lesing", "Hvert tall lenker til kilden"],
+        "guide_meta": ("{n} min lesing", "Alle kilder står på denne siden"),
         "crumb_guides": "Guider", "crumb_compare": "Sammenlign apper",
         "date": "{day}. {month} {year}",
         "guides": {"slug": "no/guider", "label": "Guider", "title": "Guider om å gi babyen mat | Feed Flow", "description": "Tydelige guider om amming, morsmelkerstatning, flaske, fast føde og allergener, med lenker til helsekildene og tallene forklart steg for steg.", "eyebrow": "Guider på norsk", "h1": "Guider om å gi babyen mat", "intro": "Korte svar på spørsmålene ved hvert måltid, med den offisielle kilden ved siden av hvert tall.", "image": "/screens/nordic/no-03-360.webp", "srcset": "/screens/nordic/no-03-360.webp 1x, /screens/nordic/no-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på norsk: måltider, søvn, bleier og helse, fra én meny.", "related": [["/no", "Feed Flow på norsk"]], "card_tag": "Guider", "card_title": "Guider om å gi babyen mat", "card_text": "Korte svar på spørsmålene ved hvert måltid, med den offisielle kilden ved siden av hvert tall.", "tool_label": "Verktøy", "queries": ["guider om babymating", "guide amming og morsmelkerstatning", "mating av baby guide"]},
@@ -532,8 +533,9 @@ CONFIG = {
         "footer_map": {"/formula-feeding": ["/da/modermaelkserstatning-flaskemaltider", "Modermælkserstatning og flasker"], "/breastfeeding-pumping": ["/da/amning-og-pumpning", "Amning og pumpning"], "/solids-allergens": ["/da/fast-foede-og-allergener", "Fast føde og allergener"], "/growth-development": ["/da/vaekst-og-udvikling", "Vækst og udvikling"], "/baby-health": ["/da/babys-helbred", "Babys helbred"], "/baby-report": ["/da/babyrapport", "Babyrapport"], "/compare": ["/da/sammenlign", "Sammenlign apps"], "/questions": ["/da/sporgsmal-og-svar", "Spørgsmål og svar"]},
         "footer_labels": {},
         "footer_social": ["Feed Flow på sociale medier", "Feed Flow på ", "Feed Flow Parents på Reddit"],
-        "guide_meta": ["Opdateret i november 2026", "{n} min læsning", "Hvert tal linker til sin kilde"],
+        "guide_meta": ("{n} min læsning", "Alle kilder står på denne side"),
         "crumb_guides": "Guider", "crumb_compare": "Sammenlign apps",
+        "h1_breaks": {"modermælkserstatning": "modermælks\u00aderstatning"},
         "date": "{day}. {month} {year}",
         "guides": {"slug": "da/guider", "label": "Guider", "title": "Guider om at give din baby mad | Feed Flow", "description": "Tydelige guider om amning, modermælkserstatning, flaske, fast føde og allergener, med links til sundhedskilderne og tallene forklaret trin for trin.", "eyebrow": "Guider på dansk", "h1": "Guider om at give din baby mad", "intro": "Korte svar på spørgsmålene ved hvert måltid, med den officielle kilde ved siden af hvert tal.", "image": "/screens/nordic/da-03-360.webp", "srcset": "/screens/nordic/da-03-360.webp 1x, /screens/nordic/da-03-720.webp 2x", "width": 360, "height": 780, "alt": "Feed Flow på dansk: måltider, søvn, bleer og helbred, fra én menu.", "related": [["/da", "Feed Flow på dansk"]], "card_tag": "Guider", "card_title": "Guider om at give din baby mad", "card_text": "Korte svar på spørgsmålene ved hvert måltid, med den officielle kilde ved siden af hvert tal.", "tool_label": "Værktøj", "queries": ["guider om babyfodring", "guide amning og modermælkserstatning", "fodring af baby guide"]},
         "compare_slug": "da/sammenlign",
@@ -599,7 +601,8 @@ CONFIG = {
                     '/resources': ('/fi/oppaat', 'Oppaat')},
      'footer_labels': {},
      'footer_social': ('Feed Flow sosiaalisessa mediassa', 'Feed Flow ', 'Feed Flow Parents Redditissä'),
-     'guide_meta': ('Päivitetty marraskuussa 2026', 'Lukuaika {n} min', 'Jokainen luku linkittyy lähteeseensä'),
+     'guide_meta': ('Lukuaika {n} min', 'Kaikki lähteet luetellaan tällä sivulla'),
+     'h1_breaks': {'lastenlääkärikäynnille': 'lastenlääkäri\u00adkäynnille'},
      'crumb_guides': 'Oppaat',
      'crumb_compare': 'Vertaile sovelluksia',
      'date': '{day}. {month} {year}',

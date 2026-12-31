@@ -128,6 +128,11 @@ def auto_hero(pages_en):
             page["hero_alt"] = page.get("hero_alt") or alts.get(page["slug"].split("/", 1)[1], {}).get("en", "")
 
 
+def live_faqs(original):
+    """The questions the English page shows: a page's "en_only" list replaces its older base list."""
+    return (original.get("en_only") or {}).get("faqs", original["faqs"])
+
+
 def _items(lang, by_slug, qa):
     """The pages translated in content/i18n/<lang>.json, validated against their English source."""
     import knowledge_pages
@@ -137,8 +142,8 @@ def _items(lang, by_slug, qa):
         original = by_slug.get(en_slug)
         if original is None:
             sys.exit(f"i18n[{lang}]: content/i18n/{lang}.json has a page '{en_slug}' that no longer exists in English. Remove it.")
-        if len(tr["faqs"]) != len(original["faqs"]) and not os.environ.get("FF_I18N_ALLOW_STALE"):  # the English page may shorten first
-            sys.exit(f"i18n[{lang}]: page '{en_slug}' has {len(tr['faqs'])} questions in {lang} and {len(original['faqs'])} in English. Translate every one.")
+        if len(tr["faqs"]) != len(live_faqs(original)) and not os.environ.get("FF_I18N_ALLOW_STALE"):  # the English page may shorten first
+            sys.exit(f"i18n[{lang}]: page '{en_slug}' has {len(tr['faqs'])} questions in {lang} and {len(live_faqs(original))} in English. Translate every one.")
         english_links = [link for link, _ in original["related"]]
         if set(tr["related"]) != set(english_links):
             sys.exit(f"i18n[{lang}]: page '{en_slug}' related links differ from the English ones: {sorted(set(tr['related']) ^ set(english_links))}")
@@ -196,7 +201,7 @@ def build(lang, pages_en):
             body = body.replace("@@NEXT@@", nxt).replace("@@LATER@@", later)
         related = [(local(link) or link, label if (local(link) or link.startswith(conf["home"])) else f"{label}{conf['en_mark']}") for link, label in item["related"]]
         page = {
-            "slug": item["slug"], "file": item["slug"] + ".html", "lang": conf["html"], "ui": conf["ui"], "lang_page": lang, "date": original.get("date") or DATE,
+            "slug": item["slug"], "file": item["slug"] + ".html", "lang": conf["html"], "ui": conf["ui"], "lang_page": lang, "date": (original.get("guide") and (original.get("en_only") or {}).get("date")) or original.get("date") or DATE,
             "active": item.get("active") or original["active"], "translation_of": original["slug"],
             "title": item["title"], "description": item["description"], "eyebrow": item["eyebrow"], "h1": item["h1"], "intro": item["intro"],
             "image": item.get("image") or original["image"], "srcset": item.get("srcset") or original["srcset"], "width": original["width"], "height": original["height"], "alt": item["alt"],

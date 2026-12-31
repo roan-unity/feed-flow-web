@@ -564,12 +564,16 @@ for _slug in ("flowcast", "questions", "combo-feeding", "bottle-countdown", "fre
     EN_PICTURES[_slug] = {**EN_PICTURES.get(_slug, {}), "date": "2026-12-31"}
 
 
-# Shown at the end of the Sources section of every English guide (§584). The wording is approved: change it only with a new approval.
+# Shown at the end of the Sources section of every guide (§584). The wording is approved: change it only with a new approval.
+# This is the English; each translation is "guide_ui" in content/i18n/<lang>.json (see guide_ui below).
 SOURCES_NOTE = "We name and link to these organizations so you can check the facts yourself. They have not reviewed, approved or endorsed Feed Flow, and we are not connected to them. Links to CDC, HHS or other US government pages do not imply endorsement by CDC, ATSDR, HHS or the United States Government of Feed Flow, our company or our products."
 
-# One block, word for word the same in every English guide: our own text, no sign and no figure from a source. Only the linked pages differ. Text and rule: change both only together.
+# One block, word for word the same in every guide of a language: our own text, no sign and no figure from a source. Only the linked pages differ. Text and rule: change both only together.
+HELP_HEADING = "When to get help"
 HELP_TEXT = "This guide is for keeping a record. It cannot tell you whether your baby is well. If you think your baby may be in danger, call 911 (999 in the UK) now. If you are worried about your baby, call your baby's doctor right away; you do not need a reason from a list."
 HELP_LINE = "These pages list signs that need help fast:"
+HELP_MORE = "More pages from the health sources"
+APP_LINE = "Feed Flow is an iPhone app for logging feeds, sleep, diapers and health."
 HELP_FIRST = ("ems", "nhsurgent")  # always visible, in this order; the rest is folded, grouped by source
 HELP_PAGES = {
     "bloodin": ("American Academy of Pediatrics (AAP)", "blood in stools (symptom checker)", "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"),
@@ -635,25 +639,44 @@ GUIDE_HELP = {
 }
 
 
-def help_block(slug):
+# The words around every English guide: the help block, the app line and the sources note. The linked pages (HELP_PAGES urls) and
+# which of them a guide shows (GUIDE_HELP) are the same in every language.
+GUIDE_UI_EN = {"help_heading": HELP_HEADING, "help_text": HELP_TEXT, "help_line": HELP_LINE, "help_more": HELP_MORE, "org_separator": ": ",
+               "orgs": {org: org for org, _, _ in HELP_PAGES.values()}, "topics": {key: topic for key, (_, topic, _) in HELP_PAGES.items()},
+               "app_line": APP_LINE, "sources_note": SOURCES_NOTE}
+_GUIDE_UI = {"en": GUIDE_UI_EN}
+
+
+def guide_ui(lang):
+    """GUIDE_UI_EN in one language, from "guide_ui" in content/i18n/<lang>.json. A string that is not there stops the build: no guide falls back to English."""
+    if lang not in _GUIDE_UI:
+        ui = {"org_separator": ": ", **_i18n.load(lang).get("guide_ui", {})}
+        gaps = [key for key in GUIDE_UI_EN if not ui.get(key)] + [f"{part}: {key}" for part in ("orgs", "topics") for key in GUIDE_UI_EN[part] if not ui.get(part, {}).get(key)]
+        if gaps:
+            raise SystemExit(f"i18n[{lang}]: guide_ui in content/i18n/{lang}.json lacks {gaps}")
+        _GUIDE_UI[lang] = ui
+    return _GUIDE_UI[lang]
+
+
+def help_block(slug, ui):
+    """slug is the English slug of the guide, ui its language's guide_ui."""
     keys = GUIDE_HELP[slug].split()
     missing = [key for key in HELP_FIRST if key not in keys]
     if missing:
         raise SystemExit(f"{slug}: the help block lacks {missing}")
 
     def link(key):
-        _, topic, url = HELP_PAGES[key]
-        return f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener">{escape(topic, quote=False)}</a>'
+        return f'<a href="{escape(HELP_PAGES[key][2], quote=True)}" target="_blank" rel="noopener">{escape(ui["topics"][key], quote=False)}</a>'
 
-    first = "".join(f"<li>{HELP_PAGES[key][0]}: {link(key)}</li>" for key in HELP_FIRST)
+    first = "".join(f"<li>{ui['orgs'][HELP_PAGES[key][0]]}{ui['org_separator']}{link(key)}</li>" for key in HELP_FIRST)
     groups = {}
     for key in keys:
         if key not in HELP_FIRST:
             groups.setdefault(HELP_PAGES[key][0], []).append(key)
-    more = "".join(f'<p>{org}</p><ul>{"".join(f"<li>{link(key)}</li>" for key in group)}</ul>' for org, group in groups.items())
-    more = f"<details><summary>More pages from the health sources</summary>{more}</details>" if more else ""
-    return (f'<section id="when-to-get-help"><div class="note help-note"><h2>When to get help</h2><p>{escape(HELP_TEXT, quote=False)}</p>'
-            f'<p>{escape(HELP_LINE, quote=False)}</p><ul>{first}</ul>{more}</div></section>')
+    more = "".join(f'<p>{ui["orgs"][org]}</p><ul>{"".join(f"<li>{link(key)}</li>" for key in group)}</ul>' for org, group in groups.items())
+    more = f"<details><summary>{escape(ui['help_more'], quote=False)}</summary>{more}</details>" if more else ""
+    return (f'<section id="when-to-get-help"><div class="note help-note"><h2>{escape(ui["help_heading"], quote=False)}</h2><p>{escape(ui["help_text"], quote=False)}</p>'
+            f'<p>{escape(ui["help_line"], quote=False)}</p><ul>{first}</ul>{more}</div></section>')
 
 
 def render(page):
@@ -680,6 +703,9 @@ def render(page):
         faqs = f'<section id="faq"><h2>{t['faq']}</h2><div class="faq-list">{details}</div></section>'
     related = "".join(f'<a class="resource-card" href="{link}"><span class="tag">{t['explore']}</span><h3>{escape(label)}</h3>{icon("arrow")}</a>' for link, label in page["related"])
     aside_links = "".join(f'<a href="{link}">{escape(label)} →</a>' for link, label in page["related"])
+    h1 = escape(page["h1"])
+    for word, parts in (conf or {}).get("h1_breaks", {}).items():
+        h1 = h1.replace(word, parts)
     if conf:
         guide_crumb = (f'<a href="/{conf["guides"]["slug"]}">{conf["crumb_guides"]}</a><span>/</span>' if page.get("guide") else "") if (page.get("guide") or page.get("lang_index")) else ""
         home_url = conf["home"]
@@ -696,11 +722,17 @@ def render(page):
     shot_figure = f'<figure class="shot"><img src="{page['image']}" srcset="{page['srcset']}" width="{page['width']}" height="{page['height']}" {{prio}} decoding="async" alt="{escape(page['alt'], quote=True)}"></figure>'
     body_html = page["body"]
     guide_meta = ""
-    en_guide = html_lang == "en" and page["slug"].startswith("guides/")  # the English guides: no month that ages, one line about the app, one set of closing links
-    if en_guide:
-        body_html = re.sub(r'(<section id="sources">.*?)(</section>)', lambda m: f"{m[1]}<p>{SOURCES_NOTE}</p>{m[2]}", body_html, count=1, flags=re.S)
-    help_html = help_block(page["slug"]) if en_guide else ""
-    app_line = '<p class="meta">Feed Flow is an iPhone app for logging feeds, sleep, diapers and health.</p>' if en_guide else ""
+    # Every guide, in every language: no month that ages, the help block after the lead, one line about the app, the note beside the sources.
+    en_guide = html_lang == "en" and page["slug"].startswith("guides/")
+    guide_slug = page["slug"] if en_guide else page.get("translation_of", "") if page.get("guide") else ""
+    help_html = app_line = ""
+    if guide_slug in GUIDE_HELP:
+        ui = guide_ui(page.get("lang_page", "en"))
+        body_html = re.sub(r'(<section id="sources">.*?)(</section>)', lambda m: f"{m[1]}<p>{escape(ui['sources_note'], quote=False)}</p>{m[2]}", body_html, count=1, flags=re.S)
+        help_html = help_block(guide_slug, ui)
+        app_line = f'<p class="meta">{escape(ui["app_line"], quote=False)}</p>'
+    elif en_guide:
+        raise SystemExit(f"{guide_slug}: no help pages in GUIDE_HELP")
     if hero:
         # Guides with an illustration read as articles: the drawing leads, the app screenshot moves down to the section about the app.
         lead_figure = hero_figure.replace('class="guide-hero"', 'class="guide-art"').replace('loading="eager"', 'fetchpriority="high"').replace('sizes="(max-width: 800px) 100vw, 800px"', 'sizes="(max-width: 980px) 100vw, 560px"')
@@ -711,7 +743,7 @@ def render(page):
             body_html = body_html[:at] + in_body + body_html[at:]
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
         minutes = max(2, round(words / 220))
-        guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0]}</span><span>{conf["guide_meta"][1].format(n=minutes)}</span><span>{conf["guide_meta"][2]}</span></p>' if conf
+        guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0].format(n=minutes)}</span><span>{conf["guide_meta"][1]}</span></p>' if conf
                       else f'<p class="guide-meta">{f'<span>Updated {page.get("updated", "November 2026")}</span>' if not en_guide else ""}<span>{minutes} min read</span>{"" if en_guide and '<section id="sources">' not in body_html else f'<span>{"Every source is listed on this page" if en_guide else "Every figure links to its source"}</span>'}</p>')
     else:
         lead_figure = shot_figure.replace("{prio}", 'fetchpriority="high"')
@@ -734,7 +766,7 @@ def render(page):
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%232F7886'/%3E%3Crect x='27' y='28' width='7' height='40' rx='3' fill='%23fff'/%3E%3Crect x='27' y='28' width='22' height='7' rx='3' fill='%23fff'/%3E%3Ccircle cx='63.5' cy='55' r='12' fill='%23E87352'/%3E%3C/svg%3E">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}"><meta property="og:title" content="{escape(page['title'], quote=True)}"><meta property="og:description" content="{escape(page['description'], quote=True)}"><meta property="og:image" content="{og_image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="{og_height}"><meta property="og:image:alt" content="{og_alt}"><meta property="og:site_name" content="Feed Flow!"><meta property="og:locale" content="{t['locale']}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(page['title'], quote=True)}"><meta name="twitter:description" content="{escape(page['description'], quote=True)}"><meta name="twitter:image" content="{og_image}"><meta name="twitter:image:alt" content="{og_alt}">
 <script type="application/ld+json">{schema(page)}</script></head><body><a class="skip-link" href="#main">{t['skip']}</a>{header(page['active'], lang, en_twin)}
-<main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page.get('crumb', page['eyebrow']).replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{escape(page['h1'])}</h1><p class="intro">{escape(page['intro'])}</p>{help_html}{"" if page.get("tool") else hero_cta + f'<p class="meta">{page.get("meta") or t["meta"]}</p>{app_line}'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
+<main id="main"><section class="content-hero{" guide-lead" if hero else ""}{" tool-lead" if page.get("tool") else ""}"><div class="wrap"><nav class="breadcrumbs" aria-label="{t.get('breadcrumb', 'Breadcrumb')}"><a href="{home_url}">Feed Flow</a><span>/</span>{guide_crumb}<span>{escape(page.get('crumb', page['eyebrow']).replace(' guide',''))}</span></nav><div class="content-hero-grid"><div><p class="eyebrow">{escape(page['eyebrow'])}</p><h1>{h1}</h1><p class="intro">{escape(page['intro'])}</p>{help_html}{"" if page.get("tool") else hero_cta + f'<p class="meta">{page.get("meta") or t["meta"]}</p>{app_line}'}{guide_meta}</div>{"" if page.get("tool") else lead_figure}</div></div></section>{page.get("tool_html", "")}
 <div class="wrap content-layout"><article class="article-body">{body_html}{faqs}</article><aside class="article-aside" aria-label="{t.get('related_info', 'Related information')}">{aside_card}<div class="aside-card"><h2>{t['aside2']}</h2><p>{t['aside2p']}</p></div></aside></div>
 <section class="related-section{" related-compact" if page.get("tool") and html_lang == "fr" else ""}"><div class="wrap"><h2>{t['more']}</h2><div class="resource-grid">{related}</div></div></section>
 <section class="cta"><div class="wrap"><div class="cta-banner"><p class="lead">{t['lead']}</p>{"" if page.get("no_tiers") else f'<p class="tiers">{page.get("tiers") or t["tiers"]}</p>'}{closing_btn}</div></div></section></main>{footer(lang, twins)}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token":"066ad3912fc4436c8f31f2f912b89230"}}'></script></body></html>'''
@@ -779,7 +811,7 @@ import landing_uk as _landing_uk
 _landing_uk.check()  # before anything is written: a stale British page stops the build with nothing half-written
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
 _lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
-_I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI)
+_I18N_SOURCES = _i18n.english_sources(PAGES, _qa_rows()[0], _roadmap_items(), _QA_UI, GUIDE_UI_EN)
 import os as _os
 if _os.environ.get("FF_I18N_CMD"):
     _i18n.command(_os.environ["FF_I18N_CMD"], _I18N_SOURCES)
@@ -993,7 +1025,7 @@ def sync_article_discovery():
     prefixes = [f"<loc>https://tryfeedflow.app{conf['home']}/" for _, conf, _, _ in langs]
     lines = [l for l in sitemap.read_text(encoding="utf-8").split("\n") if not any(f"<loc>{u}</loc>" in l for u in urls) and not any(prefix in l for prefix in prefixes)]
     if ARTICLES:
-        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{a["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for a in ARTICLES + en_tools]
+        new = [f'  <url><loc>https://tryfeedflow.app/{a["slug"]}</loc><lastmod>{(a.get("en_only") or {}).get("date", a["date"])}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for a in ARTICLES + en_tools]
         at = max(i for i, l in enumerate(lines) if "/guides/" in l) + 1
         lines[at:at] = new
     for lang, conf, guide_pages, more in langs:

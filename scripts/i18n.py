@@ -66,7 +66,7 @@ def roadmap_source(item):
     return digest(item["title"], item.get("detail", ""), item.get("link_label", ""))
 
 
-def qa_ui_source(ui):
+def ui_source(ui):
     return digest(json.dumps(ui, ensure_ascii=False, sort_keys=True))
 
 
@@ -94,7 +94,7 @@ def english_landing_sources():
     return {p["slug"]: landing_source(p, family.get(p["slug"], {}).get("alt", "")) for p in data["pages"]}
 
 
-def english_sources(pages_en, questions, roadmap_items, qa_ui):
+def english_sources(pages_en, questions, roadmap_items, qa_ui, guide_ui):
     """{kind: {id: hash}} for everything translatable."""
     pages = {}
     for page in pages_en:
@@ -105,11 +105,13 @@ def english_sources(pages_en, questions, roadmap_items, qa_ui):
         "pages": pages,
         "questions": {r["id"]: question_source(r) for r in questions},
         "roadmap": {c["id"]: roadmap_source(c) for c in roadmap_items},
-        "qa_ui": {"all": qa_ui_source(qa_ui)},
+        "qa_ui": {"all": ui_source(qa_ui)},
+        "guide_ui": {"all": ui_source(guide_ui)},
         "landing": english_landing_sources(),
     }
 
 
+_UI_NAME = {"qa_ui": "qa_ui (the strings around the question list)", "guide_ui": "guide_ui (the help block, app line and sources note of every guide)"}
 _KIND_NAME = {"roadmap": "roadmap item", "landing": "landing page"}
 
 
@@ -124,12 +126,12 @@ def problems(lang, sources):
                 continue
             if kind == "pages" and ident in BACKLOG.get(lang, ()):
                 continue
-            if kind == "qa_ui":
-                entry = data.get("qa_ui")
+            if kind in _UI_NAME:
+                entry = data.get(kind)
                 if not entry:
-                    missing.append("qa_ui (the strings around the question list)")
+                    missing.append(_UI_NAME[kind])
                 elif entry.get("src") != src:
-                    stale.append("qa_ui (the strings around the question list)")
+                    stale.append(_UI_NAME[kind])
                 continue
             entry = have.get(ident)
             if not entry:
@@ -215,9 +217,9 @@ def command(cmd, sources):
         wanted = None if ids == "all" else set(ids.split(","))
         done = 0
         for kind, table in sources.items():
-            if kind == "qa_ui":
-                if data.get("qa_ui") and (wanted is None or "qa_ui" in wanted):
-                    data["qa_ui"]["src"] = table["all"]
+            if kind in _UI_NAME:
+                if data.get(kind) and (wanted is None or kind in wanted):
+                    data[kind]["src"] = table["all"]
                     done += 1
                 continue
             for ident, src in table.items():

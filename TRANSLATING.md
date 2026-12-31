@@ -32,7 +32,7 @@ enabled language and **stops the build** until it is translated.
 
 1. Copy the `es` block in `scripts/lang_config.py` to `pt`: `hreflang` (`pt-BR`), `html`, `ui` (the key in `L`, same as the code), `home` (`/pt`),
    `en_mark`, nav, menu, footer, `guide_meta`, `guides` (slug + copy of the guides index), `compare_slug`, `url_extra`, date format.
-2. Create `content/i18n/pt.json`: `{"lang": "pt", "months": [...12 names...], "questions": {}, "groups": {}, "qa_ui": {}, "pages": {}, "roadmap": {}}`
+2. Create `content/i18n/pt.json`: `{"lang": "pt", "months": [...12 names...], "questions": {}, "groups": {}, "qa_ui": {}, "guide_ui": {}, "pages": {}, "roadmap": {}}`
    and fill it from the English, using `content/i18n/es.json` as the shape. A page entry has its **own translated `slug`**
    (for example `pt/guias/agua-para-bebes`; English slugs are also fine), `title`, `description`, `eyebrow`, `h1`, `intro`, `alt`, `body`,
    `faqs` (same count as English), `related` (a map `{English link: translated label}` with exactly the English links), `queries`,
@@ -43,6 +43,13 @@ enabled language and **stops the build** until it is translated.
 4. Add the code to `LANGS` in `scripts/i18n.py`. Build. The engine writes `/pt/...` pages, hreflang on every version of every page
    (each page lists every language version that exists plus `x-default` = English), the language switcher, the sitemap entries and the `llms.txt` block.
 5. Run `scripts/stamp-assets.py`, commit the generated HTML with the sources.
+
+## The words around every guide
+
+`guide_ui` in `content/i18n/<lang>.json` holds the help block ("When to get help"), its folded list of pages, the app line and the note at the end of
+the Sources section. The English is `GUIDE_UI_EN` in `scripts/build-content.py`; a missing string stops the build, a changed English one shows as STALE
+(`stamp:<lang>:guide_ui`). The linked pages and the emergency numbers are the English ones in every language. `sources_note` is legal text: a new or
+changed translation needs the founder's approval before it goes live. A guide's `faqs` follow the questions the English page shows (`en_only.faqs` where it exists).
 
 ## When English changes
 

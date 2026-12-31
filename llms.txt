@@ -169,36 +169,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guías en español
 - Guías para alimentar a tu bebé: https://tryfeedflow.app/es/guias
-- Agua para bebés: cuándo pueden tomarla: https://tryfeedflow.app/es/guias/agua-para-bebes
-- Alimentación con biberón pausada: cómo hacerla: https://tryfeedflow.app/es/guias/alimentacion-con-biberon-pausada
-- ¿Es normal que el bebé regurgite? Reflujo, eructos y señales de alerta: https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo
-- ¿Cada cuánto debo extraerme leche? Qué dicen los CDC, el NHS y la AAP: https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche
-- Cambiar de fórmula al bebé: lo que dice la AAP: https://tryfeedflow.app/es/guias/cambiar-de-formula
+- ¿Cuándo pueden los bebés beber agua?: https://tryfeedflow.app/es/guias/agua-para-bebes
+- ¿Qué es el biberón a ritmo pausado? Cómo darlo: https://tryfeedflow.app/es/guias/alimentacion-con-biberon-pausada
+- ¿Es normal que el bebé regurgite? Regurgitación o vómito: https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo
+- ¿Cada cuánto debo extraerme leche? Qué dicen las fuentes: https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche
+- ¿Se puede cambiar la fórmula del bebé?: https://tryfeedflow.app/es/guias/cambiar-de-formula
 - Color de la caca del bebé: qué significa cada uno: https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe
-- Cómo compartir el registro del bebé con tu pareja o cuidador: https://tryfeedflow.app/es/guias/compartir-el-registro-del-bebe-con-tu-pareja
-- ¿Conviene registrar el sueño del bebé? Qué muestra un registro: https://tryfeedflow.app/es/guias/conviene-registrar-el-sueno-del-bebe
-- Cuándo empezar alimentos sólidos con tu bebé: https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos
-- Cuánta fórmula necesita un bebé por edad: https://tryfeedflow.app/es/guias/cuanta-formula-por-edad
+- Compartir el registro del bebé con tu pareja o cuidador: https://tryfeedflow.app/es/guias/compartir-el-registro-del-bebe-con-tu-pareja
+- ¿Conviene registrar el sueño de tu bebé?: https://tryfeedflow.app/es/guias/conviene-registrar-el-sueno-del-bebe
+- ¿Cuándo puede un bebé empezar con alimentos sólidos?: https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos
+- ¿Cuánta fórmula necesita un bebé? Por edad: https://tryfeedflow.app/es/guias/cuanta-formula-por-edad
 - ¿Cuánto duermen los bebés? Horas por edad: https://tryfeedflow.app/es/guias/cuantas-horas-duermen-los-bebes
 - ¿Cuánto debe mamar un recién nacido de cada lado?: https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe
-- Cuánto dura la leche materna extraída: https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna
+- ¿Cuánto dura la leche materna fuera del frigorífico?: https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna
 - ¿Cuántos pañales mojados debe tener un recién nacido?: https://tryfeedflow.app/es/guias/cuantos-panales-mojados-y-sucios
 - ¿Hay que despertar a un bebé dormido para darle de comer?: https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer
 - Diario de alérgenos y reacciones del bebé: qué anotar: https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos
-- Horario de alimentación del recién nacido: https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido
-- Introducir alérgenos al bebé: cacahuate y huevo: https://tryfeedflow.app/es/guias/introducir-alergenos
+- ¿Cada cuánto debe comer un recién nacido? Por edad: https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido
+- Cuándo introducir alérgenos como el cacahuete y el huevo: https://tryfeedflow.app/es/guias/introducir-alergenos
 - Lactancia mixta: leche materna y fórmula: https://tryfeedflow.app/es/guias/lactancia-mixta
-- ¿Mi bebé come lo suficiente? Señales a observar: https://tryfeedflow.app/es/guias/mi-bebe-come-lo-suficiente
-- ¿Necesito una app para registrar las tomas del bebé? Una respuesta honesta: https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas
-- Percentiles de crecimiento del bebé de la OMS: peso, talla y cabeza: https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms
-- ¿Por qué registrar los pañales del bebé? Qué dicen los conteos y los colores: https://tryfeedflow.app/es/guias/por-que-registrar-los-panales-del-bebe
-- Qué llevar a la cita del bebé con el pediatra: https://tryfeedflow.app/es/guias/que-llevar-a-la-cita-con-el-pediatra
-- Qué registrar de tu recién nacido las primeras semanas (y qué dejar): https://tryfeedflow.app/es/guias/que-registrar-del-recien-nacido-primeras-semanas
-- ¿Qué tan precisa es FlowCast? Qué hace confiable la predicción de una toma: https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast
+- ¿Mi bebé come lo suficiente? Señales en las que fijarte: https://tryfeedflow.app/es/guias/mi-bebe-come-lo-suficiente
+- ¿Conviene usar una app para registrar las tomas del bebé?: https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas
+- Percentiles de crecimiento del bebé: peso y longitud: https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms
+- ¿Por qué registrar los pañales del bebé? Número y color: https://tryfeedflow.app/es/guias/por-que-registrar-los-panales-del-bebe
+- Qué llevar a la visita del bebé al pediatra: https://tryfeedflow.app/es/guias/que-llevar-a-la-cita-con-el-pediatra
+- Qué registrar en las primeras semanas del recién nacido: https://tryfeedflow.app/es/guias/que-registrar-del-recien-nacido-primeras-semanas
+- ¿Qué precisión tiene FlowCast? Estimación de tomas: https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast
 - Cómo registrar a tu bebé sin ansiedad: https://tryfeedflow.app/es/guias/registrar-al-bebe-sin-ansiedad
-- Seguridad de la fórmula: preparación, conservación y temporizador: https://tryfeedflow.app/es/guias/seguridad-de-la-formula
-- ¿Qué son las tomas en racimo? Cuánto duran: https://tryfeedflow.app/es/guias/tomas-en-racimo
-- Vitamina D para bebés: registra las gotas y la fórmula: https://tryfeedflow.app/es/guias/vitamina-d-para-bebes
+- Fórmula infantil: preparación, conservación y tiempos: https://tryfeedflow.app/es/guias/seguridad-de-la-formula
+- ¿Qué son las tomas en racimo? Qué dicen las fuentes: https://tryfeedflow.app/es/guias/tomas-en-racimo
+- ¿Mi bebé necesita gotas de vitamina D?: https://tryfeedflow.app/es/guias/vitamina-d-para-bebes
 
 ## Páginas en español
 - Registro de fórmula con cronómetro de biberón: https://tryfeedflow.app/es/alimentacion-con-formula
@@ -234,35 +234,35 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 ## Ratgeber auf Deutsch
 - Ratgeber für die Ernährung deines Babys: https://tryfeedflow.app/de/ratgeber
 - Ab wann dürfen Babys Beikost essen?: https://tryfeedflow.app/de/ratgeber/ab-wann-beikost
-- Allergen- und Reaktionstagebuch fürs Baby: Was notieren: https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch
-- Erdnuss, Ei & Co.: Wann Allergene einführen?: https://tryfeedflow.app/de/ratgeber/allergene-einfuehren
-- Baby-Schlaf aufschreiben? Was ein Protokoll zeigt: https://tryfeedflow.app/de/ratgeber/baby-schlaf-aufschreiben
-- Ist Spucken beim Baby normal? Reflux und Warnzeichen: https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux
-- Dein Baby erfassen, ohne dass es dich ängstlich macht: https://tryfeedflow.app/de/ratgeber/baby-tracking-ohne-stress
-- Baby zum Trinken wecken? Was AAP, CDC, NHS sagen: https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken
-- Ein Baby-Protokoll mit Partner oder Betreuungsperson teilen: https://tryfeedflow.app/de/ratgeber/babyprotokoll-mit-partner-teilen
-- Was ist Clusterfeeding? Wie lange es dauert: https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby
-- Brauchst du einen Baby-Fütterungs-Tracker? Eine ehrliche Antwort: https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll
-- Isst mein Baby genug? Woran du es erkennst: https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug
-- Milchnahrung: Zubereitung, Lagerung und Fläschchen-Timer: https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit
-- Milchnahrung fürs Baby sicher wechseln: https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln
-- Wie lange darf Muttermilch stehen? Lagerzeiten: https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren
-- Paced Bottle Feeding: Fläschchen im Baby-Tempo: https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding
-- Stillen und Flasche kombinieren: Zufüttern: https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren
+- Allergen- und Reaktionstagebuch: Was notieren?: https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch
+- Allergene wie Erdnuss und Ei: Wann einführen?: https://tryfeedflow.app/de/ratgeber/allergene-einfuehren
+- Solltest du den Schlaf deines Babys erfassen?: https://tryfeedflow.app/de/ratgeber/baby-schlaf-aufschreiben
+- Ist Spucken beim Baby normal? Spucken und Erbrechen: https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux
+- Baby-Tracking ohne Stress und Sorgen: https://tryfeedflow.app/de/ratgeber/baby-tracking-ohne-stress
+- Schlafendes Baby zum Füttern wecken?: https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken
+- Ein Baby-Protokoll mit Partner oder Babysitter teilen: https://tryfeedflow.app/de/ratgeber/babyprotokoll-mit-partner-teilen
+- Was ist Clusterfeeding? Was die Quellen sagen: https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby
+- Brauchst du einen Tracker für Babys Mahlzeiten?: https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll
+- Trinkt mein Baby genug? Woran du es erkennst: https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug
+- Milchnahrung: Zubereitung, Lagerung und Timer: https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit
+- Kann man die Milchnahrung wechseln?: https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln
+- Wie lange hält Muttermilch ungekühlt?: https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren
+- Was ist Paced Bottle Feeding? So geht es: https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding
+- Gemischt füttern: Muttermilch und Milchnahrung: https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren
 - Stuhlfarbe beim Baby: Was jede Farbe bedeutet: https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby
-- Vitamin D beim Baby: Tropfen & Milchnahrung erfassen: https://tryfeedflow.app/de/ratgeber/vitamin-d-baby
-- Was du in den ersten Wochen mit deinem Neugeborenen erfassen solltest (und was nicht): https://tryfeedflow.app/de/ratgeber/was-notieren-erste-wochen-neugeborenes
-- Was du zum Termin beim Kinderarzt mitbringen solltest: https://tryfeedflow.app/de/ratgeber/was-zum-kinderarzt-mitbringen
+- Braucht mein Baby Vitamin-D-Tropfen?: https://tryfeedflow.app/de/ratgeber/vitamin-d-baby
+- Neugeborenes: Was du in den ersten Wochen erfasst: https://tryfeedflow.app/de/ratgeber/was-notieren-erste-wochen-neugeborenes
+- Was du zum Kinderarzttermin mitbringst: https://tryfeedflow.app/de/ratgeber/was-zum-kinderarzt-mitbringen
 - Ab wann dürfen Babys Wasser trinken?: https://tryfeedflow.app/de/ratgeber/wasser-fuer-babys
-- WHO-Perzentilen beim Baby: Gewicht, Länge, Kopf: https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby
-- Wie genau ist FlowCast? Was Vorhersagen zuverlässig macht: https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast
-- Wie lange Neugeborene pro Seite stillen: https://tryfeedflow.app/de/ratgeber/wie-lange-stillen
-- Wie oft abpumpen? Das sagen CDC, NHS und AAP: https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen
+- Perzentilen beim Baby: Gewicht und Länge: https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby
+- Wie genau ist FlowCast? Mahlzeiten schätzen: https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast
+- Wie lange trinkt ein Neugeborenes pro Seite?: https://tryfeedflow.app/de/ratgeber/wie-lange-stillen
+- Wie oft solltest du abpumpen?: https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen
 - Wie oft trinkt ein Neugeborenes? Nach Alter: https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene
-- Wie viel Milchnahrung braucht mein Baby? Nach Alter: https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter
+- Wie viel Milchnahrung braucht ein Baby?: https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter
 - Wie viel schlafen Babys? Stunden nach Alter: https://tryfeedflow.app/de/ratgeber/wie-viel-schlafen-babys
-- Wie viele nasse Windeln braucht ein Neugeborenes?: https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes
-- Warum Windeln erfassen? Was Zahlen und Farben verraten: https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum
+- Wie viele nasse Windeln hat ein Neugeborenes?: https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes
+- Warum Babys Windeln erfassen? Zahl und Farbe: https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum
 
 ## Seiten auf Deutsch
 - Abpump-Tracker: Protokoll für Muttermilch: https://tryfeedflow.app/de/abpump-tracker
@@ -295,36 +295,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guides en français
 - Guides pour nourrir votre bébé: https://tryfeedflow.app/fr/guides
-- Allaitement mixte : lait maternel et lait infantile: https://tryfeedflow.app/fr/guides/allaitement-mixte
-- Biberon à rythme adapté : comment faire ?: https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte
-- Changer de lait infantile sans risque: https://tryfeedflow.app/fr/guides/changer-de-lait-infantile
-- Combien de temps le lait maternel se conserve-t-il ?: https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel
-- Combien de couches mouillées par jour pour un nouveau-né ?: https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne
-- Couleur des selles de bébé : ce que chacune signifie: https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe
-- Diversification : à quel âge commencer ?: https://tryfeedflow.app/fr/guides/debuter-la-diversification
-- Combien de temps un nouveau-né doit-il téter ?: https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne
-- À partir de quand un bébé peut-il boire de l’eau ?: https://tryfeedflow.app/fr/guides/eau-pour-bebe
-- Faut-il suivre le sommeil de bébé ? Ce que montre un journal: https://tryfeedflow.app/fr/guides/faut-il-suivre-le-sommeil-de-bebe
-- Faut-il utiliser une appli de suivi des repas de bébé ? Réponse honnête: https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas
-- À quelle fréquence tirer son lait ? CDC, NHS et AAP: https://tryfeedflow.app/fr/guides/frequence-tirage-lait
-- Combien de temps un bébé dort-il ? Heures par âge: https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe
-- Quand introduire les allergènes : arachide, œuf: https://tryfeedflow.app/fr/guides/introduire-les-allergenes
-- Journal des allergènes et réactions de bébé : quoi noter: https://tryfeedflow.app/fr/guides/journal-reactions-allergiques
-- Mon bébé mange-t-il assez ? Les signes à repérer: https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez
-- Partager le journal de bébé avec votre partenaire ou un autre aidant: https://tryfeedflow.app/fr/guides/partager-le-journal-de-bebe-avec-son-partenaire
-- Percentiles de croissance de bébé (OMS) : poids, taille: https://tryfeedflow.app/fr/guides/percentiles-croissance-oms
-- Pourquoi noter les couches de bébé ? Ce que disent les nombres et les couleurs: https://tryfeedflow.app/fr/guides/pourquoi-noter-les-couches-de-bebe
-- Quelle est la précision de FlowCast ?: https://tryfeedflow.app/fr/guides/precision-flowcast
-- Quelle quantité de lait infantile pour un bébé ? Par âge: https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age
-- Que noter les premières semaines du nouveau-né (et que laisser de côté): https://tryfeedflow.app/fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne
+- Allaitement mixte : lait maternel et lait infantile: https://tryfeedflow.app/fr/guides/allaitement-mixte
+- Biberon à rythme adapté : comment faire ?: https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte
+- Peut-on changer de lait infantile ?: https://tryfeedflow.app/fr/guides/changer-de-lait-infantile
+- Combien de temps se garde le lait maternel ?: https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel
+- Combien de couches mouillées pour un nouveau-né ?: https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne
+- Couleur des selles de bébé : que veut dire chacune ?: https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe
+- Diversification : à quel âge commencer ?: https://tryfeedflow.app/fr/guides/debuter-la-diversification
+- Combien de temps un nouveau-né tète-t-il par sein ?: https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne
+- Quand un bébé peut-il boire de l’eau ?: https://tryfeedflow.app/fr/guides/eau-pour-bebe
+- Faut-il suivre le sommeil de votre bébé ?: https://tryfeedflow.app/fr/guides/faut-il-suivre-le-sommeil-de-bebe
+- Faut-il une appli de suivi des repas de bébé ?: https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas
+- À quelle fréquence tirer son lait ?: https://tryfeedflow.app/fr/guides/frequence-tirage-lait
+- Combien de temps dort un bébé ? Heures par âge: https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe
+- Quand introduire l’arachide, l’œuf et autres allergènes: https://tryfeedflow.app/fr/guides/introduire-les-allergenes
+- Journal des allergènes et réactions : quoi noter: https://tryfeedflow.app/fr/guides/journal-reactions-allergiques
+- Mon bébé mange-t-il assez ? Les signes à observer: https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez
+- Partager le journal de bébé avec son partenaire: https://tryfeedflow.app/fr/guides/partager-le-journal-de-bebe-avec-son-partenaire
+- Percentiles de croissance de bébé : poids et taille: https://tryfeedflow.app/fr/guides/percentiles-croissance-oms
+- Pourquoi noter les couches de bébé ?: https://tryfeedflow.app/fr/guides/pourquoi-noter-les-couches-de-bebe
+- Quelle est la précision de FlowCast ?: https://tryfeedflow.app/fr/guides/precision-flowcast
+- Quelle quantité de lait infantile ? Par âge: https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age
+- Que noter les premières semaines d’un nouveau-né ?: https://tryfeedflow.app/fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne
 - Qu’apporter au rendez-vous de bébé chez le pédiatre: https://tryfeedflow.app/fr/guides/quoi-apporter-au-rendez-vous-chez-le-pediatre
-- Bébé régurgite : est-ce normal ? Reflux et alertes: https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe
-- Faut-il réveiller un bébé endormi pour manger ?: https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger
-- Combien de repas par jour pour un nouveau-né ?: https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne
-- Sécurité du lait infantile : préparation et biberons: https://tryfeedflow.app/fr/guides/securite-lait-infantile
+- Bébé régurgite : normal ? Régurgitation ou vomi: https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe
+- Faut-il réveiller un bébé endormi pour le nourrir ?: https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger
+- À quelle fréquence nourrir un nouveau-né ? Par âge: https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne
+- Lait infantile : préparation, conservation et durée: https://tryfeedflow.app/fr/guides/securite-lait-infantile
 - Suivre votre bébé sans angoisse: https://tryfeedflow.app/fr/guides/suivre-bebe-sans-angoisse
-- Tétées groupées : durée et sens, quand demander de l'aide: https://tryfeedflow.app/fr/guides/tetees-groupees
-- Vitamine D du bébé : suivre gouttes et lait infantile: https://tryfeedflow.app/fr/guides/vitamine-d-bebe
+- Que sont les tétées groupées ? L’avis des sources: https://tryfeedflow.app/fr/guides/tetees-groupees
+- Mon bébé a-t-il besoin de gouttes de vitamine D ?: https://tryfeedflow.app/fr/guides/vitamine-d-bebe
 
 ## Pages en français
 - Suivi biberon avec compte à rebours: https://tryfeedflow.app/fr/alimentation-au-lait-infantile
@@ -358,36 +358,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Poradniki po polsku
 - Poradniki o karmieniu dziecka: https://tryfeedflow.app/pl/poradniki
-- Bezpieczne mleko modyfikowane: przygotowanie i czas: https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego
-- Czy budzić śpiące dziecko do karmienia?: https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia
-- Centyle wzrostu niemowlaka WHO: waga, długość, głowa: https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who
+- Mleko modyfikowane: przygotowanie, przechowywanie, czas: https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego
+- Czy budzić śpiące dziecko na karmienie?: https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia
+- Centyle wzrostu dziecka: waga i długość: https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who
 - Co zabrać na wizytę dziecka u pediatry: https://tryfeedflow.app/pl/poradniki/co-zabrac-na-wizyte-u-pediatry
-- Co zapisywać w pierwszych tygodniach noworodka (a co pominąć): https://tryfeedflow.app/pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka
-- Czy moje dziecko się naje? Na co zwracać uwagę: https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada
-- Czy zapisywać sen dziecka? Co pokazuje dziennik snu: https://tryfeedflow.app/pl/poradniki/czy-sledzic-sen-dziecka
-- Czy warto zapisywać karmienia w aplikacji? Szczera odpowiedź: https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia
-- Dziennik alergenów i reakcji u niemowlaka: co zapisać: https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji
-- Ile mleka modyfikowanego potrzebuje dziecko?: https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku
-- Ile pieluszek powinien mieć noworodek?: https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych
-- Ile śpią niemowlęta? Godziny snu według wieku: https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta
-- Jak często karmić noworodka? Karmienie wg wieku: https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka
-- Jak często odciągać mleko? Co mówią CDC, NHS i AAP: https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko
-- Jak długo noworodek powinien ssać z każdej piersi?: https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka
-- Jak dokładny jest FlowCast? Co sprawia, że prognoza karmień jest trafna: https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast
+- Co zapisywać w pierwszych tygodniach noworodka: https://tryfeedflow.app/pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka
+- Czy moje dziecko się najada? Na co patrzeć: https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada
+- Czy zapisywać sen dziecka?: https://tryfeedflow.app/pl/poradniki/czy-sledzic-sen-dziecka
+- Czy warto używać dziennika karmień dziecka?: https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia
+- Dziennik alergenów i reakcji dziecka: co zapisać: https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji
+- Ile mleka modyfikowanego dla dziecka? Według wieku: https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku
+- Ile mokrych pieluszek powinien mieć noworodek?: https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych
+- Ile śpią dzieci? Godziny snu według wieku: https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta
+- Jak często powinien jeść noworodek? Według wieku: https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka
+- Jak często odciągać mleko? Co mówią źródła: https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko
+- Jak długo noworodek powinien ssać każdą pierś?: https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka
+- Jak dokładny jest FlowCast? Szacowanie karmień: https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast
 - Karmienie butelką w tempie dziecka: jak to robić: https://tryfeedflow.app/pl/poradniki/karmienie-butelka-w-tempie-dziecka
-- Czym jest karmienie klastrowe i jak długo trwa: https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe
-- Karmienie mieszane: pierś i mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane
-- Kolor kupki niemowlaka: co oznacza każdy kolor: https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka
-- Po co zapisywać pieluszki dziecka? Co mówią liczby i kolory: https://tryfeedflow.app/pl/poradniki/po-co-zapisywac-pieluszki
+- Czym jest karmienie klastrowe? Co mówią źródła: https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe
+- Karmienie mieszane: mleko mamy i modyfikowane: https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane
+- Kolor kupki niemowlaka: co oznacza każdy odcień: https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka
+- Po co zapisywać pieluszki? Liczby i kolory: https://tryfeedflow.app/pl/poradniki/po-co-zapisywac-pieluszki
 - Jak długo mleko mamy może stać poza lodówką?: https://tryfeedflow.app/pl/poradniki/przechowywanie-mleka-mamy
-- Kiedy zacząć podawać dziecku pokarmy stałe?: https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety
-- Czy ulewanie u niemowlęcia jest normalne?: https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat
-- Witamina D dla niemowląt: krople i mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat
-- Od kiedy niemowlę może pić wodę?: https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat
-- Kiedy wprowadzić alergeny, np. orzeszki i jajko: https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow
-- Wspólny dziennik dziecka z partnerem lub opiekunem: https://tryfeedflow.app/pl/poradniki/wspolny-dziennik-dziecka-z-partnerem
-- Zapisywanie dziecka bez lęku: https://tryfeedflow.app/pl/poradniki/zapisywanie-dziecka-bez-leku
-- Jak bezpiecznie zmienić mleko modyfikowane: https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego
+- Kiedy dziecko może zacząć jeść pokarmy stałe?: https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety
+- Czy ulewanie u niemowląt jest normalne? Ulewanie a wymioty: https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat
+- Czy moje dziecko potrzebuje kropli z witaminą D?: https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat
+- Kiedy dziecko może pić wodę?: https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat
+- Kiedy podać orzeszki ziemne, jajko i inne alergeny?: https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow
+- Wspólny dziennik dziecka z partnerem i opiekunami: https://tryfeedflow.app/pl/poradniki/wspolny-dziennik-dziecka-z-partnerem
+- Jak zapisywać dzień dziecka bez lęku: https://tryfeedflow.app/pl/poradniki/zapisywanie-dziecka-bez-leku
+- Czy można zmienić mleko modyfikowane?: https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego
 
 ## Strony po polsku
 - Bezpłatna aplikacja do karmienia niemowlaka na iPhone'a, bez reklam: https://tryfeedflow.app/pl/bezplatny-dziennik-karmienia
@@ -419,36 +419,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guias em português
 - Guias para alimentar seu bebê: https://tryfeedflow.app/pt/guias
-- Como acompanhar o seu bebê sem ansiedade: https://tryfeedflow.app/pt/guias/acompanhar-o-bebe-sem-ansiedade
-- Acordar o bebê dormindo para mamar?: https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar
-- Amamentação e fórmula juntas: guia prático: https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas
-- Quanto tempo o leite materno dura fora da geladeira?: https://tryfeedflow.app/pt/guias/armazenamento-leite-materno
-- Bebê golfando é normal? Refluxo, arroto e sinais de alerta: https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo
-- Quando o bebê pode beber água?: https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua
-- Com que frequência tirar leite? O que CDC, NHS e AAP dizem: https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite
-- Como compartilhar o registro do bebê com o parceiro ou cuidador: https://tryfeedflow.app/pt/guias/compartilhar-registro-do-bebe-com-parceiro
-- Cor do Cocô do Bebê: o que Cada Cor Significa: https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe
-- Diário de Alérgenos e Reações do Bebê: o que Anotar: https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes
-- Com que frequência o recém-nascido mama?: https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido
+- Como Acompanhar o Seu Bebê sem Ansiedade: https://tryfeedflow.app/pt/guias/acompanhar-o-bebe-sem-ansiedade
+- Acordar o Bebê para Mamar? O Que Dizem as Fontes: https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar
+- Alimentação Combinada: Leite Materno e Fórmula: https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas
+- Quanto Tempo o Leite Materno Dura Fora da Geladeira?: https://tryfeedflow.app/pt/guias/armazenamento-leite-materno
+- É Normal o Bebê Golfar? Golfada ou Vômito: https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo
+- Quando o Bebê Pode Beber Água?: https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua
+- Com Que Frequência Tirar Leite? O Que Dizem as Fontes: https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite
+- Compartilhar o Registro do Bebê com Quem Ajuda a Cuidar: https://tryfeedflow.app/pt/guias/compartilhar-registro-do-bebe-com-parceiro
+- Cor do Cocô do Bebê: Tabela com o Que Cada Cor Significa: https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe
+- Diário de Alérgenos e Reações do Bebê: O Que Anotar: https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes
+- Com Que Frequência o Recém-nascido Mama? Por Idade: https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido
 - Quando Introduzir Alérgenos como Amendoim e Ovo: https://tryfeedflow.app/pt/guias/introduzir-alergenos-bebe
-- O que é mamada em cluster? Quanto tempo dura: https://tryfeedflow.app/pt/guias/mamada-em-cluster
-- O Que É Mamada com Ritmo (Paced Feeding)? Como Fazer: https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo
-- Meu bebê está mamando o suficiente? Sinais: https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente
-- O que levar na consulta do bebê com o pediatra: https://tryfeedflow.app/pt/guias/o-que-levar-na-consulta-do-pediatra
-- O que registrar nas primeiras semanas do recém-nascido (e o que deixar de lado): https://tryfeedflow.app/pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido
-- Percentis de crescimento do bebê (OMS): peso, altura e cabeça: https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms
-- Por que registrar as fraldas do bebê? O que contagens e cores dizem: https://tryfeedflow.app/pt/guias/por-que-registrar-as-fraldas-do-bebe
-- Qual a Precisão do FlowCast? O Que Torna a Previsão Confiável: https://tryfeedflow.app/pt/guias/precisao-do-flowcast
-- Quando o bebê pode começar a comer sólidos?: https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar
-- Quanta fórmula o bebê precisa? Por idade: https://tryfeedflow.app/pt/guias/quanta-formula-por-idade
-- Quantas Fraldas Molhadas um Recém-nascido Faz?: https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas
-- Quantas horas o bebê dorme? Por idade: https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme
-- Quanto tempo o recém-nascido deve mamar em cada peito?: https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar
-- Segurança da Fórmula: Preparo, Armazenamento e Timer: https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil
-- Como trocar a fórmula do bebê com segurança: https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe
-- Vale a pena registrar o sono do bebê? O que um registro mostra: https://tryfeedflow.app/pt/guias/vale-a-pena-registrar-o-sono-do-bebe
-- Vale a Pena Usar um App de Mamadas? Uma Resposta Honesta: https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas
-- Vitamina D para Bebês: Registre Gotas e Fórmula: https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes
+- O Que É Mamada em Cluster? O Que Dizem as Fontes: https://tryfeedflow.app/pt/guias/mamada-em-cluster
+- O Que É Mamadeira com Ritmo (Paced Feeding)? Como Fazer: https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo
+- Meu Bebê Está Mamando o Suficiente? Sinais: https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente
+- O Que Levar à Consulta do Bebê com o Pediatra: https://tryfeedflow.app/pt/guias/o-que-levar-na-consulta-do-pediatra
+- O Que Registrar nas Primeiras Semanas do Recém-nascido: https://tryfeedflow.app/pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido
+- Percentis de Crescimento do Bebê: Peso e Comprimento: https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms
+- Por Que Registrar as Fraldas do Bebê?: https://tryfeedflow.app/pt/guias/por-que-registrar-as-fraldas-do-bebe
+- Qual a Precisão do FlowCast? Estimativas de Mamadas: https://tryfeedflow.app/pt/guias/precisao-do-flowcast
+- Quando o Bebê Pode Começar os Sólidos?: https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar
+- De Quanta Fórmula o Bebê Precisa? Quantidades por Idade: https://tryfeedflow.app/pt/guias/quanta-formula-por-idade
+- Quantas Fraldas Molhadas um Recém-nascido Deve Ter?: https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas
+- Quantas Horas o Bebê Dorme? Horas por Idade: https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme
+- Quanto Tempo o Recém-nascido Deve Mamar em Cada Peito?: https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar
+- Fórmula: Preparo, Armazenamento e Tempo da Mamadeira: https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil
+- Pode Trocar a Fórmula do Bebê?: https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe
+- Vale a Pena Registrar o Sono do Bebê?: https://tryfeedflow.app/pt/guias/vale-a-pena-registrar-o-sono-do-bebe
+- Vale a Pena Usar um App para Registrar as Mamadas?: https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas
+- Meu Bebê Precisa de Gotas de Vitamina D?: https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes
 
 ## Páginas em português
 - App de Aleitamento Misto: Peito e Fórmula: https://tryfeedflow.app/pt/aleitamento-misto
@@ -481,36 +481,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guide in italiano
 - Guide per alimentare il tuo bambino: https://tryfeedflow.app/it/guide
-- Quando i neonati possono bere acqua?: https://tryfeedflow.app/it/guide/acqua-per-neonati
+- Quando i bambini possono bere acqua?: https://tryfeedflow.app/it/guide/acqua-per-neonati
 - Allattamento misto: latte materno e artificiale: https://tryfeedflow.app/it/guide/allattamento-misto-latte-artificiale
 - Biberon a ritmo del bambino: cos'è e come farlo: https://tryfeedflow.app/it/guide/biberon-a-ritmo-del-bambino
-- Come cambiare latte artificiale in sicurezza: https://tryfeedflow.app/it/guide/cambiare-latte-artificiale
-- Cos'è il cluster feeding? Quanto dura: https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate
+- Si può cambiare latte artificiale?: https://tryfeedflow.app/it/guide/cambiare-latte-artificiale
+- Cos'è il cluster feeding? Cosa dicono le fonti: https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate
 - Colore della cacca del neonato: cosa significa: https://tryfeedflow.app/it/guide/colore-cacca-neonato
-- Condividere il diario del bambino con il partner o chi lo accudisce: https://tryfeedflow.app/it/guide/condividere-il-diario-del-bambino
+- Condividere il diario del bambino con chi ti aiuta: https://tryfeedflow.app/it/guide/condividere-il-diario-del-bambino
 - Quanto può stare fuori il latte materno?: https://tryfeedflow.app/it/guide/conservazione-latte-materno
-- Cosa portare alla visita dal pediatra del tuo bambino: https://tryfeedflow.app/it/guide/cosa-portare-alla-visita-dal-pediatra
-- Cosa registrare nelle prime settimane del neonato (e cosa saltare): https://tryfeedflow.app/it/guide/cosa-registrare-prime-settimane-neonato
-- Diario di allergeni e reazioni del bambino: cosa annotare: https://tryfeedflow.app/it/guide/diario-allergeni-reazioni
+- Cosa portare alla visita dal pediatra: https://tryfeedflow.app/it/guide/cosa-portare-alla-visita-dal-pediatra
+- Cosa registrare nelle prime settimane del neonato: https://tryfeedflow.app/it/guide/cosa-registrare-prime-settimane-neonato
+- Diario di allergeni e reazioni: cosa annotare: https://tryfeedflow.app/it/guide/diario-allergeni-reazioni
 - Il mio bambino mangia abbastanza? I segni: https://tryfeedflow.app/it/guide/il-mio-bambino-mangia-abbastanza
 - Quando introdurre allergeni come arachide e uovo: https://tryfeedflow.app/it/guide/introdurre-allergeni-neonato
 - Registrare i dati del tuo bambino senza ansia: https://tryfeedflow.app/it/guide/monitorare-il-bambino-senza-ansia
-- Ogni quanto tirare il latte? Cosa dicono CDC, NHS e AAP: https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte
-- Percentili di crescita OMS: peso, altezza, testa: https://tryfeedflow.app/it/guide/percentili-crescita-oms
-- Perché registrare i pannolini? Cosa dicono conteggi e colori: https://tryfeedflow.app/it/guide/perche-registrare-i-pannolini
-- Quando può iniziare i solidi il neonato?: https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento
-- Quanti pannolini bagnati al giorno ha un neonato?: https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi
+- Ogni quanto tirare il latte? Cosa dicono le fonti: https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte
+- Percentili di crescita del bambino: peso e lunghezza: https://tryfeedflow.app/it/guide/percentili-crescita-oms
+- Perché registrare i pannolini? Numeri e colori: https://tryfeedflow.app/it/guide/perche-registrare-i-pannolini
+- Quando un bambino può iniziare i cibi solidi?: https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento
+- Quanti pannolini bagnati deve fare un neonato?: https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi
 - Quanto deve poppare un neonato per seno?: https://tryfeedflow.app/it/guide/quanto-deve-durare-una-poppata-al-seno
 - Quanto dormono i bambini? Ore di sonno per età: https://tryfeedflow.app/it/guide/quanto-dormono-i-neonati
-- Quanto è accurato FlowCast? Cosa rende affidabile la previsione: https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast
-- Quanto latte artificiale per un neonato? Per età: https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta
-- Quanto spesso deve mangiare un neonato? Per età: https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato
-- Conviene registrare il sonno del neonato? Cosa mostra un registro: https://tryfeedflow.app/it/guide/registrare-il-sonno-del-neonato
-- Il rigurgito del neonato è normale? Reflusso, ruttino e segnali: https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso
-- Serve un tracker delle poppate del neonato? Risposta onesta: https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate
-- Sicurezza del latte artificiale: preparazione, conservazione e timer: https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale
+- Quanto è accurato FlowCast? Le stime: https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast
+- Quanto latte artificiale serve a un bambino? Per età: https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta
+- Ogni quanto deve mangiare un neonato? Per età: https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato
+- Conviene registrare il sonno del bambino?: https://tryfeedflow.app/it/guide/registrare-il-sonno-del-neonato
+- Il rigurgito del neonato è normale? Rigurgito o vomito: https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso
+- Conviene usare un tracker delle poppate?: https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate
+- Latte artificiale: preparazione, conservazione, timer: https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale
 - Svegliare un neonato che dorme per la poppata?: https://tryfeedflow.app/it/guide/svegliare-neonato-che-dorme-per-poppata
-- Vitamina D per neonati: registra gocce e latte artificiale: https://tryfeedflow.app/it/guide/vitamina-d-neonati
+- Al mio bambino servono le gocce di vitamina D?: https://tryfeedflow.app/it/guide/vitamina-d-neonati
 
 ## Pagine in italiano
 - App biberon e latte artificiale: https://tryfeedflow.app/it/alimentazione-latte-artificiale
@@ -546,33 +546,33 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Allergendagbok för bebisar: vad du ska skriva ner: https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner
 - Blandad matning: bröstmjölk och ersättning: https://tryfeedflow.app/sv/guider/amning-och-ersattning
 - Äter min bebis tillräckligt? Tecken att titta efter: https://tryfeedflow.app/sv/guider/ater-bebisen-tillrackligt
-- Bebisbajs färg: vad varje färg betyder: https://tryfeedflow.app/sv/guider/bebisbajs-farg
-- Behöver du en app för bebisens matning? Ett ärligt svar: https://tryfeedflow.app/sv/guider/behover-du-en-matningslogg
+- Bebisbajs: vad varje färg betyder, i en färgkarta: https://tryfeedflow.app/sv/guider/bebisbajs-farg
+- Behöver du en app för bebisens matning?: https://tryfeedflow.app/sv/guider/behover-du-en-matningslogg
 - När kan bebisar börja äta fast föda?: https://tryfeedflow.app/sv/guider/borja-med-fast-foda
-- Så byter du bebisens ersättning tryggt: https://tryfeedflow.app/sv/guider/byta-ersattning
-- D-vitamin till bebisar: logga droppar och ersättning: https://tryfeedflow.app/sv/guider/d-vitamin-till-bebisar
-- Dela bebisloggen med din partner eller omsorgsperson: https://tryfeedflow.app/sv/guider/dela-bebisloggen-med-partner
+- Kan man byta ersättning?: https://tryfeedflow.app/sv/guider/byta-ersattning
+- Behöver min bebis D-vitamindroppar?: https://tryfeedflow.app/sv/guider/d-vitamin-till-bebisar
+- Dela bebisloggen med en partner eller omsorgsperson: https://tryfeedflow.app/sv/guider/dela-bebisloggen-med-partner
 - Vad är flaskmatning i barnets takt? Så gör du: https://tryfeedflow.app/sv/guider/flaskmatning-i-barnets-takt
-- Hur länge håller bröstmjölk? Förvaring: https://tryfeedflow.app/sv/guider/forvara-brostmjolk
+- Hur länge kan bröstmjölk stå framme?: https://tryfeedflow.app/sv/guider/forvara-brostmjolk
 - Hur länge ska en nyfödd amma på varje sida?: https://tryfeedflow.app/sv/guider/hur-lange-ska-en-bebis-amma
-- Hur många blöjor ska en nyfödd ha per dag?: https://tryfeedflow.app/sv/guider/hur-manga-blojor-nyfodd
+- Hur många blöta blöjor ska en nyfödd ha?: https://tryfeedflow.app/sv/guider/hur-manga-blojor-nyfodd
 - Hur mycket ersättning behöver en bebis? Per ålder: https://tryfeedflow.app/sv/guider/hur-mycket-ersattning-per-alder
 - Hur mycket sover bebisar? Timmar per ålder: https://tryfeedflow.app/sv/guider/hur-mycket-sover-bebisar
-- Hur ofta ska en nyfödd äta? Matning efter ålder: https://tryfeedflow.app/sv/guider/hur-ofta-ska-en-nyfodd-ata
-- Hur ofta ska jag pumpa? Vad CDC, NHS och AAP säger: https://tryfeedflow.app/sv/guider/hur-ofta-ska-man-pumpa
-- Hur träffsäker är FlowCast? Vad gör en prognos pålitlig: https://tryfeedflow.app/sv/guider/hur-traffsaker-ar-flowcast
-- När ska man introducera allergener som jordnöt och ägg: https://tryfeedflow.app/sv/guider/introducera-allergener
-- Vad är klustermatning? Hur länge det varar: https://tryfeedflow.app/sv/guider/klustermatning
+- Hur ofta ska en nyfödd äta? Måltider efter ålder: https://tryfeedflow.app/sv/guider/hur-ofta-ska-en-nyfodd-ata
+- Hur ofta ska jag pumpa? Det här säger källorna: https://tryfeedflow.app/sv/guider/hur-ofta-ska-man-pumpa
+- Hur träffsäker är FlowCast? Så uppskattas nästa måltid: https://tryfeedflow.app/sv/guider/hur-traffsaker-ar-flowcast
+- När ska man introducera allergener som jordnöt och ägg?: https://tryfeedflow.app/sv/guider/introducera-allergener
+- Vad är klustermatning? Det här säger källorna: https://tryfeedflow.app/sv/guider/klustermatning
 - Logga bebisen utan oro: https://tryfeedflow.app/sv/guider/logga-bebisen-utan-oro
-- Ersättning och säkerhet: hur länge får flaskan stå framme?: https://tryfeedflow.app/sv/guider/sakerhet-med-ersattning
-- Ska du logga bebisens sömn? Vad en logg visar: https://tryfeedflow.app/sv/guider/ska-man-logga-bebisens-somn
+- Ersättning: tillagning, förvaring och timer: https://tryfeedflow.app/sv/guider/sakerhet-med-ersattning
+- Ska du logga bebisens sömn?: https://tryfeedflow.app/sv/guider/ska-man-logga-bebisens-somn
 - Ska man väcka en sovande bebis för att mata?: https://tryfeedflow.app/sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata
-- Uppstötningar hos bebisar: normalt? Reflux: https://tryfeedflow.app/sv/guider/uppstotningar-och-reflux
-- Vad du ska logga de första veckorna med en nyfödd (och vad du kan hoppa över): https://tryfeedflow.app/sv/guider/vad-logga-nyfodd-forsta-veckorna
-- Vad du ska ta med till bebisens besök hos barnläkaren: https://tryfeedflow.app/sv/guider/vad-ta-med-till-barnlakaren
-- Varför logga bebisens blöjor? Vad antal och färger säger: https://tryfeedflow.app/sv/guider/varfor-logga-bebisens-blojor
+- Är det normalt att bebisen stöter upp? Uppstötning eller kräkning: https://tryfeedflow.app/sv/guider/uppstotningar-och-reflux
+- Vad ska du logga de första veckorna med en nyfödd?: https://tryfeedflow.app/sv/guider/vad-logga-nyfodd-forsta-veckorna
+- Vad ska du ta med till bebisens läkarbesök?: https://tryfeedflow.app/sv/guider/vad-ta-med-till-barnlakaren
+- Varför logga bebisens blöjor? Antal och färger: https://tryfeedflow.app/sv/guider/varfor-logga-bebisens-blojor
 - När kan bebisar dricka vatten?: https://tryfeedflow.app/sv/guider/vatten-till-bebisar
-- WHO:s tillväxtkurvor för bebisar: vikt, längd och huvud: https://tryfeedflow.app/sv/guider/who-tillvaxtkurvor-percentiler
+- Bebisens tillväxtpercentil: vikt och längd: https://tryfeedflow.app/sv/guider/who-tillvaxtkurvor-percentiler
 
 ## Sidor på svenska
 - Logga amning, pumpning och blandad matning: https://tryfeedflow.app/sv/amning-och-pumpning
@@ -604,36 +604,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Gidsen in het Nederlands
 - Gidsen over het voeden van je baby: https://tryfeedflow.app/nl/gidsen
-- Pinda en ei introduceren bij je baby: wanneer?: https://tryfeedflow.app/nl/gidsen/allergenen-introduceren
+- Allergenen zoals pinda en ei introduceren: wanneer?: https://tryfeedflow.app/nl/gidsen/allergenen-introduceren
 - Allergeen- en reactiedagboek voor je baby: wat noteer je?: https://tryfeedflow.app/nl/gidsen/allergie-reactiedagboek
-- Je baby bijhouden zonder angst: https://tryfeedflow.app/nl/gidsen/baby-bijhouden-zonder-stress
-- Is spugen bij baby's normaal? Reflux, boertjes en alarmtekens: https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux
-- Moet je een slapende baby wakker maken voor een voeding?: https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding
-- Een babylogboek delen met je partner of verzorger: https://tryfeedflow.app/nl/gidsen/babylogboek-delen-met-partner
+- Je baby bijhouden zonder de stress: https://tryfeedflow.app/nl/gidsen/baby-bijhouden-zonder-stress
+- Is spugen bij baby's normaal? Spugen of overgeven: https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux
+- Moet je een slapende baby wakker maken om te voeden?: https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding
+- Een babylogboek delen met partner of verzorger: https://tryfeedflow.app/nl/gidsen/babylogboek-delen-met-partner
 - Kleurenkaart babypoep: wat elke kleur betekent: https://tryfeedflow.app/nl/gidsen/babypoep-kleuren
-- Hoe lang mag afgekolfde melk blijven staan?: https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren
-- Borstvoeding en flesvoeding combineren: https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren
-- Wat is clustervoeden? Hoe lang duurt het?: https://tryfeedflow.app/nl/gidsen/clustervoeden
-- Eet mijn baby genoeg? Tekenen om op te letten: https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg
-- Flesvoeden op tempo van je baby: zo doe je het: https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo
-- Hoe lang moet een pasgeborene per kant drinken?: https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst
-- Hoe nauwkeurig is FlowCast? Wat een voedingsvoorspelling betrouwbaar maakt: https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast
-- Hoe vaak moet ik kolven? Wat CDC, NHS en AAP zeggen: https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven
+- Hoelang mag moedermelk buiten de koelkast staan?: https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren
+- Combinatievoeding: moedermelk en flesvoeding: https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren
+- Wat is clustervoeden? Wat de bronnen zeggen: https://tryfeedflow.app/nl/gidsen/clustervoeden
+- Drinkt mijn baby genoeg? Tekenen om op te letten: https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg
+- Wat is flesvoeden op tempo van je baby? Zo doe je het: https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo
+- Hoelang moet een pasgeborene per kant drinken?: https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst
+- Hoe nauwkeurig is FlowCast? Voedingen schatten: https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast
+- Hoe vaak moet ik kolven? Wat de bronnen zeggen: https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven
 - Hoe vaak drinkt een pasgeborene? Voeden per leeftijd: https://tryfeedflow.app/nl/gidsen/hoe-vaak-pasgeborene-voeding
 - Hoeveel flesvoeding heeft een baby nodig? Per leeftijd: https://tryfeedflow.app/nl/gidsen/hoeveel-flesvoeding-per-leeftijd
 - Hoeveel slapen baby's? Uren per leeftijd: https://tryfeedflow.app/nl/gidsen/hoeveel-uur-slaapt-een-baby
-- Hoeveel natte luiers moet een pasgeboren baby hebben?: https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby
-- Overstappen op andere flesvoeding: zo doe je het veilig: https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding
-- Moet je de slaap van je baby bijhouden? Wat een logboek laat zien: https://tryfeedflow.app/nl/gidsen/slaap-baby-bijhouden
-- Veilige flesvoeding: bereiden, bewaren en timers voor flesvoeding: https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding
-- Vitamine D voor baby's: druppels en flesvoeding bijhouden: https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden
-- Moet je een babyvoedingstracker gebruiken? Een eerlijk antwoord: https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig
-- Waarom luiers bijhouden? Wat aantallen en kleuren je vertellen: https://tryfeedflow.app/nl/gidsen/waarom-luiers-bijhouden
-- Wanneer mogen baby's starten met vaste voeding?: https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding
-- Wat houd je bij in de eerste weken van je pasgeborene (en wat sla je over): https://tryfeedflow.app/nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene
-- Wat neem je mee naar het bezoek aan de kinderarts van je baby?: https://tryfeedflow.app/nl/gidsen/wat-meenemen-naar-de-kinderarts
+- Hoeveel natte luiers heeft een pasgeborene per dag?: https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby
+- Kun je van flesvoeding wisselen?: https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding
+- Moet je de slaap van je baby bijhouden?: https://tryfeedflow.app/nl/gidsen/slaap-baby-bijhouden
+- Flesvoeding bereiden en bewaren: de tijdslimieten: https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding
+- Heeft mijn baby vitamine D-druppels nodig?: https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden
+- Moet je een babyvoedingstracker gebruiken?: https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig
+- Waarom luiers bijhouden? Aantallen en kleuren: https://tryfeedflow.app/nl/gidsen/waarom-luiers-bijhouden
+- Wanneer mogen baby's beginnen met vaste voeding?: https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding
+- Wat houd je bij in de eerste weken met een pasgeborene?: https://tryfeedflow.app/nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene
+- Wat neem je mee naar de kinderarts?: https://tryfeedflow.app/nl/gidsen/wat-meenemen-naar-de-kinderarts
 - Wanneer mogen baby's water drinken?: https://tryfeedflow.app/nl/gidsen/water-voor-baby
-- WHO-groeipercentielen baby: gewicht, lengte en hoofd: https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby
+- Groeipercentielen baby: gewicht en lengte: https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby
 
 ## Pagina's in het Nederlands
 - Baby gezondheid bijhouden: slaap, luiers, medicijnen: https://tryfeedflow.app/nl/baby-gezondheid
@@ -665,36 +665,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guider på norsk
 - Guider om å gi babyen mat: https://tryfeedflow.app/no/guider
-- Allergendagbok for baby: hva du bør notere: https://tryfeedflow.app/no/guider/allergendagbok
-- Bør du logge babyens søvn? Hva en logg viser: https://tryfeedflow.app/no/guider/bor-du-logge-babyens-sovn
-- Slik bytter du morsmelkerstatning trygt: https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning
-- D-vitamin til babyer: logg dråper og morsmelkerstatning: https://tryfeedflow.app/no/guider/d-vitamin-til-babyer
-- Dele babyloggen med partneren eller omsorgspersonen din: https://tryfeedflow.app/no/guider/dele-babyloggen-med-partner
+- Allergen- og reaksjonsdagbok for baby: hva du noterer: https://tryfeedflow.app/no/guider/allergendagbok
+- Bør du logge babyens søvn?: https://tryfeedflow.app/no/guider/bor-du-logge-babyens-sovn
+- Kan du bytte morsmelkerstatning?: https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning
+- Trenger babyen min D-vitamindråper?: https://tryfeedflow.app/no/guider/d-vitamin-til-babyer
+- Del babyloggen med partner eller omsorgsperson: https://tryfeedflow.app/no/guider/dele-babyloggen-med-partner
 - Farger på babybæsj: hva hver farge betyr: https://tryfeedflow.app/no/guider/farger-pa-babybaesj
-- Hva du bør logge de første ukene med en nyfødt (og hva du kan hoppe over): https://tryfeedflow.app/no/guider/hva-logge-nyfodt-forste-ukene
-- Hva du bør ta med til babyens time hos barnelegen: https://tryfeedflow.app/no/guider/hva-ta-med-til-barnelegen
+- Hva du bør logge de første ukene med en nyfødt: https://tryfeedflow.app/no/guider/hva-logge-nyfodt-forste-ukene
+- Hva du bør ta med til barnelegen: https://tryfeedflow.app/no/guider/hva-ta-med-til-barnelegen
 - Hvor lenge bør en nyfødt die på hver side?: https://tryfeedflow.app/no/guider/hvor-lenge-skal-babyen-die
 - Hvor mye sover babyer? Timer etter alder: https://tryfeedflow.app/no/guider/hvor-mye-sover-babyer
-- Hvor ofte bør jeg pumpe? Det sier CDC, NHS og AAP: https://tryfeedflow.app/no/guider/hvor-ofte-pumpe
-- Hvor ofte skal en nyfødt spise? Mating etter alder: https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise
-- Hvor treffsikker er FlowCast? Hva gjør en prognose pålitelig: https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast
-- Hvorfor logge babyens bleier? Hva antall og farger forteller: https://tryfeedflow.app/no/guider/hvorfor-logge-babyens-bleier
-- Når bør du gi allergener som peanøtt og egg?: https://tryfeedflow.app/no/guider/introdusere-allergener
-- Hva er klyngemating? Hvor lenge varer det?: https://tryfeedflow.app/no/guider/klyngemating
-- Kombinere amming og morsmelkerstatning: https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning
+- Hvor ofte bør jeg pumpe? Dette sier kildene: https://tryfeedflow.app/no/guider/hvor-ofte-pumpe
+- Hvor ofte skal en nyfødt spise? Måltider etter alder: https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise
+- Hvor treffsikker er FlowCast? Anslag for måltider: https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast
+- Hvorfor logge babyens bleier? Antall og farger: https://tryfeedflow.app/no/guider/hvorfor-logge-babyens-bleier
+- Når kan babyen få allergener som peanøtt og egg?: https://tryfeedflow.app/no/guider/introdusere-allergener
+- Hva er klyngemating? Dette sier kildene: https://tryfeedflow.app/no/guider/klyngemating
+- Kombinert mating: morsmelk og morsmelkerstatning: https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning
 - Logge babyen uten bekymring: https://tryfeedflow.app/no/guider/logge-baby-uten-bekymring
-- Hvor mye morsmelkerstatning trenger en baby?: https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder
+- Hvor mye morsmelkerstatning? Mengder etter alder: https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder
 - Hvor lenge kan morsmelk stå framme?: https://tryfeedflow.app/no/guider/oppbevaring-av-morsmelk
 - Får babyen min nok mat? Tegn du kan se etter: https://tryfeedflow.app/no/guider/spiser-babyen-nok
-- Er det normalt at babyen spytter opp?: https://tryfeedflow.app/no/guider/spytting-eller-refluks
+- Er det normalt at babyen gulper? Gulp eller oppkast: https://tryfeedflow.app/no/guider/spytting-eller-refluks
 - Når kan babyer begynne med fast føde?: https://tryfeedflow.app/no/guider/starte-med-fast-fode
 - Hva er tempostyrt flaskemating? Slik gjør du det: https://tryfeedflow.app/no/guider/tempostyrt-flaskemating
-- Bør du bruke en app til å logge babyens mating?: https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating
-- Trygg morsmelkerstatning: tilberedning og oppbevaring: https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning
+- Bør du bruke en app til å logge babyens måltider?: https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating
+- Morsmelkerstatning: tilberedning, oppbevaring og tid: https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning
 - Når kan babyer drikke vann?: https://tryfeedflow.app/no/guider/vann-til-babyer
-- Hvor mange våte bleier bør en nyfødt ha?: https://tryfeedflow.app/no/guider/vate-og-skitne-bleier
-- Skal du vekke en baby som sover for å mate?: https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating
-- WHO-persentiler for baby: vekt, høyde og hode: https://tryfeedflow.app/no/guider/vekstpersentiler-who
+- Hvor mange våte bleier skal en nyfødt ha?: https://tryfeedflow.app/no/guider/vate-og-skitne-bleier
+- Bør du vekke en sovende baby for å gi mat?: https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating
+- Vekstpersentiler for baby: vekt og lengde: https://tryfeedflow.app/no/guider/vekstpersentiler-who
 
 ## Sider på norsk
 - Logg for amming, pumping og kombinert mating: https://tryfeedflow.app/no/amming-og-pumping
@@ -726,36 +726,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Guider på dansk
 - Guider om at give din baby mad: https://tryfeedflow.app/da/guider
-- Allergen- og reaktionsdagbog for baby: hvad du skriver ned: https://tryfeedflow.app/da/guider/allergen-og-reaktionsdagbog
+- Allergen- og reaktionsdagbog: hvad du skal notere: https://tryfeedflow.app/da/guider/allergen-og-reaktionsdagbog
 - Babys afføring: farver og hvad de betyder: https://tryfeedflow.app/da/guider/babys-afforing-farver
 - Log din babys dag uden uro: https://tryfeedflow.app/da/guider/babytracking-uden-uro
-- Hvad er klyngeamning, og hvor længe varer det?: https://tryfeedflow.app/da/guider/cluster-feeding
-- D-vitamin til babyer: følg dråber og modermælkserstatning: https://tryfeedflow.app/da/guider/d-vitamin-til-babyer
-- Del babyens log med din partner eller omsorgsperson: https://tryfeedflow.app/da/guider/del-babyens-log-med-din-partner
-- Er det normalt, at babyen gylper? Refluks og advarselstegn: https://tryfeedflow.app/da/guider/gylp-og-refluks
-- Hvad du skal have med til din babys besøg hos børnelægen: https://tryfeedflow.app/da/guider/hvad-skal-du-have-med-til-boernelaegen
-- Hvad du skal logge de første uger med en nyfødt (og hvad du kan springe over): https://tryfeedflow.app/da/guider/hvad-skal-du-logge-de-foerste-uger
-- Hvor længe skal en nyfødt die på hver side?: https://tryfeedflow.app/da/guider/hvor-laenge-skal-en-baby-amme
+- Hvad er klyngeamning? Hvad kilderne siger: https://tryfeedflow.app/da/guider/cluster-feeding
+- Har min baby brug for D-vitamindråber?: https://tryfeedflow.app/da/guider/d-vitamin-til-babyer
+- Del babyens log med partner eller omsorgsperson: https://tryfeedflow.app/da/guider/del-babyens-log-med-din-partner
+- Er det normalt, at babyen gylper? Gylp og opkast: https://tryfeedflow.app/da/guider/gylp-og-refluks
+- Hvad skal du have med til børnelægen?: https://tryfeedflow.app/da/guider/hvad-skal-du-have-med-til-boernelaegen
+- Hvad skal du logge de første uger med en nyfødt?: https://tryfeedflow.app/da/guider/hvad-skal-du-logge-de-foerste-uger
+- Hvor længe skal en nyfødt die ved hvert bryst?: https://tryfeedflow.app/da/guider/hvor-laenge-skal-en-baby-amme
 - Hvor meget modermælkserstatning skal en baby have?: https://tryfeedflow.app/da/guider/hvor-meget-modermaelkserstatning-efter-alder
 - Hvor meget sover babyer? Timer efter alder: https://tryfeedflow.app/da/guider/hvor-meget-sover-babyer
 - Hvor ofte skal en nyfødt spise? Måltider efter alder: https://tryfeedflow.app/da/guider/hvor-ofte-skal-en-nyfoedt-spise
-- Hvor ofte skal jeg pumpe? Hvad CDC, NHS og AAP siger: https://tryfeedflow.app/da/guider/hvor-ofte-skal-jeg-pumpe
-- Hvor præcis er FlowCast? Hvad gør en prognose pålidelig: https://tryfeedflow.app/da/guider/hvor-praecis-er-flowcast
-- Hvorfor logge din babys bleer? Hvad antal og farver fortæller: https://tryfeedflow.app/da/guider/hvorfor-logge-babys-bleer
+- Hvor ofte skal jeg pumpe? Hvad kilderne siger: https://tryfeedflow.app/da/guider/hvor-ofte-skal-jeg-pumpe
+- Hvor præcis er FlowCast? Skøn over måltider: https://tryfeedflow.app/da/guider/hvor-praecis-er-flowcast
+- Hvorfor logge babys bleer? Antal og farver: https://tryfeedflow.app/da/guider/hvorfor-logge-babys-bleer
 - Hvornår giver man allergener som jordnød og æg?: https://tryfeedflow.app/da/guider/introduktion-af-allergener
 - Blandet fodring: modermælk og modermælkserstatning: https://tryfeedflow.app/da/guider/kombineret-madning
-- Sikker modermælkserstatning: tilberedning og tid: https://tryfeedflow.app/da/guider/modermaelkserstatning-sikkerhed
+- Hvor længe må en flaske med erstatning stå fremme?: https://tryfeedflow.app/da/guider/modermaelkserstatning-sikkerhed
 - Hvor længe kan modermælk stå fremme?: https://tryfeedflow.app/da/guider/opbevaring-af-modermaelk
-- Skal du bruge en babytracker til måltider? Et ærligt svar: https://tryfeedflow.app/da/guider/skal-du-bruge-en-fodringstracker
-- Skal du logge din babys søvn? Hvad en log viser: https://tryfeedflow.app/da/guider/skal-du-logge-babys-soevn
+- Skal du bruge en babytracker til måltider?: https://tryfeedflow.app/da/guider/skal-du-bruge-en-fodringstracker
+- Skal du logge din babys søvn?: https://tryfeedflow.app/da/guider/skal-du-logge-babys-soevn
 - Skal du vække en sovende baby for at give mad?: https://tryfeedflow.app/da/guider/skal-man-vaekke-en-sovende-baby-for-at-give-mad
-- Sådan skifter du babys modermælkserstatning sikkert: https://tryfeedflow.app/da/guider/skift-af-modermaelkserstatning
+- Kan du skifte babys modermælkserstatning?: https://tryfeedflow.app/da/guider/skift-af-modermaelkserstatning
 - Spiser min baby nok? Tegn, du kan kigge efter: https://tryfeedflow.app/da/guider/spiser-min-baby-nok
 - Hvornår kan babyer begynde på fast føde?: https://tryfeedflow.app/da/guider/start-med-fast-foede
 - Hvad er tempostyret flaskefodring? Sådan gør du: https://tryfeedflow.app/da/guider/tempostyret-flaskemad
 - Hvor mange våde bleer skal en nyfødt have?: https://tryfeedflow.app/da/guider/vaade-og-beskidte-bleer
 - Hvornår kan babyer drikke vand?: https://tryfeedflow.app/da/guider/vand-til-babyer
-- WHO-percentiler for babyer: vægt, højde og hoved: https://tryfeedflow.app/da/guider/who-vaekstpercentiler
+- Babys vækstpercentiler: vægt og længde: https://tryfeedflow.app/da/guider/who-vaekstpercentiler
 
 ## Sider på dansk
 - Tracker til amning, pumpning og blandet fodring: https://tryfeedflow.app/da/amning-og-pumpning
@@ -787,36 +787,36 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 
 ## Oppaat suomeksi
 - Oppaat vauvan ruokintaan: https://tryfeedflow.app/fi/oppaat
-- Milloin vauvalle voi antaa maapähkinää ja kananmunaa: https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle
-- Vauvan allergia- ja reaktiopäiväkirja: mitä kirjata: https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja
-- D-vitamiini vauvalle: seuraa tippoja ja korvikkeen määrää: https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle
+- Milloin vauvalle annetaan maapähkinää ja kananmunaa?: https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle
+- Vauvan allergeeni- ja reaktiopäiväkirja: https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja
+- Tarvitseeko vauvani D-vitamiinitippoja?: https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle
 - Yhdistelmäruokinta: äidinmaito ja korvike: https://tryfeedflow.app/fi/oppaat/imetys-ja-korvike-yhdessa
-- Vauvan lokin jakaminen kumppanin tai hoitajan kanssa: https://tryfeedflow.app/fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa
-- Kannattaako käyttää vauvan syöttöseurantaa? Rehellinen vastaus: https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja
-- Kannattaako vauvan unta seurata? Mitä kirjaus näyttää: https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-vauvan-unta
+- Vauvan kirjausten jakaminen kumppanin tai hoitajan kanssa: https://tryfeedflow.app/fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa
+- Kannattaako käyttää vauvan syöttöseurantaa?: https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja
+- Kannattaako vauvan unta seurata?: https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-vauvan-unta
 - Milloin vauva voi aloittaa kiinteät ruoat?: https://tryfeedflow.app/fi/oppaat/kiinteiden-aloitus
-- Korvikkeen turvallisuus: valmistus, säilytys ja pullon ajastin: https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus
-- Vauvan korvikkeen vaihtaminen turvallisesti: https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen
-- Kuinka kauan vastasyntynyt imee per puoli?: https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee
-- Kuinka tarkka FlowCast on? Mikä tekee syöttöennusteesta luotettavan: https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on
-- Kuinka usein pitäisi pumpata? CDC, NHS ja AAP: https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata
-- Miksi seurata vauvan vaippoja? Mitä määrät ja värit kertovat: https://tryfeedflow.app/fi/oppaat/miksi-seurata-vauvan-vaippoja
+- Korvikkeen valmistus, säilytys ja ajastin: https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus
+- Voiko vauvan korviketta vaihtaa?: https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen
+- Kuinka kauan vastasyntynyt imee kummaltakin puolelta?: https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee
+- Kuinka tarkka FlowCast on? Syöttöarviot: https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on
+- Kuinka usein pitäisi pumpata? Mitä lähteet sanovat: https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata
+- Miksi kirjata vauvan vaipat? Määrät ja värit: https://tryfeedflow.app/fi/oppaat/miksi-seurata-vauvan-vaippoja
 - Milloin vauva voi juoda vettä?: https://tryfeedflow.app/fi/oppaat/milloin-vauva-voi-juoda-vetta
-- Mitä ottaa mukaan vauvan käynnille lastenlääkärillä: https://tryfeedflow.app/fi/oppaat/mita-ottaa-mukaan-lastenlaakarille
-- Mitä seurata vastasyntyneen ensimmäisinä viikkoina (ja mitä jättää väliin): https://tryfeedflow.app/fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina
+- Mitä ottaa mukaan vauvan lastenlääkärikäynnille: https://tryfeedflow.app/fi/oppaat/mita-ottaa-mukaan-lastenlaakarille
+- Mitä seurata vastasyntyneen ensimmäisinä viikkoina: https://tryfeedflow.app/fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina
 - Paljonko korviketta vauva tarvitsee? Iän mukaan: https://tryfeedflow.app/fi/oppaat/paljonko-korviketta-vauva-tarvitsee
-- Paljonko vauvat nukkuvat? Unen määrä iän mukaan: https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu
+- Kuinka paljon vauvat nukkuvat? Tunnit iän mukaan: https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu
 - Pitääkö nukkuva vauva herättää syömään?: https://tryfeedflow.app/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan
-- Mitä on pullonsyöttö vauvan tahtiin? Näin se tehdään: https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin
+- Mitä on pullonsyöttö vauvan tahtiin?: https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin
 - Kuinka kauan äidinmaito voi olla esillä?: https://tryfeedflow.app/fi/oppaat/rintamaidon-sailytys
-- Syökö vauva tarpeeksi? Merkit, joita kannattaa seurata: https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi
-- Mitä on tiheä imetys? Kuinka kauan se kestää: https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva
-- Kuinka usein vastasyntynyt syö? Syöttö iän mukaan: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali
-- Montako märkää vaippaa vastasyntyneellä on?: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara
-- Onko vauvan pulauttelu normaalia? Refluksi ja röyhtäytys: https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi
-- Vauvan kakan väritaulukko: mitä kukin väri tarkoittaa: https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari
+- Syökö vauvani tarpeeksi? Merkit, joita seurata: https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi
+- Mitä on tiheä imetys? Mitä lähteet sanovat: https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva
+- Kuinka usein vastasyntyneen pitäisi syödä?: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali
+- Montako märkää vaippaa vastasyntyneellä pitäisi olla?: https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara
+- Onko vauvan pulauttelu normaalia? Pulauttelu ja oksentelu: https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi
+- Vauvan kakan väritaulukko: mitä värit tarkoittavat: https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari
 - Vauvan seuranta ilman ahdistusta: https://tryfeedflow.app/fi/oppaat/vauvan-seuranta-ilman-ahdistusta
-- WHO:n vauvan kasvupersentiilit: paino, pituus ja pää: https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit
+- Vauvan kasvupersentiilit: paino ja pituus: https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit
 
 ## Sivut suomeksi
 - Feed Flow imetysohjaajille ja lastenlääkäreille: https://tryfeedflow.app/fi/ammattilaisille
