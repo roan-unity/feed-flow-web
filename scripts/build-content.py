@@ -543,7 +543,7 @@ def render(page):
         home_url = page.get("home") or ("/no" if html_lang == "nb" else "/")
     hero = page.get("hero")
     og_image, og_height = ("https://tryfeedflow.app" + hero, 670) if hero else ("https://tryfeedflow.app/og.png", 630)
-    og_alt = escape(page["og_alt"], quote=True) if page.get("og_alt") else escape(page.get("hero_alt", ""), quote=True) if hero else (conf["og_alt"] if conf else t["og_alt"] if "og_alt" in t else "Four real Feed Flow screens: bottle countdown, FlowCast, vitamin D tracking and a feeding and growth report")
+    og_alt = escape(page["og_alt"], quote=True) if page.get("og_alt") else escape(page.get("hero_alt", ""), quote=True) if hero else (conf["og_alt"] if conf else t["og_alt"] if "og_alt" in t else "Feed Flow! Baby Tracker: five App Store slides for logging, sleep, diapers, weight and health")
     hero_figure = ""
     if hero:
         small = hero[: -len("-1200.webp")] + "-800.webp"
