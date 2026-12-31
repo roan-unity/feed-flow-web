@@ -48,7 +48,9 @@ enabled language and **stops the build** until it is translated.
 
 `guide_ui` in `content/i18n/<lang>.json` holds the help block ("When to get help"), its folded list of pages, the app line and the note at the end of
 the Sources section. The English is `GUIDE_UI_EN` in `scripts/build-content.py`; a missing string stops the build, a changed English one shows as STALE
-(`stamp:<lang>:guide_ui`). The linked pages and the emergency numbers are the English ones in every language. `sources_note` is legal text: a new or
+(`stamp:<lang>:guide_ui`). The linked pages are the English ones in every language. The emergency
+numbers are not: a translation never says 911 or 999 to a reader elsewhere. It says "your local emergency number" and names a country with its number only when
+someone has read that number on the country's official page (or the European Commission's page on 112). US services such as 988 are marked as US services. `sources_note` is legal text: a new or
 changed translation needs the founder's approval before it goes live. A guide's `faqs` follow the questions the English page shows (`en_only.faqs` where it exists).
 
 ## When English changes

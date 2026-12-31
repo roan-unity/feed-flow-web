@@ -640,7 +640,8 @@ GUIDE_HELP = {
 
 
 # The words around every English guide: the help block, the app line and the sources note. The linked pages (HELP_PAGES urls) and
-# which of them a guide shows (GUIDE_HELP) are the same in every language.
+# which of them a guide shows (GUIDE_HELP) are the same in every language. The emergency number is not: a translated help_text says "your local emergency
+# number" and names a country's number only when it was read on that country's official page (TRANSLATING.md).
 GUIDE_UI_EN = {"help_heading": HELP_HEADING, "help_text": HELP_TEXT, "help_line": HELP_LINE, "help_more": HELP_MORE, "org_separator": ": ",
                "orgs": {org: org for org, _, _ in HELP_PAGES.values()}, "topics": {key: topic for key, (_, topic, _) in HELP_PAGES.items()},
                "app_line": APP_LINE, "sources_note": SOURCES_NOTE}
@@ -743,7 +744,7 @@ def render(page):
             body_html = body_html[:at] + in_body + body_html[at:]
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
         minutes = max(2, round(words / 220))
-        guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0].format(n=minutes)}</span><span>{conf["guide_meta"][1]}</span></p>' if conf
+        guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0].format(n=minutes)} <b style="color:var(--accent);margin:0 5px">·</b> {conf["guide_meta"][1]}</span></p>' if conf
                       else f'<p class="guide-meta">{f'<span>Updated {page.get("updated", "November 2026")}</span>' if not en_guide else ""}<span>{minutes} min read</span>{"" if en_guide and '<section id="sources">' not in body_html else f'<span>{"Every source is listed on this page" if en_guide else "Every figure links to its source"}</span>'}</p>')
     else:
         lead_figure = shot_figure.replace("{prio}", 'fetchpriority="high"')
