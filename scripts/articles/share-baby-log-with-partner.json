@@ -26,7 +26,7 @@
     ],
     [
       "What is not shared with the other caregiver?",
-      "You can mark a comment so only you see it. Some things stay on one phone: photos you add to an entry, such as a diaper photo, milestones, and saved solids presets. Your baby's profile photo is shared with the people you invite. The other phone does not show a bottle, nursing or pumping session until it is finished. The rest of the day syncs to everyone you share the baby with."
+      "Milestones, saved solids presets, photos on an entry, and any comment you mark as private. A feed or pumping session shows up once it is finished."
     ],
     [
       "Does sharing cost extra?",
@@ -34,7 +34,7 @@
     ],
     [
       "My partner's logs do not show up on my phone. What now?",
-      "Most often it is iCloud catching up or one phone being signed out of iCloud. Our sync help page goes through it step by step, and support will help if that does not fix it."
+      "Check first that both phones are signed in to iCloud. The sync help page linked above has the rest of the steps."
     ]
   ],
   "related": [

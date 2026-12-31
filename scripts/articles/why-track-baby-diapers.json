@@ -33,7 +33,7 @@
     ],
     [
       "Is diaper tracking free in Feed Flow?",
-      "Logging diapers and seeing today and the last seven days as counts is free. Charts over 7 or 30 days and the Diapers section of the baby report are part of Premium."
+      "Logging diapers and seeing today and the last seven days as counts is free. Charts over 7 or 30 days and the Diapers section of the baby report are part of Premium. You can always open your own entries, however old they are, and totals and comparisons older than 14 days are part of Premium."
     ]
   ],
   "related": [
@@ -74,7 +74,8 @@
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
     ],
     "image": "/screens/guides/diaper-sheet-360.webp",
     "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",

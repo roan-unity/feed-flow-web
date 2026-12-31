@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Tracking Your Baby Without the Anxiety | Feed Flow",
-  "description": "How to log feeds, diapers and sleep without letting the numbers take over: log what helps, skip the rest, and why showing data beats grading a baby.",
+  "description": "How to log feeds, diapers and sleep without letting the numbers take over: what to log, what you can skip, and when to put the phone down for a while.",
   "eyebrow": "Calm tracking guide",
   "h1": "Tracking your baby without the anxiety",
-  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. For most healthy, full-term babies, the American Academy of Pediatrics (AAP) encourages parents to look to their baby rather than the clock. A log is useful when it remembers things for you. It stops being useful when it feels like a test. Here is how to keep it useful: log what helps, skip the rest, and let the numbers be a record, not a verdict.",
+  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. For most healthy, full-term babies, the American Academy of Pediatrics (AAP) encourages parents to look to their baby rather than the clock. A log is useful when it remembers things for you. It stops being useful when it feels like a test. Here is how to keep it useful.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -77,19 +77,15 @@
     "srcset": "/screens/guides/today-few-360.webp 1x, /screens/guides/today-few-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Home screen for Maya with four entries: two nursing sessions and two naps, each with its time.",
+    "alt": "Feed Flow’s Today screen for Maya with four entries: two nursing sessions and two naps, each with its time.",
     "faqs": [
       [
         "Does tracking my baby make me more anxious?",
         "It can, for some parents, and it is fair to stop if it does. Some families do better with no tracking at all."
       ],
       [
-        "What should I track, and what can I skip?",
-        "Track what you would otherwise have to remember: feed times when two people share the nights, diapers in the first weeks when the pediatrician asks, a new food, a sick spell. Skip whatever makes you feel behind. You choose what to track in Feed Flow, and everything is optional."
-      ],
-      [
         "Does Feed Flow tell me if my baby is doing well?",
-        "No. It shows what you logged, your baby's usual range from your own logs, and what named references say."
+        "No. It shows what you logged, your baby's usual range from your own logs, how the numbers compare with typical ranges for age, and what named references say. Your pediatrician can tell you how your baby is doing."
       ]
     ],
     "date": "2026-12-31"

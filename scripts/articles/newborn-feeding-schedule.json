@@ -77,7 +77,7 @@
     "srcset": "/screens/guides/today-nursing-360.webp 1x, /screens/guides/today-nursing-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Home screen for Maya as a newborn: two nursing sessions of 14 and 19 minutes with a 37 minute gap between them, a wet diaper and a nap.",
+    "alt": "Feed Flow’s Today screen for Maya as a newborn: two nursing sessions of 14 and 19 minutes with a 37 minute gap between them, a wet diaper and a nap.",
     "citations": [
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
@@ -95,7 +95,7 @@
     "faqs": [
       [
         "Should I wake my newborn to feed?",
-        "In the first weeks, sometimes. The CDC says babies need to eat every 2 to 4 hours at first, so you may need to wake your baby. For formula-fed babies, the AAP says to wake them if they sleep longer than 4 to 5 hours and start missing feedings."
+        "In the first weeks, sometimes. How long is too long depends on how your baby is fed. The AAP gives hours for breastfed and formula-fed babies, and both are in the section on waking above."
       ],
       [
         "How many times a day should a newborn eat?",
@@ -107,7 +107,7 @@
       ],
       [
         "What are the first signs a newborn is hungry?",
-        "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering or licking the lips, and clenched hands. The AAP adds rooting, sticking the tongue out and fussiness. The CDC and the AAP both call crying a late sign of hunger."
+        "The CDC lists hands to the mouth, turning toward the breast or bottle, puckering or licking the lips, and clenched hands. The AAP adds rooting, sticking the tongue out and fussiness."
       ]
     ],
     "date": "2026-12-31"

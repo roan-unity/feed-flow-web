@@ -77,7 +77,8 @@
       "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/formula-milk-questions/",
       "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
     ],
     "image": "/screens/guides/milk-today-360.webp",
     "srcset": "/screens/guides/milk-today-360.webp 1x, /screens/guides/milk-today-720.webp 2x",
@@ -91,7 +92,7 @@
       ],
       [
         "How do I know my formula-fed baby is getting enough?",
-        "The AAP and NHS point to wet diapers and weight gain. The AAP says at least 5 to 6 wet diapers a day after the first 4 to 5 days. The NHS says around 6 a day from a few days after birth, and to speak to your doctor about any concerns about weight gain."
+        "The AAP and NHS point to wet diapers and weight gain. The NHS says around 6 wet diapers a day from a few days after birth, and to speak to your doctor about any concerns about weight gain. What to do about too few wet diapers is under When to call the doctor."
       ]
     ],
     "date": "2026-12-31"

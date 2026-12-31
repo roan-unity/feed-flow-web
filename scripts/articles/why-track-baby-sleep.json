@@ -29,11 +29,11 @@
     ],
     [
       "Do I have to say whether it was a nap or night sleep?",
-      "No. If the middle of the sleep falls between 7 PM and 6 AM it counts as night sleep, and anything else is a nap."
+      "No. The app works it out from the time of the sleep and how close it is to the night."
     ],
     [
       "Is sleep tracking free?",
-      "Logging sleep is free, including from the Lock Screen. The history of earlier days on the Sleep card and the Naps and nights section of the baby report are part of Premium."
+      "Logging sleep is free. The week view of nights and naps and the Naps and nights section of the baby report are part of Premium. You can always open your own entries, however old they are, and totals and comparisons older than 14 days are part of Premium."
     ]
   ],
   "related": [

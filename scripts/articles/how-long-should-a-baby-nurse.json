@@ -101,16 +101,7 @@
       "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
       "https://www.who.int/health-topics/breastfeeding"
     ],
-    "faqs": [
-      [
-        "How long should a newborn nurse on each side?",
-        "There is no set number of minutes per side. The NHS says to let your baby guide you on how long, and to encourage feeding fully from each breast."
-      ],
-      [
-        "How often should a newborn breastfeed?",
-        "The CDC and AAP both say about 8 to 12 times in 24 hours. The NHS says 8 to 12 feeds or more every 24 hours in the first few weeks. The AAP says to leave no more than about 2 to 3 hours between feeds in the day, or 4 hours at night."
-      ]
-    ],
+    "faqs": [],
     "date": "2026-12-31"
   }
 }
