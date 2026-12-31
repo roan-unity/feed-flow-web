@@ -85,7 +85,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-03",
-       "alt": "Breastfeeding minutes, day by day. Left and right, added up"
+       "alt": "Breastfeeding, day by day. Minutes left and right, added up"
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-04",
@@ -101,7 +101,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/nursing-08",
@@ -207,11 +207,11 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/pumping-06",
-       "alt": "See what a session gives. Your last 14 sessions, left and right"
+       "alt": "See how much a session gives. Your last 14 sessions, left and right"
       },
       {
        "img": "/screens/landing/p4-1690-gb/pumping-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/pumping-08",
@@ -326,11 +326,11 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-02",
-       "alt": "Drag to what’s left, the ml add up. Then keep the bottle or finish it"
+       "alt": "Drag to what’s left, the maths is done. Then keep the bottle or finish it"
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-03",
-       "alt": "How much milk today. So far, beside a usual day"
+       "alt": "How much milk today. So far, beside what’s usual by now"
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-04",
@@ -346,7 +346,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-08",
@@ -437,19 +437,19 @@
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-solids.jpg",
-     "og_alt": "Slide from the weaning and allergen tracker: Log the meal, food by food",
+     "og_alt": "Slide from the weaning and allergen tracker: Log weaning meals, food by food",
      "frames": [
       {
        "img": "/screens/landing/p4-1690-gb/solids-01",
-       "alt": "Log the meal, food by food. Then how much, from a taste to a lot"
+       "alt": "Log weaning meals, food by food. Then how much, from a taste to a lot"
       },
       {
        "img": "/screens/landing/p4-1690-gb/solids-02",
-       "alt": "Each allergen, with its first date. And how often it has been tasted. Premium"
+       "alt": "Each allergen, from the first taste. The date, and how often it’s been tasted. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/solids-03",
-       "alt": "What your baby has tried so far. Foods counted, with their first dates. Premium"
+       "alt": "What your baby has tried so far. Every food counted, with the date first tried. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/solids-04",
@@ -465,7 +465,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/solids-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/solids-08",
@@ -576,7 +576,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/sleep-03",
-       "alt": "Naps and nights on one day. The night and every nap, added up"
+       "alt": "Naps and nights, all in one day. The night and every nap, added up"
       },
       {
        "img": "/screens/landing/p4-1690-gb/sleep-04",
@@ -592,7 +592,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/sleep-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/sleep-08",
@@ -707,7 +707,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/diaper-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/diaper-08",
@@ -814,7 +814,7 @@
      "frames": [
       {
        "img": "/screens/landing/p4-1690-gb/growth-01",
-       "alt": "Every weigh-in on the WHO curve. With the latest percentile"
+       "alt": "Every weigh-in on the WHO curve. With the latest centile"
       },
       {
        "img": "/screens/landing/p4-1690-gb/growth-02",
@@ -838,7 +838,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/growth-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/growth-08",
@@ -933,15 +933,15 @@
      "frames": [
       {
        "img": "/screens/landing/p4-1690-gb/health-01",
-       "alt": "Never lose track of what matters. Flag a sick day, or anything else you log"
+       "alt": "Never lose track of what matters. Flag a day your baby’s unwell, or anything else"
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-02",
-       "alt": "Sick days, with their dates. Ready for the next visit"
+       "alt": "Days unwell, with their dates. Ready for the next appointment"
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-03",
-       "alt": "Everything flagged, in one place. Open it before the next visit"
+       "alt": "Everything flagged, in one place. Open it before the next appointment"
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-04",
@@ -953,11 +953,11 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-06",
-       "alt": "Feeds, day by day. A sick day gets a small mark"
+       "alt": "Feeds, day by day. A small dot marks a day your baby was unwell"
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/health-08",
@@ -1077,7 +1077,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/newborn-04",
-       "alt": "When did your baby last feed? The last feed and today’s count, always on Home"
+       "alt": "When did your baby last feed? The last feed and today’s count, right on Home"
       },
       {
        "img": "/screens/landing/p4-1690-gb/newborn-05",
@@ -1194,7 +1194,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/doctor-report-06",
-       "alt": "Sick days, with their dates. Ready for the next visit"
+       "alt": "Days unwell, with their dates. Ready for the next appointment"
       },
       {
        "img": "/screens/landing/p4-1690-gb/doctor-report-07",
@@ -1202,7 +1202,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/doctor-report-08",
-       "alt": "Watch your baby grow. Weight on the growth curve"
+       "alt": "Watch your baby grow. Weight on the growth chart"
       }
      ]
     }
@@ -1214,7 +1214,7 @@
    "crumb": "Shared feeding log",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
-   "description": "A shared baby tracker for you, your partner, grandparents or a babysitter. Everyone logs from their own iPhone. Sharing is free.",
+   "description": "A shared baby tracker for you, your partner, grandparents or a nanny. Everyone logs from their own iPhone. Sharing is free.",
    "h1": "A shared baby tracker for you and your partner",
    "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone, so you can look instead of asking \"has the baby been fed?\"",
    "heroes": [],
@@ -1307,7 +1307,7 @@
       },
       {
        "img": "/screens/landing/p4-1690-gb/family-sharing-07",
-       "alt": "The day ahead in FlowCast, with a likely time for each feed from your baby’s own rhythm. Premium"
+       "alt": "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium"
       },
       {
        "img": "/screens/landing/p4-1690-gb/family-sharing-08",
