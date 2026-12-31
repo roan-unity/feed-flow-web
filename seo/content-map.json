@@ -142,7 +142,7 @@
     {
       "url": "https://tryfeedflow.app/resources",
       "title": "Baby Feeding, Sleep, Diaper & Health Guides | Feed Flow",
-      "intent": "Feed Flow resource hub",
+      "intent": "Guides",
       "role": "hub",
       "primaryQueries": [
         "baby feeding guides",

@@ -39,9 +39,9 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next feed and the rest of the day ahead in FlowCast, full history, height and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, full history, height and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -188,9 +188,9 @@
     "parent"
    ],
    "q": "How is it different from Huckleberry, Nara or Baby Tracker?",
-   "a": "Those are good apps. Huckleberry is built around sleep plans and nap timing. Feed Flow keeps feeding, sleep, diapers, growth and health in one record, and it does not build sleep schedules. If sleep coaching is what you need, choose a sleep app. If you want to see how eating, diapers, growth and reactions fit together, that is what we built. The compare pages go through each app fairly.",
+   "a": "Those are good apps. Huckleberry is built around sleep plans and nap timing. Feed Flow keeps feeding, sleep, diapers, growth and health in one record, and it does not build sleep schedules. If sleep coaching is what you need, choose a sleep app. If you want to see how eating, diapers, growth and reactions fit together, that is what we built. Our compare pages go through each app fairly: https://tryfeedflow.app/compare",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -241,9 +241,9 @@
     "parent"
    ],
    "q": "Can I get my data out?",
-   "a": "Yes. Premium includes an export of your data as files you can open elsewhere, and the baby report as a PDF.",
+   "a": "Yes. Open Settings, then Data, and tap Download my data. You get a JSON file with everything, a CSV timeline for each child and a README that explains them. Photos are not included. The baby report as a PDF is part of Premium.",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -267,9 +267,9 @@
     "parent"
    ],
    "q": "Will I lose my data if I reinstall?",
-   "a": "No, as long as iCloud sync is on. Your data comes back when you reinstall and sign in to the same Apple ID. If you kept your data on the phone only, with iCloud off, reinstalling starts fresh, so keep sync on as the safety net.",
+   "a": "No, as long as iCloud sync is on. Your data comes back when you reinstall and sign in to the same Apple Account. If you kept your data on the phone only, with iCloud off, reinstalling starts fresh, so keep sync on as the safety net.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -281,9 +281,9 @@
     "professional"
    ],
    "q": "How do I log a feed?",
-   "a": "Tap the type above the big log button to choose what to log: formula, pumped milk, nursing, solids or water, and also diapers, sleep and health. For a bottle, set the amount with the slider or the size buttons and tap to log. Nursing and bottles can run as a live timer, you can adjust the start time, and any entry can be edited or deleted afterwards. Everything works with one hand.",
+   "a": "Tap the type above the big log button to choose what to log: formula, pumped milk, nursing, solids or water, and also diapers, sleep and health. For a bottle, set the amount with the slider or the size buttons and tap to log. Nursing and bottles can run as a live timer, you can adjust the start time, and an entry on a baby you added can be edited or deleted later. People you invite can change their own entries for 48 hours. Everything works with one hand.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -294,9 +294,9 @@
     "parent"
    ],
    "q": "What are Smart sizes?",
-   "a": "Instead of asking you to set up bottle sizes, Feed Flow learns the amounts you usually pour. After a few bottles it offers them as one-tap buttons above the slider, and they keep up as your baby grows. You can turn it off any time in Settings.",
+   "a": "Instead of asking you to set up bottle sizes, Feed Flow learns the amounts you usually pour. After a few bottles it offers them as one-tap buttons above the slider, and they keep up as your baby grows. You can turn it off any time in Settings, under Logging, with the Smart Tap switch.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -322,9 +322,9 @@
     "professional"
    ],
    "q": "Is Feed Flow only for feeding?",
-   "a": "No. You can log feeding, sleep, diapers, solids and allergens, vitamin D, growth, milestones, sick days, medicine and vaccines. It all sits on one timeline and can be gathered in one report. Use the parts you need and leave the rest alone.",
+   "a": "No. You can log feeding, sleep, diapers, solids and allergens, vitamin D, growth, milestones, sick days, medicine and vaccines. It is all kept in one record. Feeds, sleep, diapers, medicine and vaccines share one timeline, and the report, part of Premium, gathers what you logged. Use the parts you need and leave the rest alone.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -335,9 +335,9 @@
     "parent"
    ],
    "q": "What is the typical range on my screen?",
-   "a": "Feed Flow shows a typical range for your baby, learned from your own logs, as a gentle guide and never a grade or a diagnosis. Every baby is different, and a day outside the band is an invitation to look closer, not an alarm. For anything that worries you, follow your pediatrician or midwife.",
+   "a": "Feed Flow shows a typical range for your baby, learned from your own logs. It is not a target. A day outside the band only means the day was different from the usual. For anything that worries you, follow your pediatrician or midwife.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -349,9 +349,9 @@
     "professional"
    ],
    "q": "What does the Home screen show?",
-   "a": "Today's counts sit around your baby's picture, with the last and next meal in the corners, so one look tells you how the day is going. The log button is at the bottom, and the type above it opens the log menu for feeds, sleep, diapers and health.",
+   "a": "Today's counts sit around your baby's picture, with the last meal in the corner and, with Premium, the next one too, so one look tells you how the day is going. The log button is at the bottom, and the type above it opens the log menu for feeds, sleep, diapers and health.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -376,9 +376,9 @@
     "parent"
    ],
    "q": "I paid for Premium but I do not see it. What do I do?",
-   "a": "Open Settings, then Premium, then Restore purchases. Your unlock is tied to your Apple ID, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
+   "a": "Open Settings, then Feed Flow Premium, then Restore purchases. Your unlock is tied to your Apple Account, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -402,9 +402,9 @@
     "parent"
    ],
    "q": "My partner's logs do not show on my phone. What do I do?",
-   "a": "It is nearly always iCloud catching up or one phone being signed out of iCloud. The app has a Troubleshooting page in Settings, and our sync help article walks through it step by step. If that does not solve it, write to support and we will help you.",
+   "a": "It is nearly always iCloud catching up or one phone being signed out of iCloud. The app has a Troubleshooting page in Settings, and our help article walks through it step by step: https://tryfeedflow.app/help/sharing-sync If that does not solve it, write to support and we will help you.",
    "added": "2026-12-04",
-   "updated": "2026-12-04",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -497,9 +497,9 @@
     "parent"
    ],
    "q": "How does the app predict the next feed?",
-   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit. FlowCast is part of Premium.",
+   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit. The time of the next feed is free on the FlowCast card on Home, and the day ahead is part of Premium.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -510,9 +510,9 @@
     "parent"
    ],
    "q": "How accurate is FlowCast?",
-   "a": "Generally quite accurate, and it comes down to two things. First, how complete your logging is: your logged feeds are what FlowCast learns from. Second, how settled your baby's pattern is. Babies change rhythm a lot, with growth spurts, transitions and days when they are unwell or about to be. Then FlowCast is less sure, but it still tries, weighting earlier patterns differently. Once your baby settles into a fairly steady pattern, it becomes a really nice way to prepare for meals and know what to expect.",
+   "a": "It depends on two things: how completely you log, and how steady your baby's days are. When the days change, FlowCast says so.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -523,9 +523,9 @@
     "parent"
    ],
    "q": "Will Feed Flow save me money?",
-   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals are tools that help you pour and prepare closer to what your baby takes, and less milk or formula down the sink can add up over time. How much depends entirely on your feeding, so the app shows an estimate of milk not wasted, never a saving you are owed.",
+   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals are tools that help you pour and prepare closer to what your baby takes, and less milk or formula down the sink can add up over time. How much depends on your feeding, so the app shows the milk left over and how it changed from the week before, never a saving you are owed.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -603,9 +603,9 @@
     "professional"
    ],
    "q": "Does Feed Flow track sleep?",
-   "a": "Yes. Tap Start when your baby goes down, and End nap or End night when they are up, also from the Lock Screen. A night with wakings stays one sleep: tap Woke up and Asleep again, and the night is drawn as an arc with its feeds. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
+   "a": "Yes. Tap Start when your baby falls asleep, and End nap or End night when they are up, also from the Lock Screen. A night with wakings stays one sleep: tap Woke up and Asleep again, and the night is drawn as an arc with its feeds. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
    "added": "2026-12-04",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -644,9 +644,9 @@
     "professional"
    ],
    "q": "What happens when my baby wakes in the night?",
-   "a": "Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. The night is drawn as an arc with its wakings and feeds, and you can open any earlier night afterwards.",
+   "a": "Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. The night is drawn as an arc with its wakings and feeds, and you can open it again later.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
@@ -658,9 +658,9 @@
     "professional"
    ],
    "q": "Can I look back at how a night went?",
-   "a": "Yes. Every night is kept with its wakings and the feeds that happened in it, and you can open any night afterwards. It is a record of what happened, so nothing in it says the night was good or bad.",
+   "a": "Yes. Every night is kept with its wakings and the feeds that happened in it, and you can open it again later. It is a record of what happened, so nothing in it says the night was good or bad.",
    "added": "2026-12-12",
-   "updated": "2026-12-12",
+   "updated": "2026-12-31",
    "status": "live"
   },
   {
