@@ -71,20 +71,7 @@
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s countdown on a bottle of pumped milk: 1:51:48 left of 2 hours, 2 oz left in the bottle and 3 oz taken.",
-    "faqs": [
-      [
-        "How long can breast milk sit out after pumping?",
-        "The CDC says freshly pumped breast milk can stay at room temperature, 77°F or colder, for up to 4 hours. The Academy of Breastfeeding Medicine says 4 hours is best, and 6 to 8 hours may be reasonable for very clean milk in a cooler room. The NHS page gives no room temperature time."
-      ],
-      [
-        "Can I reuse breast milk my baby didn't finish?",
-        "The CDC says to use leftover milk within 2 hours, then discard it. The NHS says to use it within 1 hour of your baby drinking from the bottle and throw away anything left over. The Academy of Breastfeeding Medicine says 1 to 2 hours after the feed ends."
-      ],
-      [
-        "Can you refreeze thawed breast milk?",
-        "The CDC and the NHS both say not to refreeze breast milk once it has thawed. The Academy of Breastfeeding Medicine says there is too little research to make a recommendation."
-      ]
-    ],
+    "faqs": [],
     "date": "2026-12-31"
   }
 }

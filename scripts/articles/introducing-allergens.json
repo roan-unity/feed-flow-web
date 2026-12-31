@@ -8,7 +8,7 @@
   "description": "What the AAP, the CDC and a US expert panel say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.",
   "eyebrow": "Allergen introduction guide",
   "h1": "When and how do you introduce allergens like peanut and egg to a baby?",
-  "intro": "Most guidelines say at about 6 months, with other solid foods. The American Academy of Pediatrics (AAP) says peanut ideally as early as 4 to 6 months, after a few first foods, for babies with no reason to suspect a higher allergy risk. If your baby has severe eczema or an egg allergy, talk to your doctor before you start.",
+  "intro": "Most guidelines say at about 6 months, with other solid foods. The American Academy of Pediatrics (AAP) says peanut ideally as early as 4 to 6 months, after a few first foods, for babies with no reason to suspect a higher allergy risk. If your baby has severe eczema or an egg allergy, the US Centers for Disease Control and Prevention (CDC) says to talk with your child's doctor or nurse about when and how to introduce peanut.",
   "image": "/screens/health-allergens-360.webp",
   "srcset": "/screens/health-allergens-360.webp 1x, /screens/health-allergens-720.webp 2x",
   "width": 360,
@@ -72,6 +72,13 @@
       "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
       "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "hero": null,
+    "faqs": [
+      [
+        "Can I give my baby peanut butter at 4 months?",
+        "Ask your pediatrician first. The AAP says babies with no reason to suspect a higher allergy risk should ideally have peanut as early as 4 to 6 months, once they are ready for solids and have had a few first foods. If your baby has severe eczema or an egg allergy, a US expert panel says to strongly consider an allergy test before peanut. The same panel says not to give peanut butter straight from a spoon before age 4. The AAP describes thinning a little with breast milk or formula."
+      ]
+    ]
   }
 }

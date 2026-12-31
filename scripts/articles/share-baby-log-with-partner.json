@@ -66,6 +66,28 @@
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s Family screen for Maya with three caregivers, and a choice of role for the next one: Co-parent, or Log and view.",
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Which baby tracker can my partner and I both log in?",
+        "Yes, in Feed Flow. You invite your partner from the app, and it is free."
+      ],
+      [
+        "Does everyone need an iPhone?",
+        "Yes. There is no Android app."
+      ],
+      [
+        "What is not shared with the other caregiver?",
+        "Milestones, saved solids presets, photos on an entry, and any comment you mark as private. A feed or pumping session shows up once it is finished."
+      ],
+      [
+        "Does sharing cost extra?",
+        "No, sharing is free, and free users get an alert when someone logs a feed. Premium adds a detailed activity feed of who logged what."
+      ],
+      [
+        "My partner's logs do not show up on my phone. What now?",
+        "Check first that both phones are signed in to iCloud. The sync help page linked above has the rest of the steps."
+      ]
+    ]
   }
 }

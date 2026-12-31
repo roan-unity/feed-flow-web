@@ -111,6 +111,28 @@
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Can I give my newborn water?",
+        "No, unless your pediatrician tells you to. The AAP says babies under 6 months should only drink breast milk or formula."
+      ],
+      [
+        "How much water can a 6-month-old have?",
+        "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. The AAP also writes this as half a cup to 1 cup a day. The NHS gives no amount and says to offer sips from a cup with meals."
+      ],
+      [
+        "Why is water bad for babies under 6 months?",
+        "The AAP warns that extra water can lead to water intoxication, which can be dangerous. The risk is explained near the top of this page."
+      ],
+      [
+        "Should I give my baby water in hot weather?",
+        "In the US, the AAP says no extra water under 6 months, and to call your pediatrician immediately if you are worried that your baby is not drinking enough. The UK's NHS says formula-fed babies under 6 months may need small sips of cooled boiled water in hot weather. Ask your pediatrician before you give any."
+      ],
+      [
+        "Can babies have juice before 12 months?",
+        "The AAP recommends no fruit juice under 12 months, and the CDC says children younger than 12 months should not drink any fruit or vegetable juice."
+      ]
+    ]
   }
 }

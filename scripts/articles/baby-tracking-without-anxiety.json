@@ -78,16 +78,7 @@
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s Today screen for Maya with four entries: two nursing sessions and two naps, each with its time.",
-    "faqs": [
-      [
-        "Does tracking my baby make me more anxious?",
-        "It can, for some parents, and it is fair to stop if it does. Some families do better with no tracking at all."
-      ],
-      [
-        "Does Feed Flow tell me if my baby is doing well?",
-        "No. It shows what you logged, your baby's usual range from your own logs, how the numbers compare with typical ranges for age, and what named references say. Your pediatrician can tell you how your baby is doing."
-      ]
-    ],
+    "faqs": [],
     "date": "2026-12-31"
   }
 }

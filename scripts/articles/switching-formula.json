@@ -8,7 +8,7 @@
   "description": "The AAP says most babies can switch between milk-based formulas, store brands included. When to ask a doctor, and what to do if you can't find yours.",
   "eyebrow": "Switching formula guide",
   "h1": "Can you switch baby formula?",
-  "intro": "Talk with your child's doctor first, says the American Academy of Pediatrics (AAP). For most babies, it says, switching between milk-based formulas is OK, store brands included. The exception it names is a baby on a special formula where the milk protein is already broken down (called hydrolyzed). The AAP says never to water formula down, and the AAP, the Centers for Disease Control and Prevention (CDC) and the Food and Drug Administration (FDA) all warn against homemade formula.",
+  "intro": "Talk with your child's doctor first, says the American Academy of Pediatrics (AAP). For most babies, it says, switching between milk-based formulas is OK, store brands included. The exception it names is a baby on a special formula where the milk protein is already broken down (called hydrolyzed).",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -96,6 +96,28 @@
       "https://www.nhs.uk/conditions/food-allergy/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Is it OK to switch baby formula brands?",
+        "Talk with your child's doctor first. For most babies it is OK, the AAP says, as long as both formulas are milk based. A baby on a hydrolyzed formula is the exception."
+      ],
+      [
+        "Is store brand formula OK?",
+        "The FDA says store brand formulas must meet the same nutrient specifications as name brands, and the CDC says no brand of infant formula is best. Talk with your child's doctor before you switch."
+      ],
+      [
+        "Will switching formula help with gas or spitting up?",
+        "Rarely, according to the AAP. Its bottle-feeding page says switching formulas for frequent crying, spitting up or gas is rarely helpful, and that moving from one milk-based formula to another is not helpful for any symptom. It also says not to switch without talking with your child's doctor."
+      ],
+      [
+        "Can I water down formula to make it last longer?",
+        "No. The AAP says never water down formula, because it is dangerous and can cause nutritional imbalances and serious health problems. The AAP, CDC and FDA also warn against homemade formula."
+      ],
+      [
+        "When should I call the doctor after changing formula?",
+        "The AAP says to call your pediatrician immediately for large amounts of blood, mucus or water in the stool, blood or green bile in vomit, repeated forceful vomiting, or signs of dehydration. It says to contact the doctor within 24 hours if your baby does not seem to be gaining enough weight."
+      ]
+    ]
   }
 }

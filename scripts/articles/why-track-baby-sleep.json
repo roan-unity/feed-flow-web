@@ -81,6 +81,28 @@
       "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
       "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx"
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Is it worth tracking my baby's sleep?",
+        "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner or pediatrician the same picture. If tracking adds stress, leaving it is a fine choice."
+      ],
+      [
+        "How do I log a night with a lot of wakings?",
+        "In Feed Flow you slide to Woke up when your baby wakes and to Asleep again when they settle. The night stays one sleep until you end it, drawn as an arc with the feeds in between."
+      ],
+      [
+        "Does Feed Flow predict naps or tell me wake windows?",
+        "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little."
+      ],
+      [
+        "Do I have to say whether it was a nap or night sleep?",
+        "No. The app works it out from the time of the sleep and how close it is to the night."
+      ],
+      [
+        "Is sleep tracking free?",
+        "Logging sleep is free. The week view of nights and naps and the Naps and nights section of the Baby Report are part of Premium. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
+      ]
+    ]
   }
 }

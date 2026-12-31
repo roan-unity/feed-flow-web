@@ -8,7 +8,7 @@
   "description": "Wet and dirty diapers, birth weight back by about two weeks, steady growth and a content baby. What the CDC, AAP, NHS and WHO say, and when to call.",
   "eyebrow": "Feeding signs guide",
   "h1": "How do I know if my baby is eating enough?",
-  "intro": "Look at diapers, weight and how your baby seems after feeds. The US Centers for Disease Control and Prevention (CDC) says a breastfed baby should have at least 6 wet diapers and 3 poops a day by days 5 to 7, be back to birth weight by day 10 to 14, keep gaining steadily and seem content after a feed. The UK's National Health Service (NHS) says most babies are at or above their birth weight by 3 weeks. For a bottle-fed baby, watch for signs of fullness, not the number on the bottle.",
+  "intro": "Look at diapers, weight and how your baby seems after feeds. The US Centers for Disease Control and Prevention (CDC) says a breastfed baby should have at least 6 wet diapers and 3 poops a day by days 5 to 7, be back to birth weight by day 10 to 14, keep gaining steadily and seem content after a feed. The UK's National Health Service (NHS) says most babies are at or above their birth weight by 3 weeks. For a formula-fed baby, the NHS says weight gain and the number of wet and dirty diapers tell you whether they are getting enough.",
   "image": "/screens/formula/10-feeding-report-360.webp",
   "srcset": "/screens/formula/10-feeding-report-360.webp 1x, /screens/formula/10-feeding-report-720.webp 2x",
   "width": 360,
@@ -82,6 +82,46 @@
     "width": 360,
     "height": 783,
     "alt": "Feed Flow’s Baby Report, part of Premium, for Maya, with growth curves for weight and length on the WHO range: 16 lb 5 oz and 25.9 in at 6 months.",
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "How many wet diapers should a newborn have?",
+        "The CDC, AAP and NHS all give 6 or more wet diapers a day once a newborn is about 5 days old, though the AAP says by 5 to 7 days. The first days have lower numbers. They are in the table above."
+      ],
+      [
+        "How do I know if my breastfed baby is getting enough milk?",
+        "The AAP says you can't measure exactly how much a breastfed newborn takes, so it looks at weight gain, wet and dirty diapers, and how long your baby seems satisfied after nursing. The CDC adds feeding 8 to 12 times in 24 hours and swallowing you can see and hear."
+      ],
+      [
+        "When should my baby be back to birth weight?",
+        "By about two weeks, the CDC and AAP say. The NHS says most babies are there by 3 weeks. If your baby is still under birth weight at two weeks, the AAP counts it as a warning sign, so call your pediatrician."
+      ],
+      [
+        "What are signs of dehydration in a baby?",
+        "Fewer wet diapers, a sunken soft spot on the head, few or no tears, a dry mouth, and being drowsy or irritable are among them. If you see one, call your pediatrician right away. That is the AAP's advice for any warning sign of dehydration. The full lists are under Signs of dehydration in a baby."
+      ],
+      [
+        "Does Feed Flow tell me if my baby is eating enough?",
+        "No. Feed Flow keeps the record: the day's feeds, growth against the WHO Child Growth Standards and, with Premium, a Baby Report you can bring to a checkup. It does not judge whether your baby is eating enough. You can log wet and dirty diapers too, but those counts are a record, not a verdict. Your baby's doctor makes that call."
+      ]
+    ],
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+      "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.who.int/tools/child-growth-standards/standards",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/formula-milk-questions/"
+    ]
   }
 }

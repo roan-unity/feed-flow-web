@@ -8,7 +8,7 @@
   "description": "Day-by-day wet and dirty diaper counts from the CDC, NHS and AAP, where they differ, how often older babies poop, and when the sources say to call a doctor.",
   "eyebrow": "Wet and dirty diapers guide",
   "h1": "How many wet and dirty diapers should a newborn have?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) lists minimums for a breastfed newborn: 1 wet diaper on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4, with at least 3 poops a day from day 2. The UK's National Health Service (NHS) says at least 6 heavy, wet diapers a day from day 5. Once your baby is about 5 days old, call your pediatrician right away if there are fewer than six a day. The American Academy of Pediatrics (AAP) counts that as a sign of dehydration.",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) lists minimums for a breastfed newborn: 1 wet diaper on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4, with at least 3 poops a day from day 2. The UK's National Health Service (NHS) says at least 6 heavy, wet diapers a day from day 5. Once your baby is about 5 days old, call your pediatrician right away if there are fewer than six wet diapers a day. The American Academy of Pediatrics (AAP) counts that as a sign of dehydration.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -89,12 +89,7 @@
     "width": 360,
     "height": 468,
     "alt": "Feed Flow’s Diapers card for Maya: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a chart of the seven days with the poop color.",
-    "faqs": [
-      [
-        "Do the CDC, NHS and AAP agree on diaper counts?",
-        "Mostly, but not exactly. The CDC and NHS both reach 6 wet diapers a day around day 4 or 5. The AAP says 6 or more by 5 to 7 days on one page, at least 5 to 6 after the first 4 to 5 days on another, and on a third that a baby may wet as seldom as four to six times a day."
-      ]
-    ],
+    "faqs": [],
     "date": "2026-12-31"
   }
 }

@@ -8,7 +8,7 @@
   "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.",
   "eyebrow": "FlowCast predictions",
   "h1": "How accurate is FlowCast?",
-  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the estimated times land closer. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely.",
+  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the estimated times land closer. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely. It shows a likely time, such as about 4:25 PM, with a window around it.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -71,6 +71,16 @@
         "FlowCast predictions"
       ]
     ],
-    "date": "2026-12-31"
+    "date": "2026-12-31",
+    "faqs": [
+      [
+        "Does FlowCast work for breastfed babies?",
+        "Yes. It learns from the feeds you log, whether bottles or nursing, so it follows your own baby's rhythm."
+      ],
+      [
+        "Is FlowCast free?",
+        "Partly. The time of the next feed is free on the FlowCast card when you log bottles. Showing it beside your baby's picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too. A reminder when the usual feeding time comes around is free, once the rhythm is steady. Current options are shown in the App Store."
+      ]
+    ]
   }
 }

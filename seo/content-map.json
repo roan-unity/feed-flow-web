@@ -174,7 +174,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/who-growth-percentiles",
-      "title": "WHO Baby Growth Percentiles: Weight & Height | Feed Flow",
+      "title": "WHO Baby Growth Percentiles: Weight & Length | Feed Flow",
       "intent": "WHO growth guide",
       "role": "guide",
       "primaryQueries": [
