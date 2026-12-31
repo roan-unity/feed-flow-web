@@ -17,7 +17,7 @@ PAGES = {
         "h1": "A baby report for your health visitor, from your own log"},
     "share-feeding-log": {
         "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
-        "description": "A shared baby tracker for you, your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free. Invite everyone who looks after your baby.",
+        "description": "A shared baby tracker for you, your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free.",
         "h1": "A shared baby tracker for you and your partner"},
 }
 UK_SLUG = {slug: "uk/" + slug for slug in PAGES}

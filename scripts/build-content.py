@@ -217,7 +217,7 @@ PAGES = [
     },
     {
         "slug": "guides/formula-safety", "file": "guides/formula-safety.html", "active": "resources", "guide": True,
-        "title": "Formula Safety: Preparation, Storage & Bottle Timers",
+        "title": "Formula Safety: Prep, Storage & Bottle Timers | Feed Flow!",
         "description": "How long can formula stay out? Review CDC preparation and storage windows, leftover bottle guidance, and how Feed Flow's countdown helps you keep track.",
         "eyebrow": "Formula safety guide", "h1": "How long can a prepared bottle stay out?",
         "intro": "The answer depends on whether feeding has started and how the bottle is stored. Here is the current CDC summary, the role of the product label, and how a Feed Flow timer can help you remember.",
@@ -238,7 +238,7 @@ PAGES = [
     },
     {
         "slug": "guides/who-growth-percentiles", "file": "guides/who-growth-percentiles.html", "active": "resources", "guide": True,
-        "title": "WHO Baby Growth Percentiles: Weight, Height & Head",
+        "title": "WHO Baby Growth Percentiles: Weight & Height | Feed Flow!",
         "description": "What does a baby weight percentile mean? WHO weight, length and head circumference charts, why patterns matter, and how Feed Flow keeps growth records.",
         "eyebrow": "WHO growth guide", "h1": "What does your baby’s growth percentile actually mean?",
         "intro": "A percentile is a comparison with a reference population, not a grade or a target. Learn how to read it and why the pattern and clinical context matter more than a single number.",
@@ -259,7 +259,7 @@ PAGES = [
     },
     {
         "slug": "guides/allergen-reaction-diary", "file": "guides/allergen-reaction-diary.html", "active": "resources", "guide": True,
-        "title": "Baby Allergen & Reaction Diary: What to Record",
+        "title": "Baby Allergen & Reaction Diary: What to Record | Feed Flow!",
         "description": "Learn what to record when a baby tries egg, peanut or another allergen and a reaction appears later. Keep useful notes without diagnosing the cause.",
         "eyebrow": "Allergen & reaction guide", "h1": "What should you write down when a reaction appears later?",
         "intro": "A useful diary connects the food, the timing and the observation without deciding the cause for you. Here is a practical structure you can use in Feed Flow or discuss with your health professional.",
@@ -280,7 +280,7 @@ PAGES = [
     },
     {
         "slug": "guides/vitamin-d-for-babies", "file": "guides/vitamin-d-for-babies.html", "tiers": "Download Feed Flow and start logging today. Logging feeds, sleep and diapers is free.", "active": "resources", "guide": True,
-        "title": "Vitamin D for Babies: Track Drops & Formula Intake",
+        "title": "Vitamin D for Babies: Track Drops & Formula | Feed Flow!",
         "description": "Keep baby vitamin D drops and formula-label vitamin D together. Learn why recommendations vary and how Feed Flow supports records without giving dosing advice.",
         "eyebrow": "Vitamin D tracking guide", "h1": "Vitamin D drops and formula belong in the same record.",
         "intro": "Supplement recommendations depend on feeding method, formula intake, age and national guidance. Feed Flow helps you record what your baby receives so you can discuss it accurately with a professional.",
@@ -301,7 +301,7 @@ PAGES = [
     },
     {
         "slug": "guides/should-you-use-a-feeding-tracker", "file": "guides/should-you-use-a-feeding-tracker.html", "active": "resources", "guide": True,
-        "title": "Should You Use a Baby Feeding Tracker? An Honest Answer",
+        "title": "Should You Use a Baby Feeding Tracker? | Feed Flow!",
         "description": "When a baby feeding tracker helps, when it adds pressure, and how to log calmly. From the dad who built Feed Flow, with CDC, AAP and WHO sources.",
         "eyebrow": "Should you track feeds?", "h1": "Should you use a baby feeding tracker?",
         "intro": "An honest answer from the dad who built one: sometimes the answer is no. Here is when a tracker earns its place, when it gets in the way, and how to use one without letting the numbers take over.",
@@ -565,7 +565,7 @@ def render(page):
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
         minutes = max(2, round(words / 220))
         guide_meta = (f'<p class="guide-meta"><span>{conf["guide_meta"][0]}</span><span>{conf["guide_meta"][1].format(n=minutes)}</span><span>{conf["guide_meta"][2]}</span></p>' if conf
-                      else f'<p class="guide-meta"><span>Updated November 2026</span><span>{minutes} min read</span><span>Every figure links to its source</span></p>')
+                      else f'<p class="guide-meta"><span>Updated {page.get("updated", "November 2026")}</span><span>{minutes} min read</span><span>Every figure links to its source</span></p>')
     else:
         lead_figure = shot_figure.replace("{prio}", 'fetchpriority="high"')
     hero_cta = f'<div class="hero-cta"><a class="btn btn-primary" href="{store}">{icon('apple','apple')}{t['download']}</a>{qr_block("website_qr_guide", html_lang) if page.get("guide") else ""}</div>'

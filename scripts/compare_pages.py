@@ -45,7 +45,7 @@ def ul(items):
 
 
 HUB = page(
-    "compare", "Best Baby Tracker App for iPhone: Honest Comparison",
+    "compare", "Best Baby Tracker App for iPhone: Compared | Feed Flow!",
     "Feed Flow baby tracker compared with Huckleberry, Baby Tracker, Nara, Baby Daybook, Glow and Sprout: what each does, and when another app fits better.",
     "Choosing a baby tracker", "Which baby tracker fits your family?",
     "Most baby trackers log feeds, sleep and diapers. The real difference is what each app is built around, and what you do on the hard days. Here is an honest guide, including when another app is the better choice.",
@@ -103,7 +103,7 @@ HUCK = vs("huckleberry", "Huckleberry", "Huckleberry alternative? Feed Flow or H
     alt_faqs("Huckleberry", ["For feeding, and for logging sleep and diapers beside it, it can be. Feed Flow does not predict naps or build sleep plans, so if that is why you use Huckleberry, keep Huckleberry.",
      ("Can I use Feed Flow and Huckleberry together?", "Yes. Some parents use Huckleberry for sleep timing and Feed Flow for bottles and feeding."),
      ("Feed Flow vs Huckleberry: which tracks sleep better?", "Huckleberry is built around sleep and suggests timing. Feed Flow records sleep plainly: Start, End nap and End night, also from the Lock Screen, with a night kept as one sleep and its wakings. Choose by whether you want guidance or a record.")]),
-    "Huckleberry alternative? Feed Flow vs Huckleberry: Huckleberry is built around sleep. Feed Flow is a calm baby tracker for feeding, sleep, diapers, growth and health. Honest differences.")
+    "Huckleberry alternative? Huckleberry is built around sleep. Feed Flow is a calm baby tracker for feeding, sleep, diapers, growth and health.")
 
 NIGHP = vs("baby-tracker-nighp", "Baby Tracker (Nighp)", "Baby Tracker alternative? Feed Flow or Baby Tracker by Nighp",
     "Baby Tracker - Newborn Log by Nighp Software is one of the longest-running trackers on the App Store. Feed Flow is a calm baby tracker for feeding, sleep, diapers, growth and health.",
