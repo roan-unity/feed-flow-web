@@ -49,7 +49,7 @@ HUB = page(
     "Choosing a baby tracker", "Which baby tracker fits your family?",
     "Most baby trackers log feeds, sleep and diapers. The real difference is what each app is built around, and what you do on the hard days. Here is an honest guide, including when another app is the better choice.",
     """<section id="core"><h2>The core differences</h2>""" + ul([
-        "<strong>Huckleberry</strong> is built around sleep, with nap and bedtime timing, and also tracks feeds, diapers, solids and growth. It has an Android app.",
+        "<strong>Huckleberry</strong> is built around sleep, with nap and bedtime timing, and also tracks feeds, diapers, solids and growth. It has an Android app, and its App Store page shows an Apple Watch app and widgets.",
         "<strong>Baby Tracker by Nighp</strong>, <strong>Nara Baby</strong> and <strong>Baby Daybook</strong> are all-in-one trackers for feeds, sleep, diapers, growth and health, and have Android apps. Their listings also mention an Apple Watch app and Siri.",
         "<strong>Glow Baby</strong> and <strong>Sprout Baby</strong> are all-in-one trackers too. Glow adds parenting articles and AI insights, and Sprout adds a sleep forecast and an Apple Watch app.",
         "<strong>Feed Flow</strong> keeps feeding, sleep, diapers and health on one timeline, with growth on its own tab, on iPhone. Each prepared bottle counts down on your Lock Screen, a night stays one sleep with its wakings, and there is a PDF report for your pediatrician. The report is part of Premium. Feed Flow does not predict naps or build sleep schedules.",
