@@ -151,7 +151,7 @@ KNOWLEDGE += [
         "slug": "roadmap", "file": "roadmap.html", "active": "resources", "date": "2026-12-12",
         "title": "What the Feed Flow Baby Tracker Does",
         "description": "What the Feed Flow baby tracker for iPhone does: feeding, sleep, diapers, solids and allergens, health, growth and one report, with a link to each area.",
-        "eyebrow": "What the app does", "h1": "What Feed Flow does, area by area.",
+        "eyebrow": "The whole app", "h1": "What Feed Flow does, area by area.",
         "intro": "Feed Flow started as a feeding tracker and has grown into a full baby record: feeding, sleep, diapers, solids and allergens, health, growth and one report. This page shows what is in the app, with a link to each area.",
         "image": "/screens/formula/04-home-360.webp", "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x", "width": 360, "height": 780,
         "alt": "Feed Flow's Today screen: last and next meal, the milk total so far, and formula bottles, a diaper and a nap in one timeline, with the log button at the bottom.",
