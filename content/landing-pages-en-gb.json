@@ -810,11 +810,11 @@
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-growth.jpg",
-     "og_alt": "Slide from the growth tracker: Every weigh-in on the WHO curve",
+     "og_alt": "Slide from the growth tracker: Every weigh-in on the growth chart",
      "frames": [
       {
        "img": "/screens/landing/p4-1690-gb/growth-01",
-       "alt": "Every weigh-in on the WHO curve. With the latest centile"
+       "alt": "Every weigh-in on the growth chart. With the latest centile"
       },
       {
        "img": "/screens/landing/p4-1690-gb/growth-02",
