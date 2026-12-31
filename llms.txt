@@ -28,17 +28,16 @@ Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. A prep
 - Nappy Tracker: Wet and Dirty in One Tap (British English): https://tryfeedflow.app/uk/nappy-tracker
 - Feed Flow records sleep. It does not predict sleep, give wake windows, set schedules or offer sleep training.
 
-## What is new, what is coming, and questions
+## What is new, and questions
 
-- Roadmap (what the app does today, what arrived in each version, what is being built, no dates for unreleased features): https://tryfeedflow.app/roadmap
+- What's new (what the app does today and what arrived in each version): https://tryfeedflow.app/roadmap
 - Questions and answers (real questions from parents and professionals: Android, price, privacy, tracking anxiety, sleep, diapers, allergens, sharing a report): https://tryfeedflow.app/questions
-- Android: planned, no date. Feed Flow began on iPhone for the privacy and security of a record that can be sensitive.
+- Android: not available. Feed Flow is an iPhone app. Feed Flow began on iPhone for the privacy and security of a record that can be sensitive.
 
 ## For professionals
 
 - Lactation consultants, midwives, pediatricians, dietitians and feeding therapists use the family's baby report (PDF: feeds, diapers, sleep, growth, solids, allergens, reactions, comments). The family logs; the professional reads the report.
 - Example babies in Settings let a professional see the app and a full report without logging anything.
-- A professional edition is planned (a deeper report, and an overview of families who choose to share). It does not exist yet and has no date or price.
 - Page: https://tryfeedflow.app/for-professionals
 
 ## Growth and development
@@ -217,7 +216,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Calculadora de percentiles del bebé (OMS, 0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
 - Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
 - Diario del bebé para el pediatra: https://tryfeedflow.app/es/informe-del-bebe
-- Hoja de ruta de Feed Flow: novedades y lo que viene: https://tryfeedflow.app/es/novedades-y-proximamente
+- Novedades de Feed Flow: https://tryfeedflow.app/es/novedades-y-proximamente
 - Feed Flow para asesoras de lactancia y pediatras: https://tryfeedflow.app/es/para-profesionales
 - Preguntas y respuestas sobre Feed Flow para mamás, papás y profesionales: https://tryfeedflow.app/es/preguntas-frecuentes
 - Registro de sacaleches: cada extracción: https://tryfeedflow.app/es/registro-de-extraccion
@@ -278,7 +277,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow für Stillberatung und Kinderarztpraxen: https://tryfeedflow.app/de/fuer-fachkraefte
 - Kostenloser Baby-Tracker fürs iPhone, ohne Werbung: https://tryfeedflow.app/de/kostenloser-baby-tracker
 - Neugeborenen-App: Stillen, Windeln, Schlaf: https://tryfeedflow.app/de/neugeborenen-tracker
-- Feed Flow Roadmap: Neues und was kommt: https://tryfeedflow.app/de/roadmap
+- Neues in Feed Flow: https://tryfeedflow.app/de/roadmap
 - Still-Tracker und Stillprotokoll mit Timer: https://tryfeedflow.app/de/still-tracker
 - Tracker für Stillen und Fläschchen kombiniert: https://tryfeedflow.app/de/stillen-und-flasche-kombinieren
 - Kostenloses Trinkprotokoll fürs Neugeborene (PDF): https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken
@@ -338,7 +337,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Alternative à Sprout Baby ? Feed Flow vs Sprout Baby: https://tryfeedflow.app/fr/comparer/sprout-baby
 - Appli compte à rebours biberon : depuis quand est-il prêt ?: https://tryfeedflow.app/fr/compte-a-rebours-biberon
 - Suivi de croissance de bébé : courbe de l’OMS: https://tryfeedflow.app/fr/croissance-et-developpement
-- Feuille de route Feed Flow : nouveautés et à venir: https://tryfeedflow.app/fr/feuille-de-route
+- Nouveautés de Feed Flow: https://tryfeedflow.app/fr/feuille-de-route
 - FlowCast : prochain repas et planification des repas: https://tryfeedflow.app/fr/flowcast
 - Journal des repas du nouveau-né à imprimer (PDF): https://tryfeedflow.app/fr/journal-repas-imprimable
 - Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
@@ -400,7 +399,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Karmienie mlekiem modyfikowanym: butelki i odliczanie: https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym
 - Karmienie piersią, odciąganie i karmienie mieszane: https://tryfeedflow.app/pl/karmienie-piersia-i-odciaganie
 - Aplikacja z odliczaniem butelki: kiedy ją przygotowano?: https://tryfeedflow.app/pl/odliczanie-butelki
-- Plan rozwoju Feed Flow: co nowego i co w planach: https://tryfeedflow.app/pl/plan-rozwoju
+- Nowości w Feed Flow: https://tryfeedflow.app/pl/plan-rozwoju
 - Pokarmy stałe, alergeny i reakcje dziecka: https://tryfeedflow.app/pl/pokarmy-stale-i-alergeny
 - Najlepsza aplikacja dla niemowlaka na iPhone'a: szczere porównanie: https://tryfeedflow.app/pl/porownanie
 - Alternatywa dla Baby Daybook? Feed Flow kontra Baby Daybook: https://tryfeedflow.app/pl/porownanie/baby-daybook
@@ -469,7 +468,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Diário de Mamadas do Recém-nascido para Imprimir: https://tryfeedflow.app/pt/diario-alimentar-para-imprimir
 - FlowCast: Previsão da Próxima Mamada: https://tryfeedflow.app/pt/flowcast
 - Registro de introdução alimentar e alérgenos: https://tryfeedflow.app/pt/introducao-alimentar-alergenos
-- Roadmap do Feed Flow: novidades e o que vem por aí: https://tryfeedflow.app/pt/novidades-e-planos
+- Novidades do Feed Flow: https://tryfeedflow.app/pt/novidades-e-planos
 - Feed Flow para Consultoras de Lactação e Pediatras: https://tryfeedflow.app/pt/para-profissionais
 - Perguntas e respostas sobre o Feed Flow: https://tryfeedflow.app/pt/perguntas-e-respostas
 - Registro de amamentação com cronômetro: https://tryfeedflow.app/pt/registro-de-amamentacao
@@ -534,7 +533,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow per consulenti per l'allattamento e pediatri: https://tryfeedflow.app/it/per-professionisti
 - App sonno neonato: pisolini e notti: https://tryfeedflow.app/it/registro-del-sonno
 - Diario del neonato per il pediatra: https://tryfeedflow.app/it/report-del-bambino
-- Roadmap di Feed Flow: novità e cosa sta arrivando: https://tryfeedflow.app/it/roadmap
+- Novità di Feed Flow: https://tryfeedflow.app/it/roadmap
 - App salute del neonato e medicine: https://tryfeedflow.app/it/salute-del-bambino
 - App svezzamento con lista allergeni: https://tryfeedflow.app/it/solidi-e-allergeni
 - App per i pannolini del neonato: https://tryfeedflow.app/it/tracker-pannolini
@@ -596,7 +595,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Spåra ersättning och flaskor: timer och märken: https://tryfeedflow.app/sv/matning-med-ersattning
 - Nedräkning för flaskor: när gjordes flaskan?: https://tryfeedflow.app/sv/nedrakning-for-flaskor
 - App för nyfödda: matning och blöjor: https://tryfeedflow.app/sv/nyfodd-logg
-- Feed Flows färdplan: nyheter och vad som kommer: https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer
+- Nytt i Feed Flow: https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer
 - Bebisens sömn: logga tupplurar och nätter: https://tryfeedflow.app/sv/somnloggning
 - Följ bebisens tillväxt med WHO-percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
 - Gratis utskrivbar matningslogg för nyfödda (PDF): https://tryfeedflow.app/sv/utskrivbar-matningslogg
@@ -647,7 +646,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Groeitracker baby met WHO-gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
 - Luiertracker: natte en vieze luiers met één tik: https://tryfeedflow.app/nl/luiertracker
 - App voor pasgeborenen: voeding en luiers: https://tryfeedflow.app/nl/pasgeborene-bijhouden
-- Feed Flow routekaart: wat is nieuw en wat komt eraan: https://tryfeedflow.app/nl/routekaart
+- Nieuw in Feed Flow: https://tryfeedflow.app/nl/routekaart
 - Baby slaap bijhouden: dutjes en nachten bij elke voeding: https://tryfeedflow.app/nl/slaap-bijhouden
 - Vaste voeding, allergenen en reacties bijhouden: https://tryfeedflow.app/nl/vaste-voeding-allergenen
 - Veelgestelde vragen over Feed Flow, voor ouders en professionals: https://tryfeedflow.app/nl/veelgestelde-vragen
@@ -721,7 +720,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Søvnlogg for baby: lur og natt ved siden av måltidene: https://tryfeedflow.app/no/sovnlogg
 - Spørsmål og svar om Feed Flow for foreldre og fagfolk: https://tryfeedflow.app/no/sporsmal-og-svar
 - Gratis utskrivbart skjema for nyfødt (PDF): https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt
-- Feed Flow veikart: nytt og det som kommer: https://tryfeedflow.app/no/veikart
+- Nytt i Feed Flow: https://tryfeedflow.app/no/veikart
 - Vekstlogg for baby med WHO-persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
 
 ## Guider på dansk
@@ -769,7 +768,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Flaskenedtælling: Hvornår blev flasken lavet?: https://tryfeedflow.app/da/flaske-nedtaelling
 - FlowCast: forudsigelse af næste måltid og planlægning: https://tryfeedflow.app/da/flowcast
 - Gratis måltidstracker til iPhone, uden reklamer: https://tryfeedflow.app/da/gratis-maaltidstracker
-- Feed Flow køreplan: det nye og det, der kommer: https://tryfeedflow.app/da/hvad-er-nyt
+- Nyt i Feed Flow: https://tryfeedflow.app/da/hvad-er-nyt
 - Tracker til modermælkserstatning, flaskenedtælling og mærker: https://tryfeedflow.app/da/modermaelkserstatning-flaskemaltider
 - App til nyfødte: amning, bleer og søvn: https://tryfeedflow.app/da/nyfoedt-tracker
 - Gratis måltidslog til nyfødte at printe (PDF): https://tryfeedflow.app/da/printbar-maaltidslog
@@ -829,7 +828,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Kiinteiden, allergeenien ja reaktioiden seuranta: https://tryfeedflow.app/fi/kiinteat-ja-allergeenit
 - Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet: https://tryfeedflow.app/fi/korvikeruokinta
 - Pullon ajastin: milloin pullo on valmistettu?: https://tryfeedflow.app/fi/pullon-ajastin
-- Feed Flow'n tiekartta: mitä uutta ja mitä tulossa: https://tryfeedflow.app/fi/tiekartta
+- Uutta Feed Flow'ssa: https://tryfeedflow.app/fi/tiekartta
 - Ilmainen tulostettava vastasyntyneen syöttöloki (PDF): https://tryfeedflow.app/fi/tulostettava-syottoloki
 - Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä: https://tryfeedflow.app/fi/unenseuranta
 - Feed Flow: kysymykset ja vastaukset vanhemmille ja ammattilaisille: https://tryfeedflow.app/fi/usein-kysytyt-kysymykset

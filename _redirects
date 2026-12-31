@@ -1,6 +1,7 @@
 # Internal files are not public. Cloudflare Pages applies a redirect even when a file
 # exists at that path, so these send visitors to the not found page. The JSON files the
-# pages and tools read at the root (ratings, reviews, roadmap, releases) stay public.
+# pages and tools read at the root (ratings, reviews) stay public. The roadmap and release
+# data files are internal.
 /TRANSLATING.md /404 302
 /ANALYTICS.md /404 302
 /SEO_CHECK.md /404 302
@@ -13,6 +14,8 @@
 /.gitignore /404 302
 /releases /404 302
 /releases.html /404 302
+/releases.json /404 302
+/roadmap.json /404 302
 /scripts/* /404 302
 /content/* /404 302
 /og-src/* /404 302

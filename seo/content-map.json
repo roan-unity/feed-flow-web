@@ -108,7 +108,7 @@
     {
       "url": "https://tryfeedflow.app/vitamin-d-tracker",
       "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
-      "intent": "Vitamin D tracker",
+      "intent": "Micronutrient tracking, starting with vitamin D",
       "role": "hub",
       "primaryQueries": [
         "baby vitamin D tracker",
@@ -488,8 +488,8 @@
     },
     {
       "url": "https://tryfeedflow.app/roadmap",
-      "title": "Feed Flow Roadmap: What's New and What's Coming",
-      "intent": "Roadmap",
+      "title": "What's New in Feed Flow",
+      "intent": "What's new",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow roadmap",
@@ -1344,8 +1344,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/novedades-y-proximamente",
-      "title": "Hoja de ruta de Feed Flow: novedades y lo que viene",
-      "intent": "Hoja de ruta",
+      "title": "Novedades de Feed Flow",
+      "intent": "Novedades",
       "role": "hub",
       "primaryQueries": [
         "hoja de ruta de Feed Flow",
@@ -2581,8 +2581,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/roadmap",
-      "title": "Feed Flow Roadmap: Neues und was kommt",
-      "intent": "Roadmap",
+      "title": "Neues in Feed Flow",
+      "intent": "Neuigkeiten",
       "role": "hub",
       "primaryQueries": [
         "feed flow roadmap",
@@ -3781,8 +3781,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/feuille-de-route",
-      "title": "Feuille de route Feed Flow : nouveautés et à venir",
-      "intent": "Feuille de route",
+      "title": "Nouveautés de Feed Flow",
+      "intent": "Nouveautés",
       "role": "hub",
       "primaryQueries": [
         "nouveautés Feed Flow",
@@ -4787,8 +4787,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/plan-rozwoju",
-      "title": "Plan rozwoju Feed Flow: co nowego i co w planach",
-      "intent": "Plan rozwoju",
+      "title": "Nowości w Feed Flow",
+      "intent": "Nowości",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nowości",
@@ -6135,8 +6135,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/novidades-e-planos",
-      "title": "Roadmap do Feed Flow: novidades e o que vem por aí",
-      "intent": "Roadmap",
+      "title": "Novidades do Feed Flow",
+      "intent": "Novidades",
       "role": "hub",
       "primaryQueries": [
         "feed flow novidades",
@@ -7138,8 +7138,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/roadmap",
-      "title": "Roadmap di Feed Flow: novità e cosa sta arrivando",
-      "intent": "Roadmap",
+      "title": "Novità di Feed Flow",
+      "intent": "Novità",
       "role": "hub",
       "primaryQueries": [
         "feed flow novità",
@@ -7889,8 +7889,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer",
-      "title": "Feed Flows färdplan: nyheter och vad som kommer",
-      "intent": "Färdplan",
+      "title": "Nytt i Feed Flow",
+      "intent": "Nyheter",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nyheter",
@@ -9263,8 +9263,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/routekaart",
-      "title": "Feed Flow routekaart: wat is nieuw en wat komt eraan",
-      "intent": "Routekaart",
+      "title": "Nieuw in Feed Flow",
+      "intent": "Nieuw",
       "role": "hub",
       "primaryQueries": [
         "feed flow routekaart",
@@ -9908,8 +9908,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/veikart",
-      "title": "Feed Flow veikart: nytt og det som kommer",
-      "intent": "Veikart",
+      "title": "Nytt i Feed Flow",
+      "intent": "Nytt",
       "role": "hub",
       "primaryQueries": [
         "feed flow nyheter",
@@ -10896,8 +10896,8 @@
     },
     {
       "url": "https://tryfeedflow.app/da/hvad-er-nyt",
-      "title": "Feed Flow køreplan: det nye og det, der kommer",
-      "intent": "Køreplan",
+      "title": "Nyt i Feed Flow",
+      "intent": "Nyt",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nyheder",
@@ -11754,8 +11754,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/tiekartta",
-      "title": "Feed Flow'n tiekartta: mitä uutta ja mitä tulossa",
-      "intent": "Tiekartta",
+      "title": "Uutta Feed Flow'ssa",
+      "intent": "Uutta",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow tiekartta",

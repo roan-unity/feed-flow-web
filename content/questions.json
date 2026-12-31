@@ -13,7 +13,7 @@
     "professional"
    ],
    "q": "Is Feed Flow on Android?",
-   "a": "Not yet. Feed Flow is an iPhone app today. We started on iPhone because of its privacy and security: a baby's feeding and health record can be sensitive, and on iPhone it stays on the phone and in the family's own iCloud. Android is planned. We do not have a date, and we would rather say that plainly than promise one.",
+   "a": "No. Feed Flow is an iPhone app today. We started on iPhone because of its privacy and security: a baby's feeding and health record can be sensitive, and on iPhone it stays on the phone and in the family's own iCloud.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -53,7 +53,7 @@
     "parent"
    ],
    "q": "Is this a finished app or a prototype?",
-   "a": "It is a live app in the App Store and it is updated often. You can see what came recently and what is planned on the roadmap page.",
+   "a": "It is a live app in the App Store and it is updated often.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -66,7 +66,7 @@
     "parent"
    ],
    "q": "Does it work on iPad or Apple Watch?",
-   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet. Widgets and a Watch app are ideas we are exploring, without a date.",
+   "a": "Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. There is no Apple Watch app yet.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -750,7 +750,7 @@
     "professional"
    ],
    "q": "Is there a professional edition?",
-   "a": "Not yet. We are working toward one and are close to defining it, together with the lactation consultants, pediatricians and feeding therapists who are testing the app. Today families share their report with you as a PDF. See the page for professionals for what exists now and what is planned.",
+   "a": "No. Today families share their report with you as a PDF.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -763,7 +763,7 @@
     "professional"
    ],
    "q": "Can my clinic collect data from many families?",
-   "a": "Not today. Each family owns its record and shares the report with you by choice. An overview for a professional who follows several families is part of what we are planning. Getting consent and data protection right is why we are taking our time.",
+   "a": "Not today. Each family owns its record and shares the report with you by choice.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
