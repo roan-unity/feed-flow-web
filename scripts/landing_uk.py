@@ -78,6 +78,7 @@ def build(helpers, hreflang, twins):
             html = re.sub(rf'(<a href="/uk/[^"]+">){us_label}</a>', rf'\g<1>{uk_label}</a>', html)
         for us_label, uk_label in CHROME:
             html = html.replace(us_label, uk_label)
+        html = html.replace('"priceCurrency": "USD"', '"priceCurrency": "GBP"')
         html = html.replace('hreflang="en" lang="en">English', 'hreflang="en-GB" lang="en-GB">English')
         out = ROOT / (page["slug"] + ".html")
         out.parent.mkdir(parents=True, exist_ok=True)

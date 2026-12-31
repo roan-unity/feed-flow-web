@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, full history, height and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, totals and comparisons older than 14 days, length and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -241,7 +241,7 @@
     "parent"
    ],
    "q": "Can I get my data out?",
-   "a": "Yes. Open Settings, then Data, and tap Download my data. You get a JSON file with everything, a CSV timeline for each child and a README that explains them. Photos are not included. The baby report as a PDF is part of Premium.",
+   "a": "Yes. Open Settings, then Data, and tap Download my data. You get a JSON file with everything you typed in, a CSV timeline for each child and a README that explains them. Photos are not included. The baby report as a PDF is part of Premium.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -267,7 +267,7 @@
     "parent"
    ],
    "q": "Will I lose my data if I reinstall?",
-   "a": "No, as long as iCloud sync is on. Your data comes back when you reinstall and sign in to the same Apple Account. If you kept your data on the phone only, with iCloud off, reinstalling starts fresh, so keep sync on as the safety net.",
+   "a": "Most of it comes back. With iCloud sync on, your feeds, sleep, diapers, growth and health records return when you sign in with the same Apple Account. Milestones, photos on entries and your saved solids presets are kept only on this phone, so they do not come back. With iCloud off, nothing comes back. Download my data in Settings gives you a file with what you typed in, but the app cannot read that file back in.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -335,7 +335,7 @@
     "parent"
    ],
    "q": "What is the typical range on my screen?",
-   "a": "Feed Flow shows a typical range for your baby, learned from your own logs. It is not a target. A day outside the band only means the day was different from the usual. For anything that worries you, follow your pediatrician or midwife.",
+   "a": "Feed Flow shows a typical range for your baby, learned from your own logs. It is not a target. A day outside the range only means it was different from usual. For anything that worries you, follow your pediatrician or midwife.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -383,8 +383,8 @@
   },
   {
    "id": "both-parents",
-   "group": "feeding",
-   "group_name": "Feeding",
+   "group": "using",
+   "group_name": "Using the app",
    "audience": [
     "parent"
    ],
@@ -396,8 +396,8 @@
   },
   {
    "id": "sync-problem",
-   "group": "feeding",
-   "group_name": "Feeding",
+   "group": "using",
+   "group_name": "Using the app",
    "audience": [
     "parent"
    ],
@@ -405,6 +405,19 @@
    "a": "It is nearly always iCloud catching up or one phone being signed out of iCloud. The app has a Troubleshooting page in Settings, and our help article walks through it step by step: https://tryfeedflow.app/help/sharing-sync If that does not solve it, write to support and we will help you.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
+   "status": "live"
+  },
+  {
+   "id": "twins",
+   "group": "using",
+   "group_name": "Using the app",
+   "audience": [
+    "parent"
+   ],
+   "q": "Can I track twins?",
+   "a": "Yes, each baby has their own record and you switch between them. A second baby of your own needs Premium. A nursing session is logged for one baby at a time.",
+   "added": "2026-12-04",
+   "updated": "2026-12-04",
    "status": "live"
   },
   {
@@ -416,19 +429,6 @@
    ],
    "q": "Can I time each breast separately?",
    "a": "Yes. Turn on Track each side separately in Settings, under Logging and then Nursing. The nursing timer then has Left, Right and Both.",
-   "added": "2026-12-04",
-   "updated": "2026-12-04",
-   "status": "live"
-  },
-  {
-   "id": "twins",
-   "group": "feeding",
-   "group_name": "Feeding",
-   "audience": [
-    "parent"
-   ],
-   "q": "Can I track twins?",
-   "a": "Yes, each baby has their own record and you switch between them. A second baby of your own needs Premium. A nursing session is logged for one baby at a time.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -497,7 +497,7 @@
     "parent"
    ],
    "q": "How does the app predict the next feed?",
-   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit. The time of the next feed is free on the FlowCast card on Home, and the day ahead is part of Premium.",
+   "a": "FlowCast learns your baby's recent rhythm and shows when the next feeds are likely due, as gentle windows and not exact promises. When the pattern is shifting, it says so. It is a planning guide, never a schedule you have to hit. When you log bottles, the time of the next feed is free on the FlowCast card on the Today screen. The day ahead is part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -523,7 +523,7 @@
     "parent"
    ],
    "q": "Will Feed Flow save me money?",
-   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals are tools that help you pour and prepare closer to what your baby takes, and less milk or formula down the sink can add up over time. How much depends on your feeding, so the app shows the milk left over and how it changed from the week before, never a saving you are owed.",
+   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals are tools that help you pour and prepare closer to what your baby takes, and less milk or formula down the sink can add up over time. How much depends on your feeding, so the app shows the milk left over, and with Premium how it changed from the week before, never a saving you are owed.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -549,7 +549,7 @@
     "parent"
    ],
    "q": "What is the countdown on a prepared bottle?",
-   "a": "When you make a bottle and log it, Feed Flow starts a calm countdown, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor: follow the label and your local health guidance. How long formula keeps, with the source: https://tryfeedflow.app/guides/formula-safety",
+   "a": "When you start a bottle in the app, Feed Flow starts a countdown, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor: follow the label and your local health guidance. How long formula keeps, with the source: https://tryfeedflow.app/guides/formula-safety",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -576,7 +576,7 @@
     "professional"
    ],
    "q": "How does allergen tracking work?",
-   "a": "When you log a food, the app recognizes the major allergens in it and adds them to the list of allergens your baby has tried by itself. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
+   "a": "When you log a food, the app recognizes the major allergens in it and adds them for you to the list of allergens your baby has tried. If something happens later, you log a reaction and link it to the food you suspect. The app records timing. It does not diagnose an allergy.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -603,7 +603,7 @@
     "professional"
    ],
    "q": "Does Feed Flow track sleep?",
-   "a": "Yes. Tap Start when your baby falls asleep, and End nap or End night when they are up, also from the Lock Screen. A night with wakings stays one sleep: tap Woke up and Asleep again, and the night is drawn as an arc with its feeds. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
+   "a": "Yes. Tap Start when your baby falls asleep and slide to end the sleep when they are up. You can also end it from the Lock Screen. A night with wakings stays one sleep. The app tells naps and night sleep apart by itself. It is a record of sleep; it does not predict naps or build schedules.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -617,7 +617,7 @@
     "professional"
    ],
    "q": "Does Feed Flow track diapers?",
-   "a": "Yes. Wet, Dirty, Both or Dry in one tap, with color, consistency and a photo when you want. Today shows wet and dirty counts, and the report shows the daily counts for the person who follows up your baby.",
+   "a": "Yes. Wet, Dirty, Both or Dry in one tap, with color, consistency and a photo when you want. Today shows wet and dirty counts, and the report shows the daily counts for the person who looks after your baby's health.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"
@@ -644,7 +644,7 @@
     "professional"
    ],
    "q": "What happens when my baby wakes in the night?",
-   "a": "Tap Woke up when your baby wakes and Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. The night is drawn as an arc with its wakings and feeds, and you can open it again later. The free app shows the last 14 days. Premium opens everything before that.",
+   "a": "Slide to Woke up when your baby wakes, and to Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -658,7 +658,7 @@
     "professional"
    ],
    "q": "Can I look back at how a night went?",
-   "a": "Yes. Every night is kept with its wakings and the feeds that happened in it, and you can open it again later. It is a record of what happened, so nothing in it says the night was good or bad. The free app shows the last 14 days. Premium opens everything before that.",
+   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. Your own entries stay open on every day. Totals and comparisons older than 14 days are part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -672,7 +672,7 @@
     "professional"
    ],
    "q": "Does the app say when a diaper is worth showing to a doctor?",
-   "a": "In a few cases, yes, and only then. If you log a pale or white stool, a red stool, a flag for blood, or a black stool after the fourth day of life, the diaper sheet shows one calm line: worth showing to your doctor or midwife. A small info button names the source, the American Academy of Pediatrics. It is not an alarm and not a diagnosis. For everything else the app shows your counts and leaves the judging to the professional who knows your baby.",
+   "a": "In a few cases, yes, and only then. If you log a pale or white stool, a red stool, a flag for blood, or a black stool after the fourth day of life, the diaper sheet shows one line: worth showing to your doctor or midwife. A small info button names the source, the American Academy of Pediatrics. It is not an alarm and not a diagnosis. For everything else the app shows your counts and leaves the judging to the professional who knows your baby.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -700,7 +700,7 @@
     "professional"
    ],
    "q": "Is Feed Flow medical advice?",
-   "a": "No. Feed Flow is a record. Reference ranges are shown with their source, and every health value is something to check with your own professional. The app never diagnoses, recommends a dose or tells you what to do.",
+   "a": "No. Feed Flow is a record. Reference ranges are shown with their source, and every health value is something to check with your own professional. The app never diagnoses, recommends a medicine dose or tells you what to do.",
    "added": "2026-12-04",
    "updated": "2026-12-04",
    "status": "live"

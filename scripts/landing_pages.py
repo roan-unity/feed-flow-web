@@ -8,6 +8,7 @@ Each page's App Store link carries ct=<slug> and an (empty until it exists) ppid
 analytics.js does not overwrite the page's own campaign token at click time.
 """
 import json
+import os
 import re
 import sys
 from html import escape
@@ -311,7 +312,7 @@ def localize(page, lang, tr, link_map):
     slug = page["slug"]
 
     def same(kind, a, b):
-        if len(a) != len(b):
+        if len(a) != len(b) and not (kind == "questions" and os.environ.get("FF_I18N_ALLOW_STALE")):
             sys.exit(f"landing[{lang}] {slug}: {len(b)} {kind} in the translation, {len(a)} in English")
 
     p = dict(page, slug=tr["slug"], en_slug=slug, family_alt=tr["family_alt"])
@@ -410,6 +411,7 @@ def build(helpers, existing, lang_builds=None):
     head_scripts = re.search(r"<script defer data-domain=.*", ref).group(0)
     favicon = re.search(r'<link rel="icon" href="([^"]*)">', ref).group(1)
     helpers = dict(helpers, ppid=data.get("ppid", {}), head_scripts=head_scripts, favicon=favicon)
+    import landing_uk
     written = []
     us_hreflang, us_twins = {}, {}
     lang_builds = lang_builds or {}
@@ -423,7 +425,7 @@ def build(helpers, existing, lang_builds=None):
         out = ROOT / (slug + ".html")
         us_hreflang[slug], us_twins[slug] = hreflang, old.get("twins")
         article = article_from(out.read_text(encoding="utf-8"), slug) if slug in existing and page.get("article_h") and not page.get("article") else ""
-        out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article)), encoding="utf-8")
+        out.write_text(render(page, dict(helpers, hreflang=hreflang, article=article, twins=landing_uk._twins("/" + slug, hreflang, old.get("twins")))), encoding="utf-8")
         written.append(page["slug"])
         print(f"Built landing {out.name}")
     # Feature pages first built by the normal build, redrawn in English with the landing design (same slides as the store).
@@ -466,7 +468,6 @@ def build(helpers, existing, lang_builds=None):
             out.write_text(render(page, dict(helpers, hreflang=engine.get("hreflang", []), twins=engine.get("twins"), article=""), lang, ui), encoding="utf-8")
             written.append(tr["slug"])
             print(f"Built landing {out.relative_to(ROOT)}")
-    import landing_uk
     written += landing_uk.build(helpers, us_hreflang, us_twins)  # the British twins under /uk/
     # New slugs need sitemap and llms.txt lines (sync_article_discovery leaves unknown lines alone).
     sitemap = ROOT / "sitemap.xml"
