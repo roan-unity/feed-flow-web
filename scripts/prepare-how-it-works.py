@@ -1,14 +1,16 @@
 """Images and videos for the home page (index.html hero, #how-it-works, structured-data screenshots).
 
-Every frame is a real app capture (iPhone 17, 1206x2622, "Deep background" look, demo baby Theo, 2026-11-19,
-tag v1.67.1-build.368). Nothing is drawn or retouched; this script only crops and resizes.
+Every frame is a real app capture (iPhone 17, 1206x2622, Ocean, US English, ounces). "en" is the 1.69.0 app with the
+demo baby Maya; "nb" is still the older set with Theo. Nothing is drawn or retouched; this script only crops, resizes
+and, for report-scroll, joins overlapping scroll positions of one report.
 
     /usr/bin/python3 scripts/prepare-how-it-works.py en    # screens/how/        from <captures>/en  (English, oz)
     /usr/bin/python3 scripts/prepare-how-it-works.py no    # screens/no/how/     from <captures>/nb  (Norwegian, ml)
 
 <captures> defaults to ~/Developer/feedflow-web-captures (override: FEEDFLOW_WEB_CAPTURES). It holds en/ and nb/ with
-start, today-before, bottle, today-after, flowcast, report-top, report-detail, growth, allergens, family, vitamin-d,
-theme-ocean (+ theme-forest/lavender/midnight), the two flow-*.mp4 recordings and their *-poster-mid.png frames.
+today-before, bottle, today-after, flowcast, report-top, report-scroll-1..3, report-detail, growth, allergens, family,
+vitamin-d, theme-ocean (+ theme-forest/lavender/midnight), the two *-poster-mid.png frames and, if the recordings are
+to be rebuilt, the two flow-*.mp4.
 
 Slots (all written at 360 and 720 px wide, same aspect as before so the layout never shifts):
 - pick-poster = poster of the "pick what to log" recording (the log menu: Pumped Milk, Breast, Formula, More)
@@ -18,8 +20,8 @@ Slots (all written at 360 and 720 px wide, same aspect as before so the layout n
 - log      = the bottle screen (also the hero phone)       - finish = Today after the feed
 - flowcast, health (allergens), growth, family (activity feed), theme-ocean/forest/lavender/midnight
 - hero-report = top of the Baby Report (hero's second phone)
-- report-scroll = report-top stacked on the lower part of report-detail (two real scroll positions of the same
-  report), so the section can scroll it inside a phone frame
+- report-scroll = report-top continued by report-scroll-1..3 (overlapping scroll positions of the same report), so
+  the section can scroll it inside a phone frame
 - vitamin-d (900 px card crop, structured data only), report-detail (structured data only)
 - <name>-bg.png = the plain phone background of a screen, used behind pieces that have not landed yet
 - flow-pick.mp4 / flow-fill.mp4 = the two recordings at 540x1174, H.264, no audio, via scripts/transcode-video.swift:
@@ -41,9 +43,9 @@ CAPTURES = Path(os.environ.get("FEEDFLOW_WEB_CAPTURES", Path.home() / "Developer
 OUT = ROOT / "screens" / ("how" if LANG == "en" else "no/how")
 OUT.mkdir(parents=True, exist_ok=True)
 TRANSCODER = Path(os.environ.get("TRANSCODE_VIDEO", "/tmp/transcode-video"))
-REPORT_HEADER_PX = 480   # the pinned report header (Close / Baby Report / Doctor view / Share PDF) in the top frame
-REPORT_TOP_END_Y = 2480   # the top frame stops above its "02 Feeding" heading, so the lower frame continues from there
-REPORT_CROP_Y = 1040     # where the lower frame starts: the "Growth curves" heading, past the card hidden under its header
+REPORT_HEADER_PX = 590   # the pinned report header (Close / Baby Report / Share PDF) in every report frame
+REPORT_SHEET_PX = 4062   # the stitched report's height: 360x1213, the slot the page already has
+VITAMIN_D_CROP_TOP = 1066  # the Today screen around the vitamin D card (the crop is 1206x1360)
 
 
 def load(name: str) -> Image.Image:
@@ -59,12 +61,25 @@ def save(image: Image.Image, name: str, widths=(360, 720), quality: int = 78) ->
 
 
 def report_scroll() -> Image.Image:
-    top, detail = load("report-top"), load("report-detail")
-    body = detail.crop((0, REPORT_CROP_Y, detail.width, detail.height))
-    sheet = Image.new("RGB", (top.width, REPORT_TOP_END_Y + body.height))
-    sheet.paste(top.crop((0, 0, top.width, REPORT_TOP_END_Y)), (0, 0))
-    sheet.paste(body, (0, REPORT_TOP_END_Y))
-    print(f"report-scroll header fraction {REPORT_HEADER_PX} / {sheet.height}, travel ({sheet.height} - 2622) / {sheet.height}")
+    """One continuous report page from overlapping real scroll positions (report-top, report-scroll-1..3): the offset
+    between neighbours is found by matching rows, so every pixel is the app's and no section is skipped."""
+    frames = [load("report-top")] + [load(f"report-scroll-{i}") for i in (1, 2, 3)]
+    greys = [np.asarray(f.convert("L"), dtype=float)[:, 60:-60] for f in frames]
+    sheet = Image.new("RGB", (frames[0].width, REPORT_SHEET_PX))
+    sheet.paste(frames[0], (0, 0))
+    total = 0
+    for i in range(1, len(frames)):
+        probe_top = REPORT_HEADER_PX + 40
+        probe = greys[i][probe_top:probe_top + 500]
+        errors = [np.abs(greys[i - 1][y:y + 500] - probe).mean() for y in range(probe_top, greys[i].shape[0] - 500)]
+        step = int(np.argmin(errors))
+        print(f"report scroll {i}: offset {step} px, mismatch {errors[step]:.2f}")
+        if errors[step] > 2:
+            sys.exit("the report frames do not overlap cleanly")
+        total += step
+        sheet.paste(frames[i].crop((0, REPORT_HEADER_PX, frames[i].width, frames[i].height)), (0, total + REPORT_HEADER_PX))
+    if total + frames[-1].height < REPORT_SHEET_PX:
+        sys.exit("not enough report frames for the sheet height")
     return sheet
 
 
@@ -97,7 +112,9 @@ save(Image.open(CAPTURES / "flow-1-pick-poster-mid.png").convert("RGB"), "pick-p
 save(Image.open(CAPTURES / "flow-2-fill-press-poster-mid.png").convert("RGB"), "fill-poster")
 for source, name in (("flow-1-pick", "flow-pick"), ("flow-2-fill-press", "flow-fill")):
     target = OUT / f"{name}.mp4"
-    if TRANSCODER.exists():
+    if not (CAPTURES / f"{source}.mp4").exists():
+        print(f"no {source}.mp4 in the captures: {name}.mp4 is left as it is")
+    elif TRANSCODER.exists():
         subprocess.run([str(TRANSCODER), str(CAPTURES / f"{source}.mp4"), str(target), "540", "1174", "1200000"], check=True)
         for leftover in OUT.glob(f"{name}.mp4.sb-*"):
             leftover.unlink()
@@ -111,13 +128,13 @@ save(log, "log")
 save(finish, "finish")
 save(flowcast, "flowcast")
 save(growth, "growth")
-save(health, "health")
+save(health, "solids")   # the home page's solids card; health-*.webp (other pages) is not remade here
 save(family, "family")
 save(load("report-top"), "hero-report")
 save(load("report-detail"), "report-detail", widths=(720,))
 save(report_scroll(), "report-scroll", quality=74)
 vitamin = load("vitamin-d")
-save(vitamin.crop((0, 380, vitamin.width, 1740)), "vitamin-d", widths=(450, 900))
+save(vitamin.crop((0, VITAMIN_D_CROP_TOP, vitamin.width, VITAMIN_D_CROP_TOP + 1360)), "vitamin-d", widths=(450, 900))
 for theme in ("ocean", "forest", "lavender", "midnight"):
     if (CAPTURES / f"theme-{theme}.png").exists():
         save(load(f"theme-{theme}"), f"theme-{theme}", quality=74)

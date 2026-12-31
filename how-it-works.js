@@ -156,6 +156,54 @@
     }
   };
 
+  /* The same cards measured on the 1.69.0 screenshots. A figure asks for them with data-hiw-v="169";
+     pages whose screenshots are still the older ones keep the entries above. */
+  SCRIPTS.flowcast169 = {
+    duration: 3000,
+    focus: { t: [350, 1500], keep: [0, 0, 100, 40.5] },
+    pieces: [
+      { r: [3, 40.5, 97, 56], a: 'up', t: [1450, 1900] },
+      { r: [3, 56, 97, 66], a: 'up', t: [1700, 2150] },
+      { r: [3, 66, 97, 78.8], a: 'up', t: [1950, 2400] },
+      { r: [3, 78.8, 97, 88], a: 'up', t: [2200, 2650] },
+      { r: [0, 88, 100, 100], a: 'up', t: [2450, 2850] }
+    ]
+  };
+  SCRIPTS.report169 = {
+    duration: 11000,
+    scroll: { header: 590 / 4062, travel: (4062 - 2622) / 4062, down: [900, 8400], back: [9100, 10700] }
+  };
+  SCRIPTS.growth169 = {
+    duration: 5200,
+    hold: [[11, 57.5, 89, 76]],
+    pieces: [
+      { r: [11, 57.5, 74.5, 76], a: 'wipe', t: [600, 3300], ease: 'inout', f: [0, 0, 0] },
+      { r: [74.5, 57.5, 89, 76], ellipse: [2.6, 1.2, 76.3, 64.1], a: 'drop', t: [3300, 3800], lift: 5 },
+      { r: [74.5, 57.5, 89, 76], a: 'fade', t: [3750, 4050], f: [0, 0, 0] }
+    ],
+    glow: { r: [7, 46.6, 80, 52.6], t: [3950, 5150] }
+  };
+  SCRIPTS.health169 = {
+    duration: 4700,
+    hold: [[7.6, 20.2, 92.4, 55]],
+    pieces: [20.2, 31.6, 43.3].reduce(function (all, top, row) {
+      return all.concat([[7.6, 35.6], [36, 64], [64.4, 92.4]].map(function (x, col) {
+        var at = 500 + (row * 3 + col) * 220;
+        return { r: [x[0], top, x[1], top + 11.4], a: 'drop', t: [at, at + 400], lift: 3, f: [0, 0.2, 0] };
+      }));
+    }, [])
+  };
+  SCRIPTS.family169 = {
+    duration: 3700,
+    hold: [[4.5, 29, 93.5, 99]],
+    pieces: [[29, 37.6], [39.5, 47.6], [47.6, 57], [57, 66.6], [66.6, 76.4], [76.4, 80], [80, 87.6], [87.6, 95], [95, 99]].map(function (y, i) {
+      return { r: [4.5, y[0], 93.5, y[1]], a: 'slide', dx: i % 2 ? 45 : -45, t: [450 + i * 240, 1000 + i * 240], f: [0, 0, 0] };
+    })
+  };
+  function scriptFor(figure) {
+    return SCRIPTS[figure.getAttribute('data-hiw') + (figure.getAttribute('data-hiw-v') || '')];
+  }
+
   function clamp(k) { return k < 0 ? 0 : k > 1 ? 1 : k; }
   function inset(r) { return 'inset(' + r[1] + '% ' + (100 - r[2]) + '% ' + (100 - r[3]) + '% ' + r[0] + '%)'; }
   function holed(r, h) {
@@ -201,7 +249,7 @@
 
   /* Build one phone: returns { duration, tracks, finish } */
   function build(figure) {
-    var spec = SCRIPTS[figure.getAttribute('data-hiw')];
+    var spec = scriptFor(figure);
     var device = figure.parentNode;
     var shot = figure.querySelector('.hiw-shot');
     var tracks = [];
@@ -440,7 +488,7 @@
     var img = seq.figure.querySelector('.hiw-shot');
     Promise.all(Array.prototype.map.call(seq.figure.querySelectorAll('img'), loaded)).then(function () {
       /* the day meter also needs the frame from before the feed */
-      var spec = SCRIPTS[seq.figure.getAttribute('data-hiw')];
+      var spec = scriptFor(seq.figure);
       if (!spec.meter) return;
       var before = new Image();
       before.src = (img.currentSrc || img.src).replace('/' + seq.figure.getAttribute('data-hiw') + '-', '/' + spec.meter.from + '-');
