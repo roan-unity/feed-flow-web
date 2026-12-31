@@ -403,8 +403,8 @@ _CITES = [STANDARDS] + [WHO["tables"][k]["page"] for k in ("weight-girls", "leng
 PERCENTILE_TOOLS = [
     {
         "slug": EN_SLUG, "file": EN_SLUG + ".html", "active": "growth", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
-        "title": "Baby Growth Percentile Calculator (WHO, Birth to 24 Months) | Feed Flow",
-        "description": "Enter your baby's weight, length or head size and age, and see the WHO percentile as a dot on the curve. Corrected age for babies born early. Nothing you type leaves the page.",
+        "title": "Baby Growth Percentile Calculator (WHO) | Feed Flow",
+        "description": "Enter your baby's weight, length or head size and age to see the WHO percentile on the curve. Corrected age for early babies. Nothing leaves the page.",
         "eyebrow": "Growth percentile calculator", "h1": "Where does this measurement sit on the WHO curve?",
         "intro": "Weight, length and head size against the WHO Child Growth Standards, from birth to 24 months.",
         **_IMAGE, "alt": COPY["en"]["shotAlt"],

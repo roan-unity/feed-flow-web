@@ -46,7 +46,7 @@ def ul(items):
 
 HUB = page(
     "compare", "Best Baby Tracker App for iPhone: Honest Comparison",
-    "Feed Flow compared with Huckleberry, Baby Tracker, Nara Baby, Baby Daybook, Glow Baby and Sprout Baby: what each is built around, and when another app fits better.",
+    "Feed Flow baby tracker compared with Huckleberry, Baby Tracker, Nara, Baby Daybook, Glow and Sprout: what each does, and when another app fits better.",
     "Choosing a baby tracker", "Which baby tracker fits your family?",
     "Most baby trackers log feeds, sleep and diapers. The real difference is what each app is built around, and what you do on the hard days. Here is an honest guide, including when another app is the better choice.",
     """<section id="core"><h2>The core differences</h2>""" + ul([

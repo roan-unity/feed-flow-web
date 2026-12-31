@@ -147,7 +147,7 @@ KNOWLEDGE += [
     {
         "slug": "roadmap", "file": "roadmap.html", "active": "resources", "date": "2026-12-12",
         "title": "Feed Flow Roadmap: What's New and What's Coming",
-        "description": "What Feed Flow does today, what arrived in the latest versions (a new Home, the night as one sleep, pausing nursing and pumping) and what we are building next, including Android.",
+        "description": "What the Feed Flow baby tracker does today, what arrived in the latest versions and what we are building next, including Android.",
         "eyebrow": "Roadmap", "h1": "What Feed Flow does today, and what is coming.",
         "intro": "Feed Flow started as a feeding tracker and has grown into a full baby record: feeding, sleep, diapers, solids and allergens, health, growth and one report. This page shows what is live now, what arrived recently and what we are working on. We give no dates for things that are not in the App Store yet, because a promise we miss is worse than a plan we share.",
         "image": "/screens/formula/04-home-360.webp", "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x", "width": 360, "height": 780,
@@ -192,7 +192,7 @@ KNOWLEDGE += [
     {
         "slug": "questions", "file": "questions.html", "active": "resources", "date": "2026-12-12",
         "title": "Feed Flow Questions and Answers for Parents and Pros",
-        "description": "Real questions parents and professionals ask about Feed Flow, answered plainly: logging, price, privacy, tracking anxiety, feeding, sleep, diapers and the report.",
+        "description": "Questions parents and professionals ask about Feed Flow, answered plainly: logging, price, privacy, tracking anxiety, feeding, sleep, diapers and the report.",
         "eyebrow": "Questions and answers", "h1": "The questions people really ask us, answered plainly.",
         "intro": "How do I log a feed? Does counting make feeding stressful? Where is my baby's data? What does the report look like? These are the questions parents, lactation consultants and pediatricians have asked us, with the same answers we give them in person. We add to this page every time a new one comes up.",
         "image": "/screens/formula/07-family-360.webp", "srcset": "/screens/formula/07-family-360.webp 1x, /screens/formula/07-family-720.webp 2x", "width": 360, "height": 780,

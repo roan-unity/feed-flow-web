@@ -7,7 +7,7 @@
    "use": "nursing",
    "eyebrow": "Breastfeeding, feeding and health tracker",
    "title": "Breastfeeding Tracker App and Feed Timer | Feed Flow!",
-   "description": "Breastfeeding tracker for iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
+   "description": "Breastfeeding tracker for UK parents on iPhone: time each feed with one tap, track left and right if you want, and pause when your baby does. Free to download.",
    "h1": "Breastfeeding tracker with a one-tap feed timer",
    "hero": "Which side, and for how long. This breastfeeding tracker times every feed with one tap, and you tap Pause when your baby pauses. Track left and right if you want, or just the feed. Minutes and feeds sit on one timeline with sleep and nappies.",
    "heroes": [
@@ -194,7 +194,7 @@
    "active": "feeding",
    "use": "formula and bottle",
    "eyebrow": "Formula, feeding and health tracker",
-   "title": "Bottle Feeding Tracker With Formula Timer | Feed Flow!",
+   "title": "UK Bottle Feeding Tracker With Formula Timer | Feed Flow",
    "description": "Formula feeding tracker for iPhone with a bottle countdown: see the time left and the amount taken, and log each bottle with one hand. Free to download.",
    "h1": "Bottle feeding tracker with a formula countdown",
    "hero": "Know how long this bottle has been out. This formula feeding tracker starts a countdown when you make up a bottle, with the time left and the amount taken. When the window you set runs out, the bottle says so and one tap logs what was taken.",
@@ -392,7 +392,7 @@
    ],
    "faq_h": "Questions about the weaning and allergen tracker",
    "en_slug": "solids-allergens",
-   "src": "6db0d6a4ef"
+   "src": "2c3da9a487"
   },
   {
    "slug": "uk/sleep-tracker",
@@ -400,7 +400,7 @@
    "use": "sleep",
    "eyebrow": "Sleep, feeding and health tracker",
    "title": "Baby Sleep Tracker: Naps, Nights and Wakings | Feed Flow!",
-   "description": "Baby sleep tracker for iPhone: press Start when your baby goes down, tap Woke up in the night, and see naps and nights beside every feed. Free to download.",
+   "description": "Baby sleep tracker for UK parents on iPhone: press Start when your baby goes down, tap Woke up in the night, and see naps and nights beside every feed.",
    "h1": "Baby sleep tracker for naps and nights",
    "hero": "Simple and smart sleep tracking, with the time asleep counted live. Choose Sleep in the log menu and press Start when your baby goes down, and this baby sleep tracker counts the time asleep under a night sky. A night waking doesn't end the night, and naps and nights sit beside every feed.",
    "article_h": "More about the baby sleep tracker",
@@ -719,7 +719,7 @@
    "use": "health",
    "eyebrow": "Health and feeding tracker",
    "title": "Baby Health Tracker: Flag What to Ask Your GP | Feed Flow!",
-   "description": "Baby health tracker for iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed. Free to download.",
+   "description": "Baby health tracker for UK parents on iPhone: flag anything you log, add a topic, and follow up when you're ready, on one timeline beside every feed.",
    "h1": "Baby health tracker: flag what to ask your GP or health visitor",
    "hero": "Never lose track of what matters. Flag anything you log. Follow up when you're ready. Vaccinations, medicines and reactions sit on the same timeline as every feed, nappy and sleep.",
    "article_h": "More about the baby health tracker",

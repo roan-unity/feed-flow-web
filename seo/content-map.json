@@ -848,7 +848,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/how-accurate-is-flowcast",
-      "title": "How Accurate Is FlowCast? What Makes a Feed Prediction Reliable",
+      "title": "How Accurate Is FlowCast? What Shapes a Feed Estimate",
       "intent": "FlowCast predictions",
       "role": "guide",
       "primaryQueries": [
@@ -1134,7 +1134,7 @@
     },
     {
       "url": "https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks",
-      "title": "What to Track in Your Newborn's First Weeks (and What to Skip)",
+      "title": "What to Track in a Newborn's First Weeks, and What to Skip",
       "intent": "Newborn tracking guide",
       "role": "guide",
       "primaryQueries": [
@@ -12420,7 +12420,7 @@
     },
     {
       "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
-      "title": "Baby Growth Percentile Calculator (WHO, Birth to 24 Months) | Feed Flow",
+      "title": "Baby Growth Percentile Calculator (WHO) | Feed Flow",
       "intent": "Growth percentile calculator",
       "role": "guide",
       "primaryQueries": [

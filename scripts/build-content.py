@@ -200,7 +200,7 @@ PAGES = [
     {
         "slug": "resources", "file": "resources.html", "active": "resources",
         "title": "Baby Feeding, Sleep, Diaper & Health Guides | Feed Flow",
-        "description": "Practical guides on formula safety, breastfeeding, pumping, solids, allergens, sleep, diapers, WHO baby growth, vitamin D, medicines and vaccines from Feed Flow.",
+        "description": "Guides on formula, breastfeeding, pumping, solids, allergens, sleep, diapers, baby growth, vitamin D, medicines and vaccines from Feed Flow.",
         "eyebrow": "Feed Flow resource hub", "h1": "Useful answers for feeding, sleep, diapers, growth and health.",
         "intro": "Start with a specific question or explore a feature. Every guide explains what Feed Flow records, where official health guidance belongs, and what you can bring to a professional conversation.",
         "image": "/screens/flowcast-360.webp", "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x", "width": 360, "height": 783,
@@ -239,7 +239,7 @@ PAGES = [
     {
         "slug": "guides/who-growth-percentiles", "file": "guides/who-growth-percentiles.html", "active": "resources", "guide": True,
         "title": "WHO Baby Growth Percentiles: Weight, Height & Head",
-        "description": "What does a baby weight percentile mean? Understand WHO weight, height and head-circumference charts, why patterns matter, and how Feed Flow keeps growth records.",
+        "description": "What does a baby weight percentile mean? WHO weight, length and head circumference charts, why patterns matter, and how Feed Flow keeps growth records.",
         "eyebrow": "WHO growth guide", "h1": "What does your baby’s growth percentile actually mean?",
         "intro": "A percentile is a comparison with a reference population, not a grade or a target. Learn how to read it and why the pattern and clinical context matter more than a single number.",
         "image": "/screens/growth-report-360.webp", "srcset": "/screens/growth-report-360.webp 1x, /screens/growth-report-720.webp 2x", "width": 360, "height": 783,

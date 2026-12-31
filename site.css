@@ -939,7 +939,7 @@ html[data-theme="dark"] { --bar-track: #5a7d89; --gp-line: #9fb6bc; --gp-band: r
 .lp-benefits { padding: 0 0 56px; }
 .lp-benefit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .lp-benefit { padding: 26px; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-sm); }
-.lp-benefit h3 { margin-top: 14px; font-size: 21px; line-height: 1.2; }
+.lp-benefit h3, .lp-benefit h2 { letter-spacing: normal; margin-top: 14px; font-size: 21px; line-height: 1.2; }
 .lp-benefit p { margin-top: 10px; color: var(--ink-2); }
 .lp-num { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--grad); color: #fff; font-weight: 800; }
 .lp-faq { padding: 0 0 56px; }

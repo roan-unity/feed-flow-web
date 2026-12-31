@@ -16,7 +16,7 @@ PAGES = {
         "description": "A baby report for your health visitor: feeds, nappies, sleep, WHO growth curves, allergens and reactions. Private in your iCloud and ready to share.",
         "h1": "A baby report for your health visitor, from your own log."},
     "share-feeding-log": {
-        "title": "Baby Tracker App to Share With Your Partner | Feed Flow!",
+        "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
         "description": "A shared baby tracker for you, your partner, grandparents or a sitter. Everyone logs from their own iPhone. Sharing is free, with no limit on caregivers.",
         "h1": "A shared baby tracker for you and your partner."},
 }

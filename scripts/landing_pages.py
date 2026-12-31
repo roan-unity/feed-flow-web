@@ -19,7 +19,7 @@ from lang_pages import EN_MOVED
 
 ROOT = Path(__file__).resolve().parents[1]
 STORE_BASE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045"
-DATE = "2026-12-25"
+DATE = "2026-12-31"
 
 
 US_SPELLING = {"programme": "program"}  # the only UK spelling left in the six restored articles (checked 2026-12-25)
@@ -266,7 +266,7 @@ def render(page, h, lang="en", ui=None):
     if slides:
         og_img, og_alt = "https://tryfeedflow.app" + slides["og"], escape(slides["og_alt"], quote=True)
     benefits = "".join(
-        f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h3>{escape(b["h"])}</h3><p>{escape(b["p"])}</p></div>'
+        f'<div class="lp-benefit">{comment(b["unv"]) if b.get("unv") else ""}<span class="lp-num" aria-hidden="true">{i + 1}</span><h2>{escape(b["h"])}</h2><p>{escape(b["p"])}</p></div>'
         for i, b in enumerate(page["benefits"]))
     faqs = "".join(f'<details>{comment(f["unv"]) if f.get("unv") else ""}<summary>{escape(f["q"])}</summary><div>{escape(f["a"])}</div></details>' for f in page["faqs"])
     related = "".join(f'<a class="resource-card" href="{u}"><span class="tag">{t["explore"]}</span><h3>{escape(l)}</h3>{h["icon"]("arrow")}</a>' for u, l in page["related"])
