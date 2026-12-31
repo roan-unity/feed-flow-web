@@ -1,3 +1,24 @@
+# Internal files are not public. Cloudflare Pages applies a redirect even when a file
+# exists at that path, so these send visitors to the not found page. The JSON files the
+# pages and tools read at the root (founding, ratings, reviews, roadmap, releases) stay public.
+/TRANSLATING.md /404 302
+/ANALYTICS.md /404 302
+/SEO_CHECK.md /404 302
+/SCREENSHOTS.md /404 302
+/CREDITS.md /404 302
+/screens/README.md /404 302
+/supabase-schema.sql /404 302
+/package.json /404 302
+/package-lock.json /404 302
+/.gitignore /404 302
+/releases /404 302
+/releases.html /404 302
+/scripts/* /404 302
+/content/* /404 302
+/og-src/* /404 302
+/marketing/* /404 302
+/seo/* /404 302
+
 # Retired affiliate and portal surfaces now lead to the single-level program.
 /affiliate /ambassador 301
 /affiliate.html /ambassador 301
