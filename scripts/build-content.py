@@ -735,7 +735,7 @@ def sync_static_pages():
     block = lambda name, html: f"<!--ff:{name}-->{html}<!--/ff:{name}-->"
     # (file, active nav key for the header's aria-current)
     pages = [("index.html", ""), ("no.html", ""), ("ambassador.html", "ambassador"), ("professional-collaborations.html", ""), ("mom-creator-affiliate-program.html", ""),
-             ("support.html", ""), ("privacy.html", ""), ("terms.html", ""), ("features.html", ""),
+             ("support.html", ""), ("privacy.html", ""), ("terms.html", ""), ("features.html", ""), ("404.html", ""),
              ("help/sharing-sync.html", ""), ("no/hjelp/deling-synkronisering.html", "")]
     for name, active in pages:
         path = ROOT / name
