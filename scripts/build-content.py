@@ -157,20 +157,19 @@ PAGES = [
         "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
         "description": "Track baby vitamin D drops and formula. With Premium, Feed Flow adds the vitamin D on your formula label and shows the day's total.",
         "eyebrow": "Vitamin D tracking", "crumb": "Vitamin D tracker", "h1": "Vitamin D from drops and formula, added up",
-        "intro": "See how much vitamin D you have logged, how much today’s formula contributes, and the day's total. Vitamin D tracking comes with Premium.",
+        "intro": "Log the drops with one tap. Feed Flow adds the vitamin D from today’s formula. Vitamin D tracking comes with Premium.",
         "image": "/screens/vitamin-d-detail-450.webp", "srcset": "/screens/vitamin-d-detail-450.webp 1x, /screens/vitamin-d-detail-900.webp 2x", "width": 450, "height": 410,
         "alt": "The vitamin D card on Feed Flow's Today screen, checked as given today at 3:02 PM.",
         "body": """
-<section id="calculation"><h2>Drops and formula in one total</h2><p>Feed Flow adds up two things: the drops you log, and the vitamin D in the formula your baby drank today. Known products are filled in from our catalog, so check them against your can.</p><ul><li>Drops count with the dose you logged.</li><li>Formula counts by how much your baby drank and the vitamin D on the label.</li><li>The card separates formula and drops, so you can see where the total comes from.</li><li>If the app does not know the vitamin D in a product, it says so and leaves it out.</li></ul><p>Breast milk is not counted, because the app has no label to read.</p></section>
-<section id="remaining"><h2>What the screen tells you</h2><p>For a baby under one, the vitamin D screen shows what the <a href="https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx" target="_blank" rel="noopener">American Academy of Pediatrics</a> recommends for the formula you logged that day. Before you log the drops, it says for example <strong>400 IU drops still to give</strong>. It follows the amount of formula you log, and on a day with a lot of formula it can show <strong>no drops needed today</strong>. Check with your pediatrician.</p><p>The dose saved with each tap is 400 IU until you choose another one in Settings.</p><div class="note"><strong>Your pediatrician sets the plan, not the app</strong><p>The app only adds up what you logged and shows the recommendation. It can't tell you if your baby is getting the right amount. Check the amount with your pediatrician, and use the label on your drops.</p></div></section>
+<section id="calculation"><h2>What counts toward the total</h2><p>Known products are filled in from our catalog, so check them against your can.</p><ul><li>Drops count with the dose you logged.</li><li>Formula counts by how much your baby drank and the vitamin D on the label.</li><li>The card separates formula and drops, so you can see where the total comes from.</li><li>If the app does not know the vitamin D in a product, it says so and leaves it out.</li></ul><p>Breast milk is not counted, because the app has no label to read.</p></section>
+<section id="remaining"><h2>What the screen tells you</h2><p>For a baby under one, the vitamin D screen compares the formula and drops you logged that day with the <a href="https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx" target="_blank" rel="noopener">American Academy of Pediatrics</a> guidance it links to.</p><p>The dose saved with each tap is 400 IU until you choose another one in Settings.</p><div class="note"><strong>Your pediatrician sets the plan, not the app</strong><p>The app only adds up what you logged. It can't tell you if your baby is getting the right amount. Check with your pediatrician, and use the label on your drops.</p></div></section>
 <section id="habit"><h2>One tap a day, and a reminder</h2><p>Mark today's drops with one tap and see when they were logged. The vitamin D screen shows on how many of the last 14 days drops were logged.</p><p>Vitamin D tracking is off until you turn on <strong>Track vitamin D</strong> in Settings. Then a reminder comes in the evening on days when no drops are logged. You can change the time or turn it off.</p><p>The drops you log are part of the shared baby log. Caregivers who also have Premium can see that they were given.</p></section>
 <section id="sources"><h2>Read the advice yourself</h2><p>The CDC explains vitamin D for babies who get <a href="https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html" target="_blank" rel="noopener">breast milk, formula or both</a>.</p><a class="text-link" href="/guides/vitamin-d-for-babies">Read the vitamin D tracking guide <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a></section>
 """,
         "faqs": [
             ("Does Feed Flow calculate vitamin D from formula?", "Yes, with Premium. It uses the amount your baby drank and the vitamin D on the formula label."),
-            ("What does the meter show?", "The vitamin D counted so far today, from formula and from drops, and whether there are drops still to give."),
-            ("Does it remind me to give vitamin D drops?", "Yes, once you turn on Track vitamin D in Settings. A reminder comes in the evening on days when no drops are logged, and you can change the time or turn it off. Vitamin D tracking comes with Premium."),
-            ("Does the app decide whether my baby needs a supplement?", "No. It shows what the American Academy of Pediatrics recommends for the formula you logged that day. Your pediatrician decides what your baby needs.")
+            ("What does the vitamin D screen show?", "The vitamin D counted so far today, from formula and from drops, beside the American Academy of Pediatrics guidance."),
+            ("Does the app decide whether my baby needs a supplement?", "No. It adds up what you logged and shows the American Academy of Pediatrics guidance beside it.")
         ],
         "related": [("/guides/vitamin-d-for-babies", "Vitamin D tracking guide"), ("/formula-feeding", "Formula brands & nutrition"), ("/baby-health", "Medicine & supplement records")]
     },
@@ -202,7 +201,7 @@ PAGES = [
         "title": "Baby Feeding, Sleep, Diaper & Health Guides | Feed Flow",
         "description": "Guides on formula, breastfeeding, pumping, solids, allergens, sleep, diapers, baby growth and vitamin D.",
         "eyebrow": "Guides", "h1": "Useful answers for feeding, sleep, diapers, growth and health.",
-        "intro": "Start with a specific question or explore a feature. The health guides name their sources and say when to call your doctor.",
+        "intro": "Start with a specific question or explore a feature. The health guides name their sources, and most say when to call your doctor.",
         "image": "/screens/flowcast-360.webp", "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x", "width": 360, "height": 783,
         "alt": "Feed Flow's FlowCast screen with likely feeding windows based on the baby's history.",
         "body": """
@@ -725,6 +724,27 @@ _GUIDE_GROUPS = [
 ]
 
 
+# The hub's own line for a card whose guide description repeats the card's title or cannot be read alone.
+_HUB_BLURBS = {
+    "baby-tracking-without-anxiety": "How to log what helps, skip the rest, and stop when it stops helping.",
+    "what-to-track-newborn-first-weeks": "Feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.",
+    "cluster-feeding": "Why feeds bunch together, what the NHS, CDC and AAP say about growth spurts and supply, and when to ask for help.",
+    "how-often-to-pump": "How long a session takes, why what you pump is not a measure of your supply, and when to ask for help.",
+    "paced-bottle-feeding": "An upright baby, a flat bottle, pauses, and stopping when your baby is full.",
+    "baby-spit-up-or-reflux": "What is normal, how to help, and the signs that mean call the doctor.",
+    "how-accurate-is-flowcast": "What makes the next-feed predictions reliable, when they are less sure, and what they cannot know about your baby.",
+    "should-you-wake-a-sleeping-baby-to-feed": "The AAP says a breastfed newborn should not go longer than about four hours at night without a feeding. When to wake your baby, and when to call the doctor.",
+}
+
+
+def _hub_blurbs(html):
+    for slug, blurb in _HUB_BLURBS.items():
+        html, n = re.subn(rf'(<a class="resource-card" href="/guides/{slug}">.*?<p>).*?(</p>)', lambda m: m.group(1) + blurb + m.group(2), html, count=1, flags=re.S)
+        if not n:
+            raise SystemExit(f"resources: no card for {slug}")
+    return html
+
+
 def _grouped_guides(head):
     """The flat grid as short groups under their own headings, with a list to jump by."""
     intro, _, cards = head.partition('<div class="resource-grid">')
@@ -740,7 +760,7 @@ for _page in PAGES:
     if _page["slug"] == "resources" and ARTICLES:
         _marker = '</div></section>'
         _head, _sep, _tail = _page["body"].partition(_marker)
-        _page["body"] = _grouped_guides(_sentence_case_cards(_head + percentile_card("en") + tool_card("en") + resource_cards())) + _tail
+        _page["body"] = _grouped_guides(_hub_blurbs(_sentence_case_cards(_head + percentile_card("en") + tool_card("en") + resource_cards()))) + _tail
 
 import re as _re
 
