@@ -98,9 +98,11 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - FlowCast next-feed predictions and optional notifications: https://tryfeedflow.app/flowcast
 - Vitamin D drops and formula calculations: https://tryfeedflow.app/vitamin-d-tracker
 - Baby feeding and growth PDF reports: https://tryfeedflow.app/baby-report
+- Baby Feeding Log for Your Health Visitor (British English): https://tryfeedflow.app/uk/baby-report
 - Bottle countdown on the Lock Screen: https://tryfeedflow.app/bottle-countdown
 - Combo feeding (breastfeeding and formula in one app): https://tryfeedflow.app/combo-feeding
 - Shared feeding log for partners and caregivers: https://tryfeedflow.app/share-feeding-log
+- Shared Baby Tracker App for UK Parents (British English): https://tryfeedflow.app/uk/share-feeding-log
 - Free baby feeding tracker, no ads: https://tryfeedflow.app/free-baby-feeding-tracker
 - Free printable newborn feeding log (PDF, US Letter and A4; also in all 11 other app languages): https://tryfeedflow.app/printable-feeding-log
 - Feed Flow in Norwegian (norsk): https://tryfeedflow.app/no

@@ -1,4 +1,4 @@
-"""British English twins of the eight landing pages (content/landing-pages-en-gb.json), written under /uk/.
+"""British English twins of the nine landing pages and of the report and sharing pages (content/landing-pages-en-gb.json), written under /uk/.
 
 Not an i18n language (no whole-site tables): a landing-only copy of the English source. Each entry carries "src", the hash of the
 American page it was written from; the build stops when the American page changed afterwards (stamp after reading both:
@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "content" / "landing-pages-en-gb.json"
-DATE = "2026-12-26"
+DATE = "2026-12-31"
 
 
 def _load():
@@ -22,10 +22,33 @@ def _load():
 UK_SLUG = {p["en_slug"]: p["slug"] for p in _load()["pages"]}  # American slug -> /uk/ slug
 
 
+def _us_pages():
+    """American slug -> its page: the landing pages, and the report and sharing pages redrawn with the landing design."""
+    data = json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))
+    return {**{p["slug"]: p for p in data["pages"]}, **data.get("engine_redesign", {})}
+
+
+# The shared menu, footer and closing line in British words. Labels only: the addresses are swapped in build().
+CHROME = [(">Diapers</a>", ">Nappies</a>"), (">Sleep & diapers<", ">Sleep & nappies<"), (">Sleep &amp; diapers<", ">Sleep &amp; nappies<"),
+          ("Feeding, sleep, diapers, growth and health", "Feeding, sleep, nappies, growth and health"),
+          (">Combo feeding</a>", ">Mixed feeding</a>"), (">Growth percentile calculator</a>", ">Growth centile calculator</a>")]
+LEAD = "One calm record for feeding, sleep, nappies, growth and health."
+
+
+def _twins(url, hreflang, twins):
+    """The footer's language list: this page in the other languages where it exists, and English stays on the British page."""
+    out = dict(twins or {})
+    for code, address in hreflang:
+        if code not in ("x-default", "en", "en-US", "en-GB"):
+            out.setdefault(code, address.replace("https://tryfeedflow.app", ""))
+            out.setdefault({"pt": "pt-BR"}.get(code, code), address.replace("https://tryfeedflow.app", ""))
+    return {**out, "en": url}
+
+
 def stale():
     import i18n
     fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
-    us = {p["slug"]: p for p in json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))["pages"]}
+    us = _us_pages()
     return [p["slug"] for p in _load()["pages"] if p["src"] != i18n.landing_source(us[p["en_slug"]], fam.get(p["en_slug"], {}).get("alt", ""))] + \
            [s for s in us if s not in UK_SLUG]
 
@@ -44,14 +67,18 @@ def build(helpers, hreflang, twins):
     check()
     ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": None,
           "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
+    helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD)))
     swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}
     written = []
     for page in _load()["pages"]:
-        html = landing_pages.render(page, dict(helpers, hreflang=hreflang[page["en_slug"]], twins=twins.get(page["en_slug"]), article=""), "en", ui)
+        html = landing_pages.render(page, dict(helpers, hreflang=hreflang[page["en_slug"]], twins=_twins("/" + page["slug"], hreflang[page["en_slug"]], twins.get(page["en_slug"])), article=""), "en", ui)
         # navigation and footer lead to the British twins of the eight pages (the language switcher keeps its own links)
         html = re.sub(r'href="(/[^"]+)"(?! hreflang)', lambda m: f'href="{swap.get(m.group(1), m.group(1))}"', html)
         for us_label, uk_label in (("Diaper tracker", "Nappy tracker"), ("Nursing tracker", "Breastfeeding tracker"), ("Solids &amp; allergens", "Weaning &amp; allergens")):
             html = re.sub(rf'(<a href="/uk/[^"]+">){us_label}</a>', rf'\g<1>{uk_label}</a>', html)
+        for us_label, uk_label in CHROME:
+            html = html.replace(us_label, uk_label)
+        html = html.replace('hreflang="en" lang="en">English', 'hreflang="en-GB" lang="en-GB">English')
         out = ROOT / (page["slug"] + ".html")
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
@@ -61,6 +88,7 @@ def build(helpers, hreflang, twins):
     text = sitemap.read_text(encoding="utf-8")
     for slug in written:
         loc = f"<loc>https://tryfeedflow.app/{slug}</loc>"
+        text = re.sub(re.escape(loc) + r"<lastmod>[^<]*", loc + "<lastmod>" + DATE, text)
         if loc not in text:
             at = text.rfind("</urlset>")
             text = text[:at] + f"  <url>{loc}<lastmod>{DATE}</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n" + text[at:]
@@ -80,7 +108,7 @@ if __name__ == "__main__" and sys.argv[1:] == ["stamp"]:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import i18n
     fam = json.loads((ROOT / "content" / "landing-images.json").read_text(encoding="utf-8")).get("family", {})
-    us = {p["slug"]: p for p in json.loads((ROOT / "content" / "landing-pages.json").read_text(encoding="utf-8"))["pages"]}
+    us = _us_pages()
     data = _load()
     for p in data["pages"]:
         p["src"] = i18n.landing_source(us[p["en_slug"]], fam.get(p["en_slug"], {}).get("alt", ""))

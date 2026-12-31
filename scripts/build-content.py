@@ -646,8 +646,6 @@ import i18n as _i18n
 import lang_pages as _lang_pages
 import landing_pages as _landing_pages
 import landing_uk as _landing_uk
-import engine_uk as _engine_uk
-_landing_uk.UK_SLUG.update(_engine_uk.UK_SLUG)
 _landing_uk.check()  # before anything is written: a stale British page stops the build with nothing half-written
 from knowledge_pages import roadmap_items as _roadmap_items, QA_UI as _QA_UI, qa_rows as _qa_rows
 _lang_pages.auto_hero(PAGES)  # a guide picks up images/guides/<slug>-1200.webp the day the file exists
@@ -685,7 +683,6 @@ for _lang in _i18n.LANGS:
     LANG_BUILDS[_lang] = _pages
     LANG_QUERIES.update(_queries)
 _lang_pages.link_versions(PAGES, LANG_BUILDS)
-_UK_ENGINE = _engine_uk.pages(PAGES)  # British twins of the report and sharing pages (scripts/engine_uk.py)
 for _pages in LANG_BUILDS.values():
     PAGES += _pages
 PAGES += TOOLS
@@ -756,9 +753,6 @@ for item in PAGES:
             _html = _html.replace('</p></section>\n<section id="professional-edition">', '</p><a class="text-link" href="/professional-collaborations">See how it works and apply ' + icon("arrow") + '</a></section>\n<section id="professional-edition">')
     target.write_text(_lang_pages.localize_screens(_html, _ui) if _ui != "en" else _html, encoding="utf-8")
     print(f"Built {target.relative_to(ROOT)}")
-
-for _page in _UK_ENGINE:
-    _engine_uk.write(_page, angle_store_links(_page, render(_page)))
 
 import landing_pages as _landing
 _landing.build({"header": header, "footer": footer, "icon": icon, "L": L, "schema": schema}, {p["slug"]: p for p in PAGES}, LANG_BUILDS)

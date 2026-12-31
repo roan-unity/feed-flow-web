@@ -45,8 +45,8 @@
   ],
   "article_h": "More about the Baby Report",
   "article": {
-   "h": "See an example report",
-   "html": "<p>These two reports were made with the app's own share button from example babies, not real families. Open one to see what a professional receives.</p><ul><li><a href=\"/examples/FeedFlow-Baby-Report-example-Theo.pdf\">Theo, 3 months, in English (PDF)</a></li><li><a href=\"/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf\">Maya, 6 months, in Spanish (PDF)</a></li></ul><p>Print the report, share the PDF or open it during a visit. A nurse, a pediatrician or a lactation consultant can see what you logged, with amounts and times. Feed Flow does not diagnose from the report or replace an examination.</p><p>Your baby's records live on your device and in your own iCloud, not on a Feed Flow server. Exporting or sharing a report is an action you take, not something that happens automatically.</p><p>With Premium you can also export your data as files. You can delete it at any time.</p><p>Everyday feed logging remains free. See the current purchase options and regional pricing in the App Store.</p><a class=\"text-link\" href=\"/privacy\">Read the privacy policy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
+   "h": "Bring it to the visit",
+   "html": "<p>Print the report, share the PDF or open it during a visit. A nurse, a pediatrician or a lactation consultant can see what you logged, with amounts and times. Feed Flow does not diagnose from the report or replace an examination.</p><p>Your baby's records live on your device and in your own iCloud, not on a Feed Flow server. Exporting or sharing a report is an action you take, not something that happens automatically.</p><p>With Premium you can also export your data as files. You can delete it at any time.</p><p>Everyday feed logging remains free. See the current purchase options and regional pricing in the App Store.</p><a class=\"text-link\" href=\"/privacy\">Read the privacy policy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
    "disclaimer": {
     "h": "A record, not medical advice",
     "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your pediatrician, midwife, health nurse or lactation professional."
@@ -92,7 +92,7 @@
    },
    {
     "h": "Everyone sees the same day",
-    "p": "Logged on one phone, there on the others. A bottle one person makes shows its countdown for the next person too."
+    "p": "Logged on one phone, there on the others, with the time. A bottle's countdown stays on the phone that made the bottle."
    }
   ],
   "faqs": [

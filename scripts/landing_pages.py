@@ -240,7 +240,7 @@ def render(page, h, lang="en", ui=None):
     link = store_link((en_slug + ui.get("ct_suffix", "")) if lang == "en" else f"{en_slug}-{lang}", h["ppid"].get(en_slug, ""))
     btn = lambda: f'<a class="btn btn-primary" href="{link}" data-keep-ct>{h["icon"]("apple", "apple")}{t["download"]}</a>'
     shots, shown = shot_row(page)
-    slides = None if ui.get("html_lang") else page.get("slides", {}).get(lang)
+    slides = page.get("slides", {}).get(lang)
     style = STYLE
     if slides:
         shots, style = slide_row(slides), STYLE.replace("<style>", STYLE_SLIDES)
@@ -252,7 +252,7 @@ def render(page, h, lang="en", ui=None):
         schema_page["lang"] = ui["html_lang"]
     if lang != "en":
         schema_page.update(lang=lang, ui=lang, lang_page=lang, translation_of=en_slug)
-    if page.get("slides", {}).get(lang) and not ui.get("html_lang"):
+    if slides:
         schema_page["image"] = page["slides"][lang]["frames"][0]["img"] + "-860.webp"
     graph = json.loads(h["schema"](schema_page))
     extra = {"offer": ui["offer"]} if ui["offer"] else {}
@@ -273,7 +273,7 @@ def render(page, h, lang="en", ui=None):
     page_notes = "".join(comment(n) for n in [page.get("page_unv", "")] if n) + ""
     hreflang = "".join(f'<link rel="alternate" hreflang="{c}" href="{u}">' for c, u in h.get("hreflang", []))
     # English has its own Sleep and Diapers menu items; other languages keep the key in the content file.
-    active = {"sleep-tracker": "sleep", "diaper-tracker": "diapers"}.get(page["slug"], page["active"]) if lang == "en" else page["active"]
+    active = {"sleep-tracker": "sleep", "diaper-tracker": "diapers"}.get(en_slug, page["active"]) if lang == "en" else page["active"]
     header = h["header"](active, lang, "/" + en_slug if lang != "en" else "/")
     # The header store buttons belong to this page's campaign too.
     header = re.sub(r'href="https://apps\.apple\.com/[^"]*"', f'href="{link}" data-keep-ct', header)
@@ -430,6 +430,7 @@ def build(helpers, existing, lang_builds=None):
     for slug, page in data.get("engine_redesign", {}).items():
         page = dict(page, slides={"en": data["engine_slides"][slug]})
         old = existing[slug]
+        us_hreflang[slug], us_twins[slug] = old.get("hreflang", []), old.get("twins")
         (ROOT / (slug + ".html")).write_text(render(page, dict(helpers, hreflang=old.get("hreflang", []), twins=old.get("twins"))), encoding="utf-8")
         print(f"Built landing {slug}.html")
     for lang, pages in lang_builds.items():
