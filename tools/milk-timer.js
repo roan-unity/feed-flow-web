@@ -102,6 +102,7 @@
       html += '<p class="mt-left">' + esc(status) + "</p>";
     }
     if (h.k === "now") html += '<p class="mt-who">' + who(h) + ": " + esc(h.l) + "</p>";
+    if (u.extra && u.extra[milk]) html += '<p class="mt-fallback">' + esc(u.extra[milk]) + "</p>";
     if (note) html += '<p class="mt-fallback">' + esc(note) + "</p>";
     var order = rs.slice().sort(function (a, b) { return (a.r === region ? 0 : 1) - (b.r === region ? 0 : 1); });
     html += '<h3 class="mt-all-h">' + esc(rs.length > 1 ? u.allTimes : u.oneTime) + '</h3><ul class="mt-rows">';
