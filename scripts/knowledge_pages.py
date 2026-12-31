@@ -105,7 +105,7 @@ QA_UI = {
     "topics": "Topics",
     "intro": "These are questions parents and professionals have asked us.",
     "ask_h": "Is your question not here?",
-    "ask_p": "Ask Nora in the chat on this page, or write to {mail}. Good questions end up on this page.",
+    "ask_p": "Write to {mail}. Good questions end up on this page.",
 }
 
 
@@ -176,7 +176,7 @@ KNOWLEDGE += [
         "body": _ROADMAP_BODY.replace("@@NEXT@@", _NEXT_LIST).replace("@@LATER@@", _LATER_LIST), "hash_body": _ROADMAP_BODY,
         "faqs": [
             ("What can I track in Feed Flow?", "Nursing, pumping, bottles, water, solids and allergens, sleep, diapers, medicines, vaccines, sick spells, growth and milestones. The day's entries share one timeline, and growth, health and milestones have their own places in the app. The report, the day ahead in FlowCast and vitamin D tracking are part of Premium."),
-            ("How do I suggest a feature?", "Write to support@tryfeedflow.app or use the chat on the support page. Every idea is written down."),
+            ("How do I suggest a feature?", "Write to support@tryfeedflow.app. Every idea is written down."),
         ],
         "related": [("/for-professionals", "For professionals"), ("/questions", "Questions and answers"), ("/sleep-tracker", "Sleep tracker")]
     },
