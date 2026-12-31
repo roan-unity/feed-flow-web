@@ -126,3 +126,50 @@
   }
   renderReviews();
 })();
+
+// Slide rows on feature pages: previous and next buttons on wider screens, arrow keys once the row has focus.
+// Phones keep the swipe row and its dots.
+(function () {
+  var words = {
+    en: ['Screens', 'Previous screens', 'Next screens'], es: ['Pantallas', 'Pantallas anteriores', 'Pantallas siguientes'],
+    fr: ['Écrans', 'Écrans précédents', 'Écrans suivants'], de: ['Ansichten', 'Vorherige Ansichten', 'Nächste Ansichten'],
+    it: ['Schermate', 'Schermate precedenti', 'Schermate successive'], nl: ['Schermen', 'Vorige schermen', 'Volgende schermen'],
+    pt: ['Telas', 'Telas anteriores', 'Próximas telas'], pl: ['Ekrany', 'Poprzednie ekrany', 'Następne ekrany'],
+    sv: ['Skärmar', 'Föregående skärmar', 'Nästa skärmar'], nb: ['Skjermer', 'Forrige skjermer', 'Neste skjermer'],
+    da: ['Skærme', 'Forrige skærme', 'Næste skærme'], fi: ['Näkymät', 'Edelliset näkymät', 'Seuraavat näkymät']
+  };
+  var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+  var t = words[lang === 'no' ? 'nb' : lang] || words.en;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('.lp-shot-row.lp-n8').forEach(function (row) {
+    row.tabIndex = 0;
+    row.setAttribute('aria-label', t[0]);
+    var nav = document.createElement('div');
+    nav.className = 'lp-arrows';
+    var buttons = [-1, 1].map(function (dir) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', t[dir < 0 ? 1 : 2]);
+      b.textContent = dir < 0 ? '←' : '→';
+      b.addEventListener('click', function () {
+        var item = row.firstElementChild;
+        var step = item.offsetWidth + 16;
+        var count = Math.max(1, Math.floor(row.clientWidth / step));
+        row.scrollBy({ left: dir * step * count, behavior: calm.matches ? 'auto' : 'smooth' });
+      });
+      nav.appendChild(b);
+      return b;
+    });
+    function update() {
+      var max = row.scrollWidth - row.clientWidth;
+      nav.hidden = max <= 1;
+      buttons[0].disabled = row.scrollLeft <= 4;
+      buttons[1].disabled = row.scrollLeft >= max - 4;
+    }
+    row.parentNode.insertBefore(nav, row.nextSibling);
+    row.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    window.addEventListener('load', update);
+    update();
+  });
+})();
