@@ -178,13 +178,16 @@ def _table(lang):
     body = []
     for milk, place in combos:
         cells = []
+        milk_name, place_name = milk_names[milk], place_names[place]
+        if lang == "en" and milk == "started":  # "Breast milk" and "Formula" are not places
+            milk_name, place_name = f"Started bottle, {place_name.lower()}", "Any place"
         for authority in ("CDC", "NHS"):
             labels = [r["label"][lang] for r in DATA["rows"] if r["milk"] == milk and r["place"] == place and r["authority"] == authority]
             text = "; ".join(labels) if labels else none
             if lang == "en" and (milk, place, authority) == ("started", "breast", "CDC"):
                 text += ". The CDC page does not say from when. The tool counts from the start of the feed."
             cells.append(escape(text[:1].upper() + text[1:]))
-        body.append("<tr>" + "".join(f'<td data-label="{h}">{v}</td>' for h, v in zip(head, (escape(milk_names[milk]), escape(place_names[place]), *cells))) + "</tr>")
+        body.append("<tr>" + "".join(f'<td data-label="{h}">{v}</td>' for h, v in zip(head, (escape(milk_name), escape(place_name), *cells))) + "</tr>")
     return f'<table class="data-table"><thead><tr>{"".join(f"<th>{h}</th>" for h in head)}</tr></thead><tbody>{"".join(body)}</tbody></table>'
 
 
@@ -207,7 +210,7 @@ BODY = {
 <ul><li><strong>Thawed milk in the fridge</strong> counts from when it is fully thawed, as the CDC says.</li><li><strong>Freezer times</strong> are months, so you get a date with the month. The CDC says those times are about quality.</li><li><strong>Where the CDC and the NHS differ</strong>, you see both. The switch only decides which one leads.</li></ul>
 <p>The page picks no winner and adds no advice of its own. It does not know how warm your room is or how cold your fridge runs.</p></section>
 <section id="all-times"><h2>Where the times come from</h2><p>Each time comes from a page listed under Sources, and the tool shows that page's own words beside it. If a place is missing for a milk, the pages we read give no time for it, so the tool does not offer it.</p>{_table("en")}</section>
-<section id="left-out"><h2>What this page does not cover</h2><ul><li><strong>Thawed milk back in the freezer.</strong> The CDC and the NHS both say never to refreeze thawed breast milk.</li><li><strong>Formula in the freezer.</strong> The CDC and NHS pages we read give no time for it.</li><li><strong>A started bottle in the fridge.</strong> The CDC and the NHS both say to throw away formula left in the bottle after a feed. For breast milk, both pages give a time for what is left, not a fridge time.</li></ul><p>The Academy of Breastfeeding Medicine gives its own times too. They are in the <a href="/guides/breast-milk-storage">breast milk storage guide</a>.</p></section>
+<section id="left-out"><h2>What this page does not cover</h2><ul><li><strong>Thawed milk back in the freezer.</strong> The CDC and the NHS both say never to refreeze thawed breast milk.</li><li><strong>Formula in the freezer.</strong> The CDC and NHS pages we read give no time for it.</li><li><strong>A started bottle in the fridge.</strong> The CDC and the NHS both say to throw away formula left in the bottle after a feed. For breast milk, both pages say how soon to use what is left, but neither gives a separate time for the fridge.</li></ul><p>The Academy of Breastfeeding Medicine gives its own times too. They are in the <a href="/guides/breast-milk-storage">breast milk storage guide</a>.</p></section>
 <section id="sources"><h2>Sources</h2>{_sources("en")}</section>''',
     "es": lambda: f'''<section id="como-cuenta"><h2>Cómo cuenta la calculadora</h2>
 <p>Le dices qué leche es, dónde está y cuándo se preparó. Suma el tiempo que da la autoridad y te muestra la hora, no un número de horas que tengas que calcular.</p>
@@ -278,7 +281,7 @@ def tool_card(lang="en"):
 
 # Pages that link to the tool: slug -> link text. Appended once as a text link to the page's last section.
 TOOL_LINKS = {
-    "bottle-countdown": ("/" + EN_SLUG, "See the storage times: the milk timer"),
+    "bottle-countdown": ("/" + EN_SLUG, "Look up storage times with the milk timer"),
     "combo-feeding": ("/" + EN_SLUG, "How long breast milk and formula keep: the milk timer"),
     "free-baby-feeding-tracker": ("/" + EN_SLUG, "How long is this milk good for? The milk timer"),
 }
