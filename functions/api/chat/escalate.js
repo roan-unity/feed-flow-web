@@ -43,6 +43,9 @@ export function renderTranscript(transcript) {
 }
 
 export async function onRequestPost({ request, env }) {
+  // Switched off with the chat (2026-12-31): Pages calls this handler for POST, so the switch must sit here too.
+  return json(503, { code: 'chat_off', message: 'The chat is switched off. Write to support@tryfeedflow.app.' });
+
   if (!originAllowed(request.headers.get('Origin'), env)) {
     return fail(403, 'forbidden', 'This request did not come from the Feed Flow site.');
   }
@@ -141,6 +144,9 @@ export async function onRequestPost({ request, env }) {
 }
 
 export async function onRequest(context) {
+  // Switched off with the chat (2026-12-31, founder's decision): nothing is mailed from the site until the privacy page describes it.
+  return json(503, { code: 'chat_off', message: 'The chat is switched off. Write to support@tryfeedflow.app.' });
+
   if (context.request.method === 'POST') return onRequestPost(context);
   return fail(405, 'method_not_allowed', 'Use POST.');
 }
