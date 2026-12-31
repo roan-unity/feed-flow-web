@@ -8,7 +8,7 @@
   "description": "A short guide to what to log in a newborn's first weeks: feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.",
   "eyebrow": "Newborn tracking guide",
   "h1": "What to track in your newborn's first weeks, and what to skip",
-  "intro": "The first weeks come with a long list of things you could write down, and you do not need most of them. Feeds and diapers come first, because the US Centers for Disease Control and Prevention (CDC) lists both among the signs that a baby is getting enough to eat. Weight goes in when someone weighs your baby. Sleep is optional. Here is a small list that holds up on very little sleep, and a longer list that can wait.",
+  "intro": "The first weeks come with a long list of things you could write down, and you do not need most of them. Feeds and diapers come first, because the US Centers for Disease Control and Prevention (CDC) lists both among the signs that a breastfed baby is getting enough to eat. Weight goes in when someone weighs your baby. Sleep is optional. Here is a small list that holds up on very little sleep, and a longer list that can wait.",
   "image": "/screens/how/start-360.webp",
   "srcset": "/screens/how/start-360.webp 1x, /screens/how/start-720.webp 2x",
   "width": 360,
@@ -84,13 +84,15 @@
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
-      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html"
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"
     ],
     "date": "2026-12-31",
     "faqs": [
       [
         "What should I track for a newborn?",
-        "Feeds and diapers first. Add weight when someone weighs your baby, and sleep if you want to see how the nights go. Ask your pediatrician about vitamin D drops in the first days. Everything else can wait."
+        "Feeds and diapers first. Add weight when someone weighs your baby, and sleep if you want to see how the nights go. Ask your pediatrician about vitamin D drops in the first days. Write down any medicine you give, with the time. The rest of the log can wait. A worry about your baby cannot: call the doctor right away."
       ],
       [
         "How often do newborns feed, and should I write each feed down?",
@@ -102,11 +104,11 @@
       ],
       [
         "Do I need to track sleep in the first weeks?",
-        "You do not need to log it, but watch the time between feeds. The CDC says babies need to eat every 2 to 4 hours at first, and you may need to wake your baby to feed. If your baby is difficult to wake or cannot be woken, call 911 immediately. If your baby wakes but is too sleepy to feed, call the doctor right away."
+        "You do not need to log it, but watch the time between feeds. The CDC says babies need to eat every 2 to 4 hours at first, and you may need to wake your baby to feed. If your baby is difficult to wake or cannot be woken, call 911 immediately. If your baby wakes but is too sleepy to feed, call the doctor right away. If your baby also looks yellow, call 911 immediately."
       ],
       [
         "When can I stop tracking?",
-        "When it stops helping, unless your baby's doctor asked you to keep a record. Then talk with them first. Many families track closely in the first weeks and stop once feeding is settled. Your record stays, and you can come back to it."
+        "When it stops helping, unless your baby's doctor asked you to keep a record. Then talk with them first. You can track closely in the first weeks and ease off once feeding is settled. Your record stays, and you can come back to it."
       ]
     ],
     "related": [

@@ -91,7 +91,8 @@
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html"
+      "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions"
     ],
     "image": "/screens/guides/night-arc-360.webp",
     "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
@@ -110,7 +111,7 @@
       ],
       [
         "When can I stop waking my baby to feed?",
-        "Ask your baby's doctor before you stop. There is no single age for every baby. For most formula-fed babies, the AAP says the middle of the night feed is no longer needed by 2 to 4 months, or above 12 lb. Check with your pediatrician if your baby is not gaining weight steadily, feeds less than 8 times a day if breastfed or a bottle-fed newborn, or less than 5 times if an older bottle-fed baby, or has fewer than 3 bowel movements a day. For infants, fewer than six wet diapers a day is a sign of dehydration, so tell your pediatrician immediately."
+        "Ask your baby's doctor before you stop. There is no single age for every baby. For most formula-fed babies, the AAP says the middle of the night feed is no longer needed by 2 to 4 months, or above 12 lb. Check with your pediatrician if your baby is not gaining weight steadily, feeds less than 8 times a day if breastfed or a bottle-fed newborn, or less than 5 times if an older infant or an older bottle-fed baby, or has fewer than 3 bowel movements a day. For infants, fewer than six wet diapers a day is a sign of dehydration, so tell your pediatrician immediately."
       ],
       [
         "How do I wake a sleepy newborn to feed?",
@@ -118,7 +119,7 @@
       ],
       [
         "When should I call the doctor about a sleepy baby?",
-        "Always call the doctor if your newborn does not wake up for feeds or does not want to eat, the AAP says. In the US, call 911 if your baby is difficult to wake or cannot be woken, or if you think it is an emergency."
+        "Always call the doctor if your newborn does not wake up for feeds or does not want to eat, the AAP says. If your baby refuses to feed or takes hardly anything for more than 8 hours, call the doctor or seek care now. In the US, call 911 immediately if your baby is difficult to wake or cannot be woken, or if you think it is an emergency."
       ]
     ]
   }

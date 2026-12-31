@@ -8,7 +8,7 @@
   "description": "Typical formula amounts from birth to 12 months, in ounces, with the source for each, plus signs that your baby is hungry, full or getting too little.",
   "eyebrow": "Formula amounts guide",
   "h1": "How much formula does my baby need?",
-  "intro": "A newborn who gets only formula starts on 1 to 2 ounces every 2 to 3 hours in the first days of life, and more if they show signs of hunger, says the US Centers for Disease Control and Prevention (CDC). By the end of the first month, the American Academy of Pediatrics (AAP) says most babies take at least 3 or 4 ounces per feeding, about every 3 to 4 hours. By 6 months it is 6 to 8 ounces at each of 4 or 5 feedings in 24 hours.",
+  "intro": "A newborn who gets only formula starts on 1 to 2 ounces every 2 to 3 hours in the first days of life, and more if they show signs of hunger, says the US Centers for Disease Control and Prevention (CDC). When the first month ends, 3 or 4 ounces or more at a time is usual for most babies, says the American Academy of Pediatrics (AAP), with about 3 to 4 hours between feedings. By 6 months, it says, a baby may have 4 or 5 feedings in 24 hours and drink 6 to 8 ounces each time.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -89,11 +89,11 @@
     "faqs": [
       [
         "How much formula should a 2-month-old drink?",
-        "The American Academy of Pediatrics (AAP) gives 5 ounces per feeding as the average at 2 months. It can vary with your baby's weight and growth spurts. As a usual upper limit, it says no more than an average of about 32 ounces in 24 hours."
+        "The American Academy of Pediatrics (AAP) gives 5 ounces per feeding as the average at 2 months. It can vary with your baby's weight and growth spurts. It puts the usual upper limit at about 32 ounces in 24 hours, on average."
       ],
       [
         "How do I know my formula-fed baby is getting enough?",
-        "The UK's National Health Service (NHS) says to look at two things: weight gain, and how many wet and dirty diapers there are. Call your pediatrician if you are worried. For infants, the American Academy of Pediatrics (AAP) lists fewer than six wet diapers a day among its warning signs of dehydration, and says to tell your pediatrician immediately. Talk with your pediatrician if you have any questions about how your baby eats or grows."
+        "The UK's National Health Service (NHS) says to look at two things: weight gain, and how many wet and dirty diapers there are. Call your pediatrician if you are worried. For infants, the American Academy of Pediatrics (AAP) lists fewer than six wet diapers a day among its warning signs of dehydration, and says to tell your pediatrician immediately. Bring any question about how your baby eats or grows to your pediatrician."
       ]
     ],
     "date": "2026-12-31"

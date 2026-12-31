@@ -8,7 +8,7 @@
   "description": "Black, green, yellow, brown, red or white: what the health sources say each baby poop color means, and which ones to show a doctor without waiting.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "Once the first dark poops have passed, the American Academy of Pediatrics (AAP) counts the shades of yellow, brown and green as fine. White, red and black poop are the colors it says to bring up with your baby's doctor. The first poops, called meconium, are black or dark green.",
+  "intro": "Once the first dark poops have passed, the American Academy of Pediatrics (AAP) counts the shades of yellow, brown and green as fine. White, red and black poop are the colors it says to bring up with your baby's doctor. Some need care now, so see When to call a doctor below. The first poops, called meconium, are black or dark green.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -74,7 +74,8 @@
       "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
-      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions"
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"
     ],
     "image": "/screens/guides/diaper-colors-360.webp",
     "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",

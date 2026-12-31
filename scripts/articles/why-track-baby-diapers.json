@@ -77,7 +77,8 @@
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
-      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"
     ],
     "image": "/screens/guides/diaper-sheet-360.webp",
     "srcset": "/screens/guides/diaper-sheet-360.webp 1x, /screens/guides/diaper-sheet-720.webp 2x",
@@ -92,15 +93,15 @@
       ],
       [
         "How many wet diapers should I be writing down?",
-        "For a breastfed baby, the CDC gives at least 6 wet diapers a day from day 4, and the NHS at least 6 heavy, wet ones from day 5. There are fewer before that. If your baby has fewer than the figure for their age, or you are worried, call your pediatrician right away. Our guide on wet and dirty diapers shows each source by name."
+        "For a breastfed baby, the CDC gives at least 6 wet diapers a day from day 4, and the NHS at least 6 heavy, wet ones from day 5. There are fewer before that. If your baby has had no wet diaper in the past 12 hours, call 911 immediately or go to the emergency room: the NHS lists this as an emergency. After more than 8 hours without one, call the doctor or seek care now, the AAP says. If your baby has fewer than the figure for their age, call your pediatrician immediately. If you are worried, call right away. Our guide on wet and dirty diapers shows each source by name."
       ],
       [
         "Is it worth writing down the color?",
-        "Yes, when it is different. White poop needs a doctor as soon as possible, the AAP says, and red poop, or black poop after the first days, always means a talk with your baby's doctor. If there is a lot of blood, mucus or water in the poop, call immediately. For a pale, creamy poop in a baby over 24 hours old, the NHS asks for an urgent appointment and says to keep a sample to show. In the US, call your pediatrician right away."
+        "Yes, when it is different. White poop needs a doctor as soon as possible, the AAP says, and red poop should be checked. Under 12 weeks old, any blood means call the doctor or seek care now, and so does black or tarry poop after the first days. A lot of blood means go to the ER now. For a lot of mucus or water in the poop, call immediately. For a pale, creamy poop in a baby over 24 hours old, the NHS asks for an urgent appointment and says to keep a sample to show. In the US, call your pediatrician right away."
       ],
       [
         "Does Feed Flow tell me if my baby has enough diapers?",
-        "No. It shows your counts and, behind an info button, reference figures with their source. It shows one line in only a few cases: a pale or white stool, a red stool, blood, or a black stool after day 4. The line is about showing it to your doctor or midwife. White or pale poop needs a doctor as soon as possible, so call without waiting for a visit."
+        "No. It shows your counts and, behind an info button, reference figures with their source. It shows one line in only a few cases: a pale or white stool, a red stool, blood, or a black stool after day 4. The line is about showing it to your doctor or midwife. White or pale poop needs a doctor as soon as possible, so call without waiting for a visit. Under 12 weeks old, any blood means call the doctor or seek care now, and so does black or tarry poop after the first days. A lot of blood means go to the ER now. For a lot of mucus or water in the poop, call your pediatrician immediately."
       ],
       [
         "Is diaper tracking free in Feed Flow?",
