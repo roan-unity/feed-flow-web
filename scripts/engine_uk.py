@@ -24,7 +24,7 @@ UK_SLUG = {slug: "uk/" + slug for slug in PAGES}
 
 # Words only, never inside an address (no match after / or -).
 SWAPS = [("pediatrician, nurse or lactation consultant", "paediatrician, midwife, health visitor or lactation professional"), ("diapers", "nappies"), ("diaper", "nappy"), ("pediatricians", "paediatricians"), ("pediatrician", "paediatrician"),
-         ("A nurse can see", "A health visitor can see"), ("PDF for a nurse,", "PDF for a health visitor,"), ("health nurse", "health visitor"), ("colors", "colours"), ("color", "colour"), ("organizes", "organises"),
+         ("A nurse can see", "A health visitor can see"), ("PDF for a nurse", "PDF for a health visitor"), ("health nurse", "health visitor"), ("colors", "colours"), ("color", "colour"), ("organizes", "organises"),
          ("organize", "organise"), ("organized", "organised"), ("Combo feeding", "Mixed feeding"),
          ("personalized", "personalised"), ("summarizes", "summarises")]
 
