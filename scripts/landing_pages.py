@@ -99,9 +99,8 @@ DOTS_JS = ("<script>document.querySelectorAll('.lp-shot-row').forEach(function(r
            "k=w>0?Math.round(r.scrollLeft/w*(n-1)):0;d.forEach(function(s,i){s.className=i===k?'on':''})},{passive:true})});</script>")
 
 
-# Said once on every restored article (aside box): US words, no midwife or health nurse.
-ARTICLE_EDITS_ALL = [("replace your pediatrician, midwife, health nurse or lactation professional.",
-                      "replace your pediatrician, nurse or lactation consultant.")]
+# Edits applied to every restored article.
+ARTICLE_EDITS_ALL = []
 
 
 def article_from(old_html, slug):

@@ -19,7 +19,7 @@ T = {
         "type": "F &nbsp; BM", "unit": "ml / oz",
         "totals": "Day totals", "t": ["Feeds", "Drank", "Pumped", "Wet diapers", "Dirty diapers"],
         "tip": "Write the time you make each bottle. Use it within the time on the formula label or your local guidance, and make a fresh one if unsure.",
-        "foot": "Free printable from tryfeedflow.app/printable-feeding-log &middot; A record, not medical advice. If you are worried about feeding, wet diapers or how your baby seems, contact your pediatrician or health nurse.",
+        "foot": "Free printable from tryfeedflow.app/printable-feeding-log &middot; A record, not medical advice. If you are worried about feeding, wet diapers or how your baby seems, contact your pediatrician.",
     },
     "nb": {
         "title": "Matingslogg for nyfødt", "date": "Dato", "baby": "Barn",
