@@ -43,7 +43,7 @@
   function done(data) {
     if (window.plausible) window.plausible(pro ? 'Professional application' : 'Ambassador application');
     card.innerHTML = '<div class="done-card" role="status" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#check"/></svg><h3>Thank you so much, <span data-first></span>. Your application is in.</h3><p>We read every one ourselves and will write to you at <strong></strong>. We are glad you want to be part of this.</p><p>' + (pro
-      ? 'Until then, have a look at <a href="/examples/FeedFlow-Baby-Report-example-Theo.pdf">an example report</a>.'
+      ? 'Until then, have a look at <a href="/baby-report">what the report holds</a>.'
       : 'Until then, the best thing you can do is use the app with your own baby. <a href="/">See what Feed Flow does</a>') + '</p></div>';
     card.querySelector('[data-first]').textContent = data.name.split(' ')[0];
     card.querySelector('strong').textContent = data.email;
