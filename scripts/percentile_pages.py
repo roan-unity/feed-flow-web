@@ -366,7 +366,7 @@ BODY = {
 <p>Each line is one percentile from the WHO's table for your baby's sex. The middle line is the 50th: half the babies in the WHO's reference measure less at that age, half more. The dot is your measurement, at your baby's age. If the dot sits between two lines, the percentile is between those two numbers.</p>
 <p>One dot is one moment. Growth is read as a line of dots over weeks and months, and that is what a health professional looks at.</p></section>
 <section id="what-it-does-not-do"><h2>What the calculator does not do</h2>
-<ul><li>It does not say whether a measurement is good or bad, and gives no target weight.</li><li>It does not predict how your baby will grow.</li><li>It does not keep anything. Close the page and the numbers are gone.</li></ul></section>
+<ul><li>It does not say whether a measurement is good or bad, and gives no target weight.</li><li>It does not predict how your baby will grow.</li></ul></section>
 <section id="sources"><h2>Sources</h2>{_sources("en")}</section>''',
     "es": lambda: f'''<section id="leer-la-grafica"><h2>Cómo leer la gráfica</h2>
 <p>Cada línea es un percentil de la tabla de la OMS para el sexo de tu bebé. La línea del medio es el percentil 50: la mitad de los bebés de la referencia de la OMS miden menos a esa edad y la otra mitad más. El punto es tu medida, a la edad de tu bebé. La línea más cercana al punto es el percentil al que más se acerca.</p>
@@ -385,7 +385,7 @@ BODY = {
 FAQS = {
     "en": [
         ("What does the 50th percentile mean?", "Of 100 babies of the same age and sex in the WHO's reference, about 50 measure less and about 50 measure more. It says where one measurement sits, nothing more."),
-        ("Does the calculator use corrected age for a baby born early?", "Yes, when the baby came more than 3 weeks before the due date (before 37 weeks of pregnancy), until 24 months from birth. More than 3 weeks before the due date it draws no percentile. This is the same rule Feed Flow uses."),
+        ("Does the calculator use corrected age for a baby born early?", "Yes, until 24 months from birth."),
         ("Is anything I enter saved or sent?", "No. The calculation happens on your phone or computer. You can close the page and nothing is left behind."),
         ("Why does it stop at 24 months?", "At 2 years the WHO's length table changes from lying length to standing height, and Feed Flow's growth curves also cover birth to 24 months."),
     ],

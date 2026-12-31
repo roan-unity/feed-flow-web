@@ -144,7 +144,7 @@ window.FF_REVIEWS = {
    "text": "L’application en soit est super bien ! Mais j’ai quand même certains points à relever.\nTout d’abord : \n- Depuis la dernière mise à jour, le temps qui sépare 2 biberons n’affiche plus les minutes.\n- L’application calcule aussi l’entre biberon à partir du moment où le biberon est fini et où le prochain commence. \nSauf que ce temps là se calcule du début d’un biberon au début du prochain. Il faut revoir ça. \n- Nous utilisons tous les deux, avec mon conjoint, cette application, et ce que je trouve dommage, c’est le prix d’achat. Mon conjoint l’a acheté pour bénéficier de tout ce qu’elle offre, mais il aurait fallu que je l’achète moi aussi si je voulais avoir et voir tout ce à quoi mon  conjoint a accès.",
    "name": "Maë97",
    "country": "France",
-   "language": "en"
+   "language": "fr"
   },
   {
    "text": "I really love this app! I’ve compared quite a few baby tracking apps and this one takes the cake. It has so many features and I love the insights it provides. It’s great to be able to see an estimation of calories. Its user friendly and the design is beautiful. We just started solids and it has a great way to track that as well. Very happy with this app!",

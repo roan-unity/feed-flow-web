@@ -65,7 +65,7 @@ def build(helpers, hreflang, twins):
     """helpers: as for landing_pages.build; hreflang / twins: {American slug: ...} of the American pages. Returns the slugs written."""
     import landing_pages
     check()
-    ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": None,
+    ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": "Free to download. Logging feeds, sleep and nappies is free. Optional purchases are available in the App Store.",
           "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
     helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD)))
     swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}

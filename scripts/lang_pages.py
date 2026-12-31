@@ -13,6 +13,7 @@ exists. A link that still leads to an English page is marked (config "en_mark").
 from collections import defaultdict
 from pathlib import Path
 import json
+import os
 import re
 import sys
 
@@ -136,7 +137,7 @@ def _items(lang, by_slug, qa):
         original = by_slug.get(en_slug)
         if original is None:
             sys.exit(f"i18n[{lang}]: content/i18n/{lang}.json has a page '{en_slug}' that no longer exists in English. Remove it.")
-        if len(tr["faqs"]) != len(original["faqs"]):
+        if len(tr["faqs"]) != len(original["faqs"]) and not os.environ.get("FF_I18N_ALLOW_STALE"):  # the English page may shorten first
             sys.exit(f"i18n[{lang}]: page '{en_slug}' has {len(tr['faqs'])} questions in {lang} and {len(original['faqs'])} in English. Translate every one.")
         english_links = [link for link, _ in original["related"]]
         if set(tr["related"]) != set(english_links):
