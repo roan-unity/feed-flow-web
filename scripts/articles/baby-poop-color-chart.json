@@ -78,6 +78,20 @@
     "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s diaper entry with the poop colors to choose from: black, dark green, green, yellow, brown, red, and pale or white. Texture, amount and blood or mucus are below."
+    "alt": "Feed Flow’s diaper entry with the poop colors to choose from: black, dark green, green, yellow, brown, red, and pale or white. Texture, amount and blood or mucus are below.",
+    "faqs": [
+      [
+        "What color should breastfed and formula-fed baby poop be?",
+        "The AAP says most breastfed babies have mustard yellow poop, and formula-fed babies have yellow-tan poop with hints of green. The NHS says formula-fed poop is firmer and darker brown."
+      ],
+      [
+        "Should I take a photo or the diaper to the doctor?",
+        "The NHS says to keep a sample of a pale poop to show the doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
+      ],
+      [
+        "Can a newborn girl have blood in the diaper?",
+        "The AAP says a newborn girl may have a small spot of blood in the diaper, usually in the first week, caused by the birth parent's hormones. After that, it says to tell your pediatrician about blood in the urine or a bloody spot on the diaper."
+      ]
+    ]
   }
 }

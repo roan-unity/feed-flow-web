@@ -97,6 +97,37 @@
         "/guides/is-my-baby-eating-enough",
         "Is my baby eating enough?"
       ]
+    ],
+    "citations": [
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/introduction-to-mixed-feeding/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/introducing-formula-feeds/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/mixed-feeding-challenges/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/top-up-feeds/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/mixed-feeding/adjusting-your-milk-supply/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
+      "https://www.cdc.gov/hygiene/faq/index.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Where-We-Stand-Breastfeeding.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf"
+    ],
+    "faqs": [
+      [
+        "Will giving formula reduce my milk supply?",
+        "The NHS says introducing formula will probably reduce the amount of breast milk you make, because longer gaps between nursing sessions signal that less milk is needed. If you want to keep breastfeeding, the NHS says pumping helps maintain your supply while you add formula."
+      ],
+      [
+        "How do I know my combo fed baby is getting enough?",
+        "The NHS lists signs written for breastfed babies: from day 5, at least 6 heavy, wet diapers every 24 hours, and steady weight gain after the first 3 to 4 days. The NHS says to ask for help early if you are worried about how much milk your baby gets."
+      ],
+      [
+        "What if my breastfed baby refuses the bottle?",
+        "The CDC says a breastfed baby may take a bottle more willingly from someone other than you. The NHS suggests trying when your baby is calm, not tired or hungry."
+      ]
     ]
   }
 }

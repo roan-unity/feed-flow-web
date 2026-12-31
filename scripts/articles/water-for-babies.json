@@ -8,7 +8,7 @@
   "description": "The AAP says babies under 6 months need only breast milk or formula. From 6 to 12 months, the CDC and AAP give 4 to 8 oz of water a day.",
   "eyebrow": "Water for babies guide",
   "h1": "When can babies drink water?",
-  "intro": "Around 6 months. The AAP says babies younger than that should only drink breast milk or formula, the WHO says exclusive breastfeeding means only breast milk, not even water, and the NHS says fully breastfed babies need no water until they start solid foods. From 6 to 12 months, the CDC and the AAP both give 4 to 8 ounces of water a day.",
+  "intro": "Around 6 months. The American Academy of Pediatrics (AAP) says babies younger than that should only drink breast milk or formula. From 6 to 12 months, the US Centers for Disease Control and Prevention (CDC) and the AAP both give 4 to 8 ounces of water a day.",
   "image": "/screens/how/start-360.webp",
   "srcset": "/screens/how/start-360.webp 1x, /screens/how/start-720.webp 2x",
   "width": 360,
@@ -17,10 +17,10 @@
   "faqs": [
     [
       "Can I give my newborn water?",
-      "The AAP says infants under 6 months should only drink breast milk or formula, and additional water is not recommended unless a pediatrician specifically advises it. The WHO says exclusive breastfeeding for the first 6 months means only breast milk, not even water. The NHS says fully breastfed babies need no water until they start solid foods."
+      "No, unless your pediatrician tells you to. The AAP says babies under 6 months should only drink breast milk or formula."
     ],
     [
-      "How much water can a 6 month old have?",
+      "How much water can a 6-month-old have?",
       "The CDC and the AAP both say 4 to 8 ounces of water a day for babies 6 to 12 months old. The AAP also writes this as half a cup to 1 cup a day. The NHS gives no amount and says to offer sips from a cup with meals."
     ],
     [
@@ -29,11 +29,11 @@
     ],
     [
       "Should I give my baby water in hot weather?",
-      "The NHS says breastfed babies may want to breastfeed more in hot weather, and formula-fed babies under 6 months may need small sips of cooled boiled water as well as their usual milk. The AAP says additional water is not recommended under 6 months and to call your pediatrician if you worry your infant is not drinking enough."
+      "In the US, the AAP says no extra water under 6 months, and to call your pediatrician immediately if you are worried that your baby is not drinking enough. The UK's NHS differs for formula-fed babies under 6 months, so ask your pediatrician before you give any."
     ],
     [
       "Can babies have juice before 12 months?",
-      "The AAP recommends no fruit juice under 12 months, and the CDC says children younger than 12 months should not drink any fruit or vegetable juice. The NHS says babies under 12 months do not need it, and if given it should be diluted one part juice to 10 parts water, at mealtimes."
+      "The AAP recommends no fruit juice under 12 months, and the CDC says children younger than 12 months should not drink any fruit or vegetable juice."
     ]
   ],
   "related": [

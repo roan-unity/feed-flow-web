@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-17",
   "title": "How Much Formula Does a Baby Need? By Age | Feed Flow",
-  "description": "Typical formula amounts per feed and per day from birth to 12 months, in ounces, from the AAP, CDC and NHS, with signs of hunger, fullness and too little.",
+  "description": "Typical formula amounts from birth to 12 months, in ounces, from the AAP and CDC, plus signs that your baby is hungry, full or getting too little.",
   "eyebrow": "Formula amounts guide",
   "h1": "How much formula does my baby need?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) says to start a formula-only newborn on 1 to 2 ounces every 2 to 3 hours. The American Academy of Pediatrics (AAP) says most babies take at least 3 or 4 ounces per feed by the end of the first month, and 6 to 8 ounces at 4 or 5 feeds a day by 6 months. These are typical ranges, and every baby is different.",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) says to start a formula-only newborn on 1 to 2 ounces every 2 to 3 hours. The American Academy of Pediatrics (AAP) says most babies take at least 3 or 4 ounces per feed by the end of the first month, and 6 to 8 ounces at 4 or 5 feeds a day by 6 months. It also says a baby should usually drink no more than an average of about 32 ounces of formula in 24 hours. These are typical ranges, and every baby is different.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -83,6 +83,24 @@
     "srcset": "/screens/guides/milk-today-360.webp 1x, /screens/guides/milk-today-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Today page for Maya: 16.5 oz of milk so far, all formula, next to her usual by now, with total feeds, diapers and sleep below."
+    "alt": "Feed Flow’s Today page for Maya: 16.5 oz of milk so far, all formula, next to her usual by now, with total feeds, diapers and sleep below.",
+    "faqs": [
+      [
+        "How much formula should a 2-month-old drink?",
+        "Neither the AAP nor the CDC gives a separate figure for 2 months. It falls between two AAP figures: at least 3 to 4 ounces per feed by the end of the first month, and 6 to 8 ounces by 6 months."
+      ],
+      [
+        "What is the most formula a baby should drink in a day?",
+        "The AAP says a baby should usually drink no more than an average of about 32 ounces of formula in 24 hours. It says there are high and low limits, and if your baby consistently seems to want more or less, discuss it with your pediatrician."
+      ],
+      [
+        "Is it OK if my baby does not finish the bottle?",
+        "Yes. The CDC says your child does not need to finish a bottle, and the NHS says not to worry if they do not finish it. The NHS also says not to force a baby to take more than they want, because it can lead to overfeeding."
+      ],
+      [
+        "How do I know my formula-fed baby is getting enough?",
+        "The AAP and NHS point to wet diapers and weight gain. The AAP says at least 5 to 6 wet diapers a day after the first 4 to 5 days. The NHS says around 6 a day from a few days after birth, and to speak to your doctor about any concerns about weight gain."
+      ]
+    ]
   }
 }

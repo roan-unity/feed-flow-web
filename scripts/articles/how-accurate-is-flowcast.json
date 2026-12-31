@@ -8,7 +8,7 @@
   "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.",
   "eyebrow": "FlowCast predictions",
   "h1": "How accurate is FlowCast?",
-  "intro": "Generally quite accurate. FlowCast is the part of Feed Flow that estimates when your baby’s next feed is likely. The longer answer comes down to two things: how complete your logging is, and how settled your baby's feeding pattern is. Here is what that means in practice.",
+  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the windows land closer, and in a growth spurt they are a rougher guide. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -25,7 +25,7 @@
     ],
     [
       "Is FlowCast free?",
-      "Logging is free. The next feed window on Home, the rest of the day ahead, the 7-day forecast and the likely amounts are part of Premium. Current options are shown in the App Store."
+      "Partly. When you track bottles, Today shows the next likely feed for free. The next feed on Home, the feeds through tomorrow and the likely amounts are part of Premium. Current options are shown in the App Store."
     ],
     [
       "Should I feed only inside the predicted window?",

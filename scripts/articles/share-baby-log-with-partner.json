@@ -9,7 +9,7 @@
   "description": "How a shared baby log cuts the did-she-eat texts: one record on every phone, each caregiver on their own iPhone, and what stays private.",
   "eyebrow": "Sharing guide",
   "h1": "Sharing a baby log with your partner, grandparent or sitter",
-  "intro": "When two or more people look after one baby, the same question comes round again and again: when did she last eat? A shared log answers it before anyone asks. In Feed Flow you invite everyone who helps, each person logs from their own iPhone, and sharing is free. This is what that looks like in a normal day, and what stays private.",
+  "intro": "When two or more people look after one baby, the same question comes up again and again: when did she last eat? A shared log answers it before anyone asks. In Feed Flow you invite everyone who helps, each person logs from their own iPhone, and sharing is free. This is what that looks like in a normal day, and what stays private.",
   "image": "/screens/formula/07-family-360.webp",
   "srcset": "/screens/formula/07-family-360.webp 1x, /screens/formula/07-family-720.webp 2x",
   "width": 360,
@@ -26,11 +26,11 @@
     ],
     [
       "What is not shared with the other caregiver?",
-      "A diaper photo stays on the phone that took it, and a comment can be marked so only you see it. Milestones, saved solids presets and a pumping session that is still running also stay on the phone that logged them. A running bottle or nursing session and the photos on entries also stay on the phone that made them. The rest of the day syncs to everyone you share the baby with."
+      "You can mark a comment so only you see it. Photos, including diaper photos, milestones and saved solids presets stay on one phone. The other phone does not show a bottle, nursing or pumping session until it is finished. The rest of the day syncs to everyone you share the baby with."
     ],
     [
       "Does sharing cost extra?",
-      "No, sharing is free. Premium adds a detailed activity feed of who logged what; free users get a live ping when someone logs."
+      "No, sharing is free, and free users get an alert when someone logs a feed. Premium adds a detailed activity feed of who logged what."
     ],
     [
       "My partner's logs do not show up on my phone. What now?",

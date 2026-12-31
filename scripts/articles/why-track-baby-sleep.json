@@ -17,7 +17,7 @@
   "faqs": [
     [
       "Is it worth tracking my baby's sleep?",
-      "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner or nurse the same picture. It cannot make a baby sleep, and if tracking adds stress, leaving it is a fine choice."
+      "It can be, if it helps you see what really happened. A log of naps and nights next to feeds and diapers turns a feeling into something you can look at, and gives your partner or pediatrician the same picture. If tracking adds stress, leaving it is a fine choice."
     ],
     [
       "How do I log a night with a lot of wakings?",
@@ -25,7 +25,7 @@
     ],
     [
       "Does Feed Flow predict naps or tell me wake windows?",
-      "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little. The sources give no nap lengths, so we leave them out."
+      "No. Feed Flow records sleep. It does not predict naps, calculate wake windows, build schedules or coach sleep training, and it never says your baby sleeps too much or too little."
     ],
     [
       "Do I have to say whether it was a nap or night sleep?",
@@ -33,7 +33,7 @@
     ],
     [
       "Is sleep tracking free?",
-      "Logging sleep is free, including from the Lock Screen. The Naps and nights section of the baby report is part of Premium."
+      "Logging sleep is free, including from the Lock Screen. The history of earlier days on the Sleep card and the Naps and nights section of the baby report are part of Premium."
     ]
   ],
   "related": [
@@ -80,7 +80,8 @@
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
-      "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/"
+      "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
+      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Bringing-Baby-Home.aspx"
     ]
   }
 }

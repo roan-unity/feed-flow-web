@@ -8,7 +8,7 @@
   "description": "Day-by-day wet and dirty diaper counts from the CDC, NHS and AAP, where they differ, how often older babies poop, and when the sources say to call a doctor.",
   "eyebrow": "Wet and dirty diapers guide",
   "h1": "How many wet and dirty diapers should a newborn have?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) lists minimums for a breastfed newborn: 1 wet diaper on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4, with at least 3 poops a day from day 2. The UK's National Health Service (NHS) says at least 6 heavy, wet diapers a day from day 5. Fewer wet diapers can be a sign of dehydration: the American Academy of Pediatrics (AAP) says to call the pediatrician immediately if an infant has fewer than six a day.",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) lists minimums for a breastfed newborn: 1 wet diaper on day 1, 2 on day 2, 5 on day 3 and 6 a day from day 4, with at least 3 poops a day from day 2. The UK's National Health Service (NHS) says at least 6 heavy, wet diapers a day from day 5. Once those first days are over, fewer than six wet diapers a day is on the American Academy of Pediatrics (AAP) list of dehydration signs, and it says to call your pediatrician immediately.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -88,6 +88,24 @@
     "srcset": "/screens/guides/diaper-counts-360.webp 1x, /screens/guides/diaper-counts-720.webp 2x",
     "width": 360,
     "height": 468,
-    "alt": "Feed Flow’s Diapers card for Maya: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a chart of the seven days with the poop color."
+    "alt": "Feed Flow’s Diapers card for Maya: today 4 wet and 1 dirty, the last 7 days 43 wet and 12 dirty, and a chart of the seven days with the poop color.",
+    "faqs": [
+      [
+        "How many dirty diapers should a newborn have a day?",
+        "The CDC gives minimums of 1 on day 1 and 3 a day from day 2. The NHS says at least 2 soft, yellow poops a day from the fourth day for the first few weeks. The AAP says at least two stools on days 3 and 4, and at least 3 to 4 a day by 5 to 7 days."
+      ],
+      [
+        "How often should a newborn poop once they are a few weeks old?",
+        "The AAP says that by 3 to 6 weeks some breastfed babies poop only once a week, and that can be normal. It says formula-fed babies should have at least one a day. The NHS says a baby is not constipated as long as their poops are soft."
+      ],
+      [
+        "How many wet diapers means my baby is dehydrated?",
+        "No count alone proves it. In the first days the numbers are lower: the CDC minimum is 1 on day 1, 2 on day 2 and 5 on day 3. After that, the AAP lists fewer than six wet diapers a day among its warning signs of dehydration in infants, and says to notify the pediatrician immediately."
+      ],
+      [
+        "Do the CDC, NHS and AAP agree on diaper counts?",
+        "Mostly, but not exactly. The CDC and NHS both reach 6 wet diapers a day around day 4 or 5. The AAP says 6 or more by 5 to 7 days on one page, at least 5 to 6 after the first 4 to 5 days on another, and on a third that a baby may wet as seldom as four to six times a day."
+      ]
+    ]
   }
 }
