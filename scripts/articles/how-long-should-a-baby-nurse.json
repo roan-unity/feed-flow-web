@@ -101,7 +101,12 @@
       "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
       "https://www.who.int/health-topics/breastfeeding"
     ],
-    "faqs": [],
+    "faqs": [
+      [
+        "How do I know my baby got enough if a feed was short?",
+        "Look at the diapers. The NHS says at least 6 heavy, wet diapers every 24 hours from day 5. The AAP says a full baby often comes off the breast on their own, and to call your pediatrician right away if your newborn does not seem to be swallowing."
+      ]
+    ],
     "date": "2026-12-31"
   }
 }

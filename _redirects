@@ -12,6 +12,7 @@
 /package.json /404 302
 /package-lock.json /404 302
 /.gitignore /404 302
+/ambassador-kit /ambassador 301
 /releases /404 302
 /releases.html /404 302
 /releases.json /404 302

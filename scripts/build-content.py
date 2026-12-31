@@ -140,14 +140,14 @@ PAGES = [
         "alt": "The real FlowCast screen with a next-feed window, estimated amount and a sequence of later feeding windows.",
         "body": """
 <section id="prediction"><h2>Next-feed predictions from your baby's own rhythm</h2><p>After about four days of logged feeds FlowCast looks at your baby's recent pattern and shows a likely window for the next feed and the day ahead.</p><p>The estimate can include a likely amount and the gaps between feeds. It is built from your records, so it reflects this baby rather than a generic feeding timetable.</p><ul><li>See the next likely feeding window and when it opens.</li><li>Review later windows across the day.</li><li>Use estimated amounts as preparation guidance, not a portion your baby must finish.</li><li>The more days you log, the clearer it gets.</li></ul></section>
-<section id="notification"><h2>An optional notification when the next window opens</h2><p>Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a reminder when the next window opens. It stays silent overnight. It is a cue to start getting milk or a bottle ready.</p><p>The reminder is optional and follows the prediction. Feed Flow refreshes its timing as new feeds are logged and when you return to the app, so it does not keep showing an old window.</p><div class="note"><strong>A nudge, never an alarm you must obey</strong><p>Feed when your baby needs it, whether that is before, during or after the predicted window. FlowCast does not assess hunger, diagnose a feeding issue or replace your judgment.</p></div></section>
+<section id="notification"><h2>An optional notification when the next window opens</h2><p>Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a reminder when the next window opens. It is a cue to start getting milk or a bottle ready.</p><p>The reminder is optional and follows the prediction. Feed Flow refreshes its timing as new feeds are logged and when you return to the app, so it does not keep showing an old window.</p><div class="note"><strong>A nudge, never an alarm you must obey</strong><p>Feed when your baby needs it, whether that is before, during or after the predicted window. FlowCast does not assess hunger, diagnose a feeding issue or replace your judgment.</p></div></section>
 <section id="planning"><h2>Plan the next bottle</h2><p>FlowCast works beside the app's learned bottle sizes. Together they help you answer two practical questions: when might the next feed happen, and roughly how much should we prepare?</p><p>Preparing closer to your baby's usual amount can reduce leftovers without pressuring anyone to finish. A little milk left over is normal, and nobody needs to finish a bottle.</p><a class="text-link" href="/formula-feeding">Explore formula planning and bottle sizes <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a></section>
 <section id="honesty"><h2>What FlowCast does not know</h2><p>Growth spurts, illness, travel, daycare and ordinary chaotic days can all change a feeding pattern. FlowCast cannot see those causes, and it pauses when you mark your baby as not feeling well. It does not promise that the next feed will happen inside its window.</p><p>Use it as a gentle planning aid beside your baby's cues and your health professional's guidance. It is not a medical prediction or a feeding schedule to enforce.</p></section>
 """,
         "faqs": [
             ("When does FlowCast start predicting the next feed?", "After about four days of feeding history, FlowCast can begin showing likely windows from your baby's own logged rhythm. More consistent history gives it a clearer basis."),
-            ("Can FlowCast notify me about the next feed?", "Yes. Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a reminder when the next window opens. It stays silent overnight. It is a planning nudge, not an alarm you need to follow."),
-            ("Is FlowCast free?", "Logging is free, and so is the time of the next feed on the FlowCast card on the Today screen, when you log bottles. The next meal beside your baby's picture, the rest of the day ahead and the likely amounts are part of Premium. Current options are shown in the App Store."),
+            ("Can FlowCast notify me about the next feed?", "Yes. Once your baby's rhythm is steady, about a week of regular days, Feed Flow can send a reminder when the next window opens. It is a planning nudge, not an alarm you need to follow."),
+            ("Is FlowCast free?", "Logging is free. When you log bottles, the FlowCast card on the Today screen also shows the next feed for free: the likely time, and a rough amount when your baby's bottles are about the same size. The next meal beside your baby's picture and the rest of the day ahead, with its amounts, are part of Premium. Current options are shown in the App Store."),
             ("Should I feed my baby only inside the FlowCast window?", "No. Always respond to your baby's cues and professional guidance. A predicted window is a useful estimate, not a rule or a medical recommendation.")
         ],
         "related": [("/formula-feeding", "Formula and bottle tracker"), ("/breastfeeding-pumping", "Nursing tracker"), ("/baby-report", "Baby Reports")]
@@ -157,20 +157,19 @@ PAGES = [
         "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
         "description": "Track baby vitamin D drops and formula. With Premium, Feed Flow adds the vitamin D on your formula label and shows the day's total.",
         "eyebrow": "Vitamin D tracking", "crumb": "Vitamin D tracker", "h1": "Vitamin D from drops and formula, added up",
-        "intro": "See how much vitamin D you have logged, how much today’s formula contributes, and the day's total. Vitamin D tracking comes with Premium.",
+        "intro": "Log the drops with one tap. Feed Flow adds the vitamin D from today’s formula. Vitamin D tracking comes with Premium.",
         "image": "/screens/vitamin-d-detail-450.webp", "srcset": "/screens/vitamin-d-detail-450.webp 1x, /screens/vitamin-d-detail-900.webp 2x", "width": 450, "height": 410,
         "alt": "The vitamin D card on Feed Flow's Today screen, checked as given today at 3:02 PM.",
         "body": """
-<section id="calculation"><h2>Drops and formula in one total</h2><p>Feed Flow adds up two things: the drops you log, and the vitamin D in the formula your baby drank today. Known products are filled in from our catalog, so check them against your can.</p><ul><li>Drops count with the dose you logged.</li><li>Formula counts by how much your baby drank and the vitamin D on the label.</li><li>The card separates formula and drops, so you can see where the total comes from.</li><li>If the app does not know the vitamin D in a product, it says so and leaves it out.</li></ul><p>Breast milk is not counted, because the app has no label to read.</p></section>
-<section id="remaining"><h2>What the screen tells you</h2><p>For a baby under one, the vitamin D screen shows what the <a href="https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx" target="_blank" rel="noopener">American Academy of Pediatrics</a> recommends for the formula you logged that day. Before you log the drops, it says for example <strong>400 IU drops still to give</strong>. It follows the amount of formula you log, and on a day with a lot of formula it can show <strong>no drops needed today</strong>. Check with your pediatrician.</p><p>The dose saved with each tap is 400 IU until you choose another one in Settings.</p><div class="note"><strong>Your pediatrician sets the plan, not the app</strong><p>The app only adds up what you logged and shows the recommendation. It can't tell you if your baby is getting the right amount. Check the amount with your pediatrician, and use the label on your drops.</p></div></section>
+<section id="calculation"><h2>What counts toward the total</h2><p>Known products are filled in from our catalog, so check them against your can.</p><ul><li>Drops count with the dose you logged.</li><li>Formula counts by how much your baby drank and the vitamin D on the label.</li><li>The card separates formula and drops, so you can see where the total comes from.</li><li>If the app does not know the vitamin D in a product, it says so and leaves it out.</li></ul><p>Breast milk is not counted, because the app has no label to read.</p></section>
+<section id="remaining"><h2>What the screen tells you</h2><p>For a baby under one, the vitamin D screen compares the formula and drops you logged that day with the <a href="https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx" target="_blank" rel="noopener">American Academy of Pediatrics</a> guidance it links to.</p><p>The dose saved with each tap is 400 IU until you choose another one in Settings.</p><div class="note"><strong>Your pediatrician sets the plan, not the app</strong><p>The app only adds up what you logged. It can't tell you if your baby is getting the right amount. Check with your pediatrician, and use the label on your drops.</p></div></section>
 <section id="habit"><h2>One tap a day, and a reminder</h2><p>Mark today's drops with one tap and see when they were logged. The vitamin D screen shows on how many of the last 14 days drops were logged.</p><p>Vitamin D tracking is off until you turn on <strong>Track vitamin D</strong> in Settings. Then a reminder comes in the evening on days when no drops are logged. You can change the time or turn it off.</p><p>The drops you log are part of the shared baby log. Caregivers who also have Premium can see that they were given.</p></section>
 <section id="sources"><h2>Read the advice yourself</h2><p>The CDC explains vitamin D for babies who get <a href="https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html" target="_blank" rel="noopener">breast milk, formula or both</a>.</p><a class="text-link" href="/guides/vitamin-d-for-babies">Read the vitamin D tracking guide <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a></section>
 """,
         "faqs": [
             ("Does Feed Flow calculate vitamin D from formula?", "Yes, with Premium. It uses the amount your baby drank and the vitamin D on the formula label."),
-            ("What does the meter show?", "The vitamin D counted so far today, from formula and from drops, and whether there are drops still to give."),
-            ("Does it remind me to give vitamin D drops?", "Yes, once you turn on Track vitamin D in Settings. A reminder comes in the evening on days when no drops are logged, and you can change the time or turn it off. Vitamin D tracking comes with Premium."),
-            ("Does the app decide whether my baby needs a supplement?", "No. It shows what the American Academy of Pediatrics recommends for the formula you logged that day. Your pediatrician decides what your baby needs.")
+            ("What does the vitamin D screen show?", "The vitamin D counted so far today, from formula and from drops, beside the American Academy of Pediatrics guidance."),
+            ("Does the app decide whether my baby needs a supplement?", "No. It adds up what you logged and shows the American Academy of Pediatrics guidance beside it.")
         ],
         "related": [("/guides/vitamin-d-for-babies", "Vitamin D tracking guide"), ("/formula-feeding", "Formula brands & nutrition"), ("/baby-health", "Medicine & supplement records")]
     },
@@ -202,7 +201,7 @@ PAGES = [
         "title": "Baby Feeding, Sleep, Diaper & Health Guides | Feed Flow",
         "description": "Guides on formula, breastfeeding, pumping, solids, allergens, sleep, diapers, baby growth and vitamin D.",
         "eyebrow": "Guides", "h1": "Useful answers for feeding, sleep, diapers, growth and health.",
-        "intro": "Start with a specific question or explore a feature. The health guides name their sources and say when to call your doctor.",
+        "intro": "Start with a specific question or explore a feature. The health guides name their sources, and most say when to call your doctor.",
         "image": "/screens/flowcast-360.webp", "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x", "width": 360, "height": 783,
         "alt": "Feed Flow's FlowCast screen with likely feeding windows based on the baby's history.",
         "body": """
@@ -724,6 +723,27 @@ _GUIDE_GROUPS = [
 ]
 
 
+# The hub's own line for a card whose guide description repeats the card's title or cannot be read alone.
+_HUB_BLURBS = {
+    "baby-tracking-without-anxiety": "What to log, what you can skip, and when to put the phone down for a while.",
+    "what-to-track-newborn-first-weeks": "Feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.",
+    "cluster-feeding": "Why feeds bunch together, what the NHS, CDC and AAP say about growth spurts and supply, and when to ask for help.",
+    "how-often-to-pump": "How long a session takes, why what you pump is not a measure of your supply, and when to ask for help.",
+    "paced-bottle-feeding": "An upright baby, a flat bottle, pauses, and stopping when your baby is full.",
+    "baby-spit-up-or-reflux": "What the AAP and NHS say about spit-up and vomit, burping, holding your baby upright, and the signs that mean call the doctor.",
+    "how-accurate-is-flowcast": "What makes the next-feed predictions reliable, when they are less sure, and what they cannot know about your baby.",
+    "should-you-wake-a-sleeping-baby-to-feed": "The AAP gives about four hours at night for breastfed newborns, and the CDC says you may need to wake your baby. When to call the doctor.",
+}
+
+
+def _hub_blurbs(html):
+    for slug, blurb in _HUB_BLURBS.items():
+        html, n = re.subn(rf'(<a class="resource-card" href="/guides/{slug}">.*?<p>).*?(</p>)', lambda m: m.group(1) + blurb + m.group(2), html, count=1, flags=re.S)
+        if not n:
+            raise SystemExit(f"resources: no card for {slug}")
+    return html
+
+
 def _grouped_guides(head):
     """The flat grid as short groups under their own headings, with a list to jump by."""
     intro, _, cards = head.partition('<div class="resource-grid">')
@@ -739,7 +759,7 @@ for _page in PAGES:
     if _page["slug"] == "resources" and ARTICLES:
         _marker = '</div></section>'
         _head, _sep, _tail = _page["body"].partition(_marker)
-        _page["body"] = _grouped_guides(_sentence_case_cards(_head + percentile_card("en") + tool_card("en") + resource_cards())) + _tail
+        _page["body"] = _grouped_guides(_hub_blurbs(_sentence_case_cards(_head + percentile_card("en") + tool_card("en") + resource_cards()))) + _tail
 
 import re as _re
 

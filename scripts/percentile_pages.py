@@ -196,7 +196,7 @@ COPY = {
         "info": "How this is worked out",
         "resp": "This compares one measurement with the WHO's reference tables. It is not an assessment of your baby. Check the measurement and talk to your own health professional.",
         "leadH": "One measurement is one dot.",
-        "lead": "Feed Flow keeps every weigh-in on the same curve, next to how much your baby eats. You see the line, not only the dot. The weight curve is free. Length and head on the WHO curve are part of Premium, and so is the report you can hand to your doctor.",
+        "lead": "Feed Flow keeps every weigh-in on the same curve. You see the line, not only the dot. The weight curve is free. With Premium, you also see how much milk your baby drank beneath it. Length and head on the WHO curve are part of Premium, and so is the report you can hand to your doctor.",
         "download": "Download on the App Store",
         "shotAlt": "Feed Flow's Growth tab: Maya's weight at the 54th percentile, drawn as a line of weigh-ins inside the WHO range from the 3rd to the 97th percentile, birth to 6 months.",
         "noscript": "This calculator needs JavaScript. The WHO tables it uses are linked under Sources.",

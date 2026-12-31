@@ -376,7 +376,7 @@
     "parent"
    ],
    "q": "I paid for Premium but I do not see it. What do I do?",
-   "a": "Open Settings, then Feed Flow Premium, then Restore purchases. Your unlock is tied to your Apple Account, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
+   "a": "Open Settings, tap Unlock Feed Flow Premium, then Restore purchases. Your unlock is tied to your Apple Account, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -402,7 +402,7 @@
     "parent"
    ],
    "q": "My partner's logs do not show on my phone. What do I do?",
-   "a": "Most often your partner is logging on their own copy of the baby, not the shared one. After that, check the invite and iCloud on both phones. Our help article goes through it step by step: https://tryfeedflow.app/help/sharing-sync If that does not solve it, write to support and we will help you.",
+   "a": "Most often your partner is logging on their own copy of the baby, not the shared one. After that, check the invite and iCloud on both phones. Our help article goes through it step by step: https://tryfeedflow.app/help/sharing-sync. If that does not solve it, write to support and we will help you.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -523,7 +523,7 @@
     "parent"
    ],
    "q": "Will Feed Flow save me money?",
-   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals are tools that help you pour and prepare closer to what your baby takes, and less milk or formula down the sink can add up over time. How much depends on your feeding, so the app shows the milk left over, and with Premium how it changed from the week before, never a saving you are owed.",
+   "a": "We do not promise that. Smart sizes, the bottle countdown and the day's totals help you pour closer to what your baby takes, so less goes down the sink. How much depends on your feeding. The app shows the milk left over, and with Premium how it changed from the week before. It does not promise a saving.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
@@ -549,7 +549,7 @@
     "parent"
    ],
    "q": "What is the countdown on a prepared bottle?",
-   "a": "When you start a bottle in the app, Feed Flow starts a countdown, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor: follow the label and your local health guidance. How long formula keeps, with the source: https://tryfeedflow.app/guides/formula-safety",
+   "a": "When you start a bottle in the app, Feed Flow starts a countdown, one hour for formula and two for pumped milk by default, and you can change it in Settings. It is a memory aid based on time, not a safety sensor. You decide, with the label and your pediatrician. Our guide says how long formula keeps, and where that comes from: https://tryfeedflow.app/guides/formula-safety.",
    "added": "2026-12-12",
    "updated": "2026-12-12",
    "status": "live"
@@ -644,7 +644,7 @@
     "professional"
    ],
    "q": "What happens when my baby wakes in the night?",
-   "a": "Slide to Woke up when your baby wakes, and to Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps.",
+   "a": "Slide to Woke up when your baby wakes, and to Asleep again when they settle. The night stays one sleep until you end it, so a night with three wakings is one night with three wakings, not four separate sleeps. If you slid to Woke up in the morning and forgot to end the night, the app ends it for you, with that waking as the end.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"

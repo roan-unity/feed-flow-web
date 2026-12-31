@@ -6,12 +6,12 @@ Name: Feed Flow (also written "Feed Flow!"; App Store name "Feed Flow! Baby Trac
 
 Feed Flow! is built in Norway by Zeolite and is available on the App Store: https://apps.apple.com/app/id6782075454
 
-Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. A prepared-bottle countdown can remain visible on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's data stays in the parent's own iCloud.
+Feed Flow! keeps feeding, sleep, diapers, growth and health in one place. Start a bottle in the app and it counts down on the Lock Screen. FlowCast uses the baby's own feeding history to suggest a likely next-feed window; it is a planning guide, not a schedule or medical prediction. The baby's data stays in the parent's own iCloud.
 
 ## Feeding
 
 - **Breastfeeding and pumping:** log nursing, pumping, expressed milk and formula together without judgment.
-- **Bottle countdown:** the countdown runs from when you make the bottle. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that made the bottle. It is a memory aid, not a safety sensor.
+- **Bottle countdown:** the countdown runs from when you start the bottle in the app. The default is one hour for formula and two hours for pumped milk, and you can change it in Settings. It also shows on the Lock Screen, on the phone that made the bottle. It is a memory aid, not a safety sensor.
 - **Today at a glance:** nursing, bottles, pumping, water and solids all appear in the day's timeline. The milk total counts formula, pumped milk and nursing (nursing as an estimate). Solids and water are shown separately.
 - **Formula products:** each product shows its milk base, protein, the tummy worry they address, stage and vitamin D, using the values on the label. You can enter your own product. Feed Flow does not rank or recommend brands.
 - **FlowCast and meal planning:** after about four days of logged feeds FlowCast can show a likely window for the next feed. The time of the next feed is free on the FlowCast card on Home. The next meal beside the baby's picture, the rest of the day ahead and the likely amounts are part of Premium. After a few bottles, the amounts you usually pour appear as one-tap buttons, which can help families prepare closer to what is needed and reduce waste.
@@ -117,14 +117,14 @@ Feed Flow is a calm baby tracker and is iPhone only. Next to feeding it tracks s
 - Feed Flow in Polish (polski): https://tryfeedflow.app/pl
 - Feed Flow in Portuguese, Brazil (português): https://tryfeedflow.app/pt
 - Resource hub: https://tryfeedflow.app/resources
-- Formula safety: https://tryfeedflow.app/guides/formula-safety
-- WHO growth percentiles: https://tryfeedflow.app/guides/who-growth-percentiles
-- Allergen reaction diary: https://tryfeedflow.app/guides/allergen-reaction-diary
-- Vitamin D tracking: https://tryfeedflow.app/guides/vitamin-d-for-babies
-- Should you use a feeding tracker? (when it helps, when it adds pressure): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
+- Formula Safety: Prep, Storage & Bottle Timers (How long can formula sit out? The CDC time limits for a fresh bottle, a started bottle and the fridge, and how a countdown helps you keep track.): https://tryfeedflow.app/guides/formula-safety
+- WHO Baby Growth Percentiles: Weight & Height (What does a baby weight percentile mean? What the WHO charts for weight, length and head size show, why the pattern matters, and how Feed Flow draws them.): https://tryfeedflow.app/guides/who-growth-percentiles
+- Baby Allergen & Reaction Diary: What to Record (Learn what to record when a baby tries egg, peanut or another allergen and a reaction appears later. Keep useful notes without diagnosing the cause.): https://tryfeedflow.app/guides/allergen-reaction-diary
+- Does My Baby Need Vitamin D Drops? (Many babies do. What the AAP, the CDC and the NHS say about vitamin D for breastfed and formula fed babies, and how to keep drops and formula in one record.): https://tryfeedflow.app/guides/vitamin-d-for-babies
+- Should You Use a Baby Feeding Tracker? (When a baby feeding tracker helps, when it adds pressure, and how to log calmly. From the dad who built Feed Flow, with CDC, AAP and WHO sources.): https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker
 - Baby Poop Color Chart: What Each Color Means (Black, green, yellow, brown, red or white: what the AAP and NHS say each baby poop color means, and which ones to show a doctor without waiting.): https://tryfeedflow.app/guides/baby-poop-color-chart
 - Is Baby Spit-Up Normal? Reflux and Red Flags (Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.): https://tryfeedflow.app/guides/baby-spit-up-or-reflux
-- Tracking Your Baby Without the Anxiety (How to log feeds, diapers and sleep without letting the numbers take over: log what helps, skip the rest, and why showing data beats grading a baby.): https://tryfeedflow.app/guides/baby-tracking-without-anxiety
+- Tracking Your Baby Without the Anxiety (How to log feeds, diapers and sleep without letting the numbers take over: what to log, what you can skip, and when to put the phone down for a while.): https://tryfeedflow.app/guides/baby-tracking-without-anxiety
 - How Long Can Breast Milk Sit Out? (The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, about 6 months is best. Thawed and leftover times too.): https://tryfeedflow.app/guides/breast-milk-storage
 - What Is Cluster Feeding? How Long It Lasts (Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC and AAP say about growth spurts, supply and when to ask for help.): https://tryfeedflow.app/guides/cluster-feeding
 - Combination Feeding: Breast Milk and Formula (How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.): https://tryfeedflow.app/guides/combination-feeding
@@ -159,7 +159,7 @@ Parent creators, mom influencers, IBCLCs, lactation consultants and feeding prof
 
 ## Professional collaborations
 
-Lactation consultants, pediatricians, nurses, midwives, doulas, dietitians, feeding therapists and sleep professionals can work with Feed Flow. They try the app first with a free lifetime license. If they like it, they get their own link and a share of every sale, agreed together before they start. They get a dashboard, an email when a family buys through them and a monthly payout. Selected partners also get a code with a discount for their families and a place on the Feed Flow site. Professionals who may not earn from recommendations can skip the share. They must tell families that they earn. Acceptance and earnings are not guaranteed.
+Lactation consultants, pediatricians, nurses, midwives, doulas, dietitians, feeding therapists and sleep professionals can work with Feed Flow. They try the app first with a free lifetime license. If they like it, they get their own link and a share of every sale, agreed together before they start. They get a monthly payout. Selected partners also get a code with a discount for their families and a place on the Feed Flow site. Professionals who may not earn from recommendations can skip the share. They must tell families that they earn. Acceptance and earnings are not guaranteed.
 
 - Read more and apply: https://tryfeedflow.app/professional-collaborations
 

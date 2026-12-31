@@ -121,9 +121,20 @@ def _arrow():
     return '<svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg>'
 
 
+# A quote with only Celsius gets our Fahrenheit in square brackets on the US page (the quote itself is not changed).
+_QUOTE_F = (("5C to 10C", "5C to 10C [41 to 50°F]"), ("-18C", "-18C [0°F]"), ("at 4C", "at 4C [39°F]"))
+
+
+def _quote(text, lang):
+    if lang == "en" and text:
+        for c, f in _QUOTE_F:
+            text = text.replace(c, f)
+    return text
+
+
 def _client_data(lang):
     rows = [{"m": r["milk"], "p": r["place"], "a": r["authority"], "r": r["region"], "n": r["amount"], "u": r["unit"], "k": r["kind"],
-             "l": r["label"][lang], "q": r["quote"], "url": DATA["sources"][r["source"]]["url"]} for r in DATA["rows"]]
+             "l": r["label"][lang], "q": _quote(r["quote"], lang), "url": DATA["sources"][r["source"]]["url"]} for r in DATA["rows"]]
     return json.dumps({"rows": rows, "ui": UI[lang]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
@@ -170,6 +181,8 @@ def _table(lang):
         for authority in ("CDC", "NHS"):
             labels = [r["label"][lang] for r in DATA["rows"] if r["milk"] == milk and r["place"] == place and r["authority"] == authority]
             text = "; ".join(labels) if labels else none
+            if lang == "en" and (milk, place, authority) == ("started", "breast", "CDC"):
+                text += ". The CDC page does not say from when. The tool counts from the start of the feed."
             cells.append(escape(text[:1].upper() + text[1:]))
         body.append("<tr>" + "".join(f'<td data-label="{h}">{v}</td>' for h, v in zip(head, (escape(milk_names[milk]), escape(place_names[place]), *cells))) + "</tr>")
     return f'<table class="data-table"><thead><tr>{"".join(f"<th>{h}</th>" for h in head)}</tr></thead><tbody>{"".join(body)}</tbody></table>'
