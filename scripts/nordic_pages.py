@@ -25,7 +25,7 @@ SV_COMPLETE = complete_section(
 
 NORDIC = [
     {
-        "slug": "no/matingslogg", "file": "no/matingslogg.html", "lang": "nb", "active": "feeding", "date": "2026-11-19", "hreflang": [("nb", "https://tryfeedflow.app/no/matingslogg")],
+        "slug": "no/matingslogg", "file": "no/matingslogg.html", "lang": "nb", "active": "feeding", "date": "2026-11-19", "hreflang": [("nb", "https://tryfeedflow.app/no/matingslogg"), ("x-default", "https://tryfeedflow.app/no/matingslogg")],
         "title": "Feed Flow: Babyapp for amming, flaske og MME på norsk | iPhone",
         "description": "Feed Flow er en babyapp for iPhone, helt på norsk. Logg amming, pumping, flaske og morsmelkerstatning på én tidslinje. Gratis å logge, uten reklame.",
         "eyebrow": "Babyapp på norsk", "h1": "Matingslogg for amming, pumping og flaske, laget i Norge",

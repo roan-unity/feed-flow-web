@@ -797,6 +797,11 @@ def sync_article_discovery():
     if fr_tools:
         at = next(i for i, l in enumerate(lines) if "<loc>https://tryfeedflow.app/fr</loc>" in l) + 1
         lines[at:at] = [f'  <url><loc>https://tryfeedflow.app/{p["slug"]}</loc><lastmod>{p["date"]}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for p in fr_tools]
+    # Norwegian pages outside the language engine: the /no/ prefix sweep above would otherwise drop them
+    no_extra = [(p["slug"], p["date"]) for p in NORDIC if p["slug"].startswith("no/")] + [("no/hjelp/deling-synkronisering", "2026-12-31")]
+    lines = [l for l in lines if not any(f"<loc>https://tryfeedflow.app/{s}</loc>" in l for s, _ in no_extra)]
+    at = next(i for i, l in enumerate(lines) if "<loc>https://tryfeedflow.app/no</loc>" in l) + 1
+    lines[at:at] = [f'  <url><loc>https://tryfeedflow.app/{s}</loc><lastmod>{d}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>' for s, d in no_extra]
     sitemap.write_text("\n".join(lines), encoding="utf-8")
     text = llms.read_text(encoding="utf-8")
     text = _re.sub(r"## Pages en français\n(?:- .*\n)*\n?", "", text)

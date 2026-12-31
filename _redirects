@@ -45,6 +45,8 @@
 
 # The old FAQ is merged into the single questions page.
 /faq /questions 301
+/nl/flesje-aftelling /nl/flesaftelling 301
+/nl/flesje-aftelling.html /nl/flesaftelling 301
 /faq.html /questions 301
 
 # The nursing page is split out of the old combined page (landing pages, 2026-12).
