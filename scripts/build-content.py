@@ -11,6 +11,10 @@ from lang_config import CONFIG  # per-language settings of the translation engin
 ENGINE_HAS_GUIDES = {}  # lang -> True once that language has a translated guides index (fills the footer link)
 
 ROOT = Path(__file__).resolve().parents[1]
+# The guides, guide indexes and question pages of the release of 2027-01-01 come from scripts/release/seo_pages_2027.py.
+# This build must not write its older texts over them, so they and their sitemap dates are put back at the end of the file.
+_RELEASED = {name: (ROOT / name).read_bytes() for name in json.loads((ROOT / "content" / "seo-release-pages.json").read_text(encoding="utf-8"))["pages"]}
+_RELEASED_DATES = {m[1]: m[2] for m in re.finditer(r"<loc>https://tryfeedflow\.app/([^<]+)</loc><lastmod>([^<]+)<", (ROOT / "sitemap.xml").read_text(encoding="utf-8")) if m[1] + ".html" in _RELEASED}
 APP_STORE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045&ct=website_content&mt=8"
 
 PAGES = [
@@ -814,3 +818,13 @@ def sync_article_discovery():
 
 
 sync_article_discovery()
+
+for _name, _bytes in _RELEASED.items():
+    (ROOT / _name).write_bytes(_bytes)
+_sitemap = ROOT / "sitemap.xml"
+_map = re.sub(r"(<loc>https://tryfeedflow\.app/([^<]+)</loc><lastmod>)([^<]+)", lambda m: m[1] + _RELEASED_DATES.get(m[2], m[3]), _sitemap.read_text(encoding="utf-8"))
+# Two Norwegian pages that are live and open to search engines, but that the list above does not name.
+for _name in ("no/matingslogg", "no/hjelp/deling-synkronisering"):
+    if f"/{_name}</loc>" not in _map:
+        _map = _map.replace("</urlset>", f"  <url><loc>https://tryfeedflow.app/{_name}</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>")
+_sitemap.write_text(_map, encoding="utf-8")
