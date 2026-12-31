@@ -35,7 +35,6 @@
     "formula-feeding": {"file": "B3", "asset": "family-formula", "alt": "A mother feeding her baby a bottle"},
     "nursing-tracker": {"file": "B1", "asset": "family-nursing", "alt": "A mother holding her smiling baby on a sofa"},
     "pumping-tracker": {"file": "B1", "asset": "family-pumping", "alt": "A mother holding her smiling baby on a sofa"},
-    "sleep-tracker": {"file": "B2", "asset": "family-sleep", "alt": "A father holding his baby by a window"},
     "diaper-tracker": {"file": "B2", "asset": "family-diapers", "alt": "A father holding his baby by a window"},
     "growth-development": {"file": "B4", "asset": "family-growth", "alt": "A mother and a father lying beside their smiling baby"},
     "baby-health": {"file": "B4", "asset": "family-health", "alt": "A mother and a father lying beside their smiling baby"},
