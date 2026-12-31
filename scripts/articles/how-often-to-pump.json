@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "How Often Should I Pump? CDC, NHS and AAP | Feed Flow",
-  "description": "How often to pump, how long a session takes and why what you pump is not a measure of your supply, from the CDC, NHS and AAP, plus when to ask for help.",
+  "description": "How often to pump, how long a session takes and how much milk to expect, in the words of the CDC, NHS and AAP, plus when to ask for help.",
   "eyebrow": "Pumping guide",
   "h1": "How often should I pump?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) says that when you are away from your baby or exclusively pump, you should try to pump as often as your baby drinks breast milk. The UK's National Health Service (NHS) says to aim for 8 to 12 times in 24 hours, including once at night, when a baby is too small or sick to breastfeed. To increase your supply, the American Academy of Pediatrics (AAP) says to pump more often, for at least 10 minutes a session. No source gives a set amount: the CDC says it differs from baby to baby.",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) says: “When away from your baby or if you exclusively pump your milk, try to pump as often as your baby is drinking breast milk.” If your baby is too small or sick to breastfeed, the UK's National Health Service (NHS) says: “Aim to express 8 to 12 times within 24 hours (including once at night).” For more milk, the American Academy of Pediatrics (AAP) says to “pump more frequently for at least 10 minutes per session, even if your milk stops flowing before then.”",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -72,6 +72,14 @@
       ]
     ],
     "date": "2026-12-31",
-    "faqs": []
+    "faqs": [],
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/expressing-your-breast-milk/hints-tips-and-more-help/",
+      "https://www.nhs.uk/conditions/mastitis/"
+    ]
   }
 }

@@ -8,7 +8,7 @@
   "description": "Typical formula amounts from birth to 12 months, in ounces, from the AAP and CDC, plus signs that your baby is hungry, full or getting too little.",
   "eyebrow": "Formula amounts guide",
   "h1": "How much formula does my baby need?",
-  "intro": "The US Centers for Disease Control and Prevention (CDC) says to start a formula-only newborn on 1 to 2 ounces every 2 to 3 hours. The American Academy of Pediatrics (AAP) says most babies take at least 3 or 4 ounces per feed by the end of the first month, and 6 to 8 ounces at 4 or 5 feeds a day by 6 months. It also says a baby should usually drink no more than an average of about 32 ounces of formula in 24 hours. These are typical ranges, and every baby is different.",
+  "intro": "For a baby who gets only formula, the US Centers for Disease Control and Prevention (CDC) says to “start by offering them 1 to 2 ounces of infant formula every 2 to 3 hours in the first days of life. Give them more if they show signs of hunger.” The American Academy of Pediatrics (AAP) says: “By the end of the first month, most babies consume at least 3 or 4 ounces per feeding, about every 3 to 4 hours. By 6 months old, they may take in 6 to 8 ounces at each of 4 or 5 feedings in 24 hours.”",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -70,15 +70,16 @@
   "hero_alt": "Illustration of four baby bottles in a row on a kitchen counter, each a little fuller than the last, next to a can of formula and a scoop.",
   "en_only": {
     "citations": [
-      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/sample-one-day-menu-for-an-8-to-12-month-old.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
       "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
-      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/formula-milk-questions/",
-      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/sample-one-day-menu-for-an-8-to-12-month-old.aspx",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx"
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/formula-milk-questions/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/"
     ],
     "image": "/screens/guides/milk-today-360.webp",
     "srcset": "/screens/guides/milk-today-360.webp 1x, /screens/guides/milk-today-720.webp 2x",
@@ -88,11 +89,11 @@
     "faqs": [
       [
         "How much formula should a 2-month-old drink?",
-        "Neither the AAP nor the CDC gives a separate figure for 2 months. It falls between two AAP figures: at least 3 to 4 ounces per feed by the end of the first month, and 6 to 8 ounces by 6 months."
+        "The American Academy of Pediatrics (AAP) gives “5 ounces” per feeding as the average at 2 months. It adds: “The amount can vary depending on the baby's weight and if the baby is going through a growth spurt.” It also says a baby “should usually drink no more than an average of about 32 ounces” of formula in 24 hours."
       ],
       [
         "How do I know my formula-fed baby is getting enough?",
-        "The AAP and NHS point to wet diapers and weight gain. The NHS says around 6 wet diapers a day from a few days after birth, and to speak to your doctor about any concerns about weight gain. Fewer than six wet diapers a day after about day 5 means call your pediatrician right away."
+        "The UK's National Health Service (NHS) says: “Your baby's weight gain and the number of wet and dirty nappies will tell you whether your baby is getting enough formula.” A nappy is a diaper. The American Academy of Pediatrics (AAP) lists “fewer than six wet diapers per day” for infants among its warning signs of dehydration, and says to “notify the pediatrician immediately if any of them develop.” It says to talk with your pediatrician “if you have any questions or concerns about your baby's health and nutrition.”"
       ]
     ],
     "date": "2026-12-31"

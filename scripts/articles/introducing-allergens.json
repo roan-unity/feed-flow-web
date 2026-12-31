@@ -8,7 +8,7 @@
   "description": "What the AAP, the CDC and a US expert panel say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.",
   "eyebrow": "Allergen introduction guide",
   "h1": "When and how do you introduce allergens like peanut and egg to a baby?",
-  "intro": "Most guidelines say at about 6 months, with other solid foods. The American Academy of Pediatrics (AAP) says peanut ideally as early as 4 to 6 months, after a few first foods, for babies with no reason to suspect a higher allergy risk. If your baby has severe eczema or an egg allergy, the US Centers for Disease Control and Prevention (CDC) says to talk with your child's doctor or nurse about when and how to introduce peanut.",
+  "intro": "With other solid foods, at about 6 months, say the Dietary Guidelines for Americans. For peanut, the American Academy of Pediatrics (AAP) says that if there is “no reason to think they are at increased food allergy risk”, peanut should ideally be introduced “as early as 4 to 6 months”, after a few first foods. The US Centers for Disease Control and Prevention (CDC) says: “If your child has severe eczema or an egg allergy, talk with your child's doctor or nurse about when and how to safely introduce foods with peanuts.”",
   "image": "/screens/health-allergens-360.webp",
   "srcset": "/screens/health-allergens-360.webp 1x, /screens/health-allergens-720.webp 2x",
   "width": 360,
@@ -64,20 +64,21 @@
     "height": 783,
     "alt": "Feed Flow’s allergen list for Maya: milk, egg, peanut, soy, wheat and sesame each with a first date and tastings, and tree nut, fish and shellfish not tried yet.",
     "citations": [
-      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
+      "https://www.realfood.gov/documents/DGA.pdf",
+      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
       "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Anaphylaxis.aspx",
-      "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
-      "https://www.realfood.gov/documents/DGA.pdf",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
       "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
-      "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
+      "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
     ],
     "date": "2026-12-31",
     "hero": null,
     "faqs": [
       [
         "Can I give my baby peanut butter at 4 months?",
-        "Ask your pediatrician first. The AAP says babies with no reason to suspect a higher allergy risk should ideally have peanut as early as 4 to 6 months, once they are ready for solids and have had a few first foods. If your baby has severe eczema or an egg allergy, a US expert panel says to strongly consider an allergy test before peanut. The same panel says not to give peanut butter straight from a spoon before age 4. The AAP describes thinning a little with breast milk or formula."
+        "Ask your pediatrician first. The American Academy of Pediatrics (AAP) says that if there is “no reason to think they are at increased food allergy risk”, peanut should ideally be introduced “as early as 4 to 6 months”, after a few first foods. The US Centers for Disease Control and Prevention (CDC) says: “Introducing foods before 4 months is not recommended.” It also says: “If your child has severe eczema or an egg allergy, talk with your child's doctor or nurse about when and how to safely introduce foods with peanuts.” A US expert panel says: “Peanut butter directly from a spoon or in lumps/dollops should not be given to children under 4 years.”"
       ]
     ]
   }

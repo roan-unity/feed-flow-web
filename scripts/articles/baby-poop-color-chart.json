@@ -8,7 +8,7 @@
   "description": "Black, green, yellow, brown, red or white: what the AAP and NHS say each baby poop color means, and which ones to show a doctor without waiting.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "The American Academy of Pediatrics (AAP) says shades of yellow, brown and green are fine once the first dark poops have passed. Black or dark green is expected in the first days. Three colors mean you should talk to your baby's doctor: white or pale (as soon as possible), red, and black after the first days. The UK's National Health Service (NHS) and the US Centers for Disease Control and Prevention (CDC) describe the same early colors.",
+  "intro": "The American Academy of Pediatrics (AAP) says that once the first dark poops have passed, “all the varying shades of yellow, brown, and even green that may follow are considered perfectly acceptable.” Under the heading “Black, white and shades of red” it says: “A few colors of baby poop, should you see them, always warrant discussion with your baby's doctor.” The first poops, called meconium, are black or dark green.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -72,7 +72,8 @@
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
-      "https://www.nhs.uk/conditions/jaundice-in-babies/"
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
     ],
     "image": "/screens/guides/diaper-colors-360.webp",
     "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",

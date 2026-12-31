@@ -8,7 +8,7 @@
   "description": "Is baby spit-up normal? What the AAP and NHS say about spit-up vs vomit, burping, holding baby upright, and the signs that mean call the doctor.",
   "eyebrow": "Spit-up and reflux guide",
   "h1": "Is it normal for my baby to spit up?",
-  "intro": "Yes, it is very common. The American Academy of Pediatrics (AAP) says all babies spit up, some more than others. The UK's National Health Service (NHS) says reflux usually starts before 8 weeks and gets better by the time a baby is 1. Both list signs to call about, including green vomit, blood, forceful or projectile vomiting and poor weight gain. The NHS adds refusing feeds. Only a doctor can say whether your baby is fine.",
+  "intro": "Most babies do it. The American Academy of Pediatrics (AAP) says: “All babies spit up. Some babies spit up more than others, or at certain times.” The UK's National Health Service (NHS) says reflux is “very common and usually gets better on its own.” Some signs need a call or the ER, and you will find them below in the sources' own words.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -69,13 +69,13 @@
   "hero_alt": "Illustration of a parent seen from behind holding a baby upright on their shoulder with a burp cloth, patting the back in soft window light.",
   "en_only": {
     "citations": [
-      "https://www.nhs.uk/conditions/reflux-in-babies/",
-      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/burping-your-baby/",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Why-Babies-Spit-Up.aspx",
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Reflux+%28Spitting+Up%29",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx"
+      "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+      "https://www.nhs.uk/conditions/reflux-in-babies/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/burping-your-baby/"
     ],
     "image": "/screens/guides/flags-list-360.webp",
     "srcset": "/screens/guides/flags-list-360.webp 1x, /screens/guides/flags-list-720.webp 2x",
@@ -85,7 +85,7 @@
     "faqs": [
       [
         "Is it normal for a baby to spit up after every feed?",
-        "The AAP and NHS do not say how often is normal, so ask your pediatrician if it happens at every feed. The AAP describes normal spit-up as one or two mouthfuls with no effort or crying. If your baby is not gaining weight, the NHS says to see a doctor."
+        "For a baby who “spits up a little after most feedings”, the AAP names the possible cause as “Gastroesophageal reflux (normal if mild)”. The NHS says: “It's common for a baby under the age of 1 to bring up a little bit of milk during or shortly after a feed, without being distressed.” Vomiting is different. The AAP says: “Always contact your pediatrician if your baby vomits forcefully after every feeding or if there is ever blood in your baby's vomit.”"
       ]
     ],
     "date": "2026-12-31"
