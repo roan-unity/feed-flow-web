@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Should You Wake a Sleeping Baby to Feed? | Feed Flow",
-  "description": "Newborns may need waking to feed. What the health sources say about how long to wait, when to wake your baby, and when to call the doctor.",
+  "description": "Newborns may need waking to feed. What the health sources say about how long to wait, how to wake your baby gently, and when you can stop.",
   "eyebrow": "Night feeding guide",
   "h1": "Should I wake my newborn to feed?",
-  "intro": "In the first weeks, sometimes yes. The American Academy of Pediatrics (AAP) says a breastfed newborn should not go longer than about four hours at night without a feed, and the US Centers for Disease Control and Prevention (CDC) says you may need to wake your baby to feed. Once a baby is healthy and growing well, the AAP says waking is usually not needed. A baby born early, or with a medical condition, may need feeds on a schedule. Your baby's doctor decides what fits your baby. If your baby is difficult to wake or cannot be woken, call 911 immediately.",
+  "intro": "In the first weeks, sometimes yes. The American Academy of Pediatrics (AAP) says a breastfed newborn should not go longer than about four hours at night without a feed, and the US Centers for Disease Control and Prevention (CDC) says you may need to wake your baby to feed. Once a baby is healthy and growing well, the AAP says waking is usually not needed. A baby born early, or with a medical condition, may need feeds on a schedule. Your baby's doctor decides what fits your baby. See When to get help.",
   "image": "/screens/how/log-360.webp",
   "srcset": "/screens/how/log-360.webp 1x, /screens/how/log-720.webp 2x",
   "width": 360,
@@ -86,13 +86,13 @@
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Sleeping-Through-the-Night.aspx",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/dehydration.aspx",
       "https://www.nhs.uk/baby/babys-development/height-weight-and-reviews/baby-height-and-weight/",
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
       "https://www.cdc.gov/sudden-infant-death/sleep-safely/index.html",
-      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions"
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions"
     ],
     "image": "/screens/guides/night-arc-360.webp",
     "srcset": "/screens/guides/night-arc-360.webp 1x, /screens/guides/night-arc-720.webp 2x",
@@ -111,15 +111,11 @@
       ],
       [
         "When can I stop waking my baby to feed?",
-        "Ask your baby's doctor before you stop. There is no single age for every baby. For most formula-fed babies, the AAP says the middle of the night feed is no longer needed by 2 to 4 months, or above 12 lb. Check with your pediatrician if your baby is not gaining weight steadily, feeds less than 8 times a day if breastfed or a bottle-fed newborn, or less than 5 times if an older infant or an older bottle-fed baby, or has fewer than 3 bowel movements a day. For infants, fewer than six wet diapers a day is a sign of dehydration, so tell your pediatrician immediately."
+        "Ask your baby's doctor before you stop. There is no single age for every baby. For most formula-fed babies, the AAP says the middle of the night feed is no longer needed by 2 to 4 months, or above 12 lb. See When to get help at the top of this page."
       ],
       [
         "How do I wake a sleepy newborn to feed?",
-        "Try what the CDC suggests: patting, stroking, undressing or a diaper change. If a breastfed newborn still does not feed, the AAP says to wait half an hour, wake them again and try once more. If your newborn does not wake up to eat or does not want to eat, call the doctor. If your baby is difficult to wake or cannot be woken, call 911 immediately."
-      ],
-      [
-        "When should I call the doctor about a sleepy baby?",
-        "Always call the doctor if your newborn does not wake up for feeds or does not want to eat, the AAP says. If your baby refuses to feed or takes hardly anything for more than 8 hours, call the doctor or seek care now. In the US, call 911 immediately if your baby is difficult to wake or cannot be woken, or if you think it is an emergency."
+        "Try what the CDC suggests: patting, stroking, undressing or a diaper change. If a breastfed newborn still does not feed, the AAP says to wait half an hour, wake them again and try once more. See When to get help at the top of this page."
       ]
     ]
   }

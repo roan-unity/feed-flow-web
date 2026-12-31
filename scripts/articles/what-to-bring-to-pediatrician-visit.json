@@ -70,12 +70,14 @@
     "height": 783,
     "alt": "Feed Flow’s Baby Report for Maya on an iPhone, with what a typical day looks like, 6 to 7 feeds a day, and a Share PDF button.",
     "citations": [
-      "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
-      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx"
     ],
     "date": "2026-12-31",
     "faqs": [
@@ -85,7 +87,7 @@
       ],
       [
         "Should I take a photo of a diaper?",
-        "A photo with the time can help you describe it, but call first. White or pale poop needs a doctor as soon as possible, the AAP says, and any bloody poop should be checked. Under 12 weeks old, any blood means call the doctor or seek care now, and so does black or tarry poop after the first days. A lot of blood means go to the ER now. For pale, creamy poop, or dark yellow or brown pee, in a baby over 24 hours old, the NHS asks for an urgent appointment and says to keep a sample of the poop to show. In the US, call your baby's doctor right away. Do not wait for the visit."
+        "A photo with the time can help you describe it, but do not wait for the visit if a diaper worries you. See When to get help at the top of this page."
       ],
       [
         "What does the Feed Flow Baby Report contain?",

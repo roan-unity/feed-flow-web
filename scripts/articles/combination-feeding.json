@@ -8,7 +8,7 @@
   "description": "How to combine breastfeeding and formula: when to start, how to add bottles, what it does to milk supply, and how to tell your baby gets enough.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
-  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. The UK's National Health Service (NHS) says it can take several weeks to get comfortable with breastfeeding, and that bottles usually work alongside it after that. The American Academy of Pediatrics (AAP) says to hold off on bottles of formula until 3 to 4 weeks, except for medical reasons listed on its page. If you think your newborn is not getting enough milk or looks yellow, call your baby's doctor right away. If the doctor has told you to supplement, follow that plan.",
+  "intro": "Combination feeding means combining nursing with bottles of pumped milk, formula or both. This guide is mostly about breast milk plus formula. The UK's National Health Service (NHS) says it can take several weeks to get comfortable with breastfeeding, and that bottles usually work alongside it after that. The American Academy of Pediatrics (AAP) says to hold off on bottles of formula until 3 to 4 weeks, except for medical reasons listed on its page. If the doctor has told you to supplement, follow that plan.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -108,12 +108,17 @@
       "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
       "https://www.cdc.gov/hygiene/faq/index.html",
       "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
-      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/"
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.nhs.uk/conditions/jaundice-in-babies/",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "faqs": [
       [
         "What if my breastfed baby refuses the bottle?",
-        "The CDC page on bottle feeding does not cover refusal, but it says a breastfed baby may take a bottle more easily from someone other than you. It also says to pick a time when your baby is calm, and not too hungry or too full. If your baby keeps refusing and you are worried about how much they eat, call your baby's doctor right away."
+        "The CDC page on bottle feeding does not cover refusal, but it says a breastfed baby may take a bottle more easily from someone other than you. It also says to pick a time when your baby is calm, and not too hungry or too full. See When to get help at the top of this page."
       ]
     ],
     "date": "2026-12-31"

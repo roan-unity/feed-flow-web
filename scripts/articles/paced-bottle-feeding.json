@@ -82,7 +82,10 @@
       "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
       "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
       "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
-      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Reflux+%28Spitting+Up%29",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "image": "/screens/guides/formula-bottle-360.webp",
     "srcset": "/screens/guides/formula-bottle-360.webp 1x, /screens/guides/formula-bottle-720.webp 2x",
@@ -101,7 +104,7 @@
       ],
       [
         "Is it okay if my baby does not finish the bottle?",
-        "The NHS says not to worry if your baby does not finish the bottle, and the CDC says to stop when your baby shows signs of fullness, even if the bottle is not empty. If your baby often wants less formula than the amounts the AAP gives, talk with your pediatrician."
+        "The NHS says not to worry if your baby does not finish the bottle, and the CDC says to stop when your baby shows signs of fullness, even if the bottle is not empty. See When to get help at the top of this page."
       ],
       [
         "What nipple should I use for paced bottle feeding?",

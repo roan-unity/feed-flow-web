@@ -70,7 +70,11 @@
       "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
-      "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"
+      "https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "image": "/screens/guides/today-few-360.webp",
     "srcset": "/screens/guides/today-few-360.webp 1x, /screens/guides/today-few-720.webp 2x",

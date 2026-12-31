@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-12-12",
   "title": "Baby Poop Color Chart: What Each Color Means | Feed Flow",
-  "description": "Black, green, yellow, brown, red or white: what the health sources say each baby poop color means, and which ones to show a doctor without waiting.",
+  "description": "Black, green, yellow, brown, red or white: what the health sources say about each baby poop color, with a source for every one.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "Once the first dark poops have passed, the American Academy of Pediatrics (AAP) counts the shades of yellow, brown and green as fine. White, red and black poop are the colors it says to bring up with your baby's doctor. Some need care now, so see When to call a doctor below. The first poops, called meconium, are black or dark green.",
+  "intro": "Once the first dark poops have passed, the American Academy of Pediatrics (AAP) counts the shades of yellow, brown and green as fine. The first poops, called meconium, are black or dark green. White and red poop, and black poop later on, are not among those shades. See When to get help.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -75,7 +75,8 @@
       "https://www.nhs.uk/conditions/jaundice-in-babies/",
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
-      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In"
+      "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Stools+-+Blood+In",
+      "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
     ],
     "image": "/screens/guides/diaper-colors-360.webp",
     "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",
