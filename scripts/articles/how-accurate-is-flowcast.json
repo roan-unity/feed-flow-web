@@ -5,10 +5,10 @@
   "guide": true,
   "date": "2026-11-26",
   "title": "How Accurate Is FlowCast? Feed Estimates | Feed Flow",
-  "description": "How accurate FlowCast's next-feed predictions are, what makes them reliable, when they are less sure, and what FlowCast cannot know about your baby.",
+  "description": "FlowCast estimates the next feed from your baby's own logged feeds. See when the estimate gets closer, when it is weaker, and what it cannot know.",
   "eyebrow": "FlowCast predictions",
   "h1": "How accurate is FlowCast?",
-  "intro": "Generally quite accurate. How close it gets depends on two things: how complete your log is, and how settled your baby's feeding is. With a steady pattern the estimated times land closer. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely. It shows a likely time, such as about 4:25 PM, with a window around it.",
+  "intro": "It is an estimate from your baby's own rhythm, not a promise, because babies are not clocks. FlowCast is the part of Feed Flow that estimates when your baby's next feed is likely. It shows an approximate time, such as about 4:25 PM, or a time range when the gaps between feeds vary. It gets closer the more regular the rhythm is and the more feeds you log. It is weaker in the first days, and on days with illness, a growth spurt or cluster feeding. You always decide when to feed.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -16,7 +16,7 @@
   "alt": "The FlowCast screen in Feed Flow showing the next likely feeding windows for the day.",
   "faqs": [
     [
-      "How long does FlowCast need before it is accurate?",
+      "How long does FlowCast need before it shows an estimate?",
       "It starts showing likely windows after about four days of logged feeds. It gets closer as your baby settles into a fairly steady pattern and your log stays complete."
     ],
     [

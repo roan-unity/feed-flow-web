@@ -37,6 +37,7 @@ It has no ads and no cross-app tracking.
 ## FlowCast (next feed)
 - FlowCast learns the baby's recent rhythm and shows when the next feeds are likely due, as gentle windows, not exact promises.
 - It needs about four days of feeds before it can show a likely next-feed time. When the pattern is shifting, it says so.
+- How accurate it is: it is an estimate from the baby's own logged feeds, not a promise. It shows an approximate time, or a time range when the gaps between feeds vary. It gets closer the more regular the rhythm is and the more feeds are logged. It is weaker in the first days and on days with illness, a growth spurt or cluster feeding. Never give an accuracy figure or call it accurate. The parent always decides.
 - It is a planning guide, not a schedule you have to hit and not a medical prediction.
 - Premium adds a day-ahead view. Notifications are optional.
 - Usual feed sizes can help families prepare closer to what is needed and waste less milk or formula.
@@ -70,7 +71,7 @@ It has no ads and no cross-app tracking.
 - Premium adds the detailed activity feed.
 
 ## Free and Premium
-- Logging every feed is free, forever. The rule is: logging is free, the deeper understanding is Premium.
+- Logging feeds, sleep and diapers is free. Never say that all logging is free, or free forever: ticking off the daily vitamin D dose is part of Premium.
 - Premium adds deeper planning (including the FlowCast day-ahead view), the activity feed, the vitamin D meter, full history, full growth curves and longer analytics, weekly trends, Baby Reports (the PDF report), and more than one child.
 - A separate Reports Pass is also available. There is a free trial, and a one-time Lifetime option for people who would rather not subscribe.
 - Current regional prices and purchase options are shown in the App Store. Do not quote amounts.

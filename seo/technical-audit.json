@@ -1,55 +1,247 @@
 {
   "workflow": "OpenSEO seo-audit local technical checks",
   "liveKeywordData": "Not connected; no volume, ranking or traffic claims are included",
-  "sitemapUrls": 91,
-  "pagesChecked": 91,
+  "sitemapUrls": 727,
+  "pagesChecked": 727,
   "errors": [],
   "warnings": [
-    "index.html: title is 73 characters",
-    "index.html: meta description is 186 characters",
-    "tools/baby-growth-percentile-calculator.html: title is 71 characters",
-    "tools/baby-growth-percentile-calculator.html: meta description is 180 characters",
-    "founding-families.html: title is 70 characters",
+    "no/guider/d-vitamin-til-babyer.html: title is 67 characters",
+    "no/guider/hva-logge-nyfodt-forste-ukene.html: title is 73 characters",
+    "no/guider/kombinere-amming-og-morsmelkerstatning.html: meta description is 187 characters",
+    "no/guider/trygg-morsmelkerstatning.html: meta description is 183 characters",
+    "no/babyhelse.html: title is 67 characters",
+    "no/flowcast.html: title is 67 characters",
+    "no/morsmelkerstatning.html: title is 67 characters",
+    "no/sammenlign/baby-daybook.html: title is 67 characters",
+    "no/sammenlign/baby-tracker-nighp.html: title is 67 characters",
+    "no/veikart.html: title is 16 characters",
+    "sv/guider/behover-du-en-matningslogg.html: title is 67 characters",
+    "sv/guider/byta-ersattning.html: meta description is 179 characters",
+    "sv/guider/flaskmatning-i-barnets-takt.html: meta description is 180 characters",
+    "sv/guider/introducera-allergener.html: title is 66 characters",
+    "sv/guider/logga-bebisen-utan-oro.html: meta description is 177 characters",
+    "sv/guider/sakerhet-med-ersattning.html: title is 70 characters",
+    "sv/guider/vad-logga-nyfodd-forsta-veckorna.html: title is 77 characters",
+    "sv/guider/who-tillvaxtkurvor-percentiler.html: title is 67 characters",
+    "sv/gratis-matningslogg-for-bebis.html: title is 66 characters",
+    "sv/jamfor/huckleberry.html: title is 66 characters",
+    "sv/nyheter-och-vad-som-kommer.html: title is 16 characters",
+    "da/guider/allergen-og-reaktionsdagbog.html: title is 70 characters",
+    "da/guider/babytracking-uden-uro.html: meta description is 179 characters",
+    "da/guider/d-vitamin-til-babyer.html: title is 69 characters",
+    "da/guider/gylp-og-refluks.html: title is 70 characters",
+    "da/guider/hvad-skal-du-logge-de-foerste-uger.html: title is 77 characters",
+    "da/guider/hvor-meget-sover-babyer.html: meta description is 179 characters",
+    "da/guider/hvor-praecis-er-flowcast.html: title is 67 characters",
+    "da/guider/kombineret-madning.html: meta description is 192 characters",
+    "da/guider/skal-du-bruge-en-fodringstracker.html: title is 69 characters",
+    "da/guider/skift-af-modermaelkserstatning.html: meta description is 199 characters",
+    "da/babys-helbred.html: title is 73 characters",
+    "da/fast-foede-og-allergener.html: title is 68 characters",
+    "da/hvad-er-nyt.html: title is 15 characters",
+    "da/modermaelkserstatning-flaskemaltider.html: title is 72 characters",
+    "da/sammenlign.html: title is 66 characters",
+    "de/ratgeber/baby-tracking-ohne-stress.html: meta description is 185 characters",
+    "de/ratgeber/babyprotokoll-mit-partner-teilen.html: meta description is 187 characters",
+    "de/ratgeber/was-notieren-erste-wochen-neugeborenes.html: title is 85 characters",
+    "de/ratgeber/wie-genau-ist-flowcast.html: meta description is 183 characters",
+    "de/flaschen-countdown.html: title is 68 characters",
+    "de/flowcast.html: title is 68 characters",
+    "de/roadmap.html: title is 18 characters",
+    "de/vergleich/baby-daybook.html: meta description is 176 characters",
+    "de/vergleich/glow-baby.html: meta description is 178 characters",
+    "es/guias/bebe-regurgita-o-reflujo.html: title is 82 characters",
+    "es/guias/cada-cuanto-extraerse-leche.html: title is 81 characters",
+    "es/guias/compartir-el-registro-del-bebe-con-tu-pareja.html: title is 72 characters",
+    "es/guias/conviene-registrar-el-sueno-del-bebe.html: title is 74 characters",
+    "es/guias/conviene-registrar-el-sueno-del-bebe.html: meta description is 178 characters",
+    "es/guias/cuanto-debe-mamar-un-bebe.html: meta description is 180 characters",
+    "es/guias/cuantos-panales-mojados-y-sucios.html: meta description is 193 characters",
+    "es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer.html: title is 69 characters",
+    "es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer.html: meta description is 179 characters",
+    "es/guias/necesito-una-app-para-registrar-tomas.html: title is 86 characters",
+    "es/guias/percentiles-de-crecimiento-de-la-oms.html: title is 79 characters",
+    "es/guias/percentiles-de-crecimiento-de-la-oms.html: meta description is 185 characters",
+    "es/guias/por-que-registrar-los-panales-del-bebe.html: title is 88 characters",
+    "es/guias/por-que-registrar-los-panales-del-bebe.html: meta description is 177 characters",
+    "es/guias/que-registrar-del-recien-nacido-primeras-semanas.html: title is 80 characters",
+    "es/guias/que-tan-precisa-es-flowcast.html: title is 86 characters",
+    "es/guias/seguridad-de-la-formula.html: title is 77 characters",
+    "es/guias/seguridad-de-la-formula.html: meta description is 186 characters",
+    "es/guias/tomas-en-racimo.html: meta description is 182 characters",
+    "es/guias/vitamina-d-para-bebes.html: title is 66 characters",
+    "es/guias/vitamina-d-para-bebes.html: meta description is 176 characters",
+    "es/app-gratis-para-registrar-tomas.html: title is 80 characters",
+    "es/app-gratis-para-registrar-tomas.html: meta description is 208 characters",
+    "es/comparar.html: title is 66 characters",
+    "es/comparar/baby-daybook.html: meta description is 176 characters",
+    "es/comparar/baby-tracker-nighp.html: title is 68 characters",
+    "es/comparar/glow-baby.html: meta description is 176 characters",
+    "es/comparar/huckleberry.html: meta description is 191 characters",
+    "es/cuenta-regresiva-del-biberon.html: title is 69 characters",
+    "es/cuenta-regresiva-del-biberon.html: meta description is 182 characters",
+    "es/flowcast.html: title is 78 characters",
     "es/herramientas/calculadora-de-percentiles-del-bebe.html: title is 67 characters",
     "es/herramientas/calculadora-de-percentiles-del-bebe.html: meta description is 194 characters",
-    "fr/outils/calculateur-de-percentiles-bebe.html: meta description is 223 characters"
+    "es/novedades-y-proximamente.html: title is 22 characters",
+    "es/preguntas-frecuentes.html: title is 72 characters",
+    "es/preguntas-frecuentes.html: meta description is 188 characters",
+    "es/registro-de-lactancia-mixta.html: meta description is 192 characters",
+    "es/registro-de-tomas-para-imprimir.html: title is 75 characters",
+    "es/registro-de-tomas-para-imprimir.html: meta description is 199 characters",
+    "es/vitamina-d.html: meta description is 179 characters",
+    "fi/oppaat/kuinka-tarkka-flowcast-on.html: title is 67 characters",
+    "fi/oppaat/kuinka-tarkka-flowcast-on.html: meta description is 184 characters",
+    "fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina.html: title is 74 characters",
+    "fi/oppaat/pullonsyotto-vauvan-tahtiin.html: meta description is 177 characters",
+    "fi/oppaat/syokoo-vauva-tarpeeksi.html: title is 66 characters",
+    "fi/oppaat/vauva-pulauttelee-refluksi.html: title is 68 characters",
+    "fi/ammattilaisille.html: meta description is 178 characters",
+    "fi/flowcast.html: title is 67 characters",
+    "fi/ilmainen-vauvan-syottoseuranta.html: title is 66 characters",
+    "fi/imetys-ja-pumppaus.html: title is 66 characters",
+    "fi/jaa-syottoloki-kumppanin-kanssa.html: title is 66 characters",
+    "fi/korvikeruokinta.html: title is 67 characters",
+    "fi/tiekartta.html: title is 24 characters",
+    "fi/unenseuranta.html: title is 69 characters",
+    "fi/usein-kysytyt-kysymykset.html: title is 66 characters",
+    "fi/usein-kysytyt-kysymykset.html: meta description is 182 characters",
+    "fi/vaippaseuranta.html: title is 74 characters",
+    "fr/outils/calculateur-de-percentiles-bebe.html: meta description is 223 characters",
+    "fr/guides.html: meta description is 181 characters",
+    "fr/guides/couches-mouillees-et-sales-nouveau-ne.html: title is 70 characters",
+    "fr/guides/duree-tetee-nouveau-ne.html: meta description is 178 characters",
+    "fr/guides/faut-il-suivre-le-sommeil-de-bebe.html: title is 72 characters",
+    "fr/guides/faut-il-suivre-le-sommeil-de-bebe.html: meta description is 186 characters",
+    "fr/guides/faut-il-un-suivi-des-repas.html: title is 83 characters",
+    "fr/guides/introduire-les-allergenes.html: meta description is 180 characters",
+    "fr/guides/journal-reactions-allergiques.html: title is 68 characters",
+    "fr/guides/partager-le-journal-de-bebe-avec-son-partenaire.html: title is 80 characters",
+    "fr/guides/percentiles-croissance-oms.html: title is 67 characters",
+    "fr/guides/pourquoi-noter-les-couches-de-bebe.html: title is 90 characters",
+    "fr/guides/pourquoi-noter-les-couches-de-bebe.html: meta description is 195 characters",
+    "fr/guides/quantite-de-lait-infantile-par-age.html: title is 68 characters",
+    "fr/guides/quantite-de-lait-infantile-par-age.html: meta description is 179 characters",
+    "fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne.html: title is 83 characters",
+    "fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne.html: meta description is 184 characters",
+    "fr/guides/quoi-apporter-au-rendez-vous-chez-le-pediatre.html: meta description is 184 characters",
+    "fr/guides/reveiller-bebe-endormi-pour-manger.html: meta description is 181 characters",
+    "fr/guides/suivre-bebe-sans-angoisse.html: meta description is 184 characters",
+    "fr/guides/tetees-groupees.html: title is 74 characters",
+    "fr/guides/tetees-groupees.html: meta description is 190 characters",
+    "fr/guides/vitamine-d-bebe.html: meta description is 197 characters",
+    "fr/allaitement-mixte.html: meta description is 182 characters",
+    "fr/comparer.html: title is 66 characters",
+    "fr/comparer/baby-daybook.html: title is 66 characters",
+    "fr/comparer/baby-tracker-nighp.html: title is 66 characters",
+    "fr/comparer/huckleberry.html: meta description is 190 characters",
+    "fr/compte-a-rebours-biberon.html: title is 71 characters",
+    "fr/compte-a-rebours-biberon.html: meta description is 188 characters",
+    "fr/feuille-de-route.html: title is 23 characters",
+    "fr/pour-les-professionnels.html: meta description is 181 characters",
+    "fr/questions.html: title is 69 characters",
+    "fr/questions.html: meta description is 180 characters",
+    "fr/vitamine-d.html: meta description is 177 characters",
+    "it/guide/condividere-il-diario-del-bambino.html: title is 67 characters",
+    "it/guide/cosa-registrare-prime-settimane-neonato.html: title is 66 characters",
+    "it/guide/monitorare-il-bambino-senza-ansia.html: meta description is 201 characters",
+    "it/guide/sicurezza-latte-artificiale.html: title is 68 characters",
+    "it/app-poppate-neonato-gratis.html: title is 69 characters",
+    "it/confronto/baby-daybook.html: meta description is 179 characters",
+    "it/confronto/sprout-baby.html: meta description is 180 characters",
+    "it/roadmap.html: title is 19 characters",
+    "nl/gidsen/baby-bijhouden-zonder-stress.html: meta description is 177 characters",
+    "nl/gidsen/baby-spuugt-of-reflux.html: title is 66 characters",
+    "nl/gidsen/baby-wakker-maken-voor-voeding.html: title is 68 characters",
+    "nl/gidsen/hoe-nauwkeurig-is-flowcast.html: title is 74 characters",
+    "nl/gidsen/hoe-nauwkeurig-is-flowcast.html: meta description is 190 characters",
+    "nl/gidsen/hoeveel-flesvoeding-per-leeftijd.html: title is 66 characters",
+    "nl/gidsen/overstappen-op-andere-flesvoeding.html: title is 67 characters",
+    "nl/gidsen/overstappen-op-andere-flesvoeding.html: meta description is 179 characters",
+    "nl/gidsen/veilige-flesvoeding.html: title is 77 characters",
+    "nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene.html: title is 74 characters",
+    "nl/flesaftelling.html: meta description is 180 characters",
+    "nl/routekaart.html: title is 18 characters",
+    "nl/slaap-bijhouden.html: title is 68 characters",
+    "nl/vergelijken/baby-daybook.html: title is 68 characters",
+    "nl/vergelijken/sprout-baby.html: title is 66 characters",
+    "pl/poradniki/czy-warto-zapisywac-karmienia.html: title is 72 characters",
+    "pl/poradniki/jak-dokladny-jest-flowcast.html: title is 71 characters",
+    "pl/poradniki/zapisywanie-dziecka-bez-leku.html: meta description is 183 characters",
+    "pl/poradniki/zmiana-mleka-modyfikowanego.html: meta description is 176 characters",
+    "pl/bezplatny-dziennik-karmienia.html: title is 84 characters",
+    "pl/dziennik-karmienia-do-druku.html: meta description is 176 characters",
+    "pl/dziennik-pieluszek.html: title is 74 characters",
+    "pl/karmienie-mieszane.html: meta description is 193 characters",
+    "pl/odliczanie-butelki.html: title is 67 characters",
+    "pl/odliczanie-butelki.html: meta description is 187 characters",
+    "pl/plan-rozwoju.html: title is 19 characters",
+    "pl/porownanie.html: title is 83 characters",
+    "pl/porownanie/baby-daybook.html: title is 71 characters",
+    "pl/porownanie/baby-tracker-nighp.html: title is 71 characters",
+    "pl/porownanie/huckleberry.html: title is 69 characters",
+    "pl/porownanie/sprout-baby.html: title is 69 characters",
+    "pl/pytania-i-odpowiedzi.html: title is 72 characters",
+    "pl/sen-dziecka.html: title is 70 characters",
+    "pl/wspolny-dziennik-karmien.html: title is 76 characters",
+    "pt/guias/compartilhar-registro-do-bebe-com-parceiro.html: title is 75 characters",
+    "pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido.html: title is 91 characters",
+    "pt/guias/por-que-registrar-as-fraldas-do-bebe.html: title is 79 characters",
+    "pt/guias/quanto-tempo-bebe-deve-mamar.html: title is 66 characters",
+    "pt/guias/vale-a-pena-registrar-o-sono-do-bebe.html: title is 74 characters",
+    "pt/aleitamento-misto.html: meta description is 194 characters",
+    "pt/app-gratis-alimentacao-bebe.html: title is 71 characters",
+    "pt/comparar/baby-tracker-nighp.html: title is 74 characters",
+    "pt/novidades-e-planos.html: title is 22 characters"
   ],
   "checked": [
     {
       "url": "https://tryfeedflow.app/",
       "file": "index.html",
-      "titleLength": 73,
-      "descriptionLength": 186
+      "titleLength": 55,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/nursing-tracker",
+      "file": "nursing-tracker.html",
+      "titleLength": 52,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pumping-tracker",
+      "file": "pumping-tracker.html",
+      "titleLength": 48,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/newborn-tracker",
+      "file": "newborn-tracker.html",
+      "titleLength": 54,
+      "descriptionLength": 133
     },
     {
       "url": "https://tryfeedflow.app/formula-feeding",
       "file": "formula-feeding.html",
-      "titleLength": 58,
-      "descriptionLength": 162
-    },
-    {
-      "url": "https://tryfeedflow.app/breastfeeding-pumping",
-      "file": "breastfeeding-pumping.html",
-      "titleLength": 50,
-      "descriptionLength": 159
+      "titleLength": 54,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/solids-allergens",
       "file": "solids-allergens.html",
-      "titleLength": 49,
-      "descriptionLength": 158
+      "titleLength": 54,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/growth-development",
       "file": "growth-development.html",
-      "titleLength": 47,
-      "descriptionLength": 157
+      "titleLength": 49,
+      "descriptionLength": 151
     },
     {
       "url": "https://tryfeedflow.app/baby-health",
       "file": "baby-health.html",
-      "titleLength": 62,
-      "descriptionLength": 166
+      "titleLength": 50,
+      "descriptionLength": 136
     },
     {
       "url": "https://tryfeedflow.app/flowcast",
@@ -61,109 +253,157 @@
       "url": "https://tryfeedflow.app/vitamin-d-tracker",
       "file": "vitamin-d-tracker.html",
       "titleLength": 53,
-      "descriptionLength": 151
+      "descriptionLength": 136
     },
     {
       "url": "https://tryfeedflow.app/sleep-tracker",
       "file": "sleep-tracker.html",
-      "titleLength": 65,
-      "descriptionLength": 138
+      "titleLength": 58,
+      "descriptionLength": 145
     },
     {
       "url": "https://tryfeedflow.app/diaper-tracker",
       "file": "diaper-tracker.html",
-      "titleLength": 60,
-      "descriptionLength": 148
+      "titleLength": 53,
+      "descriptionLength": 155
     },
     {
       "url": "https://tryfeedflow.app/questions",
       "file": "questions.html",
       "titleLength": 52,
-      "descriptionLength": 150
+      "descriptionLength": 157
     },
     {
       "url": "https://tryfeedflow.app/roadmap",
       "file": "roadmap.html",
-      "titleLength": 57,
-      "descriptionLength": 140
+      "titleLength": 36,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/for-professionals",
       "file": "for-professionals.html",
       "titleLength": 53,
-      "descriptionLength": 145
+      "descriptionLength": 157
     },
     {
       "url": "https://tryfeedflow.app/baby-report",
       "file": "baby-report.html",
-      "titleLength": 48,
-      "descriptionLength": 144
+      "titleLength": 49,
+      "descriptionLength": 146
     },
     {
       "url": "https://tryfeedflow.app/resources",
       "file": "resources.html",
-      "titleLength": 52,
-      "descriptionLength": 145
+      "titleLength": 59,
+      "descriptionLength": 104
     },
     {
       "url": "https://tryfeedflow.app/guides/formula-safety",
       "file": "guides/formula-safety.html",
-      "titleLength": 56,
-      "descriptionLength": 157
+      "titleLength": 61,
+      "descriptionLength": 144
     },
     {
       "url": "https://tryfeedflow.app/guides/who-growth-percentiles",
       "file": "guides/who-growth-percentiles.html",
-      "titleLength": 54,
-      "descriptionLength": 162
+      "titleLength": 60,
+      "descriptionLength": 154
     },
     {
       "url": "https://tryfeedflow.app/guides/allergen-reaction-diary",
       "file": "guides/allergen-reaction-diary.html",
-      "titleLength": 50,
+      "titleLength": 62,
       "descriptionLength": 148
     },
     {
       "url": "https://tryfeedflow.app/guides/vitamin-d-for-babies",
       "file": "guides/vitamin-d-for-babies.html",
-      "titleLength": 54,
-      "descriptionLength": 159
-    },
-    {
-      "url": "https://tryfeedflow.app/guides/how-accurate-is-flowcast",
-      "file": "guides/how-accurate-is-flowcast.html",
-      "titleLength": 63,
+      "titleLength": 46,
       "descriptionLength": 156
     },
     {
       "url": "https://tryfeedflow.app/guides/should-you-use-a-feeding-tracker",
       "file": "guides/should-you-use-a-feeding-tracker.html",
-      "titleLength": 55,
+      "titleLength": 50,
       "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/baby-poop-color-chart",
+      "file": "guides/baby-poop-color-chart.html",
+      "titleLength": 56,
+      "descriptionLength": 144
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/baby-spit-up-or-reflux",
+      "file": "guides/baby-spit-up-or-reflux.html",
+      "titleLength": 56,
+      "descriptionLength": 144
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/baby-tracking-without-anxiety",
+      "file": "guides/baby-tracking-without-anxiety.html",
+      "titleLength": 50,
+      "descriptionLength": 150
     },
     {
       "url": "https://tryfeedflow.app/guides/breast-milk-storage",
       "file": "guides/breast-milk-storage.html",
       "titleLength": 45,
-      "descriptionLength": 152
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/cluster-feeding",
+      "file": "guides/cluster-feeding.html",
+      "titleLength": 54,
+      "descriptionLength": 141
     },
     {
       "url": "https://tryfeedflow.app/guides/combination-feeding",
       "file": "guides/combination-feeding.html",
       "titleLength": 56,
-      "descriptionLength": 154
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-accurate-is-flowcast",
+      "file": "guides/how-accurate-is-flowcast.html",
+      "titleLength": 52,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-long-should-a-baby-nurse",
+      "file": "guides/how-long-should-a-baby-nurse.html",
+      "titleLength": 57,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-many-wet-and-dirty-diapers",
+      "file": "guides/how-many-wet-and-dirty-diapers.html",
+      "titleLength": 55,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-much-do-babies-sleep",
+      "file": "guides/how-much-do-babies-sleep.html",
+      "titleLength": 50,
+      "descriptionLength": 157
     },
     {
       "url": "https://tryfeedflow.app/guides/how-much-formula-by-age",
       "file": "guides/how-much-formula-by-age.html",
       "titleLength": 53,
-      "descriptionLength": 157
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/how-often-to-pump",
+      "file": "guides/how-often-to-pump.html",
+      "titleLength": 53,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/guides/introducing-allergens",
       "file": "guides/introducing-allergens.html",
       "titleLength": 59,
-      "descriptionLength": 145
+      "descriptionLength": 156
     },
     {
       "url": "https://tryfeedflow.app/guides/is-my-baby-eating-enough",
@@ -184,6 +424,18 @@
       "descriptionLength": 156
     },
     {
+      "url": "https://tryfeedflow.app/guides/share-baby-log-with-partner",
+      "file": "guides/share-baby-log-with-partner.html",
+      "titleLength": 58,
+      "descriptionLength": 136
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/should-you-wake-a-sleeping-baby-to-feed",
+      "file": "guides/should-you-wake-a-sleeping-baby-to-feed.html",
+      "titleLength": 52,
+      "descriptionLength": 155
+    },
+    {
       "url": "https://tryfeedflow.app/guides/starting-solids",
       "file": "guides/starting-solids.html",
       "titleLength": 46,
@@ -192,26 +444,56 @@
     {
       "url": "https://tryfeedflow.app/guides/switching-formula",
       "file": "guides/switching-formula.html",
-      "titleLength": 45,
-      "descriptionLength": 152
+      "titleLength": 40,
+      "descriptionLength": 154
     },
     {
       "url": "https://tryfeedflow.app/guides/water-for-babies",
       "file": "guides/water-for-babies.html",
       "titleLength": 40,
-      "descriptionLength": 158
+      "descriptionLength": 136
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/what-to-bring-to-pediatrician-visit",
+      "file": "guides/what-to-bring-to-pediatrician-visit.html",
+      "titleLength": 61,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks",
+      "file": "guides/what-to-track-newborn-first-weeks.html",
+      "titleLength": 57,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/why-track-baby-diapers",
+      "file": "guides/why-track-baby-diapers.html",
+      "titleLength": 53,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/guides/why-track-baby-sleep",
+      "file": "guides/why-track-baby-sleep.html",
+      "titleLength": 52,
+      "descriptionLength": 143
     },
     {
       "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
       "file": "tools/baby-growth-percentile-calculator.html",
-      "titleLength": 71,
-      "descriptionLength": 180
+      "titleLength": 51,
+      "descriptionLength": 155
     },
     {
       "url": "https://tryfeedflow.app/tools/milk-timer",
       "file": "tools/milk-timer.html",
       "titleLength": 55,
-      "descriptionLength": 139
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/professional-collaborations",
+      "file": "professional-collaborations.html",
+      "titleLength": 55,
+      "descriptionLength": 148
     },
     {
       "url": "https://tryfeedflow.app/ambassador",
@@ -223,67 +505,61 @@
       "url": "https://tryfeedflow.app/mom-creator-affiliate-program",
       "file": "mom-creator-affiliate-program.html",
       "titleLength": 56,
-      "descriptionLength": 163
+      "descriptionLength": 142
     },
     {
       "url": "https://tryfeedflow.app/compare",
       "file": "compare.html",
-      "titleLength": 53,
-      "descriptionLength": 157
+      "titleLength": 55,
+      "descriptionLength": 150
     },
     {
       "url": "https://tryfeedflow.app/compare/huckleberry",
       "file": "compare/huckleberry.html",
-      "titleLength": 42,
-      "descriptionLength": 118
+      "titleLength": 49,
+      "descriptionLength": 149
     },
     {
       "url": "https://tryfeedflow.app/compare/baby-tracker-nighp",
       "file": "compare/baby-tracker-nighp.html",
-      "titleLength": 51,
-      "descriptionLength": 112
+      "titleLength": 59,
+      "descriptionLength": 142
     },
     {
       "url": "https://tryfeedflow.app/compare/nara-baby",
       "file": "compare/nara-baby.html",
-      "titleLength": 40,
-      "descriptionLength": 102
+      "titleLength": 45,
+      "descriptionLength": 152
     },
     {
       "url": "https://tryfeedflow.app/compare/baby-daybook",
       "file": "compare/baby-daybook.html",
-      "titleLength": 43,
-      "descriptionLength": 122
+      "titleLength": 51,
+      "descriptionLength": 148
     },
     {
-      "url": "https://tryfeedflow.app/faq",
-      "file": "faq.html",
-      "titleLength": 29,
-      "descriptionLength": 155
+      "url": "https://tryfeedflow.app/compare/glow-baby",
+      "file": "compare/glow-baby.html",
+      "titleLength": 45,
+      "descriptionLength": 125
+    },
+    {
+      "url": "https://tryfeedflow.app/compare/sprout-baby",
+      "file": "compare/sprout-baby.html",
+      "titleLength": 49,
+      "descriptionLength": 148
     },
     {
       "url": "https://tryfeedflow.app/support",
       "file": "support.html",
       "titleLength": 33,
-      "descriptionLength": 169
+      "descriptionLength": 145
     },
     {
       "url": "https://tryfeedflow.app/help/sharing-sync",
       "file": "help/sharing-sync.html",
-      "titleLength": 53,
-      "descriptionLength": 156
-    },
-    {
-      "url": "https://tryfeedflow.app/founding-families",
-      "file": "founding-families.html",
-      "titleLength": 70,
-      "descriptionLength": 147
-    },
-    {
-      "url": "https://tryfeedflow.app/gift",
-      "file": "gift.html",
-      "titleLength": 33,
-      "descriptionLength": 159
+      "titleLength": 52,
+      "descriptionLength": 120
     },
     {
       "url": "https://tryfeedflow.app/privacy",
@@ -301,25 +577,25 @@
       "url": "https://tryfeedflow.app/bottle-countdown",
       "file": "bottle-countdown.html",
       "titleLength": 59,
-      "descriptionLength": 154
+      "descriptionLength": 126
     },
     {
       "url": "https://tryfeedflow.app/combo-feeding",
       "file": "combo-feeding.html",
       "titleLength": 60,
-      "descriptionLength": 157
+      "descriptionLength": 139
     },
     {
       "url": "https://tryfeedflow.app/share-feeding-log",
       "file": "share-feeding-log.html",
-      "titleLength": 61,
-      "descriptionLength": 154
+      "titleLength": 56,
+      "descriptionLength": 161
     },
     {
       "url": "https://tryfeedflow.app/free-baby-feeding-tracker",
       "file": "free-baby-feeding-tracker.html",
       "titleLength": 56,
-      "descriptionLength": 157
+      "descriptionLength": 131
     },
     {
       "url": "https://tryfeedflow.app/printable-feeding-log",
@@ -346,10 +622,694 @@
       "descriptionLength": 142
     },
     {
+      "url": "https://tryfeedflow.app/no/guider",
+      "file": "no/guider.html",
+      "titleLength": 37,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/allergendagbok",
+      "file": "no/guider/allergendagbok.html",
+      "titleLength": 54,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/bor-du-logge-babyens-sovn",
+      "file": "no/guider/bor-du-logge-babyens-sovn.html",
+      "titleLength": 44,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/bytte-morsmelkerstatning",
+      "file": "no/guider/bytte-morsmelkerstatning.html",
+      "titleLength": 51,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/d-vitamin-til-babyer",
+      "file": "no/guider/d-vitamin-til-babyer.html",
+      "titleLength": 67,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/dele-babyloggen-med-partner",
+      "file": "no/guider/dele-babyloggen-med-partner.html",
+      "titleLength": 55,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/farger-pa-babybaesj",
+      "file": "no/guider/farger-pa-babybaesj.html",
+      "titleLength": 52,
+      "descriptionLength": 144
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hva-logge-nyfodt-forste-ukene",
+      "file": "no/guider/hva-logge-nyfodt-forste-ukene.html",
+      "titleLength": 73,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hva-ta-med-til-barnelegen",
+      "file": "no/guider/hva-ta-med-til-barnelegen.html",
+      "titleLength": 49,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvor-lenge-skal-babyen-die",
+      "file": "no/guider/hvor-lenge-skal-babyen-die.html",
+      "titleLength": 54,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvor-mye-sover-babyer",
+      "file": "no/guider/hvor-mye-sover-babyer.html",
+      "titleLength": 52,
+      "descriptionLength": 143
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvor-ofte-pumpe",
+      "file": "no/guider/hvor-ofte-pumpe.html",
+      "titleLength": 61,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvor-ofte-skal-en-nyfodt-spise",
+      "file": "no/guider/hvor-ofte-skal-en-nyfodt-spise.html",
+      "titleLength": 62,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvor-treffsikker-er-flowcast",
+      "file": "no/guider/hvor-treffsikker-er-flowcast.html",
+      "titleLength": 60,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/hvorfor-logge-babyens-bleier",
+      "file": "no/guider/hvorfor-logge-babyens-bleier.html",
+      "titleLength": 60,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/introdusere-allergener",
+      "file": "no/guider/introdusere-allergener.html",
+      "titleLength": 56,
+      "descriptionLength": 136
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/klyngemating",
+      "file": "no/guider/klyngemating.html",
+      "titleLength": 54,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/kombinere-amming-og-morsmelkerstatning",
+      "file": "no/guider/kombinere-amming-og-morsmelkerstatning.html",
+      "titleLength": 50,
+      "descriptionLength": 187
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/logge-baby-uten-bekymring",
+      "file": "no/guider/logge-baby-uten-bekymring.html",
+      "titleLength": 39,
+      "descriptionLength": 171
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/morsmelkerstatning-etter-alder",
+      "file": "no/guider/morsmelkerstatning-etter-alder.html",
+      "titleLength": 56,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/oppbevaring-av-morsmelk",
+      "file": "no/guider/oppbevaring-av-morsmelk.html",
+      "titleLength": 47,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/spiser-babyen-nok",
+      "file": "no/guider/spiser-babyen-nok.html",
+      "titleLength": 56,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/spytting-eller-refluks",
+      "file": "no/guider/spytting-eller-refluks.html",
+      "titleLength": 49,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/starte-med-fast-fode",
+      "file": "no/guider/starte-med-fast-fode.html",
+      "titleLength": 49,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/tempostyrt-flaskemating",
+      "file": "no/guider/tempostyrt-flaskemating.html",
+      "titleLength": 60,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/trenger-du-babyapp-for-mating",
+      "file": "no/guider/trenger-du-babyapp-for-mating.html",
+      "titleLength": 59,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/trygg-morsmelkerstatning",
+      "file": "no/guider/trygg-morsmelkerstatning.html",
+      "titleLength": 65,
+      "descriptionLength": 183
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/vann-til-babyer",
+      "file": "no/guider/vann-til-babyer.html",
+      "titleLength": 39,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/vate-og-skitne-bleier",
+      "file": "no/guider/vate-og-skitne-bleier.html",
+      "titleLength": 52,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/vekke-sovende-nyfodt-for-mating",
+      "file": "no/guider/vekke-sovende-nyfodt-for-mating.html",
+      "titleLength": 55,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/no/guider/vekstpersentiler-who",
+      "file": "no/guider/vekstpersentiler-who.html",
+      "titleLength": 57,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/no/amming-og-pumping",
+      "file": "no/amming-og-pumping.html",
+      "titleLength": 56,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/no/babyhelse",
+      "file": "no/babyhelse.html",
+      "titleLength": 67,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/no/babyrapport",
+      "file": "no/babyrapport.html",
+      "titleLength": 50,
+      "descriptionLength": 132
+    },
+    {
+      "url": "https://tryfeedflow.app/no/bleielogg",
+      "file": "no/bleielogg.html",
+      "titleLength": 58,
+      "descriptionLength": 131
+    },
+    {
+      "url": "https://tryfeedflow.app/no/d-vitamin",
+      "file": "no/d-vitamin.html",
+      "titleLength": 60,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/no/del-loggen",
+      "file": "no/del-loggen.html",
+      "titleLength": 42,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/no/fast-fode-og-allergener",
+      "file": "no/fast-fode-og-allergener.html",
+      "titleLength": 56,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/no/flaskenedtelling",
+      "file": "no/flaskenedtelling.html",
+      "titleLength": 52,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/no/flowcast",
+      "file": "no/flowcast.html",
+      "titleLength": 67,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/no/for-fagpersoner",
+      "file": "no/for-fagpersoner.html",
+      "titleLength": 43,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/no/gratis-babytracker",
+      "file": "no/gratis-babytracker.html",
+      "titleLength": 55,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/no/kombinert-mating",
+      "file": "no/kombinert-mating.html",
+      "titleLength": 54,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/no/morsmelkerstatning",
+      "file": "no/morsmelkerstatning.html",
+      "titleLength": 67,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/no/nyfodt-logg",
+      "file": "no/nyfodt-logg.html",
+      "titleLength": 48,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign",
+      "file": "no/sammenlign.html",
+      "titleLength": 57,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/baby-daybook",
+      "file": "no/sammenlign/baby-daybook.html",
+      "titleLength": 67,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/baby-tracker-nighp",
+      "file": "no/sammenlign/baby-tracker-nighp.html",
+      "titleLength": 67,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/glow-baby",
+      "file": "no/sammenlign/glow-baby.html",
+      "titleLength": 61,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/huckleberry",
+      "file": "no/sammenlign/huckleberry.html",
+      "titleLength": 65,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/nara-baby",
+      "file": "no/sammenlign/nara-baby.html",
+      "titleLength": 61,
+      "descriptionLength": 132
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sammenlign/sprout-baby",
+      "file": "no/sammenlign/sprout-baby.html",
+      "titleLength": 65,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sovnlogg",
+      "file": "no/sovnlogg.html",
+      "titleLength": 65,
+      "descriptionLength": 130
+    },
+    {
+      "url": "https://tryfeedflow.app/no/sporsmal-og-svar",
+      "file": "no/sporsmal-og-svar.html",
+      "titleLength": 53,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt",
+      "file": "no/utskrivbart-skjema-nyfodt.html",
+      "titleLength": 54,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/no/veikart",
+      "file": "no/veikart.html",
+      "titleLength": 16,
+      "descriptionLength": 119
+    },
+    {
+      "url": "https://tryfeedflow.app/no/vekst-og-utvikling",
+      "file": "no/vekst-og-utvikling.html",
+      "titleLength": 59,
+      "descriptionLength": 137
+    },
+    {
       "url": "https://tryfeedflow.app/sv",
       "file": "sv.html",
       "titleLength": 57,
       "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider",
+      "file": "sv/guider.html",
+      "titleLength": 40,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner",
+      "file": "sv/guider/allergendagbok-reaktioner.html",
+      "titleLength": 61,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/amning-och-ersattning",
+      "file": "sv/guider/amning-och-ersattning.html",
+      "titleLength": 54,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/ater-bebisen-tillrackligt",
+      "file": "sv/guider/ater-bebisen-tillrackligt.html",
+      "titleLength": 63,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/bebisbajs-farg",
+      "file": "sv/guider/bebisbajs-farg.html",
+      "titleLength": 50,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/behover-du-en-matningslogg",
+      "file": "sv/guider/behover-du-en-matningslogg.html",
+      "titleLength": 67,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/borja-med-fast-foda",
+      "file": "sv/guider/borja-med-fast-foda.html",
+      "titleLength": 48,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/byta-ersattning",
+      "file": "sv/guider/byta-ersattning.html",
+      "titleLength": 50,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/d-vitamin-till-bebisar",
+      "file": "sv/guider/d-vitamin-till-bebisar.html",
+      "titleLength": 64,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/dela-bebisloggen-med-partner",
+      "file": "sv/guider/dela-bebisloggen-med-partner.html",
+      "titleLength": 52,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/flaskmatning-i-barnets-takt",
+      "file": "sv/guider/flaskmatning-i-barnets-takt.html",
+      "titleLength": 57,
+      "descriptionLength": 180
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/forvara-brostmjolk",
+      "file": "sv/guider/forvara-brostmjolk.html",
+      "titleLength": 50,
+      "descriptionLength": 139
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-lange-ska-en-bebis-amma",
+      "file": "sv/guider/hur-lange-ska-en-bebis-amma.html",
+      "titleLength": 55,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-manga-blojor-nyfodd",
+      "file": "sv/guider/hur-manga-blojor-nyfodd.html",
+      "titleLength": 54,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-mycket-ersattning-per-alder",
+      "file": "sv/guider/hur-mycket-ersattning-per-alder.html",
+      "titleLength": 61,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-mycket-sover-bebisar",
+      "file": "sv/guider/hur-mycket-sover-bebisar.html",
+      "titleLength": 54,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-ofta-ska-en-nyfodd-ata",
+      "file": "sv/guider/hur-ofta-ska-en-nyfodd-ata.html",
+      "titleLength": 59,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-ofta-ska-man-pumpa",
+      "file": "sv/guider/hur-ofta-ska-man-pumpa.html",
+      "titleLength": 62,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/hur-traffsaker-ar-flowcast",
+      "file": "sv/guider/hur-traffsaker-ar-flowcast.html",
+      "titleLength": 55,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/introducera-allergener",
+      "file": "sv/guider/introducera-allergener.html",
+      "titleLength": 66,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/klustermatning",
+      "file": "sv/guider/klustermatning.html",
+      "titleLength": 54,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/logga-bebisen-utan-oro",
+      "file": "sv/guider/logga-bebisen-utan-oro.html",
+      "titleLength": 34,
+      "descriptionLength": 177
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/sakerhet-med-ersattning",
+      "file": "sv/guider/sakerhet-med-ersattning.html",
+      "titleLength": 70,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/ska-man-logga-bebisens-somn",
+      "file": "sv/guider/ska-man-logga-bebisens-somn.html",
+      "titleLength": 45,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata",
+      "file": "sv/guider/ska-man-vacka-en-sovande-bebis-for-att-ata.html",
+      "titleLength": 56,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/uppstotningar-och-reflux",
+      "file": "sv/guider/uppstotningar-och-reflux.html",
+      "titleLength": 54,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/vad-logga-nyfodd-forsta-veckorna",
+      "file": "sv/guider/vad-logga-nyfodd-forsta-veckorna.html",
+      "titleLength": 77,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/vad-ta-med-till-barnlakaren",
+      "file": "sv/guider/vad-ta-med-till-barnlakaren.html",
+      "titleLength": 53,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/varfor-logga-bebisens-blojor",
+      "file": "sv/guider/varfor-logga-bebisens-blojor.html",
+      "titleLength": 56,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/vatten-till-bebisar",
+      "file": "sv/guider/vatten-till-bebisar.html",
+      "titleLength": 42,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/guider/who-tillvaxtkurvor-percentiler",
+      "file": "sv/guider/who-tillvaxtkurvor-percentiler.html",
+      "titleLength": 67,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/amning-och-pumpning",
+      "file": "sv/amning-och-pumpning.html",
+      "titleLength": 54,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/bebisens-halsa",
+      "file": "sv/bebisens-halsa.html",
+      "titleLength": 64,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/bebisrapport",
+      "file": "sv/bebisrapport.html",
+      "titleLength": 50,
+      "descriptionLength": 137
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/blojloggning",
+      "file": "sv/blojloggning.html",
+      "titleLength": 60,
+      "descriptionLength": 136
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/d-vitamin",
+      "file": "sv/d-vitamin.html",
+      "titleLength": 55,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/dela-matningsloggen",
+      "file": "sv/dela-matningsloggen.html",
+      "titleLength": 58,
+      "descriptionLength": 171
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/fast-foda-och-allergener",
+      "file": "sv/fast-foda-och-allergener.html",
+      "titleLength": 54,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/flowcast",
+      "file": "sv/flowcast.html",
+      "titleLength": 55,
+      "descriptionLength": 143
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/for-vardpersonal",
+      "file": "sv/for-vardpersonal.html",
+      "titleLength": 45,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/gratis-matningslogg-for-bebis",
+      "file": "sv/gratis-matningslogg-for-bebis.html",
+      "titleLength": 66,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor",
+      "file": "sv/jamfor.html",
+      "titleLength": 60,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/baby-daybook",
+      "file": "sv/jamfor/baby-daybook.html",
+      "titleLength": 55,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/baby-tracker-nighp",
+      "file": "sv/jamfor/baby-tracker-nighp.html",
+      "titleLength": 63,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/glow-baby",
+      "file": "sv/jamfor/glow-baby.html",
+      "titleLength": 49,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/huckleberry",
+      "file": "sv/jamfor/huckleberry.html",
+      "titleLength": 66,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/nara-baby",
+      "file": "sv/jamfor/nara-baby.html",
+      "titleLength": 49,
+      "descriptionLength": 130
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/jamfor/sprout-baby",
+      "file": "sv/jamfor/sprout-baby.html",
+      "titleLength": 53,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/kombinerad-matning",
+      "file": "sv/kombinerad-matning.html",
+      "titleLength": 59,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/matning-med-ersattning",
+      "file": "sv/matning-med-ersattning.html",
+      "titleLength": 58,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/nedrakning-for-flaskor",
+      "file": "sv/nedrakning-for-flaskor.html",
+      "titleLength": 56,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/nyfodd-logg",
+      "file": "sv/nyfodd-logg.html",
+      "titleLength": 48,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer",
+      "file": "sv/nyheter-och-vad-som-kommer.html",
+      "titleLength": 16,
+      "descriptionLength": 130
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/somnloggning",
+      "file": "sv/somnloggning.html",
+      "titleLength": 53,
+      "descriptionLength": 135
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/tillvaxt-och-utveckling",
+      "file": "sv/tillvaxt-och-utveckling.html",
+      "titleLength": 54,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/utskrivbar-matningslogg",
+      "file": "sv/utskrivbar-matningslogg.html",
+      "titleLength": 60,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/sv/vanliga-fragor",
+      "file": "sv/vanliga-fragor.html",
+      "titleLength": 58,
+      "descriptionLength": 162
     },
     {
       "url": "https://tryfeedflow.app/da",
@@ -358,10 +1318,700 @@
       "descriptionLength": 152
     },
     {
+      "url": "https://tryfeedflow.app/da/guider",
+      "file": "da/guider.html",
+      "titleLength": 42,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/allergen-og-reaktionsdagbog",
+      "file": "da/guider/allergen-og-reaktionsdagbog.html",
+      "titleLength": 70,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/babys-afforing-farver",
+      "file": "da/guider/babys-afforing-farver.html",
+      "titleLength": 53,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/babytracking-uden-uro",
+      "file": "da/guider/babytracking-uden-uro.html",
+      "titleLength": 38,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/cluster-feeding",
+      "file": "da/guider/cluster-feeding.html",
+      "titleLength": 58,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/d-vitamin-til-babyer",
+      "file": "da/guider/d-vitamin-til-babyer.html",
+      "titleLength": 69,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/del-babyens-log-med-din-partner",
+      "file": "da/guider/del-babyens-log-med-din-partner.html",
+      "titleLength": 51,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/gylp-og-refluks",
+      "file": "da/guider/gylp-og-refluks.html",
+      "titleLength": 70,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-have-med-til-boernelaegen",
+      "file": "da/guider/hvad-skal-du-have-med-til-boernelaegen.html",
+      "titleLength": 56,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvad-skal-du-logge-de-foerste-uger",
+      "file": "da/guider/hvad-skal-du-logge-de-foerste-uger.html",
+      "titleLength": 77,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-laenge-skal-en-baby-amme",
+      "file": "da/guider/hvor-laenge-skal-en-baby-amme.html",
+      "titleLength": 55,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-meget-modermaelkserstatning-efter-alder",
+      "file": "da/guider/hvor-meget-modermaelkserstatning-efter-alder.html",
+      "titleLength": 62,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-meget-sover-babyer",
+      "file": "da/guider/hvor-meget-sover-babyer.html",
+      "titleLength": 54,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-ofte-skal-en-nyfoedt-spise",
+      "file": "da/guider/hvor-ofte-skal-en-nyfoedt-spise.html",
+      "titleLength": 64,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-ofte-skal-jeg-pumpe",
+      "file": "da/guider/hvor-ofte-skal-jeg-pumpe.html",
+      "titleLength": 64,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvor-praecis-er-flowcast",
+      "file": "da/guider/hvor-praecis-er-flowcast.html",
+      "titleLength": 67,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/hvorfor-logge-babys-bleer",
+      "file": "da/guider/hvorfor-logge-babys-bleer.html",
+      "titleLength": 61,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/introduktion-af-allergener",
+      "file": "da/guider/introduktion-af-allergener.html",
+      "titleLength": 59,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/kombineret-madning",
+      "file": "da/guider/kombineret-madning.html",
+      "titleLength": 62,
+      "descriptionLength": 192
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/modermaelkserstatning-sikkerhed",
+      "file": "da/guider/modermaelkserstatning-sikkerhed.html",
+      "titleLength": 60,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/opbevaring-af-modermaelk",
+      "file": "da/guider/opbevaring-af-modermaelk.html",
+      "titleLength": 48,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/skal-du-bruge-en-fodringstracker",
+      "file": "da/guider/skal-du-bruge-en-fodringstracker.html",
+      "titleLength": 69,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/skal-du-logge-babys-soevn",
+      "file": "da/guider/skal-du-logge-babys-soevn.html",
+      "titleLength": 47,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/skal-man-vaekke-en-sovende-baby-for-at-give-mad",
+      "file": "da/guider/skal-man-vaekke-en-sovende-baby-for-at-give-mad.html",
+      "titleLength": 58,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/skift-af-modermaelkserstatning",
+      "file": "da/guider/skift-af-modermaelkserstatning.html",
+      "titleLength": 63,
+      "descriptionLength": 199
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/spiser-min-baby-nok",
+      "file": "da/guider/spiser-min-baby-nok.html",
+      "titleLength": 57,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/start-med-fast-foede",
+      "file": "da/guider/start-med-fast-foede.html",
+      "titleLength": 52,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/tempostyret-flaskemad",
+      "file": "da/guider/tempostyret-flaskemad.html",
+      "titleLength": 59,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/vaade-og-beskidte-bleer",
+      "file": "da/guider/vaade-og-beskidte-bleer.html",
+      "titleLength": 54,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/vand-til-babyer",
+      "file": "da/guider/vand-til-babyer.html",
+      "titleLength": 43,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/da/guider/who-vaekstpercentiler",
+      "file": "da/guider/who-vaekstpercentiler.html",
+      "titleLength": 60,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/da/amning-og-pumpning",
+      "file": "da/amning-og-pumpning.html",
+      "titleLength": 59,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/da/babyrapport",
+      "file": "da/babyrapport.html",
+      "titleLength": 52,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/da/babys-helbred",
+      "file": "da/babys-helbred.html",
+      "titleLength": 73,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/da/blandet-fodring",
+      "file": "da/blandet-fodring.html",
+      "titleLength": 57,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/da/blesporing",
+      "file": "da/blesporing.html",
+      "titleLength": 58,
+      "descriptionLength": 144
+    },
+    {
+      "url": "https://tryfeedflow.app/da/d-vitamin-tracker",
+      "file": "da/d-vitamin-tracker.html",
+      "titleLength": 64,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/da/delt-maaltidslog",
+      "file": "da/delt-maaltidslog.html",
+      "titleLength": 60,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/da/fast-foede-og-allergener",
+      "file": "da/fast-foede-og-allergener.html",
+      "titleLength": 68,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/da/flaske-nedtaelling",
+      "file": "da/flaske-nedtaelling.html",
+      "titleLength": 57,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/da/flowcast",
+      "file": "da/flowcast.html",
+      "titleLength": 65,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/da/gratis-maaltidstracker",
+      "file": "da/gratis-maaltidstracker.html",
+      "titleLength": 59,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/da/hvad-er-nyt",
+      "file": "da/hvad-er-nyt.html",
+      "titleLength": 15,
+      "descriptionLength": 132
+    },
+    {
+      "url": "https://tryfeedflow.app/da/modermaelkserstatning-flaskemaltider",
+      "file": "da/modermaelkserstatning-flaskemaltider.html",
+      "titleLength": 72,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/da/nyfoedt-tracker",
+      "file": "da/nyfoedt-tracker.html",
+      "titleLength": 51,
+      "descriptionLength": 130
+    },
+    {
+      "url": "https://tryfeedflow.app/da/printbar-maaltidslog",
+      "file": "da/printbar-maaltidslog.html",
+      "titleLength": 57,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign",
+      "file": "da/sammenlign.html",
+      "titleLength": 66,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/baby-daybook",
+      "file": "da/sammenlign/baby-daybook.html",
+      "titleLength": 54,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/baby-tracker-nighp",
+      "file": "da/sammenlign/baby-tracker-nighp.html",
+      "titleLength": 62,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/glow-baby",
+      "file": "da/sammenlign/glow-baby.html",
+      "titleLength": 48,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/huckleberry",
+      "file": "da/sammenlign/huckleberry.html",
+      "titleLength": 65,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/nara-baby",
+      "file": "da/sammenlign/nara-baby.html",
+      "titleLength": 48,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sammenlign/sprout-baby",
+      "file": "da/sammenlign/sprout-baby.html",
+      "titleLength": 52,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sovnsporing",
+      "file": "da/sovnsporing.html",
+      "titleLength": 63,
+      "descriptionLength": 132
+    },
+    {
+      "url": "https://tryfeedflow.app/da/sporgsmal-og-svar",
+      "file": "da/sporgsmal-og-svar.html",
+      "titleLength": 54,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/da/til-fagpersoner",
+      "file": "da/til-fagpersoner.html",
+      "titleLength": 46,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/da/vaekst-og-udvikling",
+      "file": "da/vaekst-og-udvikling.html",
+      "titleLength": 55,
+      "descriptionLength": 132
+    },
+    {
       "url": "https://tryfeedflow.app/de",
       "file": "de.html",
       "titleLength": 62,
       "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber",
+      "file": "de/ratgeber.html",
+      "titleLength": 51,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/ab-wann-beikost",
+      "file": "de/ratgeber/ab-wann-beikost.html",
+      "titleLength": 47,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/allergen-reaktionen-tagebuch",
+      "file": "de/ratgeber/allergen-reaktionen-tagebuch.html",
+      "titleLength": 55,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/allergene-einfuehren",
+      "file": "de/ratgeber/allergene-einfuehren.html",
+      "titleLength": 60,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-schlaf-aufschreiben",
+      "file": "de/ratgeber/baby-schlaf-aufschreiben.html",
+      "titleLength": 49,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-spuckt-reflux",
+      "file": "de/ratgeber/baby-spuckt-reflux.html",
+      "titleLength": 64,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-tracking-ohne-stress",
+      "file": "de/ratgeber/baby-tracking-ohne-stress.html",
+      "titleLength": 65,
+      "descriptionLength": 185
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/baby-zum-trinken-wecken",
+      "file": "de/ratgeber/baby-zum-trinken-wecken.html",
+      "titleLength": 60,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/babyprotokoll-mit-partner-teilen",
+      "file": "de/ratgeber/babyprotokoll-mit-partner-teilen.html",
+      "titleLength": 59,
+      "descriptionLength": 187
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/clusterfeeding-baby",
+      "file": "de/ratgeber/clusterfeeding-baby.html",
+      "titleLength": 55,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/fuetter-tracker-sinnvoll",
+      "file": "de/ratgeber/fuetter-tracker-sinnvoll.html",
+      "titleLength": 64,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/isst-mein-baby-genug",
+      "file": "de/ratgeber/isst-mein-baby-genug.html",
+      "titleLength": 54,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-sicherheit",
+      "file": "de/ratgeber/milchnahrung-sicherheit.html",
+      "titleLength": 56,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/milchnahrung-wechseln",
+      "file": "de/ratgeber/milchnahrung-wechseln.html",
+      "titleLength": 50,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/muttermilch-aufbewahren",
+      "file": "de/ratgeber/muttermilch-aufbewahren.html",
+      "titleLength": 58,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/paced-bottle-feeding",
+      "file": "de/ratgeber/paced-bottle-feeding.html",
+      "titleLength": 58,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/stillen-und-flasche-kombinieren",
+      "file": "de/ratgeber/stillen-und-flasche-kombinieren.html",
+      "titleLength": 54,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/stuhlfarbe-baby",
+      "file": "de/ratgeber/stuhlfarbe-baby.html",
+      "titleLength": 57,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/vitamin-d-baby",
+      "file": "de/ratgeber/vitamin-d-baby.html",
+      "titleLength": 56,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/was-notieren-erste-wochen-neugeborenes",
+      "file": "de/ratgeber/was-notieren-erste-wochen-neugeborenes.html",
+      "titleLength": 85,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/was-zum-kinderarzt-mitbringen",
+      "file": "de/ratgeber/was-zum-kinderarzt-mitbringen.html",
+      "titleLength": 53,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wasser-fuer-babys",
+      "file": "de/ratgeber/wasser-fuer-babys.html",
+      "titleLength": 48,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/who-perzentilen-baby",
+      "file": "de/ratgeber/who-perzentilen-baby.html",
+      "titleLength": 47,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-genau-ist-flowcast",
+      "file": "de/ratgeber/wie-genau-ist-flowcast.html",
+      "titleLength": 57,
+      "descriptionLength": 183
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-lange-stillen",
+      "file": "de/ratgeber/wie-lange-stillen.html",
+      "titleLength": 51,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-abpumpen",
+      "file": "de/ratgeber/wie-oft-abpumpen.html",
+      "titleLength": 56,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-oft-trinken-neugeborene",
+      "file": "de/ratgeber/wie-oft-trinken-neugeborene.html",
+      "titleLength": 55,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viel-milchnahrung-nach-alter",
+      "file": "de/ratgeber/wie-viel-milchnahrung-nach-alter.html",
+      "titleLength": 63,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viel-schlafen-babys",
+      "file": "de/ratgeber/wie-viel-schlafen-babys.html",
+      "titleLength": 55,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/wie-viele-windeln-neugeborenes",
+      "file": "de/ratgeber/wie-viele-windeln-neugeborenes.html",
+      "titleLength": 61,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/ratgeber/windeln-erfassen-warum",
+      "file": "de/ratgeber/windeln-erfassen-warum.html",
+      "titleLength": 54,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/de/abpump-tracker",
+      "file": "de/abpump-tracker.html",
+      "titleLength": 54,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-bericht",
+      "file": "de/baby-bericht.html",
+      "titleLength": 54,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-gesundheit-tracker",
+      "file": "de/baby-gesundheit-tracker.html",
+      "titleLength": 53,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/de/baby-schlaf-tracker",
+      "file": "de/baby-schlaf-tracker.html",
+      "titleLength": 54,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/de/babyprotokoll-teilen",
+      "file": "de/babyprotokoll-teilen.html",
+      "titleLength": 48,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/de/beikost-allergene-tracker",
+      "file": "de/beikost-allergene-tracker.html",
+      "titleLength": 47,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flaschen-countdown",
+      "file": "de/flaschen-countdown.html",
+      "titleLength": 68,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flaschennahrung-tracker",
+      "file": "de/flaschennahrung-tracker.html",
+      "titleLength": 50,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/flowcast",
+      "file": "de/flowcast.html",
+      "titleLength": 68,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/de/fragen-und-antworten",
+      "file": "de/fragen-und-antworten.html",
+      "titleLength": 59,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/de/fuer-fachkraefte",
+      "file": "de/fuer-fachkraefte.html",
+      "titleLength": 48,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/de/kostenloser-baby-tracker",
+      "file": "de/kostenloser-baby-tracker.html",
+      "titleLength": 62,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/de/neugeborenen-tracker",
+      "file": "de/neugeborenen-tracker.html",
+      "titleLength": 55,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/de/roadmap",
+      "file": "de/roadmap.html",
+      "titleLength": 18,
+      "descriptionLength": 116
+    },
+    {
+      "url": "https://tryfeedflow.app/de/still-tracker",
+      "file": "de/still-tracker.html",
+      "titleLength": 55,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/de/stillen-und-flasche-kombinieren",
+      "file": "de/stillen-und-flasche-kombinieren.html",
+      "titleLength": 57,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/de/trinkprotokoll-zum-ausdrucken",
+      "file": "de/trinkprotokoll-zum-ausdrucken.html",
+      "titleLength": 61,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich",
+      "file": "de/vergleich.html",
+      "titleLength": 55,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/baby-daybook",
+      "file": "de/vergleich/baby-daybook.html",
+      "titleLength": 52,
+      "descriptionLength": 176
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/baby-tracker-nighp",
+      "file": "de/vergleich/baby-tracker-nighp.html",
+      "titleLength": 57,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/glow-baby",
+      "file": "de/vergleich/glow-baby.html",
+      "titleLength": 46,
+      "descriptionLength": 178
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/huckleberry",
+      "file": "de/vergleich/huckleberry.html",
+      "titleLength": 62,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/nara-baby",
+      "file": "de/vergleich/nara-baby.html",
+      "titleLength": 46,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vergleich/sprout-baby",
+      "file": "de/vergleich/sprout-baby.html",
+      "titleLength": 50,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/de/vitamin-d-tracker",
+      "file": "de/vitamin-d-tracker.html",
+      "titleLength": 60,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/de/wachstum-entwicklung",
+      "file": "de/wachstum-entwicklung.html",
+      "titleLength": 53,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/de/windel-tracker",
+      "file": "de/windel-tracker.html",
+      "titleLength": 57,
+      "descriptionLength": 156
     },
     {
       "url": "https://tryfeedflow.app/es",
@@ -388,10 +2038,40 @@
       "descriptionLength": 146
     },
     {
+      "url": "https://tryfeedflow.app/es/guias/bebe-regurgita-o-reflujo",
+      "file": "es/guias/bebe-regurgita-o-reflujo.html",
+      "titleLength": 82,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cada-cuanto-extraerse-leche",
+      "file": "es/guias/cada-cuanto-extraerse-leche.html",
+      "titleLength": 81,
+      "descriptionLength": 150
+    },
+    {
       "url": "https://tryfeedflow.app/es/guias/cambiar-de-formula",
       "file": "es/guias/cambiar-de-formula.html",
       "titleLength": 58,
       "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/color-de-la-caca-del-bebe",
+      "file": "es/guias/color-de-la-caca-del-bebe.html",
+      "titleLength": 61,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/compartir-el-registro-del-bebe-con-tu-pareja",
+      "file": "es/guias/compartir-el-registro-del-bebe-con-tu-pareja.html",
+      "titleLength": 72,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/conviene-registrar-el-sueno-del-bebe",
+      "file": "es/guias/conviene-registrar-el-sueno-del-bebe.html",
+      "titleLength": 74,
+      "descriptionLength": 178
     },
     {
       "url": "https://tryfeedflow.app/es/guias/cuando-empezar-alimentos-solidos",
@@ -406,10 +2086,40 @@
       "descriptionLength": 157
     },
     {
+      "url": "https://tryfeedflow.app/es/guias/cuantas-horas-duermen-los-bebes",
+      "file": "es/guias/cuantas-horas-duermen-los-bebes.html",
+      "titleLength": 53,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cuanto-debe-mamar-un-bebe",
+      "file": "es/guias/cuanto-debe-mamar-un-bebe.html",
+      "titleLength": 61,
+      "descriptionLength": 180
+    },
+    {
       "url": "https://tryfeedflow.app/es/guias/cuanto-dura-la-leche-materna",
       "file": "es/guias/cuanto-dura-la-leche-materna.html",
       "titleLength": 49,
       "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/cuantos-panales-mojados-y-sucios",
+      "file": "es/guias/cuantos-panales-mojados-y-sucios.html",
+      "titleLength": 65,
+      "descriptionLength": 193
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer",
+      "file": "es/guias/despertar-a-un-bebe-dormido-para-darle-de-comer.html",
+      "titleLength": 69,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/diario-de-reacciones-a-alergenos",
+      "file": "es/guias/diario-de-reacciones-a-alergenos.html",
+      "titleLength": 65,
+      "descriptionLength": 143
     },
     {
       "url": "https://tryfeedflow.app/es/guias/horario-de-alimentacion-del-recien-nacido",
@@ -420,8 +2130,8 @@
     {
       "url": "https://tryfeedflow.app/es/guias/introducir-alergenos",
       "file": "es/guias/introducir-alergenos.html",
-      "titleLength": 54,
-      "descriptionLength": 153
+      "titleLength": 59,
+      "descriptionLength": 158
     },
     {
       "url": "https://tryfeedflow.app/es/guias/lactancia-mixta",
@@ -436,46 +2146,142 @@
       "descriptionLength": 154
     },
     {
+      "url": "https://tryfeedflow.app/es/guias/necesito-una-app-para-registrar-tomas",
+      "file": "es/guias/necesito-una-app-para-registrar-tomas.html",
+      "titleLength": 86,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/percentiles-de-crecimiento-de-la-oms",
+      "file": "es/guias/percentiles-de-crecimiento-de-la-oms.html",
+      "titleLength": 79,
+      "descriptionLength": 185
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/por-que-registrar-los-panales-del-bebe",
+      "file": "es/guias/por-que-registrar-los-panales-del-bebe.html",
+      "titleLength": 88,
+      "descriptionLength": 177
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/que-llevar-a-la-cita-con-el-pediatra",
+      "file": "es/guias/que-llevar-a-la-cita-con-el-pediatra.html",
+      "titleLength": 57,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/que-registrar-del-recien-nacido-primeras-semanas",
+      "file": "es/guias/que-registrar-del-recien-nacido-primeras-semanas.html",
+      "titleLength": 80,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/que-tan-precisa-es-flowcast",
+      "file": "es/guias/que-tan-precisa-es-flowcast.html",
+      "titleLength": 86,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/registrar-al-bebe-sin-ansiedad",
+      "file": "es/guias/registrar-al-bebe-sin-ansiedad.html",
+      "titleLength": 49,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/seguridad-de-la-formula",
+      "file": "es/guias/seguridad-de-la-formula.html",
+      "titleLength": 77,
+      "descriptionLength": 186
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/tomas-en-racimo",
+      "file": "es/guias/tomas-en-racimo.html",
+      "titleLength": 54,
+      "descriptionLength": 182
+    },
+    {
+      "url": "https://tryfeedflow.app/es/guias/vitamina-d-para-bebes",
+      "file": "es/guias/vitamina-d-para-bebes.html",
+      "titleLength": 66,
+      "descriptionLength": 176
+    },
+    {
       "url": "https://tryfeedflow.app/es/alimentacion-con-formula",
       "file": "es/alimentacion-con-formula.html",
-      "titleLength": 45,
-      "descriptionLength": 155
+      "titleLength": 57,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/es/app-gratis-para-registrar-tomas",
+      "file": "es/app-gratis-para-registrar-tomas.html",
+      "titleLength": 80,
+      "descriptionLength": 208
     },
     {
       "url": "https://tryfeedflow.app/es/comparar",
       "file": "es/comparar.html",
-      "titleLength": 49,
-      "descriptionLength": 159
+      "titleLength": 66,
+      "descriptionLength": 157
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/baby-daybook",
       "file": "es/comparar/baby-daybook.html",
-      "titleLength": 50,
-      "descriptionLength": 153
+      "titleLength": 60,
+      "descriptionLength": 176
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/baby-tracker-nighp",
       "file": "es/comparar/baby-tracker-nighp.html",
-      "titleLength": 46,
-      "descriptionLength": 158
+      "titleLength": 68,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/es/comparar/glow-baby",
+      "file": "es/comparar/glow-baby.html",
+      "titleLength": 54,
+      "descriptionLength": 176
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/huckleberry",
       "file": "es/comparar/huckleberry.html",
-      "titleLength": 49,
-      "descriptionLength": 150
+      "titleLength": 58,
+      "descriptionLength": 191
     },
     {
       "url": "https://tryfeedflow.app/es/comparar/nara-baby",
       "file": "es/comparar/nara-baby.html",
-      "titleLength": 47,
-      "descriptionLength": 135
+      "titleLength": 54,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/es/comparar/sprout-baby",
+      "file": "es/comparar/sprout-baby.html",
+      "titleLength": 58,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/es/compartir-registro-de-tomas",
+      "file": "es/compartir-registro-de-tomas.html",
+      "titleLength": 50,
+      "descriptionLength": 168
     },
     {
       "url": "https://tryfeedflow.app/es/crecimiento-y-desarrollo",
       "file": "es/crecimiento-y-desarrollo.html",
-      "titleLength": 51,
-      "descriptionLength": 156
+      "titleLength": 56,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/es/cuenta-regresiva-del-biberon",
+      "file": "es/cuenta-regresiva-del-biberon.html",
+      "titleLength": 69,
+      "descriptionLength": 182
+    },
+    {
+      "url": "https://tryfeedflow.app/es/flowcast",
+      "file": "es/flowcast.html",
+      "titleLength": 78,
+      "descriptionLength": 162
     },
     {
       "url": "https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe",
@@ -492,38 +2298,434 @@
     {
       "url": "https://tryfeedflow.app/es/informe-del-bebe",
       "file": "es/informe-del-bebe.html",
-      "titleLength": 44,
+      "titleLength": 45,
       "descriptionLength": 164
     },
     {
-      "url": "https://tryfeedflow.app/es/lactancia-y-extraccion",
-      "file": "es/lactancia-y-extraccion.html",
-      "titleLength": 51,
-      "descriptionLength": 160
+      "url": "https://tryfeedflow.app/es/novedades-y-proximamente",
+      "file": "es/novedades-y-proximamente.html",
+      "titleLength": 22,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/es/para-profesionales",
+      "file": "es/para-profesionales.html",
+      "titleLength": 48,
+      "descriptionLength": 159
     },
     {
       "url": "https://tryfeedflow.app/es/preguntas-frecuentes",
       "file": "es/preguntas-frecuentes.html",
-      "titleLength": 62,
-      "descriptionLength": 160
+      "titleLength": 72,
+      "descriptionLength": 188
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-extraccion",
+      "file": "es/registro-de-extraccion.html",
+      "titleLength": 52,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-lactancia",
+      "file": "es/registro-de-lactancia.html",
+      "titleLength": 58,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-lactancia-mixta",
+      "file": "es/registro-de-lactancia-mixta.html",
+      "titleLength": 63,
+      "descriptionLength": 192
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-panales",
+      "file": "es/registro-de-panales.html",
+      "titleLength": 59,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-de-tomas-para-imprimir",
+      "file": "es/registro-de-tomas-para-imprimir.html",
+      "titleLength": 75,
+      "descriptionLength": 199
+    },
+    {
+      "url": "https://tryfeedflow.app/es/registro-del-recien-nacido",
+      "file": "es/registro-del-recien-nacido.html",
+      "titleLength": 53,
+      "descriptionLength": 141
     },
     {
       "url": "https://tryfeedflow.app/es/salud-del-bebe",
       "file": "es/salud-del-bebe.html",
-      "titleLength": 50,
-      "descriptionLength": 160
+      "titleLength": 59,
+      "descriptionLength": 140
     },
     {
       "url": "https://tryfeedflow.app/es/solidos-y-alergenos",
       "file": "es/solidos-y-alergenos.html",
       "titleLength": 52,
-      "descriptionLength": 164
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/es/sueno-del-bebe",
+      "file": "es/sueno-del-bebe.html",
+      "titleLength": 57,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/es/vitamina-d",
+      "file": "es/vitamina-d.html",
+      "titleLength": 51,
+      "descriptionLength": 179
     },
     {
       "url": "https://tryfeedflow.app/fi",
       "file": "fi.html",
       "titleLength": 54,
       "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat",
+      "file": "fi/oppaat.html",
+      "titleLength": 36,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/allergeenien-antaminen-vauvalle",
+      "file": "fi/oppaat/allergeenien-antaminen-vauvalle.html",
+      "titleLength": 64,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/allergia-reaktiopaivakirja",
+      "file": "fi/oppaat/allergia-reaktiopaivakirja.html",
+      "titleLength": 51,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/d-vitamiini-vauvalle",
+      "file": "fi/oppaat/d-vitamiini-vauvalle.html",
+      "titleLength": 57,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/imetys-ja-korvike-yhdessa",
+      "file": "fi/oppaat/imetys-ja-korvike-yhdessa.html",
+      "titleLength": 53,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa",
+      "file": "fi/oppaat/jaa-vauvan-loki-kumppanin-kanssa.html",
+      "titleLength": 52,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-syottoja",
+      "file": "fi/oppaat/kannattaako-seurata-syottoja.html",
+      "titleLength": 62,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kannattaako-seurata-vauvan-unta",
+      "file": "fi/oppaat/kannattaako-seurata-vauvan-unta.html",
+      "titleLength": 53,
+      "descriptionLength": 135
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kiinteiden-aloitus",
+      "file": "fi/oppaat/kiinteiden-aloitus.html",
+      "titleLength": 54,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-turvallisuus",
+      "file": "fi/oppaat/korvikkeen-turvallisuus.html",
+      "titleLength": 62,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/korvikkeen-vaihtaminen",
+      "file": "fi/oppaat/korvikkeen-vaihtaminen.html",
+      "titleLength": 55,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-pitkaan-vauva-imee",
+      "file": "fi/oppaat/kuinka-pitkaan-vauva-imee.html",
+      "titleLength": 54,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-tarkka-flowcast-on",
+      "file": "fi/oppaat/kuinka-tarkka-flowcast-on.html",
+      "titleLength": 67,
+      "descriptionLength": 184
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/kuinka-usein-pumpata",
+      "file": "fi/oppaat/kuinka-usein-pumpata.html",
+      "titleLength": 57,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/miksi-seurata-vauvan-vaippoja",
+      "file": "fi/oppaat/miksi-seurata-vauvan-vaippoja.html",
+      "titleLength": 60,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/milloin-vauva-voi-juoda-vetta",
+      "file": "fi/oppaat/milloin-vauva-voi-juoda-vetta.html",
+      "titleLength": 42,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/mita-ottaa-mukaan-lastenlaakarille",
+      "file": "fi/oppaat/mita-ottaa-mukaan-lastenlaakarille.html",
+      "titleLength": 51,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina",
+      "file": "fi/oppaat/mita-seurata-vastasyntyneen-ensimmaisina-viikkoina.html",
+      "titleLength": 74,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/paljonko-korviketta-vauva-tarvitsee",
+      "file": "fi/oppaat/paljonko-korviketta-vauva-tarvitsee.html",
+      "titleLength": 59,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/paljonko-vauva-nukkuu",
+      "file": "fi/oppaat/paljonko-vauva-nukkuu.html",
+      "titleLength": 59,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan",
+      "file": "fi/oppaat/pitaako-nukkuva-vauva-herattaa-syomaan.html",
+      "titleLength": 51,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/pullonsyotto-vauvan-tahtiin",
+      "file": "fi/oppaat/pullonsyotto-vauvan-tahtiin.html",
+      "titleLength": 64,
+      "descriptionLength": 177
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/rintamaidon-sailytys",
+      "file": "fi/oppaat/rintamaidon-sailytys.html",
+      "titleLength": 52,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/syokoo-vauva-tarpeeksi",
+      "file": "fi/oppaat/syokoo-vauva-tarpeeksi.html",
+      "titleLength": 66,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/tihea-imetys-vauva",
+      "file": "fi/oppaat/tihea-imetys-vauva.html",
+      "titleLength": 56,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-syottovali",
+      "file": "fi/oppaat/vastasyntyneen-syottovali.html",
+      "titleLength": 61,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vastasyntyneen-vaippojen-maara",
+      "file": "fi/oppaat/vastasyntyneen-vaippojen-maara.html",
+      "titleLength": 55,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauva-pulauttelee-refluksi",
+      "file": "fi/oppaat/vauva-pulauttelee-refluksi.html",
+      "titleLength": 68,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauvan-kakan-vari",
+      "file": "fi/oppaat/vauvan-kakan-vari.html",
+      "titleLength": 65,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/vauvan-seuranta-ilman-ahdistusta",
+      "file": "fi/oppaat/vauvan-seuranta-ilman-ahdistusta.html",
+      "titleLength": 44,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/oppaat/who-kasvukayrat-persentiilit",
+      "file": "fi/oppaat/who-kasvukayrat-persentiilit.html",
+      "titleLength": 52,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/ammattilaisille",
+      "file": "fi/ammattilaisille.html",
+      "titleLength": 47,
+      "descriptionLength": 178
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/d-vitamiini-seuranta",
+      "file": "fi/d-vitamiini-seuranta.html",
+      "titleLength": 56,
+      "descriptionLength": 133
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/flowcast",
+      "file": "fi/flowcast.html",
+      "titleLength": 67,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/ilmainen-vauvan-syottoseuranta",
+      "file": "fi/ilmainen-vauvan-syottoseuranta.html",
+      "titleLength": 66,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/imetys-ja-pumppaus",
+      "file": "fi/imetys-ja-pumppaus.html",
+      "titleLength": 66,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa",
+      "file": "fi/jaa-syottoloki-kumppanin-kanssa.html",
+      "titleLength": 66,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/kasvu-ja-kehitys",
+      "file": "fi/kasvu-ja-kehitys.html",
+      "titleLength": 47,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/kiinteat-ja-allergeenit",
+      "file": "fi/kiinteat-ja-allergeenit.html",
+      "titleLength": 60,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/korvikeruokinta",
+      "file": "fi/korvikeruokinta.html",
+      "titleLength": 67,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/pullon-ajastin",
+      "file": "fi/pullon-ajastin.html",
+      "titleLength": 57,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/tiekartta",
+      "file": "fi/tiekartta.html",
+      "titleLength": 24,
+      "descriptionLength": 123
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/tulostettava-syottoloki",
+      "file": "fi/tulostettava-syottoloki.html",
+      "titleLength": 65,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/unenseuranta",
+      "file": "fi/unenseuranta.html",
+      "titleLength": 69,
+      "descriptionLength": 138
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/usein-kysytyt-kysymykset",
+      "file": "fi/usein-kysytyt-kysymykset.html",
+      "titleLength": 66,
+      "descriptionLength": 182
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vaippaseuranta",
+      "file": "fi/vaippaseuranta.html",
+      "titleLength": 74,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vastasyntynyt-seuranta",
+      "file": "fi/vastasyntynyt-seuranta.html",
+      "titleLength": 56,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vauvan-terveys",
+      "file": "fi/vauvan-terveys.html",
+      "titleLength": 57,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vauvaraportti",
+      "file": "fi/vauvaraportti.html",
+      "titleLength": 47,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu",
+      "file": "fi/vertailu.html",
+      "titleLength": 60,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/baby-daybook",
+      "file": "fi/vertailu/baby-daybook.html",
+      "titleLength": 51,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/baby-tracker-nighp",
+      "file": "fi/vertailu/baby-tracker-nighp.html",
+      "titleLength": 56,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/glow-baby",
+      "file": "fi/vertailu/glow-baby.html",
+      "titleLength": 45,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/huckleberry",
+      "file": "fi/vertailu/huckleberry.html",
+      "titleLength": 60,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/nara-baby",
+      "file": "fi/vertailu/nara-baby.html",
+      "titleLength": 45,
+      "descriptionLength": 133
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/vertailu/sprout-baby",
+      "file": "fi/vertailu/sprout-baby.html",
+      "titleLength": 49,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/fi/yhdistelmaruokinta",
+      "file": "fi/yhdistelmaruokinta.html",
+      "titleLength": 59,
+      "descriptionLength": 141
     },
     {
       "url": "https://tryfeedflow.app/fr",
@@ -538,10 +2740,706 @@
       "descriptionLength": 223
     },
     {
+      "url": "https://tryfeedflow.app/fr/guides",
+      "file": "fr/guides.html",
+      "titleLength": 42,
+      "descriptionLength": 181
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/allaitement-mixte",
+      "file": "fr/guides/allaitement-mixte.html",
+      "titleLength": 63,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/biberon-a-rythme-adapte",
+      "file": "fr/guides/biberon-a-rythme-adapte.html",
+      "titleLength": 53,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/changer-de-lait-infantile",
+      "file": "fr/guides/changer-de-lait-infantile.html",
+      "titleLength": 49,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/conservation-du-lait-maternel",
+      "file": "fr/guides/conservation-du-lait-maternel.html",
+      "titleLength": 64,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/couches-mouillees-et-sales-nouveau-ne",
+      "file": "fr/guides/couches-mouillees-et-sales-nouveau-ne.html",
+      "titleLength": 70,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/couleur-des-selles-de-bebe",
+      "file": "fr/guides/couleur-des-selles-de-bebe.html",
+      "titleLength": 64,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/debuter-la-diversification",
+      "file": "fr/guides/debuter-la-diversification.html",
+      "titleLength": 52,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/duree-tetee-nouveau-ne",
+      "file": "fr/guides/duree-tetee-nouveau-ne.html",
+      "titleLength": 58,
+      "descriptionLength": 178
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/eau-pour-bebe",
+      "file": "fr/guides/eau-pour-bebe.html",
+      "titleLength": 62,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/faut-il-suivre-le-sommeil-de-bebe",
+      "file": "fr/guides/faut-il-suivre-le-sommeil-de-bebe.html",
+      "titleLength": 72,
+      "descriptionLength": 186
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/faut-il-un-suivi-des-repas",
+      "file": "fr/guides/faut-il-un-suivi-des-repas.html",
+      "titleLength": 83,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/frequence-tirage-lait",
+      "file": "fr/guides/frequence-tirage-lait.html",
+      "titleLength": 63,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/heures-de-sommeil-bebe",
+      "file": "fr/guides/heures-de-sommeil-bebe.html",
+      "titleLength": 61,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/introduire-les-allergenes",
+      "file": "fr/guides/introduire-les-allergenes.html",
+      "titleLength": 59,
+      "descriptionLength": 180
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/journal-reactions-allergiques",
+      "file": "fr/guides/journal-reactions-allergiques.html",
+      "titleLength": 68,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/mon-bebe-mange-t-il-assez",
+      "file": "fr/guides/mon-bebe-mange-t-il-assez.html",
+      "titleLength": 60,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/partager-le-journal-de-bebe-avec-son-partenaire",
+      "file": "fr/guides/partager-le-journal-de-bebe-avec-son-partenaire.html",
+      "titleLength": 80,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/percentiles-croissance-oms",
+      "file": "fr/guides/percentiles-croissance-oms.html",
+      "titleLength": 67,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/pourquoi-noter-les-couches-de-bebe",
+      "file": "fr/guides/pourquoi-noter-les-couches-de-bebe.html",
+      "titleLength": 90,
+      "descriptionLength": 195
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/precision-flowcast",
+      "file": "fr/guides/precision-flowcast.html",
+      "titleLength": 49,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/quantite-de-lait-infantile-par-age",
+      "file": "fr/guides/quantite-de-lait-infantile-par-age.html",
+      "titleLength": 68,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne",
+      "file": "fr/guides/que-noter-les-premieres-semaines-du-nouveau-ne.html",
+      "titleLength": 83,
+      "descriptionLength": 184
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/quoi-apporter-au-rendez-vous-chez-le-pediatre",
+      "file": "fr/guides/quoi-apporter-au-rendez-vous-chez-le-pediatre.html",
+      "titleLength": 63,
+      "descriptionLength": 184
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe",
+      "file": "fr/guides/regurgitations-et-reflux-du-bebe.html",
+      "titleLength": 62,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/reveiller-bebe-endormi-pour-manger",
+      "file": "fr/guides/reveiller-bebe-endormi-pour-manger.html",
+      "titleLength": 59,
+      "descriptionLength": 181
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/rythme-repas-nouveau-ne",
+      "file": "fr/guides/rythme-repas-nouveau-ne.html",
+      "titleLength": 58,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/securite-lait-infantile",
+      "file": "fr/guides/securite-lait-infantile.html",
+      "titleLength": 64,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/suivre-bebe-sans-angoisse",
+      "file": "fr/guides/suivre-bebe-sans-angoisse.html",
+      "titleLength": 43,
+      "descriptionLength": 184
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/tetees-groupees",
+      "file": "fr/guides/tetees-groupees.html",
+      "titleLength": 74,
+      "descriptionLength": 190
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/guides/vitamine-d-bebe",
+      "file": "fr/guides/vitamine-d-bebe.html",
+      "titleLength": 65,
+      "descriptionLength": 197
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/alimentation-au-lait-infantile",
+      "file": "fr/alimentation-au-lait-infantile.html",
+      "titleLength": 48,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/allaitement-mixte",
+      "file": "fr/allaitement-mixte.html",
+      "titleLength": 60,
+      "descriptionLength": 182
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer",
+      "file": "fr/comparer.html",
+      "titleLength": 66,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/baby-daybook",
+      "file": "fr/comparer/baby-daybook.html",
+      "titleLength": 66,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/baby-tracker-nighp",
+      "file": "fr/comparer/baby-tracker-nighp.html",
+      "titleLength": 66,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/glow-baby",
+      "file": "fr/comparer/glow-baby.html",
+      "titleLength": 60,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/huckleberry",
+      "file": "fr/comparer/huckleberry.html",
+      "titleLength": 64,
+      "descriptionLength": 190
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/nara-baby",
+      "file": "fr/comparer/nara-baby.html",
+      "titleLength": 60,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/comparer/sprout-baby",
+      "file": "fr/comparer/sprout-baby.html",
+      "titleLength": 64,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/compte-a-rebours-biberon",
+      "file": "fr/compte-a-rebours-biberon.html",
+      "titleLength": 71,
+      "descriptionLength": 188
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
+      "file": "fr/croissance-et-developpement.html",
+      "titleLength": 57,
+      "descriptionLength": 137
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/feuille-de-route",
+      "file": "fr/feuille-de-route.html",
+      "titleLength": 23,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/flowcast",
+      "file": "fr/flowcast.html",
+      "titleLength": 64,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/journal-repas-imprimable",
+      "file": "fr/journal-repas-imprimable.html",
+      "titleLength": 60,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/partager-le-suivi-des-repas",
+      "file": "fr/partager-le-suivi-des-repas.html",
+      "titleLength": 52,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/pour-les-professionnels",
+      "file": "fr/pour-les-professionnels.html",
+      "titleLength": 53,
+      "descriptionLength": 181
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/questions",
+      "file": "fr/questions.html",
+      "titleLength": 69,
+      "descriptionLength": 180
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/rapport-de-bebe",
+      "file": "fr/rapport-de-bebe.html",
+      "titleLength": 45,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/sante-de-bebe",
+      "file": "fr/sante-de-bebe.html",
+      "titleLength": 60,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/solides-et-allergenes",
+      "file": "fr/solides-et-allergenes.html",
+      "titleLength": 57,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-de-l-allaitement",
+      "file": "fr/suivi-de-l-allaitement.html",
+      "titleLength": 57,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-des-couches",
+      "file": "fr/suivi-des-couches.html",
+      "titleLength": 51,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-du-nouveau-ne",
+      "file": "fr/suivi-du-nouveau-ne.html",
+      "titleLength": 47,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-du-sommeil",
+      "file": "fr/suivi-du-sommeil.html",
+      "titleLength": 55,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-du-tirage",
+      "file": "fr/suivi-du-tirage.html",
+      "titleLength": 51,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/suivi-repas-bebe-gratuit",
+      "file": "fr/suivi-repas-bebe-gratuit.html",
+      "titleLength": 65,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/fr/vitamine-d",
+      "file": "fr/vitamine-d.html",
+      "titleLength": 62,
+      "descriptionLength": 177
+    },
+    {
       "url": "https://tryfeedflow.app/it",
       "file": "it.html",
       "titleLength": 60,
       "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide",
+      "file": "it/guide.html",
+      "titleLength": 47,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/acqua-per-neonati",
+      "file": "it/guide/acqua-per-neonati.html",
+      "titleLength": 48,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/allattamento-misto-latte-artificiale",
+      "file": "it/guide/allattamento-misto-latte-artificiale.html",
+      "titleLength": 59,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/biberon-a-ritmo-del-bambino",
+      "file": "it/guide/biberon-a-ritmo-del-bambino.html",
+      "titleLength": 64,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cambiare-latte-artificiale",
+      "file": "it/guide/cambiare-latte-artificiale.html",
+      "titleLength": 56,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cluster-feeding-poppate-ravvicinate",
+      "file": "it/guide/cluster-feeding-poppate-ravvicinate.html",
+      "titleLength": 54,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/colore-cacca-neonato",
+      "file": "it/guide/colore-cacca-neonato.html",
+      "titleLength": 58,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/condividere-il-diario-del-bambino",
+      "file": "it/guide/condividere-il-diario-del-bambino.html",
+      "titleLength": 67,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/conservazione-latte-materno",
+      "file": "it/guide/conservazione-latte-materno.html",
+      "titleLength": 52,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cosa-portare-alla-visita-dal-pediatra",
+      "file": "it/guide/cosa-portare-alla-visita-dal-pediatra.html",
+      "titleLength": 53,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/cosa-registrare-prime-settimane-neonato",
+      "file": "it/guide/cosa-registrare-prime-settimane-neonato.html",
+      "titleLength": 66,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/diario-allergeni-reazioni",
+      "file": "it/guide/diario-allergeni-reazioni.html",
+      "titleLength": 57,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/il-mio-bambino-mangia-abbastanza",
+      "file": "it/guide/il-mio-bambino-mangia-abbastanza.html",
+      "titleLength": 53,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/introdurre-allergeni-neonato",
+      "file": "it/guide/introdurre-allergeni-neonato.html",
+      "titleLength": 60,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/monitorare-il-bambino-senza-ansia",
+      "file": "it/guide/monitorare-il-bambino-senza-ansia.html",
+      "titleLength": 57,
+      "descriptionLength": 201
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/ogni-quanto-tirare-il-latte",
+      "file": "it/guide/ogni-quanto-tirare-il-latte.html",
+      "titleLength": 55,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/percentili-crescita-oms",
+      "file": "it/guide/percentili-crescita-oms.html",
+      "titleLength": 60,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/perche-registrare-i-pannolini",
+      "file": "it/guide/perche-registrare-i-pannolini.html",
+      "titleLength": 60,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quando-iniziare-lo-svezzamento",
+      "file": "it/guide/quando-iniziare-lo-svezzamento.html",
+      "titleLength": 52,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanti-pannolini-bagnati-e-sporchi",
+      "file": "it/guide/quanti-pannolini-bagnati-e-sporchi.html",
+      "titleLength": 61,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-deve-durare-una-poppata-al-seno",
+      "file": "it/guide/quanto-deve-durare-una-poppata-al-seno.html",
+      "titleLength": 52,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-dormono-i-neonati",
+      "file": "it/guide/quanto-dormono-i-neonati.html",
+      "titleLength": 58,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-e-accurato-flowcast",
+      "file": "it/guide/quanto-e-accurato-flowcast.html",
+      "titleLength": 63,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-latte-artificiale-per-eta",
+      "file": "it/guide/quanto-latte-artificiale-per-eta.html",
+      "titleLength": 60,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/quanto-spesso-mangia-un-neonato",
+      "file": "it/guide/quanto-spesso-mangia-un-neonato.html",
+      "titleLength": 59,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/registrare-il-sonno-del-neonato",
+      "file": "it/guide/registrare-il-sonno-del-neonato.html",
+      "titleLength": 65,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/rigurgito-neonato-o-reflusso",
+      "file": "it/guide/rigurgito-neonato-o-reflusso.html",
+      "titleLength": 63,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/serve-un-tracker-delle-poppate",
+      "file": "it/guide/serve-un-tracker-delle-poppate.html",
+      "titleLength": 59,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale",
+      "file": "it/guide/sicurezza-latte-artificiale.html",
+      "titleLength": 68,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/svegliare-neonato-che-dorme-per-poppata",
+      "file": "it/guide/svegliare-neonato-che-dorme-per-poppata.html",
+      "titleLength": 58,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/it/guide/vitamina-d-neonati",
+      "file": "it/guide/vitamina-d-neonati.html",
+      "titleLength": 58,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/it/alimentazione-latte-artificiale",
+      "file": "it/alimentazione-latte-artificiale.html",
+      "titleLength": 44,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/it/allattamento-estrazione-latte",
+      "file": "it/allattamento-estrazione-latte.html",
+      "titleLength": 48,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/it/allattamento-misto",
+      "file": "it/allattamento-misto.html",
+      "titleLength": 61,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/it/app-poppate-neonato-gratis",
+      "file": "it/app-poppate-neonato-gratis.html",
+      "titleLength": 69,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/it/condividere-diario-poppate",
+      "file": "it/condividere-diario-poppate.html",
+      "titleLength": 49,
+      "descriptionLength": 140
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto",
+      "file": "it/confronto.html",
+      "titleLength": 55,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/baby-daybook",
+      "file": "it/confronto/baby-daybook.html",
+      "titleLength": 53,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/baby-tracker-nighp",
+      "file": "it/confronto/baby-tracker-nighp.html",
+      "titleLength": 65,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/glow-baby",
+      "file": "it/confronto/glow-baby.html",
+      "titleLength": 47,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/huckleberry",
+      "file": "it/confronto/huckleberry.html",
+      "titleLength": 63,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/nara-baby",
+      "file": "it/confronto/nara-baby.html",
+      "titleLength": 47,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/it/confronto/sprout-baby",
+      "file": "it/confronto/sprout-baby.html",
+      "titleLength": 51,
+      "descriptionLength": 180
+    },
+    {
+      "url": "https://tryfeedflow.app/it/conto-alla-rovescia-biberon",
+      "file": "it/conto-alla-rovescia-biberon.html",
+      "titleLength": 51,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/it/crescita-sviluppo",
+      "file": "it/crescita-sviluppo.html",
+      "titleLength": 55,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/it/diario-poppate-stampabile",
+      "file": "it/diario-poppate-stampabile.html",
+      "titleLength": 62,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/it/domande-frequenti",
+      "file": "it/domande-frequenti.html",
+      "titleLength": 61,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/it/flowcast",
+      "file": "it/flowcast.html",
+      "titleLength": 55,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/it/neonato-poppate-pannolini-sonno",
+      "file": "it/neonato-poppate-pannolini-sonno.html",
+      "titleLength": 44,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/it/per-professionisti",
+      "file": "it/per-professionisti.html",
+      "titleLength": 59,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/it/registro-del-sonno",
+      "file": "it/registro-del-sonno.html",
+      "titleLength": 48,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/it/report-del-bambino",
+      "file": "it/report-del-bambino.html",
+      "titleLength": 47,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/it/roadmap",
+      "file": "it/roadmap.html",
+      "titleLength": 19,
+      "descriptionLength": 137
+    },
+    {
+      "url": "https://tryfeedflow.app/it/salute-del-bambino",
+      "file": "it/salute-del-bambino.html",
+      "titleLength": 46,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/it/solidi-e-allergeni",
+      "file": "it/solidi-e-allergeni.html",
+      "titleLength": 48,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/it/tracker-pannolini",
+      "file": "it/tracker-pannolini.html",
+      "titleLength": 44,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/it/tracker-tiralatte",
+      "file": "it/tracker-tiralatte.html",
+      "titleLength": 52,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/it/tracker-vitamina-d",
+      "file": "it/tracker-vitamina-d.html",
+      "titleLength": 60,
+      "descriptionLength": 156
     },
     {
       "url": "https://tryfeedflow.app/nl",
@@ -550,16 +3448,1114 @@
       "descriptionLength": 151
     },
     {
+      "url": "https://tryfeedflow.app/nl/gidsen",
+      "file": "nl/gidsen.html",
+      "titleLength": 46,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/allergenen-introduceren",
+      "file": "nl/gidsen/allergenen-introduceren.html",
+      "titleLength": 58,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/allergie-reactiedagboek",
+      "file": "nl/gidsen/allergie-reactiedagboek.html",
+      "titleLength": 57,
+      "descriptionLength": 171
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-bijhouden-zonder-stress",
+      "file": "nl/gidsen/baby-bijhouden-zonder-stress.html",
+      "titleLength": 42,
+      "descriptionLength": 177
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-spuugt-of-reflux",
+      "file": "nl/gidsen/baby-spuugt-of-reflux.html",
+      "titleLength": 66,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/baby-wakker-maken-voor-voeding",
+      "file": "nl/gidsen/baby-wakker-maken-voor-voeding.html",
+      "titleLength": 68,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/babylogboek-delen-met-partner",
+      "file": "nl/gidsen/babylogboek-delen-met-partner.html",
+      "titleLength": 49,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/babypoep-kleuren",
+      "file": "nl/gidsen/babypoep-kleuren.html",
+      "titleLength": 58,
+      "descriptionLength": 138
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-bewaren",
+      "file": "nl/gidsen/borstvoeding-bewaren.html",
+      "titleLength": 55,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/borstvoeding-en-flesvoeding-combineren",
+      "file": "nl/gidsen/borstvoeding-en-flesvoeding-combineren.html",
+      "titleLength": 50,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/clustervoeden",
+      "file": "nl/gidsen/clustervoeden.html",
+      "titleLength": 53,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/eet-mijn-baby-genoeg",
+      "file": "nl/gidsen/eet-mijn-baby-genoeg.html",
+      "titleLength": 57,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/flesvoeden-op-tempo",
+      "file": "nl/gidsen/flesvoeden-op-tempo.html",
+      "titleLength": 58,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst",
+      "file": "nl/gidsen/hoe-lang-moet-een-baby-drinken-aan-de-borst.html",
+      "titleLength": 59,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-nauwkeurig-is-flowcast",
+      "file": "nl/gidsen/hoe-nauwkeurig-is-flowcast.html",
+      "titleLength": 74,
+      "descriptionLength": 190
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-kolven",
+      "file": "nl/gidsen/hoe-vaak-kolven.html",
+      "titleLength": 51,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoe-vaak-pasgeborene-voeding",
+      "file": "nl/gidsen/hoe-vaak-pasgeborene-voeding.html",
+      "titleLength": 64,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoeveel-flesvoeding-per-leeftijd",
+      "file": "nl/gidsen/hoeveel-flesvoeding-per-leeftijd.html",
+      "titleLength": 66,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/hoeveel-uur-slaapt-een-baby",
+      "file": "nl/gidsen/hoeveel-uur-slaapt-een-baby.html",
+      "titleLength": 57,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/natte-en-vieze-luiers-baby",
+      "file": "nl/gidsen/natte-en-vieze-luiers-baby.html",
+      "titleLength": 65,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/overstappen-op-andere-flesvoeding",
+      "file": "nl/gidsen/overstappen-op-andere-flesvoeding.html",
+      "titleLength": 67,
+      "descriptionLength": 179
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/slaap-baby-bijhouden",
+      "file": "nl/gidsen/slaap-baby-bijhouden.html",
+      "titleLength": 65,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/veilige-flesvoeding",
+      "file": "nl/gidsen/veilige-flesvoeding.html",
+      "titleLength": 77,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/vitamine-d-baby-bijhouden",
+      "file": "nl/gidsen/vitamine-d-baby-bijhouden.html",
+      "titleLength": 62,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/voedingstracker-baby-nodig",
+      "file": "nl/gidsen/voedingstracker-baby-nodig.html",
+      "titleLength": 63,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/waarom-luiers-bijhouden",
+      "file": "nl/gidsen/waarom-luiers-bijhouden.html",
+      "titleLength": 62,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wanneer-starten-met-vaste-voeding",
+      "file": "nl/gidsen/wanneer-starten-met-vaste-voeding.html",
+      "titleLength": 64,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene",
+      "file": "nl/gidsen/wat-bijhouden-eerste-weken-pasgeborene.html",
+      "titleLength": 74,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/wat-meenemen-naar-de-kinderarts",
+      "file": "nl/gidsen/wat-meenemen-naar-de-kinderarts.html",
+      "titleLength": 62,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/water-voor-baby",
+      "file": "nl/gidsen/water-voor-baby.html",
+      "titleLength": 52,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gidsen/who-groeipercentielen-baby",
+      "file": "nl/gidsen/who-groeipercentielen-baby.html",
+      "titleLength": 64,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/baby-gezondheid",
+      "file": "nl/baby-gezondheid.html",
+      "titleLength": 64,
+      "descriptionLength": 171
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/babyrapport",
+      "file": "nl/babyrapport.html",
+      "titleLength": 51,
+      "descriptionLength": 138
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/borstvoeding-kolven",
+      "file": "nl/borstvoeding-kolven.html",
+      "titleLength": 62,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/combinatievoeding-tracker",
+      "file": "nl/combinatievoeding-tracker.html",
+      "titleLength": 57,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flesaftelling",
+      "file": "nl/flesaftelling.html",
+      "titleLength": 61,
+      "descriptionLength": 180
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flesvoeding-bijhouden",
+      "file": "nl/flesvoeding-bijhouden.html",
+      "titleLength": 55,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/flowcast-volgende-voeding",
+      "file": "nl/flowcast-volgende-voeding.html",
+      "titleLength": 63,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/gratis-babytracker-voeding",
+      "file": "nl/gratis-babytracker-voeding.html",
+      "titleLength": 63,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
+      "file": "nl/groei-en-ontwikkeling.html",
+      "titleLength": 58,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/luiertracker",
+      "file": "nl/luiertracker.html",
+      "titleLength": 59,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/pasgeborene-bijhouden",
+      "file": "nl/pasgeborene-bijhouden.html",
+      "titleLength": 53,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/routekaart",
+      "file": "nl/routekaart.html",
+      "titleLength": 18,
+      "descriptionLength": 112
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/slaap-bijhouden",
+      "file": "nl/slaap-bijhouden.html",
+      "titleLength": 68,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vaste-voeding-allergenen",
+      "file": "nl/vaste-voeding-allergenen.html",
+      "titleLength": 59,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/veelgestelde-vragen",
+      "file": "nl/veelgestelde-vragen.html",
+      "titleLength": 64,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken",
+      "file": "nl/vergelijken.html",
+      "titleLength": 56,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/baby-daybook",
+      "file": "nl/vergelijken/baby-daybook.html",
+      "titleLength": 68,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/baby-tracker-nighp",
+      "file": "nl/vergelijken/baby-tracker-nighp.html",
+      "titleLength": 59,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/glow-baby",
+      "file": "nl/vergelijken/glow-baby.html",
+      "titleLength": 62,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/huckleberry",
+      "file": "nl/vergelijken/huckleberry.html",
+      "titleLength": 61,
+      "descriptionLength": 148
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/nara-baby",
+      "file": "nl/vergelijken/nara-baby.html",
+      "titleLength": 62,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vergelijken/sprout-baby",
+      "file": "nl/vergelijken/sprout-baby.html",
+      "titleLength": 66,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/vitamine-d-tracker",
+      "file": "nl/vitamine-d-tracker.html",
+      "titleLength": 59,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voedingslogboek-delen",
+      "file": "nl/voedingslogboek-delen.html",
+      "titleLength": 63,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voedingslogboek-printen",
+      "file": "nl/voedingslogboek-printen.html",
+      "titleLength": 60,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/nl/voor-professionals",
+      "file": "nl/voor-professionals.html",
+      "titleLength": 47,
+      "descriptionLength": 144
+    },
+    {
       "url": "https://tryfeedflow.app/pl",
       "file": "pl.html",
       "titleLength": 60,
       "descriptionLength": 156
     },
     {
+      "url": "https://tryfeedflow.app/pl/poradniki",
+      "file": "pl/poradniki.html",
+      "titleLength": 41,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
+      "file": "pl/poradniki/bezpieczenstwo-mleka-modyfikowanego.html",
+      "titleLength": 63,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/budzic-spiace-dziecko-do-karmienia",
+      "file": "pl/poradniki/budzic-spiace-dziecko-do-karmienia.html",
+      "titleLength": 51,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/centyle-wzrostu-who",
+      "file": "pl/poradniki/centyle-wzrostu-who.html",
+      "titleLength": 64,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/co-zabrac-na-wizyte-u-pediatry",
+      "file": "pl/poradniki/co-zabrac-na-wizyte-u-pediatry.html",
+      "titleLength": 38,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka",
+      "file": "pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka.html",
+      "titleLength": 61,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-dziecko-sie-najada",
+      "file": "pl/poradniki/czy-dziecko-sie-najada.html",
+      "titleLength": 58,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-sledzic-sen-dziecka",
+      "file": "pl/poradniki/czy-sledzic-sen-dziecka.html",
+      "titleLength": 51,
+      "descriptionLength": 135
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/czy-warto-zapisywac-karmienia",
+      "file": "pl/poradniki/czy-warto-zapisywac-karmienia.html",
+      "titleLength": 72,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/dziennik-alergenow-i-reakcji",
+      "file": "pl/poradniki/dziennik-alergenow-i-reakcji.html",
+      "titleLength": 65,
+      "descriptionLength": 159
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku",
+      "file": "pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku.html",
+      "titleLength": 56,
+      "descriptionLength": 168
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-pieluszek-mokrych-i-brudnych",
+      "file": "pl/poradniki/ile-pieluszek-mokrych-i-brudnych.html",
+      "titleLength": 50,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ile-spia-niemowleta",
+      "file": "pl/poradniki/ile-spia-niemowleta.html",
+      "titleLength": 57,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-karmic-noworodka",
+      "file": "pl/poradniki/jak-czesto-karmic-noworodka.html",
+      "titleLength": 59,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-czesto-odciagac-mleko",
+      "file": "pl/poradniki/jak-czesto-odciagac-mleko.html",
+      "titleLength": 50,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-dlugo-karmic-piersia-noworodka",
+      "file": "pl/poradniki/jak-dlugo-karmic-piersia-noworodka.html",
+      "titleLength": 62,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/jak-dokladny-jest-flowcast",
+      "file": "pl/poradniki/jak-dokladny-jest-flowcast.html",
+      "titleLength": 71,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-butelka-w-tempie-dziecka",
+      "file": "pl/poradniki/karmienie-butelka-w-tempie-dziecka.html",
+      "titleLength": 60,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-klastrowe",
+      "file": "pl/poradniki/karmienie-klastrowe.html",
+      "titleLength": 58,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
+      "file": "pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane.html",
+      "titleLength": 58,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/kolor-kupki-niemowlaka",
+      "file": "pl/poradniki/kolor-kupki-niemowlaka.html",
+      "titleLength": 58,
+      "descriptionLength": 144
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/po-co-zapisywac-pieluszki",
+      "file": "pl/poradniki/po-co-zapisywac-pieluszki.html",
+      "titleLength": 59,
+      "descriptionLength": 146
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/przechowywanie-mleka-mamy",
+      "file": "pl/poradniki/przechowywanie-mleka-mamy.html",
+      "titleLength": 56,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/rozszerzanie-diety",
+      "file": "pl/poradniki/rozszerzanie-diety.html",
+      "titleLength": 55,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/ulewanie-i-refluks-u-niemowlat",
+      "file": "pl/poradniki/ulewanie-i-refluks-u-niemowlat.html",
+      "titleLength": 53,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/witamina-d-dla-niemowlat",
+      "file": "pl/poradniki/witamina-d-dla-niemowlat.html",
+      "titleLength": 65,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/woda-dla-niemowlat",
+      "file": "pl/poradniki/woda-dla-niemowlat.html",
+      "titleLength": 44,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/wprowadzanie-alergenow",
+      "file": "pl/poradniki/wprowadzanie-alergenow.html",
+      "titleLength": 59,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/wspolny-dziennik-dziecka-z-partnerem",
+      "file": "pl/poradniki/wspolny-dziennik-dziecka-z-partnerem.html",
+      "titleLength": 50,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/zapisywanie-dziecka-bez-leku",
+      "file": "pl/poradniki/zapisywanie-dziecka-bez-leku.html",
+      "titleLength": 40,
+      "descriptionLength": 183
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/poradniki/zmiana-mleka-modyfikowanego",
+      "file": "pl/poradniki/zmiana-mleka-modyfikowanego.html",
+      "titleLength": 54,
+      "descriptionLength": 176
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/bezplatny-dziennik-karmienia",
+      "file": "pl/bezplatny-dziennik-karmienia.html",
+      "titleLength": 84,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dla-specjalistow",
+      "file": "pl/dla-specjalistow.html",
+      "titleLength": 47,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dziennik-karmienia-do-druku",
+      "file": "pl/dziennik-karmienia-do-druku.html",
+      "titleLength": 65,
+      "descriptionLength": 176
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dziennik-noworodka",
+      "file": "pl/dziennik-noworodka.html",
+      "titleLength": 58,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/dziennik-pieluszek",
+      "file": "pl/dziennik-pieluszek.html",
+      "titleLength": 74,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/flowcast",
+      "file": "pl/flowcast.html",
+      "titleLength": 56,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-mieszane",
+      "file": "pl/karmienie-mieszane.html",
+      "titleLength": 64,
+      "descriptionLength": 193
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym",
+      "file": "pl/karmienie-mlekiem-modyfikowanym.html",
+      "titleLength": 65,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/karmienie-piersia-i-odciaganie",
+      "file": "pl/karmienie-piersia-i-odciaganie.html",
+      "titleLength": 62,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/odliczanie-butelki",
+      "file": "pl/odliczanie-butelki.html",
+      "titleLength": 67,
+      "descriptionLength": 187
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/plan-rozwoju",
+      "file": "pl/plan-rozwoju.html",
+      "titleLength": 19,
+      "descriptionLength": 133
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/pokarmy-stale-i-alergeny",
+      "file": "pl/pokarmy-stale-i-alergeny.html",
+      "titleLength": 53,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie",
+      "file": "pl/porownanie.html",
+      "titleLength": 83,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/baby-daybook",
+      "file": "pl/porownanie/baby-daybook.html",
+      "titleLength": 71,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/baby-tracker-nighp",
+      "file": "pl/porownanie/baby-tracker-nighp.html",
+      "titleLength": 71,
+      "descriptionLength": 175
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/glow-baby",
+      "file": "pl/porownanie/glow-baby.html",
+      "titleLength": 65,
+      "descriptionLength": 174
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/huckleberry",
+      "file": "pl/porownanie/huckleberry.html",
+      "titleLength": 69,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/nara-baby",
+      "file": "pl/porownanie/nara-baby.html",
+      "titleLength": 65,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/porownanie/sprout-baby",
+      "file": "pl/porownanie/sprout-baby.html",
+      "titleLength": 69,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/pytania-i-odpowiedzi",
+      "file": "pl/pytania-i-odpowiedzi.html",
+      "titleLength": 72,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/raport-dziecka",
+      "file": "pl/raport-dziecka.html",
+      "titleLength": 50,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/sen-dziecka",
+      "file": "pl/sen-dziecka.html",
+      "titleLength": 70,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/witamina-d",
+      "file": "pl/witamina-d.html",
+      "titleLength": 51,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/wspolny-dziennik-karmien",
+      "file": "pl/wspolny-dziennik-karmien.html",
+      "titleLength": 76,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka",
+      "file": "pl/wzrost-i-rozwoj-dziecka.html",
+      "titleLength": 53,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/pl/zdrowie-dziecka",
+      "file": "pl/zdrowie-dziecka.html",
+      "titleLength": 59,
+      "descriptionLength": 154
+    },
+    {
       "url": "https://tryfeedflow.app/pt",
       "file": "pt.html",
       "titleLength": 61,
       "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias",
+      "file": "pt/guias.html",
+      "titleLength": 41,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/acompanhar-o-bebe-sem-ansiedade",
+      "file": "pt/guias/acompanhar-o-bebe-sem-ansiedade.html",
+      "titleLength": 52,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/acordar-bebe-dormindo-para-mamar",
+      "file": "pt/guias/acordar-bebe-dormindo-para-mamar.html",
+      "titleLength": 47,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/amamentacao-e-formula-juntas",
+      "file": "pt/guias/amamentacao-e-formula-juntas.html",
+      "titleLength": 54,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/armazenamento-leite-materno",
+      "file": "pt/guias/armazenamento-leite-materno.html",
+      "titleLength": 64,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/bebe-golfando-ou-refluxo",
+      "file": "pt/guias/bebe-golfando-ou-refluxo.html",
+      "titleLength": 58,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/bebe-pode-beber-agua",
+      "file": "pt/guias/bebe-pode-beber-agua.html",
+      "titleLength": 42,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/com-que-frequencia-tirar-leite",
+      "file": "pt/guias/com-que-frequencia-tirar-leite.html",
+      "titleLength": 58,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/compartilhar-registro-do-bebe-com-parceiro",
+      "file": "pt/guias/compartilhar-registro-do-bebe-com-parceiro.html",
+      "titleLength": 75,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/cor-do-coco-do-bebe",
+      "file": "pt/guias/cor-do-coco-do-bebe.html",
+      "titleLength": 57,
+      "descriptionLength": 147
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/diario-alergenos-reacoes",
+      "file": "pt/guias/diario-alergenos-reacoes.html",
+      "titleLength": 51,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/frequencia-mamadas-recem-nascido",
+      "file": "pt/guias/frequencia-mamadas-recem-nascido.html",
+      "titleLength": 52,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/introduzir-alergenos-bebe",
+      "file": "pt/guias/introduzir-alergenos-bebe.html",
+      "titleLength": 59,
+      "descriptionLength": 141
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/mamada-em-cluster",
+      "file": "pt/guias/mamada-em-cluster.html",
+      "titleLength": 56,
+      "descriptionLength": 169
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/mamadeira-com-ritmo",
+      "file": "pt/guias/mamadeira-com-ritmo.html",
+      "titleLength": 64,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/meu-bebe-esta-mamando-o-suficiente",
+      "file": "pt/guias/meu-bebe-esta-mamando-o-suficiente.html",
+      "titleLength": 54,
+      "descriptionLength": 173
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/o-que-levar-na-consulta-do-pediatra",
+      "file": "pt/guias/o-que-levar-na-consulta-do-pediatra.html",
+      "titleLength": 58,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido",
+      "file": "pt/guias/o-que-registrar-nas-primeiras-semanas-do-recem-nascido.html",
+      "titleLength": 91,
+      "descriptionLength": 172
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/percentis-de-crescimento-oms",
+      "file": "pt/guias/percentis-de-crescimento-oms.html",
+      "titleLength": 61,
+      "descriptionLength": 135
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/por-que-registrar-as-fraldas-do-bebe",
+      "file": "pt/guias/por-que-registrar-as-fraldas-do-bebe.html",
+      "titleLength": 79,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/precisao-do-flowcast",
+      "file": "pt/guias/precisao-do-flowcast.html",
+      "titleLength": 61,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quando-comecar-introducao-alimentar",
+      "file": "pt/guias/quando-comecar-introducao-alimentar.html",
+      "titleLength": 55,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quanta-formula-por-idade",
+      "file": "pt/guias/quanta-formula-por-idade.html",
+      "titleLength": 52,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quantas-fraldas-molhadas-e-sujas",
+      "file": "pt/guias/quantas-fraldas-molhadas-e-sujas.html",
+      "titleLength": 58,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quantas-horas-bebe-dorme",
+      "file": "pt/guias/quantas-horas-bebe-dorme.html",
+      "titleLength": 49,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/quanto-tempo-bebe-deve-mamar",
+      "file": "pt/guias/quanto-tempo-bebe-deve-mamar.html",
+      "titleLength": 66,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/seguranca-da-formula-infantil",
+      "file": "pt/guias/seguranca-da-formula-infantil.html",
+      "titleLength": 52,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/trocar-formula-do-bebe",
+      "file": "pt/guias/trocar-formula-do-bebe.html",
+      "titleLength": 55,
+      "descriptionLength": 161
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-registrar-o-sono-do-bebe",
+      "file": "pt/guias/vale-a-pena-registrar-o-sono-do-bebe.html",
+      "titleLength": 74,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vale-a-pena-usar-app-de-mamadas",
+      "file": "pt/guias/vale-a-pena-usar-app-de-mamadas.html",
+      "titleLength": 56,
+      "descriptionLength": 131
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/guias/vitamina-d-para-bebes",
+      "file": "pt/guias/vitamina-d-para-bebes.html",
+      "titleLength": 47,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/aleitamento-misto",
+      "file": "pt/aleitamento-misto.html",
+      "titleLength": 53,
+      "descriptionLength": 194
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/alimentacao-com-formula",
+      "file": "pt/alimentacao-com-formula.html",
+      "titleLength": 51,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/app-gratis-alimentacao-bebe",
+      "file": "pt/app-gratis-alimentacao-bebe.html",
+      "titleLength": 71,
+      "descriptionLength": 163
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar",
+      "file": "pt/comparar.html",
+      "titleLength": 50,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/baby-daybook",
+      "file": "pt/comparar/baby-daybook.html",
+      "titleLength": 54,
+      "descriptionLength": 162
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/baby-tracker-nighp",
+      "file": "pt/comparar/baby-tracker-nighp.html",
+      "titleLength": 74,
+      "descriptionLength": 165
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/glow-baby",
+      "file": "pt/comparar/glow-baby.html",
+      "titleLength": 48,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/huckleberry",
+      "file": "pt/comparar/huckleberry.html",
+      "titleLength": 64,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/nara-baby",
+      "file": "pt/comparar/nara-baby.html",
+      "titleLength": 48,
+      "descriptionLength": 135
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/comparar/sprout-baby",
+      "file": "pt/comparar/sprout-baby.html",
+      "titleLength": 52,
+      "descriptionLength": 160
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/compartilhar-registro-bebe",
+      "file": "pt/compartilhar-registro-bebe.html",
+      "titleLength": 52,
+      "descriptionLength": 166
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/contagem-regressiva-mamadeira",
+      "file": "pt/contagem-regressiva-mamadeira.html",
+      "titleLength": 63,
+      "descriptionLength": 167
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/controle-de-fraldas",
+      "file": "pt/controle-de-fraldas.html",
+      "titleLength": 60,
+      "descriptionLength": 158
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/controle-vitamina-d",
+      "file": "pt/controle-vitamina-d.html",
+      "titleLength": 51,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
+      "file": "pt/crescimento-desenvolvimento.html",
+      "titleLength": 53,
+      "descriptionLength": 151
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/diario-alimentar-para-imprimir",
+      "file": "pt/diario-alimentar-para-imprimir.html",
+      "titleLength": 60,
+      "descriptionLength": 170
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/flowcast",
+      "file": "pt/flowcast.html",
+      "titleLength": 48,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/introducao-alimentar-alergenos",
+      "file": "pt/introducao-alimentar-alergenos.html",
+      "titleLength": 56,
+      "descriptionLength": 157
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/novidades-e-planos",
+      "file": "pt/novidades-e-planos.html",
+      "titleLength": 22,
+      "descriptionLength": 133
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/para-profissionais",
+      "file": "pt/para-profissionais.html",
+      "titleLength": 50,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/perguntas-e-respostas",
+      "file": "pt/perguntas-e-respostas.html",
+      "titleLength": 51,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-de-amamentacao",
+      "file": "pt/registro-de-amamentacao.html",
+      "titleLength": 50,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-de-extracao",
+      "file": "pt/registro-de-extracao.html",
+      "titleLength": 54,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-de-sono-do-bebe",
+      "file": "pt/registro-de-sono-do-bebe.html",
+      "titleLength": 54,
+      "descriptionLength": 152
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/registro-do-recem-nascido",
+      "file": "pt/registro-do-recem-nascido.html",
+      "titleLength": 53,
+      "descriptionLength": 145
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/relatorio-do-bebe",
+      "file": "pt/relatorio-do-bebe.html",
+      "titleLength": 46,
+      "descriptionLength": 164
+    },
+    {
+      "url": "https://tryfeedflow.app/pt/saude-do-bebe",
+      "file": "pt/saude-do-bebe.html",
+      "titleLength": 54,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/breastfeeding-tracker",
+      "file": "uk/breastfeeding-tracker.html",
+      "titleLength": 53,
+      "descriptionLength": 149
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/pumping-tracker",
+      "file": "uk/pumping-tracker.html",
+      "titleLength": 47,
+      "descriptionLength": 153
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/formula-feeding-tracker",
+      "file": "uk/formula-feeding-tracker.html",
+      "titleLength": 54,
+      "descriptionLength": 156
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/weaning-tracker",
+      "file": "uk/weaning-tracker.html",
+      "titleLength": 60,
+      "descriptionLength": 150
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/sleep-tracker",
+      "file": "uk/sleep-tracker.html",
+      "titleLength": 57,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/nappy-tracker",
+      "file": "uk/nappy-tracker.html",
+      "titleLength": 52,
+      "descriptionLength": 155
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/baby-growth-tracker",
+      "file": "uk/baby-growth-tracker.html",
+      "titleLength": 50,
+      "descriptionLength": 142
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/baby-health-tracker",
+      "file": "uk/baby-health-tracker.html",
+      "titleLength": 58,
+      "descriptionLength": 129
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/baby-report",
+      "file": "uk/baby-report.html",
+      "titleLength": 54,
+      "descriptionLength": 154
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/share-feeding-log",
+      "file": "uk/share-feeding-log.html",
+      "titleLength": 51,
+      "descriptionLength": 128
+    },
+    {
+      "url": "https://tryfeedflow.app/uk/newborn-tracker",
+      "file": "uk/newborn-tracker.html",
+      "titleLength": 54,
+      "descriptionLength": 133
     }
   ]
 }

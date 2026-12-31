@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, older totals and comparisons, length and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
+   "a": "Logging feeds, sleep and diapers is free, with no ads. Sharing with the other caregivers is free too. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, older totals and comparisons, length and head charts, the baby report and sharing the health timeline as a picture. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -510,7 +510,7 @@
     "parent"
    ],
    "q": "How accurate is FlowCast?",
-   "a": "It depends on two things: how completely you log, and how steady your baby's days are. When the days change, FlowCast says so.",
+   "a": "It is an estimate from your baby's own rhythm, not a promise, because babies are not clocks. It gets closer the more regular the rhythm is and the more feeds you log. It is weaker in the first days, and on days with illness, a growth spurt or cluster feeding. You always decide when to feed.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"

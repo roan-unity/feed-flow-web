@@ -67,7 +67,7 @@ def build(helpers, hreflang, twins):
     check()
     ui = {"screens": "Feed Flow! screens", "illustrative": "Illustrative image", "og_alt": "{h1}: Feed Flow! screens on iPhone", "offer": "Free to download. Logging feeds, sleep and nappies is free. Optional purchases are available in the App Store.",
           "home": "/", "name": "Feed Flow", "html_lang": "en-GB", "locale": "en_GB", "ct_suffix": "-uk"}
-    helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD)))
+    helpers = dict(helpers, L=dict(helpers["L"], en=dict(helpers["L"]["en"], lead=LEAD, meta=helpers["L"]["en"]["meta"].replace("diapers", "nappies"))))
     swap = {"/" + us: "/" + uk for us, uk in UK_SLUG.items()}
     written = []
     for page in _load()["pages"]:

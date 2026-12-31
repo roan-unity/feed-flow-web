@@ -32,7 +32,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Logging is free: every feed, with sides, pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
+     "a": "Logging feeds, sleep and nappies is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
     },
     {
      "q": "Can my partner see the feeds?",
@@ -69,7 +69,7 @@
    ],
    "faq_h": "Questions about the breastfeeding tracker",
    "en_slug": "nursing-tracker",
-   "src": "6ff6c40941",
+   "src": "9d24762992",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-nursing.jpg",
@@ -972,7 +972,7 @@
    "use": "newborn",
    "eyebrow": "For expectant and new parents",
    "title": "Newborn Tracker App for Feeds and Nappies | Feed Flow!",
-   "description": "Newborn tracker app for iPhone. Set it up before the birth, then log feeds, nappies and sleep and share the day with family. Logging is free.",
+   "description": "Newborn tracker app for iPhone. Set it up before the birth, then share the day with family. Logging feeds, sleep and nappies is free.",
    "h1": "Newborn tracker for feeds, nappies and sleep",
    "hero": "Set it up while you wait. Then, when the first weeks run together, log the feed, the nappy and the sleep, and you don’t have to remember any of it.",
    "benefits": [
@@ -1057,7 +1057,7 @@
    ],
    "slug": "uk/newborn-tracker",
    "en_slug": "newborn-tracker",
-   "src": "2e853987c5",
+   "src": "adbebaa78e",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-newborn.jpg",
