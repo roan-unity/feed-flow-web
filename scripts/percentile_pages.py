@@ -196,7 +196,7 @@ COPY = {
         "info": "How this is worked out",
         "resp": "This compares one measurement with the WHO's reference tables. It is not an assessment of your baby. Check the measurement and talk to your own health professional.",
         "leadH": "One measurement is one dot.",
-        "lead": "Feed Flow keeps every weigh-in on the same curve, next to how much your baby eats and how your baby grows week by week. You see the line, not only the dot. The weight curve is free. Length and head on the WHO curve are part of Premium, and so is the report you can hand to your doctor.",
+        "lead": "Feed Flow keeps every weigh-in on the same curve, next to how much your baby eats. You see the line, not only the dot. The weight curve is free. Length and head on the WHO curve are part of Premium, and so is the report you can hand to your doctor.",
         "download": "Download on the App Store",
         "shotAlt": "Feed Flow's Growth tab: Maya's weight at the 54th percentile, drawn as a line of weigh-ins inside the WHO range from the 3rd to the 97th percentile, birth to 6 months.",
         "noscript": "This calculator needs JavaScript. The WHO tables it uses are linked under Sources.",
@@ -363,7 +363,7 @@ def _sources(lang):
 
 BODY = {
     "en": lambda: f'''<section id="read-the-chart"><h2>How to read the chart</h2>
-<p>Each line is one percentile from the WHO's table for your baby's sex. The middle line is the 50th: half the babies in the WHO's reference measure less at that age, half more. The dot is your measurement, at your baby's age. The line nearest the dot is the percentile it is closest to.</p>
+<p>Each line is one percentile from the WHO's table for your baby's sex. The middle line is the 50th: half the babies in the WHO's reference measure less at that age, half more. The dot is your measurement, at your baby's age. If the dot sits between two lines, the percentile is between those two numbers.</p>
 <p>One dot is one moment. Growth is read as a line of dots over weeks and months, and that is what a health professional looks at.</p></section>
 <section id="what-it-does-not-do"><h2>What the calculator does not do</h2>
 <ul><li>It does not say whether a measurement is good or bad, and gives no target weight.</li><li>It does not predict how your baby will grow.</li><li>It does not keep anything. Close the page and the numbers are gone.</li></ul></section>
@@ -384,9 +384,9 @@ BODY = {
 
 FAQS = {
     "en": [
-        ("What does the 50th percentile mean?", "Of 100 babies of the same age and sex in the WHO's reference, about 50 measure less and about 50 measure more. It is a place in the line, not a target."),
+        ("What does the 50th percentile mean?", "Of 100 babies of the same age and sex in the WHO's reference, about 50 measure less and about 50 measure more. It says where one measurement sits, nothing more."),
         ("Does the calculator use corrected age for a baby born early?", "Yes, when the baby came more than 3 weeks before the due date (before 37 weeks of pregnancy), until 24 months from birth. More than 3 weeks before the due date it draws no percentile. This is the same rule Feed Flow uses."),
-        ("Is anything I enter saved or sent?", "No. The calculation happens on your phone or computer. Nothing is sent, saved or put in the address bar."),
+        ("Is anything I enter saved or sent?", "No. The calculation happens on your phone or computer. You can close the page and nothing is left behind."),
         ("Why does it stop at 24 months?", "At 2 years the WHO's length table changes from lying length to standing height, and Feed Flow's growth curves also cover birth to 24 months."),
     ],
     "es": [

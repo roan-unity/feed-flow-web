@@ -99,7 +99,7 @@ COPY = {
     "en": {
         "q1": "What is it?", "q2": "Where is it?", "q3": "When?", "pick_first": "Choose what it is first.", "now": "Now", "or_at": "or at",
         "region": "Show times for", "resp": "These are the times the named authority publishes. Check them against the source and with your own health professional. Your room, your fridge and your baby may differ.",
-        "app": "This page does not remind you, and it keeps nothing. In Feed Flow you log the bottle when you make it, and a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. One hour is the time the CDC gives once a formula feed has begun. It does not cover milk in the fridge or freezer.",
+        "app": "This page does not remind you, and it keeps nothing. When you start the bottle in Feed Flow, a countdown runs on your Lock Screen. It starts at one hour for formula and two hours for pumped milk, and you can change both in Settings. One hour is the time the CDC gives once a formula feed has begun. It does not cover milk in the fridge or freezer.",
         "download": "Download on the App Store",
         "guides": [("/guides/breast-milk-storage", "Full guide: how long breast milk keeps"), ("/guides/formula-safety", "Full guide: formula preparation and storage")],
         "noscript": "This tool needs JavaScript. The times are in the table below.",
@@ -210,7 +210,7 @@ FAQS = {
         ("How long can breast milk sit out?", "The CDC says freshly pumped breast milk can stay at room temperature, 77°F or colder, for up to 4 hours. The NHS page gives no room temperature time."),
         ("How long is a bottle good for once my baby has drunk from it?", "For breast milk, the CDC says to use what is left within 2 hours, and the NHS says within 1 hour. For formula, the CDC says to use the bottle within 1 hour from when the feed begins, and the NHS says to throw away any formula left after a feed."),
         ("How long does thawed breast milk last in the fridge?", "The CDC says to use it within 24 hours, counted from when it is completely thawed. The NHS says to use defrosted milk right away."),
-        ("Does this page save my times or remind me?", "No. What you choose stays on your phone and nothing is saved. The page sets no reminder. In Feed Flow you log the bottle when you make it, and a countdown runs on your Lock Screen."),
+        ("Does this page save my times or remind me?", "No. If you want a countdown you can see without opening anything, start the bottle in Feed Flow and it shows on your Lock Screen."),
     ],
     "es": [
         ("¿Cuánto tiempo puede estar fuera la leche materna?", "Según los CDC, la leche materna recién extraída puede estar a temperatura ambiente, a 77°F (25°C) o menos, hasta 4 horas. La página del NHS no da un tiempo a temperatura ambiente."),
@@ -229,7 +229,7 @@ TOOLS = [
         "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
         "description": "Three taps give you a use-by time for breast milk or formula from the CDC, with the NHS time beside it where there is one, and a link to each source.",
         "eyebrow": "Milk timer", "h1": "How long is this milk good for?",
-        "intro": "Three taps, and you get a clock time from the CDC or the NHS, with a link to the page it comes from.",
+        "intro": "Three taps, and you get a use-by time or date from the CDC or the NHS, with a link to the page it comes from.",
         **_IMAGE, "alt": "An iPhone Lock Screen showing Feed Flow's bottle countdown with 49:48 left, a 6.5 oz bottle, 4.5 oz taken and 2 oz left.",
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
         "related": [("/guides/breast-milk-storage", "How long breast milk keeps"), ("/guides/formula-safety", "Formula preparation & storage"), ("/bottle-countdown", "Bottle countdown on the Lock Screen")],
