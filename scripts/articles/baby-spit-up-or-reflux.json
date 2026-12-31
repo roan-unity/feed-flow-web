@@ -17,11 +17,11 @@
   "faqs": [
     [
       "Is it normal for a baby to spit up after every feed?",
-      "The pages we read do not say how often is normal, so ask your pediatrician if it happens at every feed. The AAP says all babies spit up and that more than half of infants have occasional spitting up. It describes normal spit-up as one or two mouthfuls with no effort or crying. If your baby is not gaining weight, the NHS says to see a doctor."
+      "The AAP and NHS do not say how often is normal, so ask your pediatrician if it happens at every feed. The AAP says all babies spit up and that more than half of infants have occasional spitting up. It describes normal spit-up as one or two mouthfuls with no effort or crying. If your baby is not gaining weight, the NHS says to see a doctor."
     ],
     [
       "What is the difference between spit-up and vomit?",
-      "The AAP describes spit-up as small amounts, one or two mouthfuls, with no effort. Vomit that shoots out with force is a different thing: the AAP says to contact your pediatrician if it happens after every feeding. The NHS lists projectile vomiting as a reason for urgent help."
+      "The AAP describes spit-up as small amounts, one or two mouthfuls, with no effort. Vomit that shoots out with force is different. The AAP says to call the doctor or seek care now if a baby under 12 weeks goes from spitting up to forceful or projectile vomiting, and to call your pediatrician right away if it happens after every feeding. The NHS says projectile vomiting needs an urgent appointment."
     ],
     [
       "How long should I hold my baby upright after feeding?",
@@ -33,7 +33,7 @@
     ],
     [
       "When should I call the doctor about spit-up?",
-      "The sources list green or yellow vomit, blood, projectile vomiting, a swollen tummy, a very high temperature, refusing feeds, not gaining weight and signs of dehydration. The AAP says green bile means go to the ER now. Call your doctor about any other worry."
+      "The sources list green or yellow vomit, blood, projectile vomiting, a swollen belly, a very high fever, refusing feeds, not gaining weight and signs of dehydration. The AAP says green bile means go to the ER now. Call your doctor about any other worry."
     ]
   ],
   "related": [
@@ -75,6 +75,11 @@
       "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
       "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Reflux+%28Spitting+Up%29",
       "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
-    ]
+    ],
+    "image": "/screens/guides/flags-list-360.webp",
+    "srcset": "/screens/guides/flags-list-360.webp 1x, /screens/guides/flags-list-720.webp 2x",
+    "width": 360,
+    "height": 567,
+    "alt": "Feed Flow’s list of flags for Maya. One is a formula bottle of 1.5 oz with the comment “Spit up a little after this one.”"
   }
 }

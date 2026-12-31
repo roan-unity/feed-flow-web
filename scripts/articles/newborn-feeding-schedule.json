@@ -8,7 +8,7 @@
   "description": "Most newborns eat 8 to 12 times in 24 hours, every 1 to 3 hours at first. What the CDC, AAP, NHS and WHO say about cues, cluster feeds and night feeds.",
   "eyebrow": "Newborn feeding guide",
   "h1": "How often should a newborn eat?",
-  "intro": "Most newborns eat 8 to 12 times in 24 hours, the CDC says, for breastfed and formula-fed babies alike. Breastfed newborns may want to eat every 1 to 3 hours in the first days. The AAP says to feed whenever your baby seems hungry, the NHS says as often as they want, and the WHO says as often as the child wants, day and night.",
+  "intro": "Most newborns eat 8 to 12 times in 24 hours, the US Centers for Disease Control and Prevention (CDC) says, for breastfed and formula-fed babies alike. Breastfed newborns may want to eat every 1 to 3 hours in the first days. The American Academy of Pediatrics (AAP) says to feed whenever your baby seems hungry.",
   "image": "/screens/flowcast-360.webp",
   "srcset": "/screens/flowcast-360.webp 1x, /screens/flowcast-720.webp 2x",
   "width": 360,
@@ -25,7 +25,7 @@
     ],
     [
       "How many times a day should a newborn eat?",
-      "The CDC says most breastfed and formula-fed newborns feed 8 to 12 times in 24 hours. The AAP describes 10 to 12 sessions as the norm for breastfed newborns and at least 8 for bottle-fed newborns. The NHS says at least 8 times a day for the first few weeks."
+      "The CDC says most breastfed and formula-fed newborns feed 8 to 12 times in 24 hours. The AAP describes 10 to 12 sessions as the norm for breastfed newborns and at least 8 for bottle-fed newborns. The NHS says at least 8 to 12 times, or more, every 24 hours in the first few weeks."
     ],
     [
       "When do babies stop eating at night?",
@@ -73,10 +73,24 @@
   "hero": "/images/guides/newborn-feeding-schedule-1200.webp",
   "hero_alt": "Illustration of a parent holding a swaddled newborn in an armchair at night, with a lamp and a bottle on the side table.",
   "en_only": {
-    "image": "/screens/guides/day-ahead-360.webp",
-    "srcset": "/screens/guides/day-ahead-360.webp 1x, /screens/guides/day-ahead-720.webp 2x",
+    "image": "/screens/guides/today-nursing-360.webp",
+    "srcset": "/screens/guides/today-nursing-360.webp 1x, /screens/guides/today-nursing-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "FlowCast in Feed Flow, with a likely time for Maya’s next feed, about 4:25 PM, and the feeds after it."
+    "alt": "Feed Flow’s Today screen for Maya as a newborn: two nursing sessions of 14 and 19 minutes with a 37 minute gap between them, a wet diaper and a nap.",
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/amount-and-schedule-of-formula-feedings.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
+    ]
   }
 }

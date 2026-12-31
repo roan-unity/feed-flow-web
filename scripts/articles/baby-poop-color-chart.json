@@ -8,7 +8,7 @@
   "description": "Black, green, yellow, brown, red or white: what the AAP, NHS and CDC say each baby poop color means, and which ones to show a doctor without waiting.",
   "eyebrow": "Baby poop color guide",
   "h1": "What color should baby poop be?",
-  "intro": "Yellow, tan, green and brown are all covered as acceptable by the AAP, and black or dark green is expected in the first days. Three colors need attention: white or pale poop, which the AAP says to bring to a doctor as soon as possible, red poop, which can mean blood, and black poop after the first days. The NHS and CDC describe the same early colors.",
+  "intro": "The American Academy of Pediatrics (AAP) says shades of yellow, brown and green are fine once the first dark poops have passed. Black or dark green is expected in the first days. Three colors need attention: white or pale poop, which the AAP says to bring to a doctor as soon as possible, red poop, which can mean blood, and black poop after the first days. The UK's National Health Service (NHS) and the US Centers for Disease Control and Prevention (CDC) describe the same early colors.",
   "image": "/screens/how/health-360.webp",
   "srcset": "/screens/how/health-360.webp 1x, /screens/how/health-720.webp 2x",
   "width": 360,
@@ -29,11 +29,11 @@
     ],
     [
       "What color should breastfed and formula-fed baby poop be?",
-      "The AAP says mustardy yellow is the color of choice for most breastfed babies, and yellow-tan with hints of green for formula-fed babies. The NHS says formula-fed poop is firmer and darker brown. The AAP counts the range of yellow, brown and green shades as acceptable."
+      "The AAP says mustardy yellow is the color of choice for most breastfed babies, and yellow-tan with hints of green for formula-fed babies. The NHS says formula-fed poop is firmer and darker brown. The AAP says any shade of yellow, brown or green is fine after the first dark poops."
     ],
     [
       "Should I take a photo or the diaper to the doctor?",
-      "The NHS says to keep a sample of a pale poop to show a midwife or doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
+      "The NHS says to keep a sample of a pale poop to show the doctor. Colors can look different on a screen, so the diaper itself, or a photo as a second option, helps the person looking. The app keeps photos on the phone that took them."
     ]
   ],
   "related": [
@@ -65,7 +65,7 @@
     "https://www.nhs.uk/conditions/jaundice-newborn/"
   ],
   "hero": "/images/guides/baby-poop-color-chart-1200.webp",
-  "hero_alt": "Illustration of a changing mat with a neatly folded diaper, a row of plain colored dots, a soft cloth and a small plant.",
+  "hero_alt": "Illustration of a changing mat with an open diaper, two rows of plain colored dots, a soft cloth and a small plant.",
   "en_only": {
     "citations": [
       "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
@@ -73,6 +73,11 @@
       "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
       "https://www.nhs.uk/baby/caring-for-a-newborn/how-to-change-your-babys-nappy/",
       "https://www.nhs.uk/conditions/jaundice-in-babies/"
-    ]
+    ],
+    "image": "/screens/guides/diaper-colors-360.webp",
+    "srcset": "/screens/guides/diaper-colors-360.webp 1x, /screens/guides/diaper-colors-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s diaper entry with the poop colors to choose from: black, dark green, green, yellow, brown, red, and pale or white. Texture, amount and blood or mucus are below."
   }
 }

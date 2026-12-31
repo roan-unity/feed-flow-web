@@ -8,7 +8,7 @@
   "description": "What the AAP, CDC, NIAID and NHS say about when to give a baby peanut, egg and other allergens, who sees a doctor first, and signs of a reaction.",
   "eyebrow": "Allergen introduction guide",
   "h1": "When and how do you introduce allergens like peanut and egg to a baby?",
-  "intro": "The US Dietary Guidelines say to introduce allergenic foods like peanut and egg with other complementary foods at about 6 months, and the CDC says to introduce them when you introduce other foods. For babies with severe eczema, egg allergy or both, an NIAID expert panel says peanut as early as 4 to 6 months, with allergy testing strongly considered first, and the AAP says to talk with the pediatrician first. The NHS asks families with eczema, an allergy or a family history to talk to a doctor first.",
+  "intro": "Guidelines in the US and the UK say to start allergens like peanut and egg at about 6 months, with other solid foods. If your baby has severe eczema or an egg allergy, talk to your doctor first, because peanut may come earlier and a test may come before it.",
   "image": "/screens/health-allergens-360.webp",
   "srcset": "/screens/health-allergens-360.webp 1x, /screens/health-allergens-720.webp 2x",
   "width": 360,
@@ -17,7 +17,7 @@
   "faqs": [
     [
       "Can I give my baby peanut butter at 4 months?",
-      "The AAP says that for babies with no reason to suspect increased allergy risk, peanut ideally goes in as early as 4 to 6 months, after a few first foods. For severe eczema or egg allergy, the NIAID panel says as early as 4 to 6 months, and the CDC says to ask your child's doctor or nurse first."
+      "The AAP says that for babies with no reason to suspect increased allergy risk, peanut ideally goes in as early as 4 to 6 months, after a few first foods. For severe eczema or egg allergy, a US expert panel says as early as 4 to 6 months, but to strongly consider an allergy test first, so talk to your pediatrician before you try. The panel says not to give peanut butter straight from a spoon. The AAP describes thinning a little with breast milk or formula."
     ],
     [
       "Does my baby need an allergy test before trying peanut?",
@@ -29,7 +29,7 @@
     ],
     [
       "How soon after eating does an allergic reaction show?",
-      "The NHS says reactions usually happen within a few minutes but can take up to 2 hours, and up to 3 days with cow's milk allergy. The AAP says anaphylaxis can start within minutes or several hours, and that for its signs you give epinephrine if you have it and call 911."
+      "The NHS says reactions usually happen within a few minutes but can take up to 2 hours, and up to 3 days with cow's milk allergy. The AAP says anaphylaxis can start within minutes or several hours, and that for its signs you give epinephrine immediately if it is available, then call 911 and go to the emergency department."
     ],
     [
       "Should I wait a few days between new allergens?",
@@ -62,7 +62,7 @@
     "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx",
     "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Anaphylaxis.aspx",
     "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
-    "https://cdn.realfood.gov/DGA.pdf",
+    "https://www.realfood.gov/documents/DGA.pdf",
     "https://www.nhs.uk/baby/weaning-and-feeding/food-allergies-in-babies-and-young-children/",
     "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
     "https://www.nhs.uk/conditions/anaphylaxis/"

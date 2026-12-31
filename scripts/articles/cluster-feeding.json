@@ -8,7 +8,7 @@
   "description": "Cluster feeding is a stretch of much more frequent feeds. What the NHS, CDC, AAP and UNICEF UK say about growth spurts, supply and when to ask for help.",
   "eyebrow": "Cluster feeding guide",
   "h1": "What is cluster feeding, and is it a sign of low milk supply?",
-  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. The NHS says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The CDC says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried about intake, the NHS and CDC say to ask your doctor, midwife or a lactation provider.",
+  "intro": "Cluster feeding is when your baby wants to feed much more often than usual for a while, sometimes constantly. None of the health pages below calls it a sign of low supply. The UK's National Health Service (NHS) says it is very normal, usually happens in the first 3 to 4 months, and can last a few days during a growth spurt. The US Centers for Disease Control and Prevention (CDC) says some babies feed as often as every hour at times and that frequent feeding helps increase milk supply. If you are worried about intake, the NHS and CDC say to ask your doctor, midwife or a lactation provider.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -25,7 +25,7 @@
     ],
     [
       "Is cluster feeding a sign of low milk supply?",
-      "The sources we read do not say that it is. The CDC says frequent feeding helps increase your milk supply. The AAP says a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
+      "The CDC, NHS and AAP pages do not say that it is. The CDC says frequent feeding helps increase your milk supply. The AAP says a baby tracking along their growth curve is very reassuring. If you are worried about supply, the AAP says to visit your child's pediatrician."
     ],
     [
       "When do growth spurts happen?",
@@ -90,6 +90,20 @@
         "/guides/how-long-should-a-baby-nurse",
         "How long should a baby nurse?"
       ]
+    ],
+    "citations": [
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/bottle-feeding/bottle-feeding-your-baby/cluster-feeding/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/Pages/First-Month-Physical-Appearance-and-Growth.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Breastfeeding-Mealtime-Milestones.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/low-breast-milk-supply.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/3-supplementation-protocol-english.pdf"
     ]
   }
 }

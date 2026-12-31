@@ -8,7 +8,7 @@
   "description": "Wet and dirty diapers, birth weight back by about two weeks, steady growth and a content baby. What the CDC, AAP, NHS and WHO say, and when to call.",
   "eyebrow": "Feeding signs guide",
   "h1": "How do I know if my baby is eating enough?",
-  "intro": "Look at diapers, weight and how your baby seems after feeds. The CDC says a breastfed baby should have at least 6 wet diapers and 3 poops a day by days 5 to 7, be back to birth weight by day 10 to 14, keep gaining steadily and seem content after a feed. The NHS gives most babies until 3 weeks to regain birth weight.",
+  "intro": "Look at diapers, weight and how your baby seems after feeds. The US Centers for Disease Control and Prevention (CDC) says a breastfed baby should have at least 6 wet diapers and 3 poops a day by days 5 to 7, be back to birth weight by day 10 to 14, keep gaining steadily and seem content after a feed. The UK's National Health Service (NHS) says most babies are at or above their birth weight by 3 weeks. For a bottle-fed baby, watch for signs of fullness, not the number on the bottle.",
   "image": "/screens/formula/10-feeding-report-360.webp",
   "srcset": "/screens/formula/10-feeding-report-360.webp 1x, /screens/formula/10-feeding-report-720.webp 2x",
   "width": 360,
@@ -33,7 +33,7 @@
     ],
     [
       "Does Feed Flow tell me if my baby is eating enough?",
-      "No. Feed Flow keeps the record: the day's feeds, growth against the WHO Child Growth Standards and a Baby Report you can bring to a checkup. It does not judge whether your baby is eating enough. You can log wet and dirty diapers too, but those counts are a record, not a verdict. Your baby's doctor makes that call."
+      "No. Feed Flow keeps the record: the day's feeds, growth against the WHO Child Growth Standards and, with Premium, a Baby Report you can bring to a checkup. It does not judge whether your baby is eating enough. You can log wet and dirty diapers too, but those counts are a record, not a verdict. Your baby's doctor makes that call."
     ]
   ],
   "related": [
@@ -81,6 +81,6 @@
     "srcset": "/screens/guides/report-growth-360.webp 1x, /screens/guides/report-growth-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Baby Report for Maya, with growth curves for weight and length on the WHO range: 16 lb 5 oz and 25.9 in at 6 months."
+    "alt": "Feed Flow’s Baby Report, part of Premium, for Maya, with growth curves for weight and length on the WHO range: 16 lb 5 oz and 25.9 in at 6 months."
   }
 }

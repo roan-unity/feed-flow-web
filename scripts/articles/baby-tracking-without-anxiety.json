@@ -8,7 +8,7 @@
   "description": "How to log feeds, diapers and sleep without letting the numbers take over: log what helps, skip the rest, and why showing data beats grading a baby.",
   "eyebrow": "Calm tracking guide",
   "h1": "Tracking your baby without the anxiety",
-  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. The WHO asks parents to practice responsive feeding, and the AAP encourages parents to look to their baby rather than the clock. A log is useful when it is a memory, and not when it becomes a test. Here is how to keep it a memory: log what helps, skip the rest, and let the numbers be a record, not a verdict.",
+  "intro": "Counting can calm you or wind you up, and it is fair to ask which one it is for you. For most healthy, full-term babies, the American Academy of Pediatrics (AAP) encourages parents to look to their baby rather than the clock. A log is useful when it is a memory, and not when it becomes a test. Here is how to keep it a memory: log what helps, skip the rest, and let the numbers be a record, not a verdict.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -25,11 +25,11 @@
     ],
     [
       "Does Feed Flow tell me if my baby is doing well?",
-      "No. It shows what you logged and what named references say, and never tells you your baby has had enough or too little. A typical range learned from your own logs is a gentle guide, never a grade or a diagnosis."
+      "No. It shows what you logged and what named references say, and never tells you your baby has had enough or too little. It does show your baby's usual range, learned from your own logs."
     ],
     [
       "Do we have to keep tracking forever?",
-      "No. Many families track closely in the first weeks, during a worry, or when solids start, and stop when things are settled. Your record stays, and you can come back to it."
+      "No. Many families track closely in the first weeks, during a worry, or when solids start, and stop when things are settled."
     ],
     [
       "Who should I talk to if I am worried?",
@@ -57,11 +57,25 @@
     "baby tracking without stress",
     "should i stop tracking my baby's feeds"
   ],
-  "hero_alt": "Illustration of a parent seen from behind in a soft chair by a lamp, holding a baby awake and calm in their arms, a phone lying face down on the side table and a cup of tea steaming nearby.",
+  "hero_alt": "Illustration of a parent in a soft chair by a lamp, holding a baby against their chest, with a phone and a steaming cup on the side table.",
   "citations": [
     "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html"
   ],
-  "hero": "/images/guides/baby-tracking-without-anxiety-1200.webp"
+  "hero": "/images/guides/baby-tracking-without-anxiety-1200.webp",
+  "en_only": {
+    "citations": [
+      "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+      "https://www.healthychildren.org/English/ages-stages/prenatal/delivery-beyond/Pages/Understanding-Motherhood-and-Mood-Baby-Blues-and-Beyond.aspx"
+    ],
+    "image": "/screens/guides/today-few-360.webp",
+    "srcset": "/screens/guides/today-few-360.webp 1x, /screens/guides/today-few-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s Today screen for Maya with four entries: two nursing sessions and two naps, each with its time."
+  }
 }

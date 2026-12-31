@@ -8,7 +8,7 @@
   "description": "How often to pump, how long a session takes and why a pump yield is not a measure of your supply, from CDC, NHS and AAP, plus when to ask for help.",
   "eyebrow": "Pumping guide",
   "h1": "How often should I pump?",
-  "intro": "The CDC says that when you are away from your baby or exclusively pump, you should try to pump as often as your baby drinks breast milk. The NHS says to aim for 8 to 12 times in 24 hours, including once at night, when a baby is too small or sick to breastfeed. To increase your supply, the AAP says to pump more often, for at least 10 minutes a session. No source gives a set amount: the CDC says it differs from baby to baby.",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) says that when you are away from your baby or exclusively pump, you should try to pump as often as your baby drinks breast milk. The UK's National Health Service (NHS) says to aim for 8 to 12 times in 24 hours, including once at night, when a baby is too small or sick to breastfeed. To increase your supply, the American Academy of Pediatrics (AAP) says to pump more often, for at least 10 minutes a session. No source gives a set amount: the CDC says it differs from baby to baby.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -33,7 +33,7 @@
     ],
     [
       "Is pain normal when pumping?",
-      "The NHS says setting an electric pump to high straight away may be painful or damage your nipple, and that hand expressing should not hurt. It says to ask your midwife, health visitor or breastfeeding supporter for help."
+      "The NHS says setting an electric pump to high right away may be painful or damage your nipple, and that expressing milk by hand should not hurt. Ask a lactation consultant for help."
     ]
   ],
   "related": [
@@ -68,11 +68,11 @@
   "hero": "/images/guides/how-often-to-pump-1200.webp",
   "hero_alt": "Illustration of a calm kitchen counter with a simple breast pump kit, two clean bottles, a plant and a blank notebook.",
   "en_only": {
-    "image": "/screens/guides/pumping-day-360.webp",
-    "srcset": "/screens/guides/pumping-day-360.webp 1x, /screens/guides/pumping-day-720.webp 2x",
+    "image": "/screens/guides/pumping-sessions-360.webp",
+    "srcset": "/screens/guides/pumping-sessions-360.webp 1x, /screens/guides/pumping-sessions-720.webp 2x",
     "width": 360,
-    "height": 783,
-    "alt": "Feed Flow’s day for Maya with three pumping sessions of 3.5, 4 and 3.5 oz, 11 oz in all, each with its time and the left and right amounts.",
+    "height": 209,
+    "alt": "Feed Flow’s list of today’s pumping for Maya: three sessions of 3.5, 4 and 3.5 oz, 11 oz in all, each with its time and the left and right amounts.",
     "related": [
       [
         "/pumping-tracker",

@@ -8,7 +8,7 @@
   "description": "How to combine breastfeeding and formula: when to start, how to swap feeds, milk supply, and how to tell your baby gets enough, from the NHS and AAP.",
   "eyebrow": "Combination feeding guide",
   "h1": "How do you combine breastfeeding and formula?",
-  "intro": "Combination feeding means your baby gets some breast milk and some formula. The NHS suggests breastfeeding only for the first 6 to 8 weeks if you can, and says you could then start by replacing 1 breastfeed a day with a bottle feed, giving your body around 5 to 7 days to adjust. The AAP says that when you supplement, start with the breast milk you have, then give formula if needed.",
+  "intro": "Combination feeding means your baby gets some breast milk and some formula. The UK's National Health Service (NHS) suggests breastfeeding only for the first 6 to 8 weeks if you can, and says you could then start by replacing one nursing session a day with a bottle, giving your body around 5 to 7 days to adjust. The American Academy of Pediatrics (AAP) says that when you supplement, start with the breast milk you have, then give formula if needed.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -17,11 +17,11 @@
   "faqs": [
     [
       "Can you combine breastfeeding and formula from birth?",
-      "The NHS suggests breastfeeding only for 6 to 8 weeks after the birth if possible, to allow you time to get the hang of it. The AAP and CDC pages we checked do not set a number of weeks. Your baby's doctor can talk through what fits your situation."
+      "The NHS suggests breastfeeding only for 6 to 8 weeks after the birth if possible, to allow you time to get the hang of it. The AAP and CDC do not name a set number of weeks. Your baby's doctor can talk through what fits your situation."
     ],
     [
       "Will giving formula reduce my milk supply?",
-      "The NHS says introducing formula will probably reduce the amount of breast milk you make, because longer gaps between breastfeeds signal that less milk is needed. If you want to keep breastfeeding, the NHS says expressing your milk while you top up helps maintain your supply."
+      "The NHS says introducing formula will probably reduce the amount of breast milk you make, because longer gaps between nursing sessions signal that less milk is needed. If you want to keep breastfeeding, the NHS says pumping helps maintain your supply while you add formula."
     ],
     [
       "Should I give breast milk or formula first?",
@@ -29,7 +29,7 @@
     ],
     [
       "Can I mix breast milk and formula in the same bottle?",
-      "None of the NHS, CDC, AAP, WHO or Academy of Breastfeeding Medicine pages we checked gives a direct yes or no. The CDC and AAP describe giving breast milk first, then formula, and the CDC warns that germs grow quickly when milk is added to a partly used bottle."
+      "The NHS, CDC and AAP pages do not give a direct yes or no. The CDC and AAP describe giving breast milk first, then formula. Ask your pediatrician or a lactation consultant if you want to mix them."
     ],
     [
       "How do I know my combo fed baby is getting enough?",
@@ -79,11 +79,11 @@
   "hero": "/images/guides/combination-feeding-1200.webp",
   "hero_alt": "Illustration of a nursing chair with a feeding pillow, beside a small table holding a bottle and a breast pump.",
   "en_only": {
-    "image": "/screens/guides/today-mixed-360.webp",
-    "srcset": "/screens/guides/today-mixed-360.webp 1x, /screens/guides/today-mixed-720.webp 2x",
+    "image": "/screens/site/combo-week-360.webp",
+    "srcset": "/screens/site/combo-week-360.webp 1x, /screens/site/combo-week-720.webp 2x",
     "width": 360,
     "height": 783,
-    "alt": "Feed Flow’s Today screen for Maya: pumped milk, two pumping sessions and a diaper on one timeline, 9 minutes of nursing counted at the top, and the nursing button with Left, Right and Both.",
+    "alt": "Feed Flow’s Insights for Maya: a week of feeds, with nursing, formula, pumped milk and meals each in its own color.",
     "related": [
       [
         "/combo-feeding",

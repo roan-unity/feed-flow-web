@@ -8,7 +8,7 @@
   "description": "No source gives a set time per side. What the NHS, CDC, AAP, WHO and UNICEF UK say about how often to nurse, switching sides, signs of a good feed and help.",
   "eyebrow": "Nursing length guide",
   "h1": "How long should a newborn nurse, and how often?",
-  "intro": "Let your baby guide you, the NHS says, on how often and how long, and the AAP says to let them nurse until they seem full. For how often, the CDC and AAP both say about 8 to 12 times in 24 hours, and the NHS says at least 8 a day in the first few weeks. If you are worried about feeding, the CDC and NHS say to ask your baby's doctor or midwife.",
+  "intro": "There is no set number of minutes per side. The American Academy of Pediatrics (AAP) says to let your baby nurse until they seem full. For how often, the AAP and the US Centers for Disease Control and Prevention (CDC) both say about 8 to 12 times in 24 hours. The UK's National Health Service (NHS) says at least 8 to 12 feeds, or more, every 24 hours in the first few weeks. If you are worried about feeding, the CDC and NHS say to ask your baby's doctor or midwife.",
   "image": "/screens/formula/04-home-360.webp",
   "srcset": "/screens/formula/04-home-360.webp 1x, /screens/formula/04-home-720.webp 2x",
   "width": 360,
@@ -21,7 +21,7 @@
     ],
     [
       "How often should a newborn breastfeed?",
-      "The CDC and AAP both say about 8 to 12 times in 24 hours. The NHS says at least 8 a day for the first few weeks. The AAP adds not longer than about 2 to 3 hours in the day or 4 hours at night without a feed."
+      "The CDC and AAP both say about 8 to 12 times in 24 hours. The NHS says at least 8 to 12 feeds, or more, every 24 hours in the first few weeks. The AAP adds not longer than about 2 to 3 hours in the day or 4 hours at night without a feed."
     ],
     [
       "Is a short feed a problem?",
@@ -29,7 +29,7 @@
     ],
     [
       "Should I switch sides in the same feed?",
-      "The NHS says to encourage your baby to feed fully from each breast, and lists offering both breasts at each feed and switching the side you start with among ways to build supply. The AAP and CDC pages we read do not address switching."
+      "The NHS says to encourage your baby to feed fully from each breast, and lists offering both breasts at each feed and switching the side you start with among ways to build supply."
     ],
     [
       "What are signs my baby is feeding well?",
@@ -89,6 +89,18 @@
         "/guides/cluster-feeding",
         "What is cluster feeding?"
       ]
+    ],
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Warning-Signs-of-Breastfeeding-Problems.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/the-first-few-days/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/latching-on/",
+      "https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/breastfeeding-challenges/milk-supply/",
+      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2022/10/Breastfeeding-leaflet.pdf",
+      "https://www.who.int/health-topics/breastfeeding",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx"
     ]
   }
 }

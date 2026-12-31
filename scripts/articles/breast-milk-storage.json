@@ -8,7 +8,7 @@
   "description": "The CDC says fresh breast milk keeps 4 hours at room temperature and 4 days in the fridge. Frozen, 6 months is best and 12 acceptable. Leftovers differ.",
   "eyebrow": "Breast milk storage guide",
   "h1": "How long can breast milk sit out?",
-  "intro": "The CDC says freshly pumped breast milk can sit out for up to 4 hours at 77°F or colder, keep up to 4 days in the fridge, and keep about 6 months in the freezer (up to 12 is acceptable). Thawed milk that has been warmed, and milk left in the bottle after a feed, should be used within 2 hours. The UK's NHS is stricter on leftovers (1 hour) and allows longer in a fridge at 39°F (4°C) or lower (up to 8 days).",
+  "intro": "The US Centers for Disease Control and Prevention (CDC) says freshly pumped breast milk can sit out for up to 4 hours at 77°F or colder, keep up to 4 days in the fridge, and keep about 6 months in the freezer (up to 12 is acceptable). Thawed milk that has been warmed, and milk left in the bottle after a feed, should be used within 2 hours. The UK's National Health Service (NHS) is stricter on leftovers (1 hour) and allows longer in a fridge at 39°F (4°C) or lower (up to 8 days).",
   "image": "/screens/formula/02-lock-screen-360.webp",
   "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x",
   "width": 360,
@@ -33,7 +33,7 @@
     ],
     [
       "How long is thawed breast milk good for?",
-      "The CDC says to use milk thawed in the fridge within 24 hours, counted from when it is fully thawed, and within 2 hours once it is at room temperature or warmed. The NHS says to use defrosted milk straight away."
+      "The CDC says to use milk thawed in the fridge within 24 hours, counted from when it is fully thawed, and within 2 hours once it is at room temperature or warmed. The NHS says to use thawed milk right away."
     ]
   ],
   "related": [
@@ -63,5 +63,13 @@
     "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/"
   ],
   "hero": "/images/guides/breast-milk-storage-1200.webp",
-  "hero_alt": "Illustration of an open fridge shelf holding three bottles of breast milk and two milk storage bags."
+  "hero_alt": "Illustration of an open fridge shelf holding three bottles of breast milk and two milk storage bags.",
+  "en_only": {
+    "hero": null,
+    "image": "/screens/guides/pumped-bottle-360.webp",
+    "srcset": "/screens/guides/pumped-bottle-360.webp 1x, /screens/guides/pumped-bottle-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s countdown on a bottle of pumped milk: 1:51:48 left of 2 hours, 2 oz left in the bottle and 3 oz taken."
+  }
 }

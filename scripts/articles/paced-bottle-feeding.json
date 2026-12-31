@@ -8,7 +8,7 @@
   "description": "Paced bottle feeding lets your baby set the speed: upright baby, flat bottle, pauses, and stopping at fullness. Steps and signs from CDC, AAP, NHS and USDA.",
   "eyebrow": "Paced bottle feeding guide",
   "h1": "What is paced bottle feeding and how do you do it?",
-  "intro": "Paced bottle feeding means your baby sets the speed: you hold them semi-upright, keep the bottle close to flat so milk flows only when they suck, let them pause, and stop when they show they are full, even if milk is left. The CDC, NHS, USDA and UNICEF UK say not to force a baby to finish the bottle, and the AAP says to let your baby tell you when they have had enough. The USDA says a typical feeding takes 15 to 20 minutes, but should be based on your baby's fullness signs.",
+  "intro": "Paced bottle feeding means your baby sets the speed. Hold your baby semi-upright, keep the bottle close to flat, let them pause, and stop when they show they are full, even if milk is left.",
   "image": "/screens/formula/01-safe-bottle-360.webp",
   "srcset": "/screens/formula/01-safe-bottle-360.webp 1x, /screens/formula/01-safe-bottle-720.webp 2x",
   "width": 360,
@@ -33,7 +33,7 @@
     ],
     [
       "Can I save the milk my baby did not drink?",
-      "The NHS says to throw away any unused formula or breast milk once you have finished bottle feeding your baby."
+      "The CDC says to use formula within 1 hour from the start of the feed and to throw out what is left. Leftover breast milk it says to use within 2 hours after the feed ends. The NHS says to throw away any unused formula or breast milk once the feed is over."
     ]
   ],
   "related": [
@@ -69,5 +69,26 @@
     "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf"
   ],
   "hero": "/images/guides/paced-bottle-feeding-1200.webp",
-  "hero_alt": "Illustration of a parent holding a baby fairly upright on their lap and offering a bottle held almost level."
+  "hero_alt": "Illustration of a parent holding a baby fairly upright on their lap and offering a bottle held almost level.",
+  "en_only": {
+    "citations": [
+      "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
+      "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
+      "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Bottle-Feeding-How-Its-Done.aspx",
+      "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/",
+      "https://www.unicef.org.uk/babyfriendly/baby-friendly-resources/bottle-feeding-resources/infant-formula-responsive-bottle-feeding-guide-for-parents/",
+      "https://www.unicef.org.uk/babyfriendly/wp-content/uploads/sites/2/2019/04/Infant-formula-and-responsive-bottle-feeding.pdf",
+      "https://fns-prod.azureedge.us/sites/default/files/resource-files/FI_Ch5_BottleandCup.pdf",
+      "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/ModelMaternityPolicyFinal25.pdf",
+      "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
+      "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
+      "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html"
+    ],
+    "image": "/screens/guides/formula-bottle-360.webp",
+    "srcset": "/screens/guides/formula-bottle-360.webp 1x, /screens/guides/formula-bottle-720.webp 2x",
+    "width": 360,
+    "height": 783,
+    "alt": "Feed Flow’s formula bottle: 2.5 oz taken and 3 oz left, with arrows on each side to set the level, and 27:50 left on the countdown."
+  }
 }
