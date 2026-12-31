@@ -108,7 +108,7 @@
     {
       "url": "https://tryfeedflow.app/vitamin-d-tracker",
       "title": "Vitamin D Tracker for Drops & Formula | Feed Flow",
-      "intent": "Micronutrient tracking, starting with vitamin D",
+      "intent": "Vitamin D tracking",
       "role": "hub",
       "primaryQueries": [
         "baby vitamin D tracker",
@@ -488,8 +488,8 @@
     },
     {
       "url": "https://tryfeedflow.app/roadmap",
-      "title": "What's New in Feed Flow",
-      "intent": "What's new",
+      "title": "What the Feed Flow Baby Tracker Does",
+      "intent": "What the app does",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow roadmap",
