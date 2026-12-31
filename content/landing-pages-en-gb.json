@@ -318,11 +318,11 @@
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-formula.jpg",
-     "og_alt": "Slide from the formula feeding tracker: Know how long the bottle’s been out",
+     "og_alt": "Slide from the formula feeding tracker: See how much time the bottle has left",
      "frames": [
       {
        "img": "/screens/landing/p4-1690-gb/formula-01",
-       "alt": "Know how long the bottle’s been out. Time left in the hour, and milk left"
+       "alt": "See how much time the bottle has left. When the hour ends, and how much milk remains"
       },
       {
        "img": "/screens/landing/p4-1690-gb/formula-02",

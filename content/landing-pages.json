@@ -256,7 +256,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/nursing-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/nursing-05",
@@ -416,7 +416,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/pumping-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/pumping-05",
@@ -540,11 +540,11 @@
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690/og-formula.jpg",
-     "og_alt": "Slide from the formula feeding tracker: Know how long the bottle’s been out",
+     "og_alt": "Slide from the formula feeding tracker: See how much time the bottle has left",
      "frames": [
       {
        "img": "/screens/landing/p4-1690/formula-01",
-       "alt": "Know how long the bottle’s been out. Time left in the hour, and ounces left"
+       "alt": "See how much time the bottle has left. When the hour ends, and how many ounces remain"
       },
       {
        "img": "/screens/landing/p4-1690/formula-02",
@@ -556,7 +556,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/formula-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/formula-05",
@@ -689,7 +689,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/solids-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/solids-05",
@@ -873,7 +873,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/sleep-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/sleep-05",
@@ -1049,7 +1049,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/diaper-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/diaper-05",
@@ -1228,7 +1228,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/growth-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/growth-05",
@@ -1403,7 +1403,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/health-04",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/health-05",
@@ -1567,7 +1567,7 @@
       },
       {
        "img": "/screens/landing/p4-1690/newborn-05",
-       "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+       "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
       },
       {
        "img": "/screens/landing/p4-1690/newborn-06",
@@ -1594,7 +1594,7 @@
  "engine_slides": {
   "index": {
    "og": "/screens/landing/p4-1690/og-main.jpg",
-   "og_alt": "Slide from Feed Flow: Log anything in one tap",
+   "og_alt": "Slide from Feed Flow: Log anything from one menu",
    "frames": [
     {
      "img": "/screens/landing/p4-1690/main-01",
@@ -1648,7 +1648,7 @@
     },
     {
      "img": "/screens/landing/p4-1690/doctor-report-04",
-     "alt": "Share with everyone who helps. Parents, grandparents and sitters, each with a role"
+     "alt": "Share with everyone who helps. Parents, grandparents and nannies, each with a role"
     },
     {
      "img": "/screens/landing/p4-1690/doctor-report-05",
@@ -1674,7 +1674,7 @@
    "frames": [
     {
      "img": "/screens/landing/p4-1690/family-sharing-01",
-     "alt": "One baby, one shared log. Parents, grandparents and sitters, each with a role"
+     "alt": "One baby, one shared log. Parents, grandparents and nannies, each with a role"
     },
     {
      "img": "/screens/landing/p4-1690/family-sharing-02",
