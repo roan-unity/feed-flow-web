@@ -613,7 +613,7 @@
    "eyebrow": "Growth, feeding and health tracker",
    "title": "Baby Growth Tracker and Centile Chart | Feed Flow!",
    "description": "Log weight in kg and g, length and head size in cm, and see your baby's weight on the WHO curve. Tick off milestones as they come, with photos.",
-   "h1": "Baby growth tracker with the WHO curve",
+   "h1": "Baby growth tracker with centiles",
    "hero": "Every weigh-in on the WHO curve. This baby growth tracker plots weight in kilograms and grams, with length and head in centimetres, and shows where the weight sits on the WHO curve. Tick off milestones as they come.",
    "article_h": "More about the baby growth tracker",
    "heroes": [
@@ -635,7 +635,7 @@
    ],
    "benefits": [
     {
-     "h": "Weigh-ins on the WHO curve",
+     "h": "Weigh-ins on the growth chart",
      "p": "Each weigh-in is plotted on the WHO range, with the latest percentile beside it."
     },
     {
@@ -676,7 +676,7 @@
    "related": [
     [
      "/guides/who-growth-percentiles",
-     "WHO percentiles explained"
+     "Growth percentiles explained"
     ],
     [
      "/baby-report",
