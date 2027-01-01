@@ -7,7 +7,7 @@ QUESTION = [
     {
         "slug": "bottle-countdown", "file": "bottle-countdown.html", "active": "feeding", "date": "2026-11-16",
         "title": "Bottle Countdown App: When Was the Bottle Made? | Feed Flow",
-        "description": "See a countdown for every bottle you start in the app, right on your iPhone Lock Screen. You set the time for formula and for pumped milk.",
+        "description": "See a countdown for every bottle you start in the app, right on your iPhone Lock Screen. You set the time for formula and for pumped milk. Free.",
         "eyebrow": "Bottle countdown", "h1": "Is there an app that remembers when the bottle was made?",
         "intro": "Yes. Start the bottle in the app when you make it, and your iPhone Lock Screen shows how much of the time you set is left. The countdown is free.",
         "image": "/screens/formula/02-lock-screen-360.webp", "srcset": "/screens/formula/02-lock-screen-360.webp 1x, /screens/formula/02-lock-screen-720.webp 2x", "width": 360, "height": 780,
@@ -19,6 +19,7 @@ QUESTION = [
 """,
         "faqs": [
             ("Does the countdown start when I make the bottle or when my baby starts drinking?", "When you start the bottle in the app, so start it as you make it. The countdown does not wait for the feed to begin."),
+            ("Is the bottle countdown free?", "Yes. The Lock Screen countdown is part of Feed Flow's free logging, with no ads."),
             ("Does the timer tell me whether to use the bottle?", "No. It only shows how much of the time you set is left.")
         ],
         "related": [("/guides/formula-safety", "Formula preparation & storage"), ("/formula-feeding", "Formula & bottle tracking"), ("/share-feeding-log", "Share the log with your partner")]
@@ -75,7 +76,7 @@ QUESTION = [
         "alt": "Feed Flow's formula bottle screen with a countdown ring and the amounts taken and left.",
         "body": """
 <section id="free"><h2>What is free</h2><ul><li>Logging every feed: nursing, pumped milk, formula and solids. Pumping sessions and water too.</li><li>Sleep: naps, nights and wakings.</li><li>Diapers: wet, dirty, both or dry.</li><li>A bottle countdown on your Lock Screen. It begins when you start the bottle in the app.</li><li>The time of the next feed, on the Today screen, when you log bottles.</li><li>Family sharing with everyone who feeds your baby.</li><li>Logging foods and reactions, with a count of the major allergens your baby has tried.</li><li>Weight, length and head circumference, and medicines and vaccines in the health record.</li></ul></section>
-<section id="premium"><h2>Premium is optional</h2><p>Vitamin D tracking comes with Premium, and so does the list of when your baby first had each allergen and how many times. Premium also shows the next feed beside your baby's picture on Home and the rest of the day ahead, and makes a report for your pediatrician or lactation consultant. There is a one-time Lifetime option. Any trial and the current prices are shown in the App Store for your country. See <a href="/questions">the questions and answers</a> for details.</p></section>
+<section id="premium"><h2>Premium is optional</h2><p>Vitamin D tracking comes with Premium, and so does the list of when your baby first had each allergen and how many times. Premium also shows the next feed beside your baby's picture on Home and the rest of the day ahead, and makes a report for your pediatrician or lactation consultant. Anything to do with safety, such as the bottle countdown, is never behind a paywall. There is a free trial and a one-time Lifetime option, and prices are shown in the App Store for your country. See <a href="/questions">the questions and answers</a> for details.</p></section>
 <section id="scope"><h2>What Feed Flow is, and isn't</h2><p>Feed Flow! Baby Tracker for iPhone keeps feeding, <a href="/sleep-tracker">sleep</a>, <a href="/diaper-tracker">diapers</a>, growth and health in one app. Feed Flow is made for iPhone. It runs on iPad but is not designed for the larger screen. No formula brand pays to be in it. It is a record. It does not predict naps or tell you what your baby needs.</p><a class="text-link" href="/compare">How to choose a baby tracker <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a></section>
 """,
         "faqs": [

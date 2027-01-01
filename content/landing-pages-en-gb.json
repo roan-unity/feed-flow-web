@@ -1142,7 +1142,7 @@
     },
     {
      "q": "Do I need full Premium for reports?",
-     "a": "No. Premium includes the report, and a Reports Pass opens the report alone. The App Store shows the prices."
+     "a": "Reports are included with Premium, and a separate Reports Pass is available. The App Store shows current options and prices."
     }
    ],
    "article_h": "More about the Baby Report",
@@ -1174,7 +1174,7 @@
    ],
    "en_slug": "baby-report",
    "use": "",
-   "src": "e08bcfc4f9",
+   "src": "7909f4a87d",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-doctor-report.jpg",
@@ -1222,9 +1222,9 @@
    "crumb": "Shared baby log",
    "eyebrow": "Feed Flow! Baby Tracker",
    "title": "Shared Baby Tracker App for UK Parents | Feed Flow!",
-   "description": "A shared baby tracker for you, your partner, grandparents or a nanny. Everyone logs from their own iPhone. Sharing is free.",
+   "description": "A shared baby tracker for you, your partner, grandparents or a nanny. Everyone logs from their own iPhone. Sharing is free, with no limit on caregivers.",
    "h1": "A shared baby tracker for you and your partner",
-   "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone, so you can look instead of asking \"has the baby been fed?\"",
+   "hero": "One baby, one shared log. Invite everyone who looks after your baby. Each person logs from their own iPhone, so you can look instead of asking \"has the baby been fed?\" Sharing is free and there is no limit on caregivers.",
    "heroes": [],
    "benefits": [
     {
@@ -1246,12 +1246,16 @@
      "a": "The people who help you look after your baby, such as a partner, a grandparent or a nanny."
     },
     {
+     "q": "Is there a limit on how many caregivers I can add?",
+     "a": "No. You can invite everyone who looks after your baby."
+    },
+    {
      "q": "Does everyone I invite get the same access?",
      "a": "Yes, to begin with. They can all change the feeds, sleeps and nappies they logged for 48 hours. With Premium, you can let a helper see other people's feeds only while they have the baby. The person who added the baby can change everything."
     },
     {
      "q": "Does sharing cost extra?",
-     "a": "No, sharing is free, and free users get an alert when someone logs a feed. Premium adds a detailed activity feed of who logged what."
+     "a": "No. Family sharing is free. Premium adds a detailed activity feed showing who logged what."
     },
     {
      "q": "Does everyone need an iPhone?",
@@ -1273,7 +1277,7 @@
    "article_h": "More about sharing",
    "article": {
     "h": "How sharing works",
-    "html": "<p>Invite your partner or anyone else who helps from the Family tab. Once they accept, they are in.</p><p>The night shift, the morning at grandma's, the babysitter on a night out: everyone's phone already shows when the baby last fed and how much. Solids and allergens are shared the same way.</p><p>The baby log lives on your phones and in the iCloud of the person who added the baby. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
+    "html": "<p>Invite your partner or anyone else who helps from the Family tab. Once they accept, they are in.</p><ul><li><strong>No caregiver limit.</strong> Add as many people as look after your baby.</li><li><strong>Free.</strong> Family sharing is part of free logging.</li></ul><p>The night shift, the morning at grandma's, the babysitter on a night out: everyone's phone already shows when the baby last fed and how much. Solids and allergens are shared the same way.</p><p>The baby log lives on your phones and in the iCloud of the person who added the baby. You decide who is invited.</p><p>Partner's feeds not showing up? <a href=\"/help/sharing-sync\">Here is how to fix sharing and sync</a>.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -1295,7 +1299,7 @@
    ],
    "en_slug": "share-feeding-log",
    "use": "",
-   "src": "b3db411335",
+   "src": "bfd4eba250",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-family-sharing.jpg",

@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Logging feeds, sleep and diapers is free, with no ads. Sharing with the other caregivers is free too. Premium adds the deeper views, such as the next meal beside your baby's picture and the rest of the day ahead in FlowCast, vitamin D tracking, length and head charts, the baby report and sharing the health timeline as a picture. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is always free. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the rest of the day ahead in FlowCast, full history, the full health record, height and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -404,7 +404,7 @@
     "parent"
    ],
    "q": "I paid for Premium but I do not see it. What do I do?",
-   "a": "Open Settings, tap Unlock Feed Flow Premium, then Restore purchases. Your unlock is tied to your Apple Account, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
+   "a": "Open Settings, then Premium, then Restore purchases. Your unlock is tied to your Apple ID, so it comes back free on any iPhone signed in to the same account. You manage or cancel a subscription in the iOS Settings app under your name, then Subscriptions. Lifetime is paid once and never renews.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
