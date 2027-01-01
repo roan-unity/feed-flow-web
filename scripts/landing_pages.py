@@ -176,6 +176,17 @@ def slide_row(slides):
     return f'<ul class="lp-shot-row lp-n{len(slides["frames"])}">{items}</ul><div class="lp-dots" aria-hidden="true">{dots}</div>'
 
 
+# Share pictures made from the localized store slide 01 (top crop), where the shared card names an organisation.
+SHARE = {
+    ("de", "growth-development"): ("/screens/landing/p4-1690-de/og-growth.jpg",
+        "Folie zum Wachstums-Tracker: Jedes Gewicht auf der Wachstumskurve"),
+    ("fr", "growth-development"): ("/screens/landing/p4-1690-fr/og-growth.jpg",
+        "Diapositive du suivi de croissance : Chaque pesée sur la courbe de croissance"),
+    ("pt", "growth-development"): ("/screens/landing/p4-1690-pt/og-growth.jpg",
+        "Slide do acompanhamento de crescimento: Cada pesagem na curva de crescimento"),
+}
+
+
 def add_slides(html, page, url):
     """A feature page built by build-content.render() takes its composed store slides (content/landing-pages.json,
     "engine_slides"): the slide row replaces the single app frame, the social card and structured data follow."""
@@ -270,6 +281,9 @@ def render(page, h, lang="en", ui=None):
     has_og = (ROOT / "screens" / "landing" / f"og-{en_slug}.jpg").exists()
     og_img = f"https://tryfeedflow.app/screens/landing/og-{en_slug}.jpg" if has_og else "https://tryfeedflow.app/og.png"
     og_alt = escape(ui["og_alt"].format(h1=page["h1"]), quote=True)
+    share = SHARE.get((lang, en_slug))
+    if share:
+        og_img, og_alt = "https://tryfeedflow.app" + share[0], escape(share[1], quote=True)
     if slides:
         og_img, og_alt = "https://tryfeedflow.app" + slides["og"], escape(slides["og_alt"], quote=True)
     benefits = "".join(
