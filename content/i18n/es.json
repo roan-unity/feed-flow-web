@@ -914,7 +914,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Guía de percentiles de la OMS",
+    "/guides/who-growth-percentiles": "Guía de percentiles",
     "/baby-health": "Registros de salud del bebé",
     "/solids-allergens": "Alimentos sólidos y alérgenos"
    },
@@ -955,7 +955,7 @@
     ]
    ],
    "related": {
-    "/growth-development": "Crecimiento y desarrollo según la OMS",
+    "/growth-development": "Crecimiento y desarrollo",
     "/baby-health": "Registros de salud del bebé",
     "/for-professionals": "Para profesionales"
    },
@@ -3207,13 +3207,13 @@
    "title": "Percentiles y curva de crecimiento del bebé | Feed Flow!",
    "description": "Registra peso, talla y perímetro de la cabeza y mira el peso de tu bebé en la curva de la OMS. Marca los hitos a medida que llegan, con fotos.",
    "h1": "Percentiles y curva de crecimiento para tu bebé",
-   "hero": "Cada pesaje en la curva de la OMS. Este registro de crecimiento dibuja el peso, con la talla y el perímetro cefálico, y muestra dónde queda el peso en la curva de la OMS. Marca los hitos a medida que llegan.",
+   "hero": "Cada pesaje en la curva de crecimiento. Este registro de crecimiento dibuja el peso, con la talla y el perímetro cefálico, y muestra dónde queda el peso en la curva de la OMS. Marca los hitos a medida que llegan.",
    "crumb": "Registro de crecimiento y desarrollo",
    "faq_h": "Preguntas sobre el registro de crecimiento del bebé",
    "article_h": "Más sobre el registro de crecimiento del bebé",
    "heroes": [
     {
-     "caption": "Cada pesaje en la curva de la OMS",
+     "caption": "Cada pesaje en la curva de crecimiento",
      "alt": "Registro de crecimiento del bebé: la tarjeta de peso de Maya en la pestaña Crecimiento, el último pesaje del 23 de diciembre en el percentil 54, los pesajes dibujados en el rango de la OMS del percentil 3 al 97, y una tabla con los últimos tres pesajes."
     },
     {
@@ -3227,7 +3227,7 @@
    ],
    "benefits": [
     {
-     "h": "Pesajes en la curva de la OMS",
+     "h": "Pesajes en la curva de crecimiento",
      "p": "Cada pesaje se dibuja en el rango de la OMS, con el último percentil a su lado."
     },
     {
@@ -3266,7 +3266,7 @@
     }
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Percentiles de la OMS explicados",
+    "/guides/who-growth-percentiles": "Percentiles de crecimiento explicados",
     "/baby-report": "Informe del bebé",
     "/baby-health": "Salud del bebé",
     "/solids-allergens": "Sólidos y alérgenos"

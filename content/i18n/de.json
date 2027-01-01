@@ -445,7 +445,7 @@
     ]
    ],
    "related": {
-    "/growth-development": "WHO-Wachstum und Entwicklung",
+    "/growth-development": "Wachstum und Entwicklung",
     "/baby-health": "Gesundheitsdaten fürs Baby",
     "/for-professionals": "Für Fachpersonen"
    },
@@ -1628,7 +1628,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Ratgeber zu WHO-Perzentilen",
+    "/guides/who-growth-percentiles": "Ratgeber zu Perzentilen",
     "/baby-health": "Gesundheitsdaten fürs Baby",
     "/solids-allergens": "Beikost und Allergene"
    },
@@ -3072,13 +3072,13 @@
    "title": "Wachstumskurve und Perzentilen fürs Baby | Feed Flow!",
    "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der WHO-Kurve. Hake Meilensteine ab, sobald sie kommen, mit Fotos.",
    "h1": "Wachstumskurve und Perzentilen fürs Baby",
-   "hero": "Jedes Wiegen auf der WHO-Kurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
+   "hero": "Jedes Wiegen auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
    "article_h": "Mehr zum Baby-Wachstumstracker",
    "heroes": [
     {
-     "caption": "Jedes Wiegen auf der WHO-Kurve",
+     "caption": "Jedes Wiegen auf der Wachstumskurve",
      "alt": "Baby-Wachstumstracker: Mayas Gewichtskarte im Tab Wachstum, das letzte Wiegen am 23. Dezember beim 54. Perzentil, die Wiegungen auf dem WHO-Bereich vom 3. bis zum 97. Perzentil eingezeichnet, und eine Tabelle der letzten drei Wiegungen."
     },
     {
@@ -3092,7 +3092,7 @@
    ],
    "benefits": [
     {
-     "h": "Wiegungen auf der WHO-Kurve",
+     "h": "Wiegungen auf der Wachstumskurve",
      "p": "Jedes Wiegen wird auf dem WHO-Bereich eingezeichnet, mit dem letzten Perzentil daneben."
     },
     {
@@ -3131,7 +3131,7 @@
     }
    ],
    "related": {
-    "/guides/who-growth-percentiles": "WHO-Perzentile erklärt",
+    "/guides/who-growth-percentiles": "Perzentile erklärt",
     "/baby-report": "Baby-Bericht",
     "/baby-health": "Baby-Gesundheit",
     "/solids-allergens": "Beikost und Allergene"

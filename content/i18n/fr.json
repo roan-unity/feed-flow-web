@@ -554,7 +554,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Guide des percentiles de l’OMS",
+    "/guides/who-growth-percentiles": "Guide des percentiles",
     "/baby-health": "Suivi de santé de bébé",
     "/solids-allergens": "Aliments solides et allergènes"
    },
@@ -722,7 +722,7 @@
     ]
    ],
    "related": {
-    "/growth-development": "Croissance et développement (OMS)",
+    "/growth-development": "Croissance et développement",
     "/baby-health": "Suivi de santé de bébé",
     "/for-professionals": "Pour les professionnels"
    },
@@ -3044,13 +3044,13 @@
    "title": "Courbe de croissance de bébé : suivi et percentiles",
    "description": "Notez poids, taille et tour de tête et voyez le poids de bébé sur la courbe de l’OMS. Cochez les étapes au fil du temps, avec des photos.",
    "h1": "Suivi de la courbe de croissance de bébé",
-   "hero": "Chaque pesée sur la courbe de l’OMS. Ce suivi de croissance trace le poids, avec la taille et le périmètre crânien, et montre où se situe le poids sur la courbe de l’OMS. Cochez les étapes au fil du temps.",
+   "hero": "Chaque pesée sur la courbe de croissance. Ce suivi de croissance trace le poids, avec la taille et le périmètre crânien, et montre où se situe le poids sur la courbe de l’OMS. Cochez les étapes au fil du temps.",
    "crumb": "Suivi de croissance et développement",
    "faq_h": "Questions sur le suivi de croissance de bébé",
    "article_h": "En savoir plus sur le suivi de croissance de bébé",
    "heroes": [
     {
-     "caption": "Chaque pesée sur la courbe de l’OMS",
+     "caption": "Chaque pesée sur la courbe de croissance",
      "alt": "Suivi de croissance de bébé : la carte de poids de Maya dans l’onglet Croissance, dernière pesée du 23 décembre au 54e percentile, les pesées tracées sur la plage de l’OMS du 3e au 97e percentile, et un tableau des trois dernières pesées."
     },
     {
@@ -3064,7 +3064,7 @@
    ],
    "benefits": [
     {
-     "h": "Des pesées sur la courbe de l’OMS",
+     "h": "Des pesées sur la courbe de croissance",
      "p": "Chaque pesée est tracée sur la plage de l’OMS, avec le dernier percentile à côté."
     },
     {
@@ -3103,7 +3103,7 @@
     }
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Les percentiles de l’OMS expliqués",
+    "/guides/who-growth-percentiles": "Les percentiles de croissance expliqués",
     "/baby-report": "Rapport du bébé",
     "/baby-health": "Santé de bébé",
     "/solids-allergens": "Solides et allergènes"
