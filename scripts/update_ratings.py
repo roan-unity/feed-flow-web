@@ -75,7 +75,7 @@ def block(data, lang, today):
     return (f'<div class="rating-summary"><div class="rating-score"><strong>{score}</strong>'
             f'<div><div class="stars" aria-label="{score} {t["of"]}">{stars}</div><p>{line}</p></div></div>'
             f'<ul class="rating-countries" aria-label="{t["label"]}">{items}</ul>'
-            (f'<p class="rating-date">{t["date"].format(d=date)}</p>' if t["date"] else "") + '</div>')
+            + (f'<p class="rating-date">{t["date"].format(d=date)}</p>' if t["date"] else "") + '</div>')
 
 
 def apply(html, data, lang, today):
