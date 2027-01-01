@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Feed Flow est-elle gratuite ?",
-   "a": "La saisie de tous les jours est gratuite et sans publicité : repas, sommeil, couches et solides, ainsi que le partage avec les autres personnes qui s’occupent du bébé. Premium ajoute les vues plus poussées, comme le reste de la journée dans FlowCast, l’historique complet, le dossier de santé complet, les courbes de taille et de périmètre crânien et le rapport du bébé. Il y a un essai gratuit, et une option À vie, à payer une seule fois si vous préférez ne pas vous abonner. Tout ce qui touche à la sécurité, comme le compte à rebours du biberon, n’est jamais derrière un paywall. Les tarifs en vigueur s’affichent dans l’App Store de votre pays.",
+   "a": "La saisie de tous les jours est gratuite et sans publicité : repas, sommeil, couches et solides, ainsi que le partage avec les autres personnes qui s’occupent du bébé. Premium ajoute les vues plus poussées, comme le reste de la journée dans FlowCast, l’historique complet, les courbes de taille et de périmètre crânien et le rapport du bébé. Il y a un essai gratuit, et une option À vie, à payer une seule fois si vous préférez ne pas vous abonner. Tout ce qui touche à la sécurité, comme le compte à rebours du biberon, n’est jamais derrière un paywall. Les tarifs en vigueur s’affichent dans l’App Store de votre pays.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -632,7 +632,7 @@
     ],
     [
      "FlowCast est-il gratuit ?",
-     "Noter les repas est gratuit, tout comme la fenêtre du prochain repas sur l’accueil dès que le rythme de votre bébé est appris. Le reste de la journée, la prévision sur 7 jours et les quantités probables font partie de Premium. Les options actuelles sont affichées dans l’App Store."
+     "En partie. L’heure du prochain repas est gratuite sur l’écran Aujourd’hui quand vous notez des biberons. L’afficher à côté de la photo de votre bébé sur l’accueil, ainsi que le reste de la journée à venir, fait partie de Premium. Si vous allaitez uniquement, la carte FlowCast fait aussi partie de Premium. Un rappel à l’approche de l’heure habituelle du repas est gratuit, une fois le rythme régulier. Les options actuelles sont indiquées dans l’App Store."
     ],
     [
      "Dois-je donner à manger à mon bébé seulement dans la fenêtre FlowCast ?",
@@ -1326,7 +1326,7 @@
    "faqs": [
     [
      "Feed Flow est-elle vraiment gratuite ?",
-     "Oui. Noter les repas, le sommeil et les couches, le compte à rebours du biberon sur l'écran verrouillé, le partage en famille, le parcours des allergènes et le suivi de la vitamine D sont gratuits, sans publicité."
+     "Oui. Noter les repas, le sommeil et les couches, le compte à rebours du biberon sur l'écran verrouillé et le partage en famille sont gratuits, sans publicité."
     ],
     [
      "Feed Flow affiche-t-elle des publicités ?",

@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Är Feed Flow gratis?",
-   "a": "Den dagliga loggningen är gratis och utan reklam: måltider, sömn, blöjor och fast föda, och delning med de andra omsorgspersonerna. Premium lägger till de djupare vyerna, som resten av dagen i FlowCast, hela historiken, hela hälsologgen, längd- och huvudomfångskurvor och bebisrapporten. Det finns en gratis provperiod, och ett engångsalternativ, Livstid, om du hellre inte vill prenumerera. Allt som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Aktuella priser visas i App Store för ditt land.",
+   "a": "Den dagliga loggningen är gratis och utan reklam: måltider, sömn, blöjor och fast föda, och delning med de andra omsorgspersonerna. Premium lägger till de djupare vyerna, som resten av dagen i FlowCast, hela historiken, längd- och huvudomfångskurvor och bebisrapporten. Det finns en gratis provperiod, och ett engångsalternativ, Livstid, om du hellre inte vill prenumerera. Allt som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Aktuella priser visas i App Store för ditt land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -630,7 +630,7 @@
     ],
     [
      "Är FlowCast gratis?",
-     "Att logga är gratis, och det gäller också fönstret för nästa måltid på Hem när din bebis rytm är inlärd. Resten av dagen, 7-dagarsprognosen och de troliga mängderna ingår i Premium. Aktuella alternativ visas i App Store."
+     "Delvis. Tiden för nästa måltid är gratis på skärmen Idag när du loggar flaskor. Att visa den bredvid bebisens bild på Hem, och resten av dagen framöver, ingår i Premium. Om du bara ammar ingår även FlowCast-kortet i Premium. En påminnelse när det börjar bli dags för den vanliga måltiden är gratis, när rytmen är stadig. Aktuella alternativ visas i App Store."
     ],
     [
      "Ska jag bara mata min bebis inom FlowCasts fönster?",
@@ -1387,7 +1387,7 @@
    "faqs": [
     [
      "Är Feed Flow verkligen gratis?",
-     "Ja. Att logga måltider, sömn och blöjor, flaskans nedräkning på låsskärmen, delning med familjen, allergenresan och D-vitaminloggen är gratis, utan annonser."
+     "Ja. Att logga måltider, sömn och blöjor, flaskans nedräkning på låsskärmen och delning med familjen är gratis, utan annonser."
     ],
     [
      "Visar Feed Flow annonser?",

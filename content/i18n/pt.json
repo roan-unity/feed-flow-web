@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "O Feed Flow é grátis?",
-   "a": "O registro do dia a dia é grátis e sem anúncios: mamadas, sono, fraldas e sólidos, além de compartilhar com os outros cuidadores. O Premium acrescenta as visões mais profundas, como o resto do dia no FlowCast, o histórico completo, o registro completo de saúde, os gráficos de altura e perímetro da cabeça e o relatório do bebê. Há um período de teste grátis e uma opção Vitalício, paga uma única vez, para quem prefere não assinar. Tudo o que envolve segurança, como a contagem regressiva da mamadeira, nunca fica atrás de pagamento. Os preços atuais aparecem na App Store do seu país.",
+   "a": "O registro do dia a dia é grátis e sem anúncios: mamadas, sono, fraldas e sólidos, além de compartilhar com os outros cuidadores. O Premium acrescenta as visões mais profundas, como o resto do dia no FlowCast, o histórico completo, os gráficos de altura e perímetro da cabeça e o relatório do bebê. Há um período de teste grátis e uma opção Vitalício, paga uma única vez, para quem prefere não assinar. Tudo o que envolve segurança, como a contagem regressiva da mamadeira, nunca fica atrás de pagamento. Os preços atuais aparecem na App Store do seu país.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -611,7 +611,7 @@
     ],
     [
      "O FlowCast é grátis?",
-     "O registro é grátis, e a janela da próxima mamada na tela Início também, depois que o ritmo do seu bebê é aprendido. O resto do dia, a previsão de 7 dias e as quantidades prováveis fazem parte do Premium. As opções atuais aparecem na App Store."
+     "Em parte. O horário da próxima mamada é grátis na tela Hoje quando você registra mamadeiras. Mostrá-lo ao lado da foto do bebê no Início, e o resto do dia pela frente, fazem parte do Premium. Se você só amamenta, o cartão do FlowCast também faz parte do Premium. Um lembrete quando chega o horário habitual da mamada é grátis, assim que o ritmo estiver estável. As opções atuais aparecem na App Store."
     ],
     [
      "Devo dar de mamar ao meu bebê só dentro da janela do FlowCast?",
@@ -1831,7 +1831,7 @@
    "faqs": [
     [
      "O Feed Flow é mesmo grátis?",
-     "Sim. Registrar mamadas, sono e fraldas, a contagem regressiva da mamadeira na Tela de Bloqueio, o compartilhamento em família, a jornada de alérgenos e o controle de vitamina D são grátis, sem anúncios."
+     "Sim. Registrar mamadas, sono e fraldas, a contagem regressiva da mamadeira na Tela de Bloqueio e o compartilhamento em família são grátis, sem anúncios."
     ],
     [
      "O Feed Flow mostra anúncios?",

@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Is Feed Flow gratis?",
-   "a": "Dagelijks loggen is gratis en zonder advertenties: voedingen, slaap, luiers en vaste voeding, en delen met de andere verzorgers. Premium voegt de uitgebreidere weergaven toe, zoals de rest van de dag in FlowCast, de volledige geschiedenis, het volledige gezondheidsdossier, de lengte- en hoofdomtrekgrafieken en het babyrapport. Er is een gratis proefperiode en een eenmalige Levenslang-optie als je liever geen abonnement neemt. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. De actuele prijzen zie je in de App Store voor jouw land.",
+   "a": "Dagelijks loggen is gratis en zonder advertenties: voedingen, slaap, luiers en vaste voeding, en delen met de andere verzorgers. Premium voegt de uitgebreidere weergaven toe, zoals de rest van de dag in FlowCast, de volledige geschiedenis, de lengte- en hoofdomtrekgrafieken en het babyrapport. Er is een gratis proefperiode en een eenmalige Levenslang-optie als je liever geen abonnement neemt. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. De actuele prijzen zie je in de App Store voor jouw land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -692,7 +692,7 @@
     ],
     [
      "Is FlowCast gratis?",
-     "Loggen is gratis, en het venster voor de volgende voeding op het beginscherm ook, zodra het ritme van je baby is geleerd. De rest van de dag, de voorspelling voor 7 dagen en de waarschijnlijke hoeveelheden horen bij Premium. De huidige opties staan in de App Store."
+     "Deels. De tijd van de volgende voeding staat gratis op het scherm Vandaag als je flessen logt. Die tijd naast de foto van je baby op het startscherm, en de rest van de komende dag, horen bij Premium. Geef je alleen borstvoeding, dan hoort ook de FlowCast-kaart bij Premium. Een herinnering rond de gebruikelijke voedingstijd is gratis, zodra het ritme vast is. De actuele opties staan in de App Store."
     ],
     [
      "Moet ik mijn baby alleen binnen het FlowCast-venster voeden?",
@@ -2108,7 +2108,7 @@
    "faqs": [
     [
      "Is Feed Flow echt gratis?",
-     "Ja. Voedingen, slaap en luiers loggen, de flesaftelling op het vergrendelscherm, delen met het gezin, het allergenenoverzicht en het bijhouden van vitamine D zijn gratis, zonder advertenties."
+     "Ja. Voedingen, slaap en luiers loggen, de flesaftelling op het vergrendelscherm en delen met het gezin zijn gratis, zonder advertenties."
     ],
     [
      "Toont Feed Flow advertenties?",

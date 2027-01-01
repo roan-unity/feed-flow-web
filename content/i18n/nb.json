@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Er Feed Flow gratis?",
-   "a": "Den daglige loggingen er gratis og uten reklame: måltider, søvn, bleier og fast føde, og deling med de andre omsorgspersonene. Premium gir de dypere visningene, som resten av dagen i FlowCast, hele historikken, hele helseloggen, kurver for høyde og hodeomkrets og babyrapporten. Det finnes en gratis prøveperiode, og et engangskjøp, Livstid, hvis du helst ikke vil ha abonnement. Alt som handler om sikkerhet, som flaskenedtellingen, ligger aldri bak en betalingsmur. Gjeldende priser vises i App Store for landet ditt.",
+   "a": "Den daglige loggingen er gratis og uten reklame: måltider, søvn, bleier og fast føde, og deling med de andre omsorgspersonene. Premium gir de dypere visningene, som resten av dagen i FlowCast, hele historikken, kurver for høyde og hodeomkrets og babyrapporten. Det finnes en gratis prøveperiode, og et engangskjøp, Livstid, hvis du helst ikke vil ha abonnement. Alt som handler om sikkerhet, som flaskenedtellingen, ligger aldri bak en betalingsmur. Gjeldende priser vises i App Store for landet ditt.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -631,7 +631,7 @@
     ],
     [
      "Er FlowCast gratis?",
-     "Det er gratis å logge, og det samme gjelder vinduet for neste måltid på hjemskjermen når rytmen til babyen er lært. Resten av dagen, prognosen for 7 dager og sannsynlige mengder er en del av Premium. Gjeldende valg vises i App Store."
+     "Delvis. Tidspunktet for neste måltid er gratis på I dag-skjermen når du logger flasker. Å vise det ved siden av bildet av babyen på Hjem, og resten av dagen framover, er en del av Premium. Hvis du bare ammer, er FlowCast-kortet også en del av Premium. En påminnelse når det vanlige måltidstidspunktet kommer, er gratis når rytmen er stabil. Gjeldende alternativer vises i App Store."
     ],
     [
      "Bør jeg bare gi babyen mat innenfor FlowCast-vinduet?",
@@ -1326,7 +1326,7 @@
    "faqs": [
     [
      "Er Feed Flow virkelig gratis?",
-     "Ja. Logging av måltider, søvn og bleier, flaskenedtellingen på låseskjermen, familiedeling, allergenreisen og D-vitamin-sporing er gratis, uten reklame."
+     "Ja. Logging av måltider, søvn og bleier, flaskenedtellingen på låseskjermen og familiedeling er gratis, uten reklame."
     ],
     [
      "Viser Feed Flow reklame?",

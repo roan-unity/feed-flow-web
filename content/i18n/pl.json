@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Czy Feed Flow jest darmowy?",
-   "a": "Codzienny zapis jest darmowy i bez reklam: karmienia, sen, pieluszki i pokarmy stałe, a także dzielenie się z innymi opiekunami. Premium dodaje głębsze widoki, takie jak reszta dnia w FlowCast, pełna historia, pełny zapis zdrowia, wykresy wzrostu i obwodu głowy oraz raport dziecka. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, jeśli wolisz nie mieć subskrypcji. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie dla butelki, nigdy nie jest za paywallem. Aktualne ceny widzisz w App Store dla swojego kraju.",
+   "a": "Codzienny zapis jest darmowy i bez reklam: karmienia, sen, pieluszki i pokarmy stałe, a także dzielenie się z innymi opiekunami. Premium dodaje głębsze widoki, takie jak reszta dnia w FlowCast, pełna historia, wykresy wzrostu i obwodu głowy oraz raport dziecka. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, jeśli wolisz nie mieć subskrypcji. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie dla butelki, nigdy nie jest za paywallem. Aktualne ceny widzisz w App Store dla swojego kraju.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -631,7 +631,7 @@
     ],
     [
      "Czy FlowCast jest bezpłatny?",
-     "Zapisywanie jest bezpłatne, a okno następnego karmienia na ekranie głównym też, gdy rytm dziecka jest już poznany. Reszta dnia, prognoza na 7 dni i prawdopodobne ilości należą do Premium. Aktualne opcje widać w App Store."
+     "Częściowo. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Przypomnienie, gdy zbliża się zwykła pora karmienia, jest bezpłatne, gdy rytm jest już stały. Aktualne opcje znajdziesz w App Store."
     ],
     [
      "Czy mam karmić dziecko tylko w oknie FlowCast?",
@@ -1326,7 +1326,7 @@
    "faqs": [
     [
      "Czy Feed Flow naprawdę jest bezpłatny?",
-     "Tak. Zapisywanie karmień, snu i pieluszek, odliczanie butelki na ekranie blokady, udostępnianie rodzinie, wprowadzanie alergenów i śledzenie witaminy D są bezpłatne, bez reklam."
+     "Tak. Zapisywanie karmień, snu i pieluszek, odliczanie butelki na ekranie blokady i udostępnianie rodzinie są bezpłatne, bez reklam."
     ],
     [
      "Czy Feed Flow pokazuje reklamy?",

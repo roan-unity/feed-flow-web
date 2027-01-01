@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "¿Feed Flow es gratis?",
-   "a": "Registrar a diario es gratis y no tiene anuncios: tomas, sueño, pañales y sólidos, y compartir con los demás cuidadores. Premium agrega las vistas más a fondo, como el resto del día por delante en FlowCast, el historial completo, el registro de salud completo, las curvas de talla y perímetro de la cabeza y el informe del bebé. Hay una prueba gratis y, si prefieres no suscribirte, una opción de por vida de pago único. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Los precios actuales aparecen en la App Store de tu país.",
+   "a": "Registrar a diario es gratis y no tiene anuncios: tomas, sueño, pañales y sólidos, y compartir con los demás cuidadores. Premium agrega las vistas más a fondo, como el resto del día por delante en FlowCast, el historial completo, las curvas de talla y perímetro de la cabeza y el informe del bebé. Hay una prueba gratis y, si prefieres no suscribirte, una opción de por vida de pago único. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Los precios actuales aparecen en la App Store de tu país.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -490,7 +490,7 @@
     ],
     [
      "¿FlowCast es gratis?",
-     "Llevar el registro es gratis, y la ventana de la próxima toma en Inicio también, cuando ya se aprendió el ritmo de tu bebé. El resto del día por delante, el pronóstico de 7 días y las cantidades probables son parte de Premium. Las opciones actuales aparecen en la App Store."
+     "En parte. La hora de la próxima toma es gratis en la pantalla Hoy cuando registras biberones. Mostrarla junto a la foto de tu bebé en el inicio, y el resto del día por delante, forman parte de Premium. Si solo das el pecho, la tarjeta de FlowCast también forma parte de Premium. Un recordatorio cuando llega la hora habitual de la toma es gratis, una vez que el ritmo es estable. Las opciones actuales se muestran en el App Store."
     ],
     [
      "¿Debo dar de comer a mi bebé solo dentro de la ventana de FlowCast?",
@@ -684,7 +684,7 @@
    "faqs": [
     [
      "¿Feed Flow es de verdad gratis?",
-     "Sí. Registrar tomas, sueño y pañales, la cuenta regresiva del biberón en la pantalla de bloqueo, compartir con la familia, la ruta de alérgenos y el registro de vitamina D son gratis, sin anuncios."
+     "Sí. Registrar tomas, sueño y pañales, la cuenta regresiva del biberón en la pantalla de bloqueo y compartir con la familia son gratis, sin anuncios."
     ],
     [
      "¿Feed Flow muestra anuncios?",
