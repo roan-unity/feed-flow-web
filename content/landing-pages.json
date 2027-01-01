@@ -1339,11 +1339,11 @@
     },
     "es": {
      "og": "/screens/landing/p4-1690-es/og-growth.jpg",
-     "og_alt": "Diapositiva del registro de crecimiento: Cada pesaje en la curva de crecimiento",
+     "og_alt": "Imagen del registro de crecimiento: «Cada pesaje en la curva de crecimiento»",
      "frames": [
       {
        "img": "/screens/landing/p4-1690-es/growth-01",
-       "alt": "Pantalla de crecimiento con el peso del bebé en la curva de crecimiento, percentil 54, bajo el título Cada pesaje en la curva de crecimiento, sobre la foto de una madre y su bebé."
+       "alt": "Pantalla de crecimiento con el peso del bebé en la curva, en el percentil 54, bajo el título «Cada pesaje en la curva de crecimiento», sobre la foto de una madre con su bebé."
       },
       {
        "img": "/screens/landing/p4/es/growth-02",

@@ -554,7 +554,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Guide des percentiles",
+    "/guides/who-growth-percentiles": "Les percentiles de croissance expliqués",
     "/baby-health": "Suivi de santé de bébé",
     "/solids-allergens": "Aliments solides et allergènes"
    },
@@ -3042,7 +3042,7 @@
    "slug": "fr/croissance-et-developpement",
    "eyebrow": "Croissance, repas et santé",
    "title": "Courbe de croissance de bébé : suivi et percentiles",
-   "description": "Notez poids, taille et tour de tête et voyez le poids de bébé sur la courbe de croissance. Cochez les étapes au fil du temps, avec des photos.",
+   "description": "Notez le poids, la taille et le tour de tête, et voyez le poids de bébé sur la courbe de croissance. Cochez les étapes et ajoutez des photos.",
    "h1": "Suivi de la courbe de croissance de bébé",
    "hero": "Chaque pesée sur la courbe de croissance. Ce suivi de croissance trace le poids, avec la taille et le périmètre crânien, et montre où se situe le poids sur la courbe de croissance. Cochez les étapes au fil du temps.",
    "crumb": "Suivi de croissance et développement",
@@ -3064,7 +3064,7 @@
    ],
    "benefits": [
     {
-     "h": "Des pesées sur la courbe de croissance",
+     "h": "Les pesées de bébé sur la courbe de croissance",
      "p": "Chaque pesée est tracée sur la plage de l’OMS, avec le dernier percentile à côté."
     },
     {

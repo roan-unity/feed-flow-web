@@ -179,11 +179,11 @@ def slide_row(slides):
 # Share pictures made from the localized store slide 01 (top crop), where the shared card names an organisation.
 SHARE = {
     ("de", "growth-development"): ("/screens/landing/p4-1690-de/og-growth.jpg",
-        "Folie zum Wachstums-Tracker: Jedes Gewicht auf der Wachstumskurve"),
+        "Bild zum Baby-Wachstumstracker: „Jedes Gewicht auf der Wachstumskurve“"),
     ("fr", "growth-development"): ("/screens/landing/p4-1690-fr/og-growth.jpg",
-        "Diapositive du suivi de croissance : Chaque pesée sur la courbe de croissance"),
+        "Image du suivi de croissance : « Chaque pesée sur la courbe de croissance »"),
     ("pt", "growth-development"): ("/screens/landing/p4-1690-pt/og-growth.jpg",
-        "Slide do acompanhamento de crescimento: Cada pesagem na curva de crescimento"),
+        "Imagem do registro de crescimento: “Cada pesagem na curva de crescimento”"),
 }
 
 

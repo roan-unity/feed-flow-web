@@ -914,7 +914,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Guía de percentiles",
+    "/guides/who-growth-percentiles": "Percentiles de crecimiento explicados",
     "/baby-health": "Registros de salud del bebé",
     "/solids-allergens": "Alimentos sólidos y alérgenos"
    },
@@ -3205,7 +3205,7 @@
    "slug": "es/crecimiento-y-desarrollo",
    "eyebrow": "Crecimiento, tomas y salud",
    "title": "Percentiles y curva de crecimiento del bebé | Feed Flow!",
-   "description": "Registra peso, talla y perímetro de la cabeza y mira el peso de tu bebé en la curva de crecimiento. Marca los hitos a medida que llegan, con fotos.",
+   "description": "Registra peso, talla y perímetro cefálico y mira el peso de tu bebé en la curva de crecimiento. Marca los hitos a medida que llegan y añade fotos.",
    "h1": "Percentiles y curva de crecimiento para tu bebé",
    "hero": "Cada pesaje en la curva de crecimiento. Este registro de crecimiento dibuja el peso, con la talla y el perímetro cefálico, y muestra dónde queda el peso en la curva de crecimiento. Marca los hitos a medida que llegan.",
    "crumb": "Registro de crecimiento y desarrollo",

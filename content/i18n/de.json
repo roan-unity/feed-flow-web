@@ -1628,7 +1628,7 @@
     ]
    ],
    "related": {
-    "/guides/who-growth-percentiles": "Ratgeber zu Perzentilen",
+    "/guides/who-growth-percentiles": "Perzentile erklärt",
     "/baby-health": "Gesundheitsdaten fürs Baby",
     "/solids-allergens": "Beikost und Allergene"
    },
@@ -3069,21 +3069,21 @@
   "growth-development": {
    "slug": "de/wachstum-entwicklung",
    "eyebrow": "Wachstum, Mahlzeiten und Gesundheit",
-   "title": "Wachstumskurve und Perzentilen fürs Baby | Feed Flow!",
-   "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der Wachstumskurve. Hake Meilensteine ab, sobald sie kommen, mit Fotos.",
-   "h1": "Wachstumskurve und Perzentilen fürs Baby",
-   "hero": "Jedes Wiegen auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
+   "title": "Wachstumskurve und Perzentile fürs Baby | Feed Flow!",
+   "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der Wachstumskurve. Hake Meilensteine ab und füge Fotos hinzu.",
+   "h1": "Wachstumskurve und Perzentile fürs Baby",
+   "hero": "Jede Wiegung auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
    "article_h": "Mehr zum Baby-Wachstumstracker",
    "heroes": [
     {
-     "caption": "Jedes Wiegen auf der Wachstumskurve",
-     "alt": "Baby-Wachstumstracker: Mayas Gewichtskarte im Tab Wachstum, das letzte Wiegen am 23. Dezember beim 54. Perzentil, die Wiegungen auf dem WHO-Bereich vom 3. bis zum 97. Perzentil eingezeichnet, und eine Tabelle der letzten drei Wiegungen."
+     "caption": "Jede Wiegung auf der Wachstumskurve",
+     "alt": "Baby-Wachstumstracker: Mayas Gewichtskarte im Tab Wachstum, die letzte Wiegung am 23. Dezember beim 54. Perzentil, die Wiegungen auf dem WHO-Bereich vom 3. bis zum 97. Perzentil eingezeichnet, und eine Tabelle der letzten drei Wiegungen."
     },
     {
-     "caption": "Füge ein Wiegen von zu Hause oder aus der Praxis hinzu",
-     "alt": "Das Fenster zum Erfassen des Gewichts: das Datum, eine Auswahl zwischen Zuhause und Klinik, ein Kommentarfeld, Tags hinzufügen, und ein Gewicht mit dem letzten Wiegen darunter."
+     "caption": "Füge eine Wiegung von zu Hause oder aus der Praxis hinzu",
+     "alt": "Das Fenster zum Erfassen des Gewichts: das Datum, eine Auswahl zwischen Zuhause und Klinik, ein Kommentarfeld, Tags hinzufügen, und ein Gewicht mit der letzten Wiegung darunter."
     },
     {
      "caption": "Das erste Mal, mit Datum abgehakt",
@@ -3093,7 +3093,7 @@
    "benefits": [
     {
      "h": "Wiegungen auf der Wachstumskurve",
-     "p": "Jedes Wiegen wird auf dem WHO-Bereich eingezeichnet, mit dem letzten Perzentil daneben."
+     "p": "Jede Wiegung wird auf dem WHO-Bereich eingezeichnet, mit dem letzten Perzentil daneben."
     },
     {
      "h": "In den Einheiten, die du nutzt",
@@ -3137,7 +3137,7 @@
     "/solids-allergens": "Beikost und Allergene"
    },
    "article": {
-    "h": "Ein Wiegen aus der Praxis",
+    "h": "Eine Wiegung aus der Praxis",
     "html": "<p>Du hast nur einen einzelnen Messwert von einer Vorsorge? Der <a href=\"/tools/baby-growth-percentile-calculator\">Perzentilrechner für das Wachstum (auf Englisch)</a> legt ihn auf die WHO-Kurve, ohne dass etwas gespeichert oder gesendet wird.</p><p>Feed Flow nutzt die <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO-Kinderwachstumsstandards</a>. Deine Kinderärztin oder dein Kinderarzt nutzt vielleicht eine andere Kurve und beurteilt einen Messwert zusammen mit der Untersuchung und der Vorgeschichte deines Babys.</p>",
     "disclaimer": {
      "h": "Ein Protokoll, keine medizinische Beratung",

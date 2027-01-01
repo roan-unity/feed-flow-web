@@ -45,7 +45,7 @@ ALT = {
  "The real bottle screen with a safe countdown ring, the start and end times, 1.5 oz taken and 2.5 oz left in the bottle.": "Den ekte flaskeskjermen med en trygg nedtellingsring, start- og sluttid, 45 ml tatt og 75 ml igjen i flasken.",
  "The real Today screen after the feed: the 1.5 oz formula bottle on top of the timeline and the day meter at 6 oz so far.": "Den ekte I dag-skjermen etter måltidet: flasken med 45 ml erstatning øverst på tidslinjen og dagsmåleren på 170 ml så langt.",
  "The real FlowCast screen showing Theo's next feed at about 11:45 AM and the feeds predicted later today.": "Den ekte FlowCast-skjermen med Theos neste måltid ved omtrent 11:45 og måltidene som er forventet senere i dag.",
- "A real Feed Flow Baby Report, Theo's last 3 weeks, with feeding totals, weight and length percentiles, and WHO growth curves.": "En ekte babyrapport fra Feed Flow, Theos siste 3 uker, med sum for mating, persentiler for vekt og lengde og vekstkurver.",
+ "A real Feed Flow Baby Report, Theo's last 3 weeks, with feeding totals, weight and length percentiles, and WHO growth curves.": "En ekte babyrapport fra Feed Flow, Theos siste 3 uker, med sum for mating, persentiler for vekt og lengde, og vekstkurver.",
  "The real Feed Flow growth card showing Theo at the 63rd percentile at the latest weigh-in, along his own curve inside the WHO range since birth.": "Det ekte vekstkortet i Feed Flow som viser Theo på 63. persentil ved siste veiing, langs sin egen kurve innenfor WHOs område siden fødselen.",
  "The real Feed Flow health page: Theo is well, with 6 of 9 major allergens introduced, each with its meals and last attempt.": "Den ekte helsesiden i Feed Flow: Theo er frisk, med 6 av 9 viktige allergener introdusert, hver med måltider og siste forsøk.",
  "The real Feed Flow activity feed showing feeds logged by You, Anna and Alex, each with the amount and time.": "Den ekte aktivitetsstrømmen i Feed Flow med måltider logget av deg, Anna og Alex, hver med mengde og klokkeslett.",
@@ -71,7 +71,7 @@ ARIA = {
 HEAD = {
  "title": "Feed Flow! Babyapp: mating, søvn og bleier | iPhone",
  "description": "Den komplette babyappen for iPhone: mating, søvn, bleier, vekstkurver, allergener, sykdom, medisiner og vaksiner, og én rapport til kontrollen.",
- "og_description": "Den komplette babyappen for iPhone: hvert måltid, søvn, bleier, WHOs vekstkurver, allergener, medisiner og vaksiner. Gratis å logge.",
+ "og_description": "Den komplette babyappen for iPhone: hvert måltid, søvn, bleier, vekstkurver, allergener, medisiner og vaksiner. Gratis å logge.",
  "tw_description": "Den komplette babyappen for iPhone: mating, søvn, bleier, vekst og helse i én oversikt. Gratis å logge.",
  "og_image_alt": "Fire ekte skjermbilder fra Feed Flow: nedtelling for flasken, FlowCast, D-vitamin og en rapport om mating og vekst",
 }

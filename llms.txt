@@ -290,7 +290,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Nara Baby Alternative? Feed Flow vs. Nara Baby: https://tryfeedflow.app/de/vergleich/nara-baby
 - Sprout Baby Alternative? Feed Flow vs. Sprout Baby: https://tryfeedflow.app/de/vergleich/sprout-baby
 - Vitamin-D-Tracker für Tropfen & Milchnahrung: https://tryfeedflow.app/de/vitamin-d-tracker
-- Wachstumskurve und Perzentilen fürs Baby: https://tryfeedflow.app/de/wachstum-entwicklung
+- Wachstumskurve und Perzentile fürs Baby: https://tryfeedflow.app/de/wachstum-entwicklung
 - Windel-Tracker: Nass oder voll mit einem Tipp: https://tryfeedflow.app/de/windel-tracker
 
 ## Guides en français

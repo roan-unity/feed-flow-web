@@ -2786,7 +2786,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/wachstum-entwicklung",
-      "title": "Wachstumskurve und Perzentilen fürs Baby | Feed Flow!",
+      "title": "Wachstumskurve und Perzentile fürs Baby | Feed Flow!",
       "intent": "Wachstum, Mahlzeiten und Gesundheit",
       "role": "hub",
       "primaryQueries": [
