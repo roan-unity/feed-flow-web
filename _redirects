@@ -74,3 +74,8 @@
 /tools/check_landing_matrix.py /404 302
 /nl/flesje-aftelling /nl/flesaftelling 301
 /nl/flesje-aftelling.html /nl/flesaftelling 301
+
+# Creator kit files that were taken down: saved links land on the creator kit page.
+/creator-kit/feedflow-creator-kit.zip /creator-kit 302
+/creator-kit/clips/feedflow-log-a-bottle.mp4 /creator-kit 302
+/creator-kit/clips/poster-log-a-bottle.jpg /creator-kit 302
