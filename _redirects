@@ -69,3 +69,8 @@
 /de/stillen-abpumpen-tracker.html /de/still-tracker 301
 /pt/amamentacao-e-bombeamento /pt/registro-de-amamentacao 301
 /pt/amamentacao-e-bombeamento.html /pt/registro-de-amamentacao 301
+
+# Internal landing page matrix and its two scripts
+/LANDING_PAGES_MATRIX.md /404 302
+/tools/landing_matrix.py /404 302
+/tools/check_landing_matrix.py /404 302
