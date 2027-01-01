@@ -3347,7 +3347,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
-      "title": "Suivi de croissance de bébé : courbe de l’OMS | Feed Flow",
+      "title": "Courbe de croissance de bébé : suivi et percentiles | Feed Flow",
       "intent": "Croissance, repas et santé",
       "role": "hub",
       "primaryQueries": [
@@ -4365,7 +4365,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka",
-      "title": "Wzrost dziecka: centyle wagi WHO i rozwój | Feed Flow",
+      "title": "Wzrost dziecka: centyle wagi i rozwój | Feed Flow",
       "intent": "Wzrost i rozwój",
       "role": "hub",
       "primaryQueries": [
@@ -6007,7 +6007,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
-      "title": "Crescimento do bebê: peso na curva da OMS | Feed Flow",
+      "title": "Crescimento do bebê: peso na curva e percentil | Feed Flow",
       "intent": "Crescimento, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
@@ -7467,7 +7467,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/tillvaxt-och-utveckling",
-      "title": "Följ bebisens tillväxt med WHO-percentiler | Feed Flow",
+      "title": "Följ bebisens tillväxt med percentiler | Feed Flow",
       "intent": "Tillväxt och utveckling",
       "role": "hub",
       "primaryQueries": [
@@ -8555,7 +8555,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
-      "title": "Groeitracker baby met WHO-gewichtspercentielen | Feed Flow",
+      "title": "Groeitracker baby met gewichtspercentielen | Feed Flow",
       "intent": "Groei en ontwikkeling",
       "role": "hub",
       "primaryQueries": [
@@ -9486,7 +9486,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/vekst-og-utvikling",
-      "title": "Vekstlogg for baby med WHO-persentiler for vekt | Feed Flow",
+      "title": "Vekstlogg for baby med persentiler for vekt | Feed Flow",
       "intent": "Vekst og utvikling",
       "role": "hub",
       "primaryQueries": [
@@ -10474,7 +10474,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/vaekst-og-udvikling",
-      "title": "Vækst for baby med WHO-percentiler for vægt | Feed Flow",
+      "title": "Vækst for baby med percentiler for vægt | Feed Flow",
       "intent": "Vækst og udvikling",
       "role": "hub",
       "primaryQueries": [
@@ -11484,7 +11484,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/kasvu-ja-kehitys",
-      "title": "Vauvan kasvuseuranta WHO:n painopersentiileillä",
+      "title": "Vauvan kasvuseuranta painopersentiileillä",
       "intent": "Kasvu ja kehitys",
       "role": "hub",
       "primaryQueries": [
@@ -12420,7 +12420,7 @@
     },
     {
       "url": "https://tryfeedflow.app/tools/baby-growth-percentile-calculator",
-      "title": "Baby Growth Percentile Calculator (WHO, Birth to 24 Months) | Feed Flow",
+      "title": "Baby Growth Percentile Calculator | Feed Flow",
       "intent": "Growth percentile calculator",
       "role": "guide",
       "primaryQueries": [
@@ -12439,7 +12439,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe",
-      "title": "Calculadora de percentiles del bebé (OMS, 0 a 24 meses) | Feed Flow",
+      "title": "Calculadora de percentiles del bebé (0 a 24 meses) | Feed Flow",
       "intent": "Calculadora de percentiles",
       "role": "guide",
       "primaryQueries": [
@@ -12456,7 +12456,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe",
-      "title": "Calculateur de percentiles bébé (OMS, de 0 à 24 mois) | Feed Flow",
+      "title": "Calculateur de percentiles bébé (de 0 à 24 mois) | Feed Flow",
       "intent": "Calculateur de percentiles",
       "role": "guide",
       "primaryQueries": [

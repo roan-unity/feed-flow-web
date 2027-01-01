@@ -148,7 +148,7 @@ Feed Flow is built around feeding first and is iPhone-only. Next to feeding it t
 - What to Track in Your Newborn's First Weeks (and What to Skip) (A short guide to what to log in a newborn's first weeks: feeds and diapers first, weight when it is taken, sleep if you want it, and what can wait.): https://tryfeedflow.app/guides/what-to-track-newborn-first-weeks
 - Why Track Baby Diapers? What Counts and Colors Tell You (Why a log of wet and dirty diapers helps in the first weeks: what the CDC, NHS and AAP say about counts and stool color, and what to show your doctor.): https://tryfeedflow.app/guides/why-track-baby-diapers
 - Should You Track Your Baby's Sleep? What a Log Shows (What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the NHS and AAP say.): https://tryfeedflow.app/guides/why-track-baby-sleep
-- Baby Growth Percentile Calculator (WHO, Birth to 24 Months) (Enter your baby's weight, length or head size and age, and see the WHO percentile as a dot on the curve. Corrected age for babies born early. Nothing you type leaves the page.): https://tryfeedflow.app/tools/baby-growth-percentile-calculator
+- Baby Growth Percentile Calculator (Enter your baby's weight, length or head size and age, and see the WHO percentile as a dot on the curve. Corrected age for babies born early. Nothing you type leaves the page.): https://tryfeedflow.app/tools/baby-growth-percentile-calculator
 - Milk Timer: How Long Is This Milk Good For? (Three taps give you a use-by clock time for breast milk or formula, with the CDC and NHS times side by side and a link to each source page.): https://tryfeedflow.app/tools/milk-timer
 
 ## Ambassador program
@@ -215,7 +215,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Percentiles y curva de crecimiento del bebé: https://tryfeedflow.app/es/crecimiento-y-desarrollo
 - App con cuenta regresiva del biberón: ¿cuándo se preparó?: https://tryfeedflow.app/es/cuenta-regresiva-del-biberon
 - FlowCast: predicción de la próxima toma y planificación de comidas: https://tryfeedflow.app/es/flowcast
-- Calculadora de percentiles del bebé (OMS, 0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
+- Calculadora de percentiles del bebé (0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
 - Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
 - Diario del bebé para el pediatra: https://tryfeedflow.app/es/informe-del-bebe
 - Hoja de ruta de Feed Flow: novedades y lo que viene: https://tryfeedflow.app/es/novedades-y-proximamente
@@ -338,11 +338,11 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Alternative à Nara Baby ? Feed Flow vs Nara Baby: https://tryfeedflow.app/fr/comparer/nara-baby
 - Alternative à Sprout Baby ? Feed Flow vs Sprout Baby: https://tryfeedflow.app/fr/comparer/sprout-baby
 - Appli compte à rebours biberon : depuis quand est-il prêt ?: https://tryfeedflow.app/fr/compte-a-rebours-biberon
-- Suivi de croissance de bébé : courbe de l’OMS: https://tryfeedflow.app/fr/croissance-et-developpement
+- Courbe de croissance de bébé : suivi et percentiles: https://tryfeedflow.app/fr/croissance-et-developpement
 - Feuille de route Feed Flow : nouveautés et à venir: https://tryfeedflow.app/fr/feuille-de-route
 - FlowCast : prochain repas et planification des repas: https://tryfeedflow.app/fr/flowcast
 - Journal des repas du nouveau-né à imprimer (PDF): https://tryfeedflow.app/fr/journal-repas-imprimable
-- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+- Calculateur de percentiles bébé (de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 - Application bébé partagée entre parents: https://tryfeedflow.app/fr/partager-le-suivi-des-repas
 - Feed Flow pour consultantes en lactation et pédiatres: https://tryfeedflow.app/fr/pour-les-professionnels
 - Questions et réponses sur Feed Flow, pour parents et pros: https://tryfeedflow.app/fr/questions
@@ -415,7 +415,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Monitor snu dziecka: drzemki i noce obok każdego karmienia: https://tryfeedflow.app/pl/sen-dziecka
 - Witamina D: krople i mleko modyfikowane: https://tryfeedflow.app/pl/witamina-d
 - Aplikacja dla niemowlaka, w której zapisujecie oboje z partnerem: https://tryfeedflow.app/pl/wspolny-dziennik-karmien
-- Wzrost dziecka: centyle wagi WHO i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
+- Wzrost dziecka: centyle wagi i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
 - Zdrowie dziecka: sen, pieluszki, leki i reakcje: https://tryfeedflow.app/pl/zdrowie-dziecka
 
 ## Guias em português
@@ -466,7 +466,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - App de Contagem da Mamadeira: Quando Foi Preparada?: https://tryfeedflow.app/pt/contagem-regressiva-mamadeira
 - Controle de fraldas: molhada ou suja em um toque: https://tryfeedflow.app/pt/controle-de-fraldas
 - Controle de Vitamina D: Gotas e Fórmula: https://tryfeedflow.app/pt/controle-vitamina-d
-- Crescimento do bebê: peso na curva da OMS: https://tryfeedflow.app/pt/crescimento-desenvolvimento
+- Crescimento do bebê: peso na curva e percentil: https://tryfeedflow.app/pt/crescimento-desenvolvimento
 - Diário de Mamadas do Recém-nascido para Imprimir: https://tryfeedflow.app/pt/diario-alimentar-para-imprimir
 - FlowCast: Previsão da Próxima Mamada: https://tryfeedflow.app/pt/flowcast
 - Registro de introdução alimentar e alérgenos: https://tryfeedflow.app/pt/introducao-alimentar-alergenos
@@ -599,7 +599,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - App för nyfödda: matning och blöjor: https://tryfeedflow.app/sv/nyfodd-logg
 - Feed Flows färdplan: nyheter och vad som kommer: https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer
 - Bebisens sömn: logga tupplurar och nätter: https://tryfeedflow.app/sv/somnloggning
-- Följ bebisens tillväxt med WHO-percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
+- Följ bebisens tillväxt med percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
 - Gratis utskrivbar matningslogg för nyfödda (PDF): https://tryfeedflow.app/sv/utskrivbar-matningslogg
 - Feed Flow: frågor och svar för föräldrar och yrkespersoner: https://tryfeedflow.app/sv/vanliga-fragor
 
@@ -645,7 +645,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Flesvoeding bijhouden, fles-timer en merken: https://tryfeedflow.app/nl/flesvoeding-bijhouden
 - FlowCast: voorspelling volgende voeding en planning: https://tryfeedflow.app/nl/flowcast-volgende-voeding
 - Gratis babytracker voor iPhone, zonder advertenties: https://tryfeedflow.app/nl/gratis-babytracker-voeding
-- Groeitracker baby met WHO-gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
+- Groeitracker baby met gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
 - Luiertracker: natte en vieze luiers met één tik: https://tryfeedflow.app/nl/luiertracker
 - App voor pasgeborenen: voeding en luiers: https://tryfeedflow.app/nl/pasgeborene-bijhouden
 - Feed Flow routekaart: wat is nieuw en wat komt eraan: https://tryfeedflow.app/nl/routekaart
@@ -723,7 +723,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Spørsmål og svar om Feed Flow for foreldre og fagfolk: https://tryfeedflow.app/no/sporsmal-og-svar
 - Gratis utskrivbart skjema for nyfødt (PDF): https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt
 - Feed Flow veikart: nytt og det som kommer: https://tryfeedflow.app/no/veikart
-- Vekstlogg for baby med WHO-persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
+- Vekstlogg for baby med persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
 
 ## Guider på dansk
 - Guider om at give din baby mad: https://tryfeedflow.app/da/guider
@@ -784,7 +784,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Søvntracker til baby: lure og nætter ved måltiderne: https://tryfeedflow.app/da/sovnsporing
 - Spørgsmål og svar om Feed Flow til forældre og fagfolk: https://tryfeedflow.app/da/sporgsmal-og-svar
 - Feed Flow til amningskonsulenter og børnelæger: https://tryfeedflow.app/da/til-fagpersoner
-- Vækst for baby med WHO-percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
+- Vækst for baby med percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
 
 ## Oppaat suomeksi
 - Oppaat vauvan ruokintaan: https://tryfeedflow.app/fi/oppaat
@@ -826,7 +826,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Ilmainen vauvan syöttöseuranta iPhonelle, ei mainoksia: https://tryfeedflow.app/fi/ilmainen-vauvan-syottoseuranta
 - Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta: https://tryfeedflow.app/fi/imetys-ja-pumppaus
 - Vauvasovellus, johon sinä ja kumppanisi voitte kirjata: https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa
-- Vauvan kasvuseuranta WHO:n painopersentiileillä: https://tryfeedflow.app/fi/kasvu-ja-kehitys
+- Vauvan kasvuseuranta painopersentiileillä: https://tryfeedflow.app/fi/kasvu-ja-kehitys
 - Kiinteiden, allergeenien ja reaktioiden seuranta: https://tryfeedflow.app/fi/kiinteat-ja-allergeenit
 - Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet: https://tryfeedflow.app/fi/korvikeruokinta
 - Pullon ajastin: milloin pullo on valmistettu?: https://tryfeedflow.app/fi/pullon-ajastin
@@ -848,7 +848,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Yhdistelmäruokinnan seuranta: imetys ja korvike: https://tryfeedflow.app/fi/yhdistelmaruokinta
 
 ## Pages en français
-- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+- Calculateur de percentiles bébé (de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
 ## Languages
 
