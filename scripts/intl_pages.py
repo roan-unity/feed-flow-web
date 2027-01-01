@@ -188,7 +188,7 @@ C["it"] = dict(
 
 C["nl"] = dict(
     lang="nl", locale="nl_NL", size="a4",
-    title="Feed Flow: app voor borstvoeding, flesvoeding en kolven | iPhone",
+    title="Feed Flow: app voor borstvoeding, flesvoeding en kolven",
     description="Feed Flow is een baby-app voor iPhone, helemaal in het Nederlands. Houd borstvoeding, kolven, flesjes en kunstvoeding bij. Gratis, zonder advertenties.",
     eyebrow="Baby-app in het Nederlands", h1="Voedingslogboek voor borstvoeding, kolven en flesjes",
     intro="Feed Flow is de app voor alles wat je baby eet: borstvoeding, kolven, moedermelk uit de fles, kunstvoeding en vaste voeding, op één tijdlijn. De app is helemaal in het Nederlands, gemaakt in Noorwegen, en bijhouden is gratis. Geen advertenties, en de gegevens staan in je eigen iCloud.",
@@ -244,7 +244,7 @@ C["pl"] = dict(
 
 C["pt"] = dict(
     lang="pt-BR", locale="pt_BR", size="a4",
-    title="Feed Flow: app de amamentação e mamadeira para bebês | iPhone",
+    title="Feed Flow: app de amamentação e mamadeira para bebês",
     description="Feed Flow é um app para bebês no iPhone, todo em português. Registre amamentação, extração, mamadeiras e fórmula em uma linha do tempo. Grátis e sem anúncios.",
     eyebrow="App para bebês em português", h1="Registro de mamadas, extração e mamadeiras",
     intro="Feed Flow é o app para tudo o que seu bebê come: amamentação, extração, leite materno na mamadeira, fórmula e introdução alimentar, em uma só linha do tempo. O app é todo em português, foi criado na Noruega e registrar é grátis. Sem anúncios, e os dados ficam no seu próprio iCloud.",
@@ -284,8 +284,8 @@ def complete_section(h, p, li, plans, note):
 
 
 C["es"].update(
-    title="Feed Flow! Diario del bebé: fórmula, sueño y pañales | iPhone",
-    description="La app completa para tu bebé en iPhone, totalmente en español: lactancia, biberones y fórmula, sueño, pañales, crecimiento, alérgenos, medicinas y vacunas. Sin anuncios.",
+    title="Feed Flow! Diario del bebé: fórmula, sueño y pañales",
+    description="La app completa para tu bebé en iPhone: lactancia, biberones y fórmula, sueño, pañales, crecimiento, alérgenos, medicinas y vacunas. Sin anuncios.",
     eyebrow="Alimentación · Sueño · Pañales · Crecimiento · Salud", h1="La app completa para tu bebé, sin abrumarte",
     intro="Registra cada toma, cada siesta, cada pañal y cada dosis con un toque. Sigue el crecimiento en las curvas de la OMS. Guarda alérgenos, días de enfermedad, medicinas y vacunas en un solo registro, y lleva todo a la consulta en un informe. La app está totalmente en español, se creó en Noruega y registrar es gratis. Sin anuncios, y los datos se guardan en tu propio iCloud.",
     complete=("Todo sobre tu bebé, en un solo lugar", "Alimentación, sueño, pañales, crecimiento, salud y lo médico están en la misma línea de tiempo. Usa las partes que necesites y deja el resto.",
@@ -302,8 +302,8 @@ C["es"].update(
 C["es"]["ui"]["blurb"] = "Feed Flow! es la app completa para tu bebé en iPhone, creada en Noruega por Zeolite. Alimentación, sueño, pañales, crecimiento y salud en una app tranquila, con la privacidad primero."
 
 C["fr"].update(
-    title="Feed Flow : appli bébé, alimentation, sommeil et couches | iPhone",
-    description="L'appli bébé complète pour iPhone, entièrement en français : allaitement, biberons, sommeil, couches, croissance, allergènes, médicaments et vaccins. Sans publicité.",
+    title="Feed Flow : appli bébé, alimentation, sommeil et couches",
+    description="L'appli bébé complète pour iPhone : allaitement, biberons, sommeil, couches, croissance, allergènes, médicaments et vaccins. Sans publicité.",
     eyebrow="Alimentation · Sommeil · Couches · Croissance · Santé", h1="L'appli bébé complète, sans jamais en faire trop",
     intro="Notez chaque tétée, chaque biberon, chaque sieste, chaque couche et chaque dose d'un geste. Suivez la croissance sur les courbes de l'OMS. Gardez allergènes, jours de maladie, médicaments et vaccins dans un seul suivi, et apportez le tout au rendez-vous dans un rapport. L'appli est entièrement en français, conçue en Norvège, et la saisie est gratuite. Pas de publicité, et les données restent dans votre propre iCloud.",
     complete=("Tout sur votre bébé, au même endroit", "Alimentation, sommeil, couches, croissance, santé et suivi médical partagent la même chronologie. Utilisez ce dont vous avez besoin et laissez le reste.",
@@ -319,7 +319,7 @@ C["fr"].update(
 C["fr"]["ui"]["blurb"] = "Feed Flow! est l'appli bébé complète pour iPhone, conçue en Norvège par Zeolite. Alimentation, sommeil, couches, croissance et santé dans une appli apaisante, respectueuse de la vie privée."
 
 C["de"].update(
-    title="Feed Flow: Baby-App für Ernährung, Schlaf und Windeln | iPhone",
+    title="Feed Flow: Baby-App für Ernährung, Schlaf und Windeln",
     description="Die komplette Baby-App fürs iPhone, ganz auf Deutsch: Stillen, Fläschchen, Schlaf, Windeln, Wachstum, Allergene, Medikamente und Impfungen. Ohne Werbung.",
     eyebrow="Ernährung · Schlaf · Windeln · Wachstum · Gesundheit", h1="Die komplette Baby-App, die nie zu viel wird",
     intro="Protokolliere jede Mahlzeit, jedes Nickerchen, jede Windel und jede Dosis mit einem Tipp. Verfolge das Wachstum auf den WHO-Kurven. Halte Allergene, Krankheitstage, Medikamente und Impfungen an einem Ort fest und nimm alles als einen Bericht mit zur Vorsorge. Die App ist komplett auf Deutsch, wurde in Norwegen entwickelt, und das Protokollieren ist kostenlos. Keine Werbung, und die Daten liegen in deiner eigenen iCloud.",

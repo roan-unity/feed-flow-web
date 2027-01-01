@@ -9,7 +9,8 @@ import landing_matrix as lm
 PRICE = re.compile(r"(?<!\w)(free|gratis|gratuit(?:e|s|es|o|a|i|ement)?|kostenlos\w*|grátis|ilmai(?:nen|set|seksi|sta)|darmow\w*|bezpłatn\w*|za darmo)(?!\w)|[$€£]\s?\d|\d\s?(?:[$€£]|kr\b|zł|USD|NOK|EUR)", re.I)
 ORG = re.compile(r"(?<!\w)(WHO|OMS|AAP|CDC|NHS|EFSA)(?!\w)")
 ENGLISH = re.compile(r"\b(the|your|and|with|from|when)\b", re.I)
-WARN = {"title over 60", "description over 160"}
+PRICE_TEXT = "price word in title, description or body (the founder's)"
+WARN = {"title over 60", "description over 160", PRICE_TEXT}
 
 
 def is_screen(src):
@@ -60,6 +61,11 @@ def check(m, matrix_files):
                                   + ([(p["og_alt"][0], p["og_alt"][1], "social card alt")] if p["og_alt"][0] else [])):
             hit = PRICE.search(text)
             if hit: F("price word by a picture", p, f"{where} '{hit[0]}': {text[:110]}", line)
+        for where, line, text in [("title", None, p["title"]), ("description", None, p["desc"])] + [("body", n, t) for n, t in p["text"]]:
+            hit = PRICE.search(text)
+            if hit:
+                a = max(0, hit.start() - 60)
+                F(PRICE_TEXT, p, f"{where} '{hit[0]}': {text[a:hit.end() + 40]}", line)
         if len(p["title"]) > 60: F("title over 60", p, f"{len(p['title'])}: {p['title']}")
         if len(p["desc"]) > 160: F("description over 160", p, f"{len(p['desc'])} characters")
         if not p["title"] or not p["desc"] or not p["h1"]: F("empty title, description or h1", p, "")
@@ -80,6 +86,8 @@ def check(m, matrix_files):
     fresh = strip(lm.render(m))
     for name, text in matrix_files.items():
         if text is None or strip(text) != fresh: F("stale or missing matrix", None, name)
+    if lm.PAIRING.exists() and lm.PAIRING.read_text() != lm.pairing_text(m):
+        F("stale pairing file for the product pages matrix", None, str(lm.PAIRING))
     return out
 
 
@@ -95,6 +103,7 @@ def self_test(m, files):
         "picture file missing": lambda c: pic(c).update(files=["/screens/no-such.webp"]),
         "alt text not in page language": lambda c: pic(c).update(alt="The night of your baby and the day"),
         "price word by a picture": lambda c: pic(c).update(alt="Kostenlos"),
+        PRICE_TEXT: lambda c: first(c)["text"].append((1, "Gratis laden.")),
         "title over 60": lambda c: first(c).update(title="x" * 61),
         "description over 160": lambda c: first(c).update(desc="x" * 161),
         "organisation name in title or h1": lambda c: first(c).update(h1="WHO charts"),
@@ -102,6 +111,7 @@ def self_test(m, files):
         "hreflang not reciprocal": lambda c: first(c, "fr")["hreflang"].pop("de"),
         "canonical not self": lambda c: first(c).update(canonical=[lm.SITE + "/x"]),
         "not in sitemap": lambda c: first(c).update(in_sitemap=False),
+        "stale pairing file for the product pages matrix": lambda c: first(c).update(desc="changed"),
         "stale or missing matrix": lambda c: first(c).update(h1="changed"),
     }
     base = collections.Counter(k for k, *_ in check(m, files))

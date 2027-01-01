@@ -595,7 +595,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de",
-      "title": "Feed Flow: Baby-App für Ernährung, Schlaf und Windeln | iPhone",
+      "title": "Feed Flow: Baby-App für Ernährung, Schlaf und Windeln",
       "intent": "Ernährung · Schlaf · Windeln · Wachstum · Gesundheit",
       "role": "hub",
       "primaryQueries": [
@@ -613,7 +613,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es",
-      "title": "Feed Flow! Diario del bebé: fórmula, sueño y pañales | iPhone",
+      "title": "Feed Flow! Diario del bebé: fórmula, sueño y pañales",
       "intent": "Alimentación · Sueño · Pañales · Crecimiento · Salud",
       "role": "hub",
       "primaryQueries": [
@@ -649,7 +649,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr",
-      "title": "Feed Flow : appli bébé, alimentation, sommeil et couches | iPhone",
+      "title": "Feed Flow : appli bébé, alimentation, sommeil et couches",
       "intent": "Alimentation · Sommeil · Couches · Croissance · Santé",
       "role": "hub",
       "primaryQueries": [
@@ -685,7 +685,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl",
-      "title": "Feed Flow: app voor borstvoeding, flesvoeding en kolven | iPhone",
+      "title": "Feed Flow: app voor borstvoeding, flesvoeding en kolven",
       "intent": "Baby-app in het Nederlands",
       "role": "hub",
       "primaryQueries": [
@@ -721,7 +721,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt",
-      "title": "Feed Flow: app de amamentação e mamadeira para bebês | iPhone",
+      "title": "Feed Flow: app de amamentação e mamadeira para bebês",
       "intent": "App para bebês em português",
       "role": "hub",
       "primaryQueries": [
@@ -3347,7 +3347,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
-      "title": "Suivi de croissance de bébé : courbe de l’OMS | Feed Flow",
+      "title": "Courbe de croissance de bébé : suivi et percentiles",
       "intent": "Croissance, repas et santé",
       "role": "hub",
       "primaryQueries": [
@@ -4314,7 +4314,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym",
-      "title": "Karmienie mlekiem modyfikowanym: butelki i odliczanie | Feed Flow",
+      "title": "Karmienie mlekiem modyfikowanym: butelki i odliczanie",
       "intent": "Mleko modyfikowane i butelka",
       "role": "hub",
       "primaryQueries": [
@@ -4331,7 +4331,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/karmienie-piersia-i-odciaganie",
-      "title": "Karmienie piersią, odciąganie i karmienie mieszane | Feed Flow",
+      "title": "Karmienie piersią, odciąganie i karmienie mieszane",
       "intent": "Karmienie piersią, odciąganie i karmienie mieszane",
       "role": "hub",
       "primaryQueries": [
@@ -4365,7 +4365,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka",
-      "title": "Wzrost dziecka: centyle wagi WHO i rozwój | Feed Flow",
+      "title": "Wzrost dziecka: centyle wagi i rozwój | Feed Flow",
       "intent": "Wzrost i rozwój",
       "role": "hub",
       "primaryQueries": [
@@ -4753,7 +4753,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/sen-dziecka",
-      "title": "Monitor snu dziecka: drzemki i noce obok każdego karmienia | Feed Flow",
+      "title": "Monitor snu dziecka: drzemki i noce obok każdego karmienia",
       "intent": "Monitor snu",
       "role": "hub",
       "primaryQueries": [
@@ -4770,7 +4770,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/dziennik-pieluszek",
-      "title": "Monitor pieluszek: mokre i brudne pieluszki jednym dotknięciem | Feed Flow",
+      "title": "Monitor pieluszek: mokre i brudne pieluszki | Feed Flow",
       "intent": "Monitor pieluszek",
       "role": "hub",
       "primaryQueries": [
@@ -6007,7 +6007,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
-      "title": "Crescimento do bebê: peso na curva da OMS | Feed Flow",
+      "title": "Crescimento do bebê: peso na curva e percentil | Feed Flow",
       "intent": "Crescimento, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
@@ -7467,7 +7467,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/tillvaxt-och-utveckling",
-      "title": "Följ bebisens tillväxt med WHO-percentiler | Feed Flow",
+      "title": "Följ bebisens tillväxt med percentiler | Feed Flow",
       "intent": "Tillväxt och utveckling",
       "role": "hub",
       "primaryQueries": [
@@ -7484,7 +7484,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/bebisens-halsa",
-      "title": "Bebisens hälsa: sömn, blöjor, medicin och reaktioner | Feed Flow",
+      "title": "Bebisens hälsa: sömn, blöjor, medicin och reaktioner",
       "intent": "Bebisens hälsouppgifter",
       "role": "hub",
       "primaryQueries": [
@@ -8385,7 +8385,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/baby-gezondheid",
-      "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen | Feed Flow",
+      "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen",
       "intent": "Gezondheidsgegevens van je baby",
       "role": "hub",
       "primaryQueries": [
@@ -8555,7 +8555,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
-      "title": "Groeitracker baby met WHO-gewichtspercentielen | Feed Flow",
+      "title": "Groeitracker baby met gewichtspercentielen | Feed Flow",
       "intent": "Groei en ontwikkeling",
       "role": "hub",
       "primaryQueries": [
@@ -8807,7 +8807,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/borstvoeding-kolven",
-      "title": "Borstvoeding, kolven en gemengde voeding bijhouden | Feed Flow",
+      "title": "Borstvoeding, kolven en gemengde voeding bijhouden",
       "intent": "Borstvoeding, kolven & gemengde voeding",
       "role": "hub",
       "primaryQueries": [
@@ -9077,7 +9077,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/slaap-bijhouden",
-      "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding | Feed Flow",
+      "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding",
       "intent": "Slaap bijhouden",
       "role": "hub",
       "primaryQueries": [
@@ -9191,7 +9191,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/voedingslogboek-delen",
-      "title": "Babytracker waarin jij en je partner allebei loggen | Feed Flow",
+      "title": "Babytracker waarin jij en je partner allebei loggen",
       "intent": "Gedeeld voedingslogboek",
       "role": "hub",
       "primaryQueries": [
@@ -9435,7 +9435,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/morsmelkerstatning",
-      "title": "Logg for morsmelkerstatning, flaskenedtelling og merker | Feed Flow",
+      "title": "Logg for morsmelkerstatning, flaskenedtelling og merker",
       "intent": "Morsmelkerstatning og flaskemating",
       "role": "hub",
       "primaryQueries": [
@@ -9486,7 +9486,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/vekst-og-utvikling",
-      "title": "Vekstlogg for baby med WHO-persentiler for vekt | Feed Flow",
+      "title": "Vekstlogg for baby med persentiler for vekt | Feed Flow",
       "intent": "Vekst og utvikling",
       "role": "hub",
       "primaryQueries": [
@@ -9503,7 +9503,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/babyhelse",
-      "title": "Helselogg for baby: søvn, bleier, medisin og reaksjoner | Feed Flow",
+      "title": "Helselogg for baby: søvn, bleier, medisin og reaksjoner",
       "intent": "Babyens helselogg",
       "role": "hub",
       "primaryQueries": [
@@ -9874,7 +9874,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/sovnlogg",
-      "title": "Søvnlogg for baby: lur og natt ved siden av måltidene | Feed Flow",
+      "title": "Søvnlogg for baby: lur og natt ved siden av måltidene",
       "intent": "Søvnlogg",
       "role": "hub",
       "primaryQueries": [
@@ -10423,7 +10423,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/modermaelkserstatning-flaskemaltider",
-      "title": "Tracker til modermælkserstatning, flaskenedtælling og mærker | Feed Flow",
+      "title": "Tracker til modermælkserstatning, flaskenedtælling og mærker",
       "intent": "Modermælkserstatning og flaskemåltider",
       "role": "hub",
       "primaryQueries": [
@@ -10457,7 +10457,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/fast-foede-og-allergener",
-      "title": "Tracker til fast føde, allergener og reaktioner hos baby | Feed Flow",
+      "title": "Tracker til fast føde, allergener og reaktioner hos baby",
       "intent": "Fast føde og allergener",
       "role": "hub",
       "primaryQueries": [
@@ -10474,7 +10474,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/vaekst-og-udvikling",
-      "title": "Vækst for baby med WHO-percentiler for vægt | Feed Flow",
+      "title": "Vækst for baby med percentiler for vægt | Feed Flow",
       "intent": "Vækst og udvikling",
       "role": "hub",
       "primaryQueries": [
@@ -10491,7 +10491,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/babys-helbred",
-      "title": "Tracker til babys helbred: søvn, bleer, medicin og reaktioner | Feed Flow",
+      "title": "Tracker til babys helbred: søvn, bleer, medicin | Feed Flow",
       "intent": "Optegnelser om babys helbred",
       "role": "hub",
       "primaryQueries": [
@@ -10862,7 +10862,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/sovnsporing",
-      "title": "Søvntracker til baby: lure og nætter ved måltiderne | Feed Flow",
+      "title": "Søvntracker til baby: lure og nætter ved måltiderne",
       "intent": "Søvntracker",
       "role": "hub",
       "primaryQueries": [
@@ -11466,7 +11466,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/imetys-ja-pumppaus",
-      "title": "Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta | Feed Flow",
+      "title": "Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta",
       "intent": "Imetys, pumppaus ja yhdistelmäruokinta",
       "role": "hub",
       "primaryQueries": [
@@ -11484,7 +11484,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/kasvu-ja-kehitys",
-      "title": "Vauvan kasvuseuranta WHO:n painopersentiileillä",
+      "title": "Vauvan kasvuseuranta painopersentiileillä",
       "intent": "Kasvu ja kehitys",
       "role": "hub",
       "primaryQueries": [
@@ -11520,7 +11520,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/korvikeruokinta",
-      "title": "Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet | Feed Flow",
+      "title": "Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet",
       "intent": "Korvike ja pulloruokinta",
       "role": "hub",
       "primaryQueries": [
@@ -11772,7 +11772,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/unenseuranta",
-      "title": "Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä | Feed Flow",
+      "title": "Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä",
       "intent": "Unen seuranta",
       "role": "hub",
       "primaryQueries": [
@@ -11790,7 +11790,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/vaippaseuranta",
-      "title": "Vaippaseuranta: märät ja likaiset vaipat yhdellä napautuksella | Feed Flow",
+      "title": "Vaippaseuranta: märät ja likaiset vaipat | Feed Flow",
       "intent": "Vaippaseuranta",
       "role": "hub",
       "primaryQueries": [
@@ -12247,7 +12247,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa",
-      "title": "Vauvasovellus, johon sinä ja kumppanisi voitte kirjata | Feed Flow",
+      "title": "Vauvasovellus, johon sinä ja kumppanisi voitte kirjata",
       "intent": "Jaettu syöttöloki",
       "role": "hub",
       "primaryQueries": [

@@ -526,7 +526,7 @@
   },
   "growth-development": {
    "slug": "sv/tillvaxt-och-utveckling",
-   "title": "Följ bebisens tillväxt med WHO-percentiler | Feed Flow",
+   "title": "Följ bebisens tillväxt med percentiler | Feed Flow",
    "description": "Följ bebisens vikt, längd och huvudomfång mot WHO:s tillväxtreferenser. Se percentiler, följ milstolpar i utvecklingen och dela en tydlig bebisrapport.",
    "eyebrow": "Tillväxt och utveckling",
    "h1": "Gör vikt, längd och huvudomfång till en berättelse du kan följa.",
@@ -567,8 +567,8 @@
   },
   "baby-health": {
    "slug": "sv/bebisens-halsa",
-   "title": "Bebisens hälsa: sömn, blöjor, medicin och reaktioner | Feed Flow",
-   "description": "Logga sömn, blöjor, medicin, vaccin, D-vitamin, allergener, reaktioner och hälsoanteckningar på en tidslinje. Ta med tydligare uppgifter till barnläkaren eller BVC.",
+   "title": "Bebisens hälsa: sömn, blöjor, medicin och reaktioner",
+   "description": "Logga sömn, blöjor, medicin, vaccin, D-vitamin, allergener, reaktioner och hälsoanteckningar på en tidslinje. Ta med tydligare uppgifter till barnläkaren.",
    "eyebrow": "Bebisens hälsouppgifter",
    "h1": "Hälsouppgifterna du aldrig vill behöva rekonstruera ur minnet.",
    "intro": "Samla sömn, blöjor, medicin, vaccinationsdatum, hälsoreaktioner, allergener, tillskott och anteckningar bredvid mat och tillväxt. Feed Flow minns loggen, medan de medicinska råden ges av din vårdgivare.",
@@ -1337,7 +1337,7 @@
    "slug": "sv/dela-matningsloggen",
    "nav": "Dela loggen",
    "title": "Bebisapp där både du och din partner kan logga | Feed Flow",
-   "description": "Dela en matningslogg med din partner, mor- och farföräldrar eller en barnvakt. Alla loggar från sin egen iPhone. Delning är gratis, utan gräns för antalet omsorgspersoner.",
+   "description": "Dela en matningslogg med din partner, mor- och farföräldrar eller en barnvakt. Delning är gratis, utan gräns för antalet omsorgspersoner.",
    "eyebrow": "Delad matningslogg",
    "h1": "Vilken bebisapp kan både jag och min partner logga i?",
    "intro": "Med Feed Flow bjuder du in alla som tar hand om din bebis till samma logg. Var och en loggar från sin egen iPhone via sin egen iCloud, så ingen behöver fråga \"när åt hon senast?\" en gång till. Delning är gratis och det finns ingen gräns för antalet omsorgspersoner.",

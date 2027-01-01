@@ -553,7 +553,7 @@
   "breastfeeding-pumping": {
    "slug": "fi/imetys-ja-pumppaus",
    "nav": "Imetys ja pumppaus",
-   "title": "Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta | Feed Flow",
+   "title": "Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta",
    "description": "Kirjaa imetys, pumppaus, pumpattu maito ja korvike yhdessä. Feed Flow antaa vanhemmille ja imetysasiantuntijoille selkeän ruokintahistorian ilman arvostelua.",
    "eyebrow": "Imetys, pumppaus ja yhdistelmäruokinta",
    "h1": "Ruokintarutiinisi ei tarvitse erillisiä sovelluksia.",
@@ -599,7 +599,7 @@
   "growth-development": {
    "slug": "fi/kasvu-ja-kehitys",
    "nav": "Kasvu ja kehitys",
-   "title": "Vauvan kasvuseuranta WHO:n painopersentiileillä",
+   "title": "Vauvan kasvuseuranta painopersentiileillä",
    "description": "Seuraa vauvan painoa, pituutta ja päänympärystä WHO:n kasvuviitteisiin verrattuna. Näe persentiilit, seuraa merkkipaaluja ja jaa selkeä vauvaraportti.",
    "eyebrow": "Kasvu ja kehitys",
    "h1": "Muuta paino, pituus ja päänympärys tarinaksi, jota voit seurata.",
@@ -683,7 +683,7 @@
   "formula-feeding": {
    "slug": "fi/korvikeruokinta",
    "nav": "Korvikeruokinta",
-   "title": "Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet | Feed Flow",
+   "title": "Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet",
    "description": "Seuraa korvikepulloja, merkkejä, valmistusaikoja, määriä ja D-vitamiinia. Vertaa pakkausmerkintöjä ja käytä pullon ajastinta ja suunnittelua.",
    "eyebrow": "Korvike ja pulloruokinta",
    "h1": "Korvikeruokinta ilman päässälaskua.",
@@ -1363,7 +1363,7 @@
   "sleep-tracker": {
    "slug": "fi/unenseuranta",
    "nav": "Unen seuranta",
-   "title": "Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä | Feed Flow",
+   "title": "Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä",
    "description": "Seuraa vauvan unta samassa iPhone-sovelluksessa kuin syöttöjä ja vaippoja. Yksi napautus alkuun, toinen heräämiseen, myös lukitusnäytöltä.",
    "eyebrow": "Unen seuranta",
    "h1": "Onko vauvaseurantasovellusta, joka kirjaa unen syöttöjen viereen?",
@@ -1417,7 +1417,7 @@
   "diaper-tracker": {
    "slug": "fi/vaippaseuranta",
    "nav": "Vaippaseuranta",
-   "title": "Vaippaseuranta: märät ja likaiset vaipat yhdellä napautuksella | Feed Flow",
+   "title": "Vaippaseuranta: märät ja likaiset vaipat | Feed Flow",
    "description": "Laske vauvan märät ja likaiset vaipat samassa iPhone-sovelluksessa kuin syötöt. Yksi napautus ja päivittäiset määrät valmiina kätilölle tai lastenlääkärille.",
    "eyebrow": "Vaippaseuranta",
    "h1": "Miten pidän kirjaa märistä ja likaisista vaipoista?",
@@ -1472,7 +1472,7 @@
    "slug": "fi/vauvan-terveys",
    "nav": "Vauvan terveys",
    "title": "Vauvan terveysseuranta: uni, vaipat, lääkkeet | Feed Flow",
-   "description": "Kirjaa uni, vaipat, lääkkeet, rokotukset, D-vitamiini, allergeenit, reaktiot ja terveysmuistiinpanot yhteen aikajanaan. Vie selkeämmät tiedot neuvolaan tai lääkärille.",
+   "description": "Kirjaa uni, vaipat, lääkkeet, rokotukset, D-vitamiini, allergeenit, reaktiot ja terveysmuistiinpanot yhteen aikajanaan. Vie tiedot neuvolaan tai lääkärille.",
    "eyebrow": "Vauvan terveystiedot",
    "h1": "Terveystiedot, joita sinun ei tarvitse muistaa ulkoa.",
    "intro": "Pidä uni, vaipat, lääkkeet, rokotuspäivät, terveysreaktiot, allergeenit, lisäravinteet ja muistiinpanot syöttöjen ja kasvun rinnalla. Feed Flow muistaa kirjauksen, ja lääketieteelliset neuvot saat terveydenhuollon ammattilaiselta.",
@@ -2515,8 +2515,8 @@
   "share-feeding-log": {
    "slug": "fi/jaa-syottoloki-kumppanin-kanssa",
    "nav": "Jaettu syöttöloki",
-   "title": "Vauvasovellus, johon sinä ja kumppanisi voitte kirjata | Feed Flow",
-   "description": "Jaa yksi vauvan syöttöloki kumppanin, isovanhempien tai hoitajan kanssa. Jokainen kirjaa omalta iPhoneltaan. Jakaminen on ilmaista, eikä hoitajien määrää rajoiteta.",
+   "title": "Vauvasovellus, johon sinä ja kumppanisi voitte kirjata",
+   "description": "Jaa yksi vauvan syöttöloki kumppanin, isovanhempien tai hoitajan kanssa. Jakaminen on ilmaista, eikä hoitajien määrää rajoiteta.",
    "eyebrow": "Jaettu syöttöloki",
    "h1": "Mikä vauvasovellus sopii, kun sekä minä että kumppanini haluamme kirjata?",
    "intro": "Feed Flow antaa kutsua kaikki vauvaa hoitavat samaan lokiin. Jokainen kirjaa omalta iPhoneltaan oman iCloudinsa kautta, joten kenenkään ei tarvitse enää kysyä ”söikö hän?”. Jakaminen on ilmaista, eikä hoitajien määrää rajoiteta.",

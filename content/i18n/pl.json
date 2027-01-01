@@ -392,8 +392,8 @@
   "formula-feeding": {
    "slug": "pl/karmienie-mlekiem-modyfikowanym",
    "nav": "Mleko modyfikowane",
-   "title": "Karmienie mlekiem modyfikowanym: butelki i odliczanie | Feed Flow",
-   "description": "Zapisuj butelki z mlekiem modyfikowanym, marki, czas przygotowania, ilości i witaminę D. Porównuj etykiety i korzystaj z odliczania butelki oraz planowania posiłków.",
+   "title": "Karmienie mlekiem modyfikowanym: butelki i odliczanie",
+   "description": "Zapisuj butelki z mlekiem modyfikowanym, marki, czas przygotowania, ilości i witaminę D. Porównuj etykiety i korzystaj z odliczania butelki.",
    "eyebrow": "Mleko modyfikowane i butelka",
    "h1": "Karmienie mlekiem modyfikowanym, bez liczenia w głowie.",
    "intro": "Każda butelka, marka mleka, ilość i czas przygotowania w jednym spokojnym zapisie. Feed Flow pomaga z odliczaniem, sumami z dnia i planowaniem, a źródłem porad o karmieniu pozostają etykieta i twój lekarz lub inny specjalista.",
@@ -441,8 +441,8 @@
   "breastfeeding-pumping": {
    "slug": "pl/karmienie-piersia-i-odciaganie",
    "nav": "Karmienie piersią",
-   "title": "Karmienie piersią, odciąganie i karmienie mieszane | Feed Flow",
-   "description": "Zapisuj karmienie piersią, odciąganie, odciągnięte mleko i mleko modyfikowane razem. Feed Flow daje rodzicom i doradcom laktacyjnym jasną historię karmienia, bez ocen.",
+   "title": "Karmienie piersią, odciąganie i karmienie mieszane",
+   "description": "Zapisuj karmienie piersią, odciąganie, odciągnięte mleko i mleko modyfikowane razem. Feed Flow daje rodzicom i doradcom laktacyjnym jasną historię karmienia.",
    "eyebrow": "Karmienie piersią, odciąganie i karmienie mieszane",
    "h1": "Twoje karmienie nie potrzebuje osobnych aplikacji.",
    "intro": "Karmisz piersią, odciągasz, podajesz odciągnięte mleko, używasz mleka modyfikowanego albo łączysz wszystko. Feed Flow trzyma cały obraz karmienia razem i zamienia go w przydatną historię dla ciebie i dla specjalistów, którzy cię wspierają.",
@@ -487,7 +487,7 @@
    "slug": "pl/pokarmy-stale-i-alergeny",
    "nav": "Pokarmy stałe",
    "title": "Pokarmy stałe, alergeny i reakcje dziecka | Feed Flow",
-   "description": "Zapisuj pokarmy stałe, wprowadzanie alergenów i późniejsze reakcje na jednej osi czasu. Miej zapisy o jajku, orzeszkach ziemnych, mleku i innych produktach gotowe dla lekarza.",
+   "description": "Zapisuj pokarmy stałe, wprowadzanie alergenów i późniejsze reakcje. Miej zapisy o jajku, orzeszkach ziemnych, mleku i innych produktach gotowe dla lekarza.",
    "eyebrow": "Pokarmy stałe i alergeny",
    "h1": "Jasna historia jedzenia, nawet gdy reakcja przychodzi później.",
    "intro": "Zapisuj posiłki i wprowadzanie alergenów w chwili, gdy się dzieją. Dodaj zaobserwowaną reakcję po kilku minutach, godzinach lub dniach, nie tracąc pierwotnego produktu ani czasu.",
@@ -527,7 +527,7 @@
   "growth-development": {
    "slug": "pl/wzrost-i-rozwoj-dziecka",
    "nav": "Wzrost",
-   "title": "Wzrost dziecka: centyle wagi WHO i rozwój | Feed Flow",
+   "title": "Wzrost dziecka: centyle wagi i rozwój | Feed Flow",
    "description": "Zapisuj wagę, długość i obwód głowy dziecka na tle norm wzrostu WHO. Oglądaj centyle, śledź kamienie milowe rozwoju i udostępnij czytelny Raport dziecka.",
    "eyebrow": "Wzrost i rozwój",
    "h1": "Zamień wagę, wzrost i obwód głowy w historię, którą możesz śledzić.",
@@ -1398,7 +1398,7 @@
   "sleep-tracker": {
    "slug": "pl/sen-dziecka",
    "nav": "Sen",
-   "title": "Monitor snu dziecka: drzemki i noce obok każdego karmienia | Feed Flow",
+   "title": "Monitor snu dziecka: drzemki i noce obok każdego karmienia",
    "description": "Zapisuj sen dziecka w tej samej aplikacji na iPhone'a co karmienia i pieluszki. Jedno dotknięcie na start, jedno na pobudkę, także z ekranu blokady.",
    "eyebrow": "Monitor snu",
    "h1": "Czy jest aplikacja, która zapisuje sen dziecka obok karmień?",
@@ -1451,7 +1451,7 @@
   "diaper-tracker": {
    "slug": "pl/dziennik-pieluszek",
    "nav": "Pieluszki",
-   "title": "Monitor pieluszek: mokre i brudne pieluszki jednym dotknięciem | Feed Flow",
+   "title": "Monitor pieluszek: mokre i brudne pieluszki | Feed Flow",
    "description": "Licz mokre i brudne pieluszki dziecka w tej samej aplikacji na iPhone'a co karmienia. Jedno dotknięcie i dzienne podsumowania dla położnej lub pediatry.",
    "eyebrow": "Monitor pieluszek",
    "h1": "Jak liczyć mokre i brudne pieluszki?",

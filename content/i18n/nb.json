@@ -392,8 +392,8 @@
   "formula-feeding": {
    "slug": "no/morsmelkerstatning",
    "nav": "Morsmelkerstatning",
-   "title": "Logg for morsmelkerstatning, flaskenedtelling og merker | Feed Flow",
-   "description": "Logg flasker med morsmelkerstatning, merker, tilberedningstid, mengder og D-vitamin. Sammenlign etiketter og bruk flaskenedtellingen og planleggingen i Feed Flow.",
+   "title": "Logg for morsmelkerstatning, flaskenedtelling og merker",
+   "description": "Logg flasker med morsmelkerstatning, merker, tilberedningstid, mengder og D-vitamin. Sammenlign etiketter og bruk flaskenedtellingen og planleggingen.",
    "eyebrow": "Morsmelkerstatning og flaskemating",
    "h1": "Morsmelkerstatning, uten hoderegning.",
    "intro": "Hold styr på hver flaske, hvert merke, hver mengde og tilberedningstid på ett rolig sted. Feed Flow hjelper med nedtelling, daglige summer og planlegging, mens etiketten og helsepersonellet ditt fortsatt er kilden til mateveiledning.",
@@ -527,7 +527,7 @@
   "growth-development": {
    "slug": "no/vekst-og-utvikling",
    "nav": "Vekst og utvikling",
-   "title": "Vekstlogg for baby med WHO-persentiler for vekt | Feed Flow",
+   "title": "Vekstlogg for baby med persentiler for vekt | Feed Flow",
    "description": "Følg babyens vekt, lengde og hodeomkrets mot WHO-referansene. Se persentiler, følg milepæler i utviklingen og del en tydelig babyrapport.",
    "eyebrow": "Vekst og utvikling",
    "h1": "Gjør vekt, lengde og hodeomkrets om til en historie du kan følge.",
@@ -568,8 +568,8 @@
   "baby-health": {
    "slug": "no/babyhelse",
    "nav": "Babyhelse",
-   "title": "Helselogg for baby: søvn, bleier, medisin og reaksjoner | Feed Flow",
-   "description": "Logg søvn, bleier, medisin, vaksiner, D-vitamin, allergener, reaksjoner og helsenotater i én tidslinje. Ta tydeligere logger med til barnelegen eller helsesykepleieren.",
+   "title": "Helselogg for baby: søvn, bleier, medisin og reaksjoner",
+   "description": "Logg søvn, bleier, medisin, vaksiner, D-vitamin, allergener, reaksjoner og helsenotater i én tidslinje. Ta tydeligere logger med til barnelegen.",
    "eyebrow": "Babyens helselogg",
    "h1": "Helsedetaljene du aldri vil måtte rekonstruere fra hukommelsen.",
    "intro": "Ha søvn, bleier, medisin, vaksinedatoer, helsereaksjoner, allergener, tilskudd og notater ved siden av mating og vekst. Feed Flow husker loggen. Medisinske råd får du av helsepersonellet ditt.",
@@ -1397,7 +1397,7 @@
   },
   "sleep-tracker": {
    "slug": "no/sovnlogg",
-   "title": "Søvnlogg for baby: lur og natt ved siden av måltidene | Feed Flow",
+   "title": "Søvnlogg for baby: lur og natt ved siden av måltidene",
    "description": "Logg babyens søvn i samme iPhone-app som måltider og bleier. Ett trykk for å starte, ett når babyen våkner, også fra låseskjermen.",
    "eyebrow": "Søvnlogg",
    "h1": "Finnes det en babyapp som logger søvn sammen med måltidene?",

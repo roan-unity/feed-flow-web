@@ -337,7 +337,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Alternative à Nara Baby ? Feed Flow vs Nara Baby: https://tryfeedflow.app/fr/comparer/nara-baby
 - Alternative à Sprout Baby ? Feed Flow vs Sprout Baby: https://tryfeedflow.app/fr/comparer/sprout-baby
 - Appli compte à rebours biberon : depuis quand est-il prêt ?: https://tryfeedflow.app/fr/compte-a-rebours-biberon
-- Suivi de croissance de bébé : courbe de l’OMS: https://tryfeedflow.app/fr/croissance-et-developpement
+- Courbe de croissance de bébé : suivi et percentiles: https://tryfeedflow.app/fr/croissance-et-developpement
 - Nouveautés de Feed Flow: https://tryfeedflow.app/fr/feuille-de-route
 - FlowCast : prochain repas et planification des repas: https://tryfeedflow.app/fr/flowcast
 - Journal des repas du nouveau-né à imprimer (PDF): https://tryfeedflow.app/fr/journal-repas-imprimable
@@ -394,7 +394,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Feed Flow dla doradców laktacyjnych i pediatrów: https://tryfeedflow.app/pl/dla-specjalistow
 - Bezpłatny dziennik karmienia noworodka do druku (PDF): https://tryfeedflow.app/pl/dziennik-karmienia-do-druku
 - Aplikacja dla noworodka: karmienia i pieluchy: https://tryfeedflow.app/pl/dziennik-noworodka
-- Monitor pieluszek: mokre i brudne pieluszki jednym dotknięciem: https://tryfeedflow.app/pl/dziennik-pieluszek
+- Monitor pieluszek: mokre i brudne pieluszki: https://tryfeedflow.app/pl/dziennik-pieluszek
 - FlowCast: następne karmienie i plan posiłków: https://tryfeedflow.app/pl/flowcast
 - Dziennik karmienia mieszanego: pierś i butelka razem: https://tryfeedflow.app/pl/karmienie-mieszane
 - Karmienie mlekiem modyfikowanym: butelki i odliczanie: https://tryfeedflow.app/pl/karmienie-mlekiem-modyfikowanym
@@ -414,7 +414,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Monitor snu dziecka: drzemki i noce obok każdego karmienia: https://tryfeedflow.app/pl/sen-dziecka
 - Witamina D: krople i mleko modyfikowane: https://tryfeedflow.app/pl/witamina-d
 - Aplikacja dla niemowlaka, w której zapisujecie oboje z partnerem: https://tryfeedflow.app/pl/wspolny-dziennik-karmien
-- Wzrost dziecka: centyle wagi WHO i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
+- Wzrost dziecka: centyle wagi i rozwój: https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka
 - Zdrowie dziecka: sen, pieluszki, leki i reakcje: https://tryfeedflow.app/pl/zdrowie-dziecka
 
 ## Guias em português
@@ -465,7 +465,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - App de Contagem da Mamadeira: Quando Foi Preparada?: https://tryfeedflow.app/pt/contagem-regressiva-mamadeira
 - Controle de fraldas: molhada ou suja em um toque: https://tryfeedflow.app/pt/controle-de-fraldas
 - Controle de Vitamina D: Gotas e Fórmula: https://tryfeedflow.app/pt/controle-vitamina-d
-- Crescimento do bebê: peso na curva da OMS: https://tryfeedflow.app/pt/crescimento-desenvolvimento
+- Crescimento do bebê: peso na curva e percentil: https://tryfeedflow.app/pt/crescimento-desenvolvimento
 - Diário de Mamadas do Recém-nascido para Imprimir: https://tryfeedflow.app/pt/diario-alimentar-para-imprimir
 - FlowCast: Previsão da Próxima Mamada: https://tryfeedflow.app/pt/flowcast
 - Registro de introdução alimentar e alérgenos: https://tryfeedflow.app/pt/introducao-alimentar-alergenos
@@ -598,7 +598,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - App för nyfödda: matning och blöjor: https://tryfeedflow.app/sv/nyfodd-logg
 - Nytt i Feed Flow: https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer
 - Bebisens sömn: logga tupplurar och nätter: https://tryfeedflow.app/sv/somnloggning
-- Följ bebisens tillväxt med WHO-percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
+- Följ bebisens tillväxt med percentiler: https://tryfeedflow.app/sv/tillvaxt-och-utveckling
 - Gratis utskrivbar matningslogg för nyfödda (PDF): https://tryfeedflow.app/sv/utskrivbar-matningslogg
 - Feed Flow: frågor och svar för föräldrar och yrkespersoner: https://tryfeedflow.app/sv/vanliga-fragor
 
@@ -644,7 +644,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Flesvoeding bijhouden, fles-timer en merken: https://tryfeedflow.app/nl/flesvoeding-bijhouden
 - FlowCast: voorspelling volgende voeding en planning: https://tryfeedflow.app/nl/flowcast-volgende-voeding
 - Gratis babytracker voor iPhone, zonder advertenties: https://tryfeedflow.app/nl/gratis-babytracker-voeding
-- Groeitracker baby met WHO-gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
+- Groeitracker baby met gewichtspercentielen: https://tryfeedflow.app/nl/groei-en-ontwikkeling
 - Luiertracker: natte en vieze luiers met één tik: https://tryfeedflow.app/nl/luiertracker
 - App voor pasgeborenen: voeding en luiers: https://tryfeedflow.app/nl/pasgeborene-bijhouden
 - Nieuw in Feed Flow: https://tryfeedflow.app/nl/routekaart
@@ -722,7 +722,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Spørsmål og svar om Feed Flow for foreldre og fagfolk: https://tryfeedflow.app/no/sporsmal-og-svar
 - Gratis utskrivbart skjema for nyfødt (PDF): https://tryfeedflow.app/no/utskrivbart-skjema-nyfodt
 - Nytt i Feed Flow: https://tryfeedflow.app/no/veikart
-- Vekstlogg for baby med WHO-persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
+- Vekstlogg for baby med persentiler for vekt: https://tryfeedflow.app/no/vekst-og-utvikling
 
 ## Guider på dansk
 - Guider om at give din baby mad: https://tryfeedflow.app/da/guider
@@ -760,7 +760,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 ## Sider på dansk
 - Tracker til amning, pumpning og blandet fodring: https://tryfeedflow.app/da/amning-og-pumpning
 - Babyrapport som PDF om måltider og vækst: https://tryfeedflow.app/da/babyrapport
-- Tracker til babys helbred: søvn, bleer, medicin og reaktioner: https://tryfeedflow.app/da/babys-helbred
+- Tracker til babys helbred: søvn, bleer, medicin: https://tryfeedflow.app/da/babys-helbred
 - Tracker til blandet fodring: amning og flaske: https://tryfeedflow.app/da/blandet-fodring
 - Bletracker: våde og beskidte bleer med ét tryk: https://tryfeedflow.app/da/blesporing
 - D-vitamin-tracker til dråber og modermælkserstatning: https://tryfeedflow.app/da/d-vitamin-tracker
@@ -783,7 +783,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Søvntracker til baby: lure og nætter ved måltiderne: https://tryfeedflow.app/da/sovnsporing
 - Spørgsmål og svar om Feed Flow til forældre og fagfolk: https://tryfeedflow.app/da/sporgsmal-og-svar
 - Feed Flow til amningskonsulenter og børnelæger: https://tryfeedflow.app/da/til-fagpersoner
-- Vækst for baby med WHO-percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
+- Vækst for baby med percentiler for vægt: https://tryfeedflow.app/da/vaekst-og-udvikling
 
 ## Oppaat suomeksi
 - Oppaat vauvan ruokintaan: https://tryfeedflow.app/fi/oppaat
@@ -825,7 +825,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Ilmainen vauvan syöttöseuranta iPhonelle, ei mainoksia: https://tryfeedflow.app/fi/ilmainen-vauvan-syottoseuranta
 - Imetyksen, pumppauksen ja yhdistelmäruokinnan seuranta: https://tryfeedflow.app/fi/imetys-ja-pumppaus
 - Vauvasovellus, johon sinä ja kumppanisi voitte kirjata: https://tryfeedflow.app/fi/jaa-syottoloki-kumppanin-kanssa
-- Vauvan kasvuseuranta WHO:n painopersentiileillä: https://tryfeedflow.app/fi/kasvu-ja-kehitys
+- Vauvan kasvuseuranta painopersentiileillä: https://tryfeedflow.app/fi/kasvu-ja-kehitys
 - Kiinteiden, allergeenien ja reaktioiden seuranta: https://tryfeedflow.app/fi/kiinteat-ja-allergeenit
 - Korvikeruokinnan seuranta, pullon ajastin ja korvikkeet: https://tryfeedflow.app/fi/korvikeruokinta
 - Pullon ajastin: milloin pullo on valmistettu?: https://tryfeedflow.app/fi/pullon-ajastin
@@ -833,7 +833,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Ilmainen tulostettava vastasyntyneen syöttöloki (PDF): https://tryfeedflow.app/fi/tulostettava-syottoloki
 - Vauvan unen seuranta: päiväunet ja yöt syöttöjen vieressä: https://tryfeedflow.app/fi/unenseuranta
 - Feed Flow: kysymykset ja vastaukset vanhemmille ja ammattilaisille: https://tryfeedflow.app/fi/usein-kysytyt-kysymykset
-- Vaippaseuranta: märät ja likaiset vaipat yhdellä napautuksella: https://tryfeedflow.app/fi/vaippaseuranta
+- Vaippaseuranta: märät ja likaiset vaipat: https://tryfeedflow.app/fi/vaippaseuranta
 - Sovellus vastasyntyneelle: syötöt ja vaipat: https://tryfeedflow.app/fi/vastasyntynyt-seuranta
 - Vauvan terveysseuranta: uni, vaipat, lääkkeet: https://tryfeedflow.app/fi/vauvan-terveys
 - Vauvan syöttö- ja kasvuraportti PDF: https://tryfeedflow.app/fi/vauvaraportti

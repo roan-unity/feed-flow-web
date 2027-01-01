@@ -368,8 +368,8 @@
   "baby-health": {
    "slug": "nl/baby-gezondheid",
    "nav": "Baby gezondheid",
-   "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen | Feed Flow",
-   "description": "Log slaap, luiers, medicijnen, vaccins, vitamine D, allergenen en reacties in één tijdlijn. Neem een duidelijker overzicht mee naar de kinderarts of het consultatiebureau.",
+   "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen",
+   "description": "Log slaap, luiers, medicijnen, vaccins, vitamine D, allergenen en reacties in één tijdlijn. Neem een duidelijker overzicht mee naar de kinderarts.",
    "eyebrow": "Gezondheidsgegevens van je baby",
    "h1": "De gezondheidsdetails die je nooit uit je hoofd wilt reconstrueren.",
    "intro": "Bewaar slaap, luiers, medicijnen, vaccinatiedatums, gezondheidsreacties, allergenen, supplementen en notities naast voeding en groei. Feed Flow onthoudt het overzicht; medisch advies blijft bij je zorgverlener.",
@@ -766,7 +766,7 @@
   "growth-development": {
    "slug": "nl/groei-en-ontwikkeling",
    "nav": "Groei en ontwikkeling",
-   "title": "Groeitracker baby met WHO-gewichtspercentielen | Feed Flow",
+   "title": "Groeitracker baby met gewichtspercentielen | Feed Flow",
    "description": "Volg gewicht, lengte en hoofdomtrek van je baby met de WHO-groeireferenties. Zie percentielen, noteer mijlpalen en deel een duidelijk babyrapport.",
    "eyebrow": "Groei en ontwikkeling",
    "h1": "Maak van gewicht, lengte en hoofdomtrek een verhaal dat je kunt volgen.",
@@ -1465,7 +1465,7 @@
   "breastfeeding-pumping": {
    "slug": "nl/borstvoeding-kolven",
    "nav": "Borstvoeding & kolven",
-   "title": "Borstvoeding, kolven en gemengde voeding bijhouden | Feed Flow",
+   "title": "Borstvoeding, kolven en gemengde voeding bijhouden",
    "description": "Log borstvoeding, kolven, afgekolfde melk en flesvoeding samen. Feed Flow geeft ouders en lactatiekundigen een helder voedingsoverzicht, zonder oordeel.",
    "eyebrow": "Borstvoeding, kolven & gemengde voeding",
    "h1": "Je voedingsroutine heeft geen aparte apps nodig.",
@@ -2140,7 +2140,7 @@
   "sleep-tracker": {
    "slug": "nl/slaap-bijhouden",
    "nav": "Slaap bijhouden",
-   "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding | Feed Flow",
+   "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding",
    "description": "Houd de slaap van je baby bij in dezelfde iPhone-app als voedingen en luiers. Eén tik om te starten, één als ze wakker wordt, ook vanaf het vergrendelscherm.",
    "eyebrow": "Slaap bijhouden",
    "h1": "Is er een babytracker die slaap naast de voedingen logt?",
@@ -2411,7 +2411,7 @@
   "share-feeding-log": {
    "slug": "nl/voedingslogboek-delen",
    "nav": "Logboek delen",
-   "title": "Babytracker waarin jij en je partner allebei loggen | Feed Flow",
+   "title": "Babytracker waarin jij en je partner allebei loggen",
    "description": "Deel één babylogboek met je partner, opa en oma of een oppas. Iedereen logt vanaf de eigen iPhone. Delen is gratis, zonder limiet op het aantal verzorgers.",
    "eyebrow": "Gedeeld voedingslogboek",
    "h1": "Welke babytracker kunnen mijn partner en ik allebei gebruiken?",

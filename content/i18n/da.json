@@ -391,8 +391,8 @@
   },
   "formula-feeding": {
    "slug": "da/modermaelkserstatning-flaskemaltider",
-   "title": "Tracker til modermælkserstatning, flaskenedtælling og mærker | Feed Flow",
-   "description": "Log flasker, mærker, tilberedningstid, mængder og D-vitamin. Sammenlign etiketter på modermælkserstatning og brug Feed Flows flaskenedtælling og måltidsplanlægning.",
+   "title": "Tracker til modermælkserstatning, flaskenedtælling og mærker",
+   "description": "Log flasker, mærker, tilberedningstid, mængder og D-vitamin. Sammenlign etiketter på modermælkserstatning og brug flaskenedtælling og måltidsplanlægning.",
    "eyebrow": "Modermælkserstatning og flaskemåltider",
    "h1": "Flaskemåltider uden hovedregning.",
    "intro": "Saml hver flaske, hvert mærke, hver mængde og hver tilberedningstid ét roligt sted. Feed Flow hjælper med nedtællinger, dagstotaler og planlægning, mens etiketten og din sundhedsperson fortsat er kilden til råd om fodring.",
@@ -485,7 +485,7 @@
   },
   "solids-allergens": {
    "slug": "da/fast-foede-og-allergener",
-   "title": "Tracker til fast føde, allergener og reaktioner hos baby | Feed Flow",
+   "title": "Tracker til fast føde, allergener og reaktioner hos baby",
    "description": "Log fast føde, introduktion af allergener og senere reaktioner på én tidslinje. Hav optegnelser om æg, jordnødder, mælk og andet klar til din sundhedsperson.",
    "eyebrow": "Fast føde og allergener",
    "h1": "En tydelig madhistorie, også når reaktionen kommer senere.",
@@ -526,7 +526,7 @@
   },
   "growth-development": {
    "slug": "da/vaekst-og-udvikling",
-   "title": "Vækst for baby med WHO-percentiler for vægt | Feed Flow",
+   "title": "Vækst for baby med percentiler for vægt | Feed Flow",
    "description": "Følg babys vægt, højde og hovedomfang mod WHO-referencer. Se percentiler, følg milepæle i udviklingen og del en tydelig babyrapport.",
    "eyebrow": "Vækst og udvikling",
    "h1": "Gør vægt, højde og hovedomfang til en historie, du kan følge.",
@@ -567,7 +567,7 @@
   },
   "baby-health": {
    "slug": "da/babys-helbred",
-   "title": "Tracker til babys helbred: søvn, bleer, medicin og reaktioner | Feed Flow",
+   "title": "Tracker til babys helbred: søvn, bleer, medicin | Feed Flow",
    "description": "Log søvn, bleer, medicin, vacciner, D-vitamin, allergener, reaktioner og noter om helbred på én tidslinje. Tag tydeligere optegnelser med til børnelægen.",
    "eyebrow": "Optegnelser om babys helbred",
    "h1": "De helbredsdetaljer, du aldrig vil rekonstruere fra hukommelsen.",
@@ -1336,7 +1336,7 @@
   "share-feeding-log": {
    "slug": "da/delt-maaltidslog",
    "title": "Babytracker, du og din partner begge kan logge i | Feed Flow",
-   "description": "Del én optegnelse med din partner, bedsteforældre eller en babysitter. Alle logger fra deres egen iPhone. Deling er gratis, uden grænse for antal omsorgspersoner.",
+   "description": "Del én optegnelse med din partner, bedsteforældre eller en babysitter. Deling er gratis, uden grænse for antal omsorgspersoner.",
    "eyebrow": "Delt måltidsoversigt",
    "h1": "Hvilken babytracker kan min partner og jeg begge logge i?",
    "intro": "Feed Flow lader dig invitere alle, der passer din baby, ind i den samme optegnelse. Hver person logger fra sin egen iPhone gennem sin egen iCloud, så ingen skal spørge »har hun fået mad?« igen. Deling er gratis, og der er ingen grænse for antal omsorgspersoner.",
@@ -1458,7 +1458,7 @@
   },
   "sleep-tracker": {
    "slug": "da/sovnsporing",
-   "title": "Søvntracker til baby: lure og nætter ved måltiderne | Feed Flow",
+   "title": "Søvntracker til baby: lure og nætter ved måltiderne",
    "description": "Følg din babys søvn i den samme iPhone-app som måltider og bleer. Ét tryk for at starte, ét når babyen vågner, også fra låseskærmen.",
    "eyebrow": "Søvntracker",
    "h1": "Findes der en babytracker, der logger søvn ved siden af måltiderne?",

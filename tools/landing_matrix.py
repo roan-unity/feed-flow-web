@@ -10,6 +10,7 @@ from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+PAIRING = ROOT.parent / "feed-flow-design-wt/.review-shots/1690-store-slides/tools/page_web.json"   # read by page_matrix.py
 UKE = Path.home() / "Developer/feedflow-318-uke/specs/LANDING_PAGES_MATRIX.md"
 LOCAL = ROOT / "LANDING_PAGES_MATRIX.md"
 SITE = "https://tryfeedflow.app"
@@ -81,10 +82,13 @@ def parse(path, html):
     canon = re.findall(r'<link rel="canonical" href="([^"]*)"', html)
     alts = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', html))
     links = [unescape(x) for x in re.findall(r'href="(https://apps\.apple\.com/[^"]*)"', html)]
+    body = re.sub(r"<(script|style)\b.*?</\1>", lambda m: "<x>" + "\n" * m.group(0).count("\n") + "</x>", html[html.find("<body"):] if "<body" in html else html, flags=re.S)
+    offset = html.count("\n", 0, max(html.find("<body"), 0))
+    text = [(body.count("\n", 0, m.start()) + 1 + offset, unescape(m.group(1)).strip()) for m in re.finditer(r">([^<]+)<", body) if m.group(1).strip()]
     store = list(dict.fromkeys(x for x in links if "write-review" not in x and "see-all=" not in x))
     return {"path": path, "file": file_of(path), "title": one(r"<title>(.*?)</title>"), "h1": one(r"<h1[^>]*>(.*?)</h1>"),
             "desc": metas.get("description", ("", 0))[0], "canonical": canon, "hreflang": alts, "store": store,
-            "pics": pics, "caps": caps, "og": metas.get("og:image", ("", 0))[0], "og_alt": metas.get("og:image:alt", ("", 0))}
+            "pics": pics, "caps": caps, "text": text, "og": metas.get("og:image", ("", 0))[0], "og_alt": metas.get("og:image:alt", ("", 0))}
 
 
 def model():
@@ -194,7 +198,41 @@ def render(m):
     return "\n".join(o) + "\n"
 
 
+def pairing(m, old):
+    """page_web.json with its landing columns rewritten from the built pages. Its other keys (App Store page, search
+    words, other site pages) are hand-kept and stay."""
+    d = json.loads(json.dumps(old))
+    primary = {("/" if p["path"] == "/" else p["path"] + ".html") for p in m["pages"]}
+    html_path = lambda p: "/" if p["path"] == "/" else p["path"] + ".html"
+    for key, _, _ in PAIRS:
+        a = d["angles"].setdefault(key, {})
+        mine = {p["lang"]: p for p in m["pages"] if p["key"] == key}
+        a["landing"] = {l: {"path": html_path(p), "state": "live" if p["state"].startswith("live") else p["state"], "title": p["title"],
+                            "meta_description": p["desc"], "h1": p["h1"], "store_link": p["store"][0] if p["store"] else ""} for l, p in mine.items()}
+        live = sum(p["state"].startswith("live") for p in mine.values())
+        a["landing_summary"] = f"{mine['en']['path'] if 'en' in mine else 'no English page'}: {live} of {len(LANGS)} languages live" + (
+            f", {len(mine) - live} built only" if len(mine) > live else "")
+        for l, entries in list(a.get("landing_additional", {}).items()):
+            if isinstance(entries, list):
+                a["landing_additional"][l] = [e for e in entries if e.get("path") not in primary]
+    no_ppid = [k for k, _, _ in PAIRS if k != "main" and "ppid=" not in d["angles"][k]["landing"].get("en", {}).get("store_link", "")]
+    stale = ("No landing page on the site", "No custom product page in App Store Connect", "Landing page buttons without")
+    d["notes"] = [n for n in d.get("notes", []) if not n.startswith(stale)] + [
+        "Landing page buttons without a custom product page id (they open the default store page), besides the home pages: " + (", ".join(no_ppid) or "none") + "."]
+    d["landing_source"] = "landing columns written by feed-flow-web tools/landing_matrix.py from the preparation branch; a live page's words there may differ from the live site until prep is released"
+    d["site_languages"] = [l for l in d.get("site_languages", []) if l in LANGS] or LANGS
+    return d
+
+
+def pairing_text(m):
+    d = pairing(m, json.loads(PAIRING.read_text()))
+    return json.dumps(d, ensure_ascii=False, indent=1) + "\n"
+
+
 if __name__ == "__main__":
-    text = render(model())
+    m0 = model()
+    if PAIRING.exists():
+        PAIRING.write_text(pairing_text(m0)); print(f"wrote {PAIRING}")
+    text = render(m0)
     LOCAL.write_text(text); UKE.write_text(text)
     print(f"wrote {LOCAL} and {UKE}")
