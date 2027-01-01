@@ -527,7 +527,7 @@
   "growth-development": {
    "slug": "da/vaekst-og-udvikling",
    "title": "Vækst for baby med percentiler for vægt | Feed Flow",
-   "description": "Følg babys vægt, højde og hovedomfang mod WHO-referencer. Se percentiler, følg milepæle i udviklingen og del en tydelig babyrapport.",
+   "description": "Følg babys vægt, højde og hovedomfang mod vækstreferencer. Se percentiler, følg milepæle i udviklingen og del en tydelig babyrapport.",
    "eyebrow": "Vækst og udvikling",
    "h1": "Gør vægt, højde og hovedomfang til en historie, du kan følge.",
    "intro": "Se din babys mål mod WHO-referencer for vækst, følg mønsteret over tid, og se milepæle i udviklingen i den samme optegnelse som fodring og helbred.",
@@ -695,7 +695,7 @@
   "baby-report": {
    "slug": "da/babyrapport",
    "title": "Babyrapport som PDF om måltider og vækst | Feed Flow",
-   "description": "Lav en babyrapport med totaler for måltider, bleer, søvn, WHO-vækstkurver, allergener og reaktioner. Privat i din iCloud og klar til at dele.",
+   "description": "Lav en babyrapport med totaler for måltider, bleer, søvn, vækstkurver, allergener og reaktioner. Privat i din iCloud og klar til at dele.",
    "eyebrow": "Babyrapporter",
    "h1": "Én rapport med måltider, bleer, søvn, vækst og helbred.",
    "intro": "Gør hverdagens optegnelser til en tydelig PDF til en sundhedsplejerske, en børnelæge eller en samtale med en amningskonsulent. Måltider, bleer, søvn, vækst og milepæle er private i din egen iCloud, indtil du vælger at dele dem.",

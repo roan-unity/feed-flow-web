@@ -425,7 +425,7 @@ PERCENTILE_TOOLS = [
     {
         "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "growth", "lang": "es", "ui": "es", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
         "title": "Calculadora de percentiles del bebé (0 a 24 meses) | Feed Flow",
-        "description": "Escribe el peso, la longitud o el perímetro cefálico y la edad de tu bebé, y ve el percentil de la OMS como un punto en la curva. Edad corregida si nació antes de tiempo. Nada sale de la página.",
+        "description": "Escribe el peso, la longitud o el perímetro cefálico y la edad de tu bebé, y ve el percentil como un punto en la curva. Edad corregida si nació antes de tiempo. Nada sale de la página.",
         "eyebrow": "Calculadora de percentiles", "h1": "¿Dónde queda esta medida en la curva de crecimiento?",
         "intro": "Peso, longitud y perímetro cefálico frente a los Patrones de crecimiento infantil de la OMS, del nacimiento a los 24 meses.",
         **_IMAGE, "alt": COPY["es"]["shotAlt"],
@@ -436,7 +436,7 @@ PERCENTILE_TOOLS = [
     {
         "slug": FR_SLUG, "file": FR_SLUG + ".html", "active": "growth", "lang": "fr", "ui": "fr", "guide": True, "tool": True, "no_tiers": True, "date": DATE,
         "title": "Calculateur de percentiles bébé (de 0 à 24 mois) | Feed Flow",
-        "description": _fr("Indiquez le poids, la taille ou le périmètre crânien et l'âge de votre bébé : le percentile de l'OMS s'affiche sous forme de point sur la courbe. Âge corrigé pour les bébés prématurés. Rien ne quitte la page."),
+        "description": _fr("Indiquez le poids, la taille ou le périmètre crânien et l'âge de votre bébé : le percentile s'affiche sous forme de point sur la courbe. Âge corrigé pour les bébés prématurés. Rien ne quitte la page."),
         "eyebrow": "Calculateur de percentiles", "h1": _fr("Où se situe cette mesure sur la courbe de croissance ?"),
         "intro": "Le poids, la taille et le périmètre crânien de votre bébé comparés aux normes de croissance de l'OMS, de la naissance à 24 mois.",
         **_IMAGE, "alt": COPY["fr"]["shotAlt"],
