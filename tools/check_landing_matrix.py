@@ -2,7 +2,7 @@
 """check_landing_matrix.py: check the landing pages against the rules. Exit 1 on a fault. Changes nothing.
   python3 tools/check_landing_matrix.py             all faults, per kind
   python3 tools/check_landing_matrix.py --self-test  break a copy of the data and prove every check fires"""
-import collections, copy, re, sys
+import collections, copy, re, subprocess, sys
 sys.dont_write_bytecode = True
 import landing_matrix as lm
 
@@ -10,7 +10,33 @@ PRICE = re.compile(r"(?<!\w)(free|gratis|gratuit(?:e|s|es|o|a|i|ement)?|kostenlo
 ORG = re.compile(r"(?<!\w)(WHO|OMS|AAP|CDC|NHS|EFSA)(?!\w)")
 ENGLISH = re.compile(r"\b(the|your|and|with|from|when)\b", re.I)
 PRICE_TEXT = "price word in title, description or body (the founder's)"
-WARN = {"title over 60", "description over 160", PRICE_TEXT}
+QUOTED = "quotation beside an organisation name"
+WARN = {"title over 60", "description over 160", PRICE_TEXT, QUOTED}
+ORGS_ANY = re.compile(r"(?<!\w)(WHO|OMS|AAP|CDC|NHS|EFSA|UNICEF|AASM|ABM|American Academy of Pediatrics)(?!\w)")
+# a <q>, a <blockquote> or the quotation marks of the site's languages; four words or more counts
+MARKS = re.compile(r'“([^“”<>]{3,600})”|„([^„“”<>]{3,600})[“”]|«([^«»<>]{3,600})»|"([^"<>\n]{3,600})"')
+
+
+def quotations(html):
+    """-> [(line, organisation, quote)] for quotations with an organisation named within 300 characters, on any page.
+    Also the quotes a tool keeps in its data ("q": "...") and shows beside the organisation's name."""
+    out = [(html.count("\n", 0, m.start()) + 1, m[1], m[2]) for m in re.finditer(r'"a":"([A-Z]+)"[^{}]*?"q":"((?:[^"\\]|\\.)+)"', html)]
+    blank = lambda m: re.sub(r"[^\n]", " ", m[0])
+    text = re.sub(r"<(script|style)\b.*?</\1>", blank, html, flags=re.S)
+    for tag in ("q", "blockquote"):
+        text = re.sub(rf"<{tag}\b[^>]*>", lambda m: "“".rjust(len(m[0])), text)
+        text = text.replace(f"</{tag}>", "”".rjust(len(tag) + 3))
+    text = re.sub(r"<[^>]*>", blank, text)
+    own = {" ".join(re.sub(r"<[^>]+>", "", h).split()) for h in re.findall(r"<h[1-4][^>]*>(.*?)</h[1-4]>", html, re.S)}   # a section named in quotes is no quotation
+    for m in MARKS.finditer(unescape_keep(text)):
+        words = next(g for g in m.groups() if g is not None).split()
+        near = ORGS_ANY.search(text, max(0, m.start() - 300), m.end() + 300)
+        if near and len(words) >= 4 and " ".join(words).rstrip(".,") not in own: out.append((text.count("\n", 0, m.start()) + 1, near[1], " ".join(words)))
+    return out
+
+
+def unescape_keep(text):
+    return text.replace("&quot;", '"     ').replace("&#x27;", "'     ")
 
 
 def is_screen(src):
@@ -22,7 +48,12 @@ def exists(url):
     return url.startswith("data:") or (url.startswith("http") and not url.startswith(lm.SITE)) or (lm.ROOT / path.lstrip("/")).is_file()
 
 
-def check(m, matrix_files):
+def site_quotations():
+    files = subprocess.run(["git", "-C", str(lm.ROOT), "ls-files", "*.html"], capture_output=True, text=True, check=True).stdout.split("\n")
+    return {f: quotations((lm.ROOT / f).read_text()) for f in files if f and (lm.ROOT / f).is_file()}
+
+
+def check(m, matrix_files, quotes=None):
     out = []
     F = lambda kind, p, text, line=None: out.append((kind, (p["file"] + (f":{line}" if line else "")) if p else "-", text))
     pages = m["pages"]
@@ -82,6 +113,9 @@ def check(m, matrix_files):
             elif p["url"] not in q["hreflang"].values(): F("hreflang not reciprocal", p, f"{q['file']} does not link back")
         if p["canonical"] != [p["url"]]: F("canonical not self", p, ", ".join(p["canonical"]) or "none")
         if not p["in_sitemap"]: F("not in sitemap", p, p["url"])
+    for f, found in (site_quotations() if quotes is None else quotes).items():
+        for line, org, text in found:
+            out.append((QUOTED, f"{f}:{line}", f"{org}: {text[:130]}"))
     strip = lambda t: re.sub(r"(?m)^(timestamp: |> Generated )\d{4}-\d\d-\d\d", r"\1", t)
     fresh = strip(lm.render(m))
     for name, text in matrix_files.items():
@@ -123,7 +157,12 @@ def self_test(m, files):
         ok = n > (0 if kind == "stale or missing matrix" else base[kind])
         print(f"{'ok  ' if ok else 'FAIL'} {kind}")
         if not ok: bad.append(kind)
-    print(f"self-test: {len(breaks) - len(bad)} of {len(breaks)} checks fire")
+    for label, sample in (("marks", '<p>The NHS says "use it within four hours" here.</p>'), ("q tag", "<p>CDC: <q>use it within four hours</q></p>"),
+                          ("tool data", '{"a":"NHS","q":"use it"}')):
+        ok = bool(quotations(sample))
+        print(f"{'ok  ' if ok else 'FAIL'} {QUOTED} ({label})")
+        if not ok: bad.append(label)
+    print(f"self-test: {len(breaks) + 3 - len(bad)} of {len(breaks) + 3} checks fire")
     return 1 if bad else 0
 
 
