@@ -55,7 +55,7 @@ NORDIC = [
         "title": "Feed Flow: Bebisapp för matning, sömn och blöjor | iPhone",
         "description": "Den kompletta bebisappen för iPhone, helt på svenska: amning, flaska, sömn, blöjor, tillväxt, allergener, mediciner och vaccin. Gratis att logga, utan reklam.",
         "eyebrow": "Matning · Sömn · Blöjor · Tillväxt · Hälsa", "h1": "Den kompletta bebisappen som aldrig blir för mycket",
-        "intro": "Logga varje måltid, varje tupplur, varje blöja och varje dos med ett tryck. Följ tillväxten på WHO:s kurvor. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
+        "intro": "Logga varje måltid, varje tupplur, varje blöja och varje dos med ett tryck. Följ tillväxten på tillväxtkurvan. Samla allergener, sjukdagar, mediciner och vaccin på ett ställe, och ta med allt till BVC i en rapport. Appen finns helt på svenska, är byggd i Norge och det är gratis att logga. Ingen reklam, och datan ligger i ditt eget iCloud.",
         "image": "/screens/nordic/sv-03-360.webp", "srcset": "/screens/nordic/sv-03-360.webp 1x, /screens/nordic/sv-03-720.webp 2x", "width": 360, "height": 780,
         "alt": "Feed Flow på svenska: Måltider, sömn, blöjor och hälsa, från en meny.",
         "body": f"""
