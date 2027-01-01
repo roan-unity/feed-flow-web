@@ -302,7 +302,7 @@
     },
     "es": {
      "og": "/screens/landing/p4/es/og-nursing.jpg",
-     "og_alt": "Diapositiva del registro de lactancia: Qué pecho, y cuánto tiempo",
+     "og_alt": "Imagen del registro de lactancia: «Qué pecho, y cuánto tiempo»",
      "frames": [
       {
        "img": "/screens/landing/p4/es/nursing-01",
@@ -761,7 +761,7 @@
     },
     "es": {
      "og": "/screens/landing/p4/es/og-solids.jpg",
-     "og_alt": "Diapositiva del registro de alimentos y alérgenos: La comida, cada alimento",
+     "og_alt": "Imagen del registro de alimentos y alérgenos: «La comida, cada alimento»",
      "frames": [
       {
        "img": "/screens/landing/p4/es/solids-01",
@@ -964,7 +964,7 @@
     },
     "es": {
      "og": "/screens/landing/p4/es/og-sleep.jpg",
-     "og_alt": "Diapositiva del registro del sueño del bebé: Sueño fácil e inteligente",
+     "og_alt": "Imagen del registro del sueño del bebé: «Sueño fácil e inteligente»",
      "frames": [
       {
        "img": "/screens/landing/p4/es/sleep-01",
@@ -1150,7 +1150,7 @@
     },
     "es": {
      "og": "/screens/landing/p4/es/og-diaper.jpg",
-     "og_alt": "Diapositiva del registro de pañales: Pañales con un toque",
+     "og_alt": "Imagen del registro de pañales: «Pañales con un toque»",
      "frames": [
       {
        "img": "/screens/landing/p4/es/diaper-01",
