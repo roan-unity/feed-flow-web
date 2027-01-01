@@ -214,7 +214,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Percentiles y curva de crecimiento del bebé: https://tryfeedflow.app/es/crecimiento-y-desarrollo
 - App con cuenta regresiva del biberón: ¿cuándo se preparó?: https://tryfeedflow.app/es/cuenta-regresiva-del-biberon
 - FlowCast: predicción de la próxima toma y planificación de comidas: https://tryfeedflow.app/es/flowcast
-- Calculadora de percentiles del bebé (OMS, 0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
+- Calculadora de percentiles del bebé (0 a 24 meses): https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe
 - Cuánto dura la leche: calcula la hora límite: https://tryfeedflow.app/es/herramientas/cuanto-dura-la-leche
 - Diario del bebé para el pediatra: https://tryfeedflow.app/es/informe-del-bebe
 - Novedades de Feed Flow: https://tryfeedflow.app/es/novedades-y-proximamente
@@ -341,7 +341,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Nouveautés de Feed Flow: https://tryfeedflow.app/fr/feuille-de-route
 - FlowCast : prochain repas et planification des repas: https://tryfeedflow.app/fr/flowcast
 - Journal des repas du nouveau-né à imprimer (PDF): https://tryfeedflow.app/fr/journal-repas-imprimable
-- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+- Calculateur de percentiles bébé (de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 - Application bébé partagée entre parents: https://tryfeedflow.app/fr/partager-le-suivi-des-repas
 - Feed Flow pour consultantes en lactation et pédiatres: https://tryfeedflow.app/fr/pour-les-professionnels
 - Questions et réponses sur Feed Flow, pour parents et pros: https://tryfeedflow.app/fr/questions
@@ -847,7 +847,7 @@ Feed Flow! is a record-keeping app, not a medical device. It does not diagnose c
 - Yhdistelmäruokinnan seuranta: imetys ja korvike: https://tryfeedflow.app/fi/yhdistelmaruokinta
 
 ## Pages en français
-- Calculateur de percentiles bébé (OMS, de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
+- Calculateur de percentiles bébé (de 0 à 24 mois): https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe
 
 ## Languages
 

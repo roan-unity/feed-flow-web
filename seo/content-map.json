@@ -56,7 +56,7 @@
     },
     {
       "url": "https://tryfeedflow.app/growth-development",
-      "title": "Baby Growth Tracker with WHO Weight Percentiles",
+      "title": "Baby Growth Tracker and Growth Chart | Feed Flow!",
       "intent": "Growth & development",
       "role": "hub",
       "primaryQueries": [
@@ -12439,7 +12439,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/herramientas/calculadora-de-percentiles-del-bebe",
-      "title": "Calculadora de percentiles del bebé (OMS, 0 a 24 meses) | Feed Flow",
+      "title": "Calculadora de percentiles del bebé (0 a 24 meses) | Feed Flow",
       "intent": "Calculadora de percentiles",
       "role": "guide",
       "primaryQueries": [
@@ -12456,7 +12456,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/outils/calculateur-de-percentiles-bebe",
-      "title": "Calculateur de percentiles bébé (OMS, de 0 à 24 mois) | Feed Flow",
+      "title": "Calculateur de percentiles bébé (de 0 à 24 mois) | Feed Flow",
       "intent": "Calculateur de percentiles",
       "role": "guide",
       "primaryQueries": [

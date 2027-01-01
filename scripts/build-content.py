@@ -85,7 +85,7 @@ PAGES = [
     },
     {
         "slug": "growth-development", "file": "growth-development.html", "active": "growth",
-        "title": "Baby Growth Tracker with WHO Weight Percentiles",
+        "title": "Baby Growth Tracker and Growth Chart | Feed Flow!",
         "description": "Track baby weight, height and head circumference against WHO growth references. See percentiles, follow development milestones and share a clear baby report.",
         "eyebrow": "Growth & development", "h1": "Turn weight, height and head circumference into a story you can follow.",
         "intro": "See your baby's measurements against WHO growth references, follow the pattern over time and keep developmental milestones in the same record as feeding and health.",
