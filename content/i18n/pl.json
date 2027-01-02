@@ -2492,9 +2492,9 @@
    "slug": "pl/dziennik-noworodka",
    "eyebrow": "Dla spodziewających się dziecka i świeżych rodziców",
    "title": "Aplikacja dla noworodka: karmienia i pieluszki | Feed Flow!",
-   "description": "Aplikacja dla noworodka na iPhone’a. Ustaw ją przed porodem, zapisuj karmienia, pieluszki i sen i dziel dzień z rodziną. Zapisywanie jest darmowe.",
+   "description": "Aplikacja dla noworodka na iPhone’a. Ustaw ją przed porodem, a potem dziel dzień z rodziną. Zapisywanie karmień, snu i pieluszek jest bezpłatne.",
    "h1": "Dziennik noworodka: karmienia, pieluszki i sen",
-   "hero": "Szykujecie się na dziecko? W pierwszych tygodniach dni się zlewają. Zapisz karmienie, pieluszkę i sen, a nie musisz nic pamiętać.",
+   "hero": "Ustaw ją, gdy czekacie. Potem, gdy pierwsze tygodnie zleją się w jedno, zapisz karmienie, pieluszkę i sen, a nie musisz nic pamiętać.",
    "crumb": "Noworodek",
    "faq_h": "Pytania o dziennik noworodka",
    "article_h": "Pokaż pediatrze pierwsze tygodnie",
@@ -2523,15 +2523,15 @@
     },
     {
      "h": "Kiedy dziecko ostatnio jadło?",
-     "p": "Ekran główny pokazuje ostatni posiłek i dzisiejsze zapisy. Nie musisz pamiętać."
+     "p": "Ekran główny pokazuje ostatnie karmienie i dzisiejsze zapisy."
     },
     {
      "h": "Mokra lub brudna, jedno dotknięcie",
-     "p": "Otwórz Pieluszkę i dotknij mokra, brudna lub obie. Widok dnia pokazuje liczbę. Kolor i komentarz dodasz, jeśli chcesz."
+     "p": "Otwórz Pieluszkę i dotknij mokra, brudna lub obie. Ekran Dzisiaj pokazuje liczbę. Kolor i komentarz dodasz, jeśli chcesz."
     },
     {
      "h": "Każdy pomocnik widzi dzień",
-     "p": "Zaproś partnera, dziadków lub opiekunkę. Ty wybierasz, co kto może. Każdy zapisuje z własnego iPhone’a."
+     "p": "Nadaj każdej osobie rolę, na przykład współrodzica, dziadków lub niani, żeby każdy wiedział, kto jest kim. Wszyscy zaproszeni mogą zapisywać i widzieć dzień, każdy ze swojego iPhone’a. Udostępnianie jest bezpłatne."
     },
     {
      "h": "Która pierś i jak długo",
@@ -2539,25 +2539,17 @@
     },
     {
      "h": "Drzemki i noce razem",
-     "p": "Dotknij Start, gdy dziecko zasypia, i Pobudka, gdy się budzi. Sen możesz też dodać później."
+     "p": "Dotknij rozpoczęcia snu, gdy dziecko zasypia, i przesuń na Zakończ drzemkę lub Zakończ noc, gdy już wstało. Sen możesz też dodać później. Widok tygodniowy snu jest częścią Premium."
     }
    ],
    "faqs": [
     {
-     "q": "Czy mogę ustawić aplikację przed porodem?",
-     "a": "Tak. Wybierz Jeszcze przed narodzinami i wpisz termin. Możesz się rozejrzeć, a zapisywanie zaczyna się po porodzie."
-    },
-    {
      "q": "Co mogę zapisywać u noworodka?",
-     "a": "Karmienie piersią, butelki z odciągniętym mlekiem i mlekiem modyfikowanym, odciąganie, pieluszki, sen, wagę i więcej. Woda i pokarmy stałe czekają na później."
+     "a": "Karmienie piersią, butelki z odciągniętym mlekiem i mlekiem modyfikowanym, odciąganie, pieluszki, sen, wagę i więcej. Woda i pokarmy stałe są pod ręką, gdy będą potrzebne później."
     },
     {
-     "q": "Czy zapisywanie jest darmowe?",
-     "a": "Tak. Zapisywanie jest darmowe, na zawsze, dla każdego typu."
-    },
-    {
-     "q": "Czy partner też może zapisywać?",
-     "a": "Tak. Zaproś partnera lub rodzinę do wspólnego dziennika tego samego dziecka. To darmowe."
+     "q": "Czy zapisywanie jest bezpłatne?",
+     "a": "Tak. Zapisywanie karmień, snu i pieluszek jest bezpłatne. Raport, widok tygodniowy snu i śledzenie witaminy D są częścią Premium."
     },
     {
      "q": "Czy działa w mililitrach i kilogramach?",
@@ -2565,18 +2557,18 @@
     },
     {
      "q": "Czy powie, czy dziecko je wystarczająco?",
-     "a": "Nie. Porządkuje to, co zapisujesz. W sprawie karmienia zapytaj pediatrę."
+     "a": "Nie. Porządkuje to, co zapisujesz. W sprawie karmienia dziecka zapytaj pediatrę."
     }
    ],
    "related": {
     "/nursing-tracker": "Karmienie piersią i odciąganie",
     "/diaper-tracker": "Dziennik pieluszek",
-    "/share-feeding-log": "Wspólny dziennik",
+    "/share-feeding-log": "Wspólny dziennik dziecka",
     "/baby-report": "Raport dziecka"
    },
    "article": {
     "h": "Raport z twojego dziennika",
-    "html": "<p>Raport dziecka zbiera zapisy w pliku PDF do udostępnienia, z karmieniami i pieluszkami w jednym miejscu. Pełny raport jest częścią Premium.</p>",
+    "html": "<p>Raport dziecka zbiera zapisy w pliku PDF do udostępnienia, z karmieniami i pieluszkami w jednym miejscu. Raport jest częścią Premium.</p>",
     "disclaimer": {
      "h": "Dziennik, nie porada medyczna",
      "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
@@ -2588,7 +2580,7 @@
     "dziennik noworodka",
     "karmienie noworodka"
    ],
-   "src": "1d757ed8b2"
+   "src": "2bda2a5964"
   }
  },
  "landing_ui": {

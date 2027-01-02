@@ -2956,9 +2956,9 @@
    "slug": "nl/pasgeborene-bijhouden",
    "eyebrow": "Voor aanstaande en kersverse ouders",
    "title": "App voor pasgeborenen: voeding en luiers | Feed Flow!",
-   "description": "App voor je pasgeborene op iPhone. Stel de app in vóór de geboorte, noteer voedingen, luiers en slaap en deel de dag met je gezin. Noteren is gratis.",
+   "description": "App voor je pasgeborene op iPhone. Stel de app in vóór de geboorte en deel daarna de dag met je gezin. Voedingen, slaap en luiers loggen is gratis.",
    "h1": "Pasgeborene bijhouden: voeding, luiers en slaap",
-   "hero": "Bereiden jullie je voor op de baby? In de eerste weken lopen de dagen in elkaar over. Noteer de voeding, de luier en de slaap, en je hoeft niets te onthouden.",
+   "hero": "Stel de app in terwijl jullie wachten. Als de eerste weken dan in elkaar overlopen, log je de voeding, de luier en de slaap, en je hoeft niets te onthouden.",
    "crumb": "Pasgeborene",
    "faq_h": "Vragen over de app voor pasgeborenen",
    "article_h": "Neem de eerste weken mee naar de kinderarts",
@@ -2987,15 +2987,15 @@
     },
     {
      "h": "Wanneer dronk je baby voor het laatst?",
-     "p": "Het beginscherm toont de laatste voeding en wat je vandaag noteerde. Je hoeft het niet te onthouden."
+     "p": "Het startscherm toont de laatste voeding en wat je vandaag hebt gelogd."
     },
     {
      "h": "Nat of vies, één tik",
-     "p": "Open Luier en tik op nat, vies of beide. Vandaag toont de aantallen. Voeg desgewenst kleur en een opmerking toe."
+     "p": "Open Luier en tik op nat, vies of beide. Het scherm Vandaag toont de aantallen. Voeg desgewenst kleur en een opmerking toe."
     },
     {
      "h": "Iedereen die helpt ziet de dag",
-     "p": "Nodig je partner, een grootouder of oppas uit. Jij kiest wat ieder mag. Iedereen logt vanaf de eigen iPhone."
+     "p": "Geef iedereen een rol, zoals co-ouder, opa of oma of nanny, zodat iedereen weet wie wie is. Iedereen die je uitnodigt kan loggen en de dag zien, elk vanaf de eigen iPhone. Delen is gratis."
     },
     {
      "h": "Welke kant, en hoe lang",
@@ -3003,25 +3003,17 @@
     },
     {
      "h": "Dutjes en nachten samen",
-     "p": "Tik op Start als je baby in slaap valt en op Wakker als hij wakker wordt. Slaap later toevoegen kan ook."
+     "p": "Tik op Start slaap als je baby in slaap valt en veeg naar Dutje beëindigen of Nacht beëindigen als hij op is. Slaap later toevoegen kan ook. Het weekoverzicht van slaap hoort bij Premium."
     }
    ],
    "faqs": [
     {
-     "q": "Kan ik de app vóór de geboorte instellen?",
-     "a": "Ja. Kies Nog niet geboren en vul de uitgerekende datum in. Je kunt rondkijken, noteren begint bij de geboorte."
+     "q": "Wat kan ik loggen voor een pasgeborene?",
+     "a": "Borstvoeding, flessen met afgekolfde melk en flesvoeding, kolfsessies, luiers, slaap, gewicht en meer. Water en vaste voeding staan klaar als je ze later nodig hebt."
     },
     {
-     "q": "Wat kan ik noteren voor een pasgeborene?",
-     "a": "Borstvoeding, flesjes met afgekolfde melk en flesvoeding, kolfsessies, luiers, slaap, gewicht en meer. Water en vaste voeding staan klaar voor later."
-    },
-    {
-     "q": "Is noteren gratis?",
-     "a": "Ja. Noteren is altijd gratis, voor elk type."
-    },
-    {
-     "q": "Kan mijn partner ook noteren?",
-     "a": "Ja. Nodig je partner of familie uit om bij dezelfde baby te noteren. Dat is gratis."
+     "q": "Is loggen gratis?",
+     "a": "Ja. Voedingen, slaap en luiers loggen is gratis. Het rapport, het weekoverzicht van slaap en vitamine D bijhouden horen bij Premium."
     },
     {
      "q": "Werkt het in milliliters en kilo’s?",
@@ -3029,18 +3021,18 @@
     },
     {
      "q": "Zegt de app of mijn baby genoeg drinkt?",
-     "a": "Nee. Hij ordent wat je noteert. Vraag je kinderarts over de voeding."
+     "a": "Nee. Hij ordent wat je logt. Vraag je kinderarts over de voeding van je baby."
     }
    ],
    "related": {
     "/nursing-tracker": "Borstvoeding en kolven",
     "/diaper-tracker": "Luiertracker",
-    "/share-feeding-log": "Gedeeld logboek",
+    "/share-feeding-log": "Gedeeld babylogboek",
     "/baby-report": "Babyrapport"
    },
    "article": {
     "h": "Een rapport uit je logboek",
-    "html": "<p>Het babyrapport zet wat je noteerde in een pdf die je kunt delen, met voedingen en luiers op één plek. Het volledige rapport hoort bij Premium.</p>",
+    "html": "<p>Het babyrapport zet wat je hebt gelogd in een pdf die je kunt delen, met voedingen en luiers op één plek. Het rapport hoort bij Premium.</p>",
     "disclaimer": {
      "h": "Een logboek, geen medisch advies",
      "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
@@ -3052,7 +3044,7 @@
     "pasgeborene bijhouden",
     "babydagboek"
    ],
-   "src": "1d757ed8b2"
+   "src": "2bda2a5964"
   }
  },
  "landing_ui": {
