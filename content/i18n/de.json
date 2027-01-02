@@ -560,20 +560,20 @@
   "share-feeding-log": {
    "nav": "Protokoll teilen",
    "title": "Baby-Tracker-App mit Partner teilen | Feed Flow!",
-   "description": "Teile ein Baby-Protokoll mit Partner, Großeltern oder Babysitter. Alle tragen vom eigenen iPhone ein. Teilen ist kostenlos, ohne Limit für Bezugspersonen.",
+   "description": "Teile einen Baby-Tracker mit deinem Partner: Mahlzeiten, Schlaf und Windeln. Alle tragen vom eigenen iPhone ein. Teilen ist kostenlos. Lade alle ein, die sich um dein Baby kümmern.",
    "eyebrow": "Geteiltes Protokoll",
-   "h1": "Welcher Baby-Tracker lässt mich und meinen Partner beide eintragen?",
-   "intro": "Mit Feed Flow lädst du alle, die dein Baby betreuen, in dasselbe Protokoll ein. Jede und jeder trägt vom eigenen iPhone über die eigene iCloud ein, damit niemand mehr fragen muss: „Hat sie schon gegessen?“ Teilen ist kostenlos, und es gibt kein Limit für Bezugspersonen.",
+   "h1": "Ein geteilter Baby-Tracker für dich und deinen Partner",
+   "intro": "Mit Feed Flow lädst du alle, die dein Baby betreuen, in dasselbe Protokoll ein. Jede und jeder trägt vom eigenen iPhone über die eigene iCloud ein, damit niemand mehr fragen muss: „Hat das Baby schon gegessen?“ Teilen ist für alle, die mithelfen, kostenlos.",
    "alt": "Der Aktivitätsverlauf in Feed Flow mit Fläschchen, die verschiedene Bezugspersonen erfasst haben, mit Mengen und Uhrzeiten.",
-   "body": "\n<section id=\"how-sharing-works\"><h2>So funktioniert das Teilen</h2><p>Lade deinen Partner, die Großeltern, eine Nanny oder einen Babysitter aus der App ein. Sobald sie annehmen, seht und ergänzt ihr beide dasselbe Baby-Protokoll.</p><ul><li><strong>Alle nutzen das eigene Handy.</strong> Jede und jeder trägt über die eigene iCloud ein. Es gibt kein gemeinsames Passwort.</li><li><strong>Kein Limit für Bezugspersonen.</strong> Füge so viele Menschen hinzu, wie sich um dein Baby kümmern.</li><li><strong>Countdown auf einem Handy.</strong> Der Countdown läuft nur auf dem iPhone, auf dem das Fläschchen zubereitet wurde. Alle anderen sehen das Fläschchen, sobald es erfasst ist.</li><li><strong>Kostenlos.</strong> Das Teilen gehört zum kostenlosen Erfassen. Premium bietet zusätzlich einen detaillierten Aktivitätsverlauf, wer was erfasst hat.</li></ul><p>Die Mahlzeiten deines Partners erscheinen nicht? <a href=\"/help/sharing-sync\">So behebst du Probleme mit Teilen und Synchronisierung</a>.</p></section>\n<section id=\"handover\"><h2>Übergaben ohne Nachfragen</h2><p>Die Nachtschicht, der Morgen bei Oma, der Babysitter an eurem Abend zu zweit: Jede Übergabe bringt meist dieselben Fragen mit. Wann hat sie zuletzt gegessen? Wie viel? Wurde das Fläschchen gerade erst gemacht? Mit einem gemeinsamen Protokoll steht die Antwort schon auf allen Handys.</p><p>Beikost und Allergen-Einführungen werden genauso geteilt, damit alle wissen, was dein Baby schon probiert hat.</p></section>\n<section id=\"privacy\"><h2>Die Daten deines Babys bleiben deine</h2><p>Das Baby-Protokoll liegt auf euren Handys und in euren eigenen iCloud-Konten, nicht auf einer Werbeplattform. Feed Flow hat keine Werbung. Du entscheidest, wer eingeladen wird.</p></section>\n",
+   "body": "\n<section id=\"how-sharing-works\"><h2>So funktioniert das Teilen</h2><p>Lade deinen Partner, die Großeltern, eine Nanny oder einen Babysitter aus der App ein. Sobald sie annehmen, seht und ergänzt ihr beide dasselbe Baby-Protokoll.</p><ul><li><strong>Alle nutzen das eigene Handy.</strong> Jede und jeder trägt über die eigene iCloud ein. Es gibt kein gemeinsames Passwort.</li><li><strong>Deine Helfer.</strong> Teile mit den Menschen, die dir bei der Betreuung deines Babys helfen.</li><li><strong>Die beendete Mahlzeit für alle.</strong> Der Countdown läuft auf dem Handy, das ihn gestartet hat. Sobald die Mahlzeit erfasst ist, erscheint sie auf jedem Handy.</li><li><strong>Kostenlos.</strong> Das Teilen mit der Familie kostet nichts. Premium ergänzt einen detaillierten Aktivitätsverlauf, wer was erfasst hat.</li></ul><p>Die Mahlzeiten deines Partners erscheinen nicht? <a href=\"/help/sharing-sync\">So behebst du Probleme mit Teilen und Synchronisierung</a>.</p></section>\n<section id=\"handover\"><h2>Übergaben ohne Nachfragen</h2><p>Die Nachtschicht, der Morgen bei Oma, der Babysitter an eurem Abend zu zweit: Jede Übergabe bringt meist dieselben Fragen mit. Wann hat sie zuletzt gegessen? Wie viel? Wurde das Fläschchen gerade erst gemacht? Mit einem gemeinsamen Protokoll steht die Antwort schon auf allen Handys.</p><p>Beikost und Allergen-Einführungen werden genauso geteilt, damit alle wissen, was dein Baby schon probiert hat.</p></section>\n<section id=\"privacy\"><h2>Die Daten deines Babys bleiben deine</h2><p>Das Baby-Protokoll liegt auf euren Handys und in euren eigenen iCloud-Konten, nicht bei uns. Feed Flow hat keine Werbung. Du entscheidest, wer eingeladen wird.</p></section>\n",
    "faqs": [
+    [
+     "Wen kann ich einladen?",
+     "Die Menschen, die dir bei der Betreuung deines Babys helfen, etwa Partner oder Partnerin, Oma oder Opa, eine Nanny oder ein Babysitter."
+    ],
     [
      "Können mein Partner und ich beide Mahlzeiten erfassen?",
      "Ja. Lade deinen Partner ins selbe Baby-Protokoll ein, dann erfasst ihr beide vom eigenen iPhone."
-    ],
-    [
-     "Gibt es ein Limit, wie viele Bezugspersonen ich hinzufügen kann?",
-     "Nein. Du kannst alle einladen, die sich um dein Baby kümmern."
     ],
     [
      "Kostet das Teilen extra?",
@@ -596,7 +596,7 @@
     "baby app mehrere personen iphone"
    ],
    "slug": "de/babyprotokoll-teilen",
-   "src": "76d913eef7"
+   "src": "613a0143d4"
   },
   "solids-allergens": {
    "slug": "de/beikost-allergene-tracker",
@@ -643,28 +643,24 @@
   "bottle-countdown": {
    "nav": "Fläschchen-Countdown",
    "title": "Fläschchen-Countdown: Wann wurde das Fläschchen gemacht? | Feed Flow",
-   "description": "Feed Flow zeigt für jedes Fläschchen einen Countdown auf dem iPhone-Sperrbildschirm. Standard: 1 Stunde Milchnahrung, 2 Stunden Muttermilch, anpassbar. Kostenlos.",
+   "description": "Sieh auf deinem iPhone-Sperrbildschirm einen Countdown für jedes Fläschchen, das du in der App startest. Du stellst die Zeit für Milchnahrung und abgepumpte Milch ein. Kostenlos.",
    "eyebrow": "Fläschchen-Countdown",
    "h1": "Gibt es eine App, die sich merkt, wann das Fläschchen gemacht wurde?",
-   "intro": "Ja. Feed Flow startet einen Countdown, sobald du ein Fläschchen machst, und zeigt ihn auf deinem iPhone-Sperrbildschirm. Standard ist eine Stunde für Milchnahrung und zwei Stunden für abgepumpte Milch. Du stellst es passend zu deinem Etikett und den örtlichen Empfehlungen ein. Der Countdown ist kostenlos.",
-   "alt": "Ein iPhone-Sperrbildschirm mit dem Feed-Flow-Countdown für ein zubereitetes Fläschchen.",
-   "body": "\n<section id=\"how-it-works\"><h2>So funktioniert der Fläschchen-Countdown</h2><p>Erfasse ein Fläschchen, wenn du es machst. Feed Flow zählt ab diesem Moment, nicht ab Beginn der Mahlzeit, damit die Uhr zeigt, wie lange die Milch wirklich schon steht.</p><ul><li><strong>Auf dem Sperrbildschirm.</strong> Die verbleibende Zeit bleibt sichtbar, ohne das Handy zu entsperren oder die App zu öffnen. Genau darum geht es.</li><li><strong>Milchnahrung und abgepumpte Milch.</strong> Standard sind eine Stunde für Milchnahrung und zwei Stunden für abgepumpte Milch. Ändere beides in den Einstellungen, passend zu deinem Etikett oder deiner örtlichen Gesundheitsbehörde.</li><li><strong>Auf dem Handy, das ihn gestartet hat.</strong> Der Countdown läuft nur auf dem iPhone, auf dem das Fläschchen zubereitet wurde. Alle anderen sehen das Fläschchen, sobald es erfasst ist.</li><li><strong>Kostenlos.</strong> Der Countdown gehört zum kostenlosen Erfassen, ohne Werbung.</li></ul></section>\n<section id=\"memory-aid\"><h2>Eine Gedächtnisstütze, kein Sicherheitssensor</h2><p>Der Countdown misst Zeit und sonst nichts. Feed Flow kann nicht wissen, wie ein Fläschchen aufbewahrt wurde, ob es erwärmt wurde, wie warm der Raum ist oder ob dein Baby schon daraus getrunken hat. Die Empfehlungen unterscheiden sich außerdem je nach Land und Produkt.</p><div class=\"note\"><strong>Das Etikett und deine Gesundheitsbehörde entscheiden</strong><p>Nutze den Timer, den du eingestellt hast, als Erinnerung, und das Etikett der Milchnahrung oder die örtlichen Empfehlungen als Entscheidungsgrundlage. Wenn du unsicher bist, ob ein Fläschchen noch in Ordnung ist, mach ein frisches.</p></div><a class=\"text-link\" href=\"/guides/formula-safety\">Zum Ratgeber Zubereitung und Aufbewahrung von Milchnahrung <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"why\"><h2>Warum wir ihn gebaut haben</h2><p>Feed Flow begann mit einem Vater in Norwegen und vielen weggegossenen Fläschchen, weil man sich schwer merken konnte, wann welches gemacht wurde. Ein Countdown auf dem Sperrbildschirm beantwortet die eine Frage, die du hast, wenn du ein halb volles Fläschchen auf der Arbeitsplatte findest: Wie lange steht das schon?</p><p>Der Rest des Fläschchens bleibt ebenfalls festgehalten: was zubereitet wurde, wie viel dein Baby getrunken hat und was übrig blieb, in ml oder oz.</p><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Wie lange Muttermilch draußen stehen darf <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "intro": "Ja. Starte das Fläschchen in der App, wenn du es machst, und dein iPhone-Sperrbildschirm zeigt, wie viel von der eingestellten Zeit noch übrig ist. Der Countdown ist kostenlos.",
+   "alt": "Ein iPhone-Sperrbildschirm mit dem Fläschchen-Countdown von Feed Flow: 49:48 verbleibend, dazu die Fläschchengröße sowie die getrunkene und die übrige Menge.",
+   "body": "\n<section id=\"how-it-works\"><h2>So funktioniert der Fläschchen-Countdown</h2><ul><li><strong>Auf dem Sperrbildschirm.</strong> Die verbleibende Zeit bleibt sichtbar, ohne das Handy zu entsperren oder die App zu öffnen. Nachts geht es genau darum.</li><li><strong>Milchnahrung und abgepumpte Milch.</strong> Der Countdown beginnt bei einer Stunde für Milchnahrung und zwei Stunden für abgepumpte Milch. Beides kannst du in den Einstellungen unter „Zeitfenster der Flasche“ ändern.</li><li><strong>Auf dem Handy, das ihn gestartet hat.</strong> Der Countdown läuft auf diesem Handy. Sobald die Mahlzeit erfasst ist, sehen sie alle, mit denen du teilst.</li></ul></section>\n<section id=\"memory-aid\"><h2>Eine Gedächtnisstütze, kein Sicherheitssensor</h2><p>Der Countdown misst Zeit und sonst nichts. Feed Flow kann nicht wissen, wie ein Fläschchen aufbewahrt wurde, ob es erwärmt wurde oder wie warm der Raum ist. Der Countdown ändert sich nicht, wenn dein Baby zu trinken beginnt, und er gilt nicht für Milch im Kühlschrank oder Gefrierschrank.</p><div class=\"note\"><strong>Du entscheidest, mit dem Etikett und deinem Kinderarzt</strong><p>Der Timer hilft dir nur beim Erinnern. Wenn du unsicher bist, ob ein Fläschchen noch in Ordnung ist, mach ein frisches.</p></div><a class=\"text-link\" href=\"/guides/formula-safety\">Zum Ratgeber über Zubereitung und Aufbewahrung von Milchnahrung <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"why\"><h2>Warum wir es gebaut haben</h2><p>Feed Flow begann mit einem Vater in Norwegen und vielen weggegossenen Fläschchen, weil man sich schwer merken konnte, wann welches gemacht wurde. Ein Countdown auf dem Sperrbildschirm beantwortet die eine Frage, die du hast, wenn du ein halb volles Fläschchen auf der Arbeitsplatte findest: Ist bei diesem noch Zeit?</p><p>Auch der Rest des Fläschchens bleibt festgehalten: was zubereitet wurde, wie viel dein Baby getrunken hat und was übrig blieb, in ml.</p><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Wie lange Muttermilch draußen stehen darf <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
-     "Startet der Countdown, wenn ich das Fläschchen mache oder wenn mein Baby zu trinken beginnt?",
-     "Wenn du es machst. Feed Flow zählt ab dem Zeitpunkt, zu dem das Fläschchen zubereitet wurde."
-    ],
-    [
-     "Kann ich die Countdown-Zeit ändern?",
-     "Ja. Standard sind eine Stunde für Milchnahrung und zwei Stunden für abgepumpte Milch. Beides kannst du in den Einstellungen passend zu deinem Etikett oder den örtlichen Empfehlungen ändern."
+     "Beginnt der Countdown, wenn ich das Fläschchen mache, oder wenn mein Baby zu trinken anfängt?",
+     "Wenn du das Fläschchen in der App startest, also starte es beim Zubereiten. Der Countdown wartet nicht, bis die Mahlzeit beginnt."
     ],
     [
      "Ist der Fläschchen-Countdown kostenlos?",
      "Ja. Der Countdown auf dem Sperrbildschirm gehört zum kostenlosen Erfassen in Feed Flow, ohne Werbung."
     ],
     [
-     "Sagt mir der Timer, dass das Fläschchen sicher ist?",
-     "Nein. Er ist eine zeitbasierte Gedächtnisstütze, kein Sicherheitssensor. Halte dich an das Etikett des Produkts und die Empfehlungen deiner örtlichen Gesundheitsbehörde."
+     "Sagt mir der Timer, ob ich das Fläschchen verwenden soll?",
+     "Nein. Er zeigt nur, wie viel von der eingestellten Zeit noch übrig ist."
     ]
    ],
    "related": {
@@ -679,7 +675,7 @@
     "flaschen zubereitet wann app baby"
    ],
    "slug": "de/flaschen-countdown",
-   "src": "ece37933ce"
+   "src": "df65d00325"
   },
   "formula-feeding": {
    "slug": "de/flaschennahrung-tracker",
@@ -1237,16 +1233,16 @@
   "combo-feeding": {
    "nav": "Stillen und Fläschchen kombinieren",
    "title": "Tracker für Stillen und Fläschchen kombiniert | Feed Flow",
-   "description": "Erfasse Mischernährung auf dem iPhone: Stillen, Abpumpen, abgepumpte Milch und Milchnahrung in einem Zeitverlauf, geteilt mit allen Betreuungspersonen.",
+   "description": "Erfasse Mischernährung auf dem iPhone: Stillen, abgepumpte Milch und Milchnahrung mit einer Milchsumme pro Tag und das Abpumpen im selben Zeitverlauf.",
    "eyebrow": "Stillen und Fläschchen kombinieren",
    "h1": "Welche App erfasst Stillen und Milchnahrung zusammen?",
-   "intro": "Feed Flow wurde fürs gemischte Füttern gebaut. Stillen, Abpumpen, abgepumpte Milch und Milchnahrung stehen in einem Zeitverlauf, die Milchsumme des Tages zählt alles mit, und alle, die dein Baby füttern, tragen in dieselbe Aufzeichnung ein. Das Erfassen ist kostenlos.",
-   "alt": "Der Heute-Bildschirm von Feed Flow mit den Fläschchen des Tages in einem Zeitverlauf und der bisherigen Milchsumme.",
-   "body": "\n<section id=\"one-timeline\"><h2>Ein Zeitverlauf statt zwei Apps</h2><p>Mischernährung heißt meist zwei Arten von Aufzeichnungen, die sich nie treffen: Stillmahlzeiten an einem Ort, Fläschchenmengen an einem anderen, das Abpumpen irgendwo sonst.</p><ul><li><strong>Stillen:</strong> erfasse eine Mahlzeit mit wenigen Fingertipps.</li><li><strong>Abpumpen:</strong> erfasse, was du abgepumpt hast, und sieh es neben dem, was dein Baby wirklich getrunken hat.</li><li><strong>Fläschchen:</strong> Milchnahrung oder abgepumpte Milch, zubereitete und getrunkene Mengen in ml oder oz.</li><li><strong>Beikost und Wasser:</strong> im selben Zeitverlauf, getrennt von der Milchsumme gezeigt.</li></ul></section>\n<section id=\"milk-total\"><h2>Eine Milchsumme für den ganzen Tag</h2><p>Die Milchsumme des Tages zählt Milchnahrung, abgepumpte Milch und Stillen. Stillen wird als Schätzung gezählt, weil niemand sehen kann, wie viel ein Baby an der Brust trinkt. Du bekommst eine Zahl für den Tag, statt abends zwei Listen zusammenzurechnen.</p><div class=\"note\"><strong>Kein Urteil, weder in die eine noch in die andere Richtung</strong><p>Mischernährung kann geplant, vorübergehend oder einfach das sein, was diese Woche funktioniert. Feed Flow behandelt Muttermilch und Milchnahrung als Teile derselben Aufzeichnung, nicht als Punktestand. Es beurteilt weder deine Milchmenge noch sagt es dir, wie viel dein Baby trinken sollte.</p></div></section>\n<section id=\"together\"><h2>Wenn mehr als eine Person füttert</h2><p>Mischernährung heißt oft, dass dein Partner oder deine Partnerin Fläschchen gibt, während du stillst oder abpumpst. Lade sie ins selbe Baby-Protokoll ein, dann erfasst jede und jeder vom eigenen Handy. Der Fläschchen-Countdown auf dem Sperrbildschirm deckt jedes zubereitete Fläschchen ab, egal wer es gemacht hat.</p><p>Mit Premium nutzt FlowCast nach etwa vier Tagen Erfassen den eigenen Verlauf deines Babys, um ein wahrscheinliches Zeitfenster für die nächste Mahlzeit vorzuschlagen, und ein Baby-Bericht gibt deiner Hebamme oder Stillberaterin eine klare Zusammenfassung.</p><a class=\"text-link\" href=\"/guides/combination-feeding\">Wie Mischernährung funktioniert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Wie das Fläschchen im Baby-Tempo funktioniert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "intro": "Feed Flow wurde für die Mischernährung gebaut. Stillen, abgepumpte Milch und Milchnahrung zählen zu einer Milchsumme für den Tag, und deine Pump-Sitzungen stehen im selben Zeitverlauf. Alle, die dein Baby füttern, tragen in dieselbe Aufzeichnung ein. Mahlzeiten, Schlaf und Windeln zu erfassen ist kostenlos.",
+   "alt": "Der Startbildschirm von Feed Flow: letzte und nächste Mahlzeit, die bisherige Milchmenge, dazu Fläschchen mit Milchnahrung, eine Windel und ein Nickerchen in einem Zeitverlauf, unten die Taste zum Erfassen.",
+   "body": "\n<section id=\"one-timeline\"><h2>Ein Zeitverlauf statt zwei Apps</h2><p>Mischernährung heißt meist zwei Arten von Aufzeichnungen, die sich nie treffen: Stillmahlzeiten an einem Ort, Fläschchenmengen an einem anderen, das Abpumpen irgendwo sonst.</p><ul><li><strong>Stillen:</strong> erfasse eine Mahlzeit mit wenigen Fingertipps.</li><li><strong>Abpumpen:</strong> erfasse, was du abgepumpt hast, und sieh es neben dem, was dein Baby wirklich getrunken hat.</li><li><strong>Fläschchen:</strong> Milchnahrung oder abgepumpte Milch, wie viel du zubereitet und wie viel dein Baby getrunken hat, in ml.</li><li><strong>Beikost und Wasser:</strong> im selben Zeitverlauf, getrennt von der Milchsumme gezeigt.</li></ul></section>\n<section id=\"milk-total\"><h2>Eine Milchsumme für den ganzen Tag</h2><p>Die Milchsumme des Tages zählt Milchnahrung, abgepumpte Milch und Stillen. Stillen wird als Schätzung gezählt, weil niemand sehen kann, wie viel ein Baby an der Brust trinkt. Du bekommst eine Zahl für den Tag, statt abends zwei Listen zusammenzurechnen.</p><div class=\"note\"><strong>Kein Urteil, weder in die eine noch in die andere Richtung</strong><p>Mischernährung kann geplant, vorübergehend oder einfach das sein, was diese Woche funktioniert. Feed Flow behandelt Muttermilch und Milchnahrung als Teile derselben Aufzeichnung, nicht als Punktestand. Es beurteilt weder deine Milchmenge noch sagt es dir, wie viel dein Baby trinken sollte.</p></div></section>\n<section id=\"together\"><h2>Wenn mehr als eine Person füttert</h2><p>Mischernährung heißt oft, dass dein Partner oder deine Partnerin Fläschchen gibt, während du stillst oder abpumpst. Lade sie ins selbe Baby-Protokoll ein, dann erfasst jede und jeder vom eigenen Handy. Der Fläschchen-Countdown läuft auf dem Sperrbildschirm des Handys, das das Fläschchen gestartet hat, und die beendete Mahlzeit erscheint auf jedem Handy.</p><p>Nach etwa vier Tagen Erfassen nutzt FlowCast den eigenen Verlauf deines Babys und zeigt an, wann die nächste Mahlzeit wahrscheinlich ist. Die Uhrzeit der nächsten Mahlzeit ist auf dem Bildschirm „Heute“ kostenlos, wenn du Fläschchen erfasst. Die Anzeige neben dem Bild deines Babys auf dem Startbildschirm und der Rest der Tagesvorschau gehören zu Premium. Wenn du nur stillst, gehört auch die FlowCast-Karte zu Premium. Ein Baby-Bericht, ebenfalls Teil von Premium, gibt deinem Kinderarzt oder deiner Stillberaterin eine klare Zusammenfassung.</p><a class=\"text-link\" href=\"/guides/combination-feeding\">Wie Mischernährung funktioniert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Wie das Fläschchen im Baby-Tempo funktioniert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kann ich Stillen und Milchnahrung in derselben App erfassen?",
-     "Ja. Feed Flow führt Stillen, Abpumpen, abgepumpte Milch und Milchnahrung in einem Zeitverlauf mit einer Milchsumme pro Tag."
+     "Ja. Stillen, abgepumpte Milch und Milchnahrung stehen in einem Zeitverlauf mit einer Milchsumme pro Tag. Pump-Sitzungen erscheinen dort auch und werden nie als Mahlzeiten gezählt."
     ],
     [
      "Wie zählt Feed Flow das Stillen in die Summe?",
@@ -1273,7 +1269,7 @@
     "abpumpen und stillen app baby"
    ],
    "slug": "de/stillen-und-flasche-kombinieren",
-   "src": "aa7f475a44"
+   "src": "409fe7cb4c"
   },
   "printable-feeding-log": {
    "nav": "Trinkprotokoll zum Ausdrucken",
@@ -1511,28 +1507,28 @@
   "compare/sprout-baby": {
    "slug": "de/vergleich/sprout-baby",
    "title": "Sprout Baby Alternative? Feed Flow vs. Sprout Baby",
-   "description": "Sprout Baby Alternative? Feed Flow vs. Sprout Baby: ein Alles-in-einem-Tracker mit Schlafprognose und eine App, die das Füttern in den Mittelpunkt stellt. Ehrlich verglichen.",
+   "description": "Sprout Baby bietet eine Schlafprognose und eine Apple-Watch-App. Bei Feed Flow zählt das Fläschchen, das du startest, auf deinem Sperrbildschirm herunter. Sieh, was zu dir passt.",
    "eyebrow": "Feed Flow und Sprout Baby",
-   "h1": "Sprout Baby Alternative? Feed Flow oder Sprout Baby",
-   "intro": "Sprout Baby ist ein Alles-in-einem-Tracker mit Schlafprognose und Apple-Watch-App. Feed Flow ist ums Füttern herum gebaut.",
+   "h1": "Feed Flow oder Sprout Baby: Was passt zu dir?",
+   "intro": "Sprout Baby ist ein Alles-in-einem-Tracker mit Schlafprognose und Apple-Watch-App. Feed Flow erfasst Schlaf ohne Prognose. Startest du in der App ein Fläschchen, zählt es auf deinem Sperrbildschirm herunter.",
    "alt": "Ein iPhone-Sperrbildschirm mit dem Fläschchen-Countdown von Feed Flow: 49:48 verbleibend, dazu die Fläschchengröße sowie die getrunkene und die übrige Menge.",
-   "body": "<section id=\"core\"><h2>Der Kernunterschied</h2><ul><li>Sprout Baby erfasst laut eigenem Eintrag Füttern, Schlaf, Windeln, Abpumpen, Wachstum, Gesundheit und Meilensteine, mit Schlafprognose, Stimmungstracker und Erinnerungsbuch. Außerdem nennt der Eintrag eine Apple-Watch-App, Siri-Kurzbefehle, Widgets und Live-Aktivitäten.</li><li>Feed Flow ist ums Füttern herum gebaut, mit Schlaf, Windeln, Wachstum, Gesundheit und einem PDF-Bericht in derselben App, auf dem iPhone. Schlaf ist ein Protokoll, ohne Prognose, und eine Apple-Watch-App gibt es noch nicht.</li></ul></section><section id=\"both\"><h2>Das können beide Apps</h2><ul><li>Mahlzeiten, Schlaf, Windeln, Abpumpen und Beikost erfassen</li><li>das Wachstum anhand der WHO-Standards verfolgen</li><li>das Protokoll mit anderen Bezugspersonen teilen</li></ul></section><section id=\"pick-them\"><h2>Sprout Baby passt besser, wenn</h2><ul><li>du eine Schlafprognose für das nächste Nickerchen willst</li><li>du eine Apple-Watch-App, Siri-Eingabe oder Widgets willst</li><li>du einen Stimmungstracker und ein Erinnerungsbuch willst</li></ul></section><section id=\"pick-us\"><h2>Feed Flow passt besser, wenn</h2><ul><li>du Milchnahrung gibst, abpumpst oder kombiniert fütterst und für jedes zubereitete Fläschchen einen Countdown willst</li><li>du Vitamin D aus Tropfen und Milchnahrung automatisch zusammengerechnet haben willst und Allergene neben den Mahlzeiten</li><li>du eine Nacht als einen Schlaf mit seinen Aufwachphasen festhalten willst</li><li>du deine Daten in deiner eigenen iCloud haben willst, ohne Werbung</li></ul></section><section id=\"feed-flow\"><h2>Was Feed Flow ist</h2><p>Ein Baby-Tracker fürs iPhone, entwickelt in Norwegen von einem Vater, der Muttermilch und Milchnahrung kombiniert hat. Mahlzeiten, Schlaf und Windeln zu erfassen ist kostenlos, ohne Werbung, und du kannst das Protokoll mit allen teilen, die sich um dein Baby kümmern.</p><p>Premium ergänzt die Tagesvorschau in <a href=\"/flowcast\">FlowCast</a>, den <a href=\"/baby-report\">PDF-Bericht</a> und die Vitamin-D-Erfassung. <a href=\"/compare#feed-flow\">Was Feed Flow hat und was nicht</a>.</p></section><p><a class=\"text-link\" href=\"/compare\">So findest du den passenden Baby-Tracker</a></p><p class=\"meta\">Zu Sprout Baby: aus dem eigenen Eintrag im App Store und bei Google Play übernommen. Apps ändern sich, schau also vor deiner Entscheidung in <a href=\"https://apps.apple.com/us/app/baby-tracker-newborn-log/id551448817\" rel=\"nofollow noopener\">den aktuellen Eintrag</a>.</p>",
+   "body": "<section id=\"core\"><h2>Der Kernunterschied</h2><ul><li>Sprout Baby erfasst laut eigenem Eintrag Füttern, Schlaf, Windeln, Abpumpen, Wachstum, Gesundheit und Meilensteine, mit Schlafprognose, Stimmungstracker und Erinnerungsbuch. Außerdem nennt der Eintrag eine Apple-Watch-App, Siri-Kurzbefehle, Widgets und Live-Aktivitäten.</li><li>Feed Flow erfasst Füttern, Schlaf, Windeln, Wachstum und Gesundheit auf dem iPhone und erstellt mit Premium einen PDF-Bericht. Schlaf ist ein Protokoll ohne Prognose, und eine Apple-Watch-App gibt es nicht.</li></ul></section><section id=\"both\"><h2>Das können beide Apps</h2><ul><li>Mahlzeiten, Schlaf, Windeln, Abpumpen und Beikost erfassen</li><li>die Wachstumsperzentile verfolgen</li><li>das Protokoll mit anderen Bezugspersonen teilen</li></ul></section><section id=\"pick-them\"><h2>Sprout Baby passt besser, wenn</h2><ul><li>du eine Schlafprognose für das nächste Nickerchen willst</li><li>du eine Apple-Watch-App, Siri-Eingabe oder Widgets willst</li><li>du einen Stimmungstracker und ein Erinnerungsbuch willst</li></ul></section><section id=\"pick-us\"><h2>Feed Flow passt besser, wenn</h2><ul><li>du Milchnahrung gibst, abpumpst oder kombiniert fütterst und willst, dass das Fläschchen, das du startest, auf deinem Sperrbildschirm herunterzählt</li><li>du Vitamin D aus Tropfen und Milchnahrung automatisch zusammengerechnet haben willst, mit Premium, und Allergene neben den Mahlzeiten</li><li>du eine Nacht als einen Schlaf mit seinen Aufwachphasen festhalten willst</li><li>du deine Daten in deiner eigenen iCloud haben willst, ohne Werbung</li></ul></section><section id=\"feed-flow\"><h2>Was Feed Flow ist</h2><p>Ein Baby-Tracker fürs iPhone, entwickelt in Norwegen von einem Vater, der Muttermilch und Milchnahrung kombiniert hat. Mahlzeiten, Schlaf und Windeln zu erfassen ist kostenlos, ohne Werbung, und du kannst das Protokoll mit allen teilen, die sich um dein Baby kümmern.</p><p>Premium ergänzt die Tagesvorschau in <a href=\"/flowcast\">FlowCast</a>, den <a href=\"/baby-report\">PDF-Bericht</a> und die Vitamin-D-Erfassung. <a href=\"/compare#feed-flow\">Was Feed Flow hat und was nicht</a>.</p></section><p><a class=\"text-link\" href=\"/compare\">So findest du den passenden Baby-Tracker</a></p><p class=\"meta\">Zu Sprout Baby: aus dem eigenen Eintrag im App Store und bei Google Play übernommen. Apps ändern sich, schau also vor deiner Entscheidung in <a href=\"https://apps.apple.com/us/app/baby-tracker-newborn-log/id551448817\" rel=\"nofollow noopener\">den aktuellen Eintrag</a>.</p>",
    "faqs": [
     [
-     "Ist Feed Flow eine Sprout-Baby-Alternative?",
-     "Fürs Füttern und fürs Erfassen von Schlaf und Windeln daneben: ja. Feed Flow sagt keine Nickerchen voraus und hat noch keine Apple-Watch-App. Wenn dir das am wichtigsten ist, bleib bei Sprout."
+     "Ist Feed Flow eine Alternative zu Sprout Baby?",
+     "Fürs Erfassen von Füttern, Schlaf, Windeln, Wachstum und Gesundheit: ja. Feed Flow sagt keine Nickerchen voraus. Wenn dir das am wichtigsten ist, bleib bei Sprout."
     ],
     [
-     "Hat Feed Flow eine Android- oder Apple-Watch-App wie Sprout Baby?",
+     "Hat Feed Flow eine Android- oder Apple-Watch-App?",
      "Nein. Feed Flow ist heute eine iPhone-App. Wenn jemand in deiner Familie Android oder eine Uhr braucht, schau in den Eintrag der anderen App und behalte das im Hinterkopf."
     ],
     [
      "Feed Flow vs. Sprout Baby: Was erfasst das Füttern besser?",
-     "Beide erfassen Stillen, Fläschchen, Abpumpen und Beikost. Feed Flow stellt das Füttern in den Mittelpunkt, mit Sperrbildschirm-Countdown für jedes zubereitete Fläschchen, dem Allergen-Verlauf und Vitamin D aus Tropfen und Milchnahrung."
+     "Beide erfassen Stillen, Fläschchen, Abpumpen und Beikost, es hängt also davon ab, was du brauchst. Feed Flow zählt außerdem die Allergene, die dein Baby probiert hat. Premium zeigt, welche es sind, und ergänzt Vitamin D aus Tropfen und Milchnahrung."
     ],
     [
      "Kann ich Feed Flow und Sprout zusammen nutzen?",
-     "Das geht, aber die meisten Eltern entscheiden sich für eine App, damit es ein einziges Protokoll gibt, das sie mit Partner und Arzt teilen können."
+     "Das geht, aber mit einer App gibt es ein Protokoll, das sich leichter mit Partner und Arzt teilen lässt."
     ]
    ],
    "related": {
@@ -1548,7 +1544,7 @@
     "Baby-App fürs Füttern iPhone",
     "Sprout Baby oder Feed Flow"
    ],
-   "src": "aac77e1bb9"
+   "src": "89c239508d"
   },
   "vitamin-d-tracker": {
    "nav": "Vitamin-D-Tracker",
