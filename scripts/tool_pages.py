@@ -258,7 +258,7 @@ TOOLS = [
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
         "related": [("/guides/breast-milk-storage", "How long breast milk keeps"), ("/guides/formula-safety", "Formula preparation & storage"), ("/bottle-countdown", "Bottle countdown on the Lock Screen")],
         "hreflang": _PAIR, "es_twin": "/" + ES_SLUG,
-        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula", "nhs_formula")],
+        "citations": [DATA["sources"][k]["url"] for k in ("cdc_bm", "nhs_bm", "cdc_formula", "nhs_formula", "nhs_formula_after")],
     },
     {
         "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "resources", "lang": "es", "ui": "es", "guide": True, "tool": True, "date": DATE,

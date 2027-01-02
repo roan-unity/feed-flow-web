@@ -226,7 +226,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Logging feeds, sleep and diapers is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
+     "a": "Logging feeds, sleep and diapers is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium."
     },
     {
      "q": "Can my partner see the feeds?",
@@ -397,7 +397,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. If those sessions go back further than this week and the two before it, the comparison needs Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. The comparison is free for at least the last seven days. If those sessions go back further, it can need Premium."
     },
     {
      "q": "How long is the countdown for pumped milk?",
@@ -802,7 +802,7 @@
    "en_benefits": [
     {
      "h": "What your baby has tried so far",
-     "p": "Every food you log is counted. Insights shows the foods from this week and the two before it for free, and older ones are part of Premium."
+     "p": "Every food you log is counted. Insights shows the foods from at least the last seven days for free, and older ones are part of Premium."
     }
    ],
    "en_related": [
@@ -884,7 +884,7 @@
     },
     {
      "q": "How far back can I see?",
-     "a": "Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium. The week view of nights and naps is part of Premium too."
+     "a": "Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium. The week view of nights and naps is part of Premium too."
     },
     {
      "q": "Can I see how long it takes my baby to fall asleep?",
@@ -1074,7 +1074,7 @@
     },
     {
      "q": "How far back can I see?",
-     "a": "Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium. The day by day chart is part of Premium too."
+     "a": "Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium. The day by day chart is part of Premium too."
     }
    ],
    "related": [

@@ -32,7 +32,7 @@
     },
     {
      "q": "Is it free?",
-     "a": "Logging feeds, sleep and nappies is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium."
+     "a": "Logging feeds, sleep and nappies is free. Each feed keeps its sides, its pauses and the day's totals. Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium."
     },
     {
      "q": "Can my partner see the feeds?",
@@ -69,7 +69,7 @@
    ],
    "faq_h": "Questions about the breastfeeding tracker",
    "en_slug": "nursing-tracker",
-   "src": "8289f38e14",
+   "src": "843dfcccb8",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-nursing.jpg",
@@ -146,7 +146,7 @@
     },
     {
      "q": "Can I see if one side gives more?",
-     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. If those sessions go back further than this week and the two before it, the comparison needs Premium."
+     "a": "Yes, once you log left and right. Each session in the journal shows both sides, and Insights compares left and right over your last 14 sessions. The comparison is free for at least the last seven days. If those sessions go back further, it can need Premium."
     },
     {
      "q": "How long is the countdown for pumped milk?",
@@ -179,7 +179,7 @@
    ],
    "faq_h": "Questions about the pumping tracker",
    "en_slug": "pumping-tracker",
-   "src": "178aad1ed6",
+   "src": "eb4e67a1a0",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-pumping.jpg",
@@ -386,7 +386,7 @@
     },
     {
      "h": "What your baby has tried so far",
-     "p": "Every food you log is counted. Insights shows the foods from this week and the two before it for free, and older ones are part of Premium."
+     "p": "Every food you log is counted. Insights shows the foods from at least the last seven days for free, and older ones are part of Premium."
     }
    ],
    "faqs": [
@@ -441,7 +441,7 @@
    ],
    "faq_h": "Questions about the weaning and allergen tracker",
    "en_slug": "solids-allergens",
-   "src": "9bc72efd58",
+   "src": "80f23f7287",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-solids.jpg",
@@ -527,7 +527,7 @@
     },
     {
      "q": "How far back can I see?",
-     "a": "Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium. The week view of nights and naps is part of Premium too."
+     "a": "Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium. The week view of nights and naps is part of Premium too."
     },
     {
      "q": "Can I see how long it takes my baby to fall asleep?",
@@ -568,7 +568,7 @@
    ],
    "faq_h": "Questions about the baby sleep tracker",
    "en_slug": "sleep-tracker",
-   "src": "11f93024e8",
+   "src": "0b6315c40c",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-sleep.jpg",
@@ -666,7 +666,7 @@
    "crumb": "Nappy tracker",
    "article": {
     "h": "Where nappies show up",
-    "html": "<ul><li><strong>Today:</strong> wet and dirty counts, and the time of the last change.</li><li><strong>Timeline:</strong> every change in the day, next to feeds and sleeps.</li></ul><p>Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium. The day by day chart is part of Premium too.</p>",
+    "html": "<ul><li><strong>Today:</strong> wet and dirty counts, and the time of the last change.</li><li><strong>Timeline:</strong> every change in the day, next to feeds and sleeps.</li></ul><p>Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium. The day by day chart is part of Premium too.</p>",
     "disclaimer": {
      "h": "A record, not medical advice",
      "p": "Feed Flow does not diagnose conditions, recommend medicine doses or replace your GP, health visitor or lactation consultant."
@@ -683,7 +683,7 @@
    ],
    "faq_h": "Questions about the baby nappy tracker",
    "en_slug": "diaper-tracker",
-   "src": "3a597270f3",
+   "src": "471629585d",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-diaper.jpg",

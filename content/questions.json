@@ -39,7 +39,7 @@
     "parent"
    ],
    "q": "Is Feed Flow free?",
-   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the rest of the day ahead in FlowCast, older totals and comparisons, vitamin D tracking, length and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. Anything to do with safety, such as the bottle countdown, is never behind a paywall. Current prices are shown in the App Store for your country.",
+   "a": "Everyday logging is free and has no ads: feeds, sleep, diapers and solids, and sharing with the other caregivers. Premium adds the deeper views, such as the rest of the day ahead in FlowCast, older totals and comparisons, vitamin D tracking, length and head charts and the baby report. There is a free trial, and a one-time Lifetime option if you would rather not subscribe. The bottle countdown is free. Current prices are shown in the App Store for your country.",
    "added": "2026-12-04",
    "updated": "2026-12-31",
    "status": "live"
@@ -686,7 +686,7 @@
     "professional"
    ],
    "q": "Can I look back at how a night went?",
-   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. Your own entries stay open on every day. Insights are free for this week and the two before it, and older totals and comparisons are part of Premium.",
+   "a": "Yes. Open any night to see it as an arc with its wakings and feeds. Nothing in it says the night was good or bad. Your own entries stay open on every day. Insights are free for at least the last seven days, and older totals and comparisons are part of Premium.",
    "added": "2026-12-12",
    "updated": "2026-12-31",
    "status": "live"
