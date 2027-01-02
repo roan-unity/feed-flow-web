@@ -653,7 +653,7 @@
       "intent": "Alimentation · Sommeil · Couches · Croissance · Santé",
       "role": "hub",
       "primaryQueries": [
-        "application allaitement",
+        "appli allaitement",
         "suivi biberon bébé appli",
         "appli bébé en français",
         "fiche suivi allaitement à imprimer",
@@ -1260,8 +1260,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/cuenta-regresiva-del-biberon",
-      "title": "App con cuenta regresiva del biberón: ¿cuándo se preparó? | Feed Flow",
-      "intent": "Cuenta regresiva del biberón",
+      "title": "App con cuenta atrás del biberón: ¿cuándo se preparó? | Feed Flow",
+      "intent": "Cuenta atrás del biberón",
       "role": "hub",
       "primaryQueries": [
         "app que avisa cuándo caduca el biberón de fórmula",
@@ -1384,7 +1384,7 @@
         "registro de fórmula del bebé",
         "app para registrar biberones",
         "temporizador de biberón",
-        "cuenta regresiva del biberón",
+        "cuenta atrás del biberón",
         "control de tomas de biberón",
         "registro de biberones y leche extraída",
         "app de alimentación del bebé para iPhone"
@@ -1454,7 +1454,7 @@
     },
     {
       "url": "https://tryfeedflow.app/es/salud-del-bebe",
-      "title": "Registro de salud del bebé: marca qué preguntar | Feed Flow",
+      "title": "Registro de salud del bebé: señala qué preguntar | Feed Flow",
       "intent": "Salud y tomas",
       "role": "hub",
       "primaryQueries": [
@@ -3274,7 +3274,7 @@
       "intent": "Questions et réponses",
       "role": "hub",
       "primaryQueries": [
-        "questions sur une application de suivi de bébé",
+        "questions sur une appli de suivi de bébé",
         "application suivi biberon gratuite ou payante",
         "où sont stockées les données de mon bébé application",
         "Feed Flow avis questions fréquentes"
@@ -3439,7 +3439,7 @@
     {
       "url": "https://tryfeedflow.app/fr/guides/securite-lait-infantile",
       "title": "Lait infantile : préparation, conservation et durée | Feed Flow",
-      "intent": "Guide de sécurité du lait infantile",
+      "intent": "Guide du lait infantile",
       "role": "guide",
       "primaryQueries": [
         "combien de temps un biberon peut rester à température ambiante",
@@ -3510,7 +3510,7 @@
       "intent": "Guide du suivi des repas",
       "role": "guide",
       "primaryQueries": [
-        "faut-il utiliser une application de suivi des repas bébé",
+        "faut-il utiliser une appli de suivi des repas bébé",
         "application suivi biberons bébé utile ou pas",
         "noter les tétées de bébé est-ce nécessaire",
         "suivi alimentation bébé anxiété"
@@ -3523,12 +3523,12 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer",
-      "title": "Meilleure app de suivi de bébé sur iPhone : comparatif | Feed Flow",
+      "title": "Meilleure appli de suivi de bébé sur iPhone : comparatif | Feed Flow",
       "intent": "Choisir une appli de suivi de bébé",
       "role": "hub",
       "primaryQueries": [
-        "meilleure application suivi bébé iPhone",
-        "comparatif applications suivi bébé",
+        "meilleure appli suivi bébé iPhone",
+        "comparatif applis suivi bébé",
         "application suivi biberons et sommeil bébé",
         "alternative à Huckleberry en français"
       ],
@@ -3548,7 +3548,7 @@
       "primaryQueries": [
         "alternative à Huckleberry",
         "Huckleberry ou Feed Flow",
-        "Huckleberry application bébé avis",
+        "Huckleberry appli bébé avis",
         "application suivi bébé sans sommeil prédictif"
       ],
       "relatedLinks": [
@@ -3568,7 +3568,7 @@
         "alternative à Baby Tracker",
         "Baby Tracker ou Feed Flow",
         "meilleure appli suivi bébé repas sommeil couches",
-        "comparatif applications suivi bébé iPhone"
+        "comparatif applis suivi bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/comparer",
@@ -3587,7 +3587,7 @@
         "alternative à Nara Baby",
         "Nara Baby ou Feed Flow",
         "meilleure appli suivi bébé repas sommeil couches",
-        "comparatif applications suivi bébé iPhone"
+        "comparatif applis suivi bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/comparer",
@@ -3606,7 +3606,7 @@
         "alternative à Baby Daybook",
         "Baby Daybook ou Feed Flow",
         "meilleure appli suivi bébé repas sommeil couches",
-        "comparatif applications suivi bébé iPhone"
+        "comparatif applis suivi bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/comparer",
@@ -3625,7 +3625,7 @@
         "alternative à Glow Baby",
         "Glow Baby ou Feed Flow",
         "meilleure appli suivi bébé repas sommeil couches",
-        "comparatif applications suivi bébé iPhone"
+        "comparatif applis suivi bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/comparer",
@@ -3644,7 +3644,7 @@
         "alternative à Sprout Baby",
         "Sprout Baby ou Feed Flow",
         "meilleure appli suivi bébé repas sommeil couches",
-        "comparatif applications suivi bébé iPhone"
+        "comparatif applis suivi bébé iPhone"
       ],
       "relatedLinks": [
         "/fr/comparer",
@@ -3690,7 +3690,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/partager-le-suivi-des-repas",
-      "title": "Application bébé partagée entre parents | Feed Flow!",
+      "title": "Appli bébé partagée entre parents | Feed Flow!",
       "intent": "Journal des repas partagé",
       "role": "hub",
       "primaryQueries": [
@@ -3788,7 +3788,7 @@
         "nouveautés Feed Flow",
         "feuille de route appli suivi bébé",
         "Feed Flow Android",
-        "mises à jour application suivi biberons"
+        "mises à jour appli suivi biberons"
       ],
       "relatedLinks": [
         "/fr/pour-les-professionnels",
@@ -3832,7 +3832,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/guides/regurgitations-et-reflux-du-bebe",
-      "title": "Bébé régurgite : normal ? Régurgitation ou vomi | Feed Flow",
+      "title": "Bébé régurgite : normal ? Régurgitation ou vomissement | Feed Flow",
       "intent": "Guide régurgitations et reflux",
       "role": "guide",
       "primaryQueries": [
@@ -4266,7 +4266,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/suivi-du-nouveau-ne",
-      "title": "Application de suivi du nouveau-né | Feed Flow!",
+      "title": "Appli de suivi du nouveau-né | Feed Flow!",
       "intent": "Pour les futurs et jeunes parents",
       "role": "hub",
       "primaryQueries": [
@@ -5252,7 +5252,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/dziennik-noworodka",
-      "title": "Aplikacja dla noworodka: karmienia i pieluchy | Feed Flow!",
+      "title": "Aplikacja dla noworodka: karmienia i pieluszki | Feed Flow!",
       "intent": "Dla spodziewających się dziecka i świeżych rodziców",
       "role": "hub",
       "primaryQueries": [
@@ -5310,7 +5310,7 @@
         "registro de amamentação",
         "app para registrar amamentação",
         "cronômetro de amamentação",
-        "timer de amamentação bebê",
+        "cronômetro de amamentação bebê",
         "registrar amamentação esquerda e direita",
         "controle de mamadas",
         "registro de mamadas do recém-nascido"
@@ -6301,7 +6301,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/registro-de-extracao",
-      "title": "App de ordenha: controle do leite materno | Feed Flow!",
+      "title": "App de extração de leite: controle do leite materno | Feed Flow!",
       "intent": "Registro de extração, mamadas e saúde",
       "role": "hub",
       "primaryQueries": [
@@ -6656,7 +6656,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/allattamento-misto",
-      "title": "App per l'allattamento misto: seno e formula | Feed Flow",
+      "title": "Allattamento misto: seno e latte artificiale | Feed Flow",
       "intent": "Tracker dell'allattamento misto",
       "role": "hub",
       "primaryQueries": [
@@ -7067,7 +7067,7 @@
     {
       "url": "https://tryfeedflow.app/it/guide/sicurezza-latte-artificiale",
       "title": "Latte artificiale: preparazione, conservazione, timer | Feed Flow",
-      "intent": "Guida alla sicurezza del latte artificiale",
+      "intent": "Guida al latte artificiale",
       "role": "guide",
       "primaryQueries": [
         "quanto può restare fuori il latte artificiale",
@@ -7102,7 +7102,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/registro-del-sonno",
-      "title": "App sonno neonato: pisolini e notti | Feed Flow!",
+      "title": "App per il sonno del neonato: pisolini e notti | Feed Flow!",
       "intent": "Registro del sonno",
       "role": "hub",
       "primaryQueries": [
@@ -7416,7 +7416,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/matning-med-ersattning",
-      "title": "Spåra ersättning och flaskor: timer och märken | Feed Flow",
+      "title": "Håll koll på ersättning och flaskor: timer och märken | Feed Flow",
       "intent": "Ersättning och flaskmatning",
       "role": "hub",
       "primaryQueries": [
@@ -7518,7 +7518,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/d-vitamin",
-      "title": "Spåra D-vitamin från droppar och ersättning | Feed Flow",
+      "title": "Logga D-vitamin från droppar och ersättning | Feed Flow",
       "intent": "D-vitamin",
       "role": "hub",
       "primaryQueries": [
@@ -7587,7 +7587,7 @@
     {
       "url": "https://tryfeedflow.app/sv/guider/allergendagbok-reaktioner",
       "title": "Allergendagbok för bebisar: vad du ska skriva ner | Feed Flow",
-      "intent": "Guide om allergen och reaktioner",
+      "intent": "Guide om allergener och reaktioner",
       "role": "guide",
       "primaryQueries": [
         "allergidagbok bebis",
@@ -8385,7 +8385,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/baby-gezondheid",
-      "title": "Baby gezondheid bijhouden: slaap, luiers, medicijnen",
+      "title": "Babygezondheid bijhouden: slaap, luiers, medicijnen",
       "intent": "Gezondheidsgegevens van je baby",
       "role": "hub",
       "primaryQueries": [
@@ -8403,7 +8403,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/babyrapport",
-      "title": "Babyrapport pdf: voeding, groei en meer | Feed Flow",
+      "title": "Babyrapport als pdf: voeding, groei en meer | Feed Flow",
       "intent": "Babyrapporten",
       "role": "hub",
       "primaryQueries": [
@@ -8537,7 +8537,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/flesvoeding-bijhouden",
-      "title": "Flesvoeding bijhouden, fles-timer en merken | Feed Flow",
+      "title": "Flesvoeding bijhouden, flestimer en merken | Feed Flow",
       "intent": "Flesvoeding & flesjes",
       "role": "hub",
       "primaryQueries": [
@@ -8555,7 +8555,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
-      "title": "Groeitracker baby met gewichtspercentielen | Feed Flow",
+      "title": "Groeitracker voor je baby met gewichtspercentielen | Feed Flow",
       "intent": "Groei en ontwikkeling",
       "role": "hub",
       "primaryQueries": [
@@ -8843,7 +8843,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/flesaftelling",
-      "title": "Flesaftelling app: wanneer is het flesje gemaakt? | Feed Flow",
+      "title": "Flesaftelling-app: wanneer is het flesje gemaakt? | Feed Flow",
       "intent": "Flesaftelling",
       "role": "hub",
       "primaryQueries": [
@@ -9077,7 +9077,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/slaap-bijhouden",
-      "title": "Baby slaap bijhouden: dutjes en nachten bij elke voeding",
+      "title": "Babyslaap bijhouden: dutjes en nachten bij elke voeding",
       "intent": "Slaap bijhouden",
       "role": "hub",
       "primaryQueries": [
@@ -10376,7 +10376,7 @@
     {
       "url": "https://tryfeedflow.app/no/nyfodt-logg",
       "title": "App for nyfødte: måltider og bleier | Feed Flow!",
-      "intent": "For dere som venter barn eller nettopp har fått",
+      "intent": "For dere som venter barn eller nettopp har fått barn",
       "role": "hub",
       "primaryQueries": [
         "app for nyfødte",
@@ -10862,7 +10862,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/sovnsporing",
-      "title": "Søvntracker til baby: lure og nætter ved måltiderne",
+      "title": "Søvntracker til baby: lure og nætter sammen med måltiderne",
       "intent": "Søvntracker",
       "role": "hub",
       "primaryQueries": [
@@ -11326,7 +11326,7 @@
     {
       "url": "https://tryfeedflow.app/da/guider/babytracking-uden-uro",
       "title": "Log din babys dag uden uro | Feed Flow",
-      "intent": "Guide til roligt at logge",
+      "intent": "Guide til at logge i ro og mag",
       "role": "guide",
       "primaryQueries": [
         "giver det angst at logge babys måltider",
@@ -11790,7 +11790,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/vaippaseuranta",
-      "title": "Vaippaseuranta: märät ja likaiset vaipat | Feed Flow",
+      "title": "Vaippaseuranta: märät ja kakkaiset vaipat | Feed Flow",
       "intent": "Vaippaseuranta",
       "role": "hub",
       "primaryQueries": [
