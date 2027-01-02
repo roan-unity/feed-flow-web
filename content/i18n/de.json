@@ -17,8 +17,8 @@
  "questions": {
   "android": {
    "q": "Gibt es Feed Flow für Android?",
-   "a": "Nein. Feed Flow ist heute eine iPhone-App. Wir haben mit dem iPhone angefangen, wegen Privatsphäre und Sicherheit: Die Mahlzeiten- und Gesundheitsdaten eines Babys können sensibel sein, und auf dem iPhone bleiben sie auf dem Gerät und in der eigenen iCloud der Familie.",
-   "src": "15ba3e373d"
+   "a": "Nein. Feed Flow ist eine iPhone-App. Wir haben mit dem iPhone angefangen, wegen Privatsphäre und Sicherheit: Die Mahlzeiten- und Gesundheitsdaten eines Babys können sensibel sein, und auf dem iPhone bleiben sie auf dem Gerät und in der eigenen iCloud der Familie.",
+   "src": "6e30269497"
   },
   "no-iphone-professional": {
    "q": "Ich bin Fachkraft und habe kein iPhone. Kann ich die App trotzdem mit Familien nutzen?",
@@ -28,27 +28,27 @@
   "free": {
    "q": "Ist Feed Flow kostenlos?",
    "a": "Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium schaltet die tieferen Ansichten frei, etwa den Rest des Tages in FlowCast, ältere Summen und Vergleiche, die Vitamin-D-Übersicht, Längen- und Kopfumfangskurven sowie den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Lebenslang-Option, falls du lieber kein Abo möchtest. Der Fläschchen-Countdown ist kostenlos. Die aktuellen Preise siehst du im App Store für dein Land.",
-   "src": "ff44211071"
+   "src": "03a6e6b28b"
   },
   "real-app": {
    "q": "Ist das eine fertige App oder ein Prototyp?",
    "a": "Es ist eine App, die im App Store verfügbar ist, und sie wird oft aktualisiert.",
-   "src": "d50519c34a"
+   "src": "d50574960e"
   },
   "ipad-watch": {
    "q": "Funktioniert sie auf dem iPad oder der Apple Watch?",
-   "a": "Feed Flow ist für das iPhone gemacht. Auf dem iPad läuft die App, ist aber nicht für den größeren Bildschirm gestaltet. Eine Apple-Watch-App gibt es noch nicht.",
-   "src": "fa7e1bf62e"
+   "a": "Feed Flow ist für das iPhone gemacht. Auf dem iPad läuft die App, ist aber nicht für den größeren Bildschirm gestaltet. Es braucht iOS 18 oder neuer. Es gibt keine Apple-Watch-App und keine Widgets für den Home-Bildschirm. Auf dem iPhone läuft der Fläschchen-Countdown auch live auf dem Sperrbildschirm.",
+   "src": "2e1d9fbea9"
   },
   "languages": {
    "q": "In welchen Sprachen gibt es die App?",
-   "a": "Englisch, Norwegisch, Schwedisch, Dänisch, Finnisch, Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und Portugiesisch. Die App folgt der Sprache deines iPhones, und du kannst sie in der App umstellen.",
-   "src": "54cd82a3c9"
+   "a": "Englisch, Norwegisch, Schwedisch, Dänisch, Finnisch, Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und Portugiesisch (Brasilien). Die App folgt der Sprache deines iPhones, und du kannst sie in der App umstellen.",
+   "src": "5d1340e386"
   },
   "units": {
    "q": "Gibt es Unzen und Milliliter?",
-   "a": "Ja. In den Einstellungen wählst du Unzen oder Milliliter und eine 12- oder 24-Stunden-Uhr. Energie kann in kcal oder kJ angezeigt werden (kJ seit Version 1.68.0).",
-   "src": "5e2fd5e319"
+   "a": "Ja. In den Einstellungen wählst du Unzen oder Milliliter und eine 12- oder 24-Stunden-Uhr. Energie kann in kcal oder kJ angezeigt werden.",
+   "src": "a571eb10ea"
   },
   "code-country": {
    "q": "Mein Geschenkcode wird als ungültig angezeigt. Woran liegt das?",
@@ -57,13 +57,13 @@
   },
   "numbers-stress": {
    "q": "Macht es nicht Stress, jeden Milliliter zu zählen?",
-   "a": "Das kann sein, und wir nehmen es ernst. Manche Familien kommen ohne jedes Erfassen besser zurecht, und eine gute App sollte sich leicht weglegen lassen. In Feed Flow läuft das Stillen über einen Timer, ohne dass du eine Menge eingeben musst. Du entscheidest, was du erfasst, und die App sagt dir nie, dein Baby habe genug oder zu wenig getrunken.",
-   "src": "878b11dff0"
+   "a": "Das kann sein, und wir nehmen es ernst. Manche Familien kommen ohne jedes Erfassen besser zurecht, und eine gute App sollte sich leicht weglegen lassen. In Feed Flow ist Stillen ein Timer und verlangt keine Menge. Wenn du möchtest, kannst du eine grobe Einschätzung einschalten, von „nur probiert“ bis „viel“. Du entscheidest, was du erfasst. Die App kann nicht erkennen, ob dein Baby genug bekommen hat.",
+   "src": "034cda913a"
   },
   "will-parents-log": {
    "q": "Erfassen müde Eltern wirklich weiter?",
-   "a": "Nur, wenn es Sekunden dauert. Eine Mahlzeit startest du mit einem Fingertipp, eine Windel erfasst du mit einem Fingertipp, und „Aufgewacht“ kannst du sogar vom Sperrbildschirm aus antippen. Wenn zwei Menschen das Baby versorgen, erfassen beide im selben Verlauf, und niemand muss für den anderen mitdenken.",
-   "src": "785bc874a6"
+   "a": "Nur, wenn es Sekunden dauert. Eine Mahlzeit startest du mit einem Fingertipp, für eine Windel wählst du Windel und speicherst sie mit einem Tipp, und einen Schlaf kannst du vom Sperrbildschirm aus beenden. Wenn zwei Menschen das Baby versorgen, erfassen beide in derselben Akte, und niemand muss für den anderen mitdenken.",
+   "src": "2339d56e46"
   },
   "outgrow": {
    "q": "Müssen wir für immer weiter erfassen?",
@@ -72,28 +72,28 @@
   },
   "nursing-amount": {
    "q": "Warum zeigt die App beim Stillen eine Menge an, obwohl die niemand messen kann?",
-   "a": "Du hast recht, messen kann die niemand. Beim Stillen erfasst du nur die Zeit. Wenn die Tagesmenge an Milch das Stillen mit einrechnet, zählt jede Stillmahlzeit als eine für dein Baby typische Menge, nie aus Minuten umgerechnet, und sie ist als Schätzung gekennzeichnet. Sie ist da, damit der Tag für Familien aufgeht, die Brust und Flasche kombinieren. Wenn diese Zahl mehr beunruhigt als hilft, kannst du das Stillen aus dem herausnehmen, was du erfasst, und wir arbeiten noch daran, wie das angezeigt wird.",
-   "src": "fbf1e78a27"
+   "a": "Du hast recht, messen kann die niemand. Beim Stillen erfasst du die Zeit und eine grobe Einschätzung, wenn du sie einschaltest. Wenn die Tagesmenge an Milch das Stillen mit einrechnet, zählt jede Stillmahlzeit als eine für das Alter deines Babys typische Menge, nie aus Minuten umgerechnet, und sie ist als Schätzung gekennzeichnet. Sie ist da, damit der Tag für Familien aufgeht, die Brust und Flasche kombinieren. Wenn diese Zahl mehr beunruhigt als hilft, kannst du das Stillen aus dem herausnehmen, was du erfasst.",
+   "src": "6ec4c0c9be"
   },
   "just-another": {
    "q": "Ist das nicht einfach noch eine Fütter-App?",
-   "a": "Sie erfasst viel mehr als Mahlzeiten. Der Verlauf umfasst Mahlzeiten, Schlaf, Windeln, Beikost mit Allergenen und Reaktionen, Medikamente, Impfungen, Vitamin D, Wachstum auf den WHO-Kurven und Meilensteine, und alles läuft in einem Bericht zusammen. Die Mahlzeiten sind der Anfang und das, was wir am besten kennen, und der Rest kam dazu, weil Eltern eine App statt mehrerer wollten.",
-   "src": "afb23cad1a"
+   "a": "Sie erfasst viel mehr als Mahlzeiten. Die Akte umfasst Mahlzeiten, Schlaf, Windeln, Beikost mit Allergenen und Reaktionen, Medikamente, Impfungen, Wachstumskurven und Meilensteine. Mit Premium rechnet sie auch Vitamin D zusammen und bündelt alles in einem Bericht. Die Mahlzeiten sind der Anfang und das, was wir am besten kennen, und der Rest kam dazu, weil Eltern eine App statt mehrerer wollten.",
+   "src": "d49b888aac"
   },
   "vs-others": {
    "q": "Was ist der Unterschied zu Huckleberry, Nara oder Baby Tracker?",
-   "a": "Das sind gute Apps. Huckleberry setzt auf Schlafpläne und Nickerchenzeiten. Feed Flow setzt aufs Füttern, mit der Gesundheitsakte und dem Bericht daneben, und erstellt keine Schlafpläne. Wenn du Schlafcoaching brauchst, nimm eine Schlaf-App. Wenn du sehen möchtest, wie Essen, Windeln, Wachstum und Reaktionen zusammenhängen, dafür haben wir sie gebaut. Die Vergleichsseiten gehen jede App fair durch.",
-   "src": "b9480922f7"
+   "a": "Das sind gute Apps. Huckleberry setzt auf Schlafpläne und Nickerchenzeiten. Feed Flow hält Füttern, Schlaf, Windeln, Wachstum und Gesundheit in einer Akte und erstellt keine Schlafpläne. Wenn du Schlafcoaching brauchst, nimm eine Schlaf-App. Wenn du sehen möchtest, wie Essen, Windeln, Wachstum und Reaktionen zusammenhängen, dafür haben wir sie gebaut. Unsere Vergleichsseiten gehen jede App fair durch: https://tryfeedflow.app/compare",
+   "src": "da656ee004"
   },
   "already-notes": {
    "q": "Familien nutzen schon die Notizen-App. Warum wechseln?",
    "a": "Notizen funktionieren, bis jemand fragt, wie die letzten fünf Tage waren. Dann scrollst du. Feed Flow ist beim Eintragen so schnell wie eine Notiz und zählt die Tage für dich zusammen: Mahlzeiten, nasse und volle Windeln, Gewicht und einen Bericht, den du beim Termin übergeben kannst.",
-   "src": "ebae036d68"
+   "src": "5583bae563"
   },
   "where-data": {
    "q": "Wo werden die Daten meines Babys gespeichert?",
-   "a": "Auf deinem iPhone und in deiner eigenen iCloud. In der App gibt es keine Werbung und keine Werbe-Tracker, und wir betreiben keinen Server, der den Verlauf deines Babys speichert. Du entscheidest, wen du einlädst und was du teilst.",
-   "src": "7ba634ebb4"
+   "a": "Auf euren Handys und in der iCloud der Person, die das Baby angelegt hat. In der App gibt es keine Werbung und keine Werbe-Tracker, und wir betreiben keinen Server, der den Verlauf deines Babys speichert. Du entscheidest, wen du einlädst und was du teilst.",
+   "src": "fbc1155ea6"
   },
   "who-sees": {
    "q": "Können Feed Flow oder eine Fachkraft den Verlauf meines Babys sehen?",
@@ -102,8 +102,8 @@
   },
   "export": {
    "q": "Kann ich meine Daten exportieren?",
-   "a": "Ja. Du kannst deine eigenen Daten kostenlos herunterladen. Premium enthält den Baby-Bericht als PDF.",
-   "src": "0e2bb05934"
+   "a": "Ja. Öffne die Einstellungen, dann Daten, und tippe auf „Meine Daten herunterladen“. Du bekommst eine JSON-Datei mit allem, was du eingegeben hast, eine CSV-Zeitleiste für jedes Kind und eine README-Datei, die beides erklärt. Fotos sind nicht dabei. Der Baby-Bericht als PDF ist Teil von Premium.",
+   "src": "63e2ee44c0"
   },
   "delete-data": {
    "q": "Wie lösche ich meine Daten?",
@@ -112,18 +112,18 @@
   },
   "reinstall": {
    "q": "Gehen meine Daten verloren, wenn ich die App neu installiere?",
-   "a": "Nein, solange die iCloud-Synchronisierung eingeschaltet ist. Deine Daten kommen zurück, wenn du die App neu installierst und dich mit derselben Apple-ID anmeldest. Wenn du deine Daten nur auf dem Telefon hattest, mit ausgeschalteter iCloud, fängt eine Neuinstallation bei null an. Lass die Synchronisierung also als Sicherheitsnetz an.",
-   "src": "a9475703ea"
+   "a": "Das meiste kommt zurück. Mit eingeschalteter iCloud-Synchronisierung sind Mahlzeiten, Schlaf, Windeln, Wachstum und Gesundheitseinträge wieder da, wenn du dich mit demselben Apple Account anmeldest. Meilensteine, Fotos an Einträgen und deine gespeicherten Beikost-Vorlagen liegen nur auf diesem Handy und kommen deshalb nicht zurück. Ohne iCloud kommt nichts zurück. „Meine Daten herunterladen“ in den Einstellungen gibt dir eine Datei mit dem, was du eingegeben hast, aber die App kann diese Datei nicht wieder einlesen.",
+   "src": "556690ed7c"
   },
   "log-a-feed": {
    "q": "Wie erfasse ich eine Mahlzeit?",
-   "a": "Tippe auf die Eintragsart über dem großen Erfassen-Button, um zu wählen, was du erfassen möchtest: Milchnahrung, abgepumpte Milch, Stillen, Beikost oder Wasser, und auch Windeln, Schlaf und Gesundheit. Bei einem Fläschchen stellst du die Menge mit dem Regler oder den Größen-Buttons ein und tippst zum Erfassen. Stillen und Fläschchen können als Live-Timer laufen, du kannst die Startzeit anpassen, und jeder Eintrag lässt sich danach bearbeiten oder löschen. Alles geht mit einer Hand.",
-   "src": "3969c60e96"
+   "a": "Tippe auf die Eintragsart über dem großen Erfassen-Button, um zu wählen, was du erfassen möchtest: Milchnahrung, abgepumpte Milch, Stillen, Beikost oder Wasser, und auch Windeln, Schlaf und Gesundheit. Bei einem Fläschchen stellst du die Menge mit dem Regler oder den Größen-Buttons ein und tippst zum Erfassen. Stillen und Fläschchen können als Live-Timer laufen, du kannst die Startzeit anpassen, und bei einem Baby, das du angelegt hast, lässt sich ein Eintrag später bearbeiten oder löschen. Eingeladene Personen können die Mahlzeiten, Schlafphasen und Windeln, die sie erfasst haben, 48 Stunden lang ändern. Alles geht mit einer Hand.",
+   "src": "2e05d0397e"
   },
   "smart-sizes": {
    "q": "Was sind gelernte Fläschchengrößen?",
-   "a": "Statt dich Fläschchengrößen einrichten zu lassen, lernt Feed Flow die Mengen, die du üblicherweise einfüllst. Sobald du mindestens fünf Fläschchen an mindestens drei Tagen erfasst hast, bietet die App sie als Ein-Tipp-Buttons über dem Regler an, und sie wachsen mit deinem Baby mit. Du kannst sie jederzeit in den Einstellungen ausschalten.",
-   "src": "70ee4ff79f"
+   "a": "Statt dich Fläschchengrößen einrichten zu lassen, lernt Feed Flow die Mengen, die du üblicherweise einfüllst. Sobald du mindestens fünf Fläschchen an mindestens drei Tagen erfasst hast, bietet die App sie als Ein-Tipp-Buttons über dem Regler an, und sie wachsen mit deinem Baby mit. Du kannst sie jederzeit in den Einstellungen unter „Erfassen“ mit dem Schalter Smart Tap ausschalten.",
+   "src": "261d0f1da0"
   },
   "offline": {
    "q": "Funktioniert sie offline?",
@@ -132,18 +132,18 @@
   },
   "only-feeding": {
    "q": "Ist Feed Flow nur fürs Füttern?",
-   "a": "Nein. Das Füttern ist der Kern, und daneben kannst du Schlaf, Windeln, Beikost und Allergene, Vitamin D, Wachstum, Meilensteine, Krankheitstage, Medikamente und Impfungen erfassen. Alles liegt auf einem Zeitverlauf und lässt sich in einem Bericht zusammenfassen. Nutze die Teile, die du brauchst, und lass den Rest einfach liegen.",
-   "src": "f478377df9"
+   "a": "Nein. Du kannst Füttern, Schlaf, Windeln, Beikost und Allergene, Wachstum, Meilensteine, Krankheitstage, Medikamente und Impfungen erfassen, und mit Premium Vitamin D. Alles steht in einer Akte. Mahlzeiten, Schlaf, Windeln, Medikamente, Impfungen und Reaktionen teilen sich eine Zeitleiste, und der Bericht, Teil von Premium, fasst zusammen, was du erfasst hast. Nutze die Teile, die du brauchst, und lass den Rest einfach liegen.",
+   "src": "53b9560331"
   },
   "typical-range": {
    "q": "Was ist der typische Bereich auf meinem Bildschirm?",
-   "a": "Feed Flow zeigt einen typischen Bereich für dein Baby, aus deinen eigenen Einträgen gelernt, als sanfte Orientierung und nie als Note oder Diagnose. Jedes Baby ist anders, und ein Tag außerhalb des Bereichs ist eine Einladung, genauer hinzuschauen, kein Alarm. Bei allem, was dich beunruhigt, wende dich an deine Kinderärztin, deinen Kinderarzt oder deine Hebamme.",
-   "src": "8ba7719a1b"
+   "a": "Feed Flow zeigt einen typischen Bereich für dein Baby, aus deinen eigenen Einträgen gelernt. Die Auswertungen können die erfassten Mengen auch mit dem typischen Bereich für das Alter deines Babys vergleichen. Das vergleicht Zahlen. Die App kann nicht erkennen, ob dein Baby genug bekommen hat. Es ist kein Ziel. Ein Tag außerhalb des Bereichs heißt nur, dass er anders war als sonst. Bei allem, was dich beunruhigt, folge deiner Kinderarztpraxis oder Hebamme.",
+   "src": "59cb3f0ceb"
   },
   "new-home": {
    "q": "Was zeigt der Startbildschirm?",
-   "a": "Die Zähler von heute sitzen rund um das Bild deines Babys, mit der letzten und der nächsten Mahlzeit in den Ecken, sodass ein Blick zeigt, wie der Tag läuft. Der Erfassen-Button ist unten, und die Art darüber öffnet das Menü für Mahlzeiten, Schlaf, Windeln und Gesundheit. Ein neuer Startbildschirm kam mit Version 1.68.0.",
-   "src": "a1ca9d6fea"
+   "a": "Die Zahlen von heute sitzen rund um das Bild deines Babys, mit der letzten Mahlzeit in der Ecke und mit Premium auch der nächsten, sodass ein Blick zeigt, wie der Tag läuft. Der Erfassen-Button ist unten, und die Art darüber öffnet das Erfassen-Menü für Mahlzeiten, Schlaf, Windeln und Gesundheit.",
+   "src": "218a1d1deb"
   },
   "tags": {
    "q": "Kann ich meine Einträge mit Tags versehen, zum Beispiel #ausschlag?",
@@ -157,13 +157,13 @@
   },
   "both-parents": {
    "q": "Können beide Eltern und eine Nanny dasselbe Baby erfassen?",
-   "a": "Ja. Lade alle ein, die sich um dein Baby kümmern. Jede Person erfasst von ihrem eigenen iPhone aus, und das Teilen ist kostenlos. Es gibt kein zusätzliches Konto einzurichten: Das Teilen läuft über deine eigene iCloud, und alle sehen auf ihrem Telefon dieselben Mahlzeiten.",
-   "src": "a864bd88c2"
+   "a": "Ja. Lade alle ein, die sich um dein Baby kümmern. Jede Person erfasst von ihrem eigenen iPhone aus, und das Teilen ist kostenlos. Es gibt kein zusätzliches Konto einzurichten: Das Teilen läuft über deine eigene iCloud, und alle sehen auf ihrem Telefon dieselben Mahlzeiten. Mit Premium kannst du einer Hilfsperson erlauben, die Mahlzeiten anderer nur zu sehen, solange sie das Baby bei sich hat.",
+   "src": "a4fec5f461"
   },
   "sync-problem": {
    "q": "Die Einträge meines Partners erscheinen nicht auf meinem Telefon. Was tun?",
-   "a": "Fast immer holt iCloud gerade nach, oder ein Telefon ist von iCloud abgemeldet. Die App hat in den Einstellungen eine Seite zur Fehlerbehebung, und unser Hilfeartikel zur Synchronisierung führt Schritt für Schritt durch. Wenn das nicht hilft, schreib an den Support, dann helfen wir dir.",
-   "src": "ed0c4206f3"
+   "a": "Meistens erfasst dein Partner oder deine Partnerin in der eigenen Kopie des Babys und nicht in der geteilten. Prüfe danach die Einladung und iCloud auf beiden Handys. Unser Hilfeartikel führt Schritt für Schritt durch: https://tryfeedflow.app/help/sharing-sync. Wenn das nicht hilft, schreib an den Support, dann helfen wir dir.",
+   "src": "411e9c7d1e"
   },
   "nursing-sides": {
    "q": "Kann ich jede Brust einzeln zeitlich erfassen?",
@@ -172,43 +172,43 @@
   },
   "twins": {
    "q": "Kann ich Zwillinge erfassen?",
-   "a": "Ja, jedes Baby hat seinen eigenen Verlauf, und du wechselst zwischen ihnen. Ein zweites eigenes Baby braucht Premium. Eine Stillmahlzeit für beide Babys gleichzeitig zu erfassen, ist noch nicht möglich. Wir haben es als Wunsch notiert.",
-   "src": "82b571d8fe"
+   "a": "Ja, jedes Baby hat seinen eigenen Verlauf, und du wechselst zwischen ihnen. Ein zweites eigenes Baby braucht Premium. Eine Stillmahlzeit wird immer für ein Baby erfasst.",
+   "src": "5681e8c2bf"
   },
   "formula-promo": {
    "q": "Wirbt Feed Flow für Milchnahrung?",
-   "a": "Nein. Es gibt keine Werbung, keine bezahlten Platzierungen und kein bezahltes Ranking, und wir haben keine geschäftliche Vereinbarung mit Herstellern von Milchnahrung, Flaschen oder Saugern. Stillen, abgepumpte Milch, Milchnahrung und Beikost werden gleich behandelt. Die Produktliste gibt es, damit du erfassen kannst, was dein eigenes Baby bekommt, und damit die App daraus Nährstoffe wie Vitamin D zählen kann. Feed Flow stellt keine Milchnahrung, Flaschen oder Sauger her oder verkauft sie, deshalb gilt der Internationale Kodex der WHO zur Vermarktung von Muttermilchersatzprodukten formal nicht für uns. Uns ist trotzdem wichtig, wofür der Kodex da ist: Eltern sollen Informationen bekommen, keine Werbung.",
-   "src": "63816997db"
+   "a": "Nein. Es gibt keine Werbung, keine bezahlten Platzierungen und kein bezahltes Ranking, und wir haben keine geschäftliche Vereinbarung mit Herstellern von Milchnahrung, Flaschen oder Saugern. Stillen, abgepumpte Milch, Milchnahrung und Beikost werden gleich behandelt. Die Produktliste gibt es, damit du erfassen kannst, was dein eigenes Baby bekommt, und damit die App daraus Nährstoffe wie Vitamin D zählen kann. Feed Flow hat keine Zertifizierung der WHO oder einer Stillorganisation und beansprucht keine.",
+   "src": "5c909f8deb"
   },
   "pause-nursing": {
    "q": "Kann ich den Still- oder Abpump-Timer pausieren?",
-   "a": "Ja. Pausiere, wenn dein Baby ein Bäuerchen macht, du die Seite wechselst oder eine Pause brauchst, und mach weiter, wenn es weitergeht. Es bleibt eine Mahlzeit, und jede Seite behält ihre eigene Zeit. Das kam mit Version 1.68.0.",
-   "src": "4355ac9d93"
+   "a": "Ja. Pausiere, wenn dein Baby ein Bäuerchen macht, du die Seite wechselst oder eine Pause brauchst, und mach weiter, wenn es weitergeht. Es bleibt eine Mahlzeit, und jede Seite behält ihre eigene Zeit.",
+   "src": "661aa78aab"
   },
   "formula-own-values": {
    "q": "Kann ich die Nährwerte einer Milchnahrung ändern?",
-   "a": "Ja. Ändere die Werte einer gelisteten Milchnahrung und behalte sie als deine eigenen, zum Beispiel wenn auf deiner Dose etwas anderes steht. Du kannst auch ein eigenes Produkt mit den Werten vom Etikett hinzufügen. Jedes Fläschchen mit diesem Produkt nutzt dann deine Werte. Feed Flow zeigt, was auf dem Etikett steht, und beurteilt nicht, welche Milchnahrung für dein Baby die richtige ist. Das kam mit Version 1.68.0.",
-   "src": "b91b8e0060"
+   "a": "Ja. Ändere die Werte einer gelisteten Milchnahrung und behalte sie als deine eigenen, zum Beispiel wenn auf deiner Dose etwas anderes steht. Du kannst auch ein eigenes Produkt mit den Werten vom Etikett hinzufügen. Jedes Fläschchen mit diesem Produkt nutzt dann deine Werte. Feed Flow zeigt, was auf dem Etikett steht, und beurteilt nicht, welche Milchnahrung für dein Baby die richtige ist.",
+   "src": "979030dddd"
   },
   "kj": {
    "q": "Kann ich Energie in kJ statt kcal sehen?",
-   "a": "Ja, seit Version 1.68.0. In den Einstellungen findest du die Option Energie (kcal oder kJ), neben Einheit und Uhr. Die App wählt eine Voreinstellung für deine Region, und du kannst sie jederzeit ändern.",
-   "src": "dc21fdc76e"
+   "a": "Ja. In den Einstellungen findest du die Option Energie (kcal oder kJ), neben Einheit und Uhr. Die App wählt eine Voreinstellung für deine Region, und du kannst sie jederzeit ändern.",
+   "src": "4001f1f08f"
   },
   "flowcast-next": {
    "q": "Wie sagt die App die nächste Mahlzeit voraus?",
-   "a": "FlowCast lernt den aktuellen Rhythmus deines Babys und zeigt, wann die nächsten Mahlzeiten wahrscheinlich anstehen, als sanfte Zeitfenster und nicht als genaue Versprechen. Wenn sich das Muster verschiebt, sagt es das. Es ist eine Planungshilfe, nie ein Zeitplan, den du einhalten musst.",
-   "src": "4f06ece753"
+   "a": "FlowCast lernt den aktuellen Rhythmus deines Babys und zeigt, wann die nächsten Mahlzeiten wahrscheinlich anstehen, als sanfte Zeitfenster und nicht als genaue Versprechen. Wenn sich das Muster verschiebt, sagt es das. Es ist eine Planungshilfe, nie ein Zeitplan, den du einhalten musst. Die Uhrzeit der nächsten Mahlzeit ist auf dem Bildschirm „Heute“ kostenlos, wenn du Fläschchen erfasst. Sie neben dem Bild deines Babys auf dem Startbildschirm zu sehen, samt dem Rest der Tagesvorschau, gehört zu Premium. Wenn du nur stillst, gehört auch die FlowCast-Karte zu Premium.",
+   "src": "8da9ab1646"
   },
   "flowcast-accuracy": {
    "q": "Wie genau ist FlowCast?",
-   "a": "Es ist eine Schätzung aus dem Rhythmus deines Babys und kein Versprechen. Wie nah sie liegt, hängt von zwei Dingen ab. Erstens, wie vollständig du erfasst: Deine erfassten Mahlzeiten sind das, woraus FlowCast lernt. Zweitens, wie eingespielt das Muster deines Babys ist. Babys ändern ihren Rhythmus oft, mit Wachstumsschüben, Übergängen und Tagen, an denen sie krank sind oder gerade werden. Dann ist FlowCast weniger sicher, versucht es aber trotzdem und gewichtet frühere Muster anders. Sobald dein Baby in ein ziemlich gleichmäßiges Muster findet, ist es eine verlässliche Hilfe, sich auf Mahlzeiten vorzubereiten und zu wissen, was kommt.",
-   "src": "04cf4371c5"
+   "a": "Es ist eine Schätzung aus dem Rhythmus deines Babys und kein Versprechen, denn Babys sind keine Uhren. Je regelmäßiger der Rhythmus ist und je mehr Mahlzeiten du erfasst, desto näher liegt sie. Schwächer ist sie in den ersten Tagen und an Tagen mit Krankheit, Wachstumsschub oder Clusterfeeding. Wann gefüttert wird, entscheidest immer du.",
+   "src": "0c7f37095f"
   },
   "save-money": {
    "q": "Spart mir Feed Flow Geld?",
-   "a": "Das versprechen wir nicht. Gelernte Fläschchengrößen, der Fläschchen-Countdown und die Tagessummen sind Werkzeuge, die dir helfen, so viel einzufüllen und zuzubereiten, wie dein Baby wirklich trinkt, und weniger Milch oder Milchnahrung im Ausguss kann sich mit der Zeit summieren. Wie viel, hängt ganz von deinem Füttern ab. Deshalb zeigt die App eine Schätzung der nicht verschwendeten Milch, nie eine Ersparnis, die wir dir versprechen.",
-   "src": "158ce69e08"
+   "a": "Das versprechen wir nicht. Die gelernten Fläschchengrößen, der Fläschchen-Countdown und die Tagessummen helfen dir, näher an dem einzufüllen, was dein Baby trinkt, sodass weniger im Ausguss landet. Wie viel, hängt von deinem Füttern ab. Die App zeigt die übrig gebliebene Milch und mit Premium, wie sie sich gegenüber der Vorwoche verändert hat.",
+   "src": "9a8012604b"
   },
   "waste-ok": {
    "q": "Ist es okay, dass ich etwas Milchnahrung oder Milch wegschütte?",
@@ -217,8 +217,8 @@
   },
   "bottle-countdown": {
    "q": "Was ist der Countdown bei einem zubereiteten Fläschchen?",
-   "a": "Zubereitete Milchnahrung und abgepumpte Milch sind nur begrenzt lange haltbar. Feed Flow startet einen ruhigen Countdown, wenn du ein Fläschchen machst, standardmäßig eine Stunde für Milchnahrung und zwei für abgepumpte Milch, und du kannst ihn in den Einstellungen ändern. Er ist eine zeitbasierte Gedächtnisstütze und kein Sicherheitssensor: Halte dich an das Etikett und die Hinweise deiner örtlichen Gesundheitsbehörde.",
-   "src": "818aee2cad"
+   "a": "Wenn du ein Fläschchen in der App startest, beginnt Feed Flow einen Countdown, standardmäßig eine Stunde für Milchnahrung und zwei für abgepumpte Milch, und du kannst das in den Einstellungen ändern. Er ist eine zeitbasierte Gedächtnisstütze und kein Sicherheitssensor. Du entscheidest, mit dem Etikett und deiner Kinderarztpraxis. Wie lange Milchnahrung hält und woher die Angabe stammt, steht in unserem Ratgeber: https://tryfeedflow.app/guides/formula-safety.",
+   "src": "b8ebf8c643"
   },
   "formula-order": {
    "q": "Wie sind die Milchnahrungsprodukte in der App sortiert, und wohin führen die Links?",
@@ -227,58 +227,58 @@
   },
   "allergens": {
    "q": "Wie funktioniert das Erfassen von Allergenen?",
-   "a": "Wenn du ein Lebensmittel erfasst, erkennt die App die wichtigsten Allergene darin und fügt sie von selbst dem Allergenverlauf deines Babys hinzu. Wenn später etwas passiert, erfasst du eine Reaktion und verknüpfst sie mit dem Lebensmittel, das du in Verdacht hast. Die App hält den Zeitpunkt fest. Sie stellt keine Allergie-Diagnose.",
-   "src": "63a29aeccb"
+   "a": "Wenn du ein Lebensmittel erfasst, erkennt die App die wichtigsten Allergene darin und zählt, wie viele der neun dein Baby probiert hat. Die Liste, welche es sind, mit dem ersten Datum, gehört zu Premium. Wenn später etwas passiert, erfasst du eine Reaktion und verknüpfst sie mit dem Lebensmittel, das du in Verdacht hast. Die App hält den Zeitpunkt fest. Sie stellt keine Allergie-Diagnose.",
+   "src": "58294ed0c0"
   },
   "texture": {
    "q": "Kann ich die Konsistenz erfassen, etwa Püree, zerdrückt oder weiche Stücke?",
-   "a": "Noch nicht. Fütterungs-Therapeutinnen und Ernährungsberaterinnen haben danach gefragt, und es steht auf unserer Liste. Für Dinge, die noch nicht in der App sind, nennen wir kein Datum.",
-   "src": "61decaf582"
+   "a": "Ein eigenes Feld für die Konsistenz gibt es nicht. Du kannst der Mahlzeit einen Kommentar hinzufügen, zum Beispiel Püree, zerdrückt oder weiche Stücke.",
+   "src": "bc1577eda1"
   },
   "sleep": {
    "q": "Erfasst Feed Flow auch den Schlaf?",
-   "a": "Ja. Tippe auf Start, wenn dein Baby schlafen geht, und auf Aufgewacht, wenn es aufwacht, auch vom Sperrbildschirm aus. Eine Nacht mit Aufwachen bleibt ein Schlaf: Tippe auf Aufgewacht und Schläft wieder, und die Nacht wird als Bogen mit ihren Mahlzeiten gezeichnet. Die App unterscheidet Nickerchen und Nachtschlaf von selbst. Sie zeichnet den Schlaf nur auf, sagt keine Nickerchen voraus und erstellt keine Pläne.",
-   "src": "1448ce965c"
+   "a": "Ja. Tippe auf „Schlaf starten“, wenn dein Baby einschläft, und wische zu „Nickerchen beenden“ oder „Nacht beenden“, wenn es wieder auf ist. Beenden kannst du ihn auch vom Sperrbildschirm aus. Eine Nacht mit Aufwachphasen bleibt ein Schlaf. Die App unterscheidet Nickerchen und Nachtschlaf von selbst. Sie zeichnet den Schlaf nur auf, sagt keine Nickerchen voraus und erstellt keine Pläne.",
+   "src": "e623092a01"
   },
   "diapers": {
    "q": "Erfasst Feed Flow auch Windeln?",
-   "a": "Ja. Nass, Voll, Beides oder Trocken mit einem Fingertipp, auf Wunsch mit Farbe, Konsistenz und einem Foto. Die Ansicht Heute zeigt die Zähler für nasse und volle Windeln, und der Bericht zeigt die täglichen Zahlen für die Person, die dein Baby begleitet.",
-   "src": "cfdc962062"
+   "a": "Ja. Nass, Voll, Beides oder Trocken mit einem Fingertipp, auf Wunsch mit Farbe, Konsistenz und einem Foto. Die Ansicht Heute zeigt die Zähler für nasse und volle Windeln, und der Bericht, Teil von Premium, zeigt die täglichen Zahlen für deine Kinderarztpraxis.",
+   "src": "73afa74309"
   },
   "enough": {
    "q": "Kann mir die App sagen, ob mein Baby genug bekommt?",
-   "a": "Nein, und wir finden, das ist die ehrliche Antwort. Die App zeigt, was du erfasst hast: Mahlzeiten, nasse und volle Windeln, das Gewicht auf der WHO-Kurve. Ob es genug ist, beurteilen deine Hebamme, deine Gesundheitsfachkraft, deine Stillberaterin oder deine Kinderärztin, und der Verlauf erleichtert dieses Gespräch.",
-   "src": "929b6627f7"
+   "a": "Nein, und wir finden, das ist die ehrliche Antwort. Die App zeigt, was du erfasst hast: Mahlzeiten, nasse und volle Windeln, das Gewicht auf der Wachstumskurve. Ob es genug ist, beurteilen deine Kinderarztpraxis, Hebamme oder Stillberaterin, und der Verlauf erleichtert dieses Gespräch.",
+   "src": "6bdbebc1e1"
   },
   "night-wakings": {
    "q": "Was passiert, wenn mein Baby nachts aufwacht?",
-   "a": "Tippe auf Aufgewacht, wenn dein Baby aufwacht, und auf Wieder eingeschlafen, wenn es sich beruhigt. Die Nacht bleibt ein Schlaf, bis du ihn beendest. Eine Nacht mit drei Aufwachphasen ist also eine Nacht mit drei Aufwachphasen und nicht vier getrennte Schlafphasen. Die Nacht wird als Bogen mit ihren Aufwachphasen und Mahlzeiten gezeichnet, und du kannst danach jede frühere Nacht öffnen. Das kam mit Version 1.68.0.",
-   "src": "055d345992"
+   "a": "Wische zu „Aufgewacht“, wenn dein Baby aufwacht, und zu „Schläft wieder“, wenn es sich beruhigt. Die Nacht bleibt ein Schlaf, bis du ihn beendest. Eine Nacht mit drei Aufwachphasen ist also eine Nacht mit drei Aufwachphasen und nicht vier getrennte Schlafphasen. Hast du morgens zu „Aufgewacht“ gewischt und vergessen, die Nacht zu beenden, beendet die App sie für dich, mit diesem Aufwachen als Ende.",
+   "src": "bf55ce8f0f"
   },
   "night-look-back": {
    "q": "Kann ich zurückschauen, wie eine Nacht war?",
-   "a": "Ja. Jede Nacht bleibt mit ihren Aufwachphasen und den Mahlzeiten darin erhalten, und du kannst danach jede Nacht öffnen. Es ist eine Aufzeichnung dessen, was passiert ist, deshalb sagt nichts darin, die Nacht sei gut oder schlecht gewesen.",
-   "src": "09d4780456"
+   "a": "Ja. Öffne eine beliebige Nacht und sieh sie als Bogen mit ihren Aufwachphasen und Mahlzeiten. Nichts darin sagt, die Nacht sei gut oder schlecht gewesen. Deine eigenen Einträge bleiben an jedem Tag einsehbar. Auswertungen sind mindestens für die letzten sieben Tage kostenlos, ältere Summen und Vergleiche gehören zu Premium.",
+   "src": "806bc6136c"
   },
   "stool-doctor": {
    "q": "Sagt die App, wann eine Windel dem Arzt gezeigt werden sollte?",
-   "a": "In wenigen Fällen ja, und nur dann. Wenn du einen hellen oder weißen Stuhl, einen roten Stuhl, einen Hinweis auf Blut oder nach dem vierten Lebenstag einen schwarzen Stuhl erfasst, zeigt die Windelansicht eine ruhige Zeile: Zeig das deiner Ärztin, deinem Arzt oder deiner Hebamme. Ein kleiner Info-Button nennt die Quelle, die American Academy of Pediatrics. Das ist kein Alarm und keine Diagnose. Bei allem anderen zeigt die App deine Zahlen und überlässt die Beurteilung der Fachkraft, die dein Baby kennt.",
-   "src": "b4ea92fc7b"
+   "a": "In wenigen Fällen ja, und nur dann. Wenn du einen hellen oder weißen Stuhl, einen roten Stuhl, einen Hinweis auf Blut oder nach dem vierten Lebenstag einen schwarzen Stuhl erfasst, zeigt die Windelansicht eine Zeile: Zeig das deiner Ärztin, deinem Arzt oder deiner Hebamme. Ein kleiner Info-Button nennt die Quelle, die American Academy of Pediatrics. Das ist kein Alarm und keine Diagnose. Bei allem anderen zeigt die App deine Zahlen und überlässt die Beurteilung der Fachkraft, die dein Baby kennt.",
+   "src": "1ba59761fd"
   },
   "report-share": {
    "q": "Kann ich den Verlauf mit meiner Ärztin oder Stillberaterin teilen?",
-   "a": "Ja. Der Baby-Bericht fasst Mahlzeiten, Schlaf, Windeln, Wachstum, Beikost, Allergene, Reaktionen und deine eigenen Kommentare in einem PDF zusammen, das du schicken oder beim Termin zeigen kannst. Der Bericht ist Teil von Premium.",
-   "src": "ffe0857d59"
+   "a": "Ja. Der Baby-Bericht ist ein PDF, das du vorab schicken oder beim Termin zeigen kannst. Der Bericht ist Teil von Premium.",
+   "src": "5d8eeedf1d"
   },
   "medical-advice": {
    "q": "Ist Feed Flow eine medizinische Beratung?",
-   "a": "Nein. Feed Flow ist eine Aufzeichnung. Referenzbereiche werden mit ihrer Quelle gezeigt, und jeder Gesundheitswert ist etwas, das du mit deiner eigenen Fachkraft besprechen solltest. Die App stellt nie eine Diagnose, empfiehlt nie eine Dosis und sagt dir nie, was du tun sollst.",
-   "src": "3bc16883bd"
+   "a": "Nein. Feed Flow ist eine Aufzeichnung. Referenzbereiche werden mit ihrer Quelle gezeigt, und jeder Gesundheitswert ist etwas, das du mit deiner eigenen Fachkraft besprechen solltest. Die App stellt nie eine Diagnose, empfiehlt nie eine Medikamentendosis und sagt dir nie, was du tun sollst.",
+   "src": "911bfb428c"
   },
   "report-look": {
    "q": "Wie sieht der Bericht aus?",
-   "a": "Es ist ein PDF mit sechzehn bis zwanzig Seiten für den Termin: Mahlzeiten, Milch pro Tag, Brust, Milchnahrung und Abpumpen, Beikost und Allergene, Vitamin D, Krankheitstage, Medikamente, Impfungen, Wachstum auf den WHO-Kurven und Meilensteine. Zwei Beispielberichte, mit dem Teilen-Button der App aus Beispielbabys erstellt und nicht von echten Familien, findest du hier: Theo, Englisch, 3 Monate, https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf und Maya, Spanisch, 6 Monate, https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf",
-   "src": "e9f87f0154"
+   "a": "Es ist ein PDF für den Termin: Mahlzeiten, Milch pro Tag, Brust, Milchnahrung und Abpumpen, Beikost und Allergene, Vitamin D, Schlaf, Windeln, Krankheitstage, Medikamente, Impfungen, Wachstumskurven, Meilensteine und deine Kommentare. Mit den Beispiel-Babys in den Einstellungen kannst du einen ansehen, bevor du selbst etwas erfasst.",
+   "src": "433d7c13c1"
   },
   "see-first": {
    "q": "Kann ich mir die App ansehen, bevor ich sie empfehle?",
@@ -287,13 +287,13 @@
   },
   "pro-edition": {
    "q": "Gibt es eine Version für Fachpersonen?",
-   "a": "Nein. Heute teilen Familien ihren Bericht als PDF mit dir.",
-   "src": "4414b64f35"
+   "a": "Nein. Familien teilen ihren Bericht als PDF mit dir.",
+   "src": "58d5c3d2a5"
   },
   "clinic-data": {
    "q": "Kann meine Praxis Daten von vielen Familien sammeln?",
-   "a": "Heute nicht. Jede Familie besitzt ihren eigenen Verlauf und teilt den Bericht freiwillig mit dir.",
-   "src": "25ad4e8681"
+   "a": "Nein. Jede Familie besitzt ihren eigenen Verlauf und teilt den Bericht freiwillig mit dir.",
+   "src": "085eece2cc"
   },
   "licenses": {
    "q": "Kann ich die App an die Familien verschenken, mit denen ich arbeite?",
@@ -315,10 +315,10 @@
  },
  "qa_ui": {
   "topics": "Themen",
-  "intro": "Das sind Fragen, die Eltern und Fachpersonen uns gestellt haben. Wenn eine neue Frage aufkommt, antworten wir zuerst der Person und nehmen sie dann auf diese Seite auf. Zuletzt aktualisiert am {date}.",
+  "intro": "Das sind Fragen, die Eltern und Fachpersonen uns gestellt haben.",
   "ask_h": "Deine Frage ist nicht dabei?",
   "ask_p": "Schreib an {mail}. Gute Fragen landen auf dieser Seite.",
-  "src": "0c4becd501"
+  "src": "badeb0512a"
  },
  "guide_ui": {
   "help_heading": "Wann du Hilfe holen solltest",
@@ -773,10 +773,10 @@
    "slug": "de/fragen-und-antworten",
    "nav": "Fragen und Antworten",
    "title": "Feed Flow: Fragen und Antworten für Eltern und Fachpersonen",
-   "description": "Echte Fragen von Eltern und Fachpersonen zu Feed Flow, klar beantwortet: Erfassen, Preis, Datenschutz, Tracking-Stress, Ernährung, Schlaf, Windeln und Bericht.",
+   "description": "Fragen von Eltern und Fachpersonen zu Feed Flow, klar beantwortet: Erfassen, Preis, Datenschutz, Tracking-Stress, Ernährung, Schlaf, Windeln und Bericht.",
    "eyebrow": "Fragen und Antworten",
    "h1": "Die Fragen, die uns wirklich gestellt werden, klar beantwortet.",
-   "intro": "Wie erfasse ich eine Mahlzeit? Macht Zählen das Füttern stressig? Wo sind die Daten meines Babys? Wie sieht der Bericht aus? Das sind Fragen, die Eltern, Stillberaterinnen und Kinderärzte uns gestellt haben, mit denselben Antworten, die wir ihnen auch persönlich geben. Wir ergänzen diese Seite jedes Mal, wenn eine neue Frage kommt.",
+   "intro": "Wie erfasse ich eine Mahlzeit? Macht Zählen das Füttern stressig? Wo sind die Daten meines Babys? Wie sieht der Bericht aus? Das sind Fragen, die Eltern, Stillberaterinnen und Kinderärzte uns gestellt haben, mit denselben Antworten, die wir ihnen auch persönlich geben.",
    "alt": "Der Aktivitätsverlauf von Feed Flow mit Fläschchen, die von verschiedenen Bezugspersonen erfasst wurden, mit Mengen und Uhrzeiten.",
    "body": "<section id=\"topics\"><h2>Themen</h2><ul><li><a href=\"#platform\">Plattform und Preis</a></li><li><a href=\"#anxiety\">Macht Tracking Eltern nervös?</a></li><li><a href=\"#compare\">Im Vergleich zu anderen Apps</a></li><li><a href=\"#privacy\">Datenschutz und Daten</a></li><li><a href=\"#using\">Die App benutzen</a></li><li><a href=\"#feeding\">Ernährung</a></li><li><a href=\"#solids\">Beikost und Allergene</a></li><li><a href=\"#sleep-diapers\">Schlaf und Windeln</a></li><li><a href=\"#report\">Der Bericht und das Teilen mit Fachpersonen</a></li><li><a href=\"#professionals\">Für Fachpersonen</a></li></ul><p>Das sind Fragen, die Eltern und Fachpersonen uns gestellt haben. Kommt eine neue Frage dazu, antworten wir zuerst der Person und nehmen sie dann auf diese Seite auf. Zuletzt aktualisiert am 12.12.2026.</p></section><section id=\"platform\"><h2>Plattform und Preis</h2><div class=\"faq-list\"><details id=\"android\"><summary>Gibt es Feed Flow für Android?</summary><div>Noch nicht. Feed Flow ist heute eine iPhone-App. Wir haben mit dem iPhone angefangen, wegen seines Datenschutzes und seiner Sicherheit: Die Ernährungs- und Gesundheitsdaten eines Babys können sensibel sein, und auf dem iPhone bleiben sie auf dem Telefon und in der eigenen iCloud der Familie. Ein Datum haben wir nicht, und das sagen wir lieber offen, als eins zu versprechen.</div></details><details id=\"no-iphone-professional\"><summary>Ich bin Fachperson und habe kein iPhone. Kann ich die App trotzdem mit Familien nutzen?</summary><div>Ja. Du erfasst ja nicht selbst. Eine Familie mit iPhone erfasst und zeigt oder schickt dir den Bericht als PDF. Wenn du dir die App selbst von innen ansehen möchtest, reicht es, ein iPhone für einen Nachmittag auszuleihen: In den Einstellungen gibt es Beispiel-Babys mit Wochen an Verlauf.</div></details><details id=\"free\"><summary>Ist Feed Flow kostenlos?</summary><div>Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium bringt die tieferen Ansichten dazu, etwa die Zeit der nächsten Mahlzeit, den vollständigen Verlauf, die Diagramme für Länge und Kopfumfang und den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Option „Lebenslang“, falls du lieber kein Abo möchtest. Der Fläschchen-Countdown ist kostenlos. Die aktuellen Preise zeigt dir der App Store für dein Land an.</div></details><details id=\"real-app\"><summary>Ist das eine fertige App oder ein Prototyp?</summary><div>Es ist eine App, die im App Store verfügbar ist und oft aktualisiert wird. Was zuletzt neu war und was geplant ist, siehst du auf der Roadmap-Seite.</div></details><details id=\"ipad-watch\"><summary>Läuft sie auf dem iPad oder der Apple Watch?</summary><div>Feed Flow ist für das iPhone gemacht. Auf dem iPad läuft sie, ist aber nicht für den größeren Bildschirm gestaltet. Eine Apple-Watch-App gibt es noch nicht. Widgets und eine Watch-App sind Ideen, die wir prüfen, ohne Datum.</div></details><details id=\"languages\"><summary>In welchen Sprachen gibt es die App?</summary><div>Englisch, Norwegisch, Schwedisch, Dänisch, Finnisch, Deutsch, Spanisch, Französisch, Italienisch, Niederländisch, Polnisch und Portugiesisch. Die App folgt der Sprache deines iPhones, und du kannst sie in der App auch umstellen.</div></details><details id=\"units\"><summary>Gibt es Unzen und Milliliter?</summary><div>Ja. In den Einstellungen wählst du Unzen oder Milliliter und eine 12- oder 24-Stunden-Uhr. Energie lässt sich in kcal oder kJ anzeigen (kJ seit Version 1.68.0).</div></details><details id=\"code-country\"><summary>Mein Geschenkcode wird als ungültig angezeigt. Woran liegt das?</summary><div>Fast immer am Land. Ein App-Store-Code funktioniert nur in dem Land, auf das dein App-Store-Konto eingestellt ist. Sag uns, welches Land das ist, dann schicken wir dir einen passenden Code.</div></details></div></section><section id=\"anxiety\"><h2>Macht Tracking Eltern nervös?</h2><div class=\"faq-list\"><details id=\"numbers-stress\"><summary>Wird das Füttern nicht stressig, wenn man jeden Milliliter zählt?</summary><div>Das kann sein, und wir nehmen das ernst. Manche Familien kommen ganz ohne Tracking besser zurecht, und eine gute App sollte sich leicht wieder weglegen lassen. In Feed Flow ist Stillen ein Timer, ohne Menge zum Eintragen. Du entscheidest, was du erfasst, und die App sagt dir nie, dein Baby habe genug oder zu wenig getrunken.</div></details><details id=\"will-parents-log\"><summary>Erfassen müde Eltern wirklich weiter?</summary><div>Nur, wenn es Sekunden dauert. Eine Mahlzeit startest du mit einem Fingertipp, eine Windel auch, und „Wach“ kannst du direkt auf dem Sperrbildschirm antippen. Wenn zwei Personen das Baby betreuen, erfassen beide im selben Verlauf, und niemand muss für die andere Person mitdenken.</div></details><details id=\"outgrow\"><summary>Müssen wir für immer weiter erfassen?</summary><div>Nein. Viele Familien erfassen in den ersten Wochen genau, bei einer Sorge oder wenn Beikost und Allergene beginnen, und hören auf, wenn sich alles eingespielt hat. Dein Verlauf bleibt erhalten, und du kannst jederzeit zurückkommen.</div></details><details id=\"nursing-amount\"><summary>Warum zeigt die App beim Stillen eine Menge, obwohl die niemand messen kann?</summary><div>Du hast recht, messen kann man sie nicht. Beim Stillen erfasst du nur die Zeit. Wo die Tagesmenge an Milch das Stillen mit einrechnet, zählt jede Stillmahlzeit als eine typische Menge für dein Baby, nie aus Minuten umgerechnet, und sie ist als Schätzung gekennzeichnet. Sie ist dafür da, dass der Tag für Familien, die Brust und Fläschchen kombinieren, aufgeht. Wenn diese Zahl dich mehr beunruhigt als dir hilft, kannst du das Stillen aus dem herausnehmen, was du erfasst. Wir arbeiten noch daran, wie das angezeigt wird.</div></details></div></section><section id=\"compare\"><h2>Im Vergleich zu anderen Apps</h2><div class=\"faq-list\"><details id=\"just-another\"><summary>Ist das nicht einfach noch eine Still-und-Fläschchen-App?</summary><div>Sie erfasst viel mehr als Mahlzeiten. Der Verlauf enthält Ernährung, Schlaf, Windeln, Beikost mit Allergenen und Reaktionen, Medikamente, Impfungen, Vitamin D, Wachstum auf den WHO-Kurven und Meilensteine, und alles läuft in einem Bericht zusammen. Mit der Ernährung hat es angefangen, und da kennen wir uns am besten aus. Der Rest kam dazu, weil Eltern sich eine App statt mehrerer gewünscht haben.</div></details><details id=\"vs-others\"><summary>Was unterscheidet die App von Huckleberry, Nara oder Baby Tracker?</summary><div>Das sind gute Apps. Huckleberry ist um Schlafpläne und die Zeiten fürs Nickerchen herum gebaut. Feed Flow ist um die Ernährung herum gebaut, mit der Gesundheitsakte und dem Bericht daneben, und erstellt keine Schlafpläne. Wenn du Schlafbegleitung brauchst, nimm eine Schlaf-App. Wenn du sehen möchtest, wie Essen, Windeln, Wachstum und Reaktionen zusammenhängen, dafür haben wir sie gebaut. Die Vergleichsseiten gehen jede App fair durch.</div></details><details id=\"already-notes\"><summary>Wir benutzen schon die Notizen-App. Warum wechseln?</summary><div>Notizen funktionieren, bis jemand fragt, wie die letzten fünf Tage waren. Dann scrollst du. Feed Flow ist beim Eintragen so schnell wie eine Notiz und rechnet die Tage für dich zusammen: Mahlzeiten, nasse und volle Windeln, Gewicht und ein Bericht, den du beim Termin übergeben kannst.</div></details></div></section><section id=\"privacy\"><h2>Datenschutz und Daten</h2><div class=\"faq-list\"><details id=\"where-data\"><summary>Wo werden die Daten meines Babys gespeichert?</summary><div>Auf deinem iPhone und in deiner eigenen iCloud. In der App gibt es keine Werbung und keine Werbetracker, und wir betreiben keinen Server, auf dem der Verlauf deines Babys liegt. Du entscheidest, wen du einlädst und was du teilst.</div></details><details id=\"who-sees\"><summary>Können Feed Flow oder eine Fachperson den Verlauf meines Babys sehen?</summary><div>Nein. Wir können ihn nicht sehen, und eine Fachperson sieht nur, was du ihr zeigen möchtest, zum Beispiel das Berichts-PDF. Ein Kommentar lässt sich auch so markieren, dass nur du ihn siehst.</div></details><details id=\"export\"><summary>Kann ich meine Daten herausholen?</summary><div>Ja. Du kannst deine eigenen Daten kostenlos herunterladen. Premium enthält den Baby-Bericht als PDF.</div></details><details id=\"delete-data\"><summary>Wie lösche ich meine Daten?</summary><div>Einstellungen, dann Daten & Datenschutz, dann Alle Daten löschen. Das löscht deine Daten von diesem Telefon und aus deiner iCloud, sofern iCloud erreichbar ist.</div></details><details id=\"reinstall\"><summary>Gehen meine Daten verloren, wenn ich die App neu installiere?</summary><div>Nein, solange die iCloud-Synchronisierung eingeschaltet ist. Deine Daten kommen zurück, wenn du die App neu installierst und dich mit derselben Apple-ID anmeldest. Wenn du deine Daten nur auf dem Telefon gehalten hast, mit ausgeschalteter iCloud, beginnt nach der Neuinstallation alles von vorn. Lass die Synchronisierung deshalb als Sicherheitsnetz an.</div></details></div></section><section id=\"using\"><h2>Die App benutzen</h2><div class=\"faq-list\"><details id=\"log-a-feed\"><summary>Wie erfasse ich eine Mahlzeit?</summary><div>Tippe auf die Art über dem großen Erfassen-Button, um zu wählen, was du erfasst: Milchnahrung, abgepumpte Milch, Stillen, Beikost oder Wasser, außerdem Windeln, Schlaf und Gesundheit. Bei einem Fläschchen stellst du die Menge mit dem Regler oder den Größen-Buttonsn ein und tippst zum Erfassen. Stillen und Fläschchen können als Live-Timer laufen, du kannst die Startzeit anpassen, und jeder Eintrag lässt sich danach bearbeiten oder löschen. Alles geht mit einer Hand.</div></details><details id=\"smart-sizes\"><summary>Was sind gelernte Fläschchengrößen?</summary><div>Statt dich Fläschchengrößen einrichten zu lassen, lernt Feed Flow die Mengen, die du üblicherweise einfüllst. Sobald du mindestens fünf Fläschchen an mindestens drei Tagen erfasst hast, bietet die App sie als Ein-Tipp-Buttons über dem Regler an, und sie wachsen mit deinem Baby mit. Du kannst das jederzeit in den Einstellungen ausschalten.</div></details><details id=\"offline\"><summary>Funktioniert das auch offline?</summary><div>Ja. Feed Flow speichert deinen Verlauf zuerst auf dem Telefon, du kannst also im Flugzeug oder im Kinderzimmer im Keller erfassen. Sobald du wieder online bist, wird über deine eigene iCloud synchronisiert, und die Telefone deiner Familie bleiben auf demselben Stand.</div></details><details id=\"only-feeding\"><summary>Ist Feed Flow nur für die Ernährung?</summary><div>Nein. Die Ernährung ist der Kern, und daneben kannst du Schlaf, Windeln, Beikost und Allergene, Vitamin D, Wachstum, Meilensteine, kranke Tage, Medikamente und Impfungen erfassen. Alles liegt auf einer Zeitachse und lässt sich in einem Bericht zusammenfassen. Nutze die Teile, die du brauchst, und lass den Rest einfach liegen.</div></details><details id=\"typical-range\"><summary>Was ist der typische Bereich auf meinem Bildschirm?</summary><div>Feed Flow zeigt einen typischen Bereich für dein Baby, gelernt aus deinen eigenen Einträgen, als sanfte Orientierung und nie als Note oder Diagnose. Jedes Baby ist anders, und ein Tag außerhalb des Bereichs ist eine Einladung, genauer hinzusehen, kein Alarm. Wenn dir etwas Sorgen macht, folge dem Rat deiner Kinderärztin, deines Kinderarztes oder deiner Hebamme.</div></details><details id=\"new-home\"><summary>Was zeigt der Startbildschirm?</summary><div>Die Zahlen von heute stehen um das Bild deines Babys herum, mit der letzten und der nächsten Mahlzeit in den Ecken, sodass ein Blick zeigt, wie der Tag läuft. Der Erfassen-Button sitzt unten, und die Art darüber öffnet das Erfassen-Menü für Mahlzeiten, Schlaf, Windeln und Gesundheit. Ein neuer Startbildschirm kam mit Version 1.68.0.</div></details><details id=\"tags\"><summary>Kann ich meine Einträge mit Tags versehen, zum Beispiel #ausschlag?</summary><div>Ja. Tippe in einem Kommentar ein # und ein Wort, zum Beispiel #ausschlag, und wähle deine Tags später beim nächsten Kommentar wieder aus. Tags helfen dir, dasselbe schnell wiederzufinden, etwa einen Ausschlag, Husten oder ein neues Lebensmittel.</div></details><details id=\"restore-purchase\"><summary>Ich habe Premium bezahlt, sehe es aber nicht. Was tun?</summary><div>Öffne Einstellungen, dann Premium, dann Käufe wiederherstellen. Deine Freischaltung hängt an deiner Apple-ID und kommt deshalb kostenlos auf jedem iPhone zurück, das mit demselben Konto angemeldet ist. Ein Abo verwaltest oder kündigst du in der iOS-App Einstellungen unter deinem Namen, dann Abonnements. „Lebenslang“ wird einmal bezahlt und verlängert sich nie.</div></details></div></section><section id=\"feeding\"><h2>Ernährung</h2><div class=\"faq-list\"><details id=\"both-parents\"><summary>Können beide Eltern und eine Nanny dasselbe Baby erfassen?</summary><div>Ja. Lade alle ein, die dein Baby betreuen. Jede Person erfasst von ihrem eigenen iPhone aus, und das Teilen ist kostenlos. Es braucht kein zusätzliches Konto: Das Teilen läuft über deine eigene iCloud, und jede Person sieht auf ihrem Telefon dieselben Mahlzeiten.</div></details><details id=\"sync-problem\"><summary>Die Einträge meiner Partnerin oder meines Partners erscheinen nicht auf meinem Telefon. Was tun?</summary><div>Fast immer holt iCloud gerade auf, oder ein Telefon ist von iCloud abgemeldet. In den Einstellungen gibt es eine Seite zur Fehlerbehebung, und unser Hilfeartikel zur Synchronisierung führt dich Schritt für Schritt durch. Wenn das nicht hilft, schreib an den Support, wir helfen dir.</div></details><details id=\"nursing-sides\"><summary>Kann ich jede Brust einzeln stoppen?</summary><div>Ja. Schalte in den Einstellungen unter Erfassen und dann Stillen „Jede Seite einzeln erfassen“ ein. Der Stilltimer hat dann Links, Rechts und Beides.</div></details><details id=\"twins\"><summary>Kann ich Zwillinge erfassen?</summary><div>Ja, jedes Baby hat seinen eigenen Verlauf, und du wechselst zwischen ihnen. Ein zweites eigenes Baby braucht Premium. Eine Stillmahlzeit für beide Babys auf einmal zu erfassen, gibt es noch nicht; wir haben es als Wunsch notiert.</div></details><details id=\"formula-promo\"><summary>Macht Feed Flow Werbung für Milchnahrung?</summary><div>Nein. Es gibt keine Werbung, keine gesponserten Platzierungen und kein bezahltes Ranking, und wir haben mit keinem Hersteller von Milchnahrung, Fläschchen oder Saugern eine geschäftliche Vereinbarung. Stillen, abgepumpte Milch, Milchnahrung und Beikost werden gleich behandelt. Die Produktliste gibt es, damit du festhalten kannst, was dein eigenes Baby bekommt, und damit die App daraus Nährstoffe wie Vitamin D zählen kann. Feed Flow stellt keine Milchnahrung, Fläschchen oder Sauger her oder verkauft sie, deshalb gilt der Internationale Kodex der WHO zur Vermarktung von Muttermilchersatzprodukten formal nicht für die App. Uns ist trotzdem wichtig, wofür der Kodex da ist: Eltern sollen Information bekommen, keine Werbung.</div></details><details id=\"pause-nursing\"><summary>Kann ich den Still- oder Abpump-Timer pausieren?</summary><div>Ja. Pausiere, wenn dein Baby ein Bäuerchen macht, die Seite wechselst oder eine Pause brauchst, und mach weiter, wenn es weitergeht. Es bleibt eine Mahlzeit, und jede Seite behält ihre eigene Zeit. Das gibt es seit Version 1.68.0.</div></details><details id=\"formula-own-values\"><summary>Kann ich die Nährwerte einer Milchnahrung ändern?</summary><div>Ja. Ändere die Werte einer aufgeführten Milchnahrung und behalte sie als deine eigenen, zum Beispiel wenn auf deiner Dose etwas anderes steht. Du kannst auch ein eigenes Produkt mit den Werten vom Etikett hinzufügen. Jedes Fläschchen dieses Produkts nutzt dann deine Werte. Feed Flow zeigt, was auf dem Etikett steht, und beurteilt nicht, welche Milchnahrung für dein Baby die richtige ist. Das gibt es seit Version 1.68.0.</div></details><details id=\"kj\"><summary>Kann ich Energie in kJ statt in kcal sehen?</summary><div>Ja, seit Version 1.68.0. In den Einstellungen gibt es die Auswahl Energie, kcal oder kJ, neben der Wahl von Einheit und Uhr. Die App setzt einen Standard für deine Region, den du jederzeit ändern kannst.</div></details><details id=\"flowcast-next\"><summary>Wie sagt die App die nächste Mahlzeit voraus?</summary><div>FlowCast lernt den jüngsten Rhythmus deines Babys und zeigt, wann die nächsten Mahlzeiten wahrscheinlich anstehen, als sanfte Zeitfenster und nicht als genaue Versprechen. Wenn sich das Muster verschiebt, sagt die App das. Es ist eine Planungshilfe, nie ein Zeitplan, den du einhalten musst.</div></details><details id=\"flowcast-accuracy\"><summary>Wie genau ist FlowCast?</summary><div>Meist ziemlich genau, und es hängt von zwei Dingen ab. Erstens, wie vollständig du erfasst: Deine erfassten Mahlzeiten sind das, woraus FlowCast lernt. Zweitens, wie gefestigt das Muster deines Babys ist. Babys ändern ihren Rhythmus oft, bei Wachstumsschüben, Übergängen und an Tagen, an denen sie krank sind oder gerade krank werden. Dann ist FlowCast unsicherer, versucht es aber trotzdem und gewichtet frühere Muster anders. Sobald dein Baby in ein recht stabiles Muster findet, ist es eine verlässliche Hilfe, um sich auf Mahlzeiten vorzubereiten und zu wissen, was kommt.</div></details><details id=\"save-money\"><summary>Spart mir Feed Flow Geld?</summary><div>Das versprechen wir nicht. Gelernte Fläschchengrößen, der Countdown fürs Fläschchen und die Tagessummen helfen dir, näher an dem einzufüllen und vorzubereiten, was dein Baby trinkt, und weniger Milch oder Milchnahrung im Ausguss kann sich mit der Zeit summieren. Wie viel das ist, hängt ganz von deiner Ernährung ab. Deshalb zeigt die App eine Schätzung der nicht verschwendeten Milch und nie eine versprochene Ersparnis.</div></details><details id=\"waste-ok\"><summary>Ist es okay, dass ich etwas Milchnahrung oder Milch wegschütte?</summary><div>Völlig. Ein bisschen Verlust ist normal und oft nicht zu ändern: Babys trinken nicht jedes Fläschchen leer, der Milchspendereflex schwankt, so ist das Leben. Feed Flow urteilt nie. Es zeigt nur, wo ein kleineres Fläschchen helfen könnte, ganz ohne Druck.</div></details><details id=\"bottle-countdown\"><summary>Was ist der Countdown bei einem zubereiteten Fläschchen?</summary><div>Zubereitete Milchnahrung und abgepumpte Milch sind nur begrenzte Zeit haltbar. Feed Flow startet einen ruhigen Countdown, wenn du ein Fläschchen machst, standardmäßig eine Stunde für Milchnahrung und zwei für abgepumpte Milch, und du kannst das in den Einstellungen ändern. Er ist eine zeitbasierte Gedächtnisstütze und kein Sicherheitssensor: Halte dich an das Etikett und die Hinweise deiner Gesundheitsbehörde vor Ort.</div></details><details id=\"formula-order\"><summary>Wie sind die Milchnahrungsprodukte in der App sortiert, und wohin führen die Links?</summary><div>Produkte, die in deinem Land verkauft werden, stehen zuerst, und niemand kann sich einen Platz in der Liste kaufen. Wo ein Produkt die Quelle seiner Nährwerte nennt, ist das meist die Etikettenseite des Herstellers. Das sind schlichte Quellenangaben. Wir verdienen daran nichts, und sie enthalten kein Tracking.</div></details></div></section><section id=\"solids\"><h2>Beikost und Allergene</h2><div class=\"faq-list\"><details id=\"allergens\"><summary>Wie funktioniert das Allergen-Tracking?</summary><div>Wenn du ein Lebensmittel erfasst, erkennt die App die wichtigsten Allergene darin und nimmt sie von selbst in den Allergenverlauf deines Babys auf. Passiert später etwas, erfasst du eine Reaktion und verknüpfst sie mit dem Lebensmittel, das du in Verdacht hast. Die App hält den Zeitpunkt fest. Sie diagnostiziert keine Allergie.</div></details><details id=\"texture\"><summary>Kann ich die Konsistenz erfassen, zum Beispiel Brei, Püriertes oder weiche Stücke?</summary><div>Noch nicht. Fütterungs-Therapeutinnen und Ernährungsberater haben es sich gewünscht, und es steht auf unserer Liste. Für Dinge, die nicht in der App sind, nennen wir kein Datum.</div></details></div></section><section id=\"sleep-diapers\"><h2>Schlaf und Windeln</h2><div class=\"faq-list\"><details id=\"sleep\"><summary>Erfasst Feed Flow den Schlaf?</summary><div>Ja. Tippe auf Start, wenn dein Baby sich hinlegt, und auf Wach, wenn es aufwacht, auch vom Sperrbildschirm aus. Eine Nacht mit Aufwachphasen bleibt ein Schlaf: Tippe auf Aufgewacht und Wieder eingeschlafen, und die Nacht wird als Bogen mit ihren Mahlzeiten gezeichnet. Die App unterscheidet Nickerchen und Nachtschlaf von selbst. Sie ist ein Protokoll des Schlafs; sie sagt keine Nickerchen voraus und erstellt keine Pläne.</div></details><details id=\"diapers\"><summary>Erfasst Feed Flow Windeln?</summary><div>Ja. Nass, Stuhl, Beides oder Trocken mit einem Fingertipp, auf Wunsch mit Farbe, Konsistenz und einem Foto. Heute zeigt die Zahlen für nasse und volle Windeln, und der Bericht zeigt die Tageszahlen für die Person, die dein Baby weiterbetreut.</div></details><details id=\"enough\"><summary>Kann die App mir sagen, ob mein Baby genug bekommt?</summary><div>Nein, und wir finden, das ist die ehrliche Antwort. Die App zeigt, was du erfasst hast: Mahlzeiten, nasse und volle Windeln, das Gewicht auf der WHO-Kurve. Ob es genug ist, beurteilen deine Hebamme, die Kinderkrankenschwester, die Stillberaterin oder der Kinderarzt, und der Verlauf macht dieses Gespräch leichter.</div></details><details id=\"night-wakings\"><summary>Was passiert, wenn mein Baby nachts aufwacht?</summary><div>Tippe auf Aufgewacht, wenn dein Baby aufwacht, und auf Wieder eingeschlafen, wenn es sich beruhigt hat. Die Nacht bleibt ein Schlaf, bis du ihn beendest. Eine Nacht mit drei Aufwachphasen ist also eine Nacht mit drei Aufwachphasen und nicht vier einzelne Schlafphasen. Die Nacht wird als Bogen mit ihren Aufwachphasen und Mahlzeiten gezeichnet, und du kannst jede frühere Nacht danach öffnen. Das gibt es seit Version 1.68.0.</div></details><details id=\"night-look-back\"><summary>Kann ich zurückschauen, wie eine Nacht war?</summary><div>Ja. Jede Nacht wird mit ihren Aufwachphasen und den Mahlzeiten darin aufbewahrt, und du kannst jede Nacht danach öffnen. Es ist ein Protokoll dessen, was passiert ist, deshalb sagt nichts darin, die Nacht sei gut oder schlecht gewesen.</div></details><details id=\"stool-doctor\"><summary>Sagt die App, wann es sich lohnt, eine Windel der Ärztin oder dem Arzt zu zeigen?</summary><div>In wenigen Fällen ja, und nur dann. Wenn du einen blassen oder weißen Stuhl, einen roten Stuhl, einen Hinweis auf Blut oder einen schwarzen Stuhl nach dem vierten Lebenstag erfasst, zeigt die Windel-Ansicht eine ruhige Zeile: Das solltest du deiner Ärztin, deinem Arzt oder deiner Hebamme zeigen. Ein kleiner Info-Button nennt die Quelle, die American Academy of Pediatrics. Es ist kein Alarm und keine Diagnose. Bei allem anderen zeigt die App deine Zahlen und überlässt das Urteil der Fachperson, die dein Baby kennt.</div></details></div></section><section id=\"report\"><h2>Der Bericht und das Teilen mit Fachpersonen</h2><div class=\"faq-list\"><details id=\"report-share\"><summary>Kann ich den Verlauf mit meiner Ärztin oder meiner Stillberaterin teilen?</summary><div>Ja. Der Baby-Bericht fasst Ernährung, Schlaf, Windeln, Wachstum, Beikost, Allergene, Reaktionen und deine eigenen Kommentare in einem PDF zusammen, das du schicken oder beim Termin zeigen kannst. Der Bericht gehört zu Premium.</div></details><details id=\"medical-advice\"><summary>Ist Feed Flow eine medizinische Beratung?</summary><div>Nein. Feed Flow ist ein Protokoll. Referenzbereiche werden mit ihrer Quelle gezeigt, und jeder Gesundheitswert ist etwas, das du mit deiner eigenen Fachperson besprechen solltest. Die App stellt nie eine Diagnose, empfiehlt keine Dosis und sagt dir nie, was du tun sollst.</div></details><details id=\"report-look\"><summary>Wie sieht der Bericht aus?</summary><div>Es ist ein PDF mit sechzehn bis zwanzig Seiten für den Termin: Mahlzeiten, Milch pro Tag, Brust, Milchnahrung und Abpumpen, Beikost und Allergene, Vitamin D, kranke Tage, Medikamente, Impfungen, Wachstum auf den WHO-Kurven und Meilensteine. Zwei Beispielberichte, mit dem Teilen-Button der App aus Beispiel-Babys erstellt und nicht von echten Familien, findest du hier: Theo, Englisch, 3 Monate, <a href=\"https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf\">https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf</a> und Maya, Spanisch, 6 Monate, <a href=\"https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf\">https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf</a></div></details></div></section><section id=\"professionals\"><h2>Für Fachpersonen</h2><div class=\"faq-list\"><details id=\"see-first\"><summary>Kann ich mir die App ansehen, bevor ich sie empfehle?</summary><div>Ja. In den Einstellungen gibt es Beispiel-Babys mit Wochen an Verlauf, sodass du den Bericht und jeden Bildschirm öffnen kannst, ohne etwas zu erfassen. Schreib uns, dann bekommst du eine kostenlose Volllizenz.</div></details><details id=\"pro-edition\"><summary>Gibt es eine Version für Fachpersonen?</summary><div>Noch nicht. Wir arbeiten darauf hin und sind nah dran, sie festzulegen, gemeinsam mit den Stillberaterinnen, Kinderärzten und Fütterungs-Therapeutinnen, die die App testen. Heute teilen Familien ihren Bericht als PDF mit dir. Was es jetzt gibt und was geplant ist, steht auf der Seite für Fachpersonen.</div></details><details id=\"clinic-data\"><summary>Kann meine Praxis Daten von vielen Familien sammeln?</summary><div>Heute nicht. Jede Familie besitzt ihren Verlauf und teilt den Bericht freiwillig mit dir. Eine Übersicht für Fachpersonen, die mehrere Familien begleiten, gehört zu dem, was wir planen. Einwilligung und Datenschutz richtig hinzubekommen ist der Grund, warum wir uns Zeit nehmen.</div></details><details id=\"licenses\"><summary>Kann ich die App an die Familien weitergeben, mit denen ich arbeite?</summary><div>Ja. Fachpersonen, die Feed Flow mit ihren Familien nutzen, können kostenlose Lizenzen zum Verteilen bekommen. Schreib an support@tryfeedflow.app und erzähl uns ein bisschen von deiner Arbeit.</div></details></div></section><section id=\"ask\"><h2>Deine Frage ist nicht dabei?</h2><p>Schreib an <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a>. Gute Fragen landen auf dieser Seite.</p></section>",
    "faqs": [],
@@ -792,7 +792,7 @@
     "app für stillen und fläschchen erfassen",
     "baby app bericht für kinderarzt"
    ],
-   "src": "0f6a494bd4"
+   "src": "00e0c61634"
   },
   "free-baby-feeding-tracker": {
    "nav": "Kostenloser Baby-Tracker",
@@ -2356,7 +2356,7 @@
    "h1": "Ein Baby-Protokoll mit Partner, Großeltern oder Babysitter teilen",
    "intro": "Wenn zwei oder mehr Menschen sich um ein Baby kümmern, kommt dieselbe Frage immer wieder: Wann hat sie zuletzt gegessen? Ein gemeinsames Protokoll beantwortet sie, bevor jemand fragt. In Feed Flow lädst du alle ein, die helfen, alle erfassen auf ihrem eigenen iPhone, und das Teilen ist kostenlos. So sieht das an einem normalen Tag aus, und das bleibt privat.",
    "alt": "Der Aktivitätsverlauf in Feed Flow mit Mahlzeiten, die drei Betreuungspersonen auf ihren eigenen Handys erfasst haben, in einer gemeinsamen Zeitleiste.",
-   "body": "<section id=\"question\"><h2>Die Frage, mit der die Nachrichten anfangen</h2><p>„Hat das Baby gegessen?“ ist eine kleine Frage, die oft gestellt wird. Sie wird an der Tür gestellt, wenn ein Elternteil nach Hause kommt, wenn Oma übernimmt, und quer durchs Zimmer, wenn zwei Menschen beide im Halbschlaf sind und niemand sicher ist, wer dran war.</p><p>Die Antwort steckt fast immer in jemandes Kopf. Wenn dieser Kopf schläft, bei der Arbeit oder am anderen Ende der Stadt ist, wartest du auf eine Antwort oder du rätst. Einmal zu raten, wann die letzte Mahlzeit war, kommt in jeder Familie vor. Beim dritten Raten an dem Tag weiß es niemand mehr so richtig.</p></section>\n<section id=\"shared\"><h2>Eine Aufzeichnung ist freundlicher als zwei Gedächtnisse</h2><p>Wenn alle, die sich um das Baby kümmern, ins selbe Protokoll schreiben, steht die Antwort schon auf jedem Handy. Niemand muss die Person sein, die sich alles merkt, und niemand muss geweckt werden, um gefragt zu werden. Wer morgens übernimmt, sieht die Nacht. Der Babysitter sieht, wann das letzte Fläschchen war und wie viel übrig blieb. Oma sieht, was das Baby schon probiert hat.</p><p>Es nimmt auch der Person eine kleine Last ab, die bisher im Kopf mitgezählt hat. Ein Protokoll ist kein Plan für den Haushalt, und wir würden es nicht so benutzen. Es ist einfach der eine Ort, an dem der Tag aufgeschrieben ist.</p></section>\n<section id=\"how-feed-flow-helps\"><h2>Wie Feed Flow dabei hilft</h2><p>Partner, Großeltern, Nanny oder Babysitter lädst du direkt in der App ein. Wenn sie annehmen, seht ihr beide dasselbe Baby-Protokoll und tragt darin ein, und alle erfassen auf ihrem eigenen iPhone über ihre eigene iCloud. Es gibt also kein gemeinsames Passwort. Du wählst auch für jede Person eine Rolle, zum Beispiel Mitelternteil oder „eintragen und ansehen“ für Großeltern oder Babysitter.</p><p>Der Countdown eines Fläschchens bleibt auf dem Handy, auf dem es gemacht wurde. Sobald die Mahlzeit erfasst ist, sehen alle sie mit ihrer Uhrzeit. Beikost und neue Allergene werden genauso geteilt, damit alle wissen, was schon probiert wurde. Jede Betreuungsperson braucht ein iPhone. Es gibt keine Android-App, also können Verwandte ohne iPhone nichts erfassen, aber mit Premium kannst du ihnen trotzdem den Bericht als PDF schicken. Du kannst einen Kommentar so markieren, dass nur du ihn siehst.</p><p>Drei Dinge bleiben auf einem Handy: Meilensteine, gespeicherte Beikost-Vorlagen und Fotos, die du zu einem Eintrag hinzufügst (zum Beispiel ein Windelfoto). Das Profilfoto deines Babys wird mit den Menschen geteilt, die du einlädst. Ein Fläschchen, eine Stillmahlzeit oder ein Abpumpen zeigt das andere Handy erst, wenn es beendet ist.</p><p>Kostenlos bekommst du einen Hinweis, wenn jemand eine Mahlzeit erfasst. Der ausführliche Aktivitätsverlauf, wer was erfasst hat, gehört zu Premium. Die Aufzeichnung liegt auf euren Handys und in der iCloud der Person, die das Baby hinzugefügt hat, nicht auf einem Server von Feed Flow. <a href=\"/share-feeding-log\">So funktioniert das Teilen</a>, oder lies die Antworten auf <a href=\"/questions\">unserer Fragenseite</a>.</p></section>\n<section id=\"habit\"><h2>Eine Gewohnheit, mit der es klappt</h2><p>Einigt euch auf eine kleine Regel: Wer füttert, tippt es ins Protokoll, wenn die Mahlzeit fertig ist, nicht Stunden später. Ein Protokoll ist nur so nützlich, wie es aktuell ist, und zehn Sekunden sofort kosten weniger als eine Nachricht später.</p><p>Wenn ihr beide erfasst, tragt ihr ab und zu eine Mahlzeit doppelt ein oder vergesst eine. Das kommt vor. Bei einem Baby, das du hinzugefügt hast, kannst du jede Mahlzeit, jeden Schlaf und jede Windel bearbeiten oder löschen. Eingeladene Personen können 48 Stunden lang die Mahlzeiten, Schlafzeiten und Windeln ändern, die sie erfasst haben. Und niemand von euch sollte aufrechnen, wer mehr macht.</p></section>\n<section id=\"not-syncing\"><h2>Wenn die Mahlzeiten der anderen Person nicht auftauchen</h2><p>Meistens holt iCloud noch auf, oder ein Handy ist bei iCloud abgemeldet. Unsere <a href=\"/help/sharing-sync\">Hilfe zur Synchronisierung</a> führt dich Schritt für Schritt durch, und die App hat in den Einstellungen eine Seite „Fehlerbehebung“. Wenn das nicht hilft, schreib dem Support, und wir helfen dir.</p></section>\n<section id=\"sources\"><h2>Quellen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li></ul><p>Geprüft am 31. Dezember 2026: die Seiten der American Academy of Pediatrics und des NHS.</p></section>\n",
+   "body": "<section id=\"question\"><h2>Die Frage, mit der die Nachrichten anfangen</h2><p>„Hat das Baby gegessen?“ ist eine kleine Frage, die oft gestellt wird. Sie wird an der Tür gestellt, wenn ein Elternteil nach Hause kommt, wenn Oma übernimmt, und quer durchs Zimmer, wenn zwei Menschen beide im Halbschlaf sind und niemand sicher ist, wer dran war.</p><p>Die Antwort steckt fast immer in jemandes Kopf. Wenn dieser Kopf schläft, bei der Arbeit oder am anderen Ende der Stadt ist, wartest du auf eine Antwort oder du rätst. Einmal zu raten, wann die letzte Mahlzeit war, kommt in jeder Familie vor. Beim dritten Raten an dem Tag weiß es niemand mehr so richtig.</p></section>\n<section id=\"shared\"><h2>Eine Aufzeichnung ist freundlicher als zwei Gedächtnisse</h2><p>Wenn alle, die sich um das Baby kümmern, ins selbe Protokoll schreiben, steht die Antwort schon auf jedem Handy. Niemand muss die Person sein, die sich alles merkt, und niemand muss geweckt werden, um gefragt zu werden. Wer morgens übernimmt, sieht die Nacht. Der Babysitter sieht, wann das letzte Fläschchen war und wie viel übrig blieb. Oma sieht, was das Baby schon probiert hat.</p><p>Es nimmt auch der Person eine kleine Last ab, die bisher im Kopf mitgezählt hat. Ein Protokoll ist kein Plan für den Haushalt, und wir würden es nicht so benutzen. Es ist einfach der eine Ort, an dem der Tag aufgeschrieben ist.</p></section>\n<section id=\"how-feed-flow-helps\"><h2>Wie Feed Flow dabei hilft</h2><p>Partner, Großeltern, Nanny oder Babysitter lädst du direkt in der App ein. Wenn sie annehmen, seht ihr beide dasselbe Baby-Protokoll und tragt darin ein, und alle erfassen auf ihrem eigenen iPhone über ihre eigene iCloud. Es gibt also kein gemeinsames Passwort. Wie viele Betreuungspersonen du hinzufügst, ist nicht begrenzt, und das Teilen ist kostenlos. Du wählst auch für jede Person eine Rolle, zum Beispiel Mitelternteil oder „eintragen und ansehen“ für Großeltern oder Babysitter.</p><p>Der Countdown eines Fläschchens bleibt auf dem Handy, auf dem es gemacht wurde. Sobald die Mahlzeit erfasst ist, sehen alle sie mit ihrer Uhrzeit. Beikost und neue Allergene werden genauso geteilt, damit alle wissen, was schon probiert wurde. Jede Betreuungsperson braucht ein iPhone. Es gibt keine Android-App, also können Verwandte ohne iPhone nichts erfassen, aber mit Premium kannst du ihnen trotzdem den Bericht als PDF schicken. Du kannst einen Kommentar so markieren, dass nur du ihn siehst.</p><p>Drei Dinge bleiben auf einem Handy: Meilensteine, gespeicherte Beikost-Vorlagen und Fotos, die du zu einem Eintrag hinzufügst (zum Beispiel ein Windelfoto). Das Profilfoto deines Babys wird mit den Menschen geteilt, die du einlädst. Ein Fläschchen, eine Stillmahlzeit oder ein Abpumpen zeigt das andere Handy erst, wenn es beendet ist.</p><p>Kostenlos bekommst du einen Hinweis, wenn jemand eine Mahlzeit erfasst. Der ausführliche Aktivitätsverlauf, wer was erfasst hat, gehört zu Premium. Die Aufzeichnung liegt auf euren Handys und in der iCloud der Person, die das Baby hinzugefügt hat, nicht auf einem Server von Feed Flow. <a href=\"/share-feeding-log\">So funktioniert das Teilen</a>, oder lies die Antworten auf <a href=\"/questions\">unserer Fragenseite</a>.</p></section>\n<section id=\"habit\"><h2>Eine Gewohnheit, mit der es klappt</h2><p>Einigt euch auf eine kleine Regel: Wer füttert, tippt es ins Protokoll, wenn die Mahlzeit fertig ist, nicht Stunden später. Ein Protokoll ist nur so nützlich, wie es aktuell ist, und zehn Sekunden sofort kosten weniger als eine Nachricht später.</p><p>Wenn ihr beide erfasst, tragt ihr ab und zu eine Mahlzeit doppelt ein oder vergesst eine. Das kommt vor. Bei einem Baby, das du hinzugefügt hast, kannst du jede Mahlzeit, jeden Schlaf und jede Windel bearbeiten oder löschen. Eingeladene Personen können 48 Stunden lang die Mahlzeiten, Schlafzeiten und Windeln ändern, die sie erfasst haben. Und niemand von euch sollte aufrechnen, wer mehr macht.</p></section>\n<section id=\"not-syncing\"><h2>Wenn die Mahlzeiten der anderen Person nicht auftauchen</h2><p>Meistens holt iCloud noch auf, oder ein Handy ist bei iCloud abgemeldet. Unsere <a href=\"/help/sharing-sync\">Hilfe zur Synchronisierung</a> führt dich Schritt für Schritt durch, und die App hat in den Einstellungen eine Seite „Fehlerbehebung“. Wenn das nicht hilft, schreib dem Support, und wir helfen dir.</p></section>\n<section id=\"sources\"><h2>Quellen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li></ul><p>Geprüft am 31. Dezember 2026: die Seiten der American Academy of Pediatrics und des NHS.</p></section>\n",
    "faqs": [
     [
      "In welchen Baby-Tracker können mein Partner und ich beide eintragen?",
@@ -2392,7 +2392,7 @@
     "hat sie schon gegessen baby tracker"
    ],
    "hero_alt": "Illustration einer Küchenarbeitsplatte am Ende des Tages mit zwei Tassen, einem Fläschchen auf einem Abtropfgestell und zwei aneinandergelehnten Handys, die dieselbe Liste zeigen.",
-   "src": "472fb2c06c"
+   "src": "3257bca837"
   },
   "guides/baby-tracking-without-anxiety": {
    "slug": "de/ratgeber/baby-tracking-ohne-stress",
