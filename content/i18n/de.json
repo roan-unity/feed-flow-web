@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Ist Feed Flow kostenlos?",
-   "a": "Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium bringt die tieferen Ansichten dazu, etwa den Rest des Tages in FlowCast, ältere Summen und Vergleiche, die Erfassung von Vitamin D, Größen- und Kopfumfangskurven und den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Lebenslang-Option, falls du lieber kein Abo möchtest. Alles, was mit Sicherheit zu tun hat, etwa der Countdown für das Fläschchen, steht nie hinter einer Bezahlschranke. Die aktuellen Preise siehst du im App Store für dein Land.",
+   "a": "Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium bringt die tieferen Ansichten dazu, etwa den Rest des Tages in FlowCast, ältere Summen und Vergleiche, die Vitamin-D-Übersicht, Längen- und Kopfumfangskurven und den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Lebenslang-Option, falls du lieber kein Abo möchtest. Alles, was mit Sicherheit zu tun hat, etwa der Countdown für das Fläschchen, steht nie hinter einer Bezahlschranke. Die aktuellen Preise siehst du im App Store für dein Land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -3072,7 +3072,7 @@
    "title": "Wachstumskurve und Perzentile fürs Baby | Feed Flow!",
    "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der Wachstumskurve. Hake Meilensteine ab und füge Fotos hinzu.",
    "h1": "Wachstumskurve und Perzentile fürs Baby",
-   "hero": "Jede Wiegung auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der WHO-Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
+   "hero": "Jede Wiegung auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
    "article_h": "Mehr zum Baby-Wachstumstracker",
