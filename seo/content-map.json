@@ -1189,7 +1189,7 @@
     {
       "url": "https://tryfeedflow.app/es/sueno-del-bebe",
       "title": "Registro del sueño del bebé: siestas y noches | Feed Flow",
-      "intent": "Sueño, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro del sueño del bebé",
@@ -1209,7 +1209,7 @@
     {
       "url": "https://tryfeedflow.app/es/registro-de-panales",
       "title": "Registro de pañales: mojado o sucio en un toque | Feed Flow",
-      "intent": "Pañales, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de pañales",
@@ -1344,8 +1344,8 @@
     },
     {
       "url": "https://tryfeedflow.app/es/novedades-y-proximamente",
-      "title": "Novedades de Feed Flow",
-      "intent": "Novedades",
+      "title": "Lo que hace Feed Flow, la app de registro para bebés",
+      "intent": "La app entera",
       "role": "hub",
       "primaryQueries": [
         "hoja de ruta de Feed Flow",
@@ -1378,7 +1378,7 @@
     {
       "url": "https://tryfeedflow.app/es/alimentacion-con-formula",
       "title": "Registro de fórmula con cronómetro de biberón | Feed Flow",
-      "intent": "Fórmula, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de fórmula del bebé",
@@ -1398,7 +1398,7 @@
     {
       "url": "https://tryfeedflow.app/es/crecimiento-y-desarrollo",
       "title": "Percentiles y curva de crecimiento del bebé | Feed Flow!",
-      "intent": "Crecimiento, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de crecimiento del bebé",
@@ -1435,7 +1435,7 @@
     {
       "url": "https://tryfeedflow.app/es/registro-de-lactancia",
       "title": "Registro de lactancia para bebé con cronómetro | Feed Flow",
-      "intent": "Registro de lactancia, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de lactancia materna",
@@ -1455,7 +1455,7 @@
     {
       "url": "https://tryfeedflow.app/es/salud-del-bebe",
       "title": "Registro de salud del bebé: señala qué preguntar | Feed Flow",
-      "intent": "Salud y tomas",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de salud del bebé",
@@ -1475,7 +1475,7 @@
     {
       "url": "https://tryfeedflow.app/es/solidos-y-alergenos",
       "title": "Alimentación complementaria y alérgenos | Feed Flow!",
-      "intent": "Sólidos, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de alimentos del bebé",
@@ -2168,7 +2168,7 @@
     {
       "url": "https://tryfeedflow.app/es/registro-de-extraccion",
       "title": "Registro de sacaleches: cada extracción | Feed Flow!",
-      "intent": "Registro de extracción, tomas y salud",
+      "intent": "Feed Flow! Registro del bebé",
       "role": "hub",
       "primaryQueries": [
         "registro de extracción de leche",
@@ -2218,7 +2218,7 @@
     },
     {
       "url": "https://tryfeedflow.app/de/vergleich",
-      "title": "Beste Baby-Tracker-App fürs iPhone: ehrlicher Vergleich",
+      "title": "Die besten Baby-Tracker-Apps fürs iPhone im Vergleich | Feed Flow",
       "intent": "Den passenden Baby-Tracker finden",
       "role": "hub",
       "primaryQueries": [
@@ -2256,7 +2256,7 @@
     {
       "url": "https://tryfeedflow.app/de/baby-gesundheit-tracker",
       "title": "Baby-Gesundheitstracker: Fragen markieren | Feed Flow",
-      "intent": "Gesundheits- und Mahlzeiten-Tracker",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Baby Gesundheitstracker",
@@ -2275,8 +2275,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/baby-schlaf-tracker",
-      "title": "Baby-Schlaf-App für Nickerchen und Nächte | Feed Flow!",
-      "intent": "Schlaf, Mahlzeiten und Gesundheit",
+      "title": "Baby-Schlaftracker: Nickerchen, Nächte und Aufwachen | Feed Flow!",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Baby Schlaftracker",
@@ -2313,7 +2313,7 @@
     {
       "url": "https://tryfeedflow.app/de/beikost-allergene-tracker",
       "title": "Beikost-App mit Allergen-Übersicht | Feed Flow!",
-      "intent": "Beikost, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Beikost Tracker",
@@ -2350,7 +2350,7 @@
     {
       "url": "https://tryfeedflow.app/de/flaschennahrung-tracker",
       "title": "Fläschchen-Tracker mit Trinkprotokoll | Feed Flow!",
-      "intent": "Milchnahrung, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Milchnahrung Tracker",
@@ -2581,8 +2581,8 @@
     },
     {
       "url": "https://tryfeedflow.app/de/roadmap",
-      "title": "Neues in Feed Flow",
-      "intent": "Neuigkeiten",
+      "title": "Was der Feed Flow Baby Tracker kann",
+      "intent": "Die ganze App",
       "role": "hub",
       "primaryQueries": [
         "feed flow roadmap",
@@ -2600,7 +2600,7 @@
     {
       "url": "https://tryfeedflow.app/de/still-tracker",
       "title": "Still-Tracker und Stillprotokoll mit Timer | Feed Flow!",
-      "intent": "Still-Tracker, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Stilltracker",
@@ -2770,13 +2770,12 @@
     {
       "url": "https://tryfeedflow.app/de/vitamin-d-tracker",
       "title": "Vitamin-D-Tracker für Tropfen & Milchnahrung | Feed Flow",
-      "intent": "Vitamin-D-Tracker",
+      "intent": "Vitamin-D-Erfassung",
       "role": "hub",
       "primaryQueries": [
         "vitamin d tropfen baby app",
         "vitamin d baby erinnerung app",
-        "vitamin d milchnahrung berechnen",
-        "vitamin d 400 ie baby tracker"
+        "vitamin d milchnahrung berechnen"
       ],
       "relatedLinks": [
         "/de/ratgeber/vitamin-d-baby",
@@ -2787,7 +2786,7 @@
     {
       "url": "https://tryfeedflow.app/de/wachstum-entwicklung",
       "title": "Wachstumskurve und Perzentile fürs Baby | Feed Flow!",
-      "intent": "Wachstum, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Baby Wachstumstracker",
@@ -2807,7 +2806,7 @@
     {
       "url": "https://tryfeedflow.app/de/windel-tracker",
       "title": "Windel-Tracker: Nass oder voll mit einem Tipp | Feed Flow",
-      "intent": "Windeln, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Windel Tracker",
@@ -3222,7 +3221,7 @@
     {
       "url": "https://tryfeedflow.app/de/abpump-tracker",
       "title": "Abpump-Tracker: Protokoll für Muttermilch | Feed Flow!",
-      "intent": "Abpump-Tracker, Mahlzeiten und Gesundheit",
+      "intent": "Feed Flow! Baby Tracker",
       "role": "hub",
       "primaryQueries": [
         "Abpump-Tracker",
@@ -3270,7 +3269,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/questions",
-      "title": "Questions et réponses sur Feed Flow, pour parents et pros | Feed Flow",
+      "title": "Questions et réponses sur Feed Flow, pour parents et pros",
       "intent": "Questions et réponses",
       "role": "hub",
       "primaryQueries": [
@@ -3288,7 +3287,7 @@
     {
       "url": "https://tryfeedflow.app/fr/alimentation-au-lait-infantile",
       "title": "Suivi biberon avec compte à rebours | Feed Flow!",
-      "intent": "Lait infantile, repas et santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi lait infantile",
@@ -3308,7 +3307,7 @@
     {
       "url": "https://tryfeedflow.app/fr/suivi-de-l-allaitement",
       "title": "Suivi d’allaitement avec chronomètre de tétée | Feed Flow",
-      "intent": "Suivi de l’allaitement, des repas et de la santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi allaitement",
@@ -3328,7 +3327,7 @@
     {
       "url": "https://tryfeedflow.app/fr/solides-et-allergenes",
       "title": "Suivi de la diversification et des allergènes | Feed Flow",
-      "intent": "Solides, repas et santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi diversification alimentaire",
@@ -3348,7 +3347,7 @@
     {
       "url": "https://tryfeedflow.app/fr/croissance-et-developpement",
       "title": "Courbe de croissance de bébé : suivi et percentiles",
-      "intent": "Croissance, repas et santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi croissance bébé",
@@ -3368,7 +3367,7 @@
     {
       "url": "https://tryfeedflow.app/fr/sante-de-bebe",
       "title": "Suivi santé de bébé : questions pour le pédiatre | Feed Flow",
-      "intent": "Santé et repas",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi santé bébé",
@@ -3523,7 +3522,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer",
-      "title": "Meilleure appli de suivi de bébé sur iPhone : comparatif | Feed Flow",
+      "title": "Les meilleures applis de suivi de bébé sur iPhone, comparées | Feed Flow",
       "intent": "Choisir une appli de suivi de bébé",
       "role": "hub",
       "primaryQueries": [
@@ -3542,7 +3541,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/huckleberry",
-      "title": "Alternative à Huckleberry ? Feed Flow ou Huckleberry | Feed Flow",
+      "title": "Alternative à Huckleberry ? Feed Flow ou Huckleberry",
       "intent": "Feed Flow et Huckleberry",
       "role": "hub",
       "primaryQueries": [
@@ -3561,7 +3560,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/baby-tracker-nighp",
-      "title": "Alternative à Baby Tracker ? Feed Flow vs Baby Tracker | Feed Flow",
+      "title": "Alternative à Baby Tracker ? Feed Flow ou Baby Tracker by Nighp",
       "intent": "Feed Flow et Baby Tracker (Nighp)",
       "role": "hub",
       "primaryQueries": [
@@ -3580,7 +3579,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/nara-baby",
-      "title": "Alternative à Nara Baby ? Feed Flow vs Nara Baby | Feed Flow",
+      "title": "Alternative à Nara Baby ? Feed Flow ou Nara Baby",
       "intent": "Feed Flow et Nara Baby",
       "role": "hub",
       "primaryQueries": [
@@ -3599,7 +3598,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/baby-daybook",
-      "title": "Alternative à Baby Daybook ? Feed Flow vs Baby Daybook | Feed Flow",
+      "title": "Alternative à Baby Daybook ? Feed Flow ou Baby Daybook",
       "intent": "Feed Flow et Baby Daybook",
       "role": "hub",
       "primaryQueries": [
@@ -3618,7 +3617,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/glow-baby",
-      "title": "Alternative à Glow Baby ? Feed Flow vs Glow Baby | Feed Flow",
+      "title": "Alternative à Glow Baby ? Feed Flow ou Glow Baby",
       "intent": "Feed Flow et Glow Baby",
       "role": "hub",
       "primaryQueries": [
@@ -3637,7 +3636,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/comparer/sprout-baby",
-      "title": "Alternative à Sprout Baby ? Feed Flow vs Sprout Baby | Feed Flow",
+      "title": "Alternative à Sprout Baby ? Feed Flow ou Sprout Baby",
       "intent": "Feed Flow et Sprout Baby",
       "role": "hub",
       "primaryQueries": [
@@ -3742,7 +3741,7 @@
     {
       "url": "https://tryfeedflow.app/fr/suivi-du-sommeil",
       "title": "Suivi du sommeil de bébé : siestes et nuits | Feed Flow",
-      "intent": "Sommeil, repas et santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi sommeil bébé",
@@ -3762,7 +3761,7 @@
     {
       "url": "https://tryfeedflow.app/fr/suivi-des-couches",
       "title": "Suivi des couches de bébé en une touche | Feed Flow",
-      "intent": "Couches, repas et santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi des couches",
@@ -3781,8 +3780,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fr/feuille-de-route",
-      "title": "Nouveautés de Feed Flow",
-      "intent": "Nouveautés",
+      "title": "Ce que fait le suivi bébé Feed Flow",
+      "intent": "Toute l’appli",
       "role": "hub",
       "primaryQueries": [
         "nouveautés Feed Flow",
@@ -4247,7 +4246,7 @@
     {
       "url": "https://tryfeedflow.app/fr/suivi-du-tirage",
       "title": "Suivi tire-lait : séances et quantités | Feed Flow!",
-      "intent": "Suivi du tirage, des repas et de la santé",
+      "intent": "Feed Flow! Suivi de bébé",
       "role": "hub",
       "primaryQueries": [
         "suivi tirage de lait",
@@ -4365,7 +4364,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/wzrost-i-rozwoj-dziecka",
-      "title": "Wzrost dziecka: centyle wagi i rozwój | Feed Flow",
+      "title": "Dziennik wzrostu i siatka wzrostu dziecka | Feed Flow!",
       "intent": "Wzrost i rozwój",
       "role": "hub",
       "primaryQueries": [
@@ -4417,7 +4416,7 @@
     {
       "url": "https://tryfeedflow.app/pl/witamina-d",
       "title": "Witamina D: krople i mleko modyfikowane | Feed Flow",
-      "intent": "Zapis witaminy D",
+      "intent": "Śledzenie witaminy D",
       "role": "hub",
       "primaryQueries": [
         "witamina D dla niemowląt aplikacja",
@@ -4535,7 +4534,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/porownanie",
-      "title": "Najlepsza aplikacja dla niemowlaka na iPhone'a: szczere porównanie | Feed Flow",
+      "title": "Najlepsze aplikacje dla niemowlaka na iPhone'a: porównanie | Feed Flow",
       "intent": "Jak wybrać aplikację dla niemowlaka",
       "role": "hub",
       "primaryQueries": [
@@ -4787,8 +4786,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pl/plan-rozwoju",
-      "title": "Nowości w Feed Flow",
-      "intent": "Nowości",
+      "title": "Co potrafi tracker dziecka Feed Flow",
+      "intent": "Cała aplikacja",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nowości",
@@ -5284,7 +5283,7 @@
     {
       "url": "https://tryfeedflow.app/pt/saude-do-bebe",
       "title": "Registro de saúde do bebê: o que perguntar | Feed Flow",
-      "intent": "Saúde e mamadas",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de saúde do bebê",
@@ -5304,7 +5303,7 @@
     {
       "url": "https://tryfeedflow.app/pt/registro-de-amamentacao",
       "title": "Registro de amamentação com cronômetro | Feed Flow",
-      "intent": "Registro de amamentação, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de amamentação",
@@ -5343,7 +5342,7 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/comparar/baby-tracker-nighp",
-      "title": "Alternativa ao Baby Tracker? Feed Flow vs Baby Tracker (Nighp) | Feed Flow",
+      "title": "Alternativa ao Baby Tracker? Feed Flow vs Baby Tracker (Nighp)",
       "intent": "Feed Flow e Baby Tracker (Nighp)",
       "role": "hub",
       "primaryQueries": [
@@ -5420,7 +5419,7 @@
     {
       "url": "https://tryfeedflow.app/pt/alimentacao-com-formula",
       "title": "App de mamadeira e controle de fórmula | Feed Flow!",
-      "intent": "Fórmula, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de fórmula",
@@ -5970,7 +5969,7 @@
     {
       "url": "https://tryfeedflow.app/pt/controle-de-fraldas",
       "title": "Controle de fraldas: molhada ou suja em um toque | Feed Flow",
-      "intent": "Fraldas, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "controle de fraldas do bebê",
@@ -5989,14 +5988,13 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/controle-vitamina-d",
-      "title": "Controle de Vitamina D: Gotas e Fórmula | Feed Flow",
+      "title": "Controle de vitamina D: gotas e fórmula | Feed Flow",
       "intent": "Controle de vitamina D",
       "role": "hub",
       "primaryQueries": [
         "app para controlar vitamina D do bebê",
         "gotas de vitamina D bebê registro",
         "quanta vitamina D tem na fórmula infantil",
-        "vitamina D 400 UI bebê app",
         "lembrete vitamina D bebê"
       ],
       "relatedLinks": [
@@ -6008,7 +6006,7 @@
     {
       "url": "https://tryfeedflow.app/pt/crescimento-desenvolvimento",
       "title": "Crescimento do bebê: peso na curva e percentil | Feed Flow",
-      "intent": "Crescimento, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de crescimento do bebê",
@@ -6135,8 +6133,8 @@
     },
     {
       "url": "https://tryfeedflow.app/pt/novidades-e-planos",
-      "title": "Novidades do Feed Flow",
-      "intent": "Novidades",
+      "title": "O que o app de bebê Feed Flow faz",
+      "intent": "O app inteiro",
       "role": "hub",
       "primaryQueries": [
         "feed flow novidades",
@@ -6154,7 +6152,7 @@
     {
       "url": "https://tryfeedflow.app/pt/registro-de-sono-do-bebe",
       "title": "Registro de sono do bebê: sonecas e noites | Feed Flow",
-      "intent": "Sono, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de sono do bebê",
@@ -6174,7 +6172,7 @@
     {
       "url": "https://tryfeedflow.app/pt/introducao-alimentar-alergenos",
       "title": "Registro de introdução alimentar e alérgenos | Feed Flow",
-      "intent": "Sólidos, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de introdução alimentar",
@@ -6302,7 +6300,7 @@
     {
       "url": "https://tryfeedflow.app/pt/registro-de-extracao",
       "title": "App de extração de leite: controle do leite materno | Feed Flow!",
-      "intent": "Registro de extração, mamadas e saúde",
+      "intent": "Feed Flow! Registro do bebê",
       "role": "hub",
       "primaryQueries": [
         "registro de extração de leite",
@@ -6710,7 +6708,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto",
-      "title": "Migliore app per il bambino su iPhone: confronto onesto",
+      "title": "Le migliori app per il bambino su iPhone a confronto | Feed Flow",
       "intent": "Scegliere un'app per il bambino",
       "role": "hub",
       "primaryQueries": [
@@ -6730,7 +6728,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/baby-daybook",
-      "title": "Alternativa a Baby Daybook? Feed Flow vs Baby Daybook",
+      "title": "Alternativa a Baby Daybook? Feed Flow o Baby Daybook",
       "intent": "Feed Flow e Baby Daybook",
       "role": "hub",
       "primaryQueries": [
@@ -6750,7 +6748,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/baby-tracker-nighp",
-      "title": "Alternativa a Baby Tracker? Feed Flow vs Baby Tracker | Feed Flow",
+      "title": "Alternativa a Baby Tracker? Feed Flow o Baby Tracker by Nighp",
       "intent": "Feed Flow e Baby Tracker (Nighp)",
       "role": "hub",
       "primaryQueries": [
@@ -6770,7 +6768,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/glow-baby",
-      "title": "Alternativa a Glow Baby? Feed Flow vs Glow Baby",
+      "title": "Alternativa a Glow Baby? Feed Flow o Glow Baby",
       "intent": "Feed Flow e Glow Baby",
       "role": "hub",
       "primaryQueries": [
@@ -6790,7 +6788,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/huckleberry",
-      "title": "Alternativa a Huckleberry? Feed Flow vs Huckleberry | Feed Flow",
+      "title": "Alternativa a Huckleberry? Feed Flow o Huckleberry",
       "intent": "Feed Flow e Huckleberry",
       "role": "hub",
       "primaryQueries": [
@@ -6810,7 +6808,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/nara-baby",
-      "title": "Alternativa a Nara Baby? Feed Flow vs Nara Baby",
+      "title": "Alternativa a Nara Baby? Feed Flow o Nara Baby",
       "intent": "Feed Flow e Nara Baby",
       "role": "hub",
       "primaryQueries": [
@@ -6830,7 +6828,7 @@
     },
     {
       "url": "https://tryfeedflow.app/it/confronto/sprout-baby",
-      "title": "Alternativa a Sprout Baby? Feed Flow vs Sprout Baby",
+      "title": "Alternativa a Sprout Baby? Feed Flow o Sprout Baby",
       "intent": "Feed Flow e Sprout Baby",
       "role": "hub",
       "primaryQueries": [
@@ -7138,8 +7136,8 @@
     },
     {
       "url": "https://tryfeedflow.app/it/roadmap",
-      "title": "Novità di Feed Flow",
-      "intent": "Novità",
+      "title": "Cosa fa il diario del bambino Feed Flow",
+      "intent": "Tutta l’app",
       "role": "hub",
       "primaryQueries": [
         "feed flow novità",
@@ -7211,7 +7209,7 @@
     {
       "url": "https://tryfeedflow.app/it/tracker-vitamina-d",
       "title": "Tracker vitamina D per gocce e latte artificiale | Feed Flow",
-      "intent": "Tracker vitamina D",
+      "intent": "Monitoraggio della vitamina D",
       "role": "hub",
       "primaryQueries": [
         "vitamina d neonato gocce quante",
@@ -7355,7 +7353,7 @@
     {
       "url": "https://tryfeedflow.app/it/tracker-tiralatte",
       "title": "App tiralatte: diario del latte materno | Feed Flow!",
-      "intent": "Tiralatte, poppate e salute",
+      "intent": "Feed Flow! Diario del bambino",
       "role": "hub",
       "primaryQueries": [
         "app tiralatte",
@@ -7467,7 +7465,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/tillvaxt-och-utveckling",
-      "title": "Följ bebisens tillväxt med percentiler | Feed Flow",
+      "title": "Tillväxtlogg och tillväxtkurva för bebis | Feed Flow!",
       "intent": "Tillväxt och utveckling",
       "role": "hub",
       "primaryQueries": [
@@ -7524,8 +7522,7 @@
       "primaryQueries": [
         "D-vitamin bebis droppar logg",
         "hur mycket D-vitamin får bebisen i ersättning",
-        "påminnelse D-vitamin baby",
-        "10 µg D-vitamin spädbarn"
+        "påminnelse D-vitamin baby"
       ],
       "relatedLinks": [
         "/sv/guider/d-vitamin-till-bebisar",
@@ -7637,7 +7634,7 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/jamfor",
-      "title": "Bästa bebisappen för iPhone: en ärlig jämförelse | Feed Flow",
+      "title": "Bästa bebisapparna för iPhone, jämförda | Feed Flow",
       "intent": "Välja bebisapp",
       "role": "hub",
       "primaryQueries": [
@@ -7889,8 +7886,8 @@
     },
     {
       "url": "https://tryfeedflow.app/sv/nyheter-och-vad-som-kommer",
-      "title": "Nytt i Feed Flow",
-      "intent": "Nyheter",
+      "title": "Vad Feed Flow Baby Tracker gör",
+      "intent": "Hela appen",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nyheter",
@@ -7907,7 +7904,7 @@
     {
       "url": "https://tryfeedflow.app/sv/for-vardpersonal",
       "title": "Feed Flow för amningsrådgivare och barnläkare",
-      "intent": "För vårdpersonal",
+      "intent": "För yrkespersoner",
       "role": "hub",
       "primaryQueries": [
         "app för amningsrådgivare",
@@ -8555,7 +8552,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/groei-en-ontwikkeling",
-      "title": "Groeitracker voor je baby met gewichtspercentielen | Feed Flow",
+      "title": "Groeitracker en groeicurve voor je baby | Feed Flow!",
       "intent": "Groei en ontwikkeling",
       "role": "hub",
       "primaryQueries": [
@@ -9113,7 +9110,7 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/vergelijken",
-      "title": "Beste babytracker-app voor iPhone: eerlijke vergelijking",
+      "title": "De beste babytracker-apps voor iPhone vergeleken | Feed Flow",
       "intent": "Een babytracker kiezen",
       "role": "hub",
       "primaryQueries": [
@@ -9174,7 +9171,7 @@
     {
       "url": "https://tryfeedflow.app/nl/vitamine-d-tracker",
       "title": "Vitamine D-tracker voor druppels en flesvoeding | Feed Flow",
-      "intent": "Vitamine D-tracker",
+      "intent": "Vitamine D bijhouden",
       "role": "hub",
       "primaryQueries": [
         "vitamine D baby bijhouden app",
@@ -9263,8 +9260,8 @@
     },
     {
       "url": "https://tryfeedflow.app/nl/routekaart",
-      "title": "Nieuw in Feed Flow",
-      "intent": "Nieuw",
+      "title": "Wat de Feed Flow babytracker doet",
+      "intent": "De hele app",
       "role": "hub",
       "primaryQueries": [
         "feed flow routekaart",
@@ -9486,7 +9483,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/vekst-og-utvikling",
-      "title": "Vekstlogg for baby med persentiler for vekt | Feed Flow",
+      "title": "Vekstlogg og vekstkurve for baby | Feed Flow!",
       "intent": "Vekst og utvikling",
       "role": "hub",
       "primaryQueries": [
@@ -9656,7 +9653,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/sammenlign",
-      "title": "Beste babyapp for iPhone: ærlig sammenligning | Feed Flow",
+      "title": "Beste babyapper for iPhone, sammenlignet | Feed Flow",
       "intent": "Velge babyapp",
       "role": "hub",
       "primaryQueries": [
@@ -9908,8 +9905,8 @@
     },
     {
       "url": "https://tryfeedflow.app/no/veikart",
-      "title": "Nytt i Feed Flow",
-      "intent": "Nytt",
+      "title": "Det Feed Flow Baby Tracker gjør",
+      "intent": "Hele appen",
       "role": "hub",
       "primaryQueries": [
         "feed flow nyheter",
@@ -9925,7 +9922,7 @@
     },
     {
       "url": "https://tryfeedflow.app/no/for-fagpersoner",
-      "title": "Feed Flow for ammekonsulenter og barneleger",
+      "title": "Feed Flow for ammeveiledere og barneleger",
       "intent": "For fagpersoner",
       "role": "hub",
       "primaryQueries": [
@@ -10474,7 +10471,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/vaekst-og-udvikling",
-      "title": "Vækst for baby med percentiler for vægt | Feed Flow",
+      "title": "Vækstlog og vækstkurve til baby | Feed Flow!",
       "intent": "Vækst og udvikling",
       "role": "hub",
       "primaryQueries": [
@@ -10644,7 +10641,7 @@
     },
     {
       "url": "https://tryfeedflow.app/da/sammenlign",
-      "title": "Bedste babytracker-app til iPhone: ærlig sammenligning | Feed Flow",
+      "title": "De bedste babytracker-apps til iPhone, sammenlignet | Feed Flow",
       "intent": "Vælg en babytracker",
       "role": "hub",
       "primaryQueries": [
@@ -10896,8 +10893,8 @@
     },
     {
       "url": "https://tryfeedflow.app/da/hvad-er-nyt",
-      "title": "Nyt i Feed Flow",
-      "intent": "Nyt",
+      "title": "Det kan Feed Flow Baby Tracker",
+      "intent": "Hele appen",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow nyheder",
@@ -11428,7 +11425,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/vertailu",
-      "title": "Paras vauvan seurantasovellus iPhonelle: rehellinen vertailu",
+      "title": "Parhaat vauvan seurantasovellukset iPhonelle vertailussa | Feed Flow",
       "intent": "Vauvan seurantasovelluksen valinta",
       "role": "hub",
       "primaryQueries": [
@@ -11484,7 +11481,7 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/kasvu-ja-kehitys",
-      "title": "Vauvan kasvuseuranta painopersentiileillä",
+      "title": "Vauvan kasvuseuranta ja kasvukäyrä | Feed Flow!",
       "intent": "Kasvu ja kehitys",
       "role": "hub",
       "primaryQueries": [
@@ -11754,8 +11751,8 @@
     },
     {
       "url": "https://tryfeedflow.app/fi/tiekartta",
-      "title": "Uutta Feed Flow'ssa",
-      "intent": "Uutta",
+      "title": "Mitä Feed Flow Baby Tracker tekee",
+      "intent": "Koko sovellus",
       "role": "hub",
       "primaryQueries": [
         "Feed Flow tiekartta",
