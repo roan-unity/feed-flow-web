@@ -315,10 +315,10 @@
  },
  "qa_ui": {
   "topics": "Argomenti",
-  "intro": "Queste sono le domande che ci hanno fatto genitori e professionisti. Quando ne arriva una nuova, rispondiamo prima alla persona e poi la aggiungiamo a questa pagina. Ultimo aggiornamento: {date}.",
+  "intro": "Queste sono le domande che ci hanno fatto genitori e professionisti.",
   "ask_h": "La tua domanda non c'è?",
   "ask_p": "Scrivi a {mail}. Le buone domande finiscono su questa pagina.",
-  "src": "0c4becd501"
+  "src": "badeb0512a"
  },
  "guide_ui": {
   "help_heading": "Quando chiedere aiuto",
@@ -2988,11 +2988,11 @@
  "landing": {
   "pumping-tracker": {
    "slug": "it/tracker-tiralatte",
-   "eyebrow": "Tiralatte, poppate e salute",
+   "eyebrow": "Feed Flow! Diario del bambino",
    "title": "App tiralatte: diario del latte materno | Feed Flow!",
    "description": "App tiralatte per iPhone: cronometra ogni sessione, segna la quantità senza digitare, in totale o per lato, accanto a ogni poppata. Gratis da scaricare.",
    "h1": "Diario del tiralatte, fino all’ultimo ml",
-   "hero": "Ogni goccia, senza digitare. Questo diario del tiralatte cronometra ogni sessione e registra la quantità quando trascini il biberon o tocchi le quantità rapide, in totale o per lato. Vedi quanto hai tirato accanto a quanto ha bevuto il bebè.",
+   "hero": "Avvia il timer, aggiungi la quantità e vedi quanto hai tirato accanto a quanto ha bevuto il bebè.",
    "crumb": "Tiralatte",
    "faq_h": "Domande sul diario del tiralatte",
    "article_h": "",
@@ -3017,7 +3017,7 @@
     },
     {
      "h": "I biberon di latte materno hanno il loro conto alla rovescia",
-     "p": "Quando dai latte estratto nel biberon, il conto alla rovescia dura due ore, finché non lo cambi nelle Impostazioni."
+     "p": "Il conto alla rovescia parte quando inizi il biberon nell’app e mostra quanto resta del tempo che hai impostato."
     }
    ],
    "faqs": [
@@ -3031,19 +3031,11 @@
     },
     {
      "q": "Posso vedere se un lato dà di più?",
-     "a": "Sì, se segni sinistro e destro. Ogni sessione nel Diario mostra entrambi i lati. Il confronto affiancato nelle analisi è gratuito per almeno gli ultimi sette giorni. Se le sessioni sono più vecchie, può servire Premium."
-    },
-    {
-     "q": "Posso segnare sinistro e destro?",
-     "a": "Sì. Attiva sinistro e destro e ogni lato tiene la sua quantità. Oppure segna un numero per tutta la sessione."
-    },
-    {
-     "q": "Posso correggere un’ora o un lato sbagliato?",
-     "a": "Sì. Anche in seguito puoi toccare la sessione per modificarla o eliminarla."
+     "a": "Sì, se segni sinistro e destro. Ogni sessione nel Diario mostra entrambi i lati, e Analisi confronta sinistro e destro nelle tue ultime 14 sessioni. Il confronto è gratuito almeno per gli ultimi sette giorni. Se quelle sessioni sono più vecchie, può servire Premium."
     },
     {
      "q": "Quanto dura il conto alla rovescia del latte estratto?",
-     "a": "Due ore, contate da quando inizi il biberon nell’app, finché non cambi la durata nelle Impostazioni."
+     "a": "Parte da due ore. Puoi cambiarlo nelle Impostazioni, sotto Finestra del biberon."
     }
    ],
    "related": {
@@ -3057,7 +3049,7 @@
     "diario tiralatte",
     "diario latte materno"
    ],
-   "src": "d45bcde9dd"
+   "src": "eb4e67a1a0"
   },
   "newborn-tracker": {
    "slug": "it/neonato-poppate-pannolini-sonno",

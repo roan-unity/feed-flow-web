@@ -315,10 +315,10 @@
  },
  "qa_ui": {
   "topics": "Tópicos",
-  "intro": "Estas são perguntas que pais e profissionais nos fizeram. Quando surge uma pergunta nova, respondemos primeiro à pessoa e depois a adicionamos a esta página. Última atualização: {date}.",
+  "intro": "Estas são perguntas que pais e profissionais nos fizeram.",
   "ask_h": "Sua pergunta não está aqui?",
   "ask_p": "Escreva para {mail}. As boas perguntas acabam nesta página.",
-  "src": "0c4becd501"
+  "src": "badeb0512a"
  },
  "guide_ui": {
   "help_heading": "Quando buscar ajuda",
@@ -2984,11 +2984,11 @@
  "landing": {
   "nursing-tracker": {
    "slug": "pt/registro-de-amamentacao",
-   "eyebrow": "Registro de amamentação, mamadas e saúde",
+   "eyebrow": "Feed Flow! Registro do bebê",
    "title": "Registro de amamentação com cronômetro | Feed Flow",
    "description": "Registro de amamentação para iPhone: cronometre cada mamada com um toque, registre os lados se quiser e pause quando o bebê pausar. Baixe grátis.",
    "h1": "Registro de amamentação com cronômetro de um toque",
-   "hero": "Qual lado e por quanto tempo. Este registro de amamentação cronometra cada mamada com um toque, e você toca em Pausar quando o bebê faz uma pausa. Registre os lados se quiser, ou só a mamada. Os minutos e as mamadas ficam em uma só linha do tempo com o sono e as fraldas.",
+   "hero": "Qual lado e por quanto tempo. Inicie o cronômetro com um toque e veja minutos e mamadas em uma só linha do tempo com o sono e as fraldas.",
    "crumb": "Registro de amamentação",
    "faq_h": "Perguntas sobre o registro de amamentação",
    "article_h": null,
@@ -3021,33 +3021,25 @@
     },
     {
      "h": "Minutos e mamadas, somados",
-     "p": "Os minutos de amamentação e as mamadas de cada dia são somados, divididos em esquerda e direita quando você registra os lados, com o horário de cada mamada em uma só grade."
+     "p": "Veja o total de cada dia, com esquerda e direita quando você registra os lados. Um gráfico mostra o horário de cada mamada."
     }
    ],
    "faqs": [
     {
      "q": "Ele mede quanto leite meu bebê tomou?",
-     "a": "Não. O Feed Flow cronometra a mamada e nunca mede o leite. Minutos continuam sendo minutos. Se um total diário de leite inclui a amamentação, essa parte usa uma quantidade típica para a idade do seu bebê e é marcada como estimativa."
+     "a": "Não. O Feed Flow cronometra a mamada e nunca mede o leite. Se um total diário de leite inclui a amamentação, essa parte usa uma quantidade típica para a idade do seu bebê e é marcada como estimativa."
     },
     {
      "q": "É grátis?",
-     "a": "Registrar é grátis: cada mamada, com lados, pausas e os totais do dia."
+     "a": "Registrar mamadas, sono e fraldas é grátis. Cada mamada guarda os lados, as pausas e os totais do dia. Os seus próprios registros continuam abertos em todos os dias. As análises são grátis pelo menos para os últimos sete dias, e os totais e comparações mais antigos fazem parte do Premium."
     },
     {
      "q": "Meu parceiro pode ver as mamadas?",
-     "a": "Sim. Convide seu parceiro ou sua família para registrar mamadas do mesmo bebê. É grátis."
-    },
-    {
-     "q": "Preciso registrar esquerda e direita?",
-     "a": "Não. Esquerda e direita são opcionais. Cronometre a mamada inteira, ou registre os lados e troque com um toque."
-    },
-    {
-     "q": "O que acontece com o tempo quando eu pauso?",
-     "a": "O tempo em pausa fica de fora. Pause para um arroto, uma fralda ou a campainha e continue de onde parou."
+     "a": "Sim. Convide seu parceiro ou sua família, e todos registram mamadas do mesmo bebê. É grátis. O registro compartilhado fica nos telefones de vocês e no iCloud de quem adicionou o bebê, não nos nossos servidores, e não temos acesso a ele."
     },
     {
      "q": "Posso registrar uma mamada que esqueci de cronometrar?",
-     "a": "Sim. Abra Registro rápido para adicionar uma mamada que já aconteceu, com a hora em que terminou e quanto durou."
+     "a": "Sim. Escolha Registro rápido no menu de registro e depois informe quando a mamada terminou e quanto durou."
     }
    ],
    "related": {
@@ -3065,15 +3057,15 @@
     "controle de mamadas",
     "registro de mamadas do recém-nascido"
    ],
-   "src": "dfc8a6cd11"
+   "src": "843dfcccb8"
   },
   "pumping-tracker": {
    "slug": "pt/registro-de-extracao",
-   "eyebrow": "Registro de extração, mamadas e saúde",
+   "eyebrow": "Feed Flow! Registro do bebê",
    "title": "App de extração de leite: controle do leite materno | Feed Flow!",
    "description": "Registro de extração para iPhone: cronometre cada sessão, registre a quantidade sem digitar, no total ou por lado, e veja ao lado de cada mamada. Baixe grátis.",
    "h1": "Controle de extração para cada sessão e quantidade",
-   "hero": "Cada quantidade, sem digitar. Este registro de extração cronometra cada sessão e registra a quantidade quando você arrasta a mamadeira ou toca em uma quantidade rápida, no total ou por esquerda e direita. Veja o que você extraiu ao lado do que o bebê tomou.",
+   "hero": "Inicie o cronômetro, adicione a quantidade e veja o que você extraiu ao lado do que o bebê tomou.",
    "crumb": "Registro de extração",
    "faq_h": "Perguntas sobre o registro de extração",
    "article_h": null,
@@ -3098,7 +3090,7 @@
     },
     {
      "h": "Mamadeiras de leite extraído têm a própria contagem regressiva",
-     "p": "Quando você dá leite extraído na mamadeira, a contagem regressiva dura duas horas, a menos que você mude nas Configurações."
+     "p": "A contagem regressiva começa quando você inicia a mamadeira no app e mostra quanto resta do tempo que você definiu."
     }
    ],
    "faqs": [
@@ -3112,19 +3104,11 @@
     },
     {
      "q": "Posso ver se um lado rende mais?",
-     "a": "Sim, quando você registra esquerda e direita. Cada sessão no diário mostra os dois lados. A comparação lado a lado nas Análises é grátis para pelo menos os últimos sete dias. Se as sessões forem mais antigas, o Premium pode ser necessário."
-    },
-    {
-     "q": "Posso registrar esquerda e direita?",
-     "a": "Sim. Ative esquerda e direita e cada lado guarda a própria quantidade. Ou registre um só número para a sessão inteira."
-    },
-    {
-     "q": "Posso corrigir uma hora ou um lado errado?",
-     "a": "Sim. Toque na sessão depois para mudar, ou exclua."
+     "a": "Sim, quando você registra esquerda e direita. Cada sessão no diário mostra os dois lados, e Análises compara esquerda e direita nas suas últimas 14 sessões. A comparação é grátis pelo menos para os últimos sete dias. Se essas sessões forem mais antigas, o Premium pode ser necessário."
     },
     {
      "q": "Quanto tempo dura a contagem regressiva do leite extraído?",
-     "a": "Duas horas, contadas a partir de quando você inicia a mamadeira no app, a menos que você mude em Prazo da mamadeira, nas Configurações."
+     "a": "Começa em duas horas. Você pode mudar em Configurações, em Prazo da mamadeira."
     }
    ],
    "related": {
@@ -3142,7 +3126,7 @@
     "registro de bomba de leite",
     "extração esquerda e direita"
    ],
-   "src": "d45bcde9dd"
+   "src": "eb4e67a1a0"
   },
   "formula-feeding": {
    "slug": "pt/alimentacao-com-formula",
@@ -3321,11 +3305,11 @@
   },
   "sleep-tracker": {
    "slug": "pt/registro-de-sono-do-bebe",
-   "eyebrow": "Sono, mamadas e saúde",
+   "eyebrow": "Feed Flow! Registro do bebê",
    "title": "Registro de sono do bebê: sonecas e noites | Feed Flow",
-   "description": "Registro de sono do bebê para iPhone: toque em Iniciar ao deitar o bebê, registre os despertares e veja sonecas e noites ao lado das mamadas. Baixe grátis.",
+   "description": "Registro de sono do bebê para iPhone: toque em Iniciar sono quando ele adormecer, marque cada despertar e veja sonecas e noites ao lado das mamadas.",
    "h1": "Registro de sono do bebê para sonecas e noites",
-   "hero": "O tempo de sono, contado ao vivo. Escolha Sono no menu de registro e toque em Iniciar quando deitar o bebê, e este registro de sono conta o tempo dormindo sob um céu noturno. Um despertar não encerra a noite, e sonecas e noites ficam ao lado de cada mamada.",
+   "hero": "Escolha Sono no menu de registro e toque em Iniciar sono quando o bebê adormecer. A tela mostra há quanto tempo ele está dormindo, e sonecas e noites ficam ao lado de cada mamada.",
    "crumb": "Registro de sono",
    "faq_h": "Perguntas sobre o registro de sono do bebê",
    "article_h": "Mais sobre o registro de sono do bebê",
@@ -3350,15 +3334,15 @@
    "benefits": [
     {
      "h": "Sonecas e noites, separadas",
-     "p": "Você nunca marca um sono como soneca. O Feed Flow separa sonecas de noites pela hora do dia."
+     "p": "Você não precisa marcar um sono como soneca. O Feed Flow separa sonecas de noites pela hora do dia."
     },
     {
      "h": "Uma noite com despertares continua sendo uma noite",
-     "p": "Toque em Acordou quando o bebê acordar e em Voltou a dormir quando ele se acalmar, quantas vezes a noite precisar, no modo Rápido ou Sessão. Continua sendo um só sono até você tocar em Encerrar noite."
+     "p": "Deslize até Acordou quando o bebê acordar e até Voltou a dormir quando ele se acalmar, quantas vezes a noite precisar. Deslize até Encerrar noite quando a noite acabar. Esqueceu de encerrar a noite? Você pode corrigir o horário depois."
     },
     {
      "h": "O sono de hoje, em números",
-     "p": "Hoje mostra as horas dormidas, o trecho mais longo e a noite passada em uma barra do dia, ao lado das mamadas."
+     "p": "Hoje mostra as horas dormidas, o trecho mais longo e a noite passada desenhada em uma linha ao longo do dia."
     }
    ],
    "faqs": [
@@ -3368,23 +3352,23 @@
     },
     {
      "q": "Os dois pais podem encerrar um sono?",
-     "a": "Sim. Com o compartilhamento familiar, o outro pai ou mãe vê o sono em andamento no próprio celular e pode tocar em Acordou ou Encerrar noite."
+     "a": "Sim. Com o compartilhamento familiar, o outro pai ou mãe vê o sono em andamento no próprio celular e pode marcar um despertar ou encerrar a noite."
     },
     {
      "q": "Esqueci de iniciar. Posso adicionar depois?",
-     "a": "Sim. Adicione um sono passado com a hora de início e a de acordar, e toque em um sono depois para mudar."
+     "a": "Sim. Adicione um sono passado com a hora de início e a de acordar. Toque em um sono para mudar. Quem você convida pode alterar, por 48 horas, os que registrou."
     },
     {
-     "q": "Como ele diferencia uma soneca de uma noite?",
-     "a": "Você nunca marca um sono como soneca. O Feed Flow separa sonecas de noites pela hora do dia."
+     "q": "E se eu esquecer de encerrar a noite?",
+     "a": "Se você marcou o último despertar, o app encerra a noite ali, depois de passados 90 minutos e nunca antes das 6h. Se não marcou, o sono continua correndo até você encerrar."
     },
     {
-     "q": "E se meu bebê acordar durante a noite?",
-     "a": "Toque em Acordou quando o bebê acordar e em Voltou a dormir quando ele se acalmar. Continua sendo uma noite até você tocar em Encerrar noite."
+     "q": "Até quando posso voltar no histórico?",
+     "a": "Os seus próprios registros continuam abertos em todos os dias. As análises são grátis pelo menos para os últimos sete dias, e os totais e comparações mais antigos fazem parte do Premium. A visão semanal de noites e sonecas também faz parte do Premium."
     },
     {
      "q": "Posso ver quanto tempo meu bebê leva para pegar no sono?",
-     "a": "Sim. Escolha Sessão em Configurações, Sono. Iniciar começa quando você deita o bebê, e Adormeceu marca quando ele pega no sono."
+     "a": "Sim. Normalmente o app conta a partir de quando o bebê adormece. Para contar a partir de quando você o deita, vá em Configurações, depois Sono, e escolha Sessão. Depois marque Adormeceu quando o bebê pegar no sono."
     }
    ],
    "related": {
@@ -3393,8 +3377,8 @@
     "/baby-health": "Saúde do bebê"
    },
    "article": {
-    "h": "Os botões, de noite e de dia",
-    "html": "<p>Escolha Sono no menu de registro e toque em <strong>Iniciar</strong> quando deitar o bebê. Enquanto ele dorme, você vê dois botões: <strong>Acordou</strong> e <strong>Encerrar noite</strong>, ou <strong>Encerrar soneca</strong> durante o dia. Acordou mantém o sono aberto, então, quando o bebê se acalmar, você toca em <strong>Voltou a dormir</strong> e continua sendo uma só noite.</p><p>Quer ver quanto tempo levou para pegar no sono? Escolha <strong>Sessão</strong> em Configurações, Sono. Iniciar começa quando você deita o bebê, e <strong>Adormeceu</strong> marca quando ele pega no sono. Rápido é o padrão.</p>",
+    "h": "Deslize para encerrar um sono",
+    "html": "<p>No app, encerrar um sono exige deslizar, assim um toque sem querer não consegue encerrar a noite. Na Tela de Bloqueio, você toca em Encerrar e toca de novo para confirmar.</p>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
@@ -3410,15 +3394,15 @@
     "app de sono do bebê para iPhone",
     "registro de sonecas e mamadas"
    ],
-   "src": "dc12e5cda8"
+   "src": "0b6315c40c"
   },
   "diaper-tracker": {
    "slug": "pt/controle-de-fraldas",
-   "eyebrow": "Fraldas, mamadas e saúde",
+   "eyebrow": "Feed Flow! Registro do bebê",
    "title": "Controle de fraldas: molhada ou suja em um toque | Feed Flow",
    "description": "Controle de fraldas do bebê para iPhone: registre molhada, suja, as duas ou seca em um toque, com cor, consistência ou foto se quiser, e veja a semana.",
    "h1": "Controle de fraldas do bebê: molhada ou suja, um toque",
-   "hero": "Fraldas em um toque. Molhada, suja, as duas ou seca, e quando um cocô parece diferente, toque em Mais opções para adicionar a cor, a consistência ou uma foto. A contagem da semana está lá quando você quiser.",
+   "hero": "Toque em molhada, suja, ambos ou seca e está salvo. Quando o cocô estiver diferente, toque em Mais opções para adicionar cor, consistência ou uma foto.",
    "crumb": "Controle de fraldas",
    "faq_h": "Perguntas sobre o controle de fraldas do bebê",
    "article_h": "Mais sobre o controle de fraldas do bebê",
@@ -3442,38 +3426,34 @@
    ],
    "benefits": [
     {
-     "h": "Pronto em um toque",
-     "p": "Abra o menu, toque em Fralda, toque no que você encontrou."
+     "h": "Salvo assim que você toca",
+     "p": "Abra Fralda e toque no que encontrou. Se a fralda do bebê estava seca quando você conferiu, registre isso também."
     },
     {
      "h": "Cor e consistência, quando você quiser",
-     "p": "Toque em Mais opções para cor, consistência, quantidade, o que mais você notou e uma foto. Tudo isso é opcional."
+     "p": "Em Mais opções há cor, consistência, quantidade, o que mais você notou e uma foto. Tudo é opcional."
     },
     {
      "h": "A semana de relance",
-     "p": "Bebê, Saúde mostra a contagem de hoje e dos últimos 7 dias. O gráfico de fraldas molhadas e sujas por dia faz parte do Premium."
+     "p": "Em Bebê, depois Saúde, você vê quantas foram molhadas e quantas sujas, hoje e nos últimos 7 dias. O gráfico dia a dia faz parte do Premium."
     }
    ],
    "faqs": [
     {
-     "q": "O que posso registrar além de molhada e suja?",
-     "a": "Verificações de fralda seca, a cor do xixi e do cocô, a consistência, a quantidade, coisas que você notou, como uma assadura ou um vazamento, fotos e uma nota. Tudo isso é opcional; um toque basta. Uma foto fica no celular em que foi tirada, enquanto a fralda é sincronizada com todos com quem você compartilha o bebê."
+     "q": "O que posso registrar além de xixi e cocô?",
+     "a": "Cor e consistência, quantidade e coisas que você notou, como uma assadura ou um vazamento, com uma foto ou uma anotação. A foto fica no telefone que a tirou. O restante do registro sincroniza com todas as pessoas com quem você compartilha o bebê."
     },
     {
-     "q": "Ele me avisa se algo está errado?",
-     "a": "Não. Ele mostra os seus próprios registros e nunca julga uma fralda. Para algumas cores, aparece uma frase curta e tranquila enquanto você registra, sugerindo mostrar ao seu pediatra. A fonte, a Academia Americana de Pediatria, está a um toque."
+     "q": "Ele me avisa se houver algo errado?",
+     "a": "Não. Ele mostra os seus registros e nunca julga uma fralda. Para algumas cores, ou se você marcar sangue, uma frase curta sugere mostrar ao pediatra. A fonte, a Academia Americana de Pediatria, está a um toque."
     },
     {
      "q": "Meu parceiro também pode registrar fraldas?",
-     "a": "Sim. Com o compartilhamento familiar, uma fralda registrada em um celular aparece no outro."
+     "a": "Pode. Com o compartilhamento em família, uma fralda registrada em um telefone aparece no outro."
     },
     {
-     "q": "Posso registrar uma fralda seca?",
-     "a": "Sim. Toque em Seca na mesma janela de Molhada, Suja e Ambos."
-    },
-    {
-     "q": "Onde vejo a semana?",
-     "a": "Em Bebê, Saúde. Mostra hoje e os últimos 7 dias em contagens. O gráfico dia a dia faz parte do Premium."
+     "q": "Até quando posso voltar no histórico?",
+     "a": "Os seus próprios registros continuam abertos em todos os dias. As análises são grátis pelo menos para os últimos sete dias, e os totais e comparações mais antigos fazem parte do Premium. O gráfico dia a dia também faz parte do Premium."
     }
    ],
    "related": {
@@ -3483,7 +3463,7 @@
    },
    "article": {
     "h": "Onde as fraldas aparecem",
-    "html": "<ul><li><strong>Hoje:</strong> a contagem de molhadas e sujas e a hora da última troca.</li><li><strong>Linha do tempo:</strong> cada troca do dia, ao lado das mamadas e dos sonos.</li><li><strong>Bebê, Saúde:</strong> hoje e os últimos 7 dias em contagens.</li></ul>",
+    "html": "<ul><li><strong>Hoje:</strong> a contagem de molhadas e sujas e a hora da última troca.</li><li><strong>Linha do tempo:</strong> cada troca do dia, ao lado das mamadas e dos sonos.</li></ul>",
     "disclaimer": {
      "h": "Um registro, não um conselho médico",
      "p": "O Feed Flow não faz diagnósticos, não recomenda doses de medicamentos e não substitui seu pediatra, uma enfermeira ou uma consultora de amamentação."
@@ -3499,7 +3479,7 @@
     "registrar fraldas no iPhone",
     "contador de trocas de fralda"
    ],
-   "src": "937a25436a"
+   "src": "471629585d"
   },
   "growth-development": {
    "slug": "pt/crescimento-desenvolvimento",

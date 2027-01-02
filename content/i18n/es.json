@@ -315,10 +315,10 @@
  },
  "qa_ui": {
   "topics": "Temas",
-  "intro": "Estas son preguntas que nos han hecho mamás, papás y profesionales. Cuando surge una pregunta nueva, primero le respondemos a la persona y después la agregamos a esta página. Última actualización: {date}.",
+  "intro": "Estas son preguntas que nos han hecho mamás, papás y profesionales.",
   "ask_h": "¿Tu pregunta no está aquí?",
   "ask_p": "Escribe a {mail}. Las buenas preguntas terminan en esta página.",
-  "src": "0c4becd501"
+  "src": "badeb0512a"
  },
  "guide_ui": {
   "help_heading": "Cuándo pedir ayuda",
@@ -2684,11 +2684,11 @@
  "landing": {
   "nursing-tracker": {
    "slug": "es/registro-de-lactancia",
-   "eyebrow": "Registro de lactancia, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro de lactancia para bebé con cronómetro | Feed Flow",
    "description": "Registro de lactancia para iPhone: cronometra cada toma con un toque, registra izquierdo y derecho si quieres y pausa cuando tu bebé pausa. Descarga gratis.",
    "h1": "Registro de lactancia con cronómetro de un toque",
-   "hero": "De qué lado y por cuánto tiempo. Este registro de lactancia cronometra cada toma con un toque, y tú tocas Pausar cuando tu bebé hace una pausa. Registra izquierdo y derecho si quieres, o solo la toma. Los minutos y las tomas quedan en una sola cronología con el sueño y los pañales.",
+   "hero": "De qué lado y por cuánto tiempo. Inicia el cronómetro con un toque y mira los minutos y las tomas en una sola cronología con el sueño y los pañales.",
    "crumb": "Registro de lactancia",
    "faq_h": "Preguntas sobre el registro de lactancia",
    "article_h": null,
@@ -2721,33 +2721,25 @@
     },
     {
      "h": "Minutos y tomas, sumados",
-     "p": "Los minutos de lactancia y las tomas de cada día se suman, divididos en izquierdo y derecho cuando registras los lados, con la hora de cada toma en una sola cuadrícula."
+     "p": "Mira el total de cada día, con izquierdo y derecho cuando registras los lados. Una gráfica muestra la hora del día de cada toma."
     }
    ],
    "faqs": [
     {
      "q": "¿Mide cuánta leche tomó mi bebé?",
-     "a": "No. Feed Flow cronometra la toma y nunca mide la leche. Los minutos siguen siendo minutos. Si un total diario de leche incluye la lactancia, esa parte usa una cantidad típica para la edad de tu bebé y se marca como estimación."
+     "a": "No. Feed Flow cronometra la toma y nunca mide la leche. Si un total diario de leche incluye la lactancia, esa parte usa una cantidad típica para la edad de tu bebé y se marca como estimación."
     },
     {
      "q": "¿Es gratis?",
-     "a": "Registrar es gratis: cada toma, con lados, pausas y los totales del día."
+     "a": "Registrar tomas, sueño y pañales es gratis. Cada toma conserva sus lados, sus pausas y los totales del día. Tus propios registros siguen abiertos en todos los días. Los análisis son gratis al menos para los últimos siete días, y los totales y comparaciones más antiguos forman parte de Premium."
     },
     {
      "q": "¿Mi pareja puede ver las tomas?",
-     "a": "Sí. Invita a tu pareja o a tu familia a registrar tomas del mismo bebé. Es gratis."
-    },
-    {
-     "q": "¿Tengo que registrar izquierdo y derecho?",
-     "a": "No. Izquierdo y derecho son opcionales. Cronometra la toma completa, o registra los lados y cámbialos con un toque."
-    },
-    {
-     "q": "¿Qué pasa con el tiempo cuando pauso?",
-     "a": "El tiempo en pausa no se cuenta. Pausa para un eructo, un pañal o el timbre, y retoma donde lo dejaste."
+     "a": "Sí. Invita a tu pareja o a tu familia, y todos registran tomas del mismo bebé. Es gratis. El registro compartido vive en sus teléfonos y en el iCloud de la persona que agregó al bebé, no en nuestros servidores, y no tenemos acceso a él."
     },
     {
      "q": "¿Puedo registrar una toma que olvidé cronometrar?",
-     "a": "Sí. Abre Registro rápido para añadir una toma que ya pasó, con la hora en que terminó y cuánto duró."
+     "a": "Sí. Elige Registro rápido en el menú de registro y luego indica cuándo terminó la toma y cuánto duró."
     }
    ],
    "related": {
@@ -2765,15 +2757,15 @@
     "registro de tomas del recién nacido"
    ],
    "family_alt": "Una madre con su bebé sonriente en brazos, sentados en un sillón",
-   "src": "dfc8a6cd11"
+   "src": "843dfcccb8"
   },
   "pumping-tracker": {
    "slug": "es/registro-de-extraccion",
-   "eyebrow": "Registro de extracción, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro de sacaleches: cada extracción | Feed Flow!",
    "description": "Registro de extracción para iPhone: cronometra cada sesión, registra la cantidad sin escribir, en total o por lado, y mírala junto a cada toma. Descarga gratis.",
    "h1": "Registro de cada extracción de leche",
-   "hero": "Cada cantidad, sin escribir. Este registro de extracción cronometra cada sesión y registra la cantidad cuando arrastras el biberón o tocas una cantidad rápida, en total o por izquierdo y derecho. Mira lo que extrajiste junto a lo que bebió tu bebé.",
+   "hero": "Inicia el cronómetro, añade la cantidad y mira lo que extrajiste junto a lo que bebió tu bebé.",
    "crumb": "Registro de extracción",
    "faq_h": "Preguntas sobre el registro de extracción",
    "article_h": null,
@@ -2798,7 +2790,7 @@
     },
     {
      "h": "Los biberones de leche extraída tienen su propia cuenta atrás",
-     "p": "Cuando das leche extraída en biberón, su cuenta atrás corre dos horas, a menos que lo cambies en Ajustes."
+     "p": "La cuenta atrás empieza cuando empiezas el biberón en la app y muestra cuánto queda del tiempo que fijaste."
     }
    ],
    "faqs": [
@@ -2812,19 +2804,11 @@
     },
     {
      "q": "¿Puedo ver si un lado da más?",
-     "a": "Sí, cuando registras izquierdo y derecho. Cada sesión del diario muestra ambos lados. La comparación lado a lado en Tendencias es gratis para al menos los últimos siete días. Si las sesiones son más antiguas, puede hacer falta Premium."
-    },
-    {
-     "q": "¿Puedo registrar izquierdo y derecho?",
-     "a": "Sí. Activa izquierdo y derecho y cada lado guarda su propia cantidad. O registra un solo número para toda la sesión."
-    },
-    {
-     "q": "¿Puedo corregir una hora o un lado equivocado?",
-     "a": "Sí. Toca la sesión después para cambiarla, o bórrala."
+     "a": "Sí, cuando registras izquierdo y derecho. Cada sesión del diario muestra ambos lados, y Análisis compara izquierdo y derecho en tus últimas 14 sesiones. La comparación es gratis al menos para los últimos siete días. Si esas sesiones son más antiguas, puede hacer falta Premium."
     },
     {
      "q": "¿Cuánto dura la cuenta atrás de la leche extraída?",
-     "a": "Dos horas, contadas desde que empiezas el biberón en la app, a menos que lo cambies en Ajustes, en Margen del biberón."
+     "a": "Empieza en dos horas. Puedes cambiarla en Ajustes, en Margen del biberón."
     }
    ],
    "related": {
@@ -2842,7 +2826,7 @@
     "app de extracción de leche materna"
    ],
    "family_alt": "Una madre con su bebé sonriente en brazos, sentados en un sillón",
-   "src": "d45bcde9dd"
+   "src": "eb4e67a1a0"
   },
   "formula-feeding": {
    "slug": "es/alimentacion-con-formula",
@@ -3021,11 +3005,11 @@
   },
   "sleep-tracker": {
    "slug": "es/sueno-del-bebe",
-   "eyebrow": "Sueño, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro del sueño del bebé: siestas y noches | Feed Flow",
-   "description": "Registro del sueño del bebé para iPhone: toca Empezar al acostarlo, registra los despertares y mira siestas y noches junto a cada toma. Descarga gratis.",
+   "description": "Registro del sueño del bebé para iPhone: toca Empezar el sueño cuando se duerma, marca cada despertar y mira siestas y noches junto a cada toma.",
    "h1": "Registro del sueño del bebé para siestas y noches",
-   "hero": "El tiempo dormido, contado en vivo. Elige Sueño en el menú de registro y toca Empezar cuando acuestes a tu bebé, y este registro cuenta el tiempo dormido bajo un cielo nocturno. Un despertar no termina la noche, y las siestas y las noches quedan junto a cada toma.",
+   "hero": "Elige Sueño en el menú de registro y toca Empezar el sueño cuando tu bebé se duerma. La pantalla muestra cuánto lleva dormido, y las siestas y las noches quedan junto a cada toma.",
    "crumb": "Registro del sueño",
    "faq_h": "Preguntas sobre el registro del sueño del bebé",
    "article_h": "Más sobre el registro del sueño del bebé",
@@ -3050,15 +3034,15 @@
    "benefits": [
     {
      "h": "Siestas y noches, distinguidas",
-     "p": "Nunca marcas un sueño como siesta. Feed Flow separa las siestas de las noches por la hora del día."
+     "p": "No tienes que marcar un sueño como siesta. Feed Flow separa las siestas de las noches por la hora del día."
     },
     {
      "h": "Una noche con despertares sigue siendo una noche",
-     "p": "Toca Se despertó cuando tu bebé despierte y Se durmió de nuevo cuando se calme, las veces que la noche lo pida, en modo Rápido o Sesión. Sigue siendo un solo sueño hasta que toques Terminar noche."
+     "p": "Desliza hasta Se despertó cuando tu bebé despierte y hasta Se durmió de nuevo cuando se calme, las veces que la noche lo pida. Desliza hasta Terminar noche cuando la noche acabe. ¿Olvidaste terminar la noche? Puedes corregir la hora después."
     },
     {
      "h": "El sueño de hoy, en números",
-     "p": "Hoy muestra las horas dormidas, el tramo más largo y la última noche en una barra del día, junto a las tomas."
+     "p": "Hoy muestra las horas dormidas, el tramo más largo y la última noche dibujada en una línea a lo largo del día."
     }
    ],
    "faqs": [
@@ -3068,23 +3052,23 @@
     },
     {
      "q": "¿Los dos padres pueden terminar un sueño?",
-     "a": "Sí. Con el uso compartido en familia, tu pareja ve el sueño en curso en su teléfono y puede tocar Se despertó o Terminar noche."
+     "a": "Sí. Con el uso compartido en familia, tu pareja ve el sueño en curso en su teléfono y puede marcar un despertar o terminar la noche."
     },
     {
      "q": "Olvidé iniciarlo. ¿Puedo añadirlo después?",
-     "a": "Sí. Añade un sueño pasado con su hora de inicio y de despertar, y toca un sueño después para cambiarlo."
+     "a": "Sí. Añade un sueño pasado con su hora de inicio y de despertar. Toca un sueño para cambiarlo. Las personas que invitas pueden cambiar durante 48 horas los que ellas registraron."
     },
     {
-     "q": "¿Cómo distingue una siesta de una noche?",
-     "a": "Nunca marcas un sueño como siesta. Feed Flow separa las siestas de las noches por la hora del día."
+     "q": "¿Qué pasa si olvido terminar la noche?",
+     "a": "Si marcaste el último despertar, la app termina la noche ahí, cuando han pasado 90 minutos y nunca antes de las 6 a. m. Si no lo marcaste, el sueño sigue corriendo hasta que lo termines."
     },
     {
-     "q": "¿Y si mi bebé se despierta durante la noche?",
-     "a": "Toca Se despertó cuando tu bebé despierte y Se durmió de nuevo cuando se calme. Sigue siendo una sola noche hasta que toques Terminar noche."
+     "q": "¿Hasta cuándo puedo ver hacia atrás?",
+     "a": "Tus propios registros siguen abiertos en todos los días. Los análisis son gratis al menos para los últimos siete días, y los totales y comparaciones más antiguos forman parte de Premium. La vista semanal de noches y siestas también es parte de Premium."
     },
     {
      "q": "¿Puedo ver cuánto tarda mi bebé en dormirse?",
-     "a": "Sí. Elige Sesión en Ajustes, Sueño. Así, Empezar marca cuándo acuestas a tu bebé, y Se durmió marca cuándo se queda dormido."
+     "a": "Sí. Normalmente la app cuenta desde que tu bebé se duerme. Para contar desde que lo acuestas, ve a Ajustes, luego Sueño, y elige Sesión. Después marca Se durmió cuando tu bebé se quede dormido."
     }
    ],
    "related": {
@@ -3093,8 +3077,8 @@
     "/baby-health": "Salud del bebé"
    },
    "article": {
-    "h": "Los botones, de noche y de día",
-    "html": "<p>Elige Sueño en el menú de registro y toca <strong>Empezar</strong> cuando acuestes a tu bebé. Mientras duerme ves dos botones: <strong>Se despertó</strong> y <strong>Terminar noche</strong>, o <strong>Terminar siesta</strong> de día. Se despertó mantiene el sueño abierto, así que cuando tu bebé se calma tocas <strong>Se durmió de nuevo</strong> y sigue siendo una sola noche.</p><p>¿Quieres ver cuánto tardó en dormirse? Elige <strong>Sesión</strong> en Ajustes, Sueño. Así, Empezar marca cuándo acuestas a tu bebé, y <strong>Se durmió</strong> marca cuándo se queda dormido. Rápido es el modo predeterminado.</p>",
+    "h": "Desliza para terminar un sueño",
+    "html": "<p>En la app, para terminar un sueño hay que deslizar, así un toque sin querer no puede terminar la noche. En la pantalla de bloqueo, tocas Terminar y vuelves a tocar para confirmar.</p>",
     "disclaimer": {
      "h": "Un registro, no consejo médico",
      "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
@@ -3110,15 +3094,15 @@
     "app de sueño del bebé para iPhone"
    ],
    "family_alt": "Un padre con su bebé en brazos junto a una ventana",
-   "src": "dc12e5cda8"
+   "src": "0b6315c40c"
   },
   "diaper-tracker": {
    "slug": "es/registro-de-panales",
-   "eyebrow": "Pañales, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro de pañales: mojado o sucio en un toque | Feed Flow",
    "description": "Registro de pañales para iPhone: mojado, sucio, ambos o seco en un toque, con color, consistencia o foto si quieres, y conteos de la semana. Descarga gratis.",
    "h1": "Registro de pañales: mojado o sucio, en un toque",
-   "hero": "Pañales en un toque. Mojado, sucio, ambos o seco, y cuando una caca se ve distinta, toca Más opciones para añadir el color, la consistencia o una foto. Los conteos de la semana están ahí cuando los quieras.",
+   "hero": "Toca mojado, sucio, ambos o seco y queda guardado. Cuando una caca se ve distinta, toca Más opciones para añadir el color, la consistencia o una foto.",
    "crumb": "Registro de pañales",
    "faq_h": "Preguntas sobre el registro de pañales",
    "article_h": "Más sobre el registro de pañales",
@@ -3142,38 +3126,34 @@
    ],
    "benefits": [
     {
-     "h": "Listo en un toque",
-     "p": "Abre el menú, toca Pañal, toca lo que encontraste."
+     "h": "Guardado en cuanto tocas",
+     "p": "Abre Pañal y toca lo que encontraste. Si el pañal de tu bebé estaba seco al revisarlo, regístralo también."
     },
     {
      "h": "Color y consistencia, cuando quieras",
-     "p": "Toca Más opciones para el color, la consistencia, la cantidad, qué más notaste y una foto. Todo es opcional."
+     "p": "En Más opciones están el color, la consistencia, la cantidad, qué más notaste y una foto. Todo es opcional."
     },
     {
      "h": "La semana de un vistazo",
-     "p": "Bebé, Salud muestra los conteos de hoy y de los últimos 7 días. La gráfica de pañales mojados y sucios por día es parte de Premium."
+     "p": "En Bebé, luego Salud, ves cuántos fueron mojados y cuántos sucios, hoy y en los últimos 7 días. La gráfica día por día es parte de Premium."
     }
    ],
    "faqs": [
     {
      "q": "¿Qué puedo registrar además de mojado y sucio?",
-     "a": "Revisiones de pañal seco, el color de la pipí y la caca, la consistencia, la cantidad, cosas que notaste, como una irritación o una fuga, fotos y una nota. Todo es opcional; un toque basta. Una foto se queda en el teléfono que la tomó, mientras que el pañal se sincroniza con todas las personas con quienes compartes al bebé."
+     "a": "El color y la consistencia, cuánto y las cosas que notaste, como una irritación o una fuga, con una foto o una nota. Una foto se queda en el teléfono que la tomó. El resto del registro se sincroniza con todas las personas con quienes compartes al bebé."
     },
     {
      "q": "¿Me avisa si algo anda mal?",
-     "a": "No. Muestra tus propios registros y nunca juzga un pañal. Con unos pocos colores, aparece un mensaje breve y tranquilo mientras lo registras, que sugiere mostrárselo a tu pediatra. Su fuente, la Academia Estadounidense de Pediatría, está a un toque."
+     "a": "No. Muestra tus propios registros y nunca juzga un pañal. Con unos pocos colores, o si marcas sangre, un mensaje breve sugiere mostrárselo a tu pediatra. Su fuente, la Academia Estadounidense de Pediatría, está a un toque."
     },
     {
      "q": "¿Mi pareja también puede registrar pañales?",
      "a": "Sí. Con el uso compartido en familia, un pañal registrado en un teléfono aparece en el otro."
     },
     {
-     "q": "¿Puedo registrar un pañal seco?",
-     "a": "Sí. Toca Seco en la misma hoja que Mojado, Sucio y Ambos."
-    },
-    {
-     "q": "¿Dónde veo la semana?",
-     "a": "En Bebé, Salud. Muestra hoy y los últimos 7 días como conteos. La gráfica día por día es parte de Premium."
+     "q": "¿Hasta cuándo puedo ver hacia atrás?",
+     "a": "Tus propios registros siguen abiertos en todos los días. Los análisis son gratis al menos para los últimos siete días, y los totales y comparaciones más antiguos forman parte de Premium. La gráfica día por día también es parte de Premium."
     }
    ],
    "related": {
@@ -3183,7 +3163,7 @@
    },
    "article": {
     "h": "Dónde aparecen los pañales",
-    "html": "<ul><li><strong>Hoy:</strong> los conteos de mojados y sucios, y la hora del último cambio.</li><li><strong>Cronología:</strong> cada cambio del día, junto a las tomas y los sueños.</li><li><strong>Bebé, Salud:</strong> hoy y los últimos 7 días como conteos.</li></ul>",
+    "html": "<ul><li><strong>Hoy:</strong> los conteos de mojados y sucios, y la hora del último cambio.</li><li><strong>Cronología:</strong> cada cambio del día, junto a las tomas y los sueños.</li></ul>",
     "disclaimer": {
      "h": "Un registro, no consejo médico",
      "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
@@ -3199,7 +3179,7 @@
     "app de pañales para recién nacido"
    ],
    "family_alt": "Un padre con su bebé en brazos junto a una ventana",
-   "src": "937a25436a"
+   "src": "471629585d"
   },
   "growth-development": {
    "slug": "es/crecimiento-y-desarrollo",
