@@ -148,6 +148,7 @@ def _items(lang, by_slug, qa):
         if set(tr["related"]) != set(english_links):
             sys.exit(f"i18n[{lang}]: page '{en_slug}' related links differ from the English ones: {sorted(set(tr['related']) ^ set(english_links))}")
         item = {key: tr[key] for key in ("slug", "title", "description", "eyebrow", "h1", "intro", "alt")}
+        item.update({key: tr[key] for key in ("meta", "tiers") if key in tr})  # per-page badge and closing line
         item.update(translation_of=en_slug, faqs=tr["faqs"], related=[[link, tr["related"][link]] for link in english_links],
                     queries=tr.get("queries", []), nav=tr.get("nav"), _body=tr["body"].strip())
         for extra in ("image", "srcset", "active", "hero_alt", "citations", "og_alt"):
@@ -221,6 +222,7 @@ def build(lang, pages_en):
         if item.get("nav"):
             conf["footer_map"]["/" + original["slug"]] = ("/" + item["slug"], item["nav"])
         queries[item["slug"]] = item.get("queries", [])
+        page.update({key: item[key] for key in ("meta", "tiers") if key in item})
         pages.append(page)
     return pages, queries, url_map
 

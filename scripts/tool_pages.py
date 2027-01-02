@@ -8,6 +8,7 @@ the table under it and the script's data are all built from that file, so they c
 from html import escape
 from pathlib import Path
 import json
+import re
 
 from qr import svg as qr_svg
 
@@ -16,6 +17,8 @@ SITE = "https://tryfeedflow.app"
 APP_STORE = "https://apps.apple.com/app/apple-store/id6782075454?pt=126898045&ct={ct}&mt=8"
 DATE = "2026-11-29"
 DATA = json.loads((HERE / "tools" / "milk-times.json").read_text(encoding="utf-8"))
+for _r in DATA["rows"]:  # Spanish pages print metric units only: "77°F (25°C)" becomes "25 °C"
+    _r["label"]["es"] = re.sub(r"-?\d+(?: y -?\d+)?°F \((-?\d+(?: y -?\d+)?)°C\)", r"\1 °C", _r["label"]["es"])
 EN_SLUG, ES_SLUG = "tools/milk-timer", "es/herramientas/cuanto-dura-la-leche"
 
 
@@ -29,7 +32,14 @@ _QR_CACHE = {}
 def qr_block(ct, lang="en"):
     """A small static QR code for the App Store link tagged ct, shown only at 900 px and wider (site.css)."""
     label, caption = {"es": ("Código QR de Feed Flow en la App Store", "Escanea con tu iPhone"),
-                      "fr": ("Code QR de Feed Flow dans l'App Store", "Scannez avec votre iPhone")}.get(lang, ("QR code for Feed Flow on the App Store", "Scan with your iPhone"))
+                      "fr": ("Code QR de Feed Flow dans l'App Store", "Scannez avec votre iPhone"),
+                      "da": ("QR-kode til Feed Flow i App Store", "Scan med din iPhone"), "nb": ("QR-kode til Feed Flow i App Store", "Skann med iPhonen"),
+                      "sv": ("QR-kod till Feed Flow i App Store", "Skanna med din iPhone"), "fi": ("Feed Flow'n QR-koodi App Storeen", "Skannaa iPhonella"),
+                      "it": ("Codice QR di Feed Flow sull'App Store", "Inquadralo con il tuo iPhone"),
+                      "pt": ("QR code do Feed Flow na App Store", "Escaneie com seu iPhone"),
+                      "de": ("QR-Code für Feed Flow im App Store", "Mit dem iPhone scannen"),
+                      "nl": ("QR-code voor Feed Flow in de App Store", "Scan met je iPhone"),
+                      "pl": ("Kod QR do Feed Flow w App Store", "Zeskanuj iPhonem")}.get(lang.split("-")[0], ("QR code for Feed Flow on the App Store", "Scan with your iPhone"))
     if (ct, lang) not in _QR_CACHE:
         _QR_CACHE[(ct, lang)] = qr_svg(store(ct), label)
     return f'<div class="store-qr">{_QR_CACHE[(ct, lang)]}<p>{caption}</p></div>'
@@ -108,7 +118,7 @@ COPY = {
     "es": {
         "q1": "¿Qué es?", "q2": "¿Dónde está?", "q3": "¿Cuándo?", "pick_first": "Primero elige qué es.", "now": "Ahora", "or_at": "o a las",
         "region": "Mostrar los tiempos de", "resp": "Estos son los tiempos que publica la autoridad nombrada. Compruébalos en la fuente y con tu profesional de salud. Tu habitación, tu refrigerador y tu bebé pueden ser distintos.",
-        "app": "Esta página no te avisa y no guarda nada. Feed Flow empieza esta cuenta regresiva por sí sola cuando preparas un biberón, y la muestra en la pantalla bloqueada.",
+        "app": "Esta página no te avisa y no guarda nada. Feed Flow empieza esta cuenta atrás por sí sola cuando preparas un biberón, y la muestra en la pantalla bloqueada.",
         "download": "Descargar en la App Store",
         "guides": [("/es/guias/cuanto-dura-la-leche-materna", "Guía completa: cuánto dura la leche materna"), ("/guides/formula-safety", "Guía completa: preparar y guardar la fórmula (en inglés)")],
         "noscript": "Esta herramienta necesita JavaScript. Todos los tiempos que usa están en la tabla de abajo.",
@@ -227,10 +237,10 @@ FAQS = {
         ("Does this page save my times or remind me?", "No. If you want a countdown you can see without opening anything, start the bottle in Feed Flow and it shows on your Lock Screen."),
     ],
     "es": [
-        ("¿Cuánto tiempo puede estar fuera la leche materna?", "Según los CDC, la leche materna recién extraída puede estar a temperatura ambiente, a 77°F (25°C) o menos, hasta 4 horas. La página del NHS no da un tiempo a temperatura ambiente."),
+        ("¿Cuánto tiempo puede estar fuera la leche materna?", "Según los CDC, la leche materna recién extraída puede estar a temperatura ambiente, a 25 °C o menos, hasta 4 horas. La página del NHS no da un tiempo a temperatura ambiente."),
         ("¿Cuánto dura un biberón del que el bebé ya tomó?", "Para la leche materna, los CDC dicen que uses lo que sobra en 2 horas, y el NHS dice que en 1 hora. Para la fórmula, los CDC dicen que uses el biberón en 1 hora desde que empieza la toma y tires lo que sobre."),
         ("¿Cuánto dura la leche materna descongelada en el refrigerador?", "Los CDC dicen que la uses en 24 horas, contando desde que está descongelada por completo. El NHS dice que uses la leche descongelada de inmediato."),
-        ("¿Esta página guarda mis horas o me avisa?", "No. Lo que eliges se queda en tu teléfono y no se guarda nada. La página no pone recordatorios. Feed Flow empieza una cuenta regresiva cuando preparas un biberón y la muestra en la pantalla bloqueada."),
+        ("¿Esta página guarda mis horas o me avisa?", "No. Lo que eliges se queda en tu teléfono y no se guarda nada. La página no pone recordatorios. Feed Flow empieza una cuenta atrás cuando preparas un biberón y la muestra en la pantalla bloqueada."),
     ],
 }
 
@@ -256,7 +266,7 @@ TOOLS = [
         "description": "En tres toques ves hasta qué hora usar la leche materna o la fórmula, según las recomendaciones oficiales de salud, con el enlace a cada fuente.",
         "eyebrow": "Cuánto dura la leche", "h1": "¿Cuánto dura esta leche?",
         "intro": "En tres toques obtienes una hora o fecha límite según las recomendaciones oficiales, con el enlace a la página de donde sale.",
-        **_IMAGE, "alt": "La pantalla bloqueada de un iPhone con la cuenta regresiva del biberón de Feed Flow: quedan 49:48, biberón de 6.5 oz, 4.5 oz tomadas y 2 oz restantes.",
+        **_IMAGE, "alt": "La pantalla bloqueada de un iPhone con la cuenta regresiva del biberón de Feed Flow: quedan 49:48.",
         "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
         "related": [("/es/guias/cuanto-dura-la-leche-materna", "Cuánto dura la leche materna"), ("/es/guias/lactancia-mixta", "Lactancia mixta"), ("/es", "Feed Flow en español")],
         "hreflang": _PAIR, "translation_of": EN_SLUG,
