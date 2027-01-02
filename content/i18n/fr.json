@@ -2667,7 +2667,7 @@
   },
   "formula-feeding": {
    "slug": "fr/alimentation-au-lait-infantile",
-   "eyebrow": "Lait infantile, repas et santé",
+   "eyebrow": "Feed Flow! Suivi de bébé",
    "title": "Suivi biberon avec compte à rebours | Feed Flow!",
    "description": "Suivi du lait infantile pour iPhone avec compte à rebours du biberon : temps restant, quantité prise, et chaque biberon noté d’une main. Gratuit à télécharger.",
    "h1": "Suivi des biberons avec compte à rebours",
@@ -2702,7 +2702,7 @@
    "faqs": [
     {
      "q": "Quel délai me donne-t-elle, et puis-je le changer ?",
-     "a": "Une heure pour le lait infantile préparé et deux pour le lait tiré, comptées à partir du moment où vous démarrez le biberon dans l’appli. Vous pouvez changer le délai dans les Réglages, sous Délai du biberon. Feed Flow ne peut pas analyser le lait : fiez-vous à l’étiquette ou demandez à votre pédiatre."
+     "a": "Une heure pour le lait infantile préparé et deux pour le lait tiré, comptées à partir du moment où vous démarrez le biberon dans l’appli. Les CDC des États-Unis indiquent d’utiliser le lait infantile dans les 2 heures suivant sa préparation, et dans l’heure qui suit le début du repas. Vous pouvez changer les deux durées dans les Réglages, sous Délai du biberon. L’appli ne peut pas analyser le lait. C’est vous qui décidez, avec l’étiquette et votre pédiatre."
     },
     {
      "q": "Fonctionne-t-elle en millilitres et en onces ?",
@@ -2718,7 +2718,7 @@
     },
     {
      "q": "Mon partenaire peut-il noter des biberons aussi ?",
-     "a": "Oui. Invitez votre partenaire ou votre famille à noter les repas du même bébé. C’est gratuit."
+     "a": "Oui. Invitez votre partenaire ou votre famille, et vous notez tous les repas du même bébé. C’est gratuit. Le journal partagé se trouve sur vos téléphones et dans l’iCloud de la personne qui a ajouté le bébé, pas sur nos serveurs, et nous n’y avons pas accès."
     },
     {
      "q": "Le compte à rebours du biberon est-il gratuit ?",
@@ -2733,7 +2733,7 @@
    },
    "article": {
     "h": "Biberons et comptes à rebours",
-    "html": "<p>Notez ce que vous avez préparé et ce que bébé a pris. Les biberons de lait infantile et de lait tiré figurent à côté de l’allaitement et du tirage.</p><p>Le compte à rebours part du moment où vous démarrez le biberon dans l’appli : une heure pour le lait infantile et deux pour le lait tiré, jusqu’à ce que vous le changiez dans les Réglages. C’est un aide-mémoire, pas un capteur. Fixez le délai d’après l’étiquette du lait infantile et votre pédiatre.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Préparation et conservation du lait infantile ARROW</a>",
+    "html": "<p>Notez ce que vous avez préparé et ce que bébé a pris, en ml.</p><p>Le compte à rebours est un aide-mémoire, pas un capteur.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Préparation et conservation du lait infantile ARROW</a>",
     "disclaimer": {
      "h": "Un suivi, pas un avis médical",
      "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
@@ -2749,11 +2749,11 @@
     "appli alimentation bébé iPhone"
    ],
    "family_alt": "Une mère donne le biberon à son bébé",
-   "src": "9a9f6a10bd"
+   "src": "2a056a196e"
   },
   "solids-allergens": {
    "slug": "fr/solides-et-allergenes",
-   "eyebrow": "Solides, repas et santé",
+   "eyebrow": "Feed Flow! Suivi de bébé",
    "title": "Suivi de la diversification et des allergènes | Feed Flow",
    "description": "Suivi des aliments et allergènes sur iPhone : chaque repas, les neuf allergènes majeurs rencontrés, et vos notes de réaction. Gratuit à télécharger.",
    "h1": "Suivi des aliments et des allergènes, repas par repas",
@@ -2782,7 +2782,7 @@
     },
     {
      "h": "Chaque allergène, son propre historique",
-     "p": "Voyez combien des neuf bébé a rencontrés et toute réaction que vous avez notée. La première date et le nombre de dégustations de chaque allergène font partie de Premium."
+     "p": "Le nombre d’allergènes goûtés est gratuit. La liste de ceux-ci, avec les premières dates et dégustations, fait partie de Premium. Les réactions que vous avez notées restent toujours consultables gratuitement."
     },
     {
      "h": "Des photos sur la réaction",
@@ -2800,19 +2800,11 @@
     },
     {
      "q": "M’avertit-elle en cas de réaction ?",
-     "a": "Elle note ce que vous avez vu et quand, et ne pose jamais de diagnostic. Si vous choisissez un gonflement ou des difficultés à respirer pendant la saisie, l’appli affiche un bandeau qui vous invite à consulter un médecin sans attendre."
-    },
-    {
-     "q": "Puis-je ajouter un aliment qui n’est pas dans la liste ?",
-     "a": "Oui. Saisissez votre propre aliment et il est enregistré avec le repas. Un aliment que vous saisissez ne compte pas pour les allergènes."
+     "a": "Dans un seul cas. Si vous choisissez un gonflement ou des difficultés à respirer pendant la saisie, l’appli affiche un bandeau qui vous invite à consulter un médecin sans attendre. Sinon, elle note ce que vous avez vu et quand, et ne pose jamais de diagnostic. En cas d’urgence, appelez le numéro des urgences."
     },
     {
      "q": "Puis-je noter la quantité que bébé a mangée ?",
      "a": "Oui. En notant un repas, choisissez la quantité au total : une dégustation, un peu, moyen ou beaucoup."
-    },
-    {
-     "q": "Puis-je ajouter des photos à une réaction ?",
-     "a": "Oui, jusqu’à cinq à la fois. Elles restent sur le téléphone qui les a prises."
     }
    ],
    "related": {
@@ -2838,7 +2830,7 @@
     "DME suivi des aliments"
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
-   "src": "6db0d6a4ef"
+   "src": "80f23f7287"
   },
   "sleep-tracker": {
    "slug": "fr/suivi-du-sommeil",
@@ -3020,7 +3012,7 @@
   },
   "growth-development": {
    "slug": "fr/croissance-et-developpement",
-   "eyebrow": "Croissance, repas et santé",
+   "eyebrow": "Feed Flow! Suivi de bébé",
    "title": "Courbe de croissance de bébé : suivi et percentiles",
    "description": "Notez le poids, la taille et le tour de tête, et voyez le poids de bébé sur la courbe de croissance. Cochez les étapes et ajoutez des photos.",
    "h1": "Suivi de la courbe de croissance de bébé",
@@ -3049,7 +3041,7 @@
     },
     {
      "h": "Notez vos mesures",
-     "p": "Saisissez le poids, la taille et le périmètre crânien. Indiquez pour chaque mesure si elle vient de la maison ou de la clinique."
+     "p": "Saisissez le poids, la taille et le périmètre crânien. Indiquez pour chaque mesure si elle vient de la maison ou de la clinique. Quand vous avez les deux, vous pouvez filtrer la courbe selon l’une ou l’autre."
     },
     {
      "h": "Les premières fois, gardées au fil du temps",
@@ -3066,10 +3058,6 @@
      "a": "Il compare votre bébé à la référence de l’OMS. Le 25e percentile signifie qu’environ 25 bébés sur 100 du même âge et du même sexe pèsent moins. Il décrit la croissance de votre bébé ; il ne la juge pas."
     },
     {
-     "q": "Puis-je noter les mesures de la clinique ?",
-     "a": "Oui. Indiquez pour chaque mesure si elle vient de la maison ou de la clinique, et filtrez la courbe selon l’une ou l’autre."
-    },
-    {
      "q": "Mon bébé est né prématuré. Utilise-t-elle l’âge corrigé ?",
      "a": "Oui. Ajoutez la date prévue d’accouchement quand votre bébé est né avant 37 semaines, et les courbes utilisent l’âge corrigé jusqu’à 24 mois."
     },
@@ -3078,8 +3066,8 @@
      "a": "Oui. Le rapport réunit repas, croissance et étapes dans un seul PDF à apporter à une consultation ou à envoyer avant. Le rapport fait partie de Premium."
     },
     {
-     "q": "Puis-je ajouter mes propres étapes ?",
-     "a": "Oui. Ajoutez vos propres moments, avec une note et des photos."
+     "q": "Les étapes du développement se synchronisent-elles avec le téléphone de mon partenaire ?",
+     "a": "Non. Elles restent sur le téléphone où vous les ajoutez."
     }
    ],
    "related": {
@@ -3106,15 +3094,15 @@
     "carnet de croissance bébé appli"
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
-   "src": "67e6d8cddb"
+   "src": "34b01ee774"
   },
   "baby-health": {
    "slug": "fr/sante-de-bebe",
-   "eyebrow": "Santé et repas",
+   "eyebrow": "Feed Flow! Suivi de bébé",
    "title": "Suivi santé de bébé : questions pour le pédiatre | Feed Flow",
-   "description": "Suivi de santé de bébé sur iPhone : marquez une entrée, ajoutez-lui un sujet et retrouvez-la quand vous voulez, à côté des repas. Gratuit à télécharger.",
+   "description": "Marquez une entrée et retrouvez-la à la consultation. Vaccins, médicaments, réactions et jours de maladie, avec leurs dates, dans une seule appli iPhone.",
    "h1": "Suivi de la santé de bébé : marquez ce qu’il faut demander au pédiatre",
-   "hero": "Ne perdez jamais le fil de ce qui compte. Marquez une entrée et retrouvez-la quand vous voulez. Vaccins, médicaments et réactions figurent dans la même chronologie que chaque repas, couche et sommeil.",
+   "hero": "Marquez une entrée et revenez-y quand vous voyez votre pédiatre. Vaccins, médicaments et réactions figurent dans la même chronologie que chaque repas, couche et sommeil.",
    "crumb": "Suivi de la santé de bébé",
    "faq_h": "Questions sur le suivi de la santé de bébé",
    "article_h": "En savoir plus sur le suivi de la santé de bébé",
@@ -3135,7 +3123,7 @@
    "benefits": [
     {
      "h": "Vos questions, sans rien oublier",
-     "p": "Un érythème, une nuit courte, une couche étrange, une question pour la consultation. Marquez-le en glissant, ou avec l’interrupteur quand vous écrivez un commentaire, et il attend que vous ayez le temps d’y revenir."
+     "p": "Un érythème, une nuit courte, une couche étrange. Faites glisser l’entrée pour la marquer et ajoutez votre question en commentaire. Elle attend que vous soyez prêt à y revenir."
     },
     {
      "h": "Filtrer selon le sujet",
@@ -3143,13 +3131,13 @@
     },
     {
      "h": "Chaque date, gardée pour vous",
-     "p": "Notez un vaccin, un médicament donné ou une réaction, et cela rejoint la même chronologie : les dates sont là quand le médecin les demande."
+     "p": "Les jours de maladie sont listés sous Bébé, puis Santé. Les vaccins, les médicaments et les réactions apparaissent aussi dans la chronologie, au jour où vous les avez notés. Les dates sont là quand le médecin les demande."
     }
    ],
    "faqs": [
     {
      "q": "Feed Flow donne-t-elle des conseils médicaux ?",
-     "a": "Non. Elle garde un relevé clair de ce que vous notez. Elle ne pose jamais de diagnostic et ne suggère jamais de dose ; les conseils de votre pédiatre passent avant tout."
+     "a": "Non. Elle garde un relevé clair de ce que vous notez. Elle ne pose jamais de diagnostic et ne suggère jamais de dose de médicament ; les conseils de votre pédiatre passent avant tout. Si vous vous inquiétez pour votre bébé maintenant, appelez votre pédiatre, ou le numéro des urgences en cas d’urgence."
     },
     {
      "q": "Où apparaissent mes marques ?",
@@ -3160,16 +3148,8 @@
      "a": "Oui. Ouvrez la liste pendant la consultation, ou partagez le rapport en PDF, où les marques ont leur propre section. Le rapport fait partie de Premium."
     },
     {
-     "q": "Puis-je marquer quelque chose depuis la liste Aujourd’hui ?",
-     "a": "Oui. Glissez une ligne pour la marquer ou ajouter un commentaire."
-    },
-    {
-     "q": "Une marque peut-elle dire de quoi elle parle ?",
-     "a": "Oui. Choisissez un sujet en la marquant, comme Symptôme, Alimentation, Sommeil ou Couche, et filtrez la liste par sujet ensuite."
-    },
-    {
      "q": "Puis-je suivre les médicaments et les vaccins de mon bébé ?",
-     "a": "Oui. Notez un vaccin, un médicament donné ou une réaction, et cela rejoint la même chronologie : les dates sont là quand le médecin les demande. Pour un médicament, vous notez quand il a été donné, avec son nom et votre note."
+     "a": "Oui. Un vaccin est enregistré avec sa date, et un médicament avec son nom, l’heure à laquelle vous l’avez donné et votre note. C’est un relevé. Elle ne vous rappelle ni les doses ni les dates de vaccination."
     }
    ],
    "related": {
@@ -3179,8 +3159,8 @@
     "/growth-development": "Croissance et développement"
    },
    "article": {
-    "h": "Médicaments et vitamine D",
-    "html": "<p>Notez quand un médicament a été donné, avec son nom et votre note.</p><p>La vitamine D a sa propre coche quotidienne et un rappel facultatif le soir.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lire le suivi de la vitamine D ARROW</a>",
+    "h": "Vitamine D",
+    "html": "<p>Le suivi de la vitamine D est inclus dans Premium et reste désactivé tant que vous ne l’activez pas dans les Réglages. Vous pouvez alors cocher les gouttes chaque jour et recevoir un rappel le soir si vous oubliez. Vous pouvez désactiver le rappel.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lire le suivi de la vitamine D ARROW</a>",
     "disclaimer": {
      "h": "Un suivi, pas un avis médical",
      "p": "Feed Flow ne pose pas de diagnostic, ne recommande pas de doses de médicaments et ne remplace pas votre pédiatre, une infirmière ou une consultante en lactation."
@@ -3196,13 +3176,13 @@
     "notes pour la consultation du pédiatre"
    ],
    "family_alt": "Une mère et un père allongés près de leur bébé souriant",
-   "src": "cefb0420df"
+   "src": "9c07261ccb"
   },
   "newborn-tracker": {
    "slug": "fr/suivi-du-nouveau-ne",
    "eyebrow": "Pour les futurs et jeunes parents",
    "title": "Appli de suivi du nouveau-né | Feed Flow!",
-   "description": "Suivi du nouveau-né sur iPhone. Préparez l’appli avant la naissance, notez tétées, couches et sommeil et partagez la journée en famille. La saisie est gratuite.",
+   "description": "Suivi du nouveau-né sur iPhone. Préparez l’appli avant la naissance et partagez la journée en famille. La saisie des repas, du sommeil et des couches est gratuite.",
    "h1": "Suivi du nouveau-né : tétées, couches et sommeil",
    "hero": "Vous préparez l’arrivée de bébé ? Les premières semaines, les jours se confondent. Notez le repas, la couche et le sommeil, et vous n’avez rien à retenir.",
    "crumb": "Nouveau-né",
@@ -3241,7 +3221,7 @@
     },
     {
      "h": "Vos proches voient la journée",
-     "p": "Invitez votre partenaire, un grand-parent ou une baby-sitter. Vous choisissez ce que chacun peut faire. Chacun note depuis son iPhone."
+     "p": "Donnez un rôle à chaque personne, comme co-parent, grand-parent ou nounou, pour que chacun sache qui est qui. Toutes les personnes invitées peuvent noter et voir la journée. Chacune utilise son propre iPhone. Le partage est gratuit."
     },
     {
      "h": "Quel côté, et combien de temps",
@@ -3249,25 +3229,17 @@
     },
     {
      "h": "Siestes et nuits ensemble",
-     "p": "Touchez Démarrer quand bébé s’endort et Réveillé quand il se réveille. Vous pouvez aussi ajouter un sommeil après coup."
+     "p": "Touchez Commencer le sommeil quand bébé s’endort et faites glisser jusqu’à Finir la sieste ou Finir la nuit quand il est levé. Vous pouvez aussi ajouter un sommeil après coup. La vue de la semaine du sommeil fait partie de Premium."
     }
    ],
    "faqs": [
-    {
-     "q": "Puis-je la préparer avant la naissance ?",
-     "a": "Oui. Choisissez Pas encore né et saisissez la date prévue. Vous pouvez tout explorer, et la saisie commence à la naissance."
-    },
     {
      "q": "Que puis-je noter pour un nouveau-né ?",
      "a": "Tétées, biberons de lait tiré et de lait infantile, séances de tirage, couches, sommeil, poids et plus. L’eau et les solides sont là pour plus tard."
     },
     {
      "q": "La saisie est-elle gratuite ?",
-     "a": "Oui. La saisie reste gratuite, quoi que vous notiez."
-    },
-    {
-     "q": "Mon partenaire peut-il aussi noter ?",
-     "a": "Oui. Invitez votre partenaire ou vos proches à noter pour le même bébé. C’est gratuit."
+     "a": "Oui. La saisie des repas, du sommeil et des couches est gratuite. Le rapport, la vue de la semaine du sommeil et le suivi de la vitamine D font partie de Premium."
     },
     {
      "q": "Fonctionne-t-elle en millilitres et en kilos ?",
@@ -3298,7 +3270,7 @@
     "application suivi nouveau-né",
     "tétées nouveau-né"
    ],
-   "src": "1d757ed8b2"
+   "src": "2bda2a5964"
   }
  },
  "landing_ui": {

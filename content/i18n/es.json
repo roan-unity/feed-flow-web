@@ -2830,7 +2830,7 @@
   },
   "formula-feeding": {
    "slug": "es/alimentacion-con-formula",
-   "eyebrow": "Fórmula, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro de fórmula con cronómetro de biberón | Feed Flow",
    "description": "Registro de fórmula para iPhone con cuenta atrás del biberón: mira el tiempo que queda y lo tomado, y registra cada biberón con una mano. Descarga gratis.",
    "h1": "Registro de fórmula con cuenta atrás del biberón",
@@ -2865,7 +2865,7 @@
    "faqs": [
     {
      "q": "¿Cuánto tiempo me da y puedo cambiarlo?",
-     "a": "Una hora para la fórmula preparada y dos para la leche extraída, contadas desde que inicias el biberón en la app. Puedes cambiar el tiempo en Ajustes, en Margen del biberón. Feed Flow no puede revisar la leche: guíate por la etiqueta o pregúntale a tu pediatra."
+     "a": "Una hora para la fórmula preparada y dos para la leche extraída, contadas desde que inicias el biberón en la app. Los CDC de Estados Unidos indican usar la fórmula antes de 2 horas desde su preparación y, una vez empezada la toma, antes de 1 hora. Puedes cambiar los dos tiempos en Ajustes, en Margen del biberón. La app no puede analizar la leche. Decides tú, con la etiqueta y tu pediatra."
     },
     {
      "q": "¿Funciona en mililitros y en onzas?",
@@ -2881,7 +2881,7 @@
     },
     {
      "q": "¿Mi pareja también puede registrar biberones?",
-     "a": "Sí. Invita a tu pareja o a tu familia a registrar tomas del mismo bebé. Es gratis."
+     "a": "Sí. Invita a tu pareja o a tu familia, y todos registran tomas del mismo bebé. Es gratis. El registro compartido vive en sus teléfonos y en el iCloud de la persona que agregó al bebé, no en nuestros servidores, y no tenemos acceso a él."
     },
     {
      "q": "¿La cuenta atrás del biberón es gratis?",
@@ -2896,7 +2896,7 @@
    },
    "article": {
     "h": "Biberones y cuentas regresivas",
-    "html": "<p>Registra lo que preparaste y lo que tomó tu bebé. Los biberones de fórmula y de leche extraída están junto a la lactancia y la extracción.</p><p>La cuenta atrás corre desde que inicias el biberón en la app: una hora para la fórmula y dos para la leche extraída, hasta que lo cambies en Ajustes. Es una ayuda de memoria, no un sensor. Fija el tiempo según la etiqueta de la fórmula y tu pediatra.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Preparación y conservación de la fórmula ARROW</a>",
+    "html": "<p>Registra lo que preparaste y lo que tomó tu bebé, en ml.</p><p>La cuenta atrás es una ayuda de memoria, no un sensor.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Preparación y conservación de la fórmula ARROW</a>",
     "disclaimer": {
      "h": "Un registro, no consejo médico",
      "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
@@ -2912,11 +2912,11 @@
     "app de alimentación del bebé para iPhone"
    ],
    "family_alt": "Una madre dando el biberón a su bebé",
-   "src": "9a9f6a10bd"
+   "src": "2a056a196e"
   },
   "solids-allergens": {
    "slug": "es/solidos-y-alergenos",
-   "eyebrow": "Sólidos, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Alimentación complementaria y alérgenos | Feed Flow!",
    "description": "Alimentos y alérgenos del bebé en iPhone: registra cada comida, mira cuántos de los nueve alérgenos principales ha probado y registra reacciones. Gratis.",
    "h1": "Alimentación complementaria y alérgenos, comida por comida",
@@ -2945,7 +2945,7 @@
     },
     {
      "h": "Cada alérgeno, su propio historial",
-     "p": "Mira cuántos de los nueve ha probado tu bebé y cualquier reacción que registraste. La primera fecha y el número de pruebas de cada alérgeno son parte de Premium."
+     "p": "La cuenta de alérgenos probados es gratis. La lista de cuáles son, con las primeras fechas y pruebas, es parte de Premium. Las reacciones que anotaste siempre se pueden ver gratis."
     },
     {
      "h": "Fotos en la reacción",
@@ -2963,19 +2963,11 @@
     },
     {
      "q": "¿Me avisa si hay una reacción?",
-     "a": "Registra lo que viste y cuándo, y nunca diagnostica. Si eliges hinchazón o dificultad para respirar mientras registras, la app muestra un aviso que te dice que busques atención médica de inmediato."
-    },
-    {
-     "q": "¿Puedo añadir un alimento que no está en la lista?",
-     "a": "Sí. Escribe tu propio alimento y se guarda con la comida. Un alimento que escribes no cuenta para los alérgenos."
+     "a": "Solo en un caso. Si eliges hinchazón o dificultad para respirar mientras registras, la app muestra un aviso que te dice que busques atención médica ahora. En los demás casos registra lo que viste y cuándo, y nunca diagnostica. En una emergencia, llama al número de emergencias."
     },
     {
      "q": "¿Puedo registrar cuánto comió mi bebé?",
      "a": "Sí. Al registrar una comida, elige cuánto fue en total: una prueba, un poco, medio o mucho."
-    },
-    {
-     "q": "¿Puedo añadir fotos a una reacción?",
-     "a": "Sí, hasta cinco a la vez. Se quedan en el teléfono que las tomó."
     }
    ],
    "related": {
@@ -3001,7 +2993,7 @@
     "registro de introducción de alérgenos"
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
-   "src": "6db0d6a4ef"
+   "src": "80f23f7287"
   },
   "sleep-tracker": {
    "slug": "es/sueno-del-bebe",
@@ -3183,7 +3175,7 @@
   },
   "growth-development": {
    "slug": "es/crecimiento-y-desarrollo",
-   "eyebrow": "Crecimiento, tomas y salud",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Percentiles y curva de crecimiento del bebé | Feed Flow!",
    "description": "Registra peso, talla y perímetro cefálico y mira el peso de tu bebé en la curva de crecimiento. Marca los hitos a medida que llegan y añade fotos.",
    "h1": "Percentiles y curva de crecimiento para tu bebé",
@@ -3212,7 +3204,7 @@
     },
     {
      "h": "Registra con las medidas que usas",
-     "p": "Registra el peso, la talla y el perímetro cefálico. Marca cada medición como de casa o de la clínica."
+     "p": "Registra el peso, la talla y el perímetro cefálico. Marca cada medición como de casa o de la clínica. Cuando tengas de los dos tipos, puedes filtrar la gráfica por cualquiera."
     },
     {
      "h": "Las primeras veces, guardadas cuando pasan",
@@ -3229,10 +3221,6 @@
      "a": "Compara a tu bebé con la referencia de la OMS. El percentil 25 significa que unos 25 de cada 100 bebés de la misma edad y sexo pesan menos. Describe el crecimiento de tu bebé; no lo juzga."
     },
     {
-     "q": "¿Puedo registrar mediciones de la clínica?",
-     "a": "Sí. Marca cada medición como de casa o de la clínica, y filtra la gráfica por cualquiera de las dos."
-    },
-    {
      "q": "Mi bebé nació antes de tiempo. ¿Usa la edad corregida?",
      "a": "Sí. Añade la fecha prevista de parto cuando tu bebé nació antes de las 37 semanas, y las curvas usan la edad corregida hasta los 24 meses."
     },
@@ -3241,8 +3229,8 @@
      "a": "Sí. El informe junta tomas, crecimiento e hitos en un solo PDF para llevar a una cita o enviar antes. El informe es parte de Premium."
     },
     {
-     "q": "¿Puedo añadir mis propios hitos?",
-     "a": "Sí. Añade tus propios momentos, con una nota y fotos."
+     "q": "¿Los hitos se sincronizan con el teléfono de mi pareja?",
+     "a": "No. Se quedan en el teléfono donde los añades."
     }
    ],
    "related": {
@@ -3269,15 +3257,15 @@
     "gráfica de crecimiento infantil app"
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
-   "src": "67e6d8cddb"
+   "src": "34b01ee774"
   },
   "baby-health": {
    "slug": "es/salud-del-bebe",
-   "eyebrow": "Salud y tomas",
+   "eyebrow": "Feed Flow! Registro del bebé",
    "title": "Registro de salud del bebé: señala qué preguntar | Feed Flow",
-   "description": "Registro de salud del bebé para iPhone: señala cualquier registro, añade un tema y retómalo cuando quieras, junto a cada toma. Descarga gratis.",
+   "description": "Marca cualquier cosa que registres y vuelve a encontrarla en la consulta. Vacunas, medicamentos, reacciones y días de enfermedad, con sus fechas, en una sola app para iPhone.",
    "h1": "Registro de salud del bebé: señala lo que quieras preguntar a tu pediatra",
-   "hero": "No pierdas el hilo de lo que importa. Marca lo que registres. Retómalo cuando puedas. Las vacunas, los medicamentos y las reacciones quedan en la misma cronología que cada toma, pañal y sueño.",
+   "hero": "Marca cualquier cosa que registres y retómala cuando veas a tu pediatra. Las vacunas, los medicamentos y las reacciones quedan en la misma cronología que cada toma, pañal y sueño.",
    "crumb": "Registro de salud del bebé",
    "faq_h": "Preguntas sobre el registro de salud del bebé",
    "article_h": "Más sobre el registro de salud del bebé",
@@ -3298,7 +3286,7 @@
    "benefits": [
     {
      "h": "Recuerda qué preguntar",
-     "p": "Una irritación, una noche corta, un pañal raro, una duda para la cita. Márcalo deslizando, o con el interruptor cuando escribes un comentario, y espera hasta que quieras retomarlo."
+     "p": "Una irritación, una noche corta, un pañal raro. Desliza el registro para marcarlo y añade tu pregunta como comentario. Espera hasta que quieras retomarlo."
     },
     {
      "h": "Filtra por el tema",
@@ -3306,13 +3294,13 @@
     },
     {
      "h": "Cada fecha, guardada para ti",
-     "p": "Registra una vacuna, un medicamento dado o una reacción, y se une a la misma cronología, así las fechas están ahí cuando el médico las pida."
+     "p": "Los días de enfermedad aparecen en Bebé, luego Salud. Las vacunas, los medicamentos y las reacciones también se ven en la cronología, el día en que los registraste. Las fechas están ahí cuando el médico las pida."
     }
    ],
    "faqs": [
     {
      "q": "¿Feed Flow da consejo médico?",
-     "a": "No. Guarda un registro claro de lo que registras. Nunca diagnostica y nunca sugiere una dosis; primero está la guía de tu pediatra."
+     "a": "No. Guarda un registro claro de lo que registras. Nunca diagnostica y nunca sugiere una dosis de medicamento; primero está la guía de tu pediatra. Si te preocupa tu bebé ahora, llama a tu pediatra, o al número de emergencias en una urgencia."
     },
     {
      "q": "¿Dónde aparecen mis marcas?",
@@ -3323,16 +3311,8 @@
      "a": "Sí. Abre la lista en la cita, o comparte el informe como PDF, donde las marcas tienen su propia sección. El informe es parte de Premium."
     },
     {
-     "q": "¿Puedo marcar algo desde la lista de Hoy?",
-     "a": "Sí. Desliza una fila para marcarla o añadir un comentario."
-    },
-    {
-     "q": "¿Una marca puede decir de qué trata?",
-     "a": "Sí. Elige un tema al marcarla, como Síntoma, Alimentación, Sueño o Pañal, y filtra la lista por tema después."
-    },
-    {
      "q": "¿Puedo llevar el registro de los medicamentos y las vacunas de mi bebé?",
-     "a": "Sí. Registra una vacuna, un medicamento dado o una reacción, y se une a la misma cronología, así las fechas están ahí cuando el médico las pida. Para un medicamento, registras cuándo se dio, con su nombre y tu nota."
+     "a": "Sí. Una vacuna se guarda con su fecha, y un medicamento con su nombre, la hora en que lo diste y tu nota. Es un registro. No te recuerda las dosis ni las fechas de las vacunas."
     }
    ],
    "related": {
@@ -3342,8 +3322,8 @@
     "/growth-development": "Crecimiento y desarrollo"
    },
    "article": {
-    "h": "Medicamentos y vitamina D",
-    "html": "<p>Registra cuándo se dio un medicamento, con su nombre y tu nota.</p><p>La vitamina D tiene su propia marca diaria y un recordatorio opcional por la noche.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lee sobre el registro de vitamina D ARROW</a>",
+    "h": "Vitamina D",
+    "html": "<p>El seguimiento de la vitamina D viene con Premium y está apagado hasta que lo actives en Ajustes. Entonces puedes marcar las gotas cada día y recibir un recordatorio por la noche si se te olvida. Puedes apagar el recordatorio.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lee sobre el seguimiento de la vitamina D ARROW</a>",
     "disclaimer": {
      "h": "Un registro, no consejo médico",
      "p": "Feed Flow no diagnostica, no recomienda dosis de medicamentos y no reemplaza a tu pediatra, a una enfermera ni a una asesora de lactancia."
@@ -3359,13 +3339,13 @@
     "notas para la cita con el pediatra"
    ],
    "family_alt": "Una madre y un padre acostados junto a su bebé sonriente",
-   "src": "cefb0420df"
+   "src": "9c07261ccb"
   },
   "newborn-tracker": {
    "slug": "es/registro-del-recien-nacido",
    "eyebrow": "Para quienes esperan un bebé o acaban de tenerlo",
    "title": "App para recién nacidos: tomas y pañales | Feed Flow!",
-   "description": "App para recién nacidos en iPhone. Prepárala antes del parto, registra tomas, pañales y sueño y comparte el día en familia. Registrar es gratis.",
+   "description": "App para recién nacidos en iPhone. Prepárala antes del parto y comparte el día en familia. Registrar tomas, sueño y pañales es gratis.",
    "h1": "Registro del recién nacido: tomas, pañales y sueño",
    "hero": "¿Te estás preparando para la llegada de tu bebé? En las primeras semanas los días se mezclan. Registra la toma, el pañal y el sueño, y no tendrás que acordarte de nada.",
    "crumb": "Recién nacido",
@@ -3404,7 +3384,7 @@
     },
     {
      "h": "Quien ayuda ve el día",
-     "p": "Invita a tu pareja, a un abuelo o a una niñera. Tú eliges qué puede hacer cada quien. Cada quien registra desde su iPhone."
+     "p": "Dale a cada persona un papel, como otro progenitor, abuela o abuelo, o niñera, para que todos sepan quién es quién. Todas las personas que invitas pueden registrar y ver el día. Cada una usa su propio iPhone. Compartir es gratis."
     },
     {
      "h": "Qué pecho, y cuánto tiempo",
@@ -3412,25 +3392,17 @@
     },
     {
      "h": "Siestas y noches juntas",
-     "p": "Toca Empezar cuando se duerma y Despierto cuando despierte. También puedes añadir un sueño después."
+     "p": "Toca Empezar el sueño cuando tu bebé se duerma y desliza hasta Terminar siesta o Terminar noche cuando se levante. También puedes añadir un sueño después. La vista semanal del sueño es parte de Premium."
     }
    ],
    "faqs": [
-    {
-     "q": "¿Puedo prepararla antes de que nazca?",
-     "a": "Sí. Elige Aún no ha nacido y escribe la fecha probable. Puedes explorar, y el registro empieza cuando nace."
-    },
     {
      "q": "¿Qué puedo registrar de un recién nacido?",
      "a": "Lactancia, biberones de leche extraída y de fórmula, extracciones, pañales, sueño, peso y más. El agua y los sólidos están ahí para más adelante."
     },
     {
      "q": "¿Registrar es gratis?",
-     "a": "Sí. Registrar es gratis, para siempre, en todos los tipos."
-    },
-    {
-     "q": "¿Mi pareja también puede registrar?",
-     "a": "Sí. Invita a tu pareja o a tu familia a registrar en el mismo registro del bebé. Es gratis."
+     "a": "Sí. Registrar tomas, sueño y pañales es gratis. El informe, la vista semanal del sueño y el seguimiento de la vitamina D son parte de Premium."
     },
     {
      "q": "¿Funciona en mililitros y kilos?",
@@ -3461,7 +3433,7 @@
     "registro del recién nacido",
     "recién nacido cada cuánto come"
    ],
-   "src": "1d757ed8b2"
+   "src": "2bda2a5964"
   }
  },
  "landing_ui": {

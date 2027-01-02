@@ -3055,7 +3055,7 @@
    "slug": "it/neonato-poppate-pannolini-sonno",
    "eyebrow": "Per chi aspetta un bebè e per i neogenitori",
    "title": "App per neonati: i primi giorni | Feed Flow!",
-   "description": "App per neonati su iPhone. Preparala prima del parto, poi registra poppate, pannolini e sonno e condividi la giornata in famiglia. Registrare è gratis.",
+   "description": "App per neonati su iPhone. Preparala prima del parto e condividi la giornata in famiglia. Registrare poppate, sonno e pannolini è gratis.",
    "h1": "App per il neonato: poppate, pannolini e sonno",
    "hero": "Ti stai preparando all’arrivo del bebè? Nelle prime settimane i giorni si confondono. Registra la poppata, il pannolino e il sonno, e non devi ricordare nulla.",
    "crumb": "Neonato",
@@ -3094,7 +3094,7 @@
     },
     {
      "h": "Chi aiuta vede la giornata",
-     "p": "Invita il partner, un nonno o una babysitter. Scegli cosa può fare ognuno. Ognuno registra dal proprio iPhone."
+     "p": "Dai a ognuno un ruolo, come co-genitore, nonno o nonna, o tata, così tutti sanno chi è chi. Tutte le persone che inviti possono registrare e vedere la giornata. Ognuno usa il proprio iPhone. La condivisione è gratuita."
     },
     {
      "h": "Quale lato, e per quanto",
@@ -3102,25 +3102,17 @@
     },
     {
      "h": "Pisolini e notti insieme",
-     "p": "Tocca Inizia quando il bebè si addormenta e Sveglio quando si sveglia. Puoi anche aggiungere un sonno dopo."
+     "p": "Tocca Inizia la dormita quando il bebè si addormenta e scorri su Termina pisolino o Termina notte quando si alza. Puoi anche aggiungere un sonno dopo. La vista settimanale del sonno è parte di Premium."
     }
    ],
    "faqs": [
-    {
-     "q": "Posso prepararla prima della nascita?",
-     "a": "Sì. Scegli Non ancora nato e inserisci la data presunta. Puoi guardarti intorno, e si registra dopo la nascita."
-    },
     {
      "q": "Cosa posso registrare per un neonato?",
      "a": "Allattamento, biberon di latte estratto e di latte artificiale, sessioni di estrazione, pannolini, sonno, peso e altro. Acqua e pappe ci sono per quando serviranno."
     },
     {
      "q": "Registrare è gratis?",
-     "a": "Sì. Registrare è gratis, per sempre, per ogni tipo."
-    },
-    {
-     "q": "Anche il mio partner può registrare?",
-     "a": "Sì. Invita il partner o la famiglia a registrare per lo stesso bebè. È gratis."
+     "a": "Sì. Registrare poppate, sonno e pannolini è gratis. Il report, la vista settimanale del sonno e il monitoraggio della vitamina D sono parte di Premium."
     },
     {
      "q": "Funziona in millilitri e chilogrammi?",
@@ -3151,7 +3143,7 @@
      "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicine e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
     }
    },
-   "src": "1d757ed8b2"
+   "src": "2bda2a5964"
   }
  },
  "landing_ui": {
