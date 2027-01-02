@@ -299,6 +299,66 @@
    "q": "Kan ik de app geven aan de gezinnen met wie ik werk?",
    "a": "Ja. Professionals die Feed Flow met hun gezinnen gebruiken, kunnen gratis licenties krijgen om uit te delen. Schrijf naar support@tryfeedflow.app en vertel ons kort over je werk.",
    "src": "ef7539c277"
+  },
+  "widgets-siri": {
+   "q": "Heeft de app widgets, Siri of een temperatuurlogboek?",
+   "a": "Nee, nu niet. De aftelling van de fles staat wel op het toegangsscherm.",
+   "src": ""
+  },
+  "import": {
+   "q": "Kan ik mijn geschiedenis uit een andere babyapp overzetten?",
+   "a": "Nee. Feed Flow haalt geen gegevens op uit andere apps. Je begint opnieuw en houdt de oude app voor wat er al in staat.",
+   "src": ""
+  },
+  "growth-free": {
+   "q": "Is de groeicurve gratis?",
+   "a": "Ja. De gewichtscurve en het laatste percentiel zijn gratis. Lengte en hoofdomtrek op de groeicurve horen bij Premium.",
+   "src": ""
+  },
+  "medicines-vaccines": {
+   "q": "Kan ik de medicijnen en vaccinaties van mijn baby bijhouden?",
+   "a": "Ja. Een vaccinatie wordt bewaard met de datum, en een medicijn met de naam, het tijdstip waarop je het gaf en je notitie. Het is een logboek. De app herinnert je niet aan doses of vaccinatiedatums.",
+   "src": ""
+  },
+  "vitamin-d": {
+   "q": "Kan ik vitamine D bijhouden?",
+   "a": "Ja. De app telt de druppels die je logt en de vitamine D in de flesvoeding bij elkaar op. Vitamine D bijhouden hoort bij Premium.",
+   "src": ""
+  },
+  "flags": {
+   "q": "Hoe onthoud ik wat ik bij het bezoek wil vragen?",
+   "a": "Veeg over een regel om die te markeren en voeg je vraag toe als opmerking. Je markeringen staan in één lijst. Deel je het rapport, dan hebben ze daarin een eigen onderdeel. Het rapport hoort bij Premium.",
+   "src": ""
+  },
+  "milestones-sync": {
+   "q": "Komen mijlpalen ook op de telefoon van mijn partner?",
+   "a": "Nee. Ze blijven op de telefoon waarop je ze toevoegt.",
+   "src": ""
+  },
+  "before-birth": {
+   "q": "Kan ik de app vóór de geboorte instellen?",
+   "a": "Ja. Kies Nog niet geboren en voeg de uitgerekende datum toe. Het startscherm telt ernaar af. Ondertussen kun je kiezen hoe je wilt voeden en hoe de app eruitziet, en je helpers uitnodigen. Loggen begint als je baby er is.",
+   "src": ""
+  },
+  "same-access": {
+   "q": "Krijgt iedereen die ik uitnodig dezelfde toegang?",
+   "a": "In het begin wel. Iedereen kan de voedingen, slaap en luiers die hij of zij zelf heeft gelogd 48 uur lang wijzigen. Met Premium kun je instellen dat een helper de voedingen van anderen alleen ziet zolang die op de baby past. Wie de baby heeft toegevoegd, kan alles wijzigen.",
+   "src": ""
+  },
+  "partner-alert": {
+   "q": "Krijg ik een melding als mijn partner een voeding logt?",
+   "a": "Ja, als je meldingen toestaat. Een melding kan iets later komen dan de voeding zelf. Je zet ze aan of uit bij Voedingsmeldingen in Gezin.",
+   "src": ""
+  },
+  "not-shared": {
+   "q": "Wat wordt niet gedeeld met de andere verzorgers?",
+   "a": "Mijlpalen, bewaarde presets voor vaste voeding, foto's bij een voeding of andere regel, en opmerkingen die je als privé markeert. Een voeding of kolfsessie verschijnt zodra die klaar is.",
+   "src": ""
+  },
+  "stop-sharing": {
+   "q": "Hoe stop ik met delen?",
+   "a": "Heb jij de baby toegevoegd, open dan Gezin en tik op Stop met het delen van dit kind. Iedereen die je hebt uitgenodigd verliest de toegang. Je kunt altijd opnieuw delen.",
+   "src": ""
   }
  },
  "groups": {
@@ -311,7 +371,9 @@
   "solids": "Vaste voeding en allergenen",
   "sleep-diapers": "Slaap en luiers",
   "report": "Het rapport en delen met een professional",
-  "professionals": "Voor professionals"
+  "professionals": "Voor professionals",
+  "growth-health": "Groei en gezondheid",
+  "newborn-family": "Pasgeborene en gezin"
  },
  "qa_ui": {
   "topics": "Onderwerpen",
@@ -672,7 +734,7 @@
    "h1": "Zie wanneer de volgende voeding waarschijnlijk is, geleerd van je baby.",
    "intro": "FlowCast zet de recente voedingsgeschiedenis van je baby om in waarschijnlijke vensters, geschatte hoeveelheden en een praktische gids voor de dag die voor je ligt. Bereid je voor op de volgende voeding zonder een voorspelling als schema te zien. De tijd van de volgende voeding staat gratis op het scherm Vandaag als je flessen logt. Die tijd naast de foto van je baby op het startscherm, en de rest van de komende dag, horen bij Premium.",
    "alt": "Het echte FlowCast-scherm met een venster voor de volgende voeding, een geschatte hoeveelheid en een reeks latere voedingsvensters.",
-   "body": "\n<section id=\"prediction\"><h2>Voorspellingen voor de volgende voeding, uit het eigen ritme van je baby</h2><p>Na ongeveer vier dagen gelogde voedingen kijkt FlowCast naar het recente patroon van je baby en toont het een waarschijnlijk tijdvenster voor de volgende voeding en de dag die voor je ligt.</p><p>De schatting kan een waarschijnlijke hoeveelheid en de tussenpozen tussen voedingen bevatten. Ze is gebouwd op jouw gegevens, dus ze weerspiegelt deze baby en niet een algemeen voedingsschema.</p><ul><li>Zie het volgende waarschijnlijke voedingsvenster en wanneer het opent.</li><li>Bekijk latere vensters over de dag.</li><li>Gebruik geschatte hoeveelheden als hulp bij het voorbereiden, niet als een portie die je baby moet opdrinken.</li><li>Hoe meer dagen je logt, hoe duidelijker het wordt.</li></ul></section>\n<section id=\"notification\"><h2>Een optionele melding als het volgende venster begint</h2><p>Zodra het ritme van je baby stabiel is, na ongeveer een week gewone dagen, kan Feed Flow een herinnering sturen als het volgende venster begint. Dat is het seintje om melk of een fles klaar te maken.</p><p>De herinnering is optioneel en volgt de voorspelling. Feed Flow ververst de timing als er nieuwe voedingen worden gelogd en als je terugkomt in de app, zodat er geen oud venster blijft staan.</p><div class=\"note\"><strong>Een duwtje, nooit een alarm dat je moet gehoorzamen</strong><p>Voed wanneer je baby het nodig heeft, of dat nu voor, tijdens of na het voorspelde venster is. FlowCast beoordeelt geen honger, stelt geen diagnose bij voedingsproblemen en vervangt je eigen inschatting niet.</p></div></section>\n<section id=\"planning\"><h2>Plan de volgende fles</h2><p>FlowCast werkt naast de geleerde flesgroottes van de app. Samen helpen ze je twee praktische vragen te beantwoorden: wanneer is de volgende voeding waarschijnlijk, en ongeveer hoeveel moeten we klaarmaken?</p><p>Dichter bij de gebruikelijke hoeveelheid van je baby bereiden kan restjes verminderen zonder dat iemand onder druk staat om op te drinken. Een beetje melk over is normaal, en niemand hoeft een fles leeg te drinken.</p><a class=\"text-link\" href=\"/formula-feeding\">Ontdek flesvoeding plannen en flesgroottes <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"honesty\"><h2>Wat FlowCast niet weet</h2><p>FlowCast is een schatting op basis van de voedingen die je zelf voor je baby hebt gelogd. Hij komt dichterbij naarmate het ritme regelmatiger is en je meer voedingen logt, en is zwakker in de eerste dagen. Groeispurten, clustervoeden, ziekte, reizen, de opvang en gewone chaotische dagen kunnen allemaal een voedingspatroon veranderen. FlowCast ziet die oorzaken niet. Als je aangeeft dat je baby zich niet lekker voelt, laat FlowCast die dagen buiten wat hij leert. Met Premium pauzeert ook de komende dag tot je baby weer beter is. FlowCast belooft niet dat de volgende voeding binnen het venster plaatsvindt.</p><p>Gebruik het als een zachte planningshulp naast de signalen van je baby en de richtlijnen van je zorgverlener. Het is geen medische voorspelling en geen voedingsschema dat je moet afdwingen.</p><a class=\"text-link\" href=\"/guides/newborn-feeding-schedule\">Hoe een voedingsschema voor een pasgeboren baby eruitziet <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"prediction\"><h2>Voorspellingen voor de volgende voeding, uit het eigen ritme van je baby</h2><p>Na ongeveer vier dagen gelogde voedingen kijkt FlowCast naar het recente patroon van je baby en toont het een waarschijnlijk tijdvenster voor de volgende voeding en de dag die voor je ligt.</p><p>De schatting kan een waarschijnlijke hoeveelheid en de tijd tussen voedingen bevatten. Ze is gebouwd op jouw gegevens, dus ze weerspiegelt deze baby en niet een algemeen voedingsschema.</p><ul><li>Zie het volgende waarschijnlijke voedingsvenster en wanneer het opent.</li><li>Bekijk latere vensters over de dag.</li><li>Gebruik geschatte hoeveelheden als hulp bij het voorbereiden, niet als een portie die je baby moet opdrinken.</li><li>Hoe meer dagen je logt, hoe duidelijker het wordt.</li></ul></section>\n<section id=\"notification\"><h2>Een optionele melding als het volgende venster begint</h2><p>Zodra het ritme van je baby stabiel is, na ongeveer een week gewone dagen, kan Feed Flow een herinnering sturen als het volgende venster begint. Dat is het seintje om melk of een fles klaar te maken.</p><p>De herinnering is optioneel en volgt de voorspelling. Feed Flow ververst de timing als er nieuwe voedingen worden gelogd en als je terugkomt in de app, zodat er geen oud venster blijft staan.</p><div class=\"note\"><strong>Een duwtje, nooit een alarm dat je moet gehoorzamen</strong><p>Voed wanneer je baby het nodig heeft, of dat nu voor, tijdens of na het voorspelde venster is. FlowCast beoordeelt geen honger, stelt geen diagnose bij voedingsproblemen en vervangt je eigen inschatting niet.</p></div></section>\n<section id=\"planning\"><h2>Plan de volgende fles</h2><p>FlowCast werkt naast de geleerde flesgroottes van de app. Samen helpen ze je twee praktische vragen te beantwoorden: wanneer is de volgende voeding waarschijnlijk, en ongeveer hoeveel moeten we klaarmaken?</p><p>Dichter bij de gebruikelijke hoeveelheid van je baby bereiden kan restjes verminderen zonder dat iemand onder druk staat om op te drinken. Een beetje melk over is normaal, en niemand hoeft een fles leeg te drinken.</p><a class=\"text-link\" href=\"/formula-feeding\">Lees meer over flesvoeding plannen en flesgroottes <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"honesty\"><h2>Wat FlowCast niet weet</h2><p>FlowCast is een schatting op basis van de voedingen die je zelf voor je baby hebt gelogd. Hij zit er dichter bij naarmate het ritme regelmatiger is en je meer voedingen logt, en is zwakker in de eerste dagen. Groeispurten, clustervoeden, ziekte, reizen, de opvang en gewone chaotische dagen kunnen allemaal een voedingspatroon veranderen. FlowCast ziet die oorzaken niet. Als je aangeeft dat je baby zich niet lekker voelt, laat FlowCast die dagen buiten wat hij leert. Met Premium pauzeert ook de vooruitblik op de rest van de dag tot je baby weer beter is. FlowCast belooft niet dat de volgende voeding binnen het venster plaatsvindt.</p><p>Gebruik het als een zachte planningshulp naast de signalen van je baby en de richtlijnen van je zorgverlener. Het is geen medische voorspelling en geen voedingsschema dat je moet afdwingen.</p><a class=\"text-link\" href=\"/guides/newborn-feeding-schedule\">Hoe een voedingsschema voor een pasgeboren baby eruitziet <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Wanneer begint FlowCast de volgende voeding te voorspellen?",
@@ -714,7 +776,7 @@
    "h1": "Flesvoeding, zonder hoofdrekenen.",
    "intro": "Bewaar elke fles, elk merk flesvoeding, elke hoeveelheid en bereidingstijd in één rustig overzicht. Feed Flow helpt met aftellen, dagtotalen en plannen, terwijl het etiket en je eigen zorgverlener de bron van voedingsadvies blijven.",
    "alt": "Het echte flesscherm van Feed Flow met een aftelring en de hoeveelheden die gedronken en overgebleven zijn.",
-   "body": "\n<section id=\"bottle-tracking\"><h2>Een flesvoedingstracker die uitgaat van echte flesjes</h2><p>Een fles is meer dan een getal in een dagtotaal. Misschien wil je weten welke flesvoeding je gebruikte, wanneer de fles klaargemaakt werd, wanneer het drinken begon, hoeveel je baby dronk en hoeveel er overbleef. Feed Flow bewaart die details bij elkaar, zodat de volgende verzorger het verhaal niet hoeft na te rekenen.</p><ul><li>Leg klaargemaakte en gedronken hoeveelheden vast in <strong>ml of oz</strong>.</li><li>Zie flessen met flesvoeding en afgekolfde melk naast borstvoeding en kolven.</li><li>Bewaar een geschiedenis van de gebruikte flesvoeding of het merk en hoe je baby reageerde.</li><li>Zodra je minstens vijf flessen op minstens drie dagen hebt gelogd, biedt Feed Flow de hoeveelheden die je meestal inschenkt aan als knoppen met één tik. Je kunt dit uitzetten in Instellingen.</li></ul><p>Een beetje melk die in de fles overblijft is normaal. Feed Flow is bedoeld om onnodig weggooien te verminderen, niet om een baby onder druk te zetten om op te drinken of een ouder een schuldgevoel te geven.</p></section>\n<section id=\"countdown\"><h2>Een flesaftelling die op je toegangsscherm blijft staan</h2><p>De aftelling loopt vanaf het moment dat je de fles klaarmaakt. Standaard is dat een uur voor flesvoeding en twee uur voor afgekolfde melk, en je kunt het aanpassen in Instellingen. De resterende tijd blijft zichtbaar op het toegangsscherm van je iPhone, dus je hoeft midden in de nacht je telefoon niet te ontgrendelen en in een app te zoeken.</p><p>De aftelling is een geheugensteun, geen sensor. Feed Flow weet niet waar een fles bewaard is, of iemand eraan heeft gezeten, of hij is opgewarmd, en of de lokale veiligheidsrichtlijnen anders zijn. Stel timers in en lees ze af volgens het etiket van de flesvoeding en de richtlijnen van je eigen gezondheidsinstantie.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Lees de gids over het klaarmaken en bewaren van flesvoeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"brands\"><h2>Vergelijk merken flesvoeding aan de hand van hun echte etiketten</h2><p>Wie zoekt naar een merk flesvoeding, stuit vaak op tegenstrijdige marketingclaims. De flesvoedingsvergelijker van Feed Flow biedt een alternatief om bij te houden wat je gebruikt: vergelijk de producten die je geeft naast elkaar, op basis van de waarden op het etiket.</p><ul><li>Bewaar merk en productgegevens van flesvoeding bij de voedingsgeschiedenis.</li><li>Vergelijk flesvoeding op melkbasis, eiwit, stadium en vitamine D, met de waarden van het etiket. Je kunt je eigen product invoeren. Vitamine D bijhouden hoort bij Premium.</li><li>Leg vitamine D uit flesvoeding vast naast aparte supplementdruppels, en zie de vitamine D-meter ze optellen.</li><li><strong>Houd je eigen waarden aan.</strong> Pas de cijfers van een flesvoeding uit de lijst aan en bewaar ze als de jouwe, of voeg je eigen product toe met de cijfers van het etiket. Energie kan in kcal of kJ worden getoond.</li><li>Neem een duidelijke geschiedenis mee naar een kinderarts, diëtist of voedingsconsult.</li></ul><p>Feed Flow rangschikt geen merken, raadt geen overstap aan en bepaalt niet welke flesvoeding geschikt is voor jouw baby. Die beslissingen zijn aan jou en een gekwalificeerde professional die je kind kent.</p></section>\n<section id=\"planning\"><h2>Slim plannen en minder restjes flesvoeding</h2><p>FlowCast leert van het voedingsritme dat jij van je baby vastlegt. Na ongeveer vier dagen gelogde voedingen toont FlowCast een waarschijnlijk tijdvenster voor de volgende voeding en voor de dag die komt. De flesgroottes die je meestal inschenkt helpen je om klaar te maken wat je baby doorgaans drinkt.</p><p>Dit is geen schema dat je moet afdwingen en geen medische voorspelling. Het is een rustig antwoord op een praktische vraag: <strong>ongeveer hoeveel moeten we klaarmaken, en wanneer is de volgende voeding waarschijnlijk?</strong></p><div class=\"data-example\"><span class=\"example-label\">Wat verbonden blijft</span><h3>Fles + merk + hoeveelheid + reactie + groei</h3><p>Als voeding, gezondheid en groei bij elkaar staan, heb je meer bruikbare context voor je volgende controle, zonder van het dagelijkse voeden een toets te maken.</p></div><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">Hoeveel flesvoeding per leeftijd <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Hoe responsief flesvoeden werkt <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/switching-formula\">Zo stap je over op andere flesvoeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"bottle-tracking\"><h2>Een flesvoedingstracker die uitgaat van echte flesjes</h2><p>Een fles is meer dan een getal in een dagtotaal. Misschien wil je weten welke flesvoeding je gebruikte, wanneer de fles klaargemaakt werd, wanneer het drinken begon, hoeveel je baby dronk en hoeveel er overbleef. Feed Flow bewaart die details bij elkaar, zodat de volgende verzorger niet hoeft uit te zoeken hoe het zat.</p><ul><li>Leg klaargemaakte en gedronken hoeveelheden vast in <strong>ml of oz</strong>.</li><li>Zie flessen met flesvoeding en afgekolfde melk naast borstvoeding en kolven.</li><li>Bewaar een geschiedenis van de gebruikte flesvoeding of het merk en hoe je baby reageerde.</li><li>Zodra je minstens vijf flessen op minstens drie dagen hebt gelogd, biedt Feed Flow de hoeveelheden die je meestal inschenkt aan als knoppen met één tik. Je kunt dit uitzetten in Instellingen.</li></ul><p>Een beetje melk die in de fles overblijft is normaal. Feed Flow is bedoeld om onnodig weggooien te verminderen, niet om een baby onder druk te zetten om op te drinken of een ouder een schuldgevoel te geven.</p></section>\n<section id=\"countdown\"><h2>Een flesaftelling die op je toegangsscherm blijft staan</h2><p>De aftelling begint als je de fles in de app start. Standaard is dat een uur voor flesvoeding en twee uur voor afgekolfde melk, en je kunt het aanpassen in Instellingen. De resterende tijd blijft zichtbaar op het toegangsscherm van je iPhone, dus je hoeft &#x27;s nachts je telefoon niet te ontgrendelen en in een app te zoeken.</p><p>De aftelling is een geheugensteun, geen sensor. Feed Flow weet niet waar een fles bewaard is, of iemand eraan heeft gezeten, of hij is opgewarmd, en of de lokale veiligheidsrichtlijnen anders zijn. Stel timers in en lees ze af volgens het etiket van de flesvoeding en de richtlijnen van je eigen gezondheidsinstantie.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Lees de gids over het klaarmaken en bewaren van flesvoeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"brands\"><h2>Vergelijk merken flesvoeding aan de hand van hun echte etiketten</h2><p>Wie zoekt naar een merk flesvoeding, stuit vaak op tegenstrijdige marketingclaims. De flesvoedingsvergelijker van Feed Flow biedt een alternatief om bij te houden wat je gebruikt: vergelijk de producten die je geeft naast elkaar, op basis van de waarden op het etiket.</p><ul><li>Bewaar merk en productgegevens van flesvoeding bij de voedingsgeschiedenis.</li><li>Vergelijk flesvoeding op soort melk, eiwit, nummer en vitamine D, met de waarden van het etiket. Je kunt je eigen product invoeren. Vitamine D bijhouden hoort bij Premium.</li><li>Leg vitamine D uit flesvoeding vast naast aparte supplementdruppels, en zie de vitamine D-meter ze optellen.</li><li><strong>Bewaar je eigen waarden.</strong> Pas de cijfers van een flesvoeding uit de lijst aan en bewaar ze als de jouwe, of voeg je eigen product toe met de cijfers van het etiket. Energie kan in kcal of kJ worden getoond.</li><li>Neem een duidelijke geschiedenis mee naar een kinderarts, diëtist of voedingsconsult.</li></ul><p>Feed Flow rangschikt geen merken, raadt geen overstap aan en bepaalt niet welke flesvoeding geschikt is voor jouw baby. Die beslissingen zijn aan jou en een gekwalificeerde professional die je kind kent.</p></section>\n<section id=\"planning\"><h2>Slim plannen en minder restjes flesvoeding</h2><p>FlowCast leert van het voedingsritme dat jij van je baby vastlegt. Na ongeveer vier dagen gelogde voedingen toont FlowCast een waarschijnlijk tijdvenster voor de volgende voeding en de vooruitblik op de rest van de dag. Die vooruitblik hoort bij Premium. De flesgroottes die je meestal inschenkt helpen je om klaar te maken wat je baby doorgaans drinkt.</p><p>Dit is geen schema dat je moet afdwingen en geen medische voorspelling. Het is een rustig antwoord op een praktische vraag: <strong>ongeveer hoeveel moeten we klaarmaken, en wanneer is de volgende voeding waarschijnlijk?</strong></p><div class=\"data-example\"><span class=\"example-label\">Wat verbonden blijft</span><h3>Fles + merk + hoeveelheid + reactie + groei</h3><p>Als voeding, gezondheid en groei bij elkaar staan, heb je meer bruikbare context voor je volgende controle, zonder van het dagelijkse voeden een toets te maken.</p></div><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">Hoeveel flesvoeding per leeftijd <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Hoe responsief flesvoeden werkt <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/switching-formula\">Zo stap je over op andere flesvoeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kan ik verschillende merken flesvoeding bijhouden in Feed Flow?",
@@ -738,7 +800,7 @@
     ],
     [
      "Wordt gemengde voeding met flesvoeding en borstvoeding ondersteund?",
-     "Ja. Borstvoeding, kolven, afgekolfde melk en flesvoeding staan samen in hetzelfde voedingsbeeld, zonder oordeel."
+     "Ja. Borstvoeding, kolven, afgekolfde melk en flesvoeding staan samen in hetzelfde overzicht, zonder oordeel."
     ]
    ],
    "related": {
@@ -764,7 +826,7 @@
    "h1": "Maak van gewicht, lengte en hoofdomtrek een verhaal dat je kunt volgen.",
    "intro": "Bekijk de metingen van je baby op de groeicurve, volg het patroon in de tijd en bewaar mijlpalen van de ontwikkeling in hetzelfde logboek als voeding en gezondheid.",
    "alt": "Een echt rapport van Feed Flow met gewicht op het 49e percentiel en lengte op het 50e percentiel.",
-   "body": "<section id=\"weight\"><h2>Volg het gewicht van je baby met percentielen</h2><p>Een gewichtsmeting op zich is lastig te duiden. Feed Flow zet het gewicht op de WHO-groeicurve voor leeftijd en geslacht, en toont dan een percentiel en het patroon van de metingen die je van je baby hebt vastgelegd. Log gewicht, lengte en hoofdomtrek en zie ze naast de WHO-band, met het percentiel erbij.</p><p>Het voorbeeld hierboven is een echt rapport uit de app: <strong>7,4 kg op het 49e gewichtspercentiel</strong> en <strong>66,3 cm op het 50e lengtepercentiel</strong>. Het percentiel is geen rapportcijfer. Een hoger getal betekent geen betere baby, en een enkele meting wijst niet op een groeiprobleem.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Begrijp groeipercentielen van baby's <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Lengte en hoofdomtrek horen in hetzelfde logboek</h2><p>Volg gewicht, lengte en hoofdomtrek samen, in plaats van losse notities van elke controle. Feed Flow toont de metingen op de WHO-groeicurve en bewaart ze naast de bredere ontwikkelingsgeschiedenis van je kind.</p><ul><li><strong>Gewicht naar leeftijd:</strong> volg het patroon en het percentiel van het vastgelegde gewicht.</li><li><strong>Lengte:</strong> houd groeimetingen in de tijd bij elkaar.</li><li><strong>Hoofdomtrek:</strong> bewaar nog een belangrijke meting van de controle in hetzelfde overzicht.</li><li><strong>Groeicurves:</strong> bekijk een langere geschiedenis en trends, voorbij het dagelijkse loggen.</li></ul><p>De Wereldgezondheidsorganisatie publiceert de onderliggende <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO Child Growth Standards</a>. Je zorgverlener kan een andere nationale groeicurve gebruiken of metingen samen met onderzoek en voorgeschiedenis duiden.</p></section>\n<section id=\"development\"><h2>Ontwikkeling is meer dan een groeicurve</h2><p>Leg mijlpalen van de ontwikkeling vast met datums, notities en foto's. Bewaar die momenten naast voeding en gezondheid, zodat het verhaal van een controle niet begint en eindigt bij het gewicht.</p><p>Feed Flow screent niet op ontwikkelingsproblemen en zegt niet of een mijlpaal vertraagd is. De app helpt je onthouden wat er gebeurde en vragen mee te nemen naar de kinderarts.</p></section>\n<section id=\"report\"><h2>Een rapport klaar voor het volgende gesprek</h2><p>Een babyrapport maakt van je eigen gelogde gegevens een duidelijke pdf die je kunt printen of voor een bezoek kunt delen.</p><p>Gebruik het rapport om een patroon te bespreken, niet om zelf een diagnose te stellen. Meettechniek, tijdstip, vroeggeboorte, medische voorgeschiedenis en lichamelijk onderzoek spelen allemaal mee.</p><div class=\"note\"><strong>Wanneer je advies vraagt</strong><p>Neem contact op met je kinderarts of het consultatiebureau als je je zorgen maakt over voeding, groei, vochtinname, ontwikkeling of een verandering in het gebruikelijke patroon van je kind. Wacht niet op een drempelwaarde in een app om hulp te zoeken.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Drinkt mijn baby genoeg? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
+   "body": "<section id=\"weight\"><h2>Het gewicht van je baby met percentielen</h2><p>Een gewichtsmeting op zich is lastig te duiden. Feed Flow zet het gewicht op de WHO-groeicurve voor leeftijd en geslacht, en toont dan een percentiel en het patroon van de metingen die je van je baby hebt vastgelegd. Log gewicht, lengte en hoofdomtrek en zie ze naast de WHO-band, met het percentiel erbij.</p><p>Het voorbeeld hierboven is een echt rapport uit de app: <strong>7,4 kg op het 49e gewichtspercentiel</strong> en <strong>66,3 cm op het 50e lengtepercentiel</strong>. Het percentiel is geen rapportcijfer. Een hoger getal betekent geen betere baby, en een enkele meting wijst niet op een groeiprobleem.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Begrijp groeipercentielen van baby's <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Lengte en hoofdomtrek horen in hetzelfde logboek</h2><p>Volg gewicht, lengte en hoofdomtrek samen, in plaats van losse notities van elke controle. Feed Flow toont de metingen op de WHO-groeicurve en bewaart ze naast de bredere ontwikkelingsgeschiedenis van je kind.</p><ul><li><strong>Gewicht naar leeftijd:</strong> volg het patroon en het percentiel van het vastgelegde gewicht.</li><li><strong>Lengte:</strong> houd groeimetingen in de tijd bij elkaar.</li><li><strong>Hoofdomtrek:</strong> bewaar nog een belangrijke meting van de controle in hetzelfde overzicht.</li><li><strong>Groeicurves:</strong> bekijk een langere geschiedenis en trends, voorbij het dagelijkse loggen.</li></ul><p>De Wereldgezondheidsorganisatie publiceert de onderliggende <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO Child Growth Standards</a>. Je zorgverlener kan een andere nationale groeicurve gebruiken of metingen samen met onderzoek en voorgeschiedenis duiden.</p></section>\n<section id=\"development\"><h2>Ontwikkeling is meer dan een groeicurve</h2><p>Leg mijlpalen van de ontwikkeling vast met datums, notities en foto's. Bewaar die momenten naast voeding en gezondheid, zodat het verhaal van een controle niet begint en eindigt bij het gewicht.</p><p>Feed Flow screent niet op ontwikkelingsproblemen en zegt niet of een mijlpaal vertraagd is. De app helpt je onthouden wat er gebeurde en vragen mee te nemen naar de kinderarts.</p></section>\n<section id=\"report\"><h2>Een rapport klaar voor het volgende gesprek</h2><p>Een babyrapport maakt van je eigen gelogde gegevens een duidelijke pdf die je kunt printen of voor een bezoek kunt delen.</p><p>Gebruik het rapport om een patroon te bespreken, niet om zelf een diagnose te stellen. Meettechniek, tijdstip, vroeggeboorte, medische voorgeschiedenis en lichamelijk onderzoek spelen allemaal mee.</p><div class=\"note\"><strong>Wanneer je advies vraagt</strong><p>Neem contact op met je kinderarts of het consultatiebureau als je je zorgen maakt over voeding, groei, vochtinname, ontwikkeling of een verandering in het gebruikelijke patroon van je kind. Wacht niet op een drempelwaarde in een app om hulp te zoeken.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Drinkt mijn baby genoeg? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
    "faqs": [
     [
      "Gebruikt Feed Flow de WHO-groeicurves voor baby's?",
@@ -1460,10 +1522,10 @@
    "title": "Borstvoeding, kolven en gemengde voeding bijhouden",
    "description": "Log borstvoeding, kolven, afgekolfde melk en flesvoeding samen. Feed Flow geeft ouders en lactatiekundigen een helder voedingsoverzicht, zonder oordeel.",
    "eyebrow": "Borstvoeding, kolven & gemengde voeding",
-   "h1": "Je voedingsroutine heeft geen aparte apps nodig.",
-   "intro": "Geef borstvoeding, kolf, geef afgekolfde melk, gebruik flesvoeding, of combineer alles. Feed Flow houdt het hele voedingsbeeld bij elkaar en maakt er nuttige geschiedenis van, voor jou en de professionals die je ondersteunen.",
+   "h1": "Voor het voeden heb je geen aparte apps nodig.",
+   "intro": "Geef borstvoeding, kolf, geef afgekolfde melk, gebruik flesvoeding, of combineer alles. Feed Flow houdt alle voedingen bij elkaar en maakt er een bruikbaar overzicht van, voor jou en de professionals die je ondersteunen.",
    "alt": "Het startscherm van Feed Flow: de laatste en de volgende voeding, de totale hoeveelheid melk tot nu toe, en flessen flesvoeding, een luier en een dutje in één tijdlijn, met onderaan de logknop.",
-   "body": "\n<section id=\"nursing\"><h2>Een borstvoedingslog die niet in de weg zit</h2><p>Leg borstvoedingssessies vast in een paar tikken en zie de minuten aan de borst naast de flestotalen. Het doel is niet om een voeding een cijfer te geven of te zeggen hoe voeden eruit hoort te zien. Het doel is een betrouwbaar geheugen van wat er gebeurd is als dagen en nachten in elkaar overlopen.</p><ul><li>Borstvoeding, flessen, kolven, water en vaste voeding staan allemaal in de tijdlijn van de dag. Het melktotaal telt flesvoeding, afgekolfde melk en borstvoeding (borstvoeding als schatting). Vaste voeding en water worden apart getoond.</li><li>Zie dagelijkse hoeveelheden en patronen zonder borst en fles in aparte werelden te splitsen.</li><li>Deel hetzelfde babylogboek met een partner of een andere verzorger.</li><li>Voeg een opmerking toe aan elke voeding en markeer hem met <strong>Alleen ik zie dit</strong> als de notitie alleen voor jou is. Typ een tag zoals #aanhappen in een opmerking en kies hem later weer.</li><li><strong>Onderbreek borstvoeding of kolven</strong> als je baby een boertje laat, je van kant wisselt of even pauze nodig hebt, en ga daarna verder. Het blijft één sessie en elke kant houdt zijn eigen tijd bij.</li></ul></section>\n<section id=\"pumping\"><h2>Kolven en afgekolfde melk blijven verbonden</h2><p>Kolven is zowel een taak op zich als onderdeel van een latere voeding. Feed Flow houdt kolfgegevens en flessen met afgekolfde melk in hetzelfde beeld, zodat je makkelijker begrijpt wat er is afgekolfd, wat er is aangeboden en wat je baby echt dronk. Met Premium vergelijkt Feed Flow wat je kolft met wat je baby drinkt.</p><p>Je hoeft in de app niet één manier van voeden te kiezen. Een dag kan borstvoeding, kolven en flesvoeding bevatten, en elk blijft een volwaardig onderdeel van het overzicht.</p><div class=\"note\"><strong>Geen oordeel, geen beloftes over productie</strong><p>Feed Flow beoordeelt je melkproductie niet, stelt geen diagnose bij voedingsproblemen en vervangt geen persoonlijke lactatiebegeleiding. Het geeft jou en de professional die je kiest een duidelijker overzicht om mee te werken.</p></div></section>\n<section id=\"mixed-feeding\"><h2>Gemengde voeding zonder gevoel van falen</h2><p>Combinatievoeding kan gepland zijn, tijdelijk, af en toe, of gewoon wat vandaag werkt. De app behandelt moedermelk en flesvoeding als gegevens in dezelfde voedingsgeschiedenis, niet als tegenstanders.</p><p>FlowCast leert van het gelogde ritme en geeft na ongeveer vier dagen aan wanneer de volgende voeding waarschijnlijk is. De tijd van de volgende voeding staat gratis op het scherm Vandaag als je flessen logt. Die tijd naast de foto van je baby op het startscherm, en de rest van de komende dag, horen bij Premium. Geef je alleen borstvoeding, dan hoort ook de FlowCast-kaart bij Premium. De schatting is gebaseerd op de geschiedenis van je baby en blijft een richtlijn, geen schema dat je moet volgen.</p></section>\n<section id=\"lactation\"><h2>Nuttige geschiedenis voor IBCLC's en lactatiekundigen</h2><p>Een consult is productiever als niemand een week uit het hoofd hoeft te reconstrueren. Ouders kunnen voedingstijden, hoeveelheden uit flessen, kolfgeschiedenis, gezondheidsnotities en groeigegevens meenemen in het gesprek. Met Premium geeft een babyrapport je een deelbare samenvatting.</p><ul><li>Bekijk de volgorde van voedingen in plaats van losse momentopnamen.</li><li>Zie fles- en flesvoedingsgegevens naast de borstvoedingsgeschiedenis.</li><li>Houd medicijnen, reacties en gezondheidsnotities beschikbaar wanneer ze relevant zijn.</li><li>Gebruik het overzicht als hulpmiddel in het gesprek, nooit als diagnose.</li></ul><p>Feed Flow vervangt geen IBCLC, verloskundige, verpleegkundige of arts, en beweert geen WHO-Code-certificering of klinische goedkeuring.</p><a class=\"text-link\" href=\"/ambassador\">Samenwerkingen met professionals en ambassadeurs <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Hoe lang moedermelk buiten de koelkast kan staan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Drinkt mijn baby genoeg? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"nursing\"><h2>Een borstvoedingslogboek dat niet in de weg zit</h2><p>Leg borstvoedingssessies vast in een paar tikken en zie de minuten aan de borst naast de flestotalen. Het doel is niet om een voeding een cijfer te geven of te zeggen hoe voeden eruit hoort te zien. Het doel is een betrouwbaar geheugen van wat er gebeurd is als dagen en nachten in elkaar overlopen.</p><ul><li>Borstvoeding, flessen, kolven, water en vaste voeding staan allemaal in de tijdlijn van de dag. Het melktotaal telt flesvoeding, afgekolfde melk en borstvoeding (borstvoeding als schatting). Vaste voeding en water worden apart getoond.</li><li>Zie dagelijkse hoeveelheden en patronen zonder borst en fles in aparte werelden te splitsen.</li><li>Deel hetzelfde babylogboek met een partner of een andere verzorger.</li><li>Voeg een opmerking toe aan elke voeding en markeer hem met <strong>Alleen ik zie dit</strong> als de notitie alleen voor jou is. Typ een tag zoals #aanhappen in een opmerking en kies hem later weer.</li><li><strong>Onderbreek borstvoeding of kolven</strong> als je baby een boertje laat, je van kant wisselt of even pauze nodig hebt, en ga daarna verder. Het blijft één sessie en elke kant houdt zijn eigen tijd bij.</li></ul></section>\n<section id=\"pumping\"><h2>Kolven en afgekolfde melk bij elkaar</h2><p>Kolven is zowel een taak op zich als onderdeel van een latere voeding. Feed Flow houdt kolfgegevens en flessen met afgekolfde melk in hetzelfde overzicht, zodat je makkelijker begrijpt wat er is afgekolfd, wat er is aangeboden en wat je baby echt dronk. Met Premium vergelijkt Feed Flow wat je kolft met wat je baby drinkt.</p><p>Je hoeft in de app niet één manier van voeden te kiezen. Een dag kan borstvoeding, kolven en flesvoeding bevatten, en elk blijft een volwaardig onderdeel van het overzicht.</p><div class=\"note\"><strong>Geen oordeel, geen beloftes over productie</strong><p>Feed Flow beoordeelt je melkproductie niet, stelt geen diagnose bij voedingsproblemen en vervangt geen persoonlijke lactatiebegeleiding. Het geeft jou en de professional die je kiest een duidelijker overzicht om mee te werken.</p></div></section>\n<section id=\"mixed-feeding\"><h2>Gemengde voeding zonder gevoel van falen</h2><p>Combinatievoeding kan gepland zijn, tijdelijk, af en toe, of gewoon wat vandaag werkt. De app behandelt moedermelk en flesvoeding als gegevens in dezelfde voedingsgeschiedenis, niet als tegenstanders.</p><p>FlowCast leert van het gelogde ritme en geeft na ongeveer vier dagen aan wanneer de volgende voeding waarschijnlijk is. De tijd van de volgende voeding staat gratis op het scherm Vandaag als je flessen logt. Die tijd naast de foto van je baby op het startscherm, en de rest van de komende dag, horen bij Premium. Geef je alleen borstvoeding, dan hoort ook de FlowCast-kaart bij Premium. De schatting is gebaseerd op de geschiedenis van je baby en blijft een richtlijn, geen schema dat je moet volgen.</p></section>\n<section id=\"lactation\"><h2>Nuttige geschiedenis voor IBCLC's en lactatiekundigen</h2><p>Een consult is productiever als niemand een week uit het hoofd hoeft te reconstrueren. Ouders kunnen voedingstijden, hoeveelheden uit flessen, kolfgeschiedenis, gezondheidsnotities en groeigegevens meenemen in het gesprek. Met Premium geeft een babyrapport je een deelbare samenvatting.</p><ul><li>Bekijk de volgorde van voedingen in plaats van losse momentopnamen.</li><li>Zie gegevens over flessen en flesvoeding naast de borstvoedingsgeschiedenis.</li><li>Houd medicijnen, reacties en gezondheidsnotities beschikbaar wanneer ze relevant zijn.</li><li>Gebruik het overzicht als hulpmiddel in het gesprek, nooit als diagnose.</li></ul><p>Feed Flow vervangt geen IBCLC, verloskundige, verpleegkundige of arts, en beweert geen WHO-Code-certificering of klinische goedkeuring.</p><a class=\"text-link\" href=\"/ambassador\">Samenwerkingen met professionals en ambassadeurs <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Hoe lang moedermelk buiten de koelkast kan staan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Drinkt mijn baby genoeg? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kan ik borstvoeding en flesvoeding in dezelfde app bijhouden?",
@@ -2096,7 +2158,7 @@
    "faqs": [
     [
      "Is Feed Flow echt gratis?",
-     "Ja. Voedingen, slaap en luiers loggen is gratis. Je eigen gegevens blijven op elke dag te bekijken. Statistieken zijn gratis voor ten minste de laatste zeven dagen, oudere totalen en vergelijkingen horen bij Premium."
+     "Ja. Voedingen, slaap en luiers loggen is gratis. Je eigen gegevens blijven op elke dag te bekijken. Inzichten zijn gratis voor ten minste de laatste zeven dagen, oudere totalen en vergelijkingen horen bij Premium."
     ],
     [
      "Houdt de gratis versie ook slaap en luiers bij?",
@@ -2181,10 +2243,10 @@
    "title": "Vaste voeding, allergenen en reacties bijhouden | Feed Flow",
    "description": "Log vaste voeding, allergeenintroducties en latere reacties in één tijdlijn. Houd gegevens over ei, pinda, melk en andere voeding klaar voor je zorgverlener.",
    "eyebrow": "Vaste voeding & allergenen",
-   "h1": "Een helder voedingsverhaal, ook als de reactie later komt.",
+   "h1": "Een helder overzicht van het eten, ook als de reactie later komt.",
    "intro": "Log maaltijden en allergeenintroducties op het moment zelf. Voeg minuten, uren of dagen later een waargenomen reactie toe, zonder het oorspronkelijke voedingsmiddel en de tijd kwijt te raken.",
    "alt": "Het allergenenoverzicht van Feed Flow met zes van de negen belangrijkste allergenen geïntroduceerd en een lichte markering bij ei.",
-   "body": "\n<section id=\"solids\"><h2>Houd vaste voeding in hetzelfde dagoverzicht</h2><p>De overstap naar vaste voeding brengt ingrediënten, maaltijden, voorkeuren en nieuwe vragen. Feed Flow houdt vaste voeding naast de melkvoedingen, zodat je de dag als geheel ziet in plaats van eten in een apart schriftje bij te houden.</p><p>Gebruik het overzicht om te onthouden wat je aanbood en wanneer, welke allergenen aan bod kwamen en wat je daarna zag. Het is een voedings- en gezondheidsgeschiedenis, geen menu dat je baby moet volgen.</p></section>\n<section id=\"allergens\"><h2>Volg de reis langs de belangrijkste allergenen</h2><p>Het allergenenoverzicht laat in één blik de introducties zien bij negen belangrijke allergeengroepen. De allergenenring toont hoeveel van de negen je hebt geprobeerd. Elk allergeen opent met zijn maaltijden, laatste poging en reactiemarkeringen, zodat een voeding van vorige week niet verdwijnt in een lijst met dagelijkse voedingen.</p><ul><li>Houd gegevens over ei, pinda, noten, koemelk, soja, tarwe, vis, schaaldieren en sesam bij elkaar.</li><li>Zie welke voedingsmiddelen geprobeerd zijn en welke niet.</li><li>Voeg een reactiemarkering en je eigen notities toe.</li><li>Neem de tijdlijn van voeding en reacties mee naar een gekwalificeerde zorgverlener.</li></ul><p>Feed Flow vertelt je niet wanneer je een allergeen moet introduceren, en ook niet of een voedingsmiddel veilig is voor je kind. Volg de lokale richtlijnen en persoonlijk advies, vooral als je baby eczeem, een bestaande allergie of een eerdere reactie heeft.</p></section>\n<section id=\"later-reaction\"><h2>Voorbeeld: gisteren ei, vandaag een reactienotitie</h2><div class=\"data-example\"><span class=\"example-label\">Voorbeeld, geen diagnose</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Gisteren · 12:10</time><strong>Ei wordt gelogd bij de lunch</strong><p>Het voedingsmiddel en de tijd blijven in het allergenenoverzicht staan.</p></div><div class=\"health-event\"><time>Vandaag · 08:40</time><strong>Er komt een reactienotitie bij</strong><p>Je legt vast wat je zag en wanneer het verscheen. De latere notitie blijft verbonden met de voedingsgeschiedenis.</p></div></div></div><p>Een tijdsverband alleen bewijst niet dat een voedingsmiddel een symptoom veroorzaakte. Ander eten, ziekte, huidirritatie en veel alledaagse factoren kunnen samenvallen. Een duidelijk dagboek helpt een professional de situatie te beoordelen; het vervangt die beoordeling niet.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Zo houd je een dagboek bij van allergische reacties <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Weet wanneer het dagboek niet de volgende stap is</h2><p>Zoek bij ernstige, snel verergerende of ademhalingsgerelateerde klachten spoedeisende medische hulp in plaats van eerst te loggen. Neem bij aanhoudende of zorgwekkende klachten contact op met je kinderarts of de lokale gezondheidsdienst.</p><p>Voor op bewijs gebaseerde klinische bronnen over voedselallergie, zie de <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">richtlijnen van het Amerikaanse National Institute of Allergy and Infectious Diseases</a>. Richtlijnen voor gezinnen verschillen per land en per situatie.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Wanneer en hoe je begint met vaste voeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Wanneer je pinda, ei en andere allergenen introduceert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Wanneer baby's water mogen drinken <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"solids\"><h2>Houd vaste voeding in hetzelfde dagoverzicht</h2><p>De overstap naar vaste voeding brengt ingrediënten, maaltijden, voorkeuren en nieuwe vragen. Feed Flow houdt vaste voeding naast de melkvoedingen, zodat je de dag als geheel ziet in plaats van eten in een apart schriftje bij te houden.</p><p>Gebruik het overzicht om te onthouden wat je aanbood en wanneer, welke allergenen aan bod kwamen en wat je daarna zag. Het is een voedings- en gezondheidsgeschiedenis, geen menu dat je baby moet volgen.</p></section>\n<section id=\"allergens\"><h2>Volg de belangrijkste allergenen</h2><p>Het allergenenoverzicht laat in één blik zien welke van de negen belangrijkste allergeengroepen je baby heeft geprobeerd. De allergenenring toont hoeveel van de negen je hebt geprobeerd. Het aantal is gratis. De lijst van welke, met de eerste datum, hoort bij Premium. Elk allergeen opent met zijn maaltijden, laatste poging en reactiemarkeringen, zodat een voeding van vorige week niet verdwijnt in een lijst met dagelijkse voedingen.</p><ul><li>Houd gegevens over ei, pinda, noten, koemelk, soja, tarwe, vis, schaaldieren en sesam bij elkaar.</li><li>Zie welke voedingsmiddelen geprobeerd zijn en welke niet.</li><li>Voeg een reactiemarkering en je eigen notities toe.</li><li>Neem de tijdlijn van voeding en reacties mee naar een gekwalificeerde zorgverlener.</li></ul><p>Feed Flow vertelt je niet wanneer je een allergeen moet introduceren, en ook niet of een voedingsmiddel veilig is voor je kind. Volg de lokale richtlijnen en persoonlijk advies, vooral als je baby eczeem, een bestaande allergie of een eerdere reactie heeft.</p></section>\n<section id=\"later-reaction\"><h2>Voorbeeld: gisteren ei, vandaag een reactienotitie</h2><div class=\"data-example\"><span class=\"example-label\">Voorbeeld, geen diagnose</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Gisteren · 12:10</time><strong>Ei wordt gelogd bij de lunch</strong><p>Het voedingsmiddel en de tijd blijven in het allergenenoverzicht staan.</p></div><div class=\"health-event\"><time>Vandaag · 08:40</time><strong>Er komt een reactienotitie bij</strong><p>Je legt vast wat je zag en wanneer het verscheen. De latere notitie blijft verbonden met de voedingsgeschiedenis.</p></div></div></div><p>Een tijdsverband alleen bewijst niet dat een voedingsmiddel een symptoom veroorzaakte. Ander eten, ziekte, huidirritatie en veel alledaagse factoren kunnen samenvallen. Een duidelijk dagboek helpt een professional de situatie te beoordelen; het vervangt die beoordeling niet.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Zo houd je een dagboek bij van allergische reacties <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Wanneer loggen moet wachten</h2><p>Zoek bij ernstige, snel verergerende of ademhalingsgerelateerde klachten spoedeisende medische hulp in plaats van eerst te loggen. Neem bij aanhoudende of zorgwekkende klachten contact op met je kinderarts of de lokale gezondheidsdienst.</p><p>Voor op bewijs gebaseerde klinische bronnen over voedselallergie, zie de <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">richtlijnen van het Amerikaanse National Institute of Allergy and Infectious Diseases</a>. Richtlijnen voor gezinnen verschillen per land en per situatie.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Wanneer en hoe je begint met vaste voeding <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Wanneer je pinda, ei en andere allergenen introduceert <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Wanneer baby's water mogen drinken <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kan ik een reactie loggen nadat het voedingsmiddel al is vastgelegd?",
@@ -2359,7 +2421,7 @@
    "h1": "Vitamine D uit druppels en flesvoeding, bij elkaar opgeteld",
    "intro": "Log de druppels met één tik. Feed Flow telt de vitamine D uit de flesvoeding van vandaag erbij. Vitamine D bijhouden hoort bij Premium.",
    "alt": "De vitamine D-kaart op het scherm Vandaag van Feed Flow, om 15:02 afgevinkt als vandaag gegeven.",
-   "body": "\n<section id=\"calculation\"><h2>Wat meetelt in het totaal</h2><ul><li>Druppels tellen mee met de dosis die je hebt gelogd.</li><li>Flesvoeding telt mee op basis van hoeveel je baby heeft gedronken en de vitamine D op het etiket. Bij producten die we kennen, vult de app die in. Controleer het met je blik.</li><li>De kaart toont flesvoeding en druppels apart, zodat je ziet waar het totaal vandaan komt.</li><li>Weet de app niet hoeveel vitamine D een product bevat, dan zegt hij dat en telt hij het niet mee.</li></ul><p>Moedermelk wordt niet meegeteld, omdat de app geen etiket heeft om af te lezen.</p></section>\n<section id=\"remaining\"><h2>Wat het scherm je vertelt</h2><p>Bij een baby jonger dan een jaar toont het vitamine D-scherm de flesvoeding en druppels die je die dag hebt gelogd naast het gepubliceerde advies van een gezondheidsinstantie, met een link om het te lezen.</p><p>Elke tik op de druppels slaat je dosis op, en die kun je in Instellingen aanpassen.</p><div class=\"note\"><strong>Je kinderarts bepaalt het plan, niet de app</strong><p>De app telt alleen op wat je hebt gelogd. Hij kan niet zeggen of je baby de juiste hoeveelheid krijgt. Overleg met je kinderarts en volg het etiket van je druppels.</p></div></section>\n<section id=\"habit\"><h2>Eén tik per dag en een herinnering</h2><p>Vink de druppels van vandaag met één tik af en zie wanneer ze zijn gelogd. Het vitamine D-scherm toont op hoeveel van de laatste 14 dagen druppels zijn gelogd.</p><p>Vitamine D bijhouden staat uit totdat je in Instellingen <strong>Vitamine D bijhouden</strong> aanzet. Daarna komt er ’s avonds een herinnering op dagen zonder gelogde druppels. Je kunt de tijd aanpassen of de herinnering uitzetten.</p><p>De druppels die je logt staan in het gedeelde babylogboek. Verzorgers die ook Premium hebben, kunnen zien dat ze zijn gegeven.</p></section>\n<section id=\"sources\"><h2>Lees het advies zelf</h2><p>De CDC legt vitamine D uit voor baby’s die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">moedermelk, flesvoeding of beide</a> krijgen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Lees de gids over vitamine D bijhouden <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"calculation\"><h2>Wat meetelt in het totaal</h2><ul><li>Druppels tellen mee met de dosis die je hebt gelogd.</li><li>Flesvoeding telt mee op basis van hoeveel je baby heeft gedronken en de vitamine D op het etiket. Bij producten die we kennen, vult de app die in. Vergelijk het met wat er op het blik staat.</li><li>De kaart toont flesvoeding en druppels apart, zodat je ziet waar het totaal vandaan komt.</li><li>Weet de app niet hoeveel vitamine D een product bevat, dan zegt hij dat en telt hij het niet mee.</li></ul><p>Moedermelk wordt niet meegeteld, omdat de app geen etiket heeft om af te lezen.</p></section>\n<section id=\"remaining\"><h2>Wat het scherm je vertelt</h2><p>Bij een baby jonger dan een jaar toont het vitamine D-scherm de flesvoeding en druppels die je die dag hebt gelogd naast het gepubliceerde advies van een gezondheidsinstantie, met een link om het te lezen.</p><p>Elke tik op de druppels slaat je dosis op, en die kun je in Instellingen aanpassen.</p><div class=\"note\"><strong>Je kinderarts bepaalt het plan, niet de app</strong><p>De app telt alleen op wat je hebt gelogd. Hij kan niet zeggen of je baby de juiste hoeveelheid krijgt. Overleg met je kinderarts en volg het etiket van je druppels.</p></div></section>\n<section id=\"habit\"><h2>Eén tik per dag en een herinnering</h2><p>Vink de druppels van vandaag met één tik af en zie wanneer ze zijn gelogd. Het vitamine D-scherm toont op hoeveel van de laatste 14 dagen druppels zijn gelogd.</p><p>Vitamine D bijhouden staat uit totdat je in Instellingen <strong>Vitamine D bijhouden</strong> aanzet. Daarna komt er ’s avonds een herinnering op dagen zonder gelogde druppels. Je kunt de tijd aanpassen of de herinnering uitzetten.</p><p>De druppels die je logt staan in het gedeelde babylogboek. Verzorgers die ook Premium hebben, kunnen zien dat ze zijn gegeven.</p></section>\n<section id=\"sources\"><h2>Lees het advies zelf</h2><p>De Amerikaanse gezondheidsdienst CDC legt vitamine D uit voor baby’s die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">moedermelk, flesvoeding of beide</a> krijgen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Lees de gids over vitamine D bijhouden <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [],
    "related": {
     "/guides/vitamin-d-for-babies": "Gids vitamine D bijhouden",
@@ -2470,7 +2532,7 @@
    "h1": "De dagen tussen de bezoeken, voor je opgeschreven.",
    "intro": "Ouders loggen voedingen, luiers, slaap, groei, vaste voeding en reacties op hun iPhone. Met Premium kan het gezin je alles als één rapport geven.",
    "alt": "Een Feed Flow-babyrapport voor Maya, 6 maanden, met een gewone voedingsdag en de totalen van de geboorte tot nu.",
-   "body": "\n<section id=\"today\"><h2>Wat je ermee kunt doen</h2><ul><li><strong>Vraag een gezin een paar dagen te loggen.</strong> Een voeding, een luier of een slaapje is in een paar seconden gelogd, ook door een vermoeide ouder.</li><li><strong>Lees één rapport in plaats van een verhaal uit het geheugen.</strong> Het <a href=\"/baby-report\">babyrapport</a>, onderdeel van Premium, is een pdf met voedingen, natte en vieze luiers, slaap, gewicht op de groeicurve, vaste voeding, allergenen, reacties en de eigen opmerkingen van de ouder. Voor een baby jonger dan twee weken toont de eerste pagina de natte en vieze luiers per dag en de voedingen op een gewone dag.</li><li><strong>Bekijk het voordat je het aanraadt.</strong> In Instellingen staan voorbeeldbaby's met weken aan geschiedenis. Open er een en maak het rapport. Je hoeft niets te loggen.</li><li><strong>Geef het aan je gezinnen.</strong> Professionals krijgen gratis licenties om uit te delen. Schrijf naar <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> en vertel ons over je werk.</li></ul><p>Zelf geen iPhone? Dat is prima. Jij logt niet: het gezin logt en jij leest het rapport.</p></section>\n<section id=\"what-it-records\"><h2>Wat gezinnen kunnen bijhouden</h2><ul><li><strong>Voeding:</strong> borstvoeding met een timer per kant, afgekolfde melk, flesvoeding per product en vaste voeding. Ook kolfsessies en water. <a href=\"/nursing-tracker\">Borstvoeding</a> · <a href=\"/pumping-tracker\">Kolven</a> · <a href=\"/formula-feeding\">Flesvoeding</a></li><li><strong>Uitscheiding en rust:</strong> <a href=\"/diaper-tracker\">natte en vieze luiers</a> met eventueel kleur en consistentie, en <a href=\"/sleep-tracker\">slaap</a> als dutjes en nachten.</li><li><strong>Vaste voeding en allergenen:</strong> de negen belangrijkste allergeengroepen worden herkend in het gelogde eten, en een ouder kan een latere reactie koppelen aan het eten dat hij of zij verdenkt. <a href=\"/solids-allergens\">Vaste voeding en allergenen</a></li><li><strong>Gezondheid:</strong> klachten en ziekteperiodes, medicijnen, vaccins en, met Premium, vitamine D. <a href=\"/baby-health\">Gezondheid van je baby</a></li><li><strong>Groei:</strong> gewicht en, met Premium, lengte en hoofdomtrek vergeleken met de WHO-standaarden, met gecorrigeerde leeftijd bij te vroeg geboren baby's. <a href=\"/growth-development\">Groei</a></li></ul></section>\n<section id=\"boundaries\"><h2>Waar de app bewust stopt</h2><p>Feed Flow legt vast. Het stelt geen diagnoses, zegt nooit tegen een ouder dat de baby \"genoeg\" heeft gehad, geeft geen voedingsadvies en adviseert geen medicijndoseringen. Referentiewaarden staan er met hun bron, en de app vraagt ouders gezondheidswaarden met hun eigen zorgverlener te controleren. Borstvoeding, afgekolfde melk, flesvoeding en vaste voeding worden gelijk behandeld, en er is geen reclame of sponsoring van een maker van flesvoeding, flessen of spenen.</p><p>Een terechte zorg die we van lactatiekundigen horen, is dat cijfers de overhand kunnen krijgen. We zijn het ermee eens dat dat kan gebeuren. Gezinnen kiezen zelf wat ze bijhouden, borstvoeding wordt als tijd gelogd, met een eventuele hoeveelheid als schatting, en de app is makkelijk weg te leggen als het goed gaat.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Wanneer een tracker helpt en wanneer hij druk geeft <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Privacy</h2><p>Het dossier van een gezin staat op hun iPhone en in hun eigen iCloud. Wij kunnen het niet zien, en jij ziet alleen wat een gezin je wil laten zien. Er is geen kliniekdashboard: elk gezin houdt zijn eigen dossier en beslist wat het deelt.</p></section>\n<section id=\"recommend\"><h2>Aanraden aan je gezinnen</h2><p>Het belangrijkste is dat je het zelf nuttig vindt. Is dat zo en wil je het aanraden, dan kun je een eigen link krijgen en een deel van elke verkoop die daarlangs loopt. De cijfers komen van Apple, dus er valt niets te tellen of te melden. De link past in een Linktree, je Instagram-bio of je website.</p><p>Geselecteerde partners krijgen ook een code die hun gezinnen korting geeft op Premium, en een plek op onze site in hun taal, zodat gezinnen hen kunnen vinden. Voedingen, slaap en luiers loggen is gratis. Premium voegt het babyrapport, de rest van de komende dag in FlowCast, vitamine D bijhouden en oudere totalen toe. <a href=\"/professional-collaborations#apply\">Vul het korte formulier in</a> om te beginnen.</p></section>\n",
+   "body": "\n<section id=\"today\"><h2>Wat je ermee kunt doen</h2><ul><li><strong>Vraag een gezin een paar dagen te loggen.</strong> Een voeding, een luier of een slaapje is in een paar seconden gelogd, ook door een vermoeide ouder.</li><li><strong>Lees één rapport in plaats van een verhaal uit het geheugen.</strong> Het <a href=\"/baby-report\">babyrapport</a>, onderdeel van Premium, is een pdf met voedingen, natte en vieze luiers, slaap, gewicht op de groeicurve, vaste voeding, allergenen, reacties en de eigen opmerkingen van de ouder. Voor een baby jonger dan twee weken toont de eerste pagina de natte en vieze luiers per dag en de voedingen op een gewone dag.</li><li><strong>Bekijk het voordat je het aanraadt.</strong> In Instellingen staan voorbeeldbaby's met gegevens van een aantal weken. Open er een en maak het rapport. Je hoeft niets te loggen.</li><li><strong>Geef het aan je gezinnen.</strong> Professionals krijgen gratis licenties om uit te delen. Schrijf naar <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> en vertel ons over je werk.</li></ul><p>Zelf geen iPhone? Dat is prima. Jij logt niet: het gezin logt en jij leest het rapport.</p></section>\n<section id=\"what-it-records\"><h2>Wat gezinnen kunnen bijhouden</h2><ul><li><strong>Voeding:</strong> borstvoeding met een timer per kant, afgekolfde melk, flesvoeding per product en vaste voeding. Ook kolfsessies en water. <a href=\"/nursing-tracker\">Borstvoeding</a> · <a href=\"/pumping-tracker\">Kolven</a> · <a href=\"/formula-feeding\">Flesvoeding</a></li><li><strong>Uitscheiding en rust:</strong> <a href=\"/diaper-tracker\">natte en vieze luiers</a> met eventueel kleur en consistentie, en <a href=\"/sleep-tracker\">slaap</a> als dutjes en nachten.</li><li><strong>Vaste voeding en allergenen:</strong> de negen belangrijkste allergeengroepen worden herkend in het gelogde eten, en een ouder kan een latere reactie koppelen aan het eten dat hij of zij verdenkt. <a href=\"/solids-allergens\">Vaste voeding en allergenen</a></li><li><strong>Gezondheid:</strong> klachten en ziekteperiodes, medicijnen, vaccins en, met Premium, vitamine D. <a href=\"/baby-health\">Gezondheid van je baby</a></li><li><strong>Groei:</strong> gewicht en, met Premium, lengte en hoofdomtrek vergeleken met de WHO-standaarden, met gecorrigeerde leeftijd bij te vroeg geboren baby's. <a href=\"/growth-development\">Groei</a></li></ul></section>\n<section id=\"boundaries\"><h2>Waar de app bewust stopt</h2><p>Feed Flow legt vast. Het stelt geen diagnoses, zegt nooit tegen een ouder dat de baby \"genoeg\" heeft gehad, geeft geen voedingsadvies en adviseert geen medicijndoseringen. Referentiewaarden staan er met hun bron, en de app vraagt ouders gezondheidswaarden met hun eigen zorgverlener te controleren. Borstvoeding, afgekolfde melk, flesvoeding en vaste voeding worden gelijk behandeld, en er is geen reclame of sponsoring van een maker van flesvoeding, flessen of spenen.</p><p>Een terechte zorg die we van lactatiekundigen horen, is dat cijfers de overhand kunnen krijgen. We zijn het ermee eens dat dat kan gebeuren. Gezinnen kiezen zelf wat ze bijhouden, borstvoeding wordt als tijd gelogd, met een eventuele hoeveelheid als schatting, en de app is makkelijk weg te leggen als het goed gaat.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Wanneer een tracker helpt en wanneer hij druk geeft <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Privacy</h2><p>Het logboek van een gezin staat op hun iPhone en in hun eigen iCloud. Wij kunnen het niet zien, en jij ziet alleen wat een gezin je wil laten zien. Er is geen dashboard voor de praktijk: elk gezin houdt zijn eigen logboek en beslist wat het deelt.</p></section>\n<section id=\"recommend\"><h2>Aanraden aan je gezinnen</h2><p>Het belangrijkste is dat je het zelf nuttig vindt. Is dat zo en wil je het aanraden, dan kun je een eigen link krijgen en een deel van elke verkoop die daarlangs loopt. De cijfers komen van Apple, dus er valt niets te tellen of te melden. De link past in een Linktree, je Instagram-bio of je website.</p><p>Geselecteerde partners krijgen ook een code die hun gezinnen korting geeft op Premium, en een plek op onze site in hun taal, zodat gezinnen hen kunnen vinden. Voedingen, slaap en luiers loggen is gratis. Premium voegt het babyrapport, de rest van de komende dag in FlowCast, vitamine D bijhouden en oudere totalen toe. <a href=\"/professional-collaborations#apply\">Vul het korte formulier in</a> om te beginnen.</p></section>\n",
    "faqs": [
     [
      "Kan een gezin zijn Feed Flow-gegevens met mij delen?",
@@ -2531,13 +2593,13 @@
    "description": "Wat de Feed Flow babytracker voor iPhone doet: voeding, slaap, luiers, vaste voeding en allergenen, gezondheid, groei en één rapport, met een link naar elk onderdeel.",
    "eyebrow": "De hele app",
    "h1": "Wat Feed Flow doet, onderdeel voor onderdeel.",
-   "intro": "Feed Flow begon als voedingstracker en is gegroeid tot een volledig babydossier: voeding, slaap, luiers, vaste voeding en allergenen, gezondheid, groei en één rapport. Deze pagina laat zien wat er in de app zit, met een link naar elk onderdeel.",
+   "intro": "Feed Flow begon als voedingstracker en is gegroeid tot een volledig babylogboek: voeding, slaap, luiers, vaste voeding en allergenen, gezondheid, groei en één rapport. Deze pagina laat zien wat er in de app zit, met een link naar elk onderdeel.",
    "alt": "Het startscherm van Feed Flow: laatste en volgende voeding, het melktotaal tot nu toe, en flessen met flesvoeding, een luier en een dutje in één tijdlijn, met de logknop onderaan.",
-   "body": "\n<section id=\"today\"><h2>Elk onderdeel, een voor een</h2><p>Elk onderdeel heeft een eigen pagina die laat zien hoe je het gebruikt en waarom het helpt.</p><ul><li><strong>Voeding:</strong> <a href=\"/nursing-tracker\">borstvoeding</a> en <a href=\"/pumping-tracker\">kolven</a>, met een pauzeknop voor allebei, <a href=\"/formula-feeding\">flesvoeding en flessen</a> met de <a href=\"/bottle-countdown\">flesaftelling</a> en je eigen waarden voor een flesvoeding, <a href=\"/combo-feeding\">combinatievoeding</a> en <a href=\"/flowcast\">FlowCast</a> voor de waarschijnlijke volgende voeding.</li><li><strong>Slaap:</strong> <a href=\"/sleep-tracker\">dutjes en nachten</a>, met een tik gestart en met een veeg beëindigd, met een nacht als één slaap en de keren wakker worden.</li><li><strong>Luiers:</strong> <a href=\"/diaper-tracker\">natte en vieze luiers</a> met één tik, met details als je ze wilt.</li><li><strong>Vaste voeding en allergenen:</strong> <a href=\"/solids-allergens\">voedingsmiddelen, automatisch herkende allergenen en reacties</a> die je kunt koppelen aan het eten dat je verdenkt.</li><li><strong>Gezondheid:</strong> <a href=\"/baby-health\">medicijnen, vaccins, ziekteperiodes</a> en <a href=\"/vitamin-d-tracker\">vitamine D</a> uit druppels en flesvoeding, met Premium.</li><li><strong>Groei:</strong> <a href=\"/growth-development\">gewicht, lengte en hoofdomtrek op de groeicurves</a>, en mijlpalen.</li><li><strong>Het rapport:</strong> <a href=\"/baby-report\">één pdf</a> met alles erin, voor het bezoek aan je kinderarts, lactatiekundige of verloskundige.</li><li><strong>Gezin:</strong> <a href=\"/share-feeding-log\">iedereen die voor je baby zorgt</a> logt in hetzelfde dossier.</li></ul><p>De tijd van de volgende voeding is gratis op het scherm Vandaag als je flessen logt. Die naast de foto van je baby op het startscherm zien, en de rest van de komende dag, hoort bij Premium. Als je alleen borstvoeding geeft, hoort ook de FlowCast-kaart bij Premium. Het rapport hoort bij Premium. Lengte en hoofdomtrek op de groeicurve horen bij Premium. Vitamine D bijhouden hoort bij Premium.</p></section>\n<section id=\"recent\"><h2>Kleine dingen die elke dag helpen</h2><ul><li><strong>De dag rond de foto van je baby.</strong> Het startscherm toont de aantallen van vandaag, met de laatste voeding in de hoek en met Premium ook de volgende.</li><li><strong>Een nacht als één slaap.</strong> Veeg naar Wakker geworden als je baby wakker wordt en naar Weer in slaap als hij weer rustig is. De nacht blijft één slaap tot jij hem beëindigt en wordt getekend als een boog met de keren wakker worden en de voedingen. Je kunt hem later weer openen. <a href=\"/sleep-tracker\">Meer over slaap</a>.</li><li><strong>Borstvoeding en kolven pauzeren.</strong> Neem even pauze en ga verder. Elke kant houdt zijn eigen tijd bij.</li><li><strong>Tags in opmerkingen.</strong> Typ #uitslag in een opmerking en kies je tags later weer.</li><li><strong>Privéopmerkingen.</strong> Markeer een opmerking als \"Alleen ik zie dit\" bij een gedeelde baby.</li><li><strong>Je eigen waarden voor een flesvoeding.</strong> Pas de cijfers van een flesvoeding uit de lijst aan en bewaar ze als je eigen waarden.</li><li><strong>Achteraf aanpassen.</strong> Tik bij een baby die jij hebt toegevoegd op een invoer om die te wijzigen of een opmerking toe te voegen. Mensen die je uitnodigt kunnen de voedingen, slaapjes en luiers die zij hebben gelogd 48 uur lang wijzigen.</li><li><strong>Je eigen eenheden.</strong> Ounces of milliliters, een 12- of 24-uursklok, kcal of kJ, en een taalwissel in de app.</li></ul><div class=\"note\"><strong>Wat je hier niet zult vinden</strong><p>Feed Flow is een logboek. Het stelt geen diagnoses, adviseert geen medicijndoseringen, rangschikt geen merken flesvoeding, verkoopt je gegevens niet en toont geen advertenties.</p></div></section>\n<section id=\"your-idea\"><h2>Waar de ideeën vandaan komen</h2><p>Veel van wat op deze pagina staat, begon als een bericht van een ouder, een lactatiekundige of een kinderarts. Om slaap en luiers is steeds opnieuw gevraagd. Mis je iets, schrijf dan naar <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a>. Elk idee wordt opgeschreven en gelezen.</p><a class=\"text-link\" href=\"/questions\">Vragen die ouders en professionals ons stellen <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"today\"><h2>Elk onderdeel, een voor een</h2><p>Elk onderdeel heeft een eigen pagina die laat zien hoe je het gebruikt en waarom het helpt.</p><ul><li><strong>Voeding:</strong> <a href=\"/nursing-tracker\">borstvoeding</a> en <a href=\"/pumping-tracker\">kolven</a>, met een pauzeknop voor allebei, <a href=\"/formula-feeding\">flesvoeding en flessen</a> met de <a href=\"/bottle-countdown\">flesaftelling</a> en je eigen waarden voor een flesvoeding, <a href=\"/combo-feeding\">combinatievoeding</a> en <a href=\"/flowcast\">FlowCast</a> voor de waarschijnlijke volgende voeding.</li><li><strong>Slaap:</strong> <a href=\"/sleep-tracker\">dutjes en nachten</a>, met een tik gestart en met een veeg beëindigd, en een nacht blijft één slaap, met de wakkere momenten erbij.</li><li><strong>Luiers:</strong> <a href=\"/diaper-tracker\">natte en vieze luiers</a> met één tik, met details als je ze wilt.</li><li><strong>Vaste voeding en allergenen:</strong> <a href=\"/solids-allergens\">voedingsmiddelen, automatisch herkende allergenen en reacties</a> die je kunt koppelen aan het eten dat je verdenkt.</li><li><strong>Gezondheid:</strong> <a href=\"/baby-health\">medicijnen, vaccins, ziekteperiodes</a> en <a href=\"/vitamin-d-tracker\">vitamine D</a> uit druppels en flesvoeding, met Premium.</li><li><strong>Groei:</strong> <a href=\"/growth-development\">gewicht, lengte en hoofdomtrek op de groeicurves</a>, en mijlpalen.</li><li><strong>Het rapport:</strong> <a href=\"/baby-report\">één pdf</a> met alles erin, voor het bezoek aan je kinderarts, lactatiekundige of verloskundige.</li><li><strong>Gezin:</strong> <a href=\"/share-feeding-log\">iedereen die voor je baby zorgt</a> logt in hetzelfde logboek.</li></ul><p>De tijd van de volgende voeding is gratis op het scherm Vandaag als je flessen logt. Die naast de foto van je baby op het startscherm zien, en de rest van de komende dag, hoort bij Premium. Als je alleen borstvoeding geeft, hoort ook de FlowCast-kaart bij Premium. Het rapport hoort bij Premium. Lengte en hoofdomtrek op de groeicurve horen bij Premium. Vitamine D bijhouden hoort bij Premium.</p></section>\n<section id=\"recent\"><h2>Kleine dingen die elke dag helpen</h2><ul><li><strong>De dag rond de foto van je baby.</strong> Het startscherm toont de aantallen van vandaag, met de laatste voeding in de hoek en met Premium ook de volgende.</li><li><strong>Een nacht als één slaap.</strong> Veeg naar Wakker als je baby wakker wordt en naar Weer in slaap als hij weer rustig is. De nacht blijft één slaap tot jij hem beëindigt en wordt getekend als een boog met de wakkere momenten en de voedingen. Je kunt hem later weer openen. <a href=\"/sleep-tracker\">Meer over slaap</a>.</li><li><strong>Borstvoeding en kolven pauzeren.</strong> Neem even pauze en ga verder. Elke kant houdt zijn eigen tijd bij.</li><li><strong>Tags in opmerkingen.</strong> Typ #uitslag in een opmerking en kies je tags later weer.</li><li><strong>Privéopmerkingen.</strong> Markeer een opmerking als \"Alleen ik zie dit\" bij een gedeelde baby.</li><li><strong>Je eigen waarden voor een flesvoeding.</strong> Pas de cijfers van een flesvoeding uit de lijst aan en bewaar ze als je eigen waarden.</li><li><strong>Achteraf aanpassen.</strong> Tik bij een baby die jij hebt toegevoegd op een invoer om die te wijzigen of een opmerking toe te voegen. Mensen die je uitnodigt kunnen de voedingen, slaapjes en luiers die zij hebben gelogd 48 uur lang wijzigen.</li><li><strong>Je eigen eenheden.</strong> Ounces of milliliters, een 12- of 24-uursklok, kcal of kJ, en een taalwissel in de app.</li></ul><div class=\"note\"><strong>Wat je hier niet zult vinden</strong><p>Feed Flow is een logboek. Het stelt geen diagnoses, adviseert geen medicijndoseringen, rangschikt geen merken flesvoeding, verkoopt je gegevens niet en toont geen advertenties.</p></div></section>\n<section id=\"your-idea\"><h2>Waar de ideeën vandaan komen</h2><p>Veel van wat op deze pagina staat, begon als een bericht van een ouder, een lactatiekundige of een kinderarts. Om slaap en luiers is steeds opnieuw gevraagd. Mis je iets, schrijf dan naar <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a>. Elk idee wordt opgeschreven en gelezen.</p><a class=\"text-link\" href=\"/questions\">Vragen die ouders en professionals ons stellen <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Wat kan ik bijhouden in Feed Flow?",
-     "Borstvoeding, kolven, flessen, water, vaste voeding en allergenen, slaap, luiers, medicijnen, vaccinaties, ziekteperiodes, groei en mijlpalen. De invoeren van de dag delen één tijdlijn, en groei, gezondheid en mijlpalen hebben hun eigen plek in de app. Het rapport, de komende dag in FlowCast en vitamine D bijhouden horen bij Premium."
+     "Borstvoeding, kolven, flessen, water, vaste voeding en allergenen, slaap, luiers, medicijnen, vaccinaties, ziekteperiodes, groei en mijlpalen. Alles wat je op een dag logt staat in één tijdlijn, en groei, gezondheid en mijlpalen hebben hun eigen plek in de app. Het rapport, de komende dag in FlowCast en vitamine D bijhouden horen bij Premium."
     ],
     [
      "Hoe stel ik een functie voor?",
@@ -2945,32 +3007,32 @@
    "title": "App voor pasgeborenen: voeding en luiers | Feed Flow!",
    "description": "App voor je pasgeborene op iPhone. Stel de app in vóór de geboorte en deel daarna de dag met je gezin. Voedingen, slaap en luiers loggen is gratis.",
    "h1": "Pasgeborene bijhouden: voeding, luiers en slaap",
-   "hero": "Stel de app in terwijl jullie wachten. Als de eerste weken dan in elkaar overlopen, log je de voeding, de luier en de slaap, en je hoeft niets te onthouden.",
+   "hero": "Stel de app in terwijl jullie wachten. Als de eerste weken dan in elkaar overlopen, log je de voeding, de luier en de slaap, en hoef je niets te onthouden.",
    "crumb": "Pasgeborene",
    "faq_h": "Vragen over de app voor pasgeborenen",
    "article_h": "Neem de eerste weken mee naar de kinderarts",
    "heroes": [
     {
      "caption": "Welke kant, en hoe lang",
-     "alt": "Voedingstimer met een ring per kant en knoppen voor pauze en stoppen."
+     "alt": "Borstvoedingstimer met één ring per kant: 06:32 links, 04:10 rechts, samen 10:42, en de knoppen Pauzeren en Borstvoeding afronden."
     },
     {
-     "caption": "Nat, vies of beide",
-     "alt": "Het luierscherm met de knoppen Nat, Vies en Beide."
+     "caption": "Nat, vies, beide of droog",
+     "alt": "Luiers bijhouden: het luierscherm open boven Vandaag met de knoppen Nat, Vies en Beide, een knop Droog, de regel dat één tik meteen opslaat, en een rij Meer keuzes."
     },
     {
      "caption": "Slaaptijd, live geteld",
-     "alt": "Nachtslaap met de tijd live geteld en de nacht als boog getekend."
+     "alt": "Babyslaap in de nacht: 1 uur en 32 minuten geslapen, geteld vanaf 19:58, de nacht getekend als een boog, en de knoppen Wakker en Nacht beëindigen."
     },
     {
-     "caption": "Ouders en grootouders bij dezelfde baby",
-     "alt": "Het gezinsscherm met de mensen die voor de baby zorgen."
+     "caption": "Beide ouders en een grootouder, bij dezelfde baby",
+     "alt": "Het gezinsscherm van Maya met drie verzorgers: Alex en Anna als co-ouders en Ingrid als grootouder met de toegang Log & bekijk, de voedingen die Alex en Anna deze week hebben gelogd, en de knop Nodig iemand anders uit."
     }
    ],
    "benefits": [
     {
      "h": "Instellen vóór de geboorte",
-     "p": "Kies Nog niet geboren en voeg de uitgerekende datum toe. Het beginscherm telt af. Ondertussen kies je hoe je wilt voeden, hoe de app eruitziet en nodig je helpers uit. Noteren begint bij de geboorte."
+     "p": "Kies Nog niet geboren en voeg de uitgerekende datum toe. Het startscherm telt af. Ondertussen kun je kiezen hoe je wilt voeden en hoe de app eruitziet, en je helpers uitnodigen. Loggen begint als je baby er is."
     },
     {
      "h": "Wanneer dronk je baby voor het laatst?",
@@ -2990,7 +3052,7 @@
     },
     {
      "h": "Dutjes en nachten samen",
-     "p": "Tik op Start slaap als je baby in slaap valt en veeg naar Dutje beëindigen of Nacht beëindigen als hij op is. Slaap later toevoegen kan ook. Het weekoverzicht van slaap hoort bij Premium."
+     "p": "Tik op Slaap starten als je baby in slaap valt en veeg naar Dutje beëindigen of Nacht beëindigen als hij op is. Slaap later toevoegen kan ook. Het weekoverzicht van slaap hoort bij Premium."
     }
    ],
    "faqs": [
@@ -3004,7 +3066,7 @@
     },
     {
      "q": "Werkt het in milliliters en kilo’s?",
-     "a": "Ja. Kies metrische eenheden in Instellingen."
+     "a": "Ja. De eenheden volgen de regio van je iPhone. Je kunt ze wijzigen in Instellingen."
     },
     {
      "q": "Zegt de app of mijn baby genoeg drinkt?",
@@ -3032,12 +3094,989 @@
     "babydagboek"
    ],
    "src": "2bda2a5964"
+  },
+  "nursing-tracker": {
+   "slug": "nl/borstvoeding-kolven",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Borstvoeding bijhouden met een timer | Feed Flow!",
+   "description": "Borstvoeding bijhouden op iPhone: start de timer met één tik, houd links en rechts bij als je wilt en pauzeer als je baby pauzeert. Gratis te downloaden.",
+   "h1": "Borstvoeding bijhouden met een timer die met één tik start",
+   "hero": "Welke kant, en hoe lang. Start de timer met één tik en zie minuten en voedingen op één tijdlijn met slaap en luiers.",
+   "crumb": "Borstvoeding bijhouden",
+   "faq_h": "Vragen over borstvoeding bijhouden",
+   "heroes": [
+    {
+     "caption": "Welke kant, en hoe lang",
+     "alt": "Borstvoedingstimer met één ring per kant: 06:32 links, 04:10 rechts, samen 10:42, en de knoppen Pauzeren en Borstvoeding afronden."
+    },
+    {
+     "caption": "Pauzeer als je baby pauzeert",
+     "alt": "Een gepauzeerde borstvoeding op de timer: één ring op 10:00, gepauzeerd sinds 15:17, met de knoppen Hervatten en Borstvoeding afronden."
+    },
+    {
+     "caption": "Minuten per dag, met links en rechts",
+     "alt": "De kaart Borstvoeding in de inzichten van Maya: 42 minuten per dag over 3 voedingen per dag, balken voor de laatste zeven dagen verdeeld in links en rechts, boven een raster met het tijdstip van elke voeding."
+    },
+    {
+     "caption": "Beide ouders en een grootouder, bij dezelfde baby",
+     "alt": "Het gezinsscherm van Maya met drie verzorgers: Alex en Anna als co-ouders en Ingrid als grootouder met de toegang Log & bekijk, de voedingen die Alex en Anna deze week hebben gelogd, en de knop Nodig iemand anders uit."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Kanten alleen als je dat wilt",
+     "p": "Links en rechts zijn een keuze. Klok de voeding als één geheel, of houd de kanten bij en wissel met één tik."
+    },
+    {
+     "h": "Alleen de voedingstijd telt",
+     "p": "Een boertje, een luier, de deurbel. Pauzeer de timer en ga daarna verder waar je was. De pauze telt niet mee."
+    },
+    {
+     "h": "Minuten en voedingen opgeteld",
+     "p": "Zie het totaal van elke dag, met links en rechts als je de kanten bijhoudt. Een grafiek toont het tijdstip van elke voeding."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Meet de app hoeveel melk mijn baby heeft gedronken?",
+     "a": "Nee. Feed Flow klokt de voeding en meet nooit melk. Als borstvoeding meetelt in het melktotaal van de dag, rekent dat deel met een gebruikelijke hoeveelheid voor de leeftijd van je baby en staat erbij dat het een schatting is."
+    },
+    {
+     "q": "Is het gratis?",
+     "a": "Voedingen, slaap en luiers loggen is gratis. Bij elke voeding blijven de kanten, de pauzes en de dagtotalen bewaard. Je eigen gegevens blijven voor elke dag open. Inzichten zijn gratis voor ten minste de laatste zeven dagen. Oudere totalen en vergelijkingen horen bij Premium."
+    },
+    {
+     "q": "Kan mijn partner de voedingen zien?",
+     "a": "Ja. Nodig je partner of familie uit, en jullie loggen allemaal voedingen voor dezelfde baby. Dat is gratis. Het gedeelde logboek staat op jullie telefoons en in de iCloud van degene die de baby heeft toegevoegd, niet op onze servers, en wij hebben er geen toegang toe."
+    },
+    {
+     "q": "Kan ik een voeding loggen die ik vergeten ben te klokken?",
+     "a": "Ja. Kies Snel loggen in het logmenu en stel in wanneer de voeding eindigde en hoe lang die duurde."
+    }
+   ],
+   "related": {
+    "/pumping-tracker": "Kolven bijhouden",
+    "/formula-feeding": "Flesvoeding en flessen bijhouden",
+    "/sleep-tracker": "Slaap bijhouden"
+   },
+   "family_alt": "Een moeder met haar lachende baby op een bank",
+   "queries": [
+    "borstvoeding bijhouden app",
+    "borstvoeding timer",
+    "links en rechts borstvoeding bijhouden"
+   ],
+   "src": "843dfcccb8"
+  },
+  "pumping-tracker": {
+   "slug": "nl/kolven-bijhouden",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Kolven bijhouden: kolflogboek op iPhone | Feed Flow!",
+   "description": "Kolven bijhouden op iPhone: klok elke sessie en log de milliliters zonder te typen. Eén totaal, of links en rechts, naast elke voeding. Gratis te downloaden.",
+   "h1": "Kolven bijhouden, tot op de milliliter",
+   "hero": "Start de timer, voeg de milliliters toe en zie wat je hebt gekolfd naast wat je baby heeft gedronken.",
+   "crumb": "Kolven bijhouden",
+   "faq_h": "Vragen over kolven bijhouden",
+   "heroes": [
+    {
+     "caption": "Versleep de fles of tik op een snelle hoeveelheid",
+     "alt": "Kolftimer op iPhone: een sessie op 10:42, de hoeveelheid tot nu toe in een fles die je kunt verslepen, en drie snelle hoeveelheden."
+    },
+    {
+     "caption": "Elke sessie in het dagboek",
+     "alt": "Het dagboek van Maya voor vrijdag 25 december: het totaal uit flessen, 5 voedingen en 15 minuten borstvoeding, een kaart Vaste voeding met banaan en avocado, en een deel Gekolfd met 2 sessies, de tweede met links en rechts."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Loggen zonder te typen",
+     "p": "Versleep de fles of tik op een snelle hoeveelheid. Log één getal, of zet links en rechts aan, dan houdt elke kant een eigen hoeveelheid. Pauzeer de timer als dat nodig is."
+    },
+    {
+     "h": "Elke sessie in het dagboek",
+     "p": "Bij elke sessie staan de milliliters, en links en rechts als je die logt. Verkeerde tijd of verkeerde kant? Tik later op de sessie om die te wijzigen of te verwijderen."
+    },
+    {
+     "h": "Flessen met afgekolfde melk krijgen een eigen aftelling",
+     "p": "De aftelling begint als je de fles in de app start en laat zien hoeveel er nog over is van de tijd die je hebt ingesteld."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Telt kolven als een voeding?",
+     "a": "Nee. Kolven wordt als kolven gelogd, nooit als voeding. De voeding is de fles die je baby drinkt."
+    },
+    {
+     "q": "Kan ik mijn dagtotaal zien?",
+     "a": "Ja. Het dagboek van die dag laat zien hoeveel milliliter je hebt gekolfd en in hoeveel sessies, naast wat je baby heeft gedronken."
+    },
+    {
+     "q": "Kan ik zien of één kant meer geeft?",
+     "a": "Ja, als je links en rechts logt. Elke sessie in het dagboek toont beide kanten, en Inzichten vergelijkt links en rechts over je laatste 14 sessies. De vergelijking is gratis voor ten minste de laatste zeven dagen. Gaan die sessies verder terug, dan kan er Premium voor nodig zijn."
+    },
+    {
+     "q": "Hoe lang is de aftelling voor afgekolfde melk?",
+     "a": "Die begint op twee uur. Je kunt dat wijzigen in Instellingen, bij Termijn van de fles."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Borstvoeding bijhouden",
+    "/formula-feeding": "Flesvoeding en flessen bijhouden",
+    "/combo-feeding": "Combinatievoeding"
+   },
+   "family_alt": "Een moeder met haar lachende baby op een bank",
+   "queries": [
+    "kolven bijhouden app",
+    "kolflogboek",
+    "afgekolfde melk bijhouden"
+   ],
+   "src": "eb4e67a1a0"
+  },
+  "formula-feeding": {
+   "slug": "nl/flesvoeding-bijhouden",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Flesvoeding bijhouden met aftelling | Feed Flow!",
+   "description": "Flesvoeding bijhouden op iPhone met een aftelling per fles: zie hoeveel tijd er nog is en hoeveel er is gedronken, en log met één hand. Gratis te downloaden.",
+   "h1": "Flesvoeding bijhouden met een aftelling per fles",
+   "hero": "Zie hoeveel tijd deze fles nog heeft. De aftelling loopt vanaf het moment dat je de fles in de app start, en de gedronken milliliters staan erbij. Is de tijd die je hebt ingesteld voorbij, dan zegt de fles dat en log je met één tik wat er is gedronken.",
+   "crumb": "Flesvoeding en flessen bijhouden",
+   "faq_h": "Vragen over flesvoeding bijhouden",
+   "article_h": "Meer over flesvoeding bijhouden",
+   "heroes": [
+    {
+     "caption": "Hoe lang de fles al klaarstaat, en hoeveel er is gedronken",
+     "alt": "Flesvoeding bijhouden op iPhone: een lopende fles met de aftelring op 39:52, gestart om 14:59 en klaar om 15:59, met de gedronken hoeveelheid en wat er over is, en de knoppen Log · fles houden en Log · afronden."
+    },
+    {
+     "caption": "Sleep naar wat er over is, de app telt de rest",
+     "alt": "Dezelfde fles met wat er over is en wat er is gedronken, met een schuif die in kleine stappen beweegt en de knoppen Log · fles houden en Log · afronden."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Een aftelling vanaf het moment dat je de fles start",
+     "p": "De ring telt de ingestelde tijd af, en daaronder staat hoeveel er tot nu toe is gedronken. Een fles met afgekolfde melk krijgt een eigen tijd."
+    },
+    {
+     "h": "Als de tijd om is, zie je dat",
+     "p": "De ring komt op 0:00 en één knop logt wat er tot nu toe is gedronken. Pas de hoeveelheid eerst aan als je baby meer of minder heeft gehad."
+    },
+    {
+     "h": "Sleep naar wat er over is",
+     "p": "Sleep de melklijn naar beneden tot waar de melk in de fles staat, en de app rekent uit hoeveel je baby heeft gedronken. De schuif beweegt in kleine stappen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Hoeveel tijd krijg ik, en kan ik dat wijzigen?",
+     "a": "Eén uur voor klaargemaakte flesvoeding en twee uur voor afgekolfde melk, geteld vanaf het moment dat je de fles in de app start. De Amerikaanse gezondheidsdienst CDC zegt dat je flesvoeding binnen 2 uur na het klaarmaken gebruikt, en binnen 1 uur nadat de voeding is begonnen. Je kunt beide tijden wijzigen in Instellingen, bij Termijn van de fles. De app kan de melk niet testen. Jij beslist, met het etiket en je kinderarts."
+    },
+    {
+     "q": "Werkt het in milliliters?",
+     "a": "Ja. Een telefoon die op Nederland of België is ingesteld, begint in milliliters. Je kunt de eenheid wijzigen in Instellingen. De schuif en de totalen volgen dezelfde eenheid."
+    },
+    {
+     "q": "Werkt het ook voor flessen met afgekolfde melk?",
+     "a": "Ja. Een fles met afgekolfde melk krijgt een eigen aftelling. Borstvoeding, kolven en vaste voeding staan in hetzelfde menu."
+    },
+    {
+     "q": "Onthoudt de app welke flesvoeding ik gebruik?",
+     "a": "Ja. Kies je flesvoeding met de knop Product, en elke gelogde fles houdt de flesvoeding die je hebt gekozen."
+    },
+    {
+     "q": "Kan mijn partner ook flessen loggen?",
+     "a": "Ja. Nodig je partner of familie uit, en jullie loggen allemaal voedingen voor dezelfde baby. Dat is gratis. Het gedeelde logboek staat op jullie telefoons en in de iCloud van degene die de baby heeft toegevoegd, niet op onze servers, en wij hebben er geen toegang toe."
+    },
+    {
+     "q": "Is de aftelling van de fles gratis?",
+     "a": "Ja. Een fles loggen en de aftelling zijn gratis."
+    }
+   ],
+   "related": {
+    "/guides/how-much-formula-by-age": "Hoeveel flesvoeding per leeftijd",
+    "/pumping-tracker": "Kolven bijhouden",
+    "/nursing-tracker": "Borstvoeding bijhouden",
+    "/bottle-countdown": "Aftelling van de fles"
+   },
+   "article": {
+    "h": "Flessen en aftellingen",
+    "html": "<p>Log wat je hebt klaargemaakt en wat je baby heeft gedronken, in milliliters.</p><p>De aftelling is een geheugensteun, geen sensor.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Flesvoeding klaarmaken en bewaren ARROW</a>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een moeder die haar baby de fles geeft",
+   "queries": [
+    "flesvoeding bijhouden app",
+    "aftelling fles baby",
+    "fles timer baby"
+   ],
+   "src": "2a056a196e"
+  },
+  "solids-allergens": {
+   "slug": "nl/vaste-voeding-allergenen",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Vaste voeding en allergenen bijhouden | Feed Flow!",
+   "description": "Vaste voeding en allergenen bijhouden op iPhone: log elke maaltijd per voedingsmiddel, zie hoeveel van de negen grote allergenen je baby heeft geproefd en noteer reacties.",
+   "h1": "Vaste voeding en allergenen bijhouden, maaltijd voor maaltijd",
+   "hero": "Log de maaltijd, voedingsmiddel voor voedingsmiddel. De app telt hoeveel van de negen grote allergenen je baby heeft geproefd, en je noteert een reactie zodra je die ziet. Elke maaltijd staat naast de melkvoedingen.",
+   "crumb": "Vaste voeding en allergenen",
+   "faq_h": "Vragen over vaste voeding en allergenen bijhouden",
+   "article_h": "Meer over vaste voeding en allergenen bijhouden",
+   "heroes": [
+    {
+     "caption": "Log de maaltijd, voedingsmiddel voor voedingsmiddel",
+     "alt": "Vaste voeding bijhouden: een lopend tussendoortje met een timer op 12:00, appel, avocado, zoete aardappel en banaan toegevoegd, en hoeveel in totaal: een hapje, een beetje, gemiddeld of veel, met gemiddeld gekozen."
+    },
+    {
+     "caption": "Elk allergeen, met de eerste datum. Het volledige overzicht met Premium",
+     "alt": "Allergenenkaart, 6 van 9 geïntroduceerd: melk, ei, pinda, soja, tarwe en sesam, elk met een eerste datum en het aantal keer geproefd, noten, vis en schaaldieren nog niet geprobeerd, en de knop Reactie loggen."
+    },
+    {
+     "caption": "Wat je baby al heeft geproefd",
+     "alt": "Een overzicht van de 18 voedingsmiddelen die Maya heeft geproefd, met blauwe bes op 24 december als nieuwste, allergenen gemarkeerd, en een lijst Meest gegeten met banaan, peer, havermout, avocado en zoete aardappel en hun eerste datums."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Voedingsmiddelen die niet op de lijst staan",
+     "p": "Typ je eigen voedingsmiddel en het wordt bij de maaltijd bewaard. Wat je zelf typt, telt niet mee voor de allergenen."
+    },
+    {
+     "h": "Elk allergeen, een eigen geschiedenis",
+     "p": "Het aantal geproefde allergenen is gratis. De lijst van welke dat zijn, met eerste datums en het aantal keer geproefd, hoort bij Premium. De reacties die je hebt opgeschreven, kun je altijd gratis bekijken."
+    },
+    {
+     "h": "Voeg foto's van een reactie toe",
+     "p": "Noteer wanneer de reactie begon en wanneer die over was, en voeg tot vijf foto's tegelijk toe. Ze blijven op de telefoon waarmee ze zijn gemaakt."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Welke allergenen volgt de app?",
+     "a": "Melk, ei, pinda, noten, soja, tarwe, vis, schaaldieren en sesam. Selderij, mosterd, lupine, weekdieren en sulfieten staan in een eigen lijst Minder gangbaar."
+    },
+    {
+     "q": "Zegt de app wanneer ik met een voedingsmiddel moet beginnen?",
+     "a": "Nee. Er is geen plan of schema. De app bewaart wat je baby heeft gegeten en eventuele reacties. Het advies van je kinderarts gaat voor."
+    },
+    {
+     "q": "Waarschuwt de app me voor een reactie?",
+     "a": "Alleen in één geval. Kies je bij het loggen zwelling of moeite met ademen, dan toont de app een melding dat je nu medische hulp moet zoeken. Verder bewaart de app wat je zag en wanneer, en stelt nooit een diagnose. Bel in een noodgeval het alarmnummer."
+    },
+    {
+     "q": "Kan ik noteren hoeveel mijn baby heeft gegeten?",
+     "a": "Ja. Als je een maaltijd logt, kies je hoeveel in totaal: een hapje, een beetje, gemiddeld of veel."
+    }
+   ],
+   "related": {
+    "/guides/allergen-reaction-diary": "Dagboek van allergische reacties",
+    "/baby-health": "Babygezondheid",
+    "/nursing-tracker": "Borstvoeding bijhouden"
+   },
+   "article": {
+    "h": "Een reactie, opgeschreven",
+    "html": "<p>Na een nieuw voedingsmiddel schrijf je op wat je zag, wanneer het begon, wanneer het over was en aan welk voedingsmiddel je denkt. Elke notitie houdt een eigen tijd, zodat de volgorde duidelijk is als je met je kinderarts praat.</p><p>Een reactie na een voedingsmiddel betekent niet dat het voedingsmiddel de oorzaak is. Je baby kan ook verkouden zijn, een droge huid hebben of op dezelfde dag nog iets nieuws hebben gegeten. Feed Flow houdt het dagboek bij, je kinderarts leest het.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Zo houd je een dagboek van allergische reacties bij ARROW</a>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een moeder en een vader liggen naast hun lachende baby",
+   "queries": [
+    "vaste voeding bijhouden app",
+    "allergenen baby bijhouden",
+    "eerste hapjes logboek"
+   ],
+   "src": "80f23f7287"
+  },
+  "sleep-tracker": {
+   "slug": "nl/slaap-bijhouden",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Babyslaap bijhouden: dutjes en nachten | Feed Flow!",
+   "description": "Babyslaap bijhouden op iPhone: tik op Slaap starten als je baby in slaap valt, noteer elke keer wakker in de nacht en zie dutjes en nachten naast elke voeding.",
+   "h1": "Babyslaap bijhouden, dutjes en nachten",
+   "hero": "Kies Slaap in het logmenu en tik op Slaap starten als je baby in slaap valt. Het scherm laat zien hoe lang je baby slaapt, en dutjes en nachten staan naast elke voeding.",
+   "crumb": "Slaap bijhouden",
+   "faq_h": "Vragen over babyslaap bijhouden",
+   "article_h": "Meer over babyslaap bijhouden",
+   "heroes": [
+    {
+     "caption": "Slaaptijd, live geteld",
+     "alt": "Babyslaap in de nacht: 1 uur en 32 minuten geslapen, geteld vanaf 19:58, de nacht getekend als een boog, en de knoppen Wakker en Nacht beëindigen."
+    },
+    {
+     "caption": "Wakker worden beëindigt de nacht niet",
+     "alt": "Dezelfde nacht na één keer wakker: vannacht 5 uur en 37 minuten geslapen, 1 keer wakker, 2 uur en 25 minuten in dit deel, de nachtboog, en de knoppen Wakker en Nacht beëindigen."
+    },
+    {
+     "caption": "De slaap van vandaag, de langste periode en de afgelopen nacht",
+     "alt": "Het scherm Vandaag van Maya met de melk tot nu toe, 4 voedingen in totaal, en de slaapkaart: 15 uur, 3 keer geslapen vandaag, een langste periode van 12 uur, en de afgelopen nacht van 18:30 tot 6:30 op een balk voor de dag."
+    },
+    {
+     "caption": "Beide ouders en een grootouder, bij dezelfde baby",
+     "alt": "Het gezinsscherm van Maya met drie verzorgers: Alex en Anna als co-ouders en Ingrid als grootouder met de toegang Log & bekijk, de voedingen die Alex en Anna deze week hebben gelogd, en de knop Nodig iemand anders uit."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Dutjes en nachten, vanzelf uit elkaar",
+     "p": "Je hoeft niet aan te geven dat iets een dutje is. Feed Flow scheidt dutjes en nachten op tijdstip."
+    },
+    {
+     "h": "Een nacht met wakkere momenten blijft één nacht",
+     "p": "Schuif naar Wakker als je baby wakker wordt en naar Weer in slaap als je baby weer slaapt, zo vaak als nodig. Schuif naar Nacht beëindigen als de nacht voorbij is. Vergeten? Je kunt de tijd achteraf corrigeren."
+    },
+    {
+     "h": "De slaap van vandaag, in cijfers",
+     "p": "Vandaag toont de geslapen uren, de langste periode en de afgelopen nacht, getekend op een lijn over de dag."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Voorspelt de app dutjes of wakkere periodes?",
+     "a": "Nee. Slaap in Feed Flow is een logboek van wat er is gebeurd: wanneer je baby sliep, hoe lang, en hoe de nacht ging. Geen schema's en geen slaapplannen."
+    },
+    {
+     "q": "Kunnen beide ouders een slaap beëindigen?",
+     "a": "Ja. Met delen met het gezin ziet de andere ouder de lopende slaap op de eigen telefoon en kan die een wakker moment noteren of de nacht beëindigen."
+    },
+    {
+     "q": "Ik ben vergeten te starten. Kan ik het later toevoegen?",
+     "a": "Ja. Voeg een eerdere slaap toe met de begintijd en de tijd van wakker worden. Tik op een slaap om die te wijzigen. Mensen die je uitnodigt, kunnen de slaap die zij hebben gelogd 48 uur lang wijzigen."
+    },
+    {
+     "q": "Wat als ik vergeet de nacht te beëindigen?",
+     "a": "Heb je de laatste keer wakker genoteerd, dan beëindigt de app de nacht op dat moment, zodra er 90 minuten voorbij zijn en nooit vóór 6 uur 's ochtends. Heb je dat niet genoteerd, dan loopt de slaap door tot je die beëindigt."
+    },
+    {
+     "q": "Hoe ver kan ik terugkijken?",
+     "a": "Je eigen gegevens blijven voor elke dag open. Inzichten zijn gratis voor ten minste de laatste zeven dagen. Oudere totalen en vergelijkingen horen bij Premium. Het weekoverzicht van nachten en dutjes hoort ook bij Premium."
+    },
+    {
+     "q": "Kan ik zien hoe lang mijn baby erover doet om in slaap te vallen?",
+     "a": "Ja. De app telt normaal vanaf het moment dat je baby in slaap valt. Wil je tellen vanaf het moment dat je je baby neerlegt, ga dan naar Instellingen, dan Slaap, en kies Sessie. Noteer daarna In slaap gevallen als je baby in slaap valt."
+    }
+   ],
+   "related": {
+    "/diaper-tracker": "Luiers bijhouden",
+    "/nursing-tracker": "Borstvoeding bijhouden",
+    "/baby-health": "Babygezondheid"
+   },
+   "article": {
+    "h": "Je schuift om een slaap te beëindigen",
+    "html": "<p>In de app beëindig je een slaap door te schuiven, zodat een verkeerde tik de nacht niet kan beëindigen. Op het toegangsscherm tik je op Beëindig en daarna nog een keer om te bevestigen.</p>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een vader met zijn baby op de arm bij een raam",
+   "queries": [
+    "babyslaap bijhouden app",
+    "dutjes bijhouden",
+    "slaaplogboek baby"
+   ],
+   "src": "0b6315c40c"
+  },
+  "diaper-tracker": {
+   "slug": "nl/luiertracker",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Luiers bijhouden: nat en vies met één tik | Feed Flow!",
+   "description": "Luiers bijhouden op iPhone: log nat, vies, beide of droog met één tik, voeg kleur, structuur of een foto toe als je wilt, en zie de aantallen per week. Gratis te downloaden.",
+   "h1": "Luiers bijhouden: nat of vies, één tik",
+   "hero": "Tik op nat, vies, beide of droog en het is opgeslagen. Ziet een poepluier er anders uit, tik dan op Meer keuzes om kleur, structuur of een foto toe te voegen.",
+   "crumb": "Luiers bijhouden",
+   "faq_h": "Vragen over luiers bijhouden",
+   "article_h": "Meer over luiers bijhouden",
+   "heroes": [
+    {
+     "caption": "Nat, vies, beide of droog",
+     "alt": "Luiers bijhouden: het luierscherm open boven Vandaag met de knoppen Nat, Vies en Beide, een knop Droog, de regel dat één tik meteen opslaat, en een rij Meer keuzes."
+    },
+    {
+     "caption": "Kleur, structuur en hoeveelheid, als je dat wilt",
+     "alt": "De luierdetails bij poep: kleuren van zwart tot bleek of wit, structuur van hard tot waterig, hoeveelheid van veeg tot veel, en Ook gezien met slijm, bloed, gelekt en uitslag."
+    },
+    {
+     "caption": "Een week luiers in één oogopslag",
+     "alt": "De luierkaart op het tabblad Baby van Maya, onder Gezondheid: vandaag 4 nat en 1 vies, de laatste 7 dagen 43 nat en 12 vies, en een grafiek over 7 dagen met natte en vieze luiers per dag boven een rij poepkleuren."
+    },
+    {
+     "caption": "Beide ouders en een grootouder, bij dezelfde baby",
+     "alt": "Het gezinsscherm van Maya met drie verzorgers: Alex en Anna als co-ouders en Ingrid als grootouder met de toegang Log & bekijk, de voedingen die Alex en Anna deze week hebben gelogd, en de knop Nodig iemand anders uit."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Opgeslagen zodra je tikt",
+     "p": "Open Luier en tik op wat je hebt gevonden. Was de luier droog toen je keek, log dat dan ook."
+    },
+    {
+     "h": "Kleur en structuur, als je dat wilt",
+     "p": "Bij Meer keuzes vind je kleur, structuur, hoeveelheid, wat je verder zag en een foto. Niets daarvan is verplicht."
+    },
+    {
+     "h": "De week in één oogopslag",
+     "p": "Onder Baby en dan Gezondheid zie je hoeveel luiers nat waren en hoeveel vies, vandaag en in de laatste 7 dagen. De grafiek per dag hoort bij Premium."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wat kan ik noteren behalve nat en vies?",
+     "a": "Kleur en structuur, hoeveel, en wat je verder zag, zoals uitslag of een lekkende luier, met een foto of een notitie. Een foto blijft op de telefoon waarmee die is gemaakt. De rest gaat naar iedereen die toegang heeft tot het logboek van je baby."
+    },
+    {
+     "q": "Zegt de app het als er iets mis is?",
+     "a": "Nee. De app toont je eigen gegevens en beoordeelt nooit een luier. Bij een paar kleuren, of als je bloed aangeeft, raadt een korte regel aan om het aan je kinderarts te laten zien. De bron, de vereniging van Amerikaanse kinderartsen (AAP), is één tik weg."
+    },
+    {
+     "q": "Kan mijn partner ook luiers loggen?",
+     "a": "Ja. Met delen met het gezin verschijnt een luier die op de ene telefoon is gelogd ook op de andere."
+    },
+    {
+     "q": "Hoe ver kan ik terugkijken?",
+     "a": "Je eigen gegevens blijven voor elke dag open. Inzichten zijn gratis voor ten minste de laatste zeven dagen. Oudere totalen en vergelijkingen horen bij Premium. De grafiek per dag hoort ook bij Premium."
+    }
+   ],
+   "related": {
+    "/sleep-tracker": "Slaap bijhouden",
+    "/baby-health": "Babygezondheid",
+    "/nursing-tracker": "Borstvoeding bijhouden"
+   },
+   "article": {
+    "h": "Waar je de luiers terugziet",
+    "html": "<ul><li><strong>Vandaag:</strong> het aantal nat en vies, en het tijdstip van de laatste verschoning.</li><li><strong>Tijdlijn:</strong> elke verschoning van de dag, naast voedingen en slaap.</li></ul>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een vader met zijn baby op de arm bij een raam",
+   "queries": [
+    "luiers bijhouden app",
+    "natte luiers tellen",
+    "poepluier kleur bijhouden"
+   ],
+   "src": "471629585d"
+  },
+  "growth-development": {
+   "slug": "nl/groei-en-ontwikkeling",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Groei van je baby bijhouden met groeicurve | Feed Flow!",
+   "description": "Log gewicht, lengte en hoofdomtrek en zie het gewicht van je baby op de groeicurve. Vink mijlpalen af als ze er zijn, met foto's.",
+   "h1": "Groei van je baby bijhouden met percentielen",
+   "hero": "Elke weging op de groeicurve. De app tekent het gewicht in kilo's, bewaart lengte en hoofdomtrek in centimeters en laat zien waar het gewicht op de groeicurve ligt. Vink mijlpalen af als ze er zijn.",
+   "crumb": "Groei en ontwikkeling",
+   "faq_h": "Vragen over de groei van je baby bijhouden",
+   "article_h": "Meer over de groei van je baby bijhouden",
+   "heroes": [
+    {
+     "caption": "Elke weging op de groeicurve",
+     "alt": "De gewichtskaart van Maya op het tabblad Groei: de laatste weging op 23 december op het 54e percentiel, de wegingen getekend tussen het 3e en het 97e percentiel, en een tabel met de laatste drie wegingen."
+    },
+    {
+     "caption": "Voeg een weging toe van thuis of van het consultatiebureau",
+     "alt": "Het scherm om gewicht te loggen: de datum, een keuze tussen Thuis en Consultatiebureau, een opmerkingenveld, Tags toevoegen, en een gewicht met de vorige weging eronder."
+    },
+    {
+     "caption": "Eerste keren, afgevinkt met de datum",
+     "alt": "Het tabblad Mijlpalen: Welkom in de wereld, Eerste keer aanleggen / eerste fles en Terug op geboortegewicht, daarna Volgt een gezicht en Eerste sociale lach met een notitie, elk afgevinkt met de datum en een cameraknop."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Wegingen op de groeicurve",
+     "p": "Elke weging wordt in kilo's op de groeicurve getekend, met het laatste percentiel ernaast."
+    },
+    {
+     "h": "Log in kilo's en centimeters",
+     "p": "Vul gewicht in kilo's in, en lengte en hoofdomtrek in centimeters. Geef bij elke meting aan of die van thuis of van het consultatiebureau komt. Heb je allebei, dan kun je de grafiek op een van de twee filteren."
+    },
+    {
+     "h": "Eerste keren, bewaard als ze gebeuren",
+     "p": "Vink een mijlpaal af als die er is. Voeg je eigen momenten toe, met een notitie en foto's."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Is de groeicurve gratis?",
+     "a": "Ja. De gewichtscurve en het laatste percentiel zijn gratis. Lengte en hoofdomtrek op de groeicurve horen bij Premium."
+    },
+    {
+     "q": "Wat betekent een percentiel?",
+     "a": "Het vergelijkt je baby met de referentie van de WHO. Het 25e percentiel betekent dat ongeveer 25 van de 100 baby's van dezelfde leeftijd en hetzelfde geslacht minder wegen. Het beschrijft de groei van je baby en geeft er geen oordeel over."
+    },
+    {
+     "q": "Mijn baby is te vroeg geboren. Rekent de app met de gecorrigeerde leeftijd?",
+     "a": "Ja. Voeg de uitgerekende datum toe als je baby vóór 37 weken is geboren, dan rekenen de curves tot 24 maanden met de gecorrigeerde leeftijd."
+    },
+    {
+     "q": "Kan ik het meenemen naar de kinderarts?",
+     "a": "Ja. Het rapport zet voeding, groei en mijlpalen in één pdf die je meeneemt naar een afspraak of vooraf stuurt. Het rapport hoort bij Premium."
+    },
+    {
+     "q": "Komen mijlpalen ook op de telefoon van mijn partner?",
+     "a": "Nee. Ze blijven op de telefoon waarop je ze toevoegt."
+    }
+   ],
+   "related": {
+    "/guides/who-growth-percentiles": "Groeipercentielen uitgelegd",
+    "/baby-report": "Babyrapport",
+    "/baby-health": "Babygezondheid",
+    "/solids-allergens": "Vaste voeding en allergenen"
+   },
+   "article": {
+    "h": "Eén weging van het consultatiebureau",
+    "html": "<p>Heb je één meting van een controle? De <a href=\"/tools/baby-growth-percentile-calculator\">rekenhulp voor groeipercentielen (in het Engels)</a> zet die op de groeicurve, zonder dat er iets wordt opgeslagen of verstuurd.</p><p>Feed Flow gebruikt de <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO-groeistandaarden voor kinderen</a>. Je kinderarts gebruikt misschien een andere curve, en bekijkt een meting samen met het onderzoek en de voorgeschiedenis van je baby.</p>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een moeder en een vader liggen naast hun lachende baby",
+   "queries": [
+    "groei baby bijhouden app",
+    "groeicurve baby",
+    "percentiel gewicht baby"
+   ],
+   "src": "34b01ee774"
+  },
+  "baby-health": {
+   "slug": "nl/baby-gezondheid",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Babygezondheid: markeer wat je wilt vragen | Feed Flow!",
+   "description": "Markeer alles wat je logt en vind het terug bij de afspraak. Vaccins, medicijnen, reacties en ziektedagen, met de datums, in één iPhone-app.",
+   "h1": "Babygezondheid bijhouden: markeer wat je de kinderarts wilt vragen",
+   "hero": "Markeer wat je logt en kom erop terug als je bij de kinderarts bent. Vaccins, medicijnen en reacties staan op dezelfde tijdlijn als elke voeding, luier en slaap.",
+   "crumb": "Babygezondheid",
+   "faq_h": "Vragen over babygezondheid bijhouden",
+   "article_h": "Meer over babygezondheid bijhouden",
+   "heroes": [
+    {
+     "caption": "Markeer iets, met een notitie en een onderwerp",
+     "alt": "Het opmerkingenscherm bij een luier met de notitie 'Hier bij de volgende afspraak naar vragen.', onderwerpen van Symptoom tot Anders, Tags toevoegen, en de markering aan."
+    },
+    {
+     "caption": "Veeg over een rij om te markeren of een opmerking te maken",
+     "alt": "De lijst Vandaag van Maya onder een kaart Vitamine D, met een kolfsessie die opzij is geveegd en een markeerknop en een opmerkingsknop toont, daarna de voedingen van vandaag met de langste en gemiddelde tussentijd, en regels voor Nat, Dutje en Borstvoeding."
+    },
+    {
+     "caption": "Neem het rapport mee naar de afspraak. Onderdeel van Premium",
+     "alt": "Het babyrapport van Maya, een pdf-voorbeeld met de knop Deel PDF: een voedingsrapport van de geboorte tot nu, 7 tot 9 voedingen per dag, en een tabel met borstvoeding, flesvoeding, afgekolfde melk en maaltijden."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Onthoud wat je wilt vragen",
+     "p": "Uitslag, een korte nacht, een vreemde luier. Veeg over de regel om die te markeren en zet je vraag erbij als opmerking. Die blijft staan tot je eraan toe bent."
+    },
+    {
+     "h": "Filter op onderwerp",
+     "p": "Bij elke markering kun je aangeven waar die over gaat, zoals Symptoom, Voeding, Slaap of Luier. Filter de lijst op onderwerp als je bij de afspraak bent."
+    },
+    {
+     "h": "Elke datum, voor je bewaard",
+     "p": "Ziektedagen staan onder Baby en dan Gezondheid. Vaccins, medicijnen en reacties staan ook op de tijdlijn, op de dag dat je ze hebt gelogd. Zo heb je de datums bij de hand als de arts ernaar vraagt."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Geeft Feed Flow medisch advies?",
+     "a": "Nee. De app houdt duidelijk bij wat je logt. Er komt nooit een diagnose en nooit een voorstel voor een medicijndosis; het advies van je kinderarts gaat voor. Maak je je nu zorgen over je baby, bel dan je arts, of het alarmnummer in een noodgeval."
+    },
+    {
+     "q": "Waar vind ik mijn markeringen terug?",
+     "a": "In één lijst, onder Baby en dan Gezondheid, met een klein vlaggetje bij de regel zelf."
+    },
+    {
+     "q": "Kan ik mijn markeringen aan de arts laten zien?",
+     "a": "Ja. Open de lijst tijdens de afspraak, of deel het rapport als pdf, waarin markeringen een eigen deel hebben. Het rapport hoort bij Premium."
+    },
+    {
+     "q": "Kan ik de medicijnen en vaccins van mijn baby bijhouden?",
+     "a": "Ja. Een vaccin wordt bewaard met de datum, en een medicijn met de naam, het tijdstip waarop je het gaf en je notitie. Het is een logboek. Je krijgt geen herinnering aan doses of vaccinatiedatums."
+    }
+   ],
+   "related": {
+    "/vitamin-d-tracker": "Vitamine D bijhouden",
+    "/solids-allergens": "Vaste voeding en allergenen",
+    "/baby-report": "Babyrapport",
+    "/growth-development": "Groei en ontwikkeling"
+   },
+   "article": {
+    "h": "Vitamine D",
+    "html": "<p>Vitamine D bijhouden hoort bij Premium en staat uit tot je het aanzet in Instellingen. Daarna kun je de druppels elke dag afvinken, en krijg je 's avonds een herinnering als je het vergeet. Die herinnering kun je uitzetten.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Lees meer over vitamine D bijhouden ARROW</a>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "Een moeder en een vader liggen naast hun lachende baby",
+   "queries": [
+    "babygezondheid bijhouden app",
+    "vaccins baby bijhouden",
+    "medicijnen baby noteren"
+   ],
+   "src": "9c07261ccb"
+  },
+  "baby-report": {
+   "slug": "nl/babyrapport",
+   "eyebrow": "Babyrapporten",
+   "title": "Babylogboek voor de kinderarts | Feed Flow!",
+   "description": "Maak een babyrapport met voedingstotalen, luiers, slaap, groeicurves, allergenen en reacties. Onderdeel van Premium, en privé in je iCloud.",
+   "h1": "Een babyrapport voor je kinderarts, uit je eigen logboek",
+   "hero": "Neem het hele beeld mee naar de arts, in één duidelijke pdf. Je logboek blijft privé, op je telefoon en in je eigen iCloud, tot je kiest om te delen. Bekijk de actuele aankoopopties en de prijzen per regio in de App Store.",
+   "crumb": "Babyrapporten",
+   "faq_h": "Vragen over het babyrapport",
+   "article_h": "Meer over het babyrapport",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Kies wat de arts nodig heeft",
+     "p": "Kies voeding, gezondheid, slaap, groei, ontwikkeling of opmerkingen, of neem alles mee."
+    },
+    {
+     "h": "Wat je hebt gemarkeerd, in een eigen deel",
+     "p": "Markeer iets en voeg een opmerking toe, en het staat klaar als je bij de arts zit."
+    },
+    {
+     "h": "Print het of stuur het",
+     "p": "Open de pdf tijdens de afspraak, print hem of stuur hem vooraf."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wat staat er in het babyrapport?",
+     "a": "Voedingstotalen en patronen, kolven, vitamine D, natte en vieze luiers, slaap, vaste voeding met allergenen en reacties, groeicurves en percentielen voor gewicht, lengte en hoofdomtrek, ontwikkelingsmijlpalen, ziektedagen, medicijnen, vaccins en alles wat je hebt gemarkeerd, met je opmerkingen."
+    },
+    {
+     "q": "Kan ik het rapport delen met mijn kinderarts of lactatiekundige?",
+     "a": "Ja. Jij kiest wie het krijgt."
+    },
+    {
+     "q": "Wordt het rapport van mijn baby op de servers van Feed Flow bewaard?",
+     "a": "Nee. Het logboek staat op jullie telefoons en in de iCloud van degene die de baby heeft toegevoegd. Jij bepaalt wanneer je een rapport exporteert of deelt. Je kunt je gegevens als bestanden downloaden vanuit Instellingen en ze op elk moment verwijderen."
+    },
+    {
+     "q": "Heb ik volledig Premium nodig voor rapporten?",
+     "a": "Rapporten zitten in Premium, en er is ook een losse Rapportenpas. De App Store toont de actuele opties en prijzen."
+    }
+   ],
+   "related": {
+    "/growth-development": "Groei en ontwikkeling",
+    "/baby-health": "Gezondheidsgegevens van je baby",
+    "/for-professionals": "Voor professionals",
+    "/newborn-tracker": "Pasgeborene bijhouden",
+    "/guides/what-to-bring-to-pediatrician-visit": "Wat neem je mee naar de kinderarts"
+   },
+   "article": {
+    "h": "Neem het mee naar de afspraak",
+    "html": "<p>Een verpleegkundige, kinderarts of lactatiekundige ziet de hoeveelheden, de minuten en de tijdstippen waarop je baby eet.</p><a class=\"text-link\" href=\"/privacy\">Lees het privacybeleid (in het Engels) ARROW</a>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "babyrapport pdf",
+    "rapport voor consultatiebureau",
+    "voedingsoverzicht baby voor kinderarts"
+   ],
+   "src": ""
+  },
+  "share-feeding-log": {
+   "slug": "nl/voedingslogboek-delen",
+   "eyebrow": "Feed Flow! babytracker",
+   "title": "Babytracker om te delen met je partner | Feed Flow!",
+   "description": "Deel één babytracker met je partner: voedingen, slaap en luiers. Iedereen logt vanaf de eigen iPhone. Delen is gratis, zonder limiet op het aantal verzorgers.",
+   "h1": "Een gedeelde babytracker voor jou en je partner",
+   "hero": "Eén baby, één gedeeld logboek. Nodig iedereen uit die voor je baby zorgt. Iedereen logt vanaf de eigen iPhone via de eigen iCloud, zodat je kunt kijken in plaats van vragen: 'heeft de baby gegeten?' Delen is gratis en er is geen limiet op het aantal verzorgers.",
+   "crumb": "Gedeeld babylogboek",
+   "faq_h": "Vragen over delen",
+   "article_h": "Meer over delen",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Iedereen krijgt een rol",
+     "p": "Geef iedereen een rol, zoals co-ouder, grootouder of nanny, zodat iedereen weet wie wie is. Iedereen die je uitnodigt, kan loggen en de dag zien. Met Premium kan degene die de baby heeft toegevoegd instellen dat iemand de voedingen van anderen alleen ziet zolang de baby bij die persoon is. Er is geen gedeeld wachtwoord."
+    },
+    {
+     "h": "Draag over tot vanavond",
+     "p": "Kies wie de baby heeft en voor hoelang. Je kunt iedereen kiezen die je hebt uitgenodigd en die al een voeding heeft gelogd. Die persoon krijgt de voedingsherinneringen terwijl jij uitrust."
+    },
+    {
+     "h": "Iedereen ziet dezelfde dag",
+     "p": "Gelogd op de ene telefoon, zichtbaar op de andere, met de tijd erbij. De aftelling van een fles blijft op de telefoon waarop die is gestart."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Wie kan ik uitnodigen?",
+     "a": "De mensen die je helpen voor je baby te zorgen, zoals een partner, een grootouder of een nanny."
+    },
+    {
+     "q": "Is er een limiet op het aantal verzorgers?",
+     "a": "Nee. Je kunt iedereen uitnodigen die voor je baby zorgt."
+    },
+    {
+     "q": "Krijgt iedereen die ik uitnodig dezelfde toegang?",
+     "a": "Ja, om te beginnen. Iedereen kan de eigen gelogde voedingen, slaap en luiers 48 uur lang wijzigen. Met Premium kun je instellen dat een helper de voedingen van anderen alleen ziet zolang de baby bij die helper is. Degene die de baby heeft toegevoegd, kan alles wijzigen."
+    },
+    {
+     "q": "Kost delen extra?",
+     "a": "Nee. Delen met het gezin is gratis. Premium voegt een gedetailleerd activiteitenoverzicht toe waarin je ziet wie wat heeft gelogd."
+    },
+    {
+     "q": "Heeft iedereen een iPhone nodig?",
+     "a": "Ja. Feed Flow is gemaakt voor iPhone en werkt met iOS 18 of nieuwer. Iedereen die logt, heeft er een nodig."
+    },
+    {
+     "q": "Krijg ik een melding als mijn partner een voeding logt?",
+     "a": "Ja, als je meldingen toestaat. Een melding kan iets later komen dan de voeding zelf. Je zet meldingen aan of uit bij Voedingsmeldingen, onder Gezin."
+    },
+    {
+     "q": "Wat wordt niet gedeeld met de andere verzorgers?",
+     "a": "Mijlpalen, opgeslagen presets voor vaste voeding, foto's bij een regel en opmerkingen die je als privé markeert. Een voeding of kolfsessie verschijnt zodra die klaar is."
+    },
+    {
+     "q": "Hoe stop ik met delen?",
+     "a": "Heb jij de baby toegevoegd, open dan Gezin en tik op Stop met het delen van dit kind. Iedereen die je hebt uitgenodigd, verliest de toegang. Je kunt op elk moment opnieuw delen."
+    }
+   ],
+   "related": {
+    "/combo-feeding": "Combinatievoeding bijhouden",
+    "/bottle-countdown": "Aftelling van de fles",
+    "/baby-report": "Babyrapporten",
+    "/guides/share-baby-log-with-partner": "Een babylogboek delen met je partner"
+   },
+   "article": {
+    "h": "Zo werkt delen",
+    "html": "<p>Nodig je partner of een andere verzorger uit vanuit het tabblad Gezin. Zodra zij de uitnodiging accepteren, doen ze mee.</p><ul><li><strong>Geen limiet.</strong> Voeg iedereen toe die voor je baby zorgt.</li><li><strong>Gratis.</strong> Delen met het gezin hoort bij het gratis loggen.</li></ul><p>De nachtdienst, de ochtend bij oma, de oppas als jullie uitgaan: op ieders telefoon staat al wanneer de baby voor het laatst heeft gegeten en hoeveel. Vaste voeding en allergenen worden op dezelfde manier gedeeld.</p><p>Het babylogboek staat op jullie telefoons en in de iCloud van degene die de baby heeft toegevoegd. Jij bepaalt wie je uitnodigt.</p><p>Zie je de voedingen van je partner niet? <a href=\"/help/sharing-sync\">Zo los je problemen met delen en synchroniseren op (in het Engels)</a>.</p>",
+    "disclaimer": {
+     "h": "Een logboek, geen medisch advies",
+     "p": "Feed Flow stelt geen diagnoses, raadt geen medicijndoseringen aan en vervangt je kinderarts, verpleegkundige of lactatiekundige niet."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "babytracker delen met partner",
+    "gedeeld babylogboek",
+    "baby app meerdere verzorgers"
+   ],
+   "src": ""
   }
  },
  "landing_ui": {
   "screens": "Schermen van Feed Flow",
   "illustrative": "Illustratieve afbeelding",
   "og_alt": "{h1}: schermen van Feed Flow op iPhone",
-  "offer": "Gratis te downloaden. Noteren is altijd gratis. Optionele aankopen in de App Store."
+  "offer": "Gratis te downloaden. Voedingen, slaap en luiers loggen is gratis. Optionele aankopen in de App Store."
+ },
+ "home": {
+  "strings": {
+   "Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper": "Feed Flow! Babytracker: flesvoeding, slaap en luiers",
+   "Baby tracker for iPhone: feeding, sleep, diapers, growth and health. Quick to log, easy to share with everyone who helps, and one full picture for the doctor.": "Babytracker voor iPhone: voeding, slaap, luiers, groei en gezondheid. Snel gelogd, makkelijk te delen met iedereen die helpt, en één compleet beeld voor de arts.",
+   "Skip to content": "Naar de inhoud",
+   "Bottles": "Flessen",
+   "Sleep": "Slaap",
+   "Diapers": "Luiers",
+   "Growth": "Groei",
+   "Health": "Gezondheid",
+   "Feeding · Sleep · Diapers · Growth · Health": "Voeding · Slaap · Luiers · Groei · Gezondheid",
+   "The complete baby tracker that never feels like too much.": "De complete babytracker die nooit te veel voelt.",
+   "Log every feed, nap and diaper in one place. Follow your baby on the growth curves. Keep allergens, sick days, medicine and vaccines beside them. With Premium, bring it all to the checkup in one report.": "Log elke voeding, elk dutje en elke luier op één plek. Volg je baby op de groeicurves. Bewaar allergenen, ziektedagen, medicijnen en vaccinaties ernaast. Met Premium neem je alles in één rapport mee naar de controle.",
+   "See how it works": "Bekijk hoe het werkt",
+   "Scan with your iPhone": "Scan met je iPhone",
+   "Feeds, sleep and diapers are free to log · Your baby’s log stays in your own iCloud": "Voedingen, slaap en luiers loggen is gratis · Het logboek van je baby blijft in je eigen iCloud",
+   "Log anything from one menu. Feeds, sleep, diapers and health": "Log alles vanuit één menu. Voedingen, slaap, luiers en gezondheid",
+   "Share with everyone who helps. Parents, grandparents and nannies, each with a role": "Deel met iedereen die helpt. Ouders, grootouders en nanny's, elk met een rol",
+   "An example baby": "Een voorbeeldbaby",
+   "Simple and smart sleep tracking. How long your baby has slept tonight": "Slaap bijhouden, simpel en slim. Hoelang je baby vannacht heeft geslapen",
+   "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place": "De dag van je baby in één oogopslag. Voedingen, slaap en luiers op één rustige plek",
+   "See the pattern in your baby’s days. Clear charts from what you log": "Zie het patroon in de dagen van je baby. Heldere grafieken van wat je logt",
+   "Watch your baby grow. Weight on the growth curve": "Zie je baby groeien. Gewicht op de groeicurve",
+   "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium": "Zie wanneer de volgende voeding waarschijnlijk is. De dag vooruit, uit het eigen ritme van je baby. Premium",
+   "Bring the full picture to the doctor. A clear report, ready to share. Premium": "Neem het complete beeld mee naar de arts. Een helder rapport, klaar om te delen. Premium",
+   "From the App Store": "Uit de App Store",
+   "Less mental load. More confidence.": "Minder aan je hoofd. Meer vertrouwen.",
+   "Review language": "Taal van de reviews",
+   "Automatic": "Automatisch",
+   "Ratings and reviews from the App Store": "Beoordelingen en reviews uit de App Store",
+   "Norway": "Noorwegen",
+   "United States": "Verenigde Staten",
+   "Sweden": "Zweden",
+   "Mexico": "Mexico",
+   "France": "Frankrijk",
+   "Colombia": "Colombia",
+   "Finland": "Finland",
+   "United Kingdom": "Verenigd Koninkrijk",
+   "South Africa": "Zuid-Afrika",
+   "Review on the App Store": "Review in de App Store",
+   "Translated": "Vertaald",
+   "View original": "Bekijk origineel",
+   "Reviews from the App Store": "Reviews uit de App Store",
+   "Read all reviews on the App Store": "Lees alle reviews in de App Store",
+   "We show reviews in your language when we have a translation.": "We tonen reviews in jouw taal als we een vertaling hebben.",
+   "Some reviewers got Feed Flow! free through our giveaways.": "Sommige reviewers kregen Feed Flow! gratis via onze winacties.",
+   "Real reviews from parents, quoted as written on the App Store. Translations are automatic, labeled, and never hide the original.": "Echte reviews van ouders, geciteerd zoals ze in de App Store staan. Vertalingen zijn automatisch, staan als vertaling aangegeven en verbergen nooit het origineel.",
+   "Private by design": "Privacy vanaf het begin",
+   "The whole picture": "Het hele plaatje",
+   "Everything about your baby, in one place.": "Alles over je baby, op één plek.",
+   "Feeding, sleep, diapers, medicine, vaccines and reactions sit on the same timeline, and growth has its own tab. Use the parts you need and leave the rest alone.": "Voeding, slaap, luiers, medicijnen, vaccinaties en reacties staan op dezelfde tijdlijn, en groei heeft een eigen tabblad. Gebruik wat je nodig hebt en laat de rest.",
+   "Getting ready for a newborn? See the newborn tracker": "Bijna een pasgeborene in huis? Bekijk de app voor pasgeborenen",
+   "See how much time the bottle has left": "Zie hoeveel tijd de fles nog heeft",
+   "Start a bottle and a countdown begins, in the app and on your Lock Screen. Drag to what is left, and the app works out the ounces taken.": "Start een fles en er begint een aftelling, in de app en op je toegangsscherm. Sleep naar wat er over is, en de app berekent hoeveel ml er is gedronken.",
+   "More about formula feeding": "Meer over flesvoeding",
+   "See how much time the bottle has left. When the hour ends, and how many ounces remain": "Zie hoeveel tijd de fles nog heeft. Wanneer het uur voorbij is en hoeveel ml er over is",
+   "Nursing": "Borstvoeding",
+   "Which side, and for how long": "Welke kant, en hoe lang",
+   "Start the timer with one tap, and pause it when your baby does. Track left and right if you want to.": "Start de timer met één tik en pauzeer als je baby pauzeert. Houd links en rechts bij als je dat wilt.",
+   "More about nursing": "Meer over borstvoeding",
+   "Which side, and for how long. Track left, right or both, if you want": "Welke kant, en hoe lang. Houd links, rechts of beide bij, als je wilt",
+   "Pumping": "Kolven",
+   "Every ounce you pump, no typing": "Elke ml die je kolft, zonder typen",
+   "Drag the bottle or tap to add. Pumping is never counted as a feed. The bottle your baby drinks is.": "Sleep in de fles of tik om toe te voegen. Kolven telt nooit als voeding. De fles die je baby drinkt wel.",
+   "More about pumping": "Meer over kolven",
+   "Every ounce, no typing. Drag the bottle or tap to add": "Elke ml, zonder typen. Sleep in de fles of tik om toe te voegen",
+   "Feeding and nutrition": "Voeding",
+   "Know when the next feed is likely": "Weet wanneer de volgende voeding waarschijnlijk is",
+   "FlowCast learns your baby’s rhythm from every feed you log, bottle, breast or solids. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby’s picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too.": "FlowCast leert het ritme van je baby uit elke voeding die je logt: fles, borst of vaste voeding. De tijd van de volgende voeding staat gratis op het scherm Vandaag als je flessen logt. Die tijd naast de foto van je baby op het startscherm, en de rest van de dag, horen bij Premium. Geef je alleen borstvoeding, dan hoort ook de FlowCast-kaart bij Premium.",
+   "More about FlowCast": "Meer over FlowCast",
+   "The FlowCast screen with Maya’s next feed at about 5:10 PM and the feeds expected after it.": "Het FlowCast-scherm met de volgende voeding van Maya rond 17:10 en de voedingen die daarna worden verwacht.",
+   "Vitamin D, day by day": "Vitamine D, dag na dag",
+   "With Premium, one tap marks the drops as given for the day.": "Met Premium vink je de druppels van de dag met één tik af.",
+   "More about vitamin D tracking": "Meer over vitamine D bijhouden",
+   "The vitamin D card on the Today screen, ticked as given today at 3:02 PM.": "De vitamine D-kaart op het scherm Vandaag, om 15:02 afgevinkt als gegeven.",
+   "Naps and nights": "Dutjes en nachten",
+   "Tap Start sleep when your baby falls asleep, and slide to End nap or End night when they are up. A night with wakings stays one sleep.": "Tik op Slaap starten als je baby in slaap valt, en veeg naar Dutje beëindigen of Nacht beëindigen als je baby wakker is. Een nacht met wakkere momenten blijft één slaap.",
+   "More about sleep tracking": "Meer over slaap bijhouden",
+   "The whole night, wakings included. One waking, still one night": "De hele nacht, met de wakkere momenten erbij. Eén keer wakker, nog steeds één nacht",
+   "Wet, dirty or both": "Nat, vies of beide",
+   "Log a diaper in one tap, and see today and the last 7 days.": "Log een luier met één tik en zie vandaag en de laatste 7 dagen.",
+   "More about diaper tracking": "Meer over luiers bijhouden",
+   "Diapers in one tap. Wet, dirty or both": "Luiers met één tik. Nat, vies of beide",
+   "Growth and development": "Groei en ontwikkeling",
+   "Follow growth and keep the firsts": "Volg de groei en bewaar de eerste keren",
+   "Add a weight, length or head measurement. The weight curve is included; length and head curves come with Premium. Save the first smile and first steps, with photos.": "Voeg gewicht, lengte of hoofdomtrek toe. De gewichtscurve is inbegrepen; de curves voor lengte en hoofdomtrek horen bij Premium. Bewaar de eerste glimlach en de eerste stapjes, met foto's.",
+   "More about growth and firsts": "Meer over groei en eerste keren",
+   "A smiling baby, the photo saved with the first social smile.": "Een lachende baby, de foto bewaard bij de eerste sociale glimlach.",
+   "First social smile": "Eerste sociale glimlach",
+   "8 weeks": "8 weken",
+   "Maya’s weight on the growth curve, at the 54th percentile at the latest weigh-in.": "Het gewicht van Maya op de groeicurve, op het 54e percentiel bij de laatste weging.",
+   "Solids and allergens": "Vaste voeding en allergenen",
+   "Starting solid foods?": "Begin je met vaste voeding?",
+   "Add the foods to a meal, and Feed Flow counts how many of the nine major allergens your baby has tried. Logging foods and reactions is free. The list of which ones, with first dates and tastings, comes with Premium.": "Voeg het eten toe aan een maaltijd, en Feed Flow telt hoeveel van de negen belangrijkste allergenen je baby heeft geprobeerd. Eten en reacties loggen is gratis. De lijst van welke, met eerste datums en aantal keren, hoort bij Premium.",
+   "More about solids and allergens": "Meer over vaste voeding en allergenen",
+   "The solids screen: the common allergens Maya has tasted, with first dates, and foods loved and refused.": "Het scherm voor vaste voeding: de allergenen die Maya heeft geproefd, met de eerste datums, en wat ze lekker vond en weigerde.",
+   "Sickness, symptoms, reactions, medicine and vaccines": "Ziekte, symptomen, reacties, medicijnen en vaccinaties",
+   "Log it when it happens. Pick the symptoms you see, add a note, and each entry keeps its date for the next appointment. Flag anything you want to ask about, and find it in one list at the visit.": "Log het als het gebeurt. Kies de symptomen die je ziet, voeg een notitie toe, en elke regel houdt zijn datum voor de volgende afspraak. Markeer waar je naar wilt vragen en vind het bij het bezoek terug in één lijst.",
+   "More about health tracking": "Meer over gezondheid bijhouden",
+   "Unwell": "Niet lekker",
+   "Fever": "Koorts",
+   "Reaction": "Reactie",
+   "Logged after lunch": "Gelogd na de lunch",
+   "Symptoms": "Symptomen",
+   "Rash · spit-up": "Uitslag · spugen",
+   "Medicine": "Medicijn",
+   "Given 8:10 AM": "Gegeven om 08:10",
+   "Vaccine": "Vaccinatie",
+   "6-month visit": "Bezoek bij 6 maanden",
+   "The report": "Het rapport",
+   "Where it all comes together": "Waar alles samenkomt",
+   "Feeding, sleep, diapers, growth, health and your own comments in one report. Share it before the visit or bring it along. The report is part of Premium.": "Voeding, slaap, luiers, groei, gezondheid en je eigen opmerkingen in één rapport. Deel het vóór het bezoek of neem het mee. Het rapport hoort bij Premium.",
+   "More about the Baby Report": "Meer over het babyrapport",
+   "Maya’s Baby Report with a typical day of feeding, totals and growth measurements.": "Het babyrapport van Maya met een gewone voedingsdag, totalen en groeimetingen.",
+   "Family": "Gezin",
+   "Share the day": "Deel de dag",
+   "Invite the people who help. Give each person a role, such as co-parent, grandparent or nanny, so everyone knows who is who. Everyone you invite can log and see the day. Each person uses their own iPhone.": "Nodig de mensen uit die helpen. Geef iedereen een rol, zoals co-ouder, grootouder of nanny, zodat iedereen weet wie wie is. Iedereen die je uitnodigt kan loggen en de dag zien, elk op de eigen iPhone.",
+   "More about sharing": "Meer over delen",
+   "The Family screen with Maya’s parents, grandparent and nanny, each with a role.": "Het gezinsscherm met de ouders, een grootouder en de nanny van Maya, elk met een rol.",
+   "Themes": "Thema's",
+   "Four themes": "Vier thema's",
+   "Pick the look that suits your nights.": "Kies de look die bij jouw nachten past.",
+   "The same bottle screen in the Ocean theme, teal.": "Hetzelfde flesscherm in het thema Ocean, blauwgroen.",
+   "The same bottle screen in the Forest theme, green.": "Hetzelfde flesscherm in het thema Forest, groen.",
+   "The same bottle screen in the Aurora Sky theme, purple.": "Hetzelfde flesscherm in het thema Noorderlicht, paars.",
+   "The same bottle screen in the Midnight theme, dark blue.": "Hetzelfde flesscherm in het thema Midnight, donkerblauw.",
+   "How logging works": "Zo werkt loggen",
+   "Pick, fill, log, done.": "Kiezen, vullen, loggen, klaar.",
+   "Four steps for a bottle. We made it a little playful, so logging never turns into a chore.": "Vier stappen voor een fles. We hebben het een beetje speels gemaakt, zodat loggen nooit een klusje wordt.",
+   "Pick what to log": "Kies wat je wilt loggen",
+   "Tap what you want to log. Feeds, water, diapers, sleep and health are in one menu.": "Tik op wat je wilt loggen. Voedingen, water, luiers, slaap en gezondheid staan in één menu.",
+   "The log menu, What do you want to log?, with Diaper, Health, Sleep, Formula and Water, and Formula picked.": "Het logmenu, Wat wil je vastleggen?, met Luier, Gezondheid, Slaap, Flesvoeding en Water, en Flesvoeding gekozen.",
+   "Fill the bottle": "Vul de fles",
+   "Tap a size or drag the slider and the bottle fills. Then press the big round button.": "Tik op een grootte of sleep de schuif en de fles loopt vol. Druk daarna op de grote ronde knop.",
+   "The bottle step, How big is the bottle?, with 5.5 oz prepared and the big round button below.": "De flesstap, Hoe groot is de fles?, met de klaargemaakte hoeveelheid en de grote ronde knop eronder.",
+   "Log what your baby eats": "Log wat je baby drinkt",
+   "Slide the milk level down to what is left, then tap Log · finish.": "Sleep het melkniveau naar wat er over is en tik op Log · afronden.",
+   "The bottle screen with a ring showing the time left, the start and end times, 3 oz taken and 2.5 oz left in the bottle.": "Het flesscherm met een ring die de resterende tijd toont, de begin- en eindtijd, en de gedronken en resterende hoeveelheid.",
+   "See the whole day": "Zie de hele dag",
+   "Every feed lands on one timeline, with one meter for the day.": "Elke voeding komt op één tijdlijn, met één meter voor de dag.",
+   "The home screen after the feed: the 3 oz formula bottle on top of the timeline and the day meter at 19.5 oz so far.": "Het startscherm na de voeding: de fles flesvoeding bovenaan de tijdlijn en de dagmeter met het totaal tot nu toe.",
+   "Why we built it": "Waarom we het hebben gemaakt",
+   "Easy every day. A complete picture when you need it.": "Elke dag makkelijk. Een compleet beeld als je het nodig hebt.",
+   "Feed Flow is playful on the surface and careful underneath. Every feed, nap, food, diaper, measurement and health entry is kept with its real time, so the whole story can be read together.": "Feed Flow is speels aan de buitenkant en zorgvuldig van binnen. Elke voeding, elk dutje, elke hap, luier, meting en gezondheidsnotitie wordt met de echte tijd bewaard, zodat je het hele verhaal bij elkaar kunt lezen.",
+   "That matters most at the checkup. The report is made to be handed to a pediatrician, a nurse or a dietitian.": "Dat telt het meest bij de controle. Het rapport is gemaakt om aan een kinderarts, verpleegkundige of diëtist te geven.",
+   "Feed Flow records and shows, and compares with published references such as the WHO growth standards. It does not diagnose or give medical advice.": "Feed Flow legt vast en laat zien, en vergelijkt met gepubliceerde referenties zoals de groeistandaarden van de WHO. Het stelt geen diagnoses en geeft geen medisch advies.",
+   "Do you work with babies and families? Tell us what you need:": "Werk je met baby's en gezinnen? Vertel ons wat je nodig hebt:",
+   "One calm record for feeding, sleep, diapers, growth and health.": "Eén rustig logboek voor voeding, slaap, luiers, groei en gezondheid.",
+   "Download Feed Flow and start logging today.": "Download Feed Flow en begin vandaag met loggen.",
+   "Made by parents who know what tired is.": "Gemaakt door ouders die weten wat moe zijn is.",
+   "Feed Flow! is a record-keeping app, not a medical device. It does not diagnose reactions, recommend medicine doses or replace advice from your pediatrician, nurse or lactation consultant.": "Feed Flow! is een logboek-app, geen medisch hulpmiddel. De app stelt geen diagnoses bij reacties, raadt geen medicijndoseringen aan en vervangt niet het advies van je kinderarts, verpleegkundige of lactatiekundige.",
+   "Feed Flow! is the baby tracker for iPhone, built in Norway by Zeolite. Feeding, sleep, diapers, growth and health in one calm, privacy-first app.": "Feed Flow! is de babytracker voor iPhone, gemaakt in Noorwegen door Zeolite. Voeding, slaap, luiers, groei en gezondheid in één rustige app, met privacy voorop."
+  },
+  "fields": {
+   "description": "Feed Flow is een babytracker voor iPhone, helemaal in het Nederlands: voeding, slaap, luiers, groei en gezondheid. Gratis loggen, zonder advertenties.",
+   "title": "Feed Flow! Babytracker: voeding, slaap en luiers",
+   "h1": "De complete babytracker die nooit te veel voelt.",
+   "intro": "Log elke voeding, elk dutje en elke luier op één plek en volg je baby op de groeicurves, met allergenen, ziektedagen, medicijnen en vaccinaties ernaast. De app is helemaal in het Nederlands en gemaakt in Noorwegen. Voedingen, slaap en luiers loggen is gratis. Geen advertenties, en de gegevens staan in je eigen iCloud.",
+   "li": [
+    [
+     "Borstvoeding",
+     "leg een voeding vast met een paar tikken."
+    ],
+    [
+     "Kolven",
+     "noteer hoeveel je hebt afgekolfd, naast wat je baby echt heeft gedronken."
+    ],
+    [
+     "Flessen",
+     "afgekolfde melk of flesvoeding, klaargemaakte en gedronken hoeveelheid in ml."
+    ],
+    [
+     "Vaste voeding en water",
+     "op dezelfde tijdlijn, buiten het melktotaal."
+    ]
+   ],
+   "s1p2": "Het melktotaal van de dag telt flesvoeding, afgekolfde melk en borstvoeding mee (borstvoeding als schatting, want niemand ziet hoeveel een baby aan de borst drinkt).",
+   "s2h": "Aftellen zodra je de fles in de app start",
+   "s2p": "Als je een fles in de app start, begint een aftelling, in de app en op je toegangsscherm. Die begint bij een uur voor flesvoeding en twee uur voor afgekolfde melk, en je kunt beide aanpassen in Instellingen.",
+   "alt2": "Feed Flow toont de aftelling voor een fles flesvoeding.",
+   "s4p": "Voedingen, slaap en luiers loggen, de aftelling voor de fles en delen met het gezin zijn gratis en zonder advertenties. Premium voegt toe:",
+   "li4": [
+    [
+     "FlowCast",
+     "de volgende voeding op je startscherm en de vooruitblik op de rest van de dag, na ongeveer vier dagen loggen. Een hulp bij plannen, geen schema."
+    ],
+    [
+     "Lengte en hoofdomtrek",
+     "elke meting op de groeicurve, met de referentielijnen."
+    ],
+    [
+     "Babyrapport",
+     "met voeding, slaap, luiers, groei en gezondheid om mee te nemen naar het consultatiebureau."
+    ]
+   ],
+   "faq_free": "Ja. Voedingen, slaap en luiers loggen, de aftelling voor de fles en delen met het gezin zijn gratis en zonder advertenties. Premium is optioneel.",
+   "ui": {
+    "meta": "Voedingen, slaap en luiers gratis loggen · iPhone · Gegevens in je eigen iCloud",
+    "tiers": "Download Feed Flow en begin vandaag. Voedingen, slaap en luiers loggen is gratis.",
+    "lead": "Eén rustig logboek voor voeding, slaap, luiers, groei en gezondheid.",
+    "aside1p": "Voeding, slaap, luiers, groei en gezondheid in één rustige app, helemaal in het Nederlands.",
+    "blurb": "Feed Flow! is de babytracker voor iPhone, gemaakt in Noorwegen door Zeolite. Voeding, slaap, luiers, groei en gezondheid in één rustige app, met privacy voorop."
+   }
+  }
  }
 }

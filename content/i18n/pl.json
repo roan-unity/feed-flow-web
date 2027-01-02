@@ -299,6 +299,66 @@
    "q": "Czy mogę dać aplikację rodzinom, z którymi pracuję?",
    "a": "Tak. Specjaliści, którzy używają Feed Flow z rodzinami, mogą dostać bezpłatne licencje do rozdania. Napisz na support@tryfeedflow.app i opowiedz nam trochę o swojej pracy.",
    "src": "ef7539c277"
+  },
+  "widgets-siri": {
+   "q": "Czy aplikacja ma widżety, Siri albo zapis temperatury?",
+   "a": "Nie, obecnie nie. Odliczanie butelki widać jednak na ekranie blokady.",
+   "src": ""
+  },
+  "import": {
+   "q": "Czy mogę przenieść historię z innej aplikacji?",
+   "a": "Nie. Feed Flow nie importuje danych z innych aplikacji. Zaczynasz od nowa, a starą aplikację zachowujesz dla wcześniejszych wpisów.",
+   "src": ""
+  },
+  "growth-free": {
+   "q": "Czy siatka centylowa jest bezpłatna?",
+   "a": "Tak. Wykres wagi i ostatni centyl są bezpłatne. Długość i obwód głowy na siatce centylowej są częścią Premium.",
+   "src": ""
+  },
+  "medicines-vaccines": {
+   "q": "Czy mogę zapisywać leki i szczepionki dziecka?",
+   "a": "Tak. Szczepionka zapisuje się z datą, a lek z nazwą, godziną podania i twoją notatką. To dziennik. Nie przypomina o dawkach ani terminach szczepień.",
+   "src": ""
+  },
+  "vitamin-d": {
+   "q": "Czy mogę śledzić witaminę D?",
+   "a": "Tak. Aplikacja sumuje zapisane krople i witaminę D z mleka modyfikowanego. Śledzenie witaminy D jest częścią Premium.",
+   "src": ""
+  },
+  "flags": {
+   "q": "Jak zapamiętać, o co zapytać na wizycie?",
+   "a": "Przesuń wpis, żeby go oznaczyć, i dodaj pytanie jako komentarz. Oznaczenia są na jednej liście. Jeśli udostępnisz raport, mają w nim własną część. Raport jest częścią Premium.",
+   "src": ""
+  },
+  "milestones-sync": {
+   "q": "Czy kamienie milowe pojawią się w telefonie partnera?",
+   "a": "Nie. Zostają w telefonie, w którym je dodano.",
+   "src": ""
+  },
+  "before-birth": {
+   "q": "Czy mogę ustawić aplikację przed porodem?",
+   "a": "Tak. Wybierz Przed narodzinami i dodaj termin porodu. Ekran główny odlicza dni. Czekając, możesz wybrać sposób karmienia i wygląd aplikacji oraz zaprosić pomocników. Zapisywanie zaczyna się po narodzinach.",
+   "src": ""
+  },
+  "same-access": {
+   "q": "Czy wszyscy zaproszeni mają taki sam dostęp?",
+   "a": "Na początek tak. Każdy może zmieniać zapisane przez siebie karmienia, sen i pieluszki przez 48 godzin. Z Premium możesz ustawić, że pomocnik widzi karmienia innych tylko wtedy, gdy opiekuje się dzieckiem. Osoba, która dodała dziecko, może zmieniać wszystko.",
+   "src": ""
+  },
+  "partner-alert": {
+   "q": "Czy dostanę powiadomienie, gdy partner zapisze karmienie?",
+   "a": "Tak, jeśli zezwolisz na powiadomienia. Alert może przyjść chwilę po samym karmieniu. Alerty włączysz lub wyłączysz w zakładce Rodzina, w pozycji Alerty karmienia.",
+   "src": ""
+  },
+  "not-shared": {
+   "q": "Czego nie widzą pozostali opiekunowie?",
+   "a": "Kamieni milowych, zapisanych zestawów pokarmów stałych, zdjęć przy wpisach i komentarzy oznaczonych jako prywatne. Karmienie lub sesja odciągania pojawia się, gdy się skończy.",
+   "src": ""
+  },
+  "stop-sharing": {
+   "q": "Jak zakończyć udostępnianie?",
+   "a": "Jeśli dziecko jest dodane przez ciebie, otwórz Rodzinę i dotknij Zakończ udostępnianie tego dziecka. Wszyscy zaproszeni stracą dostęp. W każdej chwili możesz udostępnić dziennik ponownie.",
+   "src": ""
   }
  },
  "groups": {
@@ -311,7 +371,9 @@
   "solids": "Pokarmy stałe i alergeny",
   "sleep-diapers": "Sen i pieluszki",
   "report": "Raport i dzielenie się ze specjalistą",
-  "professionals": "Dla specjalistów"
+  "professionals": "Dla specjalistów",
+  "growth-health": "Wzrost i zdrowie",
+  "newborn-family": "Noworodek i rodzina"
  },
  "qa_ui": {
   "topics": "Tematy",
@@ -396,12 +458,12 @@
    "description": "Zapisuj butelki z mlekiem modyfikowanym, marki, czas przygotowania, ilości i witaminę D. Porównuj etykiety i korzystaj z odliczania butelki.",
    "eyebrow": "Mleko modyfikowane i butelka",
    "h1": "Karmienie mlekiem modyfikowanym, bez liczenia w głowie.",
-   "intro": "Każda butelka, marka mleka, ilość i czas przygotowania w jednym spokojnym zapisie. Feed Flow pomaga z odliczaniem, sumami z dnia i planowaniem, a źródłem porad o karmieniu pozostają etykieta i twój lekarz lub inny specjalista.",
+   "intro": "Każda butelka, marka mleka, ilość i czas przygotowania w jednym spokojnym dzienniku. Feed Flow pomaga z odliczaniem, sumami z dnia i planowaniem, a źródłem porad o karmieniu pozostają etykieta i twój lekarz lub inny specjalista.",
    "alt": "Prawdziwy ekran butelki z mlekiem modyfikowanym w Feed Flow: pierścień odliczania oraz ilość wypita i pozostała.",
-   "body": "\n<section id=\"bottle-tracking\"><h2>Zapis karmienia mlekiem modyfikowanym oparty na prawdziwych butelkach</h2><p>Butelka to coś więcej niż liczba w dziennej sumie. Możesz chcieć zapamiętać, jakie mleko podano, kiedy je przygotowano, kiedy zaczęło się karmienie, ile dziecko wypiło i ile zostało. Feed Flow trzyma te szczegóły razem, więc kolejna opiekunka lub opiekun nie musi odtwarzać całej historii.</p><ul><li>Zapisuj ilość przygotowaną i wypitą w <strong>ml lub oz</strong>.</li><li>Zobacz butelki z mlekiem modyfikowanym i z odciągniętym mlekiem obok karmienia piersią i odciągania.</li><li>Zapisuj, jakiego mleka używasz i jak reaguje dziecko.</li><li>Gdy zapiszesz co najmniej pięć butelek w co najmniej trzech różnych dniach, Feed Flow proponuje ilości, które zwykle nalewasz, jako przyciski na jedno dotknięcie. Możesz to wyłączyć w Ustawieniach.</li></ul><p>Odrobina mleka, która zostaje w butelce, to normalna sprawa. Feed Flow ma pomagać w ograniczaniu zbędnego marnowania, a nie zmuszać dziecko do dopicia ani wzbudzać w rodzicu poczucia winy.</p></section>\n<section id=\"countdown\"><h2>Odliczanie butelki, które zostaje na ekranie blokady</h2><p>Odliczanie rusza od chwili, gdy przygotowujesz butelkę. Domyślnie to godzina dla mleka modyfikowanego i dwie godziny dla odciągniętego mleka, a zmienisz to w Ustawieniach. Pozostały czas widać na ekranie blokady iPhone'a, więc nie musisz odblokowywać telefonu i szukać czegokolwiek w aplikacji w środku nocy.</p><p>Odliczanie ma ci pomagać pamiętać, nie jest czujnikiem. Feed Flow nie wie, gdzie butelkę przechowywano, czy ktoś jej dotykał lub ją podgrzewał, ani czy lokalne zalecenia są inne. Czas ustawiaj i oceniaj według etykiety mleka i wskazówek lokalnych służb zdrowia.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Przeczytaj poradnik o przygotowaniu i przechowywaniu mleka modyfikowanego <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"brands\"><h2>Porównuj marki mleka według ich prawdziwych etykiet</h2><p>Szukanie marki mleka często kończy się sprzecznymi hasłami reklamowymi. Wyszukiwarka mleka modyfikowanego w Feed Flow daje ci inną drogę, opartą na zapisach: porównaj produkty, których używasz, obok siebie, na podstawie wartości z etykiet.</p><ul><li>Trzymaj markę i dane produktu razem z historią karmień.</li><li>Porównuj mleka według bazy mlecznej, białka, etapu i witaminy D, na podstawie wartości z etykiety. Możesz wpisać własny produkt. Śledzenie witaminy D jest częścią Premium.</li><li>Zapisuj witaminę D z mleka obok osobnych kropli i patrz, jak wskaźnik witaminy D je sumuje.</li><li><strong>Zachowaj własne wartości.</strong> Zmień liczby mleka z listy i zachowaj je jako swoje albo dodaj własny produkt z liczbami z etykiety. Energię możesz pokazywać w kcal lub kJ.</li><li>Przynieś przejrzystą historię na wizytę u pediatry, dietetyka lub na konsultację w sprawie karmienia.</li></ul><p>Feed Flow nie ustawia marek w rankingu, nie radzi zmiany mleka i nie decyduje, które mleko jest odpowiednie dla twojego dziecka. Te decyzje należą do ciebie i do wykwalifikowanego specjalisty, który zna twoje dziecko.</p></section>\n<section id=\"planning\"><h2>Planowanie posiłków i mniej niewypitego mleka</h2><p>FlowCast uczy się z rytmu karmień, który zapisujesz u swojego dziecka. Po około czterech dniach zapisanych karmień FlowCast pokazuje prawdopodobne okno następnego karmienia i resztę dnia. Rozmiary butelek, które zwykle nalewasz, pomagają przygotować ilość zbliżoną do tej, którą dziecko zwykle wypija.</p><p>To nie jest harmonogram do pilnowania ani prognoza medyczna. To spokojna odpowiedź na praktyczne pytanie: <strong>mniej więcej ile przygotować i kiedy może być następne karmienie?</strong></p><div class=\"data-example\"><span class=\"example-label\">Co zostaje połączone</span><h3>Butelka + marka + ilość + reakcja + wzrost</h3><p>Gdy karmienie, zdrowie i wzrost są zapisane w jednym miejscu, na następną wizytę kontrolną masz więcej przydatnego kontekstu, a codzienne karmienie nie zamienia się w egzamin.</p></div><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">Ile mleka modyfikowanego w danym wieku <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Jak działa karmienie butelką w tempie dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/switching-formula\">Jak zmienić mleko modyfikowane dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"bottle-tracking\"><h2>Zapis karmienia mlekiem modyfikowanym oparty na prawdziwych butelkach</h2><p>Butelka to coś więcej niż liczba w dziennej sumie. Możesz chcieć zapamiętać, jakie mleko podano, kiedy je przygotowano, kiedy zaczęło się karmienie, ile dziecko wypiło i ile zostało. Feed Flow trzyma te szczegóły razem, więc kolejna osoba opiekująca się dzieckiem nie musi odtwarzać całej historii.</p><ul><li>Zapisuj ilość przygotowaną i wypitą w <strong>ml lub oz</strong>.</li><li>Zobacz butelki z mlekiem modyfikowanym i z odciągniętym mlekiem obok karmienia piersią i odciągania.</li><li>Zapisuj, jakiego mleka używasz i jak reaguje dziecko.</li><li>Gdy zapiszesz co najmniej pięć butelek w co najmniej trzech różnych dniach, Feed Flow proponuje ilości, które zwykle nalewasz, jako przyciski na jedno dotknięcie. Możesz to wyłączyć w Ustawieniach.</li></ul><p>Odrobina mleka, która zostaje w butelce, to normalna sprawa. Feed Flow ma pomagać w ograniczaniu zbędnego marnowania, a nie zmuszać dziecko do dopicia ani wzbudzać w rodzicu poczucia winy.</p></section>\n<section id=\"countdown\"><h2>Odliczanie butelki, które zostaje na ekranie blokady</h2><p>Odliczanie rusza, gdy rozpoczniesz butelkę w aplikacji. Domyślnie to godzina dla mleka modyfikowanego i dwie godziny dla odciągniętego mleka, a zmienisz to w Ustawieniach. Pozostały czas widać na ekranie blokady iPhone'a, więc nie musisz odblokowywać telefonu i szukać czegokolwiek w aplikacji w środku nocy.</p><p>Odliczanie ma ci pomagać pamiętać, nie jest czujnikiem. Feed Flow nie wie, gdzie butelkę przechowywano, czy ktoś jej dotykał lub ją podgrzewał, ani czy lokalne zalecenia są inne. Czas ustawiaj i oceniaj według etykiety mleka i wskazówek lokalnych służb zdrowia.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Przeczytaj poradnik o przygotowaniu i przechowywaniu mleka modyfikowanego <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"brands\"><h2>Porównuj marki mleka według ich prawdziwych etykiet</h2><p>Szukanie marki mleka często kończy się sprzecznymi hasłami reklamowymi. Wyszukiwarka mleka modyfikowanego w Feed Flow daje ci inną drogę, opartą na zapisach: porównaj produkty, których używasz, obok siebie, na podstawie wartości z etykiet.</p><ul><li>Trzymaj markę i dane produktu razem z historią karmień.</li><li>Porównuj mleka według rodzaju mleka, białka, numeru i witaminy D, na podstawie wartości z etykiety. Możesz wpisać własny produkt. Śledzenie witaminy D jest częścią Premium.</li><li>Zapisuj witaminę D z mleka obok osobnych kropli i patrz, jak wskaźnik witaminy D je sumuje.</li><li><strong>Zachowaj własne wartości.</strong> Zmień wartości mleka z listy i zachowaj je jako swoje albo dodaj własny produkt z liczbami z etykiety. Energię możesz pokazywać w kcal lub kJ.</li><li>Przynieś przejrzystą historię na wizytę u pediatry, dietetyka lub na konsultację w sprawie karmienia.</li></ul><p>Feed Flow nie ustawia marek w rankingu, nie radzi zmiany mleka i nie decyduje, które mleko jest odpowiednie dla twojego dziecka. Te decyzje należą do ciebie i do wykwalifikowanego specjalisty, który zna twoje dziecko.</p></section>\n<section id=\"planning\"><h2>Planowanie karmień i mniej wylanego mleka</h2><p>FlowCast uczy się z rytmu karmień, który zapisujesz u swojego dziecka. Po około czterech dniach zapisanych karmień FlowCast pokazuje prawdopodobne okno następnego karmienia i resztę dnia. Reszta dnia w FlowCast jest częścią Premium. Rozmiary butelek, które zwykle nalewasz, pomagają przygotować ilość zbliżoną do tej, którą dziecko zwykle wypija.</p><p>To nie jest harmonogram do pilnowania ani prognoza medyczna. To spokojna odpowiedź na praktyczne pytanie: <strong>mniej więcej ile przygotować i kiedy może być następne karmienie?</strong></p><div class=\"data-example\"><span class=\"example-label\">Co zostaje połączone</span><h3>Butelka + marka + ilość + reakcja + wzrost</h3><p>Gdy karmienie, zdrowie i wzrost są zapisane w jednym miejscu, na następną wizytę kontrolną masz więcej przydatnego kontekstu, a codzienne karmienie nie zamienia się w egzamin.</p></div><a class=\"text-link\" href=\"/guides/how-much-formula-by-age\">Ile mleka modyfikowanego w danym wieku <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Jak działa karmienie butelką w tempie dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/switching-formula\">Jak zmienić mleko modyfikowane dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
-     "Czy mogę śledzić w Feed Flow różne marki mleka modyfikowanego?",
+     "Czy mogę zapisywać w Feed Flow różne marki mleka modyfikowanego?",
      "Tak. Dane produktu możesz trzymać razem z zapisami karmień i porównywać wartości odżywcze podane na etykiecie. Feed Flow nie poleca marek i nie ustawia ich w rankingu."
     ],
     [
@@ -414,7 +476,7 @@
     ],
     [
      "Czy mogę zmienić wartości odżywcze mleka modyfikowanego?",
-     "Tak. Zmień liczby mleka z listy i zachowaj je jako swoje albo dodaj własny produkt z wartościami z etykiety. Każda butelka tego produktu będzie z nich korzystać. Feed Flow pokazuje to, co mówi etykieta, i nie ocenia, które mleko jest właściwe dla twojego dziecka."
+     "Tak. Zmień wartości mleka z listy i zachowaj je jako swoje albo dodaj własny produkt z wartościami z etykiety. Każda butelka tego produktu będzie z nich korzystać. Feed Flow pokazuje to, co mówi etykieta, i nie ocenia, które mleko jest właściwe dla twojego dziecka."
     ],
     [
      "Czy mogę zobaczyć energię w kJ?",
@@ -447,7 +509,7 @@
    "h1": "Do karmienia nie potrzebujesz osobnych aplikacji.",
    "intro": "Karmisz piersią, odciągasz, podajesz odciągnięte mleko, używasz mleka modyfikowanego albo łączysz wszystko. Feed Flow trzyma cały obraz karmienia razem i zamienia go w przydatną historię dla ciebie i dla specjalistów, którzy cię wspierają.",
    "alt": "Ekran główny Feed Flow: ostatnie i następne karmienie, dotychczasowa suma mleka oraz butelki z mlekiem modyfikowanym, pieluszka i drzemka na jednej osi czasu, z przyciskiem zapisu na dole.",
-   "body": "\n<section id=\"nursing\"><h2>Zapis karmienia piersią, który ci nie przeszkadza</h2><p>Zapisuj karmienia piersią kilkoma dotknięciami i oglądaj minuty przy piersi obok sum z butelek. Nie chodzi o ocenianie karmienia ani o to, jak ma wyglądać. Chodzi o rzetelną pamięć tego, co się wydarzyło, gdy dni i noce zaczynają się zlewać.</p><ul><li>Karmienie piersią, butelki, odciąganie, woda i pokarmy stałe widać na osi czasu dnia. Suma mleka uwzględnia mleko modyfikowane, odciągnięte mleko i karmienie piersią (karmienie piersią jako szacunek). Pokarmy stałe i wodę pokazujemy osobno.</li><li>Oglądaj dzienne ilości i wzorce bez dzielenia piersi i butelki na dwa osobne światy.</li><li>Dziel ten sam dziennik dziecka z partnerem lub inną opiekunką czy opiekunem.</li><li>Dodaj komentarz do dowolnego karmienia i oznacz go jako <strong>Widzę tylko ja</strong>, gdy notatka jest tylko dla ciebie. Wpisz w komentarzu tag, na przykład #przystawianie, i wybierz go później ponownie.</li><li><strong>Wstrzymaj karmienie piersią lub odciąganie</strong>, gdy dziecku musi się odbić, zmieniasz pierś albo potrzebujesz przerwy, a potem kontynuuj. To nadal jedna sesja, a każda pierś ma swój własny czas.</li></ul></section>\n<section id=\"pumping\"><h2>Odciąganie i odciągnięte mleko pozostają połączone</h2><p>Odciąganie jest zarazem osobnym zadaniem i częścią późniejszego karmienia. Feed Flow trzyma zapisy odciągania i butelki z odciągniętym mlekiem w jednym obrazie, dzięki czemu łatwiej zrozumieć, ile odciągnięto, ile podano i ile dziecko naprawdę wypiło. W wersji Premium Feed Flow porównuje to, co odciągasz, z tym, co wypija dziecko.</p><p>W aplikacji nie musisz wybierać jednego sposobu karmienia. Jeden dzień może obejmować karmienie piersią, odciąganie i mleko modyfikowane, a każde z nich jest pełnoprawną częścią zapisu.</p><div class=\"note\"><strong>Bez ocen i bez obietnic o laktacji</strong><p>Feed Flow nie ocenia ilości pokarmu, nie rozpoznaje trudności z karmieniem i nie zastępuje osobistej pomocy doradcy laktacyjnego. Daje tobie i wybranemu specjaliście jaśniejsze zapisy, na których można pracować.</p></div></section>\n<section id=\"mixed-feeding\"><h2>Karmienie mieszane bez poczucia porażki</h2><p>Karmienie mieszane może być zaplanowane, tymczasowe, okazjonalne albo po prostu tym, co dziś się sprawdza. Aplikacja traktuje mleko mamy i mleko modyfikowane jako wpisy w tej samej historii karmienia, a nie jak przeciwne drużyny.</p><p>FlowCast uczy się z zapisanego rytmu i po około czterech dniach podpowiada, kiedy prawdopodobne jest następne karmienie. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Szacunek opiera się na historii twojego dziecka i pozostaje wskazówką, a nie harmonogramem, którego trzeba przestrzegać.</p></section>\n<section id=\"lactation\"><h2>Przydatna historia dla konsultantek IBCLC i doradców laktacyjnych</h2><p>Konsultacja jest bardziej owocna, gdy nikt nie musi odtwarzać tygodnia z pamięci. Rodzice mogą przynieść do rozmowy godziny karmień, ilości z butelek, historię odciągania, notatki zdrowotne i zapisy wzrostu. W wersji Premium Raport dziecka daje podsumowanie, które można udostępnić.</p><ul><li>Przejrzyj kolejność karmień zamiast pojedynczych migawek.</li><li>Zobacz dane o butelkach i mleku modyfikowanym obok historii karmienia piersią.</li><li>Miej pod ręką leki, reakcje i notatki zdrowotne, gdy są potrzebne.</li><li>Używaj zapisu jako pomocy w rozmowie, nigdy jako diagnozy.</li></ul><p>Feed Flow nie zastępuje konsultantki IBCLC, położnej, pielęgniarki ani lekarza i nie twierdzi, że ma certyfikat Kodeksu WHO ani kliniczną rekomendację.</p><a class=\"text-link\" href=\"/ambassador\">Współpraca ze specjalistami i ambasadorami <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Jak długo mleko mamy może stać poza lodówką <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Czy moje dziecko je wystarczająco? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"nursing\"><h2>Zapis karmienia piersią, który ci nie przeszkadza</h2><p>Zapisuj karmienia piersią kilkoma dotknięciami i oglądaj minuty przy piersi obok sum z butelek. Nie chodzi o ocenianie karmienia ani o to, jak ma wyglądać. Chodzi o rzetelną pamięć tego, co się wydarzyło, gdy dni i noce zaczynają się zlewać.</p><ul><li>Karmienie piersią, butelki, odciąganie, woda i pokarmy stałe widać na osi czasu dnia. Suma mleka uwzględnia mleko modyfikowane, odciągnięte mleko i karmienie piersią (karmienie piersią jako szacunek). Pokarmy stałe i wodę pokazujemy osobno.</li><li>Oglądaj dzienne ilości i wzorce bez dzielenia piersi i butelki na dwa osobne światy.</li><li>Dziel ten sam dziennik dziecka z partnerem lub inną osobą, która opiekuje się dzieckiem.</li><li>Dodaj komentarz do dowolnego karmienia i oznacz go jako <strong>Widzę to tylko ja</strong>, gdy notatka jest tylko dla ciebie. Wpisz w komentarzu tag, na przykład #przystawianie, i wybierz go później ponownie.</li><li><strong>Wstrzymaj karmienie piersią lub odciąganie</strong>, gdy dziecku musi się odbić, zmieniasz pierś albo potrzebujesz przerwy, a potem kontynuuj. To nadal jedna sesja, a każda pierś ma swój własny czas.</li></ul></section>\n<section id=\"pumping\"><h2>Odciąganie i odciągnięte mleko pozostają połączone</h2><p>Odciąganie jest zarazem osobnym zadaniem i częścią późniejszego karmienia. Feed Flow trzyma zapisy odciągania i butelki z odciągniętym mlekiem w jednym obrazie, dzięki czemu łatwiej zrozumieć, ile odciągnięto, ile podano i ile dziecko naprawdę wypiło. Z Premium Feed Flow porównuje to, co odciągasz, z tym, co wypija dziecko.</p><p>W aplikacji nie musisz wybierać jednego sposobu karmienia. Jeden dzień może obejmować karmienie piersią, odciąganie i mleko modyfikowane, a każde z nich jest pełnoprawną częścią zapisu.</p><div class=\"note\"><strong>Bez ocen i bez obietnic o laktacji</strong><p>Feed Flow nie ocenia ilości pokarmu, nie rozpoznaje trudności z karmieniem i nie zastępuje osobistej pomocy doradcy laktacyjnego. Daje tobie i wybranemu specjaliście jaśniejsze zapisy, na których można pracować.</p></div></section>\n<section id=\"mixed-feeding\"><h2>Karmienie mieszane bez poczucia porażki</h2><p>Karmienie mieszane może być zaplanowane, tymczasowe, okazjonalne albo po prostu tym, co dziś się sprawdza. Aplikacja traktuje mleko mamy i mleko modyfikowane jako wpisy w tej samej historii karmienia, a nie jak rywali.</p><p>FlowCast uczy się z zapisanego rytmu i po około czterech dniach podpowiada, kiedy prawdopodobne jest następne karmienie. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Szacunek opiera się na historii twojego dziecka i pozostaje wskazówką, a nie harmonogramem, którego trzeba przestrzegać.</p></section>\n<section id=\"lactation\"><h2>Przydatna historia dla IBCLC i doradców laktacyjnych</h2><p>Konsultacja daje więcej, gdy nikt nie musi odtwarzać tygodnia z pamięci. Rodzice mogą przynieść do rozmowy godziny karmień, ilości z butelek, historię odciągania, notatki zdrowotne i zapisy wzrostu. Z Premium Raport dziecka daje podsumowanie, które można udostępnić.</p><ul><li>Przejrzyj kolejność karmień zamiast pojedynczych migawek.</li><li>Zobacz dane o butelkach i mleku modyfikowanym obok historii karmienia piersią.</li><li>Miej pod ręką leki, reakcje i notatki zdrowotne, gdy są potrzebne.</li><li>Używaj zapisu jako pomocy w rozmowie, nigdy jako diagnozy.</li></ul><p>Feed Flow nie zastępuje IBCLC, położnej, pielęgniarki ani lekarza i nie twierdzi, że ma certyfikat Kodeksu WHO ani kliniczną rekomendację.</p><a class=\"text-link\" href=\"/ambassador\">Współpraca ze specjalistami i ambasadorami <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Jak długo mleko mamy może stać poza lodówką <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Czy moje dziecko je wystarczająco? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy mogę karmić piersią i mlekiem modyfikowanym w jednej aplikacji?",
@@ -458,7 +520,7 @@
      "Nie. Zapisuje historię karmienia i odciągania, ale nie rozpoznaje małej ilości pokarmu, nie ocenia jakości karmienia i nie zastępuje pomocy doradcy laktacyjnego."
     ],
     [
-     "Czy doradczyni laktacyjna może skorzystać z tej historii razem ze mną?",
+     "Czy doradca laktacyjny może skorzystać z tej historii razem ze mną?",
      "Tak. Podczas konsultacji możesz pokazać własne zapisy albo raport. To pomoc w rozmowie, a nie ocena kliniczna."
     ],
     [
@@ -489,10 +551,10 @@
    "title": "Pokarmy stałe, alergeny i reakcje dziecka | Feed Flow",
    "description": "Zapisuj pokarmy stałe, wprowadzanie alergenów i późniejsze reakcje. Miej zapisy o jajku, orzeszkach ziemnych, mleku i innych produktach gotowe dla lekarza.",
    "eyebrow": "Pokarmy stałe i alergeny",
-   "h1": "Jasna historia jedzenia, nawet gdy reakcja przychodzi później.",
-   "intro": "Zapisuj posiłki i wprowadzanie alergenów w chwili, gdy się dzieją. Dodaj zaobserwowaną reakcję po kilku minutach, godzinach lub dniach, nie tracąc pierwotnego produktu ani czasu.",
+   "h1": "Czytelna historia jedzenia, nawet gdy reakcja przychodzi później.",
+   "intro": "Zapisuj posiłki i wprowadzanie alergenów w chwili, gdy się dzieją. Dodaj zaobserwowaną reakcję po kilku minutach, godzinach lub dniach, a pierwotny produkt i godzina zostaną zapisane.",
    "alt": "Prawdziwa ścieżka alergenów w Feed Flow: sześć z dziewięciu głównych alergenów wprowadzone i łagodny znacznik przy jajku.",
-   "body": "\n<section id=\"solids\"><h2>Trzymaj pokarmy stałe w tym samym obrazie dnia</h2><p>Przejście na pokarmy stałe przynosi nowe składniki, posiłki, upodobania i nowe pytania. Feed Flow trzyma pokarmy stałe obok karmień mlekiem, więc widzisz dzień jako całość, zamiast prowadzić jedzenie w osobnym zeszycie.</p><p>Zapis pomoże ci pamiętać, co i kiedy podano, jakie alergeny się pojawiły i co zaobserwowano potem. To historia jedzenia i zdrowia, a nie jadłospis, którego dziecko musi przestrzegać.</p></section>\n<section id=\"allergens\"><h2>Śledź ścieżkę głównych alergenów</h2><p>Ścieżka alergenów pokazuje jak na dłoni wprowadzanie dziewięciu głównych grup alergenów. Pierścień alergenów pokazuje, ile z dziewięciu już próbowano. Każdy alergen otwiera się z posiłkami, ostatnią próbą i oznaczeniami reakcji, więc produkt spróbowany w zeszłym tygodniu nie ginie na dziennej liście karmień.</p><ul><li>Trzymaj razem zapisy o jajku, orzeszkach ziemnych, orzechach, mleku krowim, soi, pszenicy, rybach, skorupiakach i sezamie.</li><li>Zobacz, które produkty już próbowano, a których jeszcze nie.</li><li>Dodaj znacznik reakcji i własne notatki z obserwacji.</li><li>Przynieś oś czasu jedzenia i reakcji do wykwalifikowanego specjalisty.</li></ul><p>Feed Flow nie mówi, kiedy wprowadzić alergen ani czy produkt jest bezpieczny dla twojego dziecka. Kieruj się lokalnymi zaleceniami i indywidualną poradą, zwłaszcza gdy dziecko ma egzemę, alergię lub miało wcześniej reakcję.</p></section>\n<section id=\"later-reaction\"><h2>Przykład: jajko wczoraj, notatka o reakcji dziś</h2><div class=\"data-example\"><span class=\"example-label\">Przykład, nie diagnoza</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Wczoraj · 12:10</time><strong>Jajko zapisane przy obiedzie</strong><p>Produkt i godzina zostają na ścieżce alergenów.</p></div><div class=\"health-event\"><time>Dziś · 08:40</time><strong>Dodana notatka o reakcji</strong><p>Zapisujesz, co zaobserwowano i kiedy się pojawiło. Późniejsza notatka pozostaje połączona z historią produktu.</p></div></div></div><p>Sama zależność w czasie nie dowodzi, że produkt wywołał objaw. Mogą nakładać się inne produkty, choroba, podrażnienie skóry i wiele codziennych czynników. Czytelny dziennik pomaga specjaliście ocenić sytuację, ale tej oceny nie zastępuje.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Jak prowadzić dziennik reakcji na alergeny <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Kiedy zapisywanie musi poczekać</h2><p>Przy objawach ciężkich, szybko narastających lub dotyczących oddychania od razu szukaj pilnej pomocy medycznej, zamiast cokolwiek zapisywać. Przy objawach, które się utrzymują lub budzą niepokój, skontaktuj się z pediatrą albo lokalną placówką zdrowia.</p><p>Kliniczne materiały o alergii pokarmowej, oparte na dowodach, znajdziesz w <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">wytycznych amerykańskiego Narodowego Instytutu Alergii i Chorób Zakaźnych (NIAID)</a>. Wskazówki dla rodzin różnią się w zależności od kraju i indywidualnej sytuacji.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Kiedy i jak zacząć pokarmy stałe <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Kiedy wprowadzać orzeszki ziemne, jajko i inne alergeny <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Od kiedy niemowlęta mogą pić wodę <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"solids\"><h2>Trzymaj pokarmy stałe w tym samym obrazie dnia</h2><p>Przejście na pokarmy stałe przynosi nowe składniki, posiłki, upodobania i nowe pytania. Feed Flow trzyma pokarmy stałe obok karmień mlekiem, więc widzisz dzień jako całość, zamiast prowadzić jedzenie w osobnym zeszycie.</p><p>Zapis pomoże ci pamiętać, co i kiedy podano, jakie alergeny się pojawiły i co zaobserwowano potem. To historia jedzenia i zdrowia, a nie jadłospis, którego dziecko musi przestrzegać.</p></section>\n<section id=\"allergens\"><h2>Śledź główne alergeny</h2><p>Ścieżka alergenów pokazuje jak na dłoni wprowadzanie dziewięciu głównych grup alergenów. Pierścień alergenów pokazuje, ile z dziewięciu już próbowano. Liczba jest bezpłatna. Lista, które to, z pierwszymi datami, jest częścią Premium. Każdy alergen otwiera się z posiłkami, ostatnią próbą i oznaczeniami reakcji, więc produkt spróbowany w zeszłym tygodniu nie ginie na dziennej liście karmień.</p><ul><li>Trzymaj razem zapisy o jajku, orzeszkach ziemnych, orzechach, mleku krowim, soi, pszenicy, rybach, skorupiakach i sezamie.</li><li>Zobacz, które produkty już próbowano, a których jeszcze nie.</li><li>Dodaj znacznik reakcji i własne notatki z obserwacji.</li><li>Przynieś oś czasu jedzenia i reakcji na rozmowę z wykwalifikowanym specjalistą.</li></ul><p>Feed Flow nie mówi, kiedy wprowadzić alergen ani czy produkt jest bezpieczny dla twojego dziecka. Kieruj się lokalnymi zaleceniami i indywidualną poradą, zwłaszcza gdy dziecko ma egzemę, alergię lub miało wcześniej reakcję.</p></section>\n<section id=\"later-reaction\"><h2>Przykład: jajko wczoraj, notatka o reakcji dziś</h2><div class=\"data-example\"><span class=\"example-label\">Przykład, nie diagnoza</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Wczoraj · 12:10</time><strong>Jajko zapisane przy obiedzie</strong><p>Produkt i godzina zostają na ścieżce alergenów.</p></div><div class=\"health-event\"><time>Dziś · 08:40</time><strong>Dodana notatka o reakcji</strong><p>Zapisujesz, co zaobserwowano i kiedy się pojawiło. Późniejsza notatka pozostaje połączona z historią produktu.</p></div></div></div><p>Sama zależność w czasie nie dowodzi, że produkt wywołał objaw. Mogą nakładać się inne produkty, choroba, podrażnienie skóry i wiele codziennych czynników. Czytelny dziennik pomaga specjaliście ocenić sytuację, ale tej oceny nie zastępuje.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Jak prowadzić dziennik reakcji na alergeny <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Kiedy zapisywanie musi poczekać</h2><p>Przy objawach ciężkich, szybko narastających lub dotyczących oddychania od razu szukaj pilnej pomocy medycznej, zamiast cokolwiek zapisywać. Przy objawach, które się utrzymują lub budzą niepokój, skontaktuj się z pediatrą albo lokalną placówką zdrowia.</p><p>Kliniczne materiały o alergii pokarmowej, oparte na dowodach, znajdziesz w <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">wytycznych amerykańskiego Narodowego Instytutu Alergii i Chorób Zakaźnych (NIAID)</a>. Wskazówki dla rodzin różnią się w zależności od kraju i indywidualnej sytuacji.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Kiedy i jak zacząć pokarmy stałe <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Kiedy wprowadzać orzeszki ziemne, jajko i inne alergeny <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Od kiedy niemowlęta mogą pić wodę <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy mogę zapisać reakcję po tym, jak produkt został już zapisany?",
@@ -503,7 +565,7 @@
      "Nie. Zapisuje produkty, godziny i obserwacje. Objawy musi ocenić, a alergię rozpoznać wykwalifikowany specjalista."
     ],
     [
-     "Jakie alergeny mogę śledzić?",
+     "Jakie alergeny mogę zapisywać?",
      "Lista alergenów obejmuje dziewięć głównych grup: jajko, orzeszki ziemne, orzechy, mleko krowie, soję, pszenicę, ryby, skorupiaki i sezam."
     ],
     [
@@ -619,7 +681,7 @@
    "h1": "Zobacz, kiedy prawdopodobne jest następne karmienie, na podstawie rytmu twojego dziecka.",
    "intro": "FlowCast zamienia niedawną historię karmień dziecka w prawdopodobne okna, szacowane ilości i praktyczną wskazówkę na resztę dnia. Przygotuj się na następne karmienie, nie traktując prognozy jak harmonogramu. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium.",
    "alt": "Prawdziwy ekran FlowCast z oknem następnego karmienia, szacowaną ilością i kolejnymi oknami karmień.",
-   "body": "\n<section id=\"prediction\"><h2>Prognozy następnego karmienia z rytmu twojego dziecka</h2><p>Po około czterech dniach zapisanych karmień FlowCast przygląda się niedawnemu wzorcowi dziecka i pokazuje prawdopodobne okno następnego karmienia oraz resztę dnia.</p><p>Szacunek może obejmować prawdopodobną ilość i odstępy między karmieniami. Powstaje z twoich zapisów, więc odzwierciedla to konkretne dziecko, a nie ogólny rozkład karmień.</p><ul><li>Zobacz następne prawdopodobne okno karmienia i kiedy się otwiera.</li><li>Przejrzyj kolejne okna w ciągu dnia.</li><li>Traktuj szacowane ilości jako wskazówkę do przygotowania, a nie porcję, którą dziecko musi dokończyć.</li><li>Im więcej dni zapisujesz, tym jest wyraźniejsza.</li></ul></section>\n<section id=\"notification\"><h2>Opcjonalne powiadomienie, gdy otwiera się następne okno</h2><p>Gdy rytm dziecka się ustabilizuje, po mniej więcej tygodniu regularnych dni, Feed Flow może wysłać przypomnienie, gdy otwiera się następne okno. To znak, żeby zacząć przygotowywać mleko albo butelkę.</p><p>Przypomnienie jest opcjonalne i idzie za prognozą. Feed Flow odświeża jego czas, gdy zapisujesz nowe karmienia i gdy wracasz do aplikacji, żeby nie pokazywać dalej starego okna.</p><div class=\"note\"><strong>Delikatne przypomnienie, nigdy alarm, któremu musisz się podporządkować</strong><p>Karm, gdy dziecko tego potrzebuje, czy to przed przewidywanym oknem, w jego trakcie, czy po nim. FlowCast nie ocenia głodu, nie rozpoznaje problemów z karmieniem i nie zastępuje twojego osądu.</p></div></section>\n<section id=\"planning\"><h2>Zaplanuj następną butelkę</h2><p>FlowCast działa razem z rozmiarami butelek, których aplikacja uczy się z twoich zapisów. Razem pomagają odpowiedzieć na dwa praktyczne pytania: kiedy może być następne karmienie i mniej więcej ile przygotować?</p><p>Przygotowanie ilości bliższej temu, co dziecko zwykle wypija, może zmniejszyć resztki bez zmuszania kogokolwiek do dopicia. Odrobina mleka, która zostaje, to normalne, a nikt nie musi dopijać butelki do końca.</p><a class=\"text-link\" href=\"/formula-feeding\">Poznaj planowanie mleka modyfikowanego i rozmiary butelek <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"honesty\"><h2>Czego FlowCast nie wie</h2><p>FlowCast to szacunek na podstawie karmień, które sam zapisujesz dla dziecka. Jest tym bliższy prawdy, im regularniejszy rytm i im więcej karmień zapisujesz, a w pierwszych dniach jest słabszy. Skoki rozwojowe, karmienie skumulowane, choroba, podróż, żłobek i zwykłe chaotyczne dni mogą zmienić wzorzec karmienia. FlowCast nie widzi tych przyczyn. Jeśli oznaczysz, że dziecko ma gorsze samopoczucie, FlowCast pomija te dni w tym, czego się uczy. W wersji Premium wstrzymuje się też plan dnia, aż dziecko poczuje się lepiej. FlowCast nie obiecuje, że następne karmienie nastąpi w jego oknie.</p><p>Używaj go jako łagodnej pomocy w planowaniu, obok sygnałów dziecka i wskazówek twojego lekarza. To nie jest prognoza medyczna ani harmonogram do egzekwowania.</p><a class=\"text-link\" href=\"/guides/newborn-feeding-schedule\">Jak wygląda rytm karmienia noworodka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"prediction\"><h2>Prognozy następnego karmienia z rytmu twojego dziecka</h2><p>Po około czterech dniach zapisanych karmień FlowCast przygląda się niedawnemu wzorcowi dziecka i pokazuje prawdopodobne okno następnego karmienia oraz resztę dnia.</p><p>Szacunek może obejmować prawdopodobną ilość i odstępy między karmieniami. Powstaje z twoich zapisów, więc odzwierciedla to konkretne dziecko, a nie ogólny rozkład karmień.</p><ul><li>Zobacz następne prawdopodobne okno karmienia i kiedy się otwiera.</li><li>Przejrzyj kolejne okna w ciągu dnia.</li><li>Traktuj szacowane ilości jako wskazówkę do przygotowania, a nie porcję, którą dziecko musi dokończyć.</li><li>Im więcej dni zapisujesz, tym wyraźniejsza prognoza.</li></ul></section>\n<section id=\"notification\"><h2>Opcjonalne powiadomienie, gdy otwiera się następne okno</h2><p>Gdy rytm dziecka się ustabilizuje, po mniej więcej tygodniu regularnych dni, Feed Flow może wysłać przypomnienie, gdy otwiera się następne okno. To znak, żeby zacząć przygotowywać mleko albo butelkę.</p><p>Przypomnienie jest opcjonalne i podąża za prognozą. Feed Flow odświeża jego czas, gdy zapisujesz nowe karmienia i gdy wracasz do aplikacji, żeby nie pokazywać dalej starego okna.</p><div class=\"note\"><strong>Delikatne przypomnienie, nigdy alarm, któremu musisz się podporządkować</strong><p>Karm, gdy dziecko tego potrzebuje, czy to przed przewidywanym oknem, w jego trakcie, czy po nim. FlowCast nie ocenia głodu, nie rozpoznaje problemów z karmieniem i nie zastępuje twojego osądu.</p></div></section>\n<section id=\"planning\"><h2>Zaplanuj następną butelkę</h2><p>FlowCast działa razem z rozmiarami butelek, których aplikacja uczy się z twoich zapisów. Razem pomagają odpowiedzieć na dwa praktyczne pytania: kiedy może być następne karmienie i mniej więcej ile przygotować?</p><p>Przygotowanie ilości bliższej temu, co dziecko zwykle wypija, może zmniejszyć resztki bez zmuszania kogokolwiek do dopicia. Odrobina mleka, która zostaje, to normalne, a nikt nie musi dopijać butelki do końca.</p><a class=\"text-link\" href=\"/formula-feeding\">Poznaj planowanie mleka modyfikowanego i rozmiary butelek <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"honesty\"><h2>Czego FlowCast nie wie</h2><p>FlowCast to szacunek na podstawie karmień, które zapisujesz dla dziecka. Jest tym bliższy prawdy, im regularniejszy rytm i im więcej karmień zapisujesz, a w pierwszych dniach jest słabszy. Skoki rozwojowe, karmienie klastrowe, choroba, podróż, żłobek i zwykłe chaotyczne dni mogą zmienić wzorzec karmienia. FlowCast nie widzi tych przyczyn. Jeśli oznaczysz, że dziecko ma gorsze samopoczucie, FlowCast pomija te dni w tym, czego się uczy. Z Premium wstrzymuje się też reszta dnia, aż dziecko poczuje się lepiej. FlowCast nie obiecuje, że następne karmienie nastąpi w jego oknie.</p><p>Używaj go jako łagodnej pomocy w planowaniu, obok sygnałów dziecka i wskazówek twojego lekarza. To nie jest prognoza medyczna ani harmonogram do egzekwowania.</p><a class=\"text-link\" href=\"/guides/newborn-feeding-schedule\">Jak wygląda rytm karmienia noworodka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kiedy FlowCast zaczyna przewidywać następne karmienie?",
@@ -660,7 +722,7 @@
    "h1": "Witamina D z kropli i mleka, zsumowana",
    "intro": "Zapisz krople jednym dotknięciem. Feed Flow dodaje witaminę D z dzisiejszego mleka modyfikowanego. Śledzenie witaminy D jest częścią Premium.",
    "alt": "Karta witaminy D na ekranie Dzisiaj w Feed Flow, oznaczona jako podana dzisiaj o 15:02.",
-   "body": "\n<section id=\"calculation\"><h2>Co wlicza się do sumy</h2><ul><li>Krople liczą się z dawką, którą zapisano.</li><li>Mleko modyfikowane liczy się według tego, ile dziecko wypiło, i witaminy D na etykiecie. Dla znanych produktów aplikacja sama ją wpisuje. Porównaj ją z puszką.</li><li>Karta pokazuje mleko i krople osobno, więc widać, skąd bierze się suma.</li><li>Jeśli aplikacja nie zna zawartości witaminy D w produkcie, mówi o tym i jej nie wlicza.</li></ul><p>Mleko mamy nie jest wliczane, bo aplikacja nie ma etykiety, z której mogłaby to odczytać.</p></section>\n<section id=\"remaining\"><h2>Co mówi ci ekran</h2><p>U dziecka poniżej roku ekran witaminy D pokazuje mleko modyfikowane i krople zapisane danego dnia obok opublikowanych zaleceń instytucji zdrowotnej, z linkiem do ich przeczytania.</p><p>Każde dotknięcie kropli zapisuje twoją dawkę, a możesz ją zmienić w Ustawieniach.</p><div class=\"note\"><strong>Plan ustala pediatra, nie aplikacja</strong><p>Aplikacja tylko sumuje to, co zapisano. Nie powie ci, czy dziecko dostaje właściwą ilość. Skonsultuj to z pediatrą i stosuj się do etykiety kropli.</p></div></section>\n<section id=\"habit\"><h2>Jedno dotknięcie dziennie i przypomnienie</h2><p>Oznacz dzisiejsze krople jednym dotknięciem i zobacz, kiedy je zapisano. Ekran witaminy D pokazuje, w ilu z ostatnich 14 dni zapisano krople.</p><p>Śledzenie witaminy D jest wyłączone, dopóki nie włączysz w Ustawieniach opcji <strong>Śledź witaminę D</strong>. Potem wieczorem przychodzi przypomnienie w dni, w które nie zapisano kropli. Możesz zmienić godzinę albo je wyłączyć.</p><p>Zapisane krople trafiają do wspólnego dziennika dziecka. Opiekunowie, którzy też mają Premium, widzą, że zostały podane.</p></section>\n<section id=\"sources\"><h2>Przeczytaj zalecenia samodzielnie</h2><p>CDC wyjaśnia, jak wygląda sprawa witaminy D u niemowląt karmionych <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">mlekiem mamy, mlekiem modyfikowanym lub oboma</a>.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Przeczytaj poradnik o śledzeniu witaminy D <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"calculation\"><h2>Co wlicza się do sumy</h2><ul><li>Krople liczą się z dawką, którą zapisano.</li><li>Mleko modyfikowane liczy się według tego, ile dziecko wypiło, i witaminy D na etykiecie. Dla znanych produktów aplikacja sama ją wpisuje. Porównaj ją z puszką.</li><li>Karta pokazuje mleko i krople osobno, więc widać, skąd bierze się suma.</li><li>Jeśli aplikacja nie zna zawartości witaminy D w produkcie, mówi o tym i jej nie wlicza.</li></ul><p>Mleko mamy nie jest wliczane, bo aplikacja nie ma etykiety, z której mogłaby to odczytać.</p></section>\n<section id=\"remaining\"><h2>Co mówi ci ekran</h2><p>U dziecka poniżej roku ekran witaminy D pokazuje mleko modyfikowane i krople zapisane danego dnia obok opublikowanych zaleceń instytucji zdrowotnej, z linkiem do ich przeczytania.</p><p>Każde dotknięcie kropli zapisuje ustawioną dawkę, którą możesz zmienić w Ustawieniach.</p><div class=\"note\"><strong>Plan ustala pediatra, nie aplikacja</strong><p>Aplikacja tylko sumuje to, co zapisano. Nie powie ci, czy dziecko dostaje właściwą ilość. Skonsultuj to z pediatrą i stosuj się do etykiety kropli.</p></div></section>\n<section id=\"habit\"><h2>Jedno dotknięcie dziennie i przypomnienie</h2><p>Oznacz dzisiejsze krople jednym dotknięciem i zobacz, kiedy je zapisano. Ekran witaminy D pokazuje, w ilu z ostatnich 14 dni zapisano krople.</p><p>Śledzenie witaminy D jest wyłączone, dopóki nie włączysz w Ustawieniach opcji <strong>Śledź witaminę D</strong>. Potem wieczorem przychodzi przypomnienie w dni, w które nie zapisano kropli. Możesz zmienić godzinę albo je wyłączyć.</p><p>Zapisane krople trafiają do wspólnego dziennika dziecka. Opiekunowie, którzy też mają Premium, widzą, że zostały podane.</p></section>\n<section id=\"sources\"><h2>Przeczytaj zalecenia samodzielnie</h2><p>Amerykańskie CDC wyjaśniają, co warto wiedzieć o witaminie D u niemowląt karmionych <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">mlekiem mamy, mlekiem modyfikowanym albo jednym i drugim</a>.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Przeczytaj poradnik o śledzeniu witaminy D <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [],
    "related": {
     "/guides/vitamin-d-for-babies": "Poradnik o śledzeniu witaminy D",
@@ -1171,12 +1233,12 @@
    "slug": "pl/odliczanie-butelki",
    "nav": "Odliczanie butelki",
    "title": "Aplikacja z odliczaniem butelki: kiedy ją przygotowano? | Feed Flow",
-   "description": "Zobacz na ekranie blokady iPhone'a odliczanie dla każdej butelki rozpoczętej w aplikacji. Sam ustawiasz czas dla mleka modyfikowanego i odciągniętego. Za darmo.",
+   "description": "Zobacz na ekranie blokady iPhone'a odliczanie dla każdej butelki rozpoczętej w aplikacji. Ustawiasz własny czas dla mleka modyfikowanego i odciągniętego. Za darmo.",
    "eyebrow": "Odliczanie butelki",
    "h1": "Czy jest aplikacja, która pamięta, kiedy przygotowano butelkę?",
    "intro": "Tak. Rozpocznij butelkę w aplikacji, gdy ją przygotowujesz, a ekran blokady iPhone'a pokaże, ile zostało z ustawionego czasu. Odliczanie jest bezpłatne.",
    "alt": "Ekran blokady iPhone'a z odliczaniem butelki w Feed Flow: zostało 49:48, widać też wielkość butelki oraz ilość wypitą i pozostałą.",
-   "body": "\n<section id=\"how-it-works\"><h2>Jak działa odliczanie butelki</h2><ul><li><strong>Na ekranie blokady.</strong> Pozostały czas widać bez odblokowywania telefonu i bez otwierania aplikacji, i o to właśnie chodzi w nocy.</li><li><strong>Mleko modyfikowane i odciągnięte.</strong> Odliczanie zaczyna się od godziny dla mleka modyfikowanego i dwóch godzin dla odciągniętego. Oba czasy zmienisz w Ustawieniach, w opcji „Ważność butelki”.</li><li><strong>Na telefonie, który je włączył.</strong> Odliczanie działa na tym telefonie. Gdy karmienie zostanie zapisane, widzą je wszyscy, którym udostępniasz dziennik.</li></ul></section>\n<section id=\"memory-aid\"><h2>Pomoc dla pamięci, nie czujnik bezpieczeństwa</h2><p>Odliczanie mierzy czas i nic więcej. Feed Flow nie może wiedzieć, jak butelka była przechowywana, czy była podgrzewana ani jak ciepło jest w pokoju. Odliczanie nie zmienia się, gdy dziecko zaczyna pić, i nie dotyczy mleka w lodówce ani w zamrażarce.</p><div class=\"note\"><strong>Decydujesz ty, z etykietą i pediatrą</strong><p>Minutnik tylko pomaga pamiętać. Jeśli nie masz pewności, czy butelka nadal się nadaje, przygotuj świeżą.</p></div><a class=\"text-link\" href=\"/guides/formula-safety\">Przeczytaj poradnik o przygotowywaniu i przechowywaniu mleka modyfikowanego <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"why\"><h2>Dlaczego to zrobiliśmy</h2><p>Feed Flow zaczął się od taty w Norwegii i wielu wylanych butelek, bo trudno było zapamiętać, kiedy każda została przygotowana. Odliczanie na ekranie blokady odpowiada na jedno pytanie, które masz, gdy znajdziesz na blacie do połowy pełną butelkę: czy ta ma jeszcze czas?</p><p>Reszta butelki też zostaje w zapisie: co przygotowano, ile dziecko wypiło i ile zostało, w ml.</p><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Jak długo mleko mamy może stać poza lodówką <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"how-it-works\"><h2>Jak działa odliczanie butelki</h2><ul><li><strong>Na ekranie blokady.</strong> Pozostały czas widać bez odblokowywania telefonu i bez otwierania aplikacji, i o to właśnie chodzi w nocy.</li><li><strong>Mleko modyfikowane i odciągnięte.</strong> Odliczanie zaczyna się od godziny dla mleka modyfikowanego i dwóch godzin dla odciągniętego. Oba czasy zmienisz w Ustawieniach, w opcji „Ważność butelki”.</li><li><strong>W telefonie, w którym je włączono.</strong> Odliczanie działa w tym telefonie. Gdy karmienie zostanie zapisane, widzą je wszyscy, którym udostępniasz dziennik.</li></ul></section>\n<section id=\"memory-aid\"><h2>Pomoc dla pamięci, nie czujnik bezpieczeństwa</h2><p>Odliczanie mierzy czas i nic więcej. Feed Flow nie może wiedzieć, jak butelka była przechowywana, czy była podgrzewana ani jak ciepło jest w pokoju. Odliczanie nie zmienia się, gdy dziecko zaczyna pić, i nie dotyczy mleka w lodówce ani w zamrażarce.</p><div class=\"note\"><strong>Decydujesz ty, z etykietą i pediatrą</strong><p>Minutnik tylko pomaga pamiętać. Jeśli nie masz pewności, czy butelka nadal się nadaje, przygotuj świeżą.</p></div><a class=\"text-link\" href=\"/guides/formula-safety\">Przeczytaj poradnik o przygotowywaniu i przechowywaniu mleka modyfikowanego <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"why\"><h2>Dlaczego to zrobiliśmy</h2><p>Feed Flow zaczął się od taty w Norwegii i wielu wylanych butelek, bo trudno było zapamiętać, kiedy każda została przygotowana. Odliczanie na ekranie blokady odpowiada na jedno pytanie, które masz, gdy znajdziesz na blacie do połowy pełną butelkę: czy ta ma jeszcze czas?</p><p>Reszta butelki też zostaje w zapisie: co przygotowano, ile dziecko wypiło i ile zostało, w ml.</p><a class=\"text-link\" href=\"/guides/breast-milk-storage\">Jak długo mleko mamy może stać poza lodówką <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy odliczanie zaczyna się, gdy przygotowuję butelkę, czy gdy dziecko zaczyna pić?",
@@ -1213,7 +1275,7 @@
    "h1": "Jaka aplikacja zapisuje razem karmienie piersią i mleko modyfikowane?",
    "intro": "Feed Flow powstał z myślą o karmieniu mieszanym. Karmienie piersią, odciągnięte mleko i mleko modyfikowane składają się na jedną sumę mleka z dnia, a sesje odciągania są na tej samej osi czasu. Każdy, kto karmi dziecko, zapisuje w tym samym dzienniku. Zapisywanie karmień, snu i pieluszek jest bezpłatne.",
    "alt": "Ekran główny Feed Flow: ostatnie i następne karmienie, dotychczasowa suma mleka oraz butelki z mlekiem modyfikowanym, pieluszka i drzemka na jednej osi czasu, z przyciskiem zapisu na dole.",
-   "body": "\n<section id=\"one-timeline\"><h2>Jedna oś czasu zamiast dwóch aplikacji</h2><p>Karmienie mieszane zwykle oznacza dwa rodzaje zapisów, które nigdy się nie spotykają: godziny karmienia piersią w jednym miejscu, ilości z butelek w drugim, odciąganie gdzieś jeszcze indziej. Feed Flow zbiera je w tym samym dniu.</p><ul><li><strong>Karmienie piersią:</strong> zapisz karmienie w kilku stuknięciach.</li><li><strong>Odciąganie:</strong> zapisz, ile odciągnęłaś, i zobacz to obok tego, ile dziecko faktycznie wypiło.</li><li><strong>Butelki:</strong> mleko modyfikowane lub odciągnięte mleko, ile przygotowano i ile dziecko wypiło, w ml.</li><li><strong>Pokarmy stałe i woda:</strong> na tej samej osi czasu, pokazane osobno od sumy mleka.</li></ul></section>\n<section id=\"milk-total\"><h2>Jedna suma mleka na cały dzień</h2><p>Dzienna suma mleka liczy mleko modyfikowane, odciągnięte mleko i karmienie piersią. Karmienie piersią jest liczone jako szacunek, bo nikt nie widzi, ile dziecko pije przy piersi. Dostajesz jedną liczbę na dzień, zamiast sumować wieczorem dwie listy.</p><div class=\"note\"><strong>Bez oceniania, w żadną stronę</strong><p>Karmienie mieszane może być zaplanowane, tymczasowe albo po prostu tym, co działa w tym tygodniu. Feed Flow traktuje mleko mamy i mleko modyfikowane jako części tego samego zapisu, a nie jako wynik. Nie ocenia laktacji i nie mówi, ile twoje dziecko powinno pić.</p></div></section>\n<section id=\"together\"><h2>Gdy karmi więcej niż jedna osoba</h2><p>Karmienie mieszane często oznacza, że partner podaje butelki, kiedy ty karmisz piersią albo odciągasz. Zaproś go do tego samego dziennika dziecka, a każde z was zapisuje z własnego telefonu. Odliczanie zostaje na telefonie, który je włączył. Gdy karmienie jest zapisane, widzą je wszyscy opiekunowie.</p><p>Po około czterech dniach zapisywania FlowCast na podstawie historii twojego dziecka podpowiada, kiedy prawdopodobne jest następne karmienie. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Raport dziecka, również w Premium, daje pediatrze lub doradcy laktacyjnemu przejrzyste podsumowanie.</p><a class=\"text-link\" href=\"/guides/combination-feeding\">Jak połączyć pierś z mlekiem modyfikowanym <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Jak działa karmienie butelką w tempie dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"one-timeline\"><h2>Jedna oś czasu zamiast dwóch aplikacji</h2><p>Karmienie mieszane zwykle oznacza dwa rodzaje zapisów, które nigdy się nie spotykają: godziny karmienia piersią w jednym miejscu, ilości z butelek w drugim, odciąganie gdzieś jeszcze indziej. Feed Flow zbiera je w tym samym dniu.</p><ul><li><strong>Karmienie piersią:</strong> zapisz karmienie kilkoma dotknięciami.</li><li><strong>Odciąganie:</strong> zapisz, ile odciągnięto, i zobacz to obok tego, ile dziecko faktycznie wypiło.</li><li><strong>Butelki:</strong> mleko modyfikowane lub odciągnięte mleko, ile przygotowano i ile dziecko wypiło, w ml.</li><li><strong>Pokarmy stałe i woda:</strong> na tej samej osi czasu, pokazane osobno od sumy mleka.</li></ul></section>\n<section id=\"milk-total\"><h2>Jedna suma mleka na cały dzień</h2><p>Dzienna suma mleka liczy mleko modyfikowane, odciągnięte mleko i karmienie piersią. Karmienie piersią jest liczone jako szacunek, bo nikt nie widzi, ile dziecko pije przy piersi. Dostajesz jedną liczbę na dzień, zamiast sumować wieczorem dwie listy.</p><div class=\"note\"><strong>Bez oceniania, w żadną stronę</strong><p>Karmienie mieszane może być zaplanowane, tymczasowe albo po prostu tym, co działa w tym tygodniu. Feed Flow traktuje mleko mamy i mleko modyfikowane jako części tego samego zapisu, a nie jako wynik. Nie ocenia laktacji i nie mówi, ile twoje dziecko powinno pić.</p></div></section>\n<section id=\"together\"><h2>Gdy karmi więcej niż jedna osoba</h2><p>Karmienie mieszane często oznacza, że partner podaje butelki, kiedy ty karmisz piersią albo odciągasz. Zaproś go do tego samego dziennika dziecka, a każde z was zapisuje z własnego telefonu. Odliczanie zostaje w telefonie, w którym je włączono. Gdy karmienie jest zapisane, widzą je wszyscy opiekunowie.</p><p>Po około czterech dniach zapisywania FlowCast na podstawie historii twojego dziecka podpowiada, kiedy prawdopodobne jest następne karmienie. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Raport dziecka, również w Premium, daje pediatrze lub doradcy laktacyjnemu przejrzyste podsumowanie.</p><a class=\"text-link\" href=\"/guides/combination-feeding\">Jak połączyć pierś z mlekiem modyfikowanym <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/paced-bottle-feeding\">Jak działa karmienie butelką w tempie dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy mogę zapisywać karmienie piersią i mleko modyfikowane w jednej aplikacji?",
@@ -1229,7 +1291,7 @@
     ],
     [
      "Czy zapisywanie karmienia mieszanego jest bezpłatne?",
-     "Tak. Zapisywanie każdego rodzaju karmienia jest bezpłatne, bez reklam. Premium dodaje plan dnia w FlowCast, widok aktywności, siatki długości i obwodu głowy oraz Raporty dziecka."
+     "Tak. Zapisywanie każdego rodzaju karmienia jest bezpłatne, bez reklam. Premium dodaje resztę dnia w FlowCast, widok aktywności, siatki długości i obwodu głowy oraz Raporty dziecka."
     ]
    ],
    "related": {
@@ -1295,19 +1357,19 @@
    "h1": "Czy jest bezpłatna aplikacja do karmienia niemowlaka bez reklam?",
    "intro": "Tak. Zapisywanie karmień, snu i pieluszek w Feed Flow jest bezpłatne i nie ma reklam. Odliczanie butelki na ekranie blokady i udostępnianie pozostałym opiekunom też są bezpłatne. Premium jest opcjonalne.",
    "alt": "Ekran butelki z mlekiem modyfikowanym w Feed Flow z pierścieniem odliczania oraz ilościami wypitą i pozostałą.",
-   "body": "\n<section id=\"free\"><h2>Co jest za darmo</h2><ul><li>Zapisywanie każdego karmienia: karmienia piersią, odciągniętego mleka, mleka modyfikowanego i pokarmów stałych. Także sesje odciągania i woda.</li><li>Sen: drzemki, noce i przebudzenia.</li><li>Pieluszki: mokra, brudna, obie lub sucha.</li><li>Odliczanie butelki na ekranie blokady. Zaczyna się, gdy rozpoczniesz butelkę w aplikacji.</li><li>Godzina następnego karmienia na ekranie Dzisiaj, gdy zapisujesz butelki.</li><li>Udostępnianie rodzinie, każdemu, kto karmi twoje dziecko.</li><li>Zapisywanie pokarmów i reakcji, z liczbą głównych alergenów, których dziecko już spróbowało.</li><li>Waga, długość i obwód głowy oraz leki i szczepienia w zapisie zdrowia.</li></ul></section>\n<section id=\"premium\"><h2>Premium jest opcjonalne</h2><p>Śledzenie witaminy D jest częścią Premium, podobnie jak lista pierwszych dat i liczby prób każdego alergenu. Premium pokazuje też następne karmienie obok zdjęcia dziecka na ekranie głównym i resztę dnia oraz tworzy raport dla pediatry lub doradcy laktacyjnego. Odliczanie butelki jest bezpłatne. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, a ceny są pokazane w App Store dla twojego kraju. Szczegóły znajdziesz w <a href=\"/questions\">pytaniach i odpowiedziach</a>.</p></section>\n<section id=\"scope\"><h2>Czym Feed Flow jest, a czym nie jest</h2><p>Feed Flow! Baby Tracker na iPhone'a trzyma karmienie, <a href=\"/sleep-tracker\">sen</a>, <a href=\"/diaper-tracker\">pieluszki</a>, wzrost i zdrowie w jednej aplikacji. Feed Flow jest stworzony na iPhone'a. Działa na iPadzie, ale nie jest zaprojektowany pod większy ekran. Żadna marka mleka modyfikowanego nie płaci za obecność w aplikacji. To zapis. Nie przewiduje drzemek i nie mówi, czego potrzebuje twoje dziecko.</p><a class=\"text-link\" href=\"/compare\">Jak wybrać aplikację dla dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"free\"><h2>Co jest za darmo</h2><ul><li>Zapisywanie każdego karmienia: karmienia piersią, odciągniętego mleka, mleka modyfikowanego i pokarmów stałych. Także sesje odciągania i woda.</li><li>Sen: drzemki, noce i przebudzenia.</li><li>Pieluszki: mokra, brudna, obie lub sucha.</li><li>Odliczanie butelki na ekranie blokady. Zaczyna się, gdy rozpoczniesz butelkę w aplikacji.</li><li>Godzina następnego karmienia na ekranie Dzisiaj, gdy zapisujesz butelki.</li><li>Udostępnianie rodzinie, każdemu, kto karmi twoje dziecko.</li><li>Zapisywanie pokarmów i reakcji, z liczbą głównych alergenów, których dziecko już spróbowało.</li><li>Waga, długość i obwód głowy oraz leki i szczepienia w zapisie zdrowia.</li></ul></section>\n<section id=\"premium\"><h2>Premium jest opcjonalne</h2><p>Śledzenie witaminy D jest częścią Premium, podobnie jak lista pierwszych dat i liczby prób każdego alergenu. Premium pokazuje też następne karmienie obok zdjęcia dziecka na ekranie głównym i resztę dnia oraz tworzy raport dla pediatry lub doradcy laktacyjnego. Odliczanie butelki jest bezpłatne. Jest bezpłatny okres próbny i jednorazowa opcja Dożywotni, a ceny są pokazane w App Store dla twojego kraju. Szczegóły znajdziesz w <a href=\"/questions\">pytaniach i odpowiedziach</a>.</p></section>\n<section id=\"scope\"><h2>Czym Feed Flow jest, a czym nie jest</h2><p>Feed Flow! Baby Tracker na iPhone'a trzyma karmienie, <a href=\"/sleep-tracker\">sen</a>, <a href=\"/diaper-tracker\">pieluszki</a>, wzrost i zdrowie w jednej aplikacji. Feed Flow jest stworzony na iPhone'a. Działa na iPadzie, ale nie jest zaprojektowany pod większy ekran. Żadna marka mleka modyfikowanego nie płaci za obecność w aplikacji. To zapis. Nie przewiduje drzemek i nie mówi, czego potrzebuje twoje dziecko.</p><a class=\"text-link\" href=\"/compare\">Jak wybrać aplikację dla dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy Feed Flow jest naprawdę bezpłatny?",
      "Tak. Zapisywanie karmień, snu i pieluszek jest bezpłatne. Twoje własne wpisy są dostępne z każdego dnia. Analizy są bezpłatne co najmniej za ostatnie siedem dni, a starsze podsumowania i porównania są częścią Premium."
     ],
     [
-     "Czy bezpłatna wersja śledzi sen i pieluszki?",
+     "Czy bezpłatna wersja zapisuje sen i pieluszki?",
      "Tak. Zapisywanie snu i pieluszek obok karmień jest bezpłatne. Premium dodaje wykresy snu i pieluszek dzień po dniu, dłuższe porównania i raport."
     ],
     [
      "Czy jest jednorazowy zakup zamiast subskrypcji?",
-     "Tak. Oprócz subskrypcji jest jednorazowa opcja Lifetime. Aktualne ceny są pokazane w App Store."
+     "Tak. Oprócz subskrypcji jest jednorazowa opcja Dożywotni. Aktualne ceny są pokazane w App Store."
     ]
    ],
    "related": {
@@ -1332,7 +1394,7 @@
    "h1": "Bezpłatny dziennik karmienia noworodka do druku",
    "intro": "Pobierz jednostronicowy dziennik karmienia na pierwsze tygodnie: dwanaście wierszy na dzień, a w nich godzina, minuty przy każdej piersi, godzina przygotowania butelki, mleko modyfikowane lub mleko mamy, ilość podana i wypita, odciąganie oraz mokre i brudne pieluszki. Za darmo, bez rejestracji, w US Letter i A4.",
    "alt": "Dziennik karmienia noworodka do druku z kolumnami: godzina, karmienie piersią, butelki, odciąganie i pieluszki.",
-   "body": "\n<section id=\"download\"><h2>Pobierz dziennik karmienia</h2><p>Jedna strona to jeden dzień. Wydrukuj plik kartek, trzymaj go na lodówce albo przy łóżku i każdego ranka zaczynaj nową.</p><ul><li><a href=\"/printables/feeding-log-en-letter.pdf\" download>Dziennik karmienia, US Letter (PDF)</a></li><li><a href=\"/printables/feeding-log-en-a4.pdf\" download>Dziennik karmienia, A4 (PDF)</a></li><li>Także po <a href=\"/printables/feeding-log-nb-a4.pdf\" download>norwesku</a>, <a href=\"/printables/feeding-log-sv-a4.pdf\" download>szwedzku</a>, <a href=\"/printables/feeding-log-da-a4.pdf\" download>duńsku</a>, <a href=\"/printables/feeding-log-de-a4.pdf\" download>niemiecku</a>, <a href=\"/printables/feeding-log-es-letter.pdf\" download>hiszpańsku</a>, <a href=\"/printables/feeding-log-fi-a4.pdf\" download>fińsku</a>, <a href=\"/printables/feeding-log-fr-a4.pdf\" download>francusku</a>, <a href=\"/printables/feeding-log-it-a4.pdf\" download>włosku</a>, <a href=\"/printables/feeding-log-nl-a4.pdf\" download>niderlandzku</a>, <a href=\"/printables/feeding-log-pl-a4.pdf\" download>polsku</a> i <a href=\"/printables/feeding-log-pt-a4.pdf\" download>portugalsku</a>.</li></ul><p>Możesz go za darmo drukować i dawać partnerowi, rodzinie lub opiece nad dzieckiem. Prosimy o link do tej strony zamiast wgrywania pliku gdzie indziej.</p></section>\n<section id=\"columns\"><h2>Do czego służy każda kolumna</h2><ul><li><strong>Godzina:</strong> kiedy zaczęło się karmienie.</li><li><strong>Pierś, L / P min:</strong> minuty przy każdej piersi, jeśli karmisz piersią.</li><li><strong>Butelka zrobiona o:</strong> godzina przygotowania butelki, żeby każdy widział, jak długo stoi.</li><li><strong>Rodzaj:</strong> zakreśl MM dla mleka modyfikowanego albo MP dla mleka mamy.</li><li><strong>Podano i wypito:</strong> ile poszło do butelki i ile dziecko faktycznie wypiło, w uncjach lub mililitrach. Zakreśl to, czego używasz.</li><li><strong>Odciągnięto:</strong> ile odciągnęłaś.</li><li><strong>Mokra i brudna:</strong> odhacz pieluszki.</li><li><strong>Sumy dnia:</strong> podlicz na koniec dnia karmienia, ilości i pieluszki, o co często pyta pediatra.</li></ul></section>\n<section id=\"how-often\"><h2>Jak często karmi się noworodki?</h2><p>Noworodki karmione piersią zwykle jedzą około 8 do 12 razy w ciągu 24 godzin, według <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">CDC</a>. Każde dziecko jest inne, więc dwanaście wierszy to miejsce na zapisy, a nie cel. Słuchaj sygnałów głodu swojego dziecka i zaleceń pediatry.</p><div class=\"note\"><strong>Zapis, nie porada medyczna</strong><p>Jeśli martwisz się tym, jak je twoje dziecko, liczbą mokrych pieluszek albo tym, jak się czuje, skontaktuj się z pediatrą, pielęgniarką lub doradcą laktacyjnym. O tym, jak długo przygotowana butelka może stać, decydujesz ty, z etykietą i pediatrą.</p></div></section>\n<section id=\"app\"><h2>Gdy trudno dzielić papier</h2><p>Papier sprawdza się, dopóki dziecka nie karmią dwie osoby albo dopóki kartka nie zostanie w kuchni, gdy ty jesteś w pokoju dziecka. Feed Flow trzyma ten sam zapis na iPhonie każdego opiekuna, sam liczy sumy dnia i pokazuje odliczanie na ekranie blokady od chwili, gdy rozpoczniesz każdą butelkę w aplikacji, jako pomoc dla pamięci. Zapisywanie karmień, snu i pieluszek jest bezpłatne, bez reklam.</p></section>\n",
+   "body": "\n<section id=\"download\"><h2>Pobierz dziennik karmienia</h2><p>Jedna strona to jeden dzień. Wydrukuj plik kartek, trzymaj go na lodówce albo przy łóżku i każdego ranka zaczynaj nową.</p><ul><li><a href=\"/printables/feeding-log-en-letter.pdf\" download>Dziennik karmienia, US Letter (PDF)</a></li><li><a href=\"/printables/feeding-log-en-a4.pdf\" download>Dziennik karmienia, A4 (PDF)</a></li><li>Także po <a href=\"/printables/feeding-log-nb-a4.pdf\" download>norwesku</a>, <a href=\"/printables/feeding-log-sv-a4.pdf\" download>szwedzku</a>, <a href=\"/printables/feeding-log-da-a4.pdf\" download>duńsku</a>, <a href=\"/printables/feeding-log-de-a4.pdf\" download>niemiecku</a>, <a href=\"/printables/feeding-log-es-letter.pdf\" download>hiszpańsku</a>, <a href=\"/printables/feeding-log-fi-a4.pdf\" download>fińsku</a>, <a href=\"/printables/feeding-log-fr-a4.pdf\" download>francusku</a>, <a href=\"/printables/feeding-log-it-a4.pdf\" download>włosku</a>, <a href=\"/printables/feeding-log-nl-a4.pdf\" download>niderlandzku</a>, <a href=\"/printables/feeding-log-pl-a4.pdf\" download>polsku</a> i <a href=\"/printables/feeding-log-pt-a4.pdf\" download>portugalsku</a>.</li></ul><p>Możesz go za darmo drukować i dawać partnerowi, rodzinie lub opiece nad dzieckiem. Prosimy o link do tej strony zamiast wgrywania pliku gdzie indziej.</p></section>\n<section id=\"columns\"><h2>Do czego służy każda kolumna</h2><ul><li><strong>Godzina:</strong> kiedy zaczęło się karmienie.</li><li><strong>Pierś, L / P min:</strong> minuty przy każdej piersi, jeśli karmisz piersią.</li><li><strong>Butelka zrobiona o:</strong> godzina przygotowania butelki, żeby każdy widział, jak długo stoi.</li><li><strong>Rodzaj:</strong> zakreśl MM dla mleka modyfikowanego albo MP dla mleka mamy.</li><li><strong>Podano i wypito:</strong> ile poszło do butelki i ile dziecko faktycznie wypiło, w uncjach lub mililitrach. Zakreśl to, czego używasz.</li><li><strong>Odciągnięto:</strong> ile mleka odciągnięto.</li><li><strong>Mokra i brudna:</strong> odhacz pieluszki.</li><li><strong>Sumy dnia:</strong> podlicz na koniec dnia karmienia, ilości i pieluszki, o co często pyta pediatra.</li></ul></section>\n<section id=\"how-often\"><h2>Jak często karmi się noworodki?</h2><p>Noworodki karmione piersią zwykle jedzą około 8 do 12 razy w ciągu 24 godzin, według <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">CDC</a>. Każde dziecko jest inne, więc dwanaście wierszy to miejsce na zapisy, a nie cel. Słuchaj sygnałów głodu swojego dziecka i zaleceń pediatry.</p><div class=\"note\"><strong>Dziennik, nie porada medyczna</strong><p>Jeśli martwisz się tym, jak je twoje dziecko, liczbą mokrych pieluszek albo tym, jak się czuje, skontaktuj się z pediatrą, pielęgniarką lub doradcą laktacyjnym. O tym, jak długo przygotowana butelka może stać, decydujesz ty, z etykietą i pediatrą.</p></div></section>\n<section id=\"app\"><h2>Gdy papierem trudno się dzielić</h2><p>Papier sprawdza się, dopóki dziecka nie karmią dwie osoby albo dopóki kartka nie zostanie w kuchni, gdy ty jesteś w pokoju dziecka. Feed Flow trzyma ten sam dziennik w iPhonie każdego opiekuna, sam liczy sumy dnia i pokazuje odliczanie na ekranie blokady od chwili, gdy rozpoczniesz każdą butelkę w aplikacji, jako pomoc dla pamięci. Zapisywanie karmień, snu i pieluszek jest bezpłatne, bez reklam.</p></section>\n",
    "faqs": [
     [
      "Czy dziennik karmienia do druku jest bezpłatny?",
@@ -1473,13 +1535,13 @@
   "roadmap": {
    "slug": "pl/plan-rozwoju",
    "nav": "Nowości",
-   "title": "Co potrafi tracker dziecka Feed Flow",
-   "description": "Co potrafi tracker dziecka Feed Flow na iPhone'a: karmienie, sen, pieluszki, pokarmy stałe i alergeny, zdrowie, wzrost i jeden raport, z linkiem do każdego obszaru.",
+   "title": "Co potrafi dziennik dziecka Feed Flow",
+   "description": "Co potrafi dziennik dziecka Feed Flow na iPhone'a: karmienie, sen, pieluszki, pokarmy stałe i alergeny, zdrowie, wzrost i jeden raport, z linkiem do każdego obszaru.",
    "eyebrow": "Cała aplikacja",
    "h1": "Co robi Feed Flow, obszar po obszarze.",
-   "intro": "Feed Flow zaczął jako dziennik karmień, a wyrósł na pełny zapis dziecka: karmienie, sen, pieluszki, pokarmy stałe i alergeny, zdrowie, wzrost i jeden raport. Ta strona pokazuje, co jest w aplikacji, z linkiem do każdego obszaru.",
+   "intro": "Feed Flow zaczął jako dziennik karmień, a wyrósł na pełny dziennik dziecka: karmienie, sen, pieluszki, pokarmy stałe i alergeny, zdrowie, wzrost i jeden raport. Ta strona pokazuje, co jest w aplikacji, z linkiem do każdego obszaru.",
    "alt": "Ekran główny Feed Flow: ostatnie i następne karmienie, dotychczasowa suma mleka oraz butelki z mlekiem modyfikowanym, pieluszka i drzemka na jednej osi czasu, z przyciskiem zapisywania na dole.",
-   "body": "\n<section id=\"today\"><h2>Każdy obszar po kolei</h2><p>Każdy obszar ma własną stronę, która pokazuje, jak z niego korzystać i w czym pomaga.</p><ul><li><strong>Karmienie:</strong> <a href=\"/nursing-tracker\">karmienie piersią</a> i <a href=\"/pumping-tracker\">odciąganie</a> z przyciskiem pauzy dla obu, <a href=\"/formula-feeding\">mleko modyfikowane i butelki</a> z <a href=\"/bottle-countdown\">odliczaniem butelki</a> i własnymi wartościami mleka, <a href=\"/combo-feeding\">karmienie mieszane</a> oraz <a href=\"/flowcast\">FlowCast</a> dla prawdopodobnego następnego karmienia.</li><li><strong>Sen:</strong> <a href=\"/sleep-tracker\">drzemki i noce</a>, włączane dotknięciem i kończone przesunięciem, z nocą zachowaną jako jeden sen razem z przebudzeniami.</li><li><strong>Pieluszki:</strong> <a href=\"/diaper-tracker\">liczba mokrych i brudnych</a> jednym dotknięciem, ze szczegółami, gdy ich chcesz.</li><li><strong>Pokarmy stałe i alergeny:</strong> <a href=\"/solids-allergens\">produkty, alergeny rozpoznawane automatycznie i reakcje</a>, które możesz powiązać z podejrzanym produktem.</li><li><strong>Zdrowie:</strong> <a href=\"/baby-health\">leki, szczepienia, okresy choroby</a> i <a href=\"/vitamin-d-tracker\">witamina D</a> z kropli i mleka modyfikowanego, w Premium.</li><li><strong>Wzrost:</strong> <a href=\"/growth-development\">waga, długość i obwód głowy na siatkach centylowych</a> oraz kamienie milowe.</li><li><strong>Raport:</strong> <a href=\"/baby-report\">jeden PDF</a> z tym wszystkim, na wizytę u pediatry, doradcy laktacyjnego lub położnej.</li><li><strong>Rodzina:</strong> <a href=\"/share-feeding-log\">wszyscy, którzy opiekują się dzieckiem</a>, zapisują do tego samego dziennika.</li></ul><p>Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Raport jest częścią Premium. Długość i obwód głowy na siatce centylowej są częścią Premium. Śledzenie witaminy D jest częścią Premium.</p></section>\n<section id=\"recent\"><h2>Drobiazgi, które pomagają na co dzień</h2><ul><li><strong>Dzień wokół zdjęcia dziecka.</strong> Ekran główny pokazuje dzisiejsze liczby, z ostatnim karmieniem w rogu, a w Premium także następnym.</li><li><strong>Noc jako jeden sen.</strong> Przesuń na Obudził się, gdy dziecko się budzi, i na Znów zasnął, gdy się uspokoi. Noc zostaje jednym snem, dopóki jej nie zakończysz, i jest narysowana jako łuk z przebudzeniami i karmieniami. Możesz ją później otworzyć ponownie. <a href=\"/sleep-tracker\">Więcej o śnie</a>.</li><li><strong>Pauza w karmieniu i odciąganiu.</strong> Zrób przerwę i wróć do tego samego miejsca. Każda strona ma swój własny czas.</li><li><strong>Tagi w komentarzach.</strong> Wpisz #wysypka w komentarzu i później znów wybierz swoje tagi.</li><li><strong>Prywatne komentarze.</strong> Oznacz komentarz jako „Widzę tylko ja” przy dziecku, które jest udostępnione.</li><li><strong>Własne wartości dla mleka modyfikowanego.</strong> Zmień liczby mleka z listy i zachowaj je jako swoje.</li><li><strong>Edycja po fakcie.</strong> Przy dziecku dodanym przez ciebie dotknij wpisu, żeby go zmienić lub dodać komentarz. Zaproszone osoby mogą przez 48 godzin zmieniać zapisane przez siebie karmienia, sen i pieluszki.</li><li><strong>Twoje jednostki.</strong> Uncje lub mililitry, zegar 12- lub 24-godzinny, kcal lub kJ oraz zmiana języka w aplikacji.</li></ul><div class=\"note\"><strong>Czego tu nie znajdziesz</strong><p>Feed Flow to zapis. Nie stawia diagnoz, nie zaleca dawek leków, nie układa rankingu marek mleka, nie sprzedaje twoich danych i nie pokazuje reklam.</p></div></section>\n<section id=\"your-idea\"><h2>Skąd biorą się pomysły</h2><p>Wiele rzeczy na tej stronie zaczęło się od wiadomości od rodzica, doradcy laktacyjnego albo pediatry. O sen i pieluszki prosiliście wciąż od nowa. Jeśli czegoś ci brakuje, napisz na <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a>. Każdy pomysł jest zapisywany i czytany.</p><a class=\"text-link\" href=\"/questions\">Pytania, które zadają nam rodzice i specjaliści <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"today\"><h2>Każdy obszar po kolei</h2><p>Każdy obszar ma własną stronę, która pokazuje, jak z niego korzystać i w czym pomaga.</p><ul><li><strong>Karmienie:</strong> <a href=\"/nursing-tracker\">karmienie piersią</a> i <a href=\"/pumping-tracker\">odciąganie</a> z przyciskiem pauzy dla obu, <a href=\"/formula-feeding\">mleko modyfikowane i butelki</a> z <a href=\"/bottle-countdown\">odliczaniem butelki</a> i własnymi wartościami mleka, <a href=\"/combo-feeding\">karmienie mieszane</a> oraz <a href=\"/flowcast\">FlowCast</a> dla prawdopodobnego następnego karmienia.</li><li><strong>Sen:</strong> <a href=\"/sleep-tracker\">drzemki i noce</a>, włączane dotknięciem i kończone przesunięciem, z nocą zachowaną jako jeden sen razem z przebudzeniami.</li><li><strong>Pieluszki:</strong> <a href=\"/diaper-tracker\">liczba mokrych i brudnych</a> jednym dotknięciem, ze szczegółami, gdy ich chcesz.</li><li><strong>Pokarmy stałe i alergeny:</strong> <a href=\"/solids-allergens\">produkty, alergeny rozpoznawane automatycznie i reakcje</a>, które możesz powiązać z podejrzanym produktem.</li><li><strong>Zdrowie:</strong> <a href=\"/baby-health\">leki, szczepienia, okresy choroby</a> i <a href=\"/vitamin-d-tracker\">witamina D</a> z kropli i mleka modyfikowanego, w Premium.</li><li><strong>Wzrost:</strong> <a href=\"/growth-development\">waga, długość i obwód głowy na siatkach centylowych</a> oraz kamienie milowe.</li><li><strong>Raport:</strong> <a href=\"/baby-report\">jeden PDF</a> z tym wszystkim, na wizytę u pediatry, doradcy laktacyjnego lub położnej.</li><li><strong>Rodzina:</strong> <a href=\"/share-feeding-log\">wszyscy, którzy opiekują się dzieckiem</a>, zapisują do tego samego dziennika.</li></ul><p>Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium. Raport jest częścią Premium. Długość i obwód głowy na siatce centylowej są częścią Premium. Śledzenie witaminy D jest częścią Premium.</p></section>\n<section id=\"recent\"><h2>Drobiazgi, które pomagają na co dzień</h2><ul><li><strong>Dzień wokół zdjęcia dziecka.</strong> Ekran główny pokazuje dzisiejsze liczby, z ostatnim karmieniem w rogu, a w Premium także następnym.</li><li><strong>Noc jako jeden sen.</strong> Przesuń na Obudził się, gdy dziecko się budzi, i na Znów zasnął, gdy się uspokoi. Noc zostaje jednym snem, dopóki jej nie zakończysz, i jest narysowana jako łuk z przebudzeniami i karmieniami. Możesz ją później otworzyć ponownie. <a href=\"/sleep-tracker\">Więcej o śnie</a>.</li><li><strong>Pauza w karmieniu i odciąganiu.</strong> Zrób przerwę i wróć do tego samego miejsca. Każda strona ma swój własny czas.</li><li><strong>Tagi w komentarzach.</strong> Wpisz #wysypka w komentarzu i później znów wybierz swoje tagi.</li><li><strong>Prywatne komentarze.</strong> Oznacz komentarz jako „Widzę to tylko ja” przy dziecku, które jest udostępnione.</li><li><strong>Własne wartości dla mleka modyfikowanego.</strong> Zmień wartości mleka z listy i zachowaj je jako swoje.</li><li><strong>Edycja po fakcie.</strong> Przy dziecku dodanym przez ciebie dotknij wpisu, żeby go zmienić lub dodać komentarz. Zaproszone osoby mogą przez 48 godzin zmieniać zapisane przez siebie karmienia, sen i pieluszki.</li><li><strong>Twoje jednostki.</strong> Uncje lub mililitry, zegar 12- lub 24-godzinny, kcal lub kJ oraz zmiana języka w aplikacji.</li></ul><div class=\"note\"><strong>Czego tu nie znajdziesz</strong><p>Feed Flow to dziennik. Nie stawia diagnoz, nie zaleca dawek leków, nie układa rankingu marek mleka, nie sprzedaje twoich danych i nie pokazuje reklam.</p></div></section>\n<section id=\"your-idea\"><h2>Skąd biorą się pomysły</h2><p>Wiele rzeczy na tej stronie zaczęło się od wiadomości od rodzica, doradcy laktacyjnego albo pediatry. O sen i pieluszki rodzice prosili wiele razy. Jeśli czegoś ci brakuje, napisz na <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a>. Każdy pomysł jest zapisywany i czytany.</p><a class=\"text-link\" href=\"/questions\">Pytania, które zadają nam rodzice i specjaliści <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Co mogę zapisywać w Feed Flow?",
@@ -1493,7 +1555,7 @@
    "related": {
     "/for-professionals": "Dla specjalistów",
     "/questions": "Pytania i odpowiedzi",
-    "/sleep-tracker": "Monitor snu"
+    "/sleep-tracker": "Dziennik snu"
    },
    "queries": [
     "Feed Flow nowości",
@@ -1512,10 +1574,10 @@
    "h1": "Dni między wizytami, spisane dla ciebie.",
    "intro": "Rodzice zapisują karmienia, pieluszki, sen, wzrost, pokarmy stałe i reakcje na swoim iPhonie. W Premium rodzina może przekazać ci to wszystko jako jeden raport.",
    "alt": "Raport dziecka Feed Flow dla Mai, 6 miesięcy, z typowym dniem karmienia i sumami od urodzenia do dziś.",
-   "body": "\n<section id=\"today\"><h2>Co możesz z tym zrobić</h2><ul><li><strong>Poproś rodzinę o zapisywanie przez kilka dni.</strong> Karmienie, pieluszkę czy sen zapisuje się w kilka sekund, nawet gdy rodzic jest zmęczony.</li><li><strong>Czytaj jeden raport zamiast opowieści z pamięci.</strong> <a href=\"/baby-report\">Raport dziecka</a>, część Premium, to PDF z karmieniami, mokrymi i brudnymi pieluszkami, snem, wagą na siatce centylowej, pokarmami stałymi, alergenami, reakcjami i własnymi komentarzami rodzica. Dla dziecka młodszego niż dwa tygodnie pierwsza strona pokazuje mokre i brudne pieluszki dzień po dniu oraz karmienia w typowym dniu.</li><li><strong>Zobacz go, zanim polecisz.</strong> W Ustawieniach są przykładowe dzieci z tygodniami historii. Otwórz jedno i utwórz jego raport. Nie trzeba niczego zapisywać.</li><li><strong>Przekaż aplikację swoim rodzinom.</strong> Specjaliści dostają bezpłatne licencje do rozdania. Napisz na <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> i opowiedz nam o swojej pracy.</li></ul><p>Nie masz iPhone'a? Nie szkodzi. To nie ty zapisujesz: zapisuje rodzina, a ty czytasz raport.</p></section>\n<section id=\"what-it-records\"><h2>Co mogą zapisywać rodziny</h2><ul><li><strong>Karmienie:</strong> karmienie piersią z licznikiem czasu dla każdej strony, odciągnięte mleko, mleko modyfikowane według produktu i pokarmy stałe. Także sesje odciągania i woda. <a href=\"/nursing-tracker\">Karmienie piersią</a> · <a href=\"/pumping-tracker\">Odciąganie</a> · <a href=\"/formula-feeding\">Mleko modyfikowane</a></li><li><strong>Wydalanie i odpoczynek:</strong> <a href=\"/diaper-tracker\">mokre i brudne pieluszki</a> z opcjonalnym kolorem i konsystencją oraz <a href=\"/sleep-tracker\">sen</a> jako drzemki i noce.</li><li><strong>Pokarmy stałe i alergeny:</strong> dziewięć głównych grup alergenów jest rozpoznawanych z zapisanego jedzenia, a rodzic może powiązać późniejszą reakcję z produktem, który podejrzewa. <a href=\"/solids-allergens\">Pokarmy stałe i alergeny</a></li><li><strong>Zdrowie:</strong> objawy i okresy choroby, leki, szczepienia i, w Premium, witamina D. <a href=\"/baby-health\">Zdrowie dziecka</a></li><li><strong>Wzrost:</strong> waga oraz, w Premium, długość i obwód głowy na tle standardów WHO, z wiekiem korygowanym u wcześniaków. <a href=\"/growth-development\">Wzrost</a></li></ul></section>\n<section id=\"boundaries\"><h2>Gdzie aplikacja celowo się zatrzymuje</h2><p>Feed Flow zapisuje. Nie stawia diagnoz, nigdy nie mówi rodzicowi, że dziecko dostało „wystarczająco”, nie daje porad dotyczących karmienia i nie zaleca dawek leków. Zakresy odniesienia są pokazane ze źródłem, a aplikacja prosi rodziców, by wartości zdrowotne sprawdzali z własnym specjalistą. Karmienie piersią, odciągnięte mleko, mleko modyfikowane i pokarmy stałe są traktowane równo i nie ma reklam ani sponsoringu od producentów mleka modyfikowanego, butelek czy smoczków.</p><p>Słuszna obawa, którą słyszymy od doradców laktacyjnych, jest taka, że liczby mogą przejąć kontrolę. Zgadzamy się, że to się zdarza. Rodziny same wybierają, co śledzić, karmienie piersią jest zapisywane jako czas, a ewentualna ilość pokazywana jako szacunek, i aplikację łatwo odłożyć, gdy wszystko idzie dobrze.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Kiedy tracker pomaga, a kiedy dodaje presji <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Prywatność</h2><p>Zapis rodziny znajduje się na jej iPhonie i w jej własnym iCloud. My go nie widzimy, a ty widzisz tylko to, co rodzina zechce ci pokazać. Nie ma panelu dla przychodni: każda rodzina prowadzi własny zapis i sama decyduje, co udostępnia.</p></section>\n<section id=\"recommend\"><h2>Polecanie swoim rodzinom</h2><p>Najważniejsze, żeby ta aplikacja była dla ciebie przydatna. Jeśli tak jest i chcesz ją polecać, możesz dostać własny link i udział w każdej sprzedaży dokonanej przez niego. Liczby pochodzą od Apple, więc nie trzeba niczego liczyć ani zgłaszać. Link zmieści się w Linktree, w bio na Instagramie albo na twojej stronie.</p><p>Wybrani partnerzy dostają też kod, który daje ich rodzinom zniżkę na Premium, oraz miejsce na naszej stronie w ich języku, żeby rodziny mogły ich znaleźć. Zapisywanie karmień, snu i pieluszek jest bezpłatne. Premium dodaje raport dziecka, resztę dnia w FlowCast, śledzenie witaminy D i starsze podsumowania. <a href=\"/professional-collaborations#apply\">Wypełnij krótki formularz</a>, żeby zacząć.</p></section>\n",
+   "body": "\n<section id=\"today\"><h2>Co możesz z tym zrobić</h2><ul><li><strong>Poproś rodzinę o zapisywanie przez kilka dni.</strong> Karmienie, pieluszkę czy sen zapisuje się w kilka sekund, nawet gdy rodzic jest zmęczony.</li><li><strong>Czytaj jeden raport zamiast opowieści z pamięci.</strong> <a href=\"/baby-report\">Raport dziecka</a>, część Premium, to PDF z karmieniami, mokrymi i brudnymi pieluszkami, snem, wagą na siatce centylowej, pokarmami stałymi, alergenami, reakcjami i własnymi komentarzami rodzica. Dla dziecka młodszego niż dwa tygodnie pierwsza strona pokazuje mokre i brudne pieluszki dzień po dniu oraz karmienia w typowym dniu.</li><li><strong>Zobacz go, zanim polecisz.</strong> W Ustawieniach są przykładowe dzieci z historią z wielu tygodni. Otwórz jedno i utwórz jego raport. Nie trzeba niczego zapisywać.</li><li><strong>Przekaż aplikację swoim rodzinom.</strong> Specjaliści dostają bezpłatne licencje do rozdania. Napisz na <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> i opowiedz nam o swojej pracy.</li></ul><p>Nie masz iPhone'a? Nie szkodzi. To nie ty zapisujesz: zapisuje rodzina, a ty czytasz raport.</p></section>\n<section id=\"what-it-records\"><h2>Co mogą zapisywać rodziny</h2><ul><li><strong>Karmienie:</strong> karmienie piersią z licznikiem czasu dla każdej strony, odciągnięte mleko, mleko modyfikowane według produktu i pokarmy stałe. Także sesje odciągania i woda. <a href=\"/nursing-tracker\">Karmienie piersią</a> · <a href=\"/pumping-tracker\">Odciąganie</a> · <a href=\"/formula-feeding\">Mleko modyfikowane</a></li><li><strong>Wydalanie i odpoczynek:</strong> <a href=\"/diaper-tracker\">mokre i brudne pieluszki</a> z opcjonalnym kolorem i konsystencją oraz <a href=\"/sleep-tracker\">sen</a> jako drzemki i noce.</li><li><strong>Pokarmy stałe i alergeny:</strong> dziewięć głównych grup alergenów jest rozpoznawanych z zapisanego jedzenia, a rodzic może powiązać późniejszą reakcję z produktem, który podejrzewa. <a href=\"/solids-allergens\">Pokarmy stałe i alergeny</a></li><li><strong>Zdrowie:</strong> objawy i okresy choroby, leki, szczepienia i, w Premium, witamina D. <a href=\"/baby-health\">Zdrowie dziecka</a></li><li><strong>Wzrost:</strong> waga oraz, w Premium, długość i obwód głowy na tle standardów WHO, z wiekiem korygowanym u wcześniaków. <a href=\"/growth-development\">Wzrost</a></li></ul></section>\n<section id=\"boundaries\"><h2>Gdzie aplikacja celowo się zatrzymuje</h2><p>Feed Flow zapisuje. Nie stawia diagnoz, nigdy nie mówi rodzicowi, że dziecko dostało „wystarczająco”, nie daje porad dotyczących karmienia i nie zaleca dawek leków. Zakresy odniesienia są pokazane ze źródłem, a aplikacja prosi rodziców, by wartości zdrowotne sprawdzali z własnym specjalistą. Karmienie piersią, odciągnięte mleko, mleko modyfikowane i pokarmy stałe są traktowane równo i nie ma reklam ani sponsoringu od producentów mleka modyfikowanego, butelek czy smoczków.</p><p>Słuszna obawa, którą słyszymy od doradców laktacyjnych, jest taka, że liczby mogą przejąć kontrolę. Zgadzamy się, że to się zdarza. Rodziny same wybierają, co zapisywać, karmienie piersią jest zapisywane jako czas, a ewentualna ilość pokazywana jako szacunek, i aplikację łatwo odłożyć, gdy wszystko idzie dobrze.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Kiedy zapisywanie pomaga, a kiedy dodaje presji <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Prywatność</h2><p>Dziennik rodziny znajduje się w jej iPhonie i w jej własnym iCloud. My go nie widzimy, a ty widzisz tylko to, co rodzina zechce ci pokazać. Nie ma panelu dla przychodni: każda rodzina prowadzi własny dziennik i sama decyduje, co udostępnia.</p></section>\n<section id=\"recommend\"><h2>Polecanie swoim rodzinom</h2><p>Najważniejsze, żeby ta aplikacja była dla ciebie przydatna. Jeśli tak jest i chcesz ją polecać, możesz dostać własny link i udział w każdej sprzedaży dokonanej przez niego. Liczby pochodzą od Apple, więc nie trzeba niczego liczyć ani zgłaszać. Link zmieści się w Linktree, w bio na Instagramie albo na twojej stronie.</p><p>Wybrani partnerzy dostają też kod, który daje ich rodzinom zniżkę na Premium, oraz miejsce na naszej stronie w ich języku, żeby rodziny mogły ich znaleźć. Zapisywanie karmień, snu i pieluszek jest bezpłatne. Premium dodaje raport dziecka, resztę dnia w FlowCast, śledzenie witaminy D i starsze podsumowania. <a href=\"/professional-collaborations#apply\">Wypełnij krótki formularz</a>, żeby zacząć.</p></section>\n",
    "faqs": [
     [
-     "Czy rodzina może udostępnić mi swój zapis z Feed Flow?",
+     "Czy rodzina może udostępnić mi swój dziennik z Feed Flow?",
      "Tak. Raport dziecka, część Premium, to PDF z karmieniami, pieluszkami, snem, wzrostem, pokarmami stałymi, alergenami, reakcjami i komentarzami. Rodzina wysyła go wcześniej albo pokazuje na wizycie."
     ],
     [
@@ -2477,36 +2539,36 @@
  "landing": {
   "newborn-tracker": {
    "slug": "pl/dziennik-noworodka",
-   "eyebrow": "Dla spodziewających się dziecka i świeżych rodziców",
+   "eyebrow": "Dla przyszłych i świeżo upieczonych rodziców",
    "title": "Aplikacja dla noworodka: karmienia i pieluszki | Feed Flow!",
    "description": "Aplikacja dla noworodka na iPhone’a. Ustaw ją przed porodem, a potem dziel dzień z rodziną. Zapisywanie karmień, snu i pieluszek jest bezpłatne.",
    "h1": "Dziennik noworodka: karmienia, pieluszki i sen",
-   "hero": "Ustaw ją, gdy czekacie. Potem, gdy pierwsze tygodnie zleją się w jedno, zapisz karmienie, pieluszkę i sen, a nie musisz nic pamiętać.",
+   "hero": "Ustaw aplikację, gdy czekasz na dziecko. Potem, gdy pierwsze tygodnie zleją się w jedno, zapisz karmienie, pieluszkę i sen, i nie musisz niczego pamiętać.",
    "crumb": "Noworodek",
    "faq_h": "Pytania o dziennik noworodka",
    "article_h": "Pokaż pediatrze pierwsze tygodnie",
    "heroes": [
     {
      "caption": "Która pierś i jak długo",
-     "alt": "Stoper karmienia z osobnym pierścieniem dla każdej strony oraz przyciskami pauzy i zakończenia."
+     "alt": "Stoper karmienia piersią z osobnym pierścieniem dla każdej strony: 06:32 lewa, 04:10 prawa, razem 10:42, oraz przyciski Wstrzymaj i Zakończ karmienie piersią."
     },
     {
-     "caption": "Mokra, brudna lub obie",
-     "alt": "Ekran pieluszki z przyciskami Mokra, Brudna i Obie."
+     "caption": "Mokra, brudna, obie lub sucha",
+     "alt": "Dziennik pieluszek: ekran pieluszki otwarty nad widokiem Dzisiaj z przyciskami Mokra, Brudna i Obie, przyciskiem Sucha, informacją, że jedno dotknięcie zapisuje od razu, i wierszem Więcej opcji."
     },
     {
      "caption": "Czas snu liczony na żywo",
-     "alt": "Sen w nocy z czasem liczonym na żywo i nocą narysowaną jako łuk."
+     "alt": "Sen dziecka w nocy: 1 godz. 32 min snu liczone od 19:58, noc narysowana jako łuk oraz przyciski Obudził się i Zakończ noc."
     },
     {
-     "caption": "Rodzice i dziadkowie przy tym samym dziecku",
-     "alt": "Ekran rodziny z osobami, które opiekują się dzieckiem."
+     "caption": "Oboje rodzice i babcia przy tym samym dziecku",
+     "alt": "Ekran rodziny Mai z trójką opiekunów: Alex i Anna jako współrodzice oraz Ingrid jako babcia z dostępem Zapisuj i przeglądaj, karmienia zapisane w tym tygodniu przez Alexa i Annę oraz przycisk Zaproś kogoś jeszcze."
     }
    ],
    "benefits": [
     {
      "h": "Ustaw przed porodem",
-     "p": "Wybierz Jeszcze przed narodzinami i dodaj termin porodu. Ekran główny odlicza dni. Czekając, wybierz sposób karmienia, wygląd aplikacji i zaproś pomocników. Zapisywanie zaczyna się po narodzinach."
+     "p": "Wybierz Przed narodzinami i dodaj termin porodu. Ekran główny odlicza dni. Czekając, wybierz sposób karmienia, wygląd aplikacji i zaproś pomocników. Zapisywanie zaczyna się po narodzinach."
     },
     {
      "h": "Kiedy dziecko ostatnio jadło?",
@@ -2526,7 +2588,7 @@
     },
     {
      "h": "Drzemki i noce razem",
-     "p": "Dotknij rozpoczęcia snu, gdy dziecko zasypia, i przesuń na Zakończ drzemkę lub Zakończ noc, gdy już wstało. Sen możesz też dodać później. Widok tygodniowy snu jest częścią Premium."
+     "p": "Dotknij Rozpocznij sen, gdy dziecko zasypia, i przesuń na Zakończ drzemkę lub Zakończ noc, gdy się obudzi. Sen możesz też dodać później. Widok tygodniowy snu jest częścią Premium."
     }
    ],
    "faqs": [
@@ -2540,7 +2602,7 @@
     },
     {
      "q": "Czy działa w mililitrach i kilogramach?",
-     "a": "Tak. Wybierz jednostki metryczne w Ustawieniach."
+     "a": "Tak. Jednostki zależą od regionu w iPhonie. Możesz je zmienić w Ustawieniach."
     },
     {
      "q": "Czy powie, czy dziecko je wystarczająco?",
@@ -2568,12 +2630,987 @@
     "karmienie noworodka"
    ],
    "src": "2bda2a5964"
+  },
+  "nursing-tracker": {
+   "slug": "pl/karmienie-piersia-i-odciaganie",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Dziennik karmienia piersią ze stoperem | Feed Flow!",
+   "description": "Dziennik karmienia piersią na iPhone'a: włącz stoper jednym dotknięciem, zapisuj lewą i prawą stronę, jeśli chcesz, i rób pauzę razem z dzieckiem. Pobierz za darmo.",
+   "h1": "Dziennik karmienia piersią ze stoperem na jedno dotknięcie",
+   "hero": "Która pierś i jak długo. Włącz stoper jednym dotknięciem, a minuty i karmienia zobaczysz na jednej osi czasu ze snem i pieluszkami.",
+   "crumb": "Dziennik karmienia piersią",
+   "faq_h": "Pytania o dziennik karmienia piersią",
+   "heroes": [
+    {
+     "caption": "Która pierś i jak długo",
+     "alt": "Stoper karmienia piersią z osobnym pierścieniem dla każdej strony: 06:32 lewa, 04:10 prawa, razem 10:42, oraz przyciski Wstrzymaj i Zakończ karmienie piersią."
+    },
+    {
+     "caption": "Pauza, gdy dziecko robi przerwę",
+     "alt": "Wstrzymane karmienie na stoperze: jeden pierścień na 10:00, wstrzymano o 15:17, z przyciskami Wznów i Zakończ karmienie piersią."
+    },
+    {
+     "caption": "Minuty na dzień, z podziałem na lewą i prawą",
+     "alt": "Karta karmienia piersią w zakładce Wgląd u Mai: 42 minuty dziennie przy 3 karmieniach na dzień, słupki z ostatnich siedmiu dni z podziałem na lewą i prawą stronę, nad siatką z godziną każdego karmienia."
+    },
+    {
+     "caption": "Oboje rodzice i babcia przy tym samym dziecku",
+     "alt": "Ekran rodziny Mai z trójką opiekunów: Alex i Anna jako współrodzice oraz Ingrid jako babcia z dostępem Zapisuj i przeglądaj, karmienia zapisane w tym tygodniu przez Alexa i Annę oraz przycisk Zaproś kogoś jeszcze."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Strony tylko wtedy, gdy ich chcesz",
+     "p": "Lewa i prawa są opcjonalne. Mierz całe karmienie naraz albo zapisuj strony i zmieniaj je jednym dotknięciem."
+    },
+    {
+     "h": "Liczy się tylko czas karmienia",
+     "p": "Odbicie, pieluszka, dzwonek do drzwi. Wstrzymaj stoper i wróć do tego samego miejsca. Czas pauzy się nie wlicza."
+    },
+    {
+     "h": "Minuty i karmienia zsumowane",
+     "p": "Zobacz sumę każdego dnia, z lewą i prawą stroną, jeśli je zapisujesz. Wykres pokazuje porę każdego karmienia."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Czy aplikacja mierzy, ile mleka wypiło dziecko?",
+     "a": "Nie. Feed Flow mierzy czas karmienia i nigdy nie mierzy mleka. Jeśli dzienna suma mleka obejmuje karmienie piersią, ta część opiera się na ilości typowej dla wieku dziecka i jest oznaczona jako szacunek."
+    },
+    {
+     "q": "Czy to jest bezpłatne?",
+     "a": "Zapisywanie karmień, snu i pieluszek jest bezpłatne. Przy każdym karmieniu zostają strony, pauzy i sumy dnia. Twoje własne wpisy pozostają dostępne z każdego dnia. Wgląd jest bezpłatny co najmniej dla ostatnich siedmiu dni, a starsze sumy i porównania są częścią Premium."
+    },
+    {
+     "q": "Czy mój partner zobaczy karmienia?",
+     "a": "Tak. Zaproś partnera lub rodzinę, a wszyscy będziecie zapisywać karmienia tego samego dziecka. To nic nie kosztuje. Wspólny dziennik jest w waszych telefonach i w iCloud osoby, która dodała dziecko, a nie na naszych serwerach, i nie mamy do niego dostępu."
+    },
+    {
+     "q": "Czy mogę zapisać karmienie, przy którym stoper nie był włączony?",
+     "a": "Tak. Wybierz Szybki zapis w menu zapisywania, a potem ustaw, kiedy karmienie się skończyło i ile trwało."
+    }
+   ],
+   "related": {
+    "/pumping-tracker": "Dziennik odciągania",
+    "/formula-feeding": "Mleko modyfikowane i butelki",
+    "/sleep-tracker": "Dziennik snu"
+   },
+   "family_alt": "Mama z uśmiechniętym dzieckiem na kanapie",
+   "queries": [
+    "dziennik karmienia piersią",
+    "aplikacja do karmienia piersią",
+    "stoper karmienia piersią"
+   ],
+   "src": "843dfcccb8"
+  },
+  "pumping-tracker": {
+   "slug": "pl/dziennik-odciagania",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Dziennik odciągania pokarmu na iPhone'a | Feed Flow!",
+   "description": "Dziennik odciągania na iPhone'a: mierz czas każdej sesji i zapisuj mililitry bez pisania. Jedna suma albo lewa i prawa, obok każdego karmienia. Pobierz za darmo.",
+   "h1": "Dziennik odciągania, mililitr po mililitrze",
+   "hero": "Włącz stoper, dodaj mililitry i zobacz, ile mleka odciągnięto obok tego, ile wypiło dziecko.",
+   "crumb": "Dziennik odciągania",
+   "faq_h": "Pytania o dziennik odciągania",
+   "heroes": [
+    {
+     "caption": "Przeciągnij poziom w butelce albo dotknij szybkiej ilości",
+     "alt": "Stoper odciągania na iPhonie: sesja na 10:42, dotychczasowa ilość w butelce, którą można przeciągać, i trzy szybkie ilości."
+    },
+    {
+     "caption": "Każda sesja w dzienniku",
+     "alt": "Dziennik Mai z piątku 25 grudnia: suma z butelek, 5 karmień i 15 minut karmienia piersią, karta pokarmów stałych z bananem i awokado oraz część z odciąganiem z 2 sesjami, druga z lewą i prawą stroną."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Zapis bez pisania",
+     "p": "Przeciągnij poziom w butelce albo dotknij szybkiej ilości. Zapisz jedną liczbę albo włącz lewą i prawą, a każda strona będzie mieć własną ilość. Stoper możesz wstrzymać w każdej chwili."
+    },
+    {
+     "h": "Każda sesja w dzienniku",
+     "p": "Przy każdej sesji widać mililitry, a także lewą i prawą, jeśli je zapisujesz. Zła godzina albo strona? Dotknij sesji później, żeby ją zmienić lub usunąć."
+    },
+    {
+     "h": "Butelki z odciągniętym mlekiem mają własne odliczanie",
+     "p": "Odliczanie rusza, gdy rozpoczniesz butelkę w aplikacji, i pokazuje, ile zostało z ustawionego czasu."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Czy odciąganie liczy się jako karmienie?",
+     "a": "Nie. Odciąganie zapisuje się jako odciąganie, nigdy jako karmienie. Karmieniem jest butelka, którą wypija dziecko."
+    },
+    {
+     "q": "Czy zobaczę sumę z całego dnia?",
+     "a": "Tak. Dziennik dnia pokazuje, ile mililitrów odciągnięto i w ilu sesjach, obok tego, ile wypiło dziecko."
+    },
+    {
+     "q": "Czy zobaczę, czy jedna strona daje więcej?",
+     "a": "Tak, jeśli zapisujesz lewą i prawą. Każda sesja w dzienniku pokazuje obie strony, a Wgląd porównuje lewą i prawą z ostatnich 14 sesji. Porównanie jest bezpłatne co najmniej dla ostatnich siedmiu dni. Jeśli te sesje sięgają dalej wstecz, może być potrzebne Premium."
+    },
+    {
+     "q": "Ile trwa odliczanie dla odciągniętego mleka?",
+     "a": "Zaczyna się od dwóch godzin. Możesz to zmienić w Ustawieniach, w pozycji Ważność butelki."
+    }
+   ],
+   "related": {
+    "/nursing-tracker": "Dziennik karmienia piersią",
+    "/formula-feeding": "Mleko modyfikowane i butelki",
+    "/combo-feeding": "Karmienie mieszane"
+   },
+   "family_alt": "Mama z uśmiechniętym dzieckiem na kanapie",
+   "queries": [
+    "dziennik odciągania pokarmu",
+    "aplikacja do odciągania mleka",
+    "ile mleka odciągnięto zapis"
+   ],
+   "src": "eb4e67a1a0"
+  },
+  "formula-feeding": {
+   "slug": "pl/karmienie-mlekiem-modyfikowanym",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Karmienie butelką z odliczaniem | Feed Flow!",
+   "description": "Dziennik karmienia butelką na iPhone'a z odliczaniem: zobacz, ile czasu zostało i ile dziecko wypiło, i zapisz każdą butelkę jedną ręką. Pobierz za darmo.",
+   "h1": "Dziennik karmienia butelką z odliczaniem dla mleka modyfikowanego",
+   "hero": "Zobacz, ile czasu zostało tej butelce. Aplikacja odlicza od chwili, gdy rozpoczniesz w niej butelkę, i pamięta wypite mililitry. Gdy minie ustawiony czas, butelka to pokaże, a jedno dotknięcie zapisze, ile wypito.",
+   "crumb": "Mleko modyfikowane i butelki",
+   "faq_h": "Pytania o dziennik karmienia butelką",
+   "article_h": "Więcej o dzienniku karmienia butelką",
+   "heroes": [
+    {
+     "caption": "Jak długo stoi butelka i ile wypito",
+     "alt": "Karmienie butelką na iPhonie: trwająca butelka z pierścieniem odliczania na 39:52, rozpoczęta o 14:59, koniec o 15:59, z ilością wypitą i pozostałą oraz przyciskami Zapisz · zostaw butelkę i Zapisz · zakończ."
+    },
+    {
+     "caption": "Przeciągnij do tego, co zostało, a aplikacja policzy resztę",
+     "alt": "Ta sama butelka z ilością pozostałą i wypitą, z suwakiem, który przesuwa się małymi krokami, oraz przyciskami Zapisz · zostaw butelkę i Zapisz · zakończ."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Odliczanie od chwili rozpoczęcia butelki",
+     "p": "Pierścień odlicza ustawiony czas, a pod nim widać, ile dziecko już wypiło. Butelka z odciągniętym mlekiem ma własny czas."
+    },
+    {
+     "h": "Gdy czas się skończy, zobaczysz to",
+     "p": "Pierścień dochodzi do 0:00, a jeden przycisk zapisuje dotychczas wypitą ilość. Jeśli dziecko wypiło więcej lub mniej, najpierw popraw ilość."
+    },
+    {
+     "h": "Przeciągnij do tego, co zostało",
+     "p": "Przeciągnij linię mleka w dół do poziomu w butelce, a aplikacja obliczy, ile wypiło dziecko. Suwak przesuwa się małymi krokami."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Ile czasu dostaję i czy mogę to zmienić?",
+     "a": "Godzinę dla przygotowanego mleka modyfikowanego i dwie dla odciągniętego mleka, licząc od chwili rozpoczęcia butelki w aplikacji. Amerykańskie Centra Kontroli i Prewencji Chorób (CDC) mówią, żeby zużyć mleko modyfikowane w ciągu 2 godzin od przygotowania i w ciągu 1 godziny od początku karmienia. Oba czasy zmienisz w Ustawieniach, w pozycji Ważność butelki. Aplikacja nie potrafi zbadać mleka. Decydujesz ty, z pomocą etykiety i pediatry."
+    },
+    {
+     "q": "Czy działa w mililitrach?",
+     "a": "Tak. Telefon ustawiony na Polskę zaczyna od mililitrów. Jednostkę możesz zmienić w Ustawieniach. Suwak i sumy używają tej samej jednostki."
+    },
+    {
+     "q": "Czy działa też dla butelek z odciągniętym mlekiem?",
+     "a": "Tak. Butelka z odciągniętym mlekiem ma własne odliczanie. Karmienie piersią, odciąganie i pokarmy stałe są w tym samym menu."
+    },
+    {
+     "q": "Czy aplikacja pamięta, jakiego mleka modyfikowanego używam?",
+     "a": "Tak. Wybierz mleko przyciskiem Produkt, a każda zapisana butelka zachowa wybrane mleko."
+    },
+    {
+     "q": "Czy mój partner też może zapisywać butelki?",
+     "a": "Tak. Zaproś partnera lub rodzinę, a wszyscy będziecie zapisywać karmienia tego samego dziecka. To nic nie kosztuje. Wspólny dziennik jest w waszych telefonach i w iCloud osoby, która dodała dziecko, a nie na naszych serwerach, i nie mamy do niego dostępu."
+    },
+    {
+     "q": "Czy odliczanie butelki jest bezpłatne?",
+     "a": "Tak. Zapisanie butelki i odliczanie są bezpłatne."
+    }
+   ],
+   "related": {
+    "/guides/how-much-formula-by-age": "Ile mleka modyfikowanego w danym wieku",
+    "/pumping-tracker": "Dziennik odciągania",
+    "/nursing-tracker": "Dziennik karmienia piersią",
+    "/bottle-countdown": "Odliczanie butelki"
+   },
+   "article": {
+    "h": "Butelki i odliczanie",
+    "html": "<p>Zapisz w mililitrach, ile przygotowano i ile wypiło dziecko.</p><p>Odliczanie pomaga pamiętać, nie jest czujnikiem.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Przygotowanie i przechowywanie mleka modyfikowanego ARROW</a>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Mama karmi dziecko butelką",
+   "queries": [
+    "karmienie butelką aplikacja",
+    "odliczanie butelki z mlekiem",
+    "dziennik mleka modyfikowanego"
+   ],
+   "src": "2a056a196e"
+  },
+  "solids-allergens": {
+   "slug": "pl/pokarmy-stale-i-alergeny",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Pokarmy stałe i alergeny dziecka | Feed Flow!",
+   "description": "Pokarmy stałe i alergeny na iPhonie: zapisuj posiłek produkt po produkcie, zobacz, ile z dziewięciu głównych alergenów próbowało dziecko, i notuj reakcje.",
+   "h1": "Dziennik pokarmów stałych i alergenów, posiłek po posiłku",
+   "hero": "Zapisz posiłek, produkt po produkcie. Aplikacja liczy, ile z dziewięciu głównych alergenów próbowało już dziecko, i pozwala zanotować reakcję, gdy ją zauważysz. Każdy posiłek jest obok karmień mlekiem.",
+   "crumb": "Pokarmy stałe i alergeny",
+   "faq_h": "Pytania o dziennik pokarmów stałych i alergenów",
+   "article_h": "Więcej o dzienniku pokarmów stałych i alergenów",
+   "heroes": [
+    {
+     "caption": "Zapisz posiłek, produkt po produkcie",
+     "alt": "Dziennik pokarmów stałych: trwająca przekąska ze stoperem na 12:00, dodane jabłko, awokado, batat i banan, oraz wybór, ile razem: próbka, trochę, średnio lub dużo, z zaznaczonym średnio."
+    },
+    {
+     "caption": "Każdy alergen z pierwszą datą. Pełna lista z Premium",
+     "alt": "Karta alergenów, wprowadzono 6 z 9: mleko, jajko, orzeszki ziemne, soja, pszenica i sezam, każdy z pierwszą datą i liczbą prób, orzechy, ryby i skorupiaki jeszcze niepróbowane, oraz przycisk Zapisz reakcję."
+    },
+    {
+     "caption": "Czego dziecko już próbowało",
+     "alt": "Mapa 18 produktów, których próbowała Maya, najnowszy to borówka z 24 grudnia, z zaznaczonymi alergenami i listą Najczęściej jedzone: banan, gruszka, owsianka, awokado i batat z pierwszymi datami."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Produkty spoza listy",
+     "p": "Wpisz własny produkt, a zapisze się razem z posiłkiem. Produkt wpisany ręcznie nie liczy się do alergenów."
+    },
+    {
+     "h": "Każdy alergen ma własną historię",
+     "p": "Liczba spróbowanych alergenów jest bezpłatna. Lista, które to, z pierwszymi datami i liczbą prób, jest częścią Premium. Zapisane reakcje zawsze możesz zobaczyć bezpłatnie."
+    },
+    {
+     "h": "Dodaj zdjęcia reakcji",
+     "p": "Zanotuj, kiedy reakcja się zaczęła i kiedy minęła, i dodaj do pięciu zdjęć naraz. Zostają w telefonie, którym je zrobiono."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Które alergeny obejmuje aplikacja?",
+     "a": "Mleko, jajko, orzeszki ziemne, orzechy, soję, pszenicę, ryby, skorupiaki i sezam. Seler, gorczyca, łubin, mięczaki i siarczyny mają osobną listę Rzadziej spotykane."
+    },
+    {
+     "q": "Czy aplikacja mówi, kiedy zacząć dany produkt?",
+     "a": "Nie. Nie ma planu ani harmonogramu. Aplikacja zapisuje, co dziecko jadło, i ewentualne reakcje. Zalecenia pediatry są najważniejsze."
+    },
+    {
+     "q": "Czy aplikacja ostrzega przed reakcją?",
+     "a": "Tylko w jednym przypadku. Jeśli przy zapisie wybierzesz obrzęk lub trudności z oddychaniem, aplikacja pokaże komunikat, żeby od razu szukać pomocy medycznej. Poza tym zapisuje, co zauważono i kiedy, i nigdy nie stawia diagnozy. W nagłym przypadku zadzwoń na numer alarmowy."
+    },
+    {
+     "q": "Czy mogę zanotować, ile dziecko zjadło?",
+     "a": "Tak. Zapisując posiłek, wybierasz, ile razem: próbka, trochę, średnio lub dużo."
+    }
+   ],
+   "related": {
+    "/guides/allergen-reaction-diary": "Dziennik reakcji na alergeny",
+    "/baby-health": "Zdrowie dziecka",
+    "/nursing-tracker": "Dziennik karmienia piersią"
+   },
+   "article": {
+    "h": "Reakcja zapisana",
+    "html": "<p>Po nowym produkcie zapisujesz, co widać, kiedy się pojawiło, kiedy minęło i o którym produkcie myślisz. Każda notatka ma własną godzinę, więc podczas rozmowy z pediatrą kolejność jest jasna.</p><p>Reakcja po jakimś produkcie nie znaczy, że to on ją wywołał. Dziecko może też mieć katar, suchą skórę albo tego samego dnia spróbować innej nowości. Feed Flow prowadzi dziennik, a czyta go pediatra.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Jak prowadzić dziennik reakcji na alergeny ARROW</a>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Mama i tata leżą obok uśmiechniętego dziecka",
+   "queries": [
+    "rozszerzanie diety aplikacja",
+    "alergeny u niemowlaka dziennik",
+    "pierwsze pokarmy zapis"
+   ],
+   "src": "80f23f7287"
+  },
+  "sleep-tracker": {
+   "slug": "pl/sen-dziecka",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Dziennik snu dziecka: drzemki i noce | Feed Flow!",
+   "description": "Dziennik snu dziecka na iPhone'a: dotknij Rozpocznij sen, gdy dziecko zasypia, zaznacz każdą pobudkę w nocy i zobacz drzemki i noce obok każdego karmienia.",
+   "h1": "Dziennik snu dziecka: drzemki i noce",
+   "hero": "Wybierz Sen w menu zapisywania i dotknij Rozpocznij sen, gdy dziecko zasypia. Ekran pokazuje, jak długo dziecko śpi, a drzemki i noce są obok każdego karmienia.",
+   "crumb": "Dziennik snu",
+   "faq_h": "Pytania o dziennik snu dziecka",
+   "article_h": "Więcej o dzienniku snu dziecka",
+   "heroes": [
+    {
+     "caption": "Czas snu liczony na żywo",
+     "alt": "Sen dziecka w nocy: 1 godz. 32 min snu liczone od 19:58, noc narysowana jako łuk oraz przyciski Obudził się i Zakończ noc."
+    },
+    {
+     "caption": "Pobudka nie kończy nocy",
+     "alt": "Ta sama noc po pobudce: 5 godz. 37 min snu tej nocy, 1 pobudka, 2 godz. 25 min w tym odcinku, łuk nocy oraz przyciski Obudził się i Zakończ noc."
+    },
+    {
+     "caption": "Dzisiejszy sen, najdłuższy odcinek i ostatnia noc",
+     "alt": "Ekran Dzisiaj Mai z dotychczasową ilością mleka, 4 karmieniami i kartą snu: 15 godz., 3 okresy snu dzisiaj, najdłuższy odcinek 12 godz. i ostatnia noc od 18:30 do 6:30 na pasku dnia."
+    },
+    {
+     "caption": "Oboje rodzice i babcia przy tym samym dziecku",
+     "alt": "Ekran rodziny Mai z trójką opiekunów: Alex i Anna jako współrodzice oraz Ingrid jako babcia z dostępem Zapisuj i przeglądaj, karmienia zapisane w tym tygodniu przez Alexa i Annę oraz przycisk Zaproś kogoś jeszcze."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Drzemki i noce rozróżnione same",
+     "p": "Nie musisz oznaczać snu jako drzemki. Feed Flow odróżnia drzemki od nocy po porze dnia."
+    },
+    {
+     "h": "Noc z pobudkami pozostaje jedną nocą",
+     "p": "Przesuń na Obudził się, gdy dziecko się budzi, i na Znów zasnął, gdy zaśnie, tyle razy, ile trzeba. Gdy noc się skończy, przesuń na Zakończ noc. Zdarzyło się zapomnieć? Godzinę poprawisz później."
+    },
+    {
+     "h": "Dzisiejszy sen w liczbach",
+     "p": "Dzisiaj pokazuje godziny snu, najdłuższy odcinek i ostatnią noc narysowaną na linii dnia."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Czy aplikacja przewiduje drzemki lub okna czuwania?",
+     "a": "Nie. Sen w Feed Flow to zapis tego, co się wydarzyło: kiedy dziecko spało, jak długo i jak minęła noc. Bez harmonogramów i planów snu."
+    },
+    {
+     "q": "Czy sen może zakończyć każde z rodziców?",
+     "a": "Tak. Przy udostępnianiu rodzinnym drugi rodzic widzi trwający sen w swoim telefonie i może zaznaczyć pobudkę lub zakończyć noc."
+    },
+    {
+     "q": "Start umknął. Czy mogę dodać sen później?",
+     "a": "Tak. Dodaj miniony sen z godziną początku i pobudki. Dotknij snu, żeby go zmienić. Zaproszone osoby mogą zmieniać zapisany przez siebie sen przez 48 godzin."
+    },
+    {
+     "q": "Co, jeśli zapomnę zakończyć noc?",
+     "a": "Jeśli ostatnia pobudka jest zaznaczona, aplikacja zakończy noc w tym miejscu, gdy minie 90 minut, ale nigdy przed 6 rano. Jeśli nie jest zaznaczona, sen trwa, dopóki go nie zakończysz."
+    },
+    {
+     "q": "Jak daleko wstecz sięga historia?",
+     "a": "Twoje własne wpisy pozostają dostępne z każdego dnia. Wgląd jest bezpłatny co najmniej dla ostatnich siedmiu dni, a starsze sumy i porównania są częścią Premium. Widok tygodniowy nocy i drzemek też jest częścią Premium."
+    },
+    {
+     "q": "Czy zobaczę, jak długo dziecko zasypia?",
+     "a": "Tak. Zwykle aplikacja liczy od chwili, gdy dziecko zaśnie. Żeby liczyć od chwili położenia, wejdź w Ustawienia, potem Sen, i wybierz Sesja. Potem zaznacz Już śpi, gdy dziecko zaśnie."
+    }
+   ],
+   "related": {
+    "/diaper-tracker": "Dziennik pieluszek",
+    "/nursing-tracker": "Dziennik karmienia piersią",
+    "/baby-health": "Zdrowie dziecka"
+   },
+   "article": {
+    "h": "Sen kończysz przesunięciem",
+    "html": "<p>W aplikacji sen kończy się przesunięciem, więc przypadkowe dotknięcie nie zakończy nocy. Na ekranie blokady dotykasz Zakończ, a potem jeszcze raz, żeby potwierdzić.</p>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Tata z dzieckiem na rękach przy oknie",
+   "queries": [
+    "dziennik snu niemowlaka",
+    "aplikacja sen dziecka",
+    "drzemki niemowlaka zapis"
+   ],
+   "src": "0b6315c40c"
+  },
+  "diaper-tracker": {
+   "slug": "pl/dziennik-pieluszek",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Dziennik pieluszek: mokra lub brudna | Feed Flow!",
+   "description": "Dziennik pieluszek na iPhone'a: zapisz mokrą, brudną, obie lub suchą jednym dotknięciem, dodaj kolor, konsystencję lub zdjęcie i zobacz liczby z tygodnia.",
+   "h1": "Dziennik pieluszek: mokra lub brudna, jedno dotknięcie",
+   "hero": "Dotknij mokra, brudna, obie lub sucha i gotowe, zapisane. Gdy kupka wygląda inaczej, dotknij Więcej opcji, żeby dodać kolor, konsystencję lub zdjęcie.",
+   "crumb": "Dziennik pieluszek",
+   "faq_h": "Pytania o dziennik pieluszek",
+   "article_h": "Więcej o dzienniku pieluszek",
+   "heroes": [
+    {
+     "caption": "Mokra, brudna, obie lub sucha",
+     "alt": "Dziennik pieluszek: ekran pieluszki otwarty nad widokiem Dzisiaj z przyciskami Mokra, Brudna i Obie, przyciskiem Sucha, informacją, że jedno dotknięcie zapisuje od razu, i wierszem Więcej opcji."
+    },
+    {
+     "caption": "Kolor, konsystencja i ilość, jeśli chcesz",
+     "alt": "Szczegóły pieluszki z kupką: kolory od czarnej do bladej lub białej, konsystencja od twardej do wodnistej, ilość od śladu do dużej oraz Zauważono też: śluz, krew, przeciekła i odparzenie."
+    },
+    {
+     "caption": "Tydzień pieluszek na jeden rzut oka",
+     "alt": "Karta pieluszek na karcie Dziecko Mai, w części Zdrowie: dziś 4 mokre i 1 brudna, ostatnie 7 dni 43 mokre i 12 brudnych, oraz wykres z 7 dni z mokrymi i brudnymi pieluszkami nad rzędem kolorów kupki."
+    },
+    {
+     "caption": "Oboje rodzice i babcia przy tym samym dziecku",
+     "alt": "Ekran rodziny Mai z trójką opiekunów: Alex i Anna jako współrodzice oraz Ingrid jako babcia z dostępem Zapisuj i przeglądaj, karmienia zapisane w tym tygodniu przez Alexa i Annę oraz przycisk Zaproś kogoś jeszcze."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Zapisane w chwili dotknięcia",
+     "p": "Otwórz Pieluszkę i dotknij tego, co widzisz. Jeśli pieluszka była sucha, to też możesz zapisać."
+    },
+    {
+     "h": "Kolor i konsystencja, gdy chcesz",
+     "p": "W części Więcej opcji są kolor, konsystencja, ilość, inne spostrzeżenia i zdjęcie. Wszystko jest opcjonalne."
+    },
+    {
+     "h": "Tydzień na jeden rzut oka",
+     "p": "W zakładce Dziecko, w części Zdrowie, widać, ile pieluszek było mokrych, a ile brudnych, dziś i przez ostatnie 7 dni. Wykres dzień po dniu jest częścią Premium."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Co mogę zapisać oprócz mokrej i brudnej?",
+     "a": "Kolor i konsystencję, ilość oraz inne spostrzeżenia, na przykład odparzenie lub przeciekanie, ze zdjęciem lub notatką. Zdjęcie zostaje w telefonie, którym je zrobiono. Reszta wpisu trafia do wszystkich, którzy mają dostęp do dziennika dziecka."
+    },
+    {
+     "q": "Czy aplikacja powie, że coś jest nie tak?",
+     "a": "Nie. Pokazuje twoje własne wpisy i nigdy nie ocenia pieluszki. Przy kilku kolorach albo gdy zaznaczysz krew, krótka informacja podpowiada, żeby pokazać to pediatrze. Jej źródło, Amerykańska Akademia Pediatrii (AAP), jest o jedno dotknięcie dalej."
+    },
+    {
+     "q": "Czy mój partner też może zapisywać pieluszki?",
+     "a": "Tak. Przy udostępnianiu rodzinnym pieluszka zapisana w jednym telefonie pojawia się w drugim."
+    },
+    {
+     "q": "Jak daleko wstecz sięga historia?",
+     "a": "Twoje własne wpisy pozostają dostępne z każdego dnia. Wgląd jest bezpłatny co najmniej dla ostatnich siedmiu dni, a starsze sumy i porównania są częścią Premium. Wykres dzień po dniu też jest częścią Premium."
+    }
+   ],
+   "related": {
+    "/sleep-tracker": "Dziennik snu",
+    "/baby-health": "Zdrowie dziecka",
+    "/nursing-tracker": "Dziennik karmienia piersią"
+   },
+   "article": {
+    "h": "Gdzie widać pieluszki",
+    "html": "<ul><li><strong>Dzisiaj:</strong> liczba mokrych i brudnych oraz godzina ostatniej zmiany.</li><li><strong>Oś czasu:</strong> każda zmiana w ciągu dnia, obok karmień i snu.</li></ul>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Tata z dzieckiem na rękach przy oknie",
+   "queries": [
+    "dziennik pieluszek aplikacja",
+    "liczenie mokrych pieluszek",
+    "kolor kupki niemowlaka zapis"
+   ],
+   "src": "471629585d"
+  },
+  "growth-development": {
+   "slug": "pl/wzrost-i-rozwoj-dziecka",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Wzrost dziecka na siatce centylowej | Feed Flow!",
+   "description": "Zapisuj wagę, długość i obwód głowy i zobacz wagę dziecka na siatce centylowej. Odhaczaj kamienie milowe, gdy się pojawiają, ze zdjęciami.",
+   "h1": "Dziennik wzrostu dziecka z centylami",
+   "hero": "Każde ważenie na siatce centylowej. Aplikacja rysuje wagę w kilogramach, zapisuje długość i obwód głowy w centymetrach i pokazuje, gdzie waga leży na siatce. Odhaczaj kamienie milowe, gdy się pojawiają.",
+   "crumb": "Wzrost i rozwój",
+   "faq_h": "Pytania o dziennik wzrostu dziecka",
+   "article_h": "Więcej o dzienniku wzrostu dziecka",
+   "heroes": [
+    {
+     "caption": "Każde ważenie na siatce centylowej",
+     "alt": "Karta wagi Mai w zakładce Wzrost: ostatnie ważenie 23 grudnia na 54. centylu, ważenia narysowane w zakresie od 3. do 97. centyla oraz tabela trzech ostatnich ważeń."
+    },
+    {
+     "caption": "Dodaj ważenie z domu lub z przychodni",
+     "alt": "Ekran zapisu wagi: data, wybór W domu lub Przychodnia, pole na komentarz, Dodaj tagi i waga z poprzednim ważeniem pod spodem."
+    },
+    {
+     "caption": "Pierwsze razy, odhaczone z datą",
+     "alt": "Zakładka Kamienie milowe: Witaj na świecie, Pierwsze przystawienie / pierwsza butelka i Powrót do wagi urodzeniowej, potem Wodzi wzrokiem za twarzą i Pierwszy uśmiech społeczny z notatką, każdy odhaczony z datą i przyciskiem aparatu."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Ważenia na siatce centylowej",
+     "p": "Każde ważenie jest rysowane w kilogramach na siatce, z ostatnim centylem obok."
+    },
+    {
+     "h": "Zapis w kilogramach i centymetrach",
+     "p": "Wpisz wagę w kilogramach, a długość i obwód głowy w centymetrach. Zaznacz, czy pomiar jest z domu, czy z przychodni. Gdy masz oba rodzaje, możesz filtrować wykres według jednego z nich."
+    },
+    {
+     "h": "Pierwsze razy, zapisane, gdy się dzieją",
+     "p": "Odhacz kamień milowy, gdy się pojawi. Dodaj własne chwile, z notatką i zdjęciami."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Czy siatka centylowa jest bezpłatna?",
+     "a": "Tak. Wykres wagi i ostatni centyl są bezpłatne. Długość i obwód głowy na siatce centylowej są częścią Premium."
+    },
+    {
+     "q": "Co oznacza centyl?",
+     "a": "Porównuje dziecko z wzorcem WHO. 25. centyl oznacza, że około 25 na 100 dzieci w tym samym wieku i tej samej płci waży mniej. Opisuje wzrost dziecka, ale go nie ocenia."
+    },
+    {
+     "q": "Moje dziecko urodziło się przed terminem. Czy aplikacja używa wieku korygowanego?",
+     "a": "Tak. Dodaj termin porodu, jeśli dziecko urodziło się przed 37. tygodniem, a siatki będą używać wieku korygowanego do 24. miesiąca."
+    },
+    {
+     "q": "Czy mogę zabrać to do pediatry?",
+     "a": "Tak. Raport zbiera karmienie, wzrost i kamienie milowe w jednym pliku PDF, który zabierzesz na wizytę lub wyślesz wcześniej. Raport jest częścią Premium."
+    },
+    {
+     "q": "Czy kamienie milowe pojawią się w telefonie partnera?",
+     "a": "Nie. Zostają w telefonie, w którym je dodano."
+    }
+   ],
+   "related": {
+    "/guides/who-growth-percentiles": "Centyle wzrostu wyjaśnione",
+    "/baby-report": "Raport dziecka",
+    "/baby-health": "Zdrowie dziecka",
+    "/solids-allergens": "Pokarmy stałe i alergeny"
+   },
+   "article": {
+    "h": "Jedno ważenie z przychodni",
+    "html": "<p>Masz pojedynczy pomiar z wizyty? <a href=\"/tools/baby-growth-percentile-calculator\">Kalkulator centyli wzrostu (po angielsku)</a> umieści go na siatce centylowej i niczego przy tym nie zapisze ani nie wyśle.</p><p>Feed Flow korzysta ze <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">standardów wzrastania dzieci WHO</a>. Twój pediatra może używać innej siatki i ocenia pomiar razem z badaniem i historią dziecka.</p>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Mama i tata leżą obok uśmiechniętego dziecka",
+   "queries": [
+    "siatka centylowa aplikacja",
+    "wzrost i waga niemowlaka zapis",
+    "centyle niemowlaka"
+   ],
+   "src": "34b01ee774"
+  },
+  "baby-health": {
+   "slug": "pl/zdrowie-dziecka",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Zdrowie dziecka: oznacz, o co zapytać | Feed Flow!",
+   "description": "Oznacz dowolny wpis i znajdź go podczas wizyty. Szczepionki, leki, reakcje i dni choroby, z datami, w jednej aplikacji na iPhone'a.",
+   "h1": "Dziennik zdrowia dziecka: oznacz, o co zapytać pediatrę",
+   "hero": "Oznacz dowolny wpis i wróć do niego u pediatry. Szczepionki, leki i reakcje są na tej samej osi czasu co każde karmienie, pieluszka i sen.",
+   "crumb": "Zdrowie dziecka",
+   "faq_h": "Pytania o dziennik zdrowia dziecka",
+   "article_h": "Więcej o dzienniku zdrowia dziecka",
+   "heroes": [
+    {
+     "caption": "Oznacz wpis, z notatką i tematem",
+     "alt": "Ekran komentarza do wpisu o pieluszce z notatką „Zapytać o to na następnej wizycie.”, tematami od Objaw do Inne, Dodaj tagi i włączonym oznaczeniem."
+    },
+    {
+     "caption": "Przesuń wiersz, żeby go oznaczyć lub skomentować",
+     "alt": "Lista Dzisiaj Mai pod kartą Witamina D, z przesuniętą sesją odciągania, która pokazuje przycisk oznaczania i przycisk komentarza, dalej dzisiejsze karmienia z najdłuższą i średnią przerwą oraz wpisy Mokra, Drzemka i Karmienie piersią."
+    },
+    {
+     "caption": "Zabierz raport na wizytę. Część Premium",
+     "alt": "Raport dziecka Mai, podgląd PDF z przyciskiem Udostępnij PDF: raport karmienia od urodzenia do dziś, od 7 do 9 karmień dziennie, i tabela z karmieniem piersią, mlekiem modyfikowanym, odciągniętym mlekiem i posiłkami."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Pamiętaj, o co zapytać",
+     "p": "Wysypka, krótka noc, dziwna pieluszka. Przesuń wpis, żeby go oznaczyć, i dodaj pytanie jako komentarz. Zaczeka, aż przyjdzie na nie czas."
+    },
+    {
+     "h": "Filtruj według tematu",
+     "p": "Przy każdym oznaczeniu możesz podać, czego dotyczy, na przykład Objaw, Karmienie, Sen lub Pieluszka. Na wizycie przefiltruj listę według tematu."
+    },
+    {
+     "h": "Każda data zapisana",
+     "p": "Dni choroby są w zakładce Dziecko, w części Zdrowie. Szczepionki, leki i reakcje widać też na osi czasu, w dniu, w którym je zapisano. Gdy lekarz zapyta o daty, masz je pod ręką."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Czy Feed Flow daje porady medyczne?",
+     "a": "Nie. Prowadzi przejrzysty zapis tego, co wpisujesz. Nigdy nie stawia diagnozy i nigdy nie proponuje dawki leku; zalecenia pediatry są najważniejsze. Jeśli martwisz się teraz o dziecko, zadzwoń do pediatry, a w nagłym przypadku na numer alarmowy."
+    },
+    {
+     "q": "Gdzie znajdę swoje oznaczenia?",
+     "a": "Na jednej liście, w zakładce Dziecko, w części Zdrowie, z małą flagą przy samym wpisie."
+    },
+    {
+     "q": "Czy mogę pokazać oznaczenia lekarzowi?",
+     "a": "Tak. Otwórz listę podczas wizyty albo udostępnij raport jako PDF, w którym oznaczenia mają własną część. Raport jest częścią Premium."
+    },
+    {
+     "q": "Czy mogę zapisywać leki i szczepionki dziecka?",
+     "a": "Tak. Szczepionka zapisuje się z datą, a lek z nazwą, godziną podania i twoją notatką. To dziennik. Nie przypomina o dawkach ani terminach szczepień."
+    }
+   ],
+   "related": {
+    "/vitamin-d-tracker": "Śledzenie witaminy D",
+    "/solids-allergens": "Pokarmy stałe i alergeny",
+    "/baby-report": "Raport dziecka",
+    "/growth-development": "Wzrost i rozwój"
+   },
+   "article": {
+    "h": "Witamina D",
+    "html": "<p>Śledzenie witaminy D jest częścią Premium i jest wyłączone, dopóki nie włączysz go w Ustawieniach. Potem możesz codziennie odhaczać krople, a wieczorem dostać przypomnienie, jeśli zapomnisz. Przypomnienie możesz wyłączyć.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Przeczytaj o śledzeniu witaminy D ARROW</a>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "Mama i tata leżą obok uśmiechniętego dziecka",
+   "queries": [
+    "zdrowie dziecka aplikacja",
+    "szczepienia dziecka zapis",
+    "leki niemowlaka dziennik"
+   ],
+   "src": "9c07261ccb"
+  },
+  "baby-report": {
+   "slug": "pl/raport-dziecka",
+   "eyebrow": "Raporty dziecka",
+   "title": "Dziennik dziecka na wizytę u pediatry | Feed Flow!",
+   "description": "Stwórz raport dziecka z sumami karmień, pieluszkami, snem, siatkami centylowymi, alergenami i reakcjami. Część Premium, prywatnie w twoim iCloud.",
+   "h1": "Raport dziecka dla pediatry, z twojego własnego dziennika",
+   "hero": "Zabierz do lekarza pełny obraz w jednym czytelnym pliku PDF. Dziennik pozostaje prywatny, w twoim telefonie i twoim iCloud, dopóki nie zdecydujesz się go udostępnić. Aktualne opcje zakupu i ceny regionalne zobaczysz w App Store.",
+   "crumb": "Raporty dziecka",
+   "faq_h": "Pytania o raport dziecka",
+   "article_h": "Więcej o raporcie dziecka",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Wybierz to, czego potrzebuje lekarz",
+     "p": "Wybierz karmienie, zdrowie, sen, wzrost, rozwój lub komentarze albo dołącz wszystko."
+    },
+    {
+     "h": "Oznaczone wpisy w osobnej części",
+     "p": "Oznacz wpis i dodaj komentarz, a będzie gotowy, gdy usiądziesz z lekarzem."
+    },
+    {
+     "h": "Wydrukuj albo wyślij",
+     "p": "Otwórz PDF podczas wizyty, wydrukuj go albo wyślij wcześniej."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Co zawiera raport dziecka?",
+     "a": "Sumy i wzorce karmienia, odciąganie, witaminę D, mokre i brudne pieluszki, sen, pokarmy stałe z alergenami i reakcjami, siatki centylowe i centyle wagi, długości i obwodu głowy, kamienie milowe rozwoju, dni choroby, leki, szczepionki i wszystkie oznaczone wpisy, z twoimi komentarzami."
+    },
+    {
+     "q": "Czy mogę udostępnić raport pediatrze lub doradcy laktacyjnemu?",
+     "a": "Tak. To ty wybierasz, kto go dostanie."
+    },
+    {
+     "q": "Czy raport mojego dziecka jest przechowywany na serwerach Feed Flow?",
+     "a": "Nie. Dziennik jest w waszych telefonach i w iCloud osoby, która dodała dziecko. To ty decydujesz, kiedy wyeksportować lub udostępnić raport. Swoje dane możesz pobrać jako pliki w Ustawieniach i usunąć w dowolnej chwili."
+    },
+    {
+     "q": "Czy do raportów potrzebuję pełnego Premium?",
+     "a": "Raporty są częścią Premium, dostępna jest też osobna Przepustka na raporty. Aktualne opcje i ceny widać w App Store."
+    }
+   ],
+   "related": {
+    "/growth-development": "Wzrost i rozwój",
+    "/baby-health": "Zapisy zdrowia dziecka",
+    "/for-professionals": "Dla specjalistów",
+    "/newborn-tracker": "Dziennik noworodka",
+    "/guides/what-to-bring-to-pediatrician-visit": "Co zabrać na wizytę u pediatry"
+   },
+   "article": {
+    "h": "Zabierz go na wizytę",
+    "html": "<p>Pielęgniarka, pediatra lub doradca laktacyjny zobaczy ilości, minuty i pory dnia, w których dziecko je.</p><a class=\"text-link\" href=\"/privacy\">Przeczytaj politykę prywatności (po angielsku) ARROW</a>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "raport dziecka PDF",
+    "dziennik na wizytę u pediatry",
+    "raport karmienia i wzrostu"
+   ],
+   "src": ""
+  },
+  "share-feeding-log": {
+   "slug": "pl/wspolny-dziennik-karmien",
+   "eyebrow": "Feed Flow! Dziennik dziecka",
+   "title": "Dziennik dziecka wspólny z partnerem | Feed Flow!",
+   "description": "Dziel jeden dziennik dziecka z partnerem: karmienia, sen i pieluszki. Każdy zapisuje z własnego iPhone'a. Udostępnianie jest bezpłatne, bez limitu opiekunów.",
+   "h1": "Wspólny dziennik dziecka dla ciebie i partnera",
+   "hero": "Jedno dziecko, jeden wspólny dziennik. Zaproś wszystkich, którzy opiekują się dzieckiem. Każdy zapisuje z własnego iPhone'a przez własny iCloud, więc zamiast pytać „czy dziecko jadło?”, wystarczy spojrzeć. Udostępnianie jest bezpłatne i nie ma limitu opiekunów.",
+   "crumb": "Wspólny dziennik dziecka",
+   "faq_h": "Pytania o udostępnianie",
+   "article_h": "Więcej o udostępnianiu",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Każdy ma swoją rolę",
+     "p": "Nadaj każdej osobie rolę, na przykład współrodzic, babcia lub niania, żeby każdy wiedział, kto jest kim. Wszyscy zaproszeni mogą zapisywać i widzieć dzień. Z Premium osoba, która dodała dziecko, może ustawić, że ktoś widzi karmienia innych tylko wtedy, gdy sam opiekuje się dzieckiem. Nie ma wspólnego hasła."
+    },
+    {
+     "h": "Przekaż opiekę do wieczora",
+     "p": "Wybierz, kto opiekuje się dzieckiem i jak długo. Możesz wybrać każdą zaproszoną osobę, która zapisała już jakieś karmienie. To ona dostaje przypomnienia o karmieniu, gdy ty odpoczywasz."
+    },
+    {
+     "h": "Wszyscy widzą ten sam dzień",
+     "p": "Wpis z jednego telefonu pojawia się w pozostałych, z godziną. Odliczanie butelki zostaje w telefonie, w którym je włączono."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kogo mogę zaprosić?",
+     "a": "Osoby, które pomagają ci opiekować się dzieckiem, na przykład partnera, babcię, dziadka lub nianię."
+    },
+    {
+     "q": "Czy jest limit liczby opiekunów?",
+     "a": "Nie. Możesz zaprosić wszystkich, którzy opiekują się dzieckiem."
+    },
+    {
+     "q": "Czy wszyscy zaproszeni mają taki sam dostęp?",
+     "a": "Na początek tak. Każdy może zmieniać zapisane przez siebie karmienia, sen i pieluszki przez 48 godzin. Z Premium możesz ustawić, że pomocnik widzi karmienia innych tylko wtedy, gdy opiekuje się dzieckiem. Osoba, która dodała dziecko, może zmieniać wszystko."
+    },
+    {
+     "q": "Czy udostępnianie kosztuje dodatkowo?",
+     "a": "Nie. Udostępnianie rodzinne jest bezpłatne. Premium dodaje szczegółowy widok aktywności z informacją, kto co zapisał."
+    },
+    {
+     "q": "Czy każdy musi mieć iPhone'a?",
+     "a": "Tak. Feed Flow działa na iPhonie z systemem iOS 18 lub nowszym. Potrzebuje go każdy, kto zapisuje."
+    },
+    {
+     "q": "Czy dostanę powiadomienie, gdy partner zapisze karmienie?",
+     "a": "Tak, jeśli zezwolisz na powiadomienia. Alert może przyjść chwilę po samym karmieniu. Alerty włączysz lub wyłączysz w zakładce Rodzina, w pozycji Alerty karmienia."
+    },
+    {
+     "q": "Czego nie widzą pozostali opiekunowie?",
+     "a": "Kamieni milowych, zapisanych zestawów pokarmów stałych, zdjęć przy wpisach i komentarzy oznaczonych jako prywatne. Karmienie lub sesja odciągania pojawia się, gdy się skończy."
+    },
+    {
+     "q": "Jak zakończyć udostępnianie?",
+     "a": "Jeśli dziecko jest dodane przez ciebie, otwórz Rodzinę i dotknij Zakończ udostępnianie tego dziecka. Wszyscy zaproszeni stracą dostęp. W każdej chwili możesz udostępnić dziennik ponownie."
+    }
+   ],
+   "related": {
+    "/combo-feeding": "Dziennik karmienia mieszanego",
+    "/bottle-countdown": "Odliczanie butelki",
+    "/baby-report": "Raporty dziecka",
+    "/guides/share-baby-log-with-partner": "Jak dzielić dziennik dziecka z partnerem"
+   },
+   "article": {
+    "h": "Jak działa udostępnianie",
+    "html": "<p>Zaproś partnera lub innego opiekuna w zakładce Rodzina. Gdy przyjmie zaproszenie, ma już dostęp.</p><ul><li><strong>Bez limitu opiekunów.</strong> Dodaj wszystkich, którzy zajmują się dzieckiem.</li><li><strong>Bezpłatnie.</strong> Udostępnianie rodzinne jest częścią bezpłatnego zapisywania.</li></ul><p>Nocna zmiana, poranek u babci, niania podczas waszego wyjścia: w każdym telefonie widać już, kiedy dziecko ostatnio jadło i ile. Pokarmy stałe i alergeny udostępnia się tak samo.</p><p>Dziennik dziecka jest w waszych telefonach i w iCloud osoby, która dodała dziecko. To ty decydujesz, kogo zaprosić.</p><p>Karmienia partnera się nie pokazują? <a href=\"/help/sharing-sync\">Oto jak naprawić udostępnianie i synchronizację (po angielsku)</a>.</p>",
+    "disclaimer": {
+     "h": "Dziennik, nie porada medyczna",
+     "p": "Feed Flow nie stawia diagnoz, nie zaleca dawek leków i nie zastępuje pediatry, pielęgniarki ani doradcy laktacyjnego."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "wspólny dziennik dziecka",
+    "aplikacja dla rodziców i niani",
+    "udostępnić dziennik karmienia partnerowi"
+   ],
+   "src": ""
   }
  },
  "landing_ui": {
   "screens": "Ekrany Feed Flow",
   "illustrative": "Zdjęcie ilustracyjne",
   "og_alt": "{h1}: ekrany Feed Flow na iPhonie",
-  "offer": "Pobierz za darmo. Zapisywanie jest zawsze darmowe. W App Store są opcjonalne zakupy."
+  "offer": "Pobierz za darmo. Zapisywanie karmień, snu i pieluszek jest bezpłatne. W App Store są opcjonalne zakupy."
+ },
+ "home": {
+  "strings": {
+   "Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper": "Feed Flow! Dziennik dziecka: karmienie, sen, pieluszki",
+   "Baby tracker for iPhone: feeding, sleep, diapers, growth and health. Quick to log, easy to share with everyone who helps, and one full picture for the doctor.": "Dziennik dziecka na iPhone'a: karmienie, sen, pieluszki, wzrost i zdrowie. Szybki zapis, łatwe udostępnianie wszystkim, którzy pomagają, i pełny obraz dla lekarza.",
+   "Skip to content": "Przejdź do treści",
+   "Bottles": "Butelki",
+   "Sleep": "Sen",
+   "Diapers": "Pieluszki",
+   "Growth": "Wzrost",
+   "Health": "Zdrowie",
+   "Feeding · Sleep · Diapers · Growth · Health": "Karmienie · Sen · Pieluszki · Wzrost · Zdrowie",
+   "The complete baby tracker that never feels like too much.": "Kompletny dziennik dziecka, który nigdy nie przytłacza.",
+   "Log every feed, nap and diaper in one place. Follow your baby on the growth curves. Keep allergens, sick days, medicine and vaccines beside them. With Premium, bring it all to the checkup in one report.": "Zapisuj każde karmienie, drzemkę i pieluszkę w jednym miejscu. Śledź wzrost dziecka na siatkach centylowych. Obok trzymaj alergeny, dni choroby, leki i szczepionki. Z Premium zabierzesz to wszystko na wizytę w jednym raporcie.",
+   "See how it works": "Zobacz, jak to działa",
+   "Scan with your iPhone": "Zeskanuj iPhone'em",
+   "Feeds, sleep and diapers are free to log · Your baby’s log stays in your own iCloud": "Zapisywanie karmień, snu i pieluszek jest bezpłatne · Dziennik dziecka zostaje w twoim iCloud",
+   "Log anything from one menu. Feeds, sleep, diapers and health": "Zapisz wszystko z jednego menu. Karmienia, sen, pieluszki i zdrowie",
+   "Share with everyone who helps. Parents, grandparents and nannies, each with a role": "Dziel się z każdym, kto pomaga. Rodzice, dziadkowie i nianie, każdy ze swoją rolą",
+   "An example baby": "Przykładowe dziecko",
+   "Simple and smart sleep tracking. How long your baby has slept tonight": "Prosty i mądry zapis snu. Jak długo dziecko spało tej nocy",
+   "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place": "Dzień dziecka na jeden rzut oka. Karmienia, sen i pieluszki w jednym spokojnym miejscu",
+   "See the pattern in your baby’s days. Clear charts from what you log": "Zobacz wzór w dniach dziecka. Czytelne wykresy z twoich zapisów",
+   "Watch your baby grow. Weight on the growth curve": "Patrz, jak dziecko rośnie. Waga na siatce centylowej",
+   "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium": "Zobacz, kiedy prawdopodobne jest następne karmienie. Reszta dnia według rytmu twojego dziecka. Premium",
+   "Bring the full picture to the doctor. A clear report, ready to share. Premium": "Zabierz pełny obraz do lekarza. Czytelny raport, gotowy do udostępnienia. Premium",
+   "From the App Store": "Z App Store",
+   "Less mental load. More confidence.": "Mniej na głowie. Więcej pewności.",
+   "Review language": "Język opinii",
+   "Automatic": "Automatycznie",
+   "Ratings and reviews from the App Store": "Oceny i opinie z App Store",
+   "Norway": "Norwegia",
+   "United States": "Stany Zjednoczone",
+   "Sweden": "Szwecja",
+   "Mexico": "Meksyk",
+   "France": "Francja",
+   "Colombia": "Kolumbia",
+   "Finland": "Finlandia",
+   "United Kingdom": "Wielka Brytania",
+   "South Africa": "Republika Południowej Afryki",
+   "Review on the App Store": "Opinia w App Store",
+   "Translated": "Przetłumaczone",
+   "View original": "Pokaż oryginał",
+   "Reviews from the App Store": "Opinie z App Store",
+   "Read all reviews on the App Store": "Przeczytaj wszystkie opinie w App Store",
+   "We show reviews in your language when we have a translation.": "Pokazujemy opinie w twoim języku, gdy mamy tłumaczenie.",
+   "Some reviewers got Feed Flow! free through our giveaways.": "Niektóre osoby dostały Feed Flow! za darmo w naszych rozdaniach.",
+   "Real reviews from parents, quoted as written on the App Store. Translations are automatic, labeled, and never hide the original.": "Prawdziwe opinie rodziców, cytowane tak, jak napisano je w App Store. Tłumaczenia są automatyczne, oznaczone i nigdy nie ukrywają oryginału.",
+   "Private by design": "Prywatność od podstaw",
+   "The whole picture": "Pełny obraz",
+   "Everything about your baby, in one place.": "Wszystko o twoim dziecku w jednym miejscu.",
+   "Feeding, sleep, diapers, medicine, vaccines and reactions sit on the same timeline, and growth has its own tab. Use the parts you need and leave the rest alone.": "Karmienie, sen, pieluszki, leki, szczepionki i reakcje są na jednej osi czasu, a wzrost ma własną zakładkę. Używaj tego, czego potrzebujesz, a resztę zostaw.",
+   "Getting ready for a newborn? See the newborn tracker": "Czekasz na noworodka? Zobacz dziennik noworodka",
+   "See how much time the bottle has left": "Zobacz, ile czasu zostało butelce",
+   "Start a bottle and a countdown begins, in the app and on your Lock Screen. Drag to what is left, and the app works out the ounces taken.": "Rozpocznij butelkę, a ruszy odliczanie w aplikacji i na ekranie blokady. Przeciągnij do tego, co zostało, a aplikacja obliczy wypite mililitry.",
+   "More about formula feeding": "Więcej o karmieniu butelką",
+   "See how much time the bottle has left. When the hour ends, and how many ounces remain": "Zobacz, ile czasu zostało butelce. Kiedy minie godzina i ile mililitrów zostało",
+   "Nursing": "Karmienie piersią",
+   "Which side, and for how long": "Która pierś i jak długo",
+   "Start the timer with one tap, and pause it when your baby does. Track left and right if you want to.": "Włącz stoper jednym dotknięciem i wstrzymaj go, gdy dziecko robi przerwę. Zapisuj lewą i prawą stronę, jeśli chcesz.",
+   "More about nursing": "Więcej o karmieniu piersią",
+   "Which side, and for how long. Track left, right or both, if you want": "Która pierś i jak długo. Zapisuj lewą, prawą lub obie, jeśli chcesz",
+   "Pumping": "Odciąganie",
+   "Every ounce you pump, no typing": "Każdy odciągnięty mililitr bez pisania",
+   "Drag the bottle or tap to add. Pumping is never counted as a feed. The bottle your baby drinks is.": "Przeciągnij poziom w butelce albo dotknij, żeby dodać. Odciąganie nigdy nie liczy się jako karmienie. Liczy się butelka, którą wypija dziecko.",
+   "More about pumping": "Więcej o odciąganiu",
+   "Every ounce, no typing. Drag the bottle or tap to add": "Każdy mililitr bez pisania. Przeciągnij poziom w butelce albo dotknij, żeby dodać",
+   "Feeding and nutrition": "Karmienie i żywienie",
+   "Know when the next feed is likely": "Wiedz, kiedy prawdopodobne jest następne karmienie",
+   "FlowCast learns your baby’s rhythm from every feed you log, bottle, breast or solids. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby’s picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too.": "FlowCast uczy się rytmu dziecka z każdego zapisanego karmienia: butelką, piersią lub pokarmem stałym. Godzina następnego karmienia jest bezpłatna na ekranie Dzisiaj, gdy zapisujesz butelki. Pokazywanie jej obok zdjęcia dziecka na ekranie głównym oraz reszta dnia są częścią Premium. Jeśli karmisz tylko piersią, karta FlowCast też jest częścią Premium.",
+   "More about FlowCast": "Więcej o FlowCast",
+   "The FlowCast screen with Maya’s next feed at about 5:10 PM and the feeds expected after it.": "Ekran FlowCast z następnym karmieniem Mai około 17:10 i karmieniami spodziewanymi później.",
+   "Vitamin D, day by day": "Witamina D dzień po dniu",
+   "With Premium, one tap marks the drops as given for the day.": "Z Premium jednym dotknięciem odhaczasz krople podane danego dnia.",
+   "More about vitamin D tracking": "Więcej o śledzeniu witaminy D",
+   "The vitamin D card on the Today screen, ticked as given today at 3:02 PM.": "Karta witaminy D na ekranie Dzisiaj, odhaczona jako podana dzisiaj o 15:02.",
+   "Naps and nights": "Drzemki i noce",
+   "Tap Start sleep when your baby falls asleep, and slide to End nap or End night when they are up. A night with wakings stays one sleep.": "Dotknij Rozpocznij sen, gdy dziecko zasypia, i przesuń na Zakończ drzemkę lub Zakończ noc, gdy się obudzi. Noc z pobudkami pozostaje jednym snem.",
+   "More about sleep tracking": "Więcej o zapisywaniu snu",
+   "The whole night, wakings included. One waking, still one night": "Cała noc, razem z pobudkami. Jedna pobudka, wciąż jedna noc",
+   "Wet, dirty or both": "Mokra, brudna lub obie",
+   "Log a diaper in one tap, and see today and the last 7 days.": "Zapisz pieluszkę jednym dotknięciem i zobacz dzisiejszy dzień oraz ostatnie 7 dni.",
+   "More about diaper tracking": "Więcej o zapisywaniu pieluszek",
+   "Diapers in one tap. Wet, dirty or both": "Pieluszki jednym dotknięciem. Mokra, brudna lub obie",
+   "Growth and development": "Wzrost i rozwój",
+   "Follow growth and keep the firsts": "Śledź wzrost i zachowaj pierwsze razy",
+   "Add a weight, length or head measurement. The weight curve is included; length and head curves come with Premium. Save the first smile and first steps, with photos.": "Dodaj wagę, długość lub obwód głowy. Siatka wagi jest bezpłatna; siatki długości i obwodu głowy są częścią Premium. Zachowaj pierwszy uśmiech i pierwsze kroki, ze zdjęciami.",
+   "More about growth and firsts": "Więcej o wzroście i pierwszych razach",
+   "A smiling baby, the photo saved with the first social smile.": "Uśmiechnięte dziecko, zdjęcie zapisane przy pierwszym uśmiechu społecznym.",
+   "First social smile": "Pierwszy uśmiech społeczny",
+   "8 weeks": "8 tygodni",
+   "Maya’s weight on the growth curve, at the 54th percentile at the latest weigh-in.": "Waga Mai na siatce centylowej, na 54. centylu przy ostatnim ważeniu.",
+   "Solids and allergens": "Pokarmy stałe i alergeny",
+   "Starting solid foods?": "Zaczynacie pokarmy stałe?",
+   "Add the foods to a meal, and Feed Flow counts how many of the nine major allergens your baby has tried. Logging foods and reactions is free. The list of which ones, with first dates and tastings, comes with Premium.": "Dodaj produkty do posiłku, a Feed Flow policzy, ile z dziewięciu głównych alergenów próbowało dziecko. Zapisywanie produktów i reakcji jest bezpłatne. Lista, które to, z pierwszymi datami i liczbą prób, jest częścią Premium.",
+   "More about solids and allergens": "Więcej o pokarmach stałych i alergenach",
+   "The solids screen: the common allergens Maya has tasted, with first dates, and foods loved and refused.": "Ekran pokarmów stałych: alergeny, których próbowała Maya, z pierwszymi datami, oraz produkty lubiane i odrzucone.",
+   "Sickness, symptoms, reactions, medicine and vaccines": "Choroba, objawy, reakcje, leki i szczepionki",
+   "Log it when it happens. Pick the symptoms you see, add a note, and each entry keeps its date for the next appointment. Flag anything you want to ask about, and find it in one list at the visit.": "Zapisz to, gdy się dzieje. Wybierz objawy, które widzisz, dodaj notatkę, a każdy wpis zachowa swoją datę na następną wizytę. Oznacz, o co chcesz zapytać, i znajdź to na wizycie na jednej liście.",
+   "More about health tracking": "Więcej o zapisach zdrowia",
+   "Unwell": "Złe samopoczucie",
+   "Fever": "Gorączka",
+   "Reaction": "Reakcja",
+   "Logged after lunch": "Zapisana po obiedzie",
+   "Symptoms": "Objawy",
+   "Rash · spit-up": "Wysypka · ulewanie",
+   "Medicine": "Lek",
+   "Given 8:10 AM": "Podany o 8:10",
+   "Vaccine": "Szczepionka",
+   "6-month visit": "Wizyta w 6. miesiącu",
+   "The report": "Raport",
+   "Where it all comes together": "Tu wszystko się łączy",
+   "Feeding, sleep, diapers, growth, health and your own comments in one report. Share it before the visit or bring it along. The report is part of Premium.": "Karmienie, sen, pieluszki, wzrost, zdrowie i twoje komentarze w jednym raporcie. Wyślij go przed wizytą albo zabierz ze sobą. Raport jest częścią Premium.",
+   "More about the Baby Report": "Więcej o raporcie dziecka",
+   "Maya’s Baby Report with a typical day of feeding, totals and growth measurements.": "Raport dziecka Mai z typowym dniem karmienia, sumami i pomiarami wzrostu.",
+   "Family": "Rodzina",
+   "Share the day": "Dzielcie dzień",
+   "Invite the people who help. Give each person a role, such as co-parent, grandparent or nanny, so everyone knows who is who. Everyone you invite can log and see the day. Each person uses their own iPhone.": "Zaproś osoby, które pomagają. Nadaj każdej rolę, na przykład współrodzic, babcia lub niania, żeby każdy wiedział, kto jest kim. Wszyscy zaproszeni mogą zapisywać i widzieć dzień, każdy na własnym iPhonie.",
+   "More about sharing": "Więcej o udostępnianiu",
+   "The Family screen with Maya’s parents, grandparent and nanny, each with a role.": "Ekran rodziny z rodzicami, babcią i nianią Mai, każdy ze swoją rolą.",
+   "Themes": "Motywy",
+   "Four themes": "Cztery motywy",
+   "Pick the look that suits your nights.": "Wybierz wygląd, który pasuje do twoich nocy.",
+   "The same bottle screen in the Ocean theme, teal.": "Ten sam ekran butelki w motywie Ocean, morskim.",
+   "The same bottle screen in the Forest theme, green.": "Ten sam ekran butelki w motywie Forest, zielonym.",
+   "The same bottle screen in the Aurora Sky theme, purple.": "Ten sam ekran butelki w motywie Zorza polarna, fioletowym.",
+   "The same bottle screen in the Midnight theme, dark blue.": "Ten sam ekran butelki w motywie Midnight, granatowym.",
+   "How logging works": "Jak działa zapisywanie",
+   "Pick, fill, log, done.": "Wybierz, napełnij, zapisz, gotowe.",
+   "Four steps for a bottle. We made it a little playful, so logging never turns into a chore.": "Cztery kroki dla butelki. Jest w tym odrobina zabawy, żeby zapisywanie nigdy nie było obowiązkiem.",
+   "Pick what to log": "Wybierz, co zapisać",
+   "Tap what you want to log. Feeds, water, diapers, sleep and health are in one menu.": "Dotknij tego, co chcesz zapisać. Karmienia, woda, pieluszki, sen i zdrowie są w jednym menu.",
+   "The log menu, What do you want to log?, with Diaper, Health, Sleep, Formula and Water, and Formula picked.": "Menu zapisywania, Co chcesz zapisywać?, z pozycjami Pieluszka, Zdrowie, Sen, Mleko modyfikowane i Woda, z wybranym mlekiem modyfikowanym.",
+   "Fill the bottle": "Napełnij butelkę",
+   "Tap a size or drag the slider and the bottle fills. Then press the big round button.": "Dotknij rozmiaru albo przesuń suwak, a butelka się napełni. Potem naciśnij duży okrągły przycisk.",
+   "The bottle step, How big is the bottle?, with 5.5 oz prepared and the big round button below.": "Krok z butelką, Jak duża jest butelka?, z przygotowaną ilością i dużym okrągłym przyciskiem poniżej.",
+   "Log what your baby eats": "Zapisz, ile wypiło dziecko",
+   "Slide the milk level down to what is left, then tap Log · finish.": "Przesuń poziom mleka do tego, co zostało, i dotknij Zapisz · zakończ.",
+   "The bottle screen with a ring showing the time left, the start and end times, 3 oz taken and 2.5 oz left in the bottle.": "Ekran butelki z pierścieniem pokazującym pozostały czas, godziną początku i końca oraz ilością wypitą i pozostałą.",
+   "See the whole day": "Zobacz cały dzień",
+   "Every feed lands on one timeline, with one meter for the day.": "Każde karmienie trafia na jedną oś czasu, z jednym miernikiem na cały dzień.",
+   "The home screen after the feed: the 3 oz formula bottle on top of the timeline and the day meter at 19.5 oz so far.": "Ekran główny po karmieniu: butelka z mlekiem modyfikowanym na górze osi czasu i dzienny miernik z dotychczasową sumą.",
+   "Why we built it": "Dlaczego to zrobiliśmy",
+   "Easy every day. A complete picture when you need it.": "Łatwo na co dzień. Pełny obraz, gdy go potrzebujesz.",
+   "Feed Flow is playful on the surface and careful underneath. Every feed, nap, food, diaper, measurement and health entry is kept with its real time, so the whole story can be read together.": "Feed Flow jest lekki na powierzchni i dokładny pod spodem. Każde karmienie, drzemka, produkt, pieluszka, pomiar i wpis o zdrowiu ma swoją prawdziwą godzinę, więc całość można czytać razem.",
+   "That matters most at the checkup. The report is made to be handed to a pediatrician, a nurse or a dietitian.": "Najbardziej liczy się to na wizycie. Raport powstał po to, żeby dać go pediatrze, pielęgniarce lub dietetykowi.",
+   "Feed Flow records and shows, and compares with published references such as the WHO growth standards. It does not diagnose or give medical advice.": "Feed Flow zapisuje i pokazuje oraz porównuje z opublikowanymi wzorcami, takimi jak standardy wzrastania WHO. Nie stawia diagnoz i nie daje porad medycznych.",
+   "Do you work with babies and families? Tell us what you need:": "Pracujesz z dziećmi i rodzinami? Napisz, czego potrzebujesz:",
+   "One calm record for feeding, sleep, diapers, growth and health.": "Jeden spokojny dziennik karmienia, snu, pieluszek, wzrostu i zdrowia.",
+   "Download Feed Flow and start logging today.": "Pobierz Feed Flow i zacznij zapisywać już dziś.",
+   "Made by parents who know what tired is.": "Stworzone przez rodziców, którzy wiedzą, czym jest zmęczenie.",
+   "Feed Flow! is a record-keeping app, not a medical device. It does not diagnose reactions, recommend medicine doses or replace advice from your pediatrician, nurse or lactation consultant.": "Feed Flow! to aplikacja do prowadzenia zapisów, a nie wyrób medyczny. Nie diagnozuje reakcji, nie zaleca dawek leków i nie zastępuje porady pediatry, pielęgniarki ani doradcy laktacyjnego.",
+   "Feed Flow! is the baby tracker for iPhone, built in Norway by Zeolite. Feeding, sleep, diapers, growth and health in one calm, privacy-first app.": "Feed Flow! to dziennik dziecka na iPhone'a, stworzony w Norwegii przez Zeolite. Karmienie, sen, pieluszki, wzrost i zdrowie w jednej spokojnej aplikacji, z prywatnością na pierwszym miejscu."
+  },
+  "fields": {
+   "description": "Feed Flow to dziennik dziecka na iPhone'a, w całości po polsku: karmienie, sen, pieluszki, wzrost i zdrowie. Bezpłatne zapisywanie, bez reklam.",
+   "title": "Feed Flow! Dziennik dziecka: karmienie, sen, pieluszki",
+   "h1": "Kompletny dziennik dziecka, który nigdy nie przytłacza.",
+   "intro": "Zapisuj każde karmienie, drzemkę i pieluszkę w jednym miejscu i śledź wzrost dziecka na siatkach centylowych, a obok trzymaj alergeny, dni choroby, leki i szczepionki. Aplikacja jest w całości po polsku i powstała w Norwegii. Zapisywanie karmień, snu i pieluszek jest bezpłatne. Bez reklam, a dane zostają w twoim własnym iCloud.",
+   "li": [
+    [
+     "Karmienie piersią",
+     "zapisz karmienie kilkoma dotknięciami."
+    ],
+    [
+     "Odciąganie",
+     "zapisz, ile mleka odciągnięto, obok tego, co dziecko naprawdę wypiło."
+    ],
+    [
+     "Butelki",
+     "odciągnięte mleko lub mleko modyfikowane, ilość przygotowana i wypita w ml."
+    ],
+    [
+     "Pokarmy stałe i woda",
+     "na tej samej osi czasu, poza sumą mleka."
+    ]
+   ],
+   "s2h": "Odliczanie od rozpoczęcia butelki w aplikacji",
+   "s2p": "Gdy rozpoczniesz butelkę w aplikacji, rusza odliczanie widoczne w aplikacji i na ekranie blokady. Zaczyna się od godziny dla mleka modyfikowanego i dwóch godzin dla odciągniętego mleka, a oba czasy zmienisz w Ustawieniach.",
+   "s4p": "Zapisywanie karmień, snu i pieluszek, odliczanie dla butelki i udostępnianie rodzinie są bezpłatne i bez reklam. Premium dodaje:",
+   "li4": [
+    [
+     "FlowCast",
+     "następne karmienie na ekranie głównym i reszta dnia, po około czterech dniach zapisywania. Pomoc w planowaniu, nie harmonogram."
+    ],
+    [
+     "Długość i obwód głowy",
+     "każdy pomiar na siatce centylowej."
+    ],
+    [
+     "Raport dziecka",
+     "z karmieniem, snem, pieluszkami, wzrostem i zdrowiem do pokazania pediatrze."
+    ]
+   ],
+   "faq_free": "Tak. Zapisywanie karmień, snu i pieluszek, odliczanie dla butelki i udostępnianie rodzinie są bezpłatne i bez reklam. Premium jest opcjonalne.",
+   "ui": {
+    "meta": "Bezpłatne zapisywanie karmień, snu i pieluszek · iPhone · Dane w twoim iCloud",
+    "tiers": "Pobierz Feed Flow i zacznij już dziś. Zapisywanie karmień, snu i pieluszek jest bezpłatne.",
+    "lead": "Jeden spokojny dziennik karmienia, snu, pieluszek, wzrostu i zdrowia.",
+    "aside1p": "Karmienie, sen, pieluszki, wzrost i zdrowie w jednej spokojnej aplikacji, w całości po polsku.",
+    "blurb": "Feed Flow! to dziennik dziecka na iPhone'a, stworzony w Norwegii przez Zeolite. Karmienie, sen, pieluszki, wzrost i zdrowie w jednej spokojnej aplikacji, z prywatnością na pierwszym miejscu."
+   }
+  }
  }
 }
