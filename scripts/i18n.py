@@ -50,8 +50,15 @@ def save(lang, data):
     (DIR / f"{lang}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+# The "en_only" replacements the translations must follow. "alt", "related" and the picture fields are left out: a
+# translated page keeps its own picture and links (scripts/build-content.py, where en_only is merged).
+EN_ONLY_TEXT = ("title", "description", "eyebrow", "h1", "intro", "body", "faqs", "meta", "tiers")
+
+
 def page_source(page):
-    """Hash of the English text of one feature page. 'hash_body' replaces the body when it embeds generated lists."""
+    """Hash of the English text of one feature page. 'hash_body' replaces the body when it embeds generated lists.
+    A page's "en_only" text replaces its base text on the English page, so it is hashed in its place."""
+    page = {**page, **{k: v for k, v in (page.get("en_only") or {}).items() if k in EN_ONLY_TEXT}}
     body = page["hash_body"] if "hash_body" in page else page["body"]
     faqs = [] if page.get("hash_body") == "" else page["faqs"]  # the questions page: its Q&A are hashed one by one
     return digest(page["title"], page["description"], page["eyebrow"], page["h1"], page["intro"], page["alt"], body,
