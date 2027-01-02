@@ -371,7 +371,7 @@
    "title": "FlowCast: previsione della prossima poppata | Feed Flow",
    "description": "Scopri la prossima finestra di poppata del tuo bambino con FlowCast. Notifiche facoltative, quantità probabili e pianificazione della giornata dal suo ritmo.",
    "eyebrow": "Previsioni FlowCast",
-   "h1": "Scopri quando è probabile la prossima poppata, imparato dal tuo bambino.",
+   "h1": "Scopri quando è probabile la prossima poppata, dal ritmo del tuo bambino.",
    "intro": "FlowCast trasforma lo storico recente delle poppate del tuo bambino in finestre probabili, quantità stimate e una guida pratica per la giornata che ti aspetta. Preparati alla prossima poppata senza trattare una previsione come un orario. L'orario della prossima poppata è gratuito nella schermata Oggi quando registri i biberon. Mostrarlo accanto alla foto del tuo bambino nella schermata Home, insieme al resto della giornata, fa parte di Premium.",
    "alt": "La vera schermata FlowCast con una finestra per la prossima poppata, una quantità stimata e una sequenza di finestre di poppata successive.",
    "body": "\n<section id=\"prediction\"><h2>Previsioni della prossima poppata dal ritmo del tuo bambino</h2><p>Dopo circa quattro giorni di poppate registrate, FlowCast guarda l'andamento recente del tuo bambino e mostra una finestra probabile per la prossima poppata e per la giornata che ti aspetta.</p><p>La stima può includere una quantità probabile e gli intervalli tra le poppate. Si basa sui tuoi dati, quindi riflette questo bambino e non un orario generico di alimentazione.</p><ul><li>Vedi la prossima finestra probabile di poppata e quando si apre.</li><li>Guarda le finestre successive nel corso della giornata.</li><li>Usa le quantità stimate come aiuto per prepararti, non come una porzione che il tuo bambino deve finire.</li><li>Più giorni registri, più la previsione diventa chiara.</li></ul></section>\n<section id=\"notification\"><h2>Una notifica facoltativa quando si apre la prossima finestra</h2><p>Quando il ritmo del tuo bambino è stabile, dopo circa una settimana di giornate regolari, Feed Flow può mandarti un promemoria quando si apre la prossima finestra. È il segnale per iniziare a preparare il latte o un biberon.</p><p>Il promemoria è facoltativo e segue la previsione. Feed Flow aggiorna i tempi man mano che registri nuove poppate e quando torni nell'app, così non continua a mostrare una finestra vecchia.</p><div class=\"note\"><strong>Uno stimolo, mai una sveglia a cui obbedire</strong><p>Dai da mangiare quando il tuo bambino ne ha bisogno, che sia prima, durante o dopo la finestra prevista. FlowCast non valuta la fame, non diagnostica problemi di alimentazione e non sostituisce il tuo giudizio.</p></div></section>\n<section id=\"planning\"><h2>Prepara il prossimo biberon</h2><p>FlowCast lavora insieme alle dimensioni dei biberon che l'app impara. Insieme ti aiutano a rispondere a due domande pratiche: quando potrebbe essere la prossima poppata, e più o meno quanto dovremmo preparare?</p><p>Preparare più vicino alla quantità abituale del tuo bambino può ridurre gli avanzi senza mettere pressione a nessuno perché finisca. Un po' di latte che avanza è normale, e nessuno deve per forza finire un biberon.</p><a class=\"text-link\" href=\"/formula-feeding\">Scopri la pianificazione del latte artificiale e le dimensioni dei biberon <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"honesty\"><h2>Cosa FlowCast non sa</h2><p>FlowCast è una stima basata sulle poppate registrate del tuo bambino. Si avvicina di più quando il ritmo è più regolare e registri più poppate, ed è più debole nei primi giorni. Scatti di crescita, poppate ravvicinate, malattie, viaggi, asilo nido e le normali giornate caotiche possono cambiare il ritmo delle poppate. FlowCast non vede queste cause. Se segni che il tuo bambino non si sente bene, FlowCast esclude quei giorni da ciò che impara. Con Premium, anche la giornata che ti aspetta resta in pausa finché il bambino non sta meglio. Non promette che la prossima poppata avverrà dentro la sua finestra.</p><p>Usalo come un aiuto gentile per organizzarti, accanto ai segnali del tuo bambino e alle indicazioni del tuo professionista sanitario. Non è una previsione medica né un orario da far rispettare.</p><a class=\"text-link\" href=\"/guides/newborn-feeding-schedule\">Com'è fatto un programma di poppate del neonato <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
@@ -416,7 +416,7 @@
    "h1": "I giorni tra una visita e l'altra, annotati per te.",
    "intro": "I genitori registrano poppate, pannolini, sonno, crescita, solidi e reazioni sul loro iPhone. Con Premium, la famiglia può consegnarti tutto in un unico report.",
    "alt": "Un report del bambino di Feed Flow per Maya, 6 mesi, con una giornata tipica di poppate e i totali dalla nascita a oggi.",
-   "body": "\n<section id=\"today\"><h2>Cosa puoi farci</h2><ul><li><strong>Chiedi a una famiglia di registrare per qualche giorno.</strong> Una poppata, un pannolino o un sonno si registrano in pochi secondi, anche per un genitore stanco.</li><li><strong>Leggi un solo report invece di un racconto a memoria.</strong> Il <a href=\"/baby-report\">report del bambino</a>, che fa parte di Premium, è un PDF con poppate, pannolini bagnati e sporchi, sonno, peso sulla curva di crescita, solidi, allergeni, reazioni e i commenti del genitore. Per un bambino sotto le due settimane, la prima pagina mostra i pannolini bagnati e sporchi giorno per giorno, e le poppate di una giornata tipica.</li><li><strong>Vedilo prima di consigliarlo.</strong> Nelle Impostazioni ci sono bambini di esempio con settimane di storico. Aprine uno e crea il suo report. Non c’è niente da registrare.</li><li><strong>Dallo alle famiglie che segui.</strong> I professionisti ricevono licenze gratuite da distribuire. Scrivi a <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> e raccontaci del tuo lavoro.</li></ul><p>Non hai un iPhone? Nessun problema. Non sei tu a registrare: lo fa la famiglia, e tu leggi il report.</p></section><section id=\"what-it-records\"><h2>Cosa possono registrare le famiglie</h2><ul><li><strong>Alimentazione:</strong> allattamento al seno con timer per lato, latte estratto, latte artificiale per prodotto e solidi. Anche le sessioni di estrazione e l’acqua. <a href=\"/breastfeeding-pumping\">Allattamento</a> · <a href=\"/pumping-tracker\">Estrazione</a> · <a href=\"/formula-feeding\">Latte artificiale</a></li><li><strong>Pannolini e riposo:</strong> <a href=\"/diaper-tracker\">pannolini bagnati e sporchi</a> con colore e consistenza facoltativi, e il <a href=\"/sleep-tracker\">sonno</a> come pisolini e notti.</li><li><strong>Solidi e allergeni:</strong> i nove principali gruppi di allergeni vengono riconosciuti dall’alimento registrato, e un genitore può collegare una reazione successiva all’alimento che sospetta. <a href=\"/solids-allergens\">Solidi e allergeni</a></li><li><strong>Salute:</strong> sintomi e periodi di malattia, medicinali, vaccini e, con Premium, la vitamina D. <a href=\"/baby-health\">Salute del bambino</a></li><li><strong>Crescita:</strong> il peso e, con Premium, lunghezza e circonferenza cranica rispetto agli standard OMS, con l’età corretta per i bambini nati prematuri. <a href=\"/growth-development\">Crescita</a></li></ul></section><section id=\"boundaries\"><h2>Dove l’app si ferma, di proposito</h2><p>Feed Flow registra. Non fa diagnosi, non dice mai a un genitore che il suo bambino ha mangiato «abbastanza», non dà consigli sull’alimentazione e non raccomanda dosi di medicinali. Gli intervalli di riferimento sono mostrati con la loro fonte, e l’app invita i genitori a verificare i valori di salute con il proprio professionista. Allattamento al seno, latte estratto, latte artificiale e solidi sono trattati allo stesso modo, e non c’è pubblicità né sponsorizzazione da parte di nessun produttore di latte artificiale, biberon o tettarelle.</p><p>Una preoccupazione legittima che sentiamo dalle consulenti per l’allattamento è che i numeri possano prendere il sopravvento. Siamo d’accordo che può succedere. Le famiglie scelgono cosa registrare, l’allattamento al seno si registra come durata, con l’eventuale quantità mostrata come stima, e l’app è facile da mettere da parte quando le cose vanno bene.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Quando un tracker aiuta e quando aggiunge pressione <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section><section id=\"privacy\"><h2>Privacy</h2><p>Il registro di una famiglia vive sul suo iPhone e nel suo iCloud. Noi non possiamo vederlo, e tu vedi solo ciò che una famiglia sceglie di mostrarti. Non c’è una dashboard per gli ambulatori: ogni famiglia tiene il proprio registro e decide cosa condividere.</p></section><section id=\"recommend\"><h2>Consigliarla alle tue famiglie</h2><p>La cosa più importante è che tu la trovi utile. Se è così e vuoi consigliarla, puoi avere il tuo link e ricevere una parte di ogni vendita che arriva da lì. I numeri vengono da Apple, quindi non c’è niente da contare o comunicare. Il link sta in un Linktree, nella bio di Instagram o sul tuo sito.</p><p>Alcuni partner selezionati ricevono anche un codice che dà alle loro famiglie uno sconto su Premium e uno spazio sul nostro sito nella loro lingua, così le famiglie li trovano. Registrare poppate, sonno e pannolini è gratuito. Premium aggiunge il report del bambino, il resto della giornata in FlowCast, il monitoraggio della vitamina D e i totali meno recenti. <a href=\"/professional-collaborations#apply\">Compila il breve modulo</a> per iniziare.</p></section>\n",
+   "body": "\n<section id=\"today\"><h2>Cosa puoi farci</h2><ul><li><strong>Chiedi a una famiglia di registrare per qualche giorno.</strong> Una poppata, un pannolino o un sonno si registrano in pochi secondi, anche per un genitore stanco.</li><li><strong>Leggi un solo report invece di un racconto a memoria.</strong> Il <a href=\"/baby-report\">report del bambino</a>, che fa parte di Premium, è un PDF con poppate, pannolini bagnati e sporchi, sonno, peso sulla curva di crescita, solidi, allergeni, reazioni e i commenti del genitore. Per un bambino sotto le due settimane, la prima pagina mostra i pannolini bagnati e sporchi giorno per giorno, e le poppate di una giornata tipica.</li><li><strong>Vedilo prima di consigliarlo.</strong> Nelle Impostazioni ci sono bambini di esempio con settimane di storico. Aprine uno e crea il suo report. Non c’è niente da registrare.</li><li><strong>Dallo alle famiglie che segui.</strong> I professionisti ricevono licenze gratuite da distribuire. Scrivi a <a href=\"mailto:support@tryfeedflow.app\">support@tryfeedflow.app</a> e raccontaci del tuo lavoro.</li></ul><p>Non hai un iPhone? Nessun problema. Non sei tu a registrare: lo fa la famiglia, e tu leggi il report.</p></section><section id=\"what-it-records\"><h2>Cosa possono registrare le famiglie</h2><ul><li><strong>Alimentazione:</strong> allattamento al seno con timer per lato, latte estratto, latte artificiale per prodotto e solidi. Anche le sessioni di estrazione e l’acqua. <a href=\"/breastfeeding-pumping\">Allattamento</a> · <a href=\"/it/tracker-tiralatte\">Estrazione</a> · <a href=\"/formula-feeding\">Latte artificiale</a></li><li><strong>Pannolini e riposo:</strong> <a href=\"/diaper-tracker\">pannolini bagnati e sporchi</a> con colore e consistenza facoltativi, e il <a href=\"/sleep-tracker\">sonno</a> come pisolini e notti.</li><li><strong>Solidi e allergeni:</strong> i nove principali gruppi di allergeni vengono riconosciuti dall’alimento registrato, e un genitore può collegare una reazione successiva all’alimento che sospetta. <a href=\"/solids-allergens\">Solidi e allergeni</a></li><li><strong>Salute:</strong> sintomi e periodi di malattia, medicinali, vaccini e, con Premium, la vitamina D. <a href=\"/baby-health\">Salute del bambino</a></li><li><strong>Crescita:</strong> il peso e, con Premium, lunghezza e circonferenza cranica rispetto agli standard OMS, con l’età corretta per i bambini nati prematuri. <a href=\"/growth-development\">Crescita</a></li></ul></section><section id=\"boundaries\"><h2>Dove l’app si ferma, di proposito</h2><p>Feed Flow registra. Non fa diagnosi, non dice mai a un genitore che il suo bambino ha mangiato «abbastanza», non dà consigli sull’alimentazione e non raccomanda dosi di medicinali. Gli intervalli di riferimento sono mostrati con la loro fonte, e l’app invita i genitori a verificare i valori di salute con il proprio professionista. Allattamento al seno, latte estratto, latte artificiale e solidi sono trattati allo stesso modo, e non c’è pubblicità né sponsorizzazione da parte di nessun produttore di latte artificiale, biberon o tettarelle.</p><p>Una preoccupazione legittima che sentiamo dalle consulenti per l’allattamento è che i numeri possano prendere il sopravvento. Siamo d’accordo che può succedere. Le famiglie scelgono cosa registrare, l’allattamento al seno si registra come durata, con l’eventuale quantità mostrata come stima, e l’app è facile da mettere da parte quando le cose vanno bene.</p><a class=\"text-link\" href=\"/guides/should-you-use-a-feeding-tracker\">Quando un tracker aiuta e quando aggiunge pressione <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section><section id=\"privacy\"><h2>Privacy</h2><p>Il registro di una famiglia vive sul suo iPhone e nel suo iCloud. Noi non possiamo vederlo, e tu vedi solo ciò che una famiglia sceglie di mostrarti. Non c’è una dashboard per gli ambulatori: ogni famiglia tiene il proprio registro e decide cosa condividere.</p></section><section id=\"recommend\"><h2>Consigliarla alle tue famiglie</h2><p>La cosa più importante è che tu la trovi utile. Se è così e vuoi consigliarla, puoi avere il tuo link e ricevere una parte di ogni vendita che arriva da lì. I numeri vengono da Apple, quindi non c’è niente da contare o comunicare. Il link sta in un Linktree, nella bio di Instagram o sul tuo sito.</p><p>Alcuni partner selezionati ricevono anche un codice che dà alle loro famiglie uno sconto su Premium e uno spazio sul nostro sito nella loro lingua, così le famiglie li trovano. Registrare poppate, sonno e pannolini è gratuito. Premium aggiunge il report del bambino, il resto della giornata in FlowCast, il monitoraggio della vitamina D e i totali meno recenti. <a href=\"/professional-collaborations#apply\">Compila il breve modulo</a> per iniziare.</p></section>\n",
    "faqs": [
     [
      "Una famiglia può condividere con me il suo registro di Feed Flow?",
@@ -1281,28 +1281,28 @@
    "slug": "it/condividere-diario-poppate",
    "nav": "Condividi il diario",
    "title": "App neonato da condividere in coppia | Feed Flow!",
-   "description": "Condividi un solo diario del bambino con il tuo partner: poppate, sonno e pannolini. Ognuno registra dal proprio iPhone. La condivisione è gratuita. Invita tutti quelli che si occupano del tuo bambino.",
-   "eyebrow": "Diario delle poppate condiviso",
+   "description": "Condividi un solo diario del bambino con il partner: poppate, sonno e pannolini. Ognuno registra dal suo iPhone. È gratis, senza limite di persone.",
+   "eyebrow": "Feed Flow! Diario del bambino",
    "h1": "Un diario del bambino condiviso, per te e il tuo partner",
-   "intro": "Feed Flow ti permette di invitare tutti quelli che si occupano del tuo bambino nello stesso diario. Ognuno registra dal proprio iPhone attraverso il proprio iCloud, così nessuno deve più chiedere “ha mangiato?”. La condivisione è gratuita per chiunque aiuti.",
+   "intro": "Un bambino, un solo diario condiviso. Invita tutti quelli che si occupano del tuo bambino. Ognuno registra dal proprio iPhone con il proprio iCloud, così basta guardare invece di chiedere “ha mangiato?”. La condivisione è gratuita e non c’è limite al numero di persone.",
    "alt": "Il registro delle attività di Feed Flow con i biberon registrati da persone diverse, con quantità e orari.",
-   "body": "\n<section id=\"how-sharing-works\"><h2>Come funziona la condivisione</h2><p>Invita dall'app un partner, un nonno, una tata o una babysitter. Quando accettano, vedete tutti lo stesso diario del bambino e potete aggiungere dati.</p><ul><li><strong>Ognuno usa il proprio telefono.</strong> Ogni persona registra attraverso il proprio iCloud. Non c'è nessuna password condivisa.</li><li><strong>Chi ti aiuta.</strong> Condividi con le persone che ti aiutano a occuparti del tuo bambino.</li><li><strong>La poppata conclusa, per tutti.</strong> Il conto alla rovescia corre sul telefono che l'ha avviato. Quando la poppata è registrata, compare su tutti i telefoni.</li><li><strong>Gratis.</strong> La condivisione con la famiglia non costa nulla. Premium aggiunge un registro dettagliato delle attività su chi ha registrato cosa.</li></ul><p>Le poppate del tuo partner non compaiono? <a href=\"/help/sharing-sync\">Ecco come sistemare condivisione e sincronizzazione</a>.</p></section>\n<section id=\"handover\"><h2>I passaggi di consegne senza domande</h2><p>Il turno di notte, la mattina dalla nonna, la babysitter la sera in cui esci: ogni passaggio di consegne di solito porta con sé le stesse domande. Quando ha mangiato l'ultima volta? Quanto? Quel biberon è stato appena preparato? Con un unico diario condiviso la risposta è già sul telefono di tutti.</p><p>Solidi e introduzione degli allergeni si condividono allo stesso modo, così tutti sanno cosa ha già assaggiato il bambino.</p></section>\n<section id=\"privacy\"><h2>I dati del tuo bambino restano tuoi</h2><p>Il diario del bambino vive sui vostri telefoni e nei vostri account iCloud, non da noi. Feed Flow non ha pubblicità. Sei tu a decidere chi invitare.</p></section>\n",
+   "body": "<section><h2>A ognuno il suo ruolo</h2><p>Dai a ognuno un ruolo, come co-genitore, nonno o nonna, o tata, così tutti sanno chi è chi. Tutte le persone che inviti possono registrare e vedere la giornata. Con Premium, chi ha aggiunto il bambino può far vedere a qualcuno le poppate degli altri solo mentre ha il bambino con sé. Non c’è nessuna password condivisa.</p></section><section><h2>Passa il turno fino a stasera</h2><p>Scegli chi ha il bambino e per quanto tempo. Puoi scegliere chiunque tu abbia invitato e abbia già registrato una poppata. I promemoria delle poppate arrivano a quella persona mentre tu riposi.</p></section><section><h2>Tutti vedono la stessa giornata</h2><p>Registrato su un telefono, c’è anche sugli altri, con l’ora. Il conto alla rovescia di un biberon resta sul telefono che l’ha avviato.</p></section><section><h2>Come funziona la condivisione</h2><p>Invita il partner o un’altra persona dalla scheda Famiglia. Appena accetta, è dentro.</p><ul><li><strong>Nessun limite di persone.</strong> Aggiungi tutti quelli che si occupano del bambino.</li><li><strong>Gratis.</strong> La condivisione in famiglia fa parte della registrazione gratuita.</li></ul><p>Il turno di notte, la mattina dalla nonna, la babysitter la sera in cui uscite: il telefono di tutti mostra già quando ha mangiato il bambino l’ultima volta, e quanto. Pappe e allergeni si condividono allo stesso modo.</p><p>Il diario del bambino è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino. Decidi tu chi invitare.</p><p>Le poppate del tuo partner non compaiono? <a href=\"/help/sharing-sync\">Ecco come sistemare condivisione e sincronizzazione</a>.</p></section><section id=\"more-questions\"><h2>Altre domande</h2><h3>Serve un iPhone a tutti?</h3><p>Sì. Feed Flow è fatta per iPhone e richiede iOS 18 o successivo. Ne serve uno a chiunque registri.</p><h3>Ricevo un avviso quando il mio partner registra una poppata?</h3><p>Sì, se consenti le notifiche. L’avviso può arrivare un po’ dopo la poppata. Puoi attivare o disattivare gli avvisi in Famiglia, sotto Avvisi poppata.</p><h3>Cosa non viene condiviso con le altre persone?</h3><p>I traguardi, le combinazioni salvate delle pappe, le foto di una registrazione e i commenti che segni come privati. Una poppata o una sessione di estrazione compare quando è finita.</p><h3>Come smetto di condividere?</h3><p>Se hai aggiunto tu il bambino, apri Famiglia e tocca Smetti di condividere questo bambino. Tutte le persone che hai invitato perdono l’accesso. Puoi condividere di nuovo quando vuoi.</p></section>",
    "faqs": [
     [
-     "Io e il mio partner possiamo registrare entrambi le poppate?",
-     "Sì. Invita il tuo partner nello stesso diario del bambino e ognuno di voi registra dal proprio iPhone."
-    ],
-    [
      "Chi posso invitare?",
-     "Le persone che ti aiutano a occuparti del tuo bambino, come un partner, un nonno, una tata o una babysitter."
+     "Le persone che ti aiutano a occuparti del bambino, come il partner, un nonno, una nonna o una tata."
     ],
     [
-     "La condivisione costa extra?",
-     "No. La condivisione con la famiglia è gratuita. Premium aggiunge un registro dettagliato delle attività che mostra chi ha registrato cosa."
+     "C’è un limite al numero di persone che posso aggiungere?",
+     "No. Puoi invitare tutti quelli che si occupano del tuo bambino."
     ],
     [
-     "Serve un iPhone a tutti?",
-     "Sì. Feed Flow è un'app per iPhone, e ogni persona registra attraverso il proprio iCloud."
+     "Tutte le persone che invito hanno lo stesso accesso?",
+     "Sì, all’inizio. Tutte possono modificare per 48 ore le poppate, il sonno e i pannolini che hanno registrato. Con Premium puoi far vedere a chi ti aiuta le poppate degli altri solo mentre ha il bambino con sé. Chi ha aggiunto il bambino può modificare tutto."
+    ],
+    [
+     "La condivisione costa di più?",
+     "No. La condivisione in famiglia è gratuita. Premium aggiunge un registro attività dettagliato che mostra chi ha registrato cosa."
     ]
    ],
    "related": {
@@ -2296,28 +2296,28 @@
    "slug": "it/report-del-bambino",
    "nav": "Report del bambino",
    "title": "Diario del neonato per il pediatra | Feed Flow!",
-   "description": "Crea un report del bambino con totali delle poppate, pannolini, sonno, curve di crescita, allergeni e reazioni. Privato nel tuo iCloud e pronto da condividere.",
+   "description": "Crea un report del bambino con poppate, pannolini, sonno, curve di crescita, allergeni e reazioni. Fa parte di Premium, e resta privato nel tuo iCloud.",
    "eyebrow": "Report del bambino",
-   "h1": "Un report del bambino per il pediatra, dal tuo diario.",
-   "intro": "Trasforma i dati di ogni giorno in un PDF chiaro per l'infermiera di puericultura, il pediatra o una consulenza con la consulente per l'allattamento. Alimentazione, pannolini, sonno, crescita e traguardi restano privati nel tuo iCloud finché non scegli di condividerli.",
+   "h1": "Un report del bambino per il pediatra, dal tuo diario",
+   "intro": "Porta al medico il quadro completo, in un unico PDF chiaro. Il report fa parte di Premium. Il tuo diario resta privato, sul tuo telefono e nel tuo iCloud, finché non scegli di condividerlo. Le opzioni di acquisto attuali e i prezzi del tuo Paese sono nell’App Store.",
    "alt": "Un vero Report del bambino di Feed Flow con i totali delle poppate, la crescita dalla nascita, le medie giornaliere e i percentili.",
-   "body": "\n<section id=\"inside\"><h2>Alimentazione, pannolini, sonno, crescita e traguardi in un solo PDF</h2><p>Un Report del bambino raccoglie in un unico documento calmo le informazioni che hai già registrato. Parti dal riepilogo del bambino, poi passa all'andamento dell'alimentazione e alla crescita, invece di mettere insieme screenshot e appunti prima di una visita.</p><ul><li>Totali di latte e poppate, medie giornaliere e periodo coperto.</li><li>Andamenti settimanali dell'alimentazione e quantità preparate, assunte e avanzate.</li><li>Pannolini bagnati e sporchi al giorno, e il sonno come pisolini e notti.</li><li>Cibi solidi, allergeni offerti e reazioni che hai registrato.</li><li>Peso, lunghezza e circonferenza cranica con i percentili di riferimento OMS.</li><li>Traguardi dello sviluppo con le date registrate.</li></ul><p>La pagina dettagliata sulla crescita spiega con parole semplici cosa significa un percentile e punta a seguire la curva del tuo bambino invece di inseguire un punteggio.</p></section>\n<section id=\"example\"><h2>Guarda un report di esempio</h2><p>Questi due report sono stati creati con il pulsante di condivisione dell'app a partire da bambini di esempio, non da famiglie reali. Aprine uno per vedere cosa riceve un professionista.</p><ul><li><a href=\"/examples/FeedFlow-Baby-Report-example-Theo.pdf\">Theo, 3 mesi, in inglese (PDF)</a></li><li><a href=\"/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf\">Maya, 6 mesi, in spagnolo (PDF)</a></li></ul></section>\n<section id=\"conversation\"><h2>Pensato per un confronto migliore con i professionisti</h2><p>Stampa il report, condividi il PDF o aprilo durante una visita. L'infermiera di puericultura vede l'andamento, il pediatra può guardare il quadro più ampio e una consulente IBCLC può parlare della storia dell'alimentazione con quantità e orari concreti. Per un bambino sotto le due settimane, i conteggi giornalieri di poppate e pannolini sono nella prima pagina, perché sono i numeri che si chiedono nelle prime visite.</p><p>Feed Flow non fa diagnosi dal report e non sostituisce una visita. Dà a te e al professionista che scegli un punto di partenza più chiaro.</p><a class=\"text-link\" href=\"/growth-development\">Scopri il monitoraggio della crescita OMS <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><br><a class=\"text-link\" href=\"/for-professionals\">Per i professionisti: come lo condividono le famiglie con te <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Privato nel tuo iCloud finché non decidi di condividere</h2><p>I dati del tuo bambino vivono sul tuo dispositivo e nel tuo iCloud, non su un server di Feed Flow. La condivisione con chi si occupa del bambino usa la tua configurazione privata di iCloud. Esportare o condividere un report è un'azione che fai tu, non qualcosa che accade in automatico.</p><p>Puoi anche scaricare gratuitamente i tuoi dati. Puoi eliminarli in qualsiasi momento. Il report è una vista del tuo diario, non un profilo pubblicitario a parte.</p><a class=\"text-link\" href=\"/privacy\">Leggi l'informativa sulla privacy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"access\"><h2>Ottieni il tuo Report del bambino</h2><p>Crei un Report del bambino nell'app a partire da poppate, pannolini, sonno, misure di crescita e traguardi che hai già registrato.</p><p>Registrare le poppate di ogni giorno resta gratis. Le opzioni di acquisto attuali e i prezzi per area geografica li trovi sull'App Store.</p><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Il mio bambino mangia abbastanza? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "<section><h2>Scegli cosa serve al medico</h2><p>Scegli alimentazione, salute, sonno, crescita, sviluppo o commenti, oppure includi tutto.</p></section><section><h2>Quello che hai segnato, in una sezione a parte</h2><p>Segna una registrazione e aggiungi un commento: la ritrovi quando sei dal medico.</p></section><section><h2>Stampalo o invialo</h2><p>Apri il PDF durante la visita, stampalo o invialo prima.</p></section><section><h2>Guarda un report di esempio</h2><p>Questi due report sono stati creati con il pulsante di condivisione dell’app a partire da bambini di esempio, non da famiglie reali.</p><ul><li><a href=\"/examples/FeedFlow-Baby-Report-example-Theo.pdf\">Theo, 3 mesi, in inglese (PDF)</a></li><li><a href=\"/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf\">Maya, 6 mesi, in spagnolo (PDF)</a></li></ul></section><section><h2>Portalo alla visita</h2><p>Un’infermiera, un pediatra o una consulente per l’allattamento può vedere le quantità, i minuti e le ore del giorno in cui mangia il bambino.</p><a class=\"text-link\" href=\"/privacy\">Leggi l’informativa sulla privacy <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
    "faqs": [
     [
      "Cosa include il Report del bambino?",
-     "Totali e andamento dell'alimentazione, pannolini bagnati e sporchi, sonno, solidi con allergeni e reazioni, curve di crescita e percentili OMS per peso, lunghezza e circonferenza cranica, e traguardi dello sviluppo tratti dai tuoi dati."
+     "Totali e andamento dell’alimentazione, estrazione, vitamina D, pannolini bagnati e sporchi, sonno, pappe con allergeni e reazioni, curve di crescita e percentili per peso, lunghezza e circonferenza cranica, traguardi dello sviluppo, giorni di malattia, medicinali, vaccini e tutto quello che hai segnato, con i tuoi commenti."
     ],
     [
-     "Posso condividere il report con il pediatra o la consulente IBCLC?",
-     "Sì. Puoi stampare o condividere il PDF prima o durante una visita. È un aiuto per la conversazione, non una diagnosi."
+     "Posso condividere il report con il pediatra o la consulente per l’allattamento?",
+     "Sì. Sei tu a scegliere chi lo riceve."
     ],
     [
      "Il report del mio bambino è salvato sui server di Feed Flow?",
-     "No. I dati del bambino restano sul tuo dispositivo e nel tuo iCloud. Sei tu a decidere quando esportare o condividere un report."
+     "No. Il diario è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino. Decidi tu quando esportare o condividere un report. Puoi scaricare i tuoi dati come file dalle Impostazioni, ed eliminarli in qualsiasi momento."
     ],
     [
      "Mi serve Premium completo per i report?",
-     "I report sono inclusi in Premium ed è disponibile anche un Reports Pass separato. L'App Store mostra opzioni e prezzi attuali."
+     "I report sono inclusi in Premium, ed è disponibile anche un Pass Report separato. L’App Store mostra opzioni e prezzi attuali."
     ]
    ],
    "related": {
@@ -2947,7 +2947,7 @@
    "title": "App tiralatte: diario del latte materno | Feed Flow!",
    "description": "App tiralatte per iPhone: cronometra ogni sessione, segna la quantità senza digitare, in totale o per lato, accanto a ogni poppata. Gratis da scaricare.",
    "h1": "Diario del tiralatte, fino all’ultimo ml",
-   "hero": "Avvia il timer, aggiungi la quantità e vedi quanto hai tirato accanto a quanto ha bevuto il bebè.",
+   "hero": "Avvia il timer, aggiungi la quantità e vedi quanto latte hai estratto accanto a quanto ne ha bevuto il bambino.",
    "crumb": "Tiralatte",
    "faq_h": "Domande sul diario del tiralatte",
    "article_h": "",
@@ -2971,18 +2971,18 @@
      "p": "Ogni sessione mostra la quantità, e sinistro e destro se li segni. Ora o lato sbagliato? Anche in seguito puoi toccare la sessione per modificarla o eliminarla."
     },
     {
-     "h": "I biberon di latte materno hanno il loro conto alla rovescia",
-     "p": "Il conto alla rovescia parte quando inizi il biberon nell’app e mostra quanto resta del tempo che hai impostato."
+     "h": "I biberon di latte estratto hanno il loro conto alla rovescia",
+     "p": "Il conto alla rovescia parte quando avvii il biberon nell’app e mostra quanto resta del tempo che hai impostato."
     }
    ],
    "faqs": [
     {
      "q": "Il tiralatte conta come una poppata?",
-     "a": "No. Viene registrato come estrazione, mai come poppata. La poppata è il biberon che il bebè beve."
+     "a": "No. Viene registrato come estrazione, mai come poppata. La poppata è il biberon che il bambino beve."
     },
     {
      "q": "Posso vedere il totale del giorno?",
-     "a": "Sì. Il Diario del giorno mostra quanto hai tirato e in quante sessioni, accanto a quanto ha bevuto il bebè."
+     "a": "Sì. Il Diario del giorno mostra quanto latte hai estratto e in quante sessioni, accanto a quanto ne ha bevuto il bambino."
     },
     {
      "q": "Posso vedere se un lato dà di più?",
@@ -2998,7 +2998,7 @@
     "/formula-feeding": "Biberon e latte artificiale",
     "/combo-feeding": "Allattamento misto"
    },
-   "family_alt": "Una madre con il suo bebè sorridente in braccio sul divano",
+   "family_alt": "Una madre con il suo bambino sorridente in braccio sul divano",
    "queries": [
     "app tiralatte",
     "diario tiralatte",
@@ -3008,11 +3008,11 @@
   },
   "newborn-tracker": {
    "slug": "it/neonato-poppate-pannolini-sonno",
-   "eyebrow": "Per chi aspetta un bebè e per i neogenitori",
+   "eyebrow": "Per chi aspetta un bambino e per i neogenitori",
    "title": "App per neonati: i primi giorni | Feed Flow!",
    "description": "App per neonati su iPhone. Preparala prima del parto e condividi la giornata in famiglia. Registrare poppate, sonno e pannolini è gratis.",
    "h1": "App per il neonato: poppate, pannolini e sonno",
-   "hero": "Ti stai preparando all’arrivo del bebè? Nelle prime settimane i giorni si confondono. Registra la poppata, il pannolino e il sonno, e non devi ricordare nulla.",
+   "hero": "Preparala mentre aspetti. Poi, quando le prime settimane si confondono l’una con l’altra, registra la poppata, il pannolino e il sonno, e non devi ricordare nulla.",
    "crumb": "Neonato",
    "faq_h": "Domande sull’app per neonati",
    "article_h": "Porta le prime settimane al pediatra",
@@ -3027,21 +3027,21 @@
     },
     {
      "caption": "Il tempo di sonno, contato in diretta",
-     "alt": "Sonno di notte: il tempo di sonno contato in diretta, la notte disegnata come un arco e i pulsanti Sveglio e Termina notte."
+     "alt": "Sonno di notte: il tempo di sonno contato in diretta, la notte disegnata come un arco e i pulsanti Si è svegliato e Termina notte."
     },
     {
-     "caption": "Entrambi i genitori e una nonna, sullo stesso bebè",
+     "caption": "Entrambi i genitori e una nonna, sullo stesso bambino",
      "alt": "La schermata Famiglia di Maya con tre persone: Alex e Anna come genitori, Ingrid come nonna con accesso Registra e vedi, le poppate registrate da Alex e Anna in settimana e un pulsante per invitare qualcun altro."
     }
    ],
    "benefits": [
     {
      "h": "Preparala prima del parto",
-     "p": "Scegli Non ancora nato e aggiungi la data presunta. La schermata iniziale fa il conto alla rovescia. Intanto puoi scegliere come pensi di alimentare il bebè, l’aspetto dell’app e invitare chi ti aiuterà. Si registra dopo la nascita."
+     "p": "Scegli Non ancora nato e aggiungi la data prevista del parto. La Home fa il conto alla rovescia. Intanto puoi scegliere come pensi di alimentare il bambino e l’aspetto dell’app, e invitare chi ti aiuterà. Si inizia a registrare quando nasce il bambino."
     },
     {
      "h": "Quando ha mangiato l’ultima volta?",
-     "p": "La schermata iniziale mostra l’ultimo pasto e quello che hai registrato oggi. Non devi ricordarlo."
+     "p": "La Home mostra l’ultimo pasto e quello che hai registrato oggi."
     },
     {
      "h": "Bagnato o sporco, un tocco",
@@ -3053,11 +3053,11 @@
     },
     {
      "h": "Quale lato, e per quanto",
-     "p": "Cronometra l’allattamento a sinistra, a destra o entrambi. Metti in pausa quando serve."
+     "p": "Cronometra l’allattamento a sinistra, a destra o da entrambi i lati. Metti in pausa quando serve."
     },
     {
      "h": "Pisolini e notti insieme",
-     "p": "Tocca Inizia la dormita quando il bebè si addormenta e scorri su Termina pisolino o Termina notte quando si alza. Puoi anche aggiungere un sonno dopo. La vista settimanale del sonno è parte di Premium."
+     "p": "Tocca Inizia la dormita quando il bambino si addormenta e scorri su Termina pisolino o Termina notte quando si alza. Puoi anche aggiungere un sonno dopo. La vista settimanale del sonno è parte di Premium."
     }
    ],
    "faqs": [
@@ -3074,7 +3074,7 @@
      "a": "Sì. Scegli le unità metriche nelle Impostazioni."
     },
     {
-     "q": "Mi dice se il bebè mangia abbastanza?",
+     "q": "Mi dice se il bambino mangia abbastanza?",
      "a": "No. Mette in ordine quello che registri. Per l’alimentazione chiedi al pediatra."
     }
    ],
@@ -3092,13 +3092,756 @@
    ],
    "article": {
     "h": "Un report dal tuo diario",
-    "html": "<p>Il report del bambino mette quello che hai registrato in un PDF da condividere, con poppate e pannolini in un unico posto. Il report completo fa parte di Premium.</p>",
+    "html": "<p>Il report del bambino mette quello che hai registrato in un PDF da condividere, con poppate e pannolini in un unico posto. Il report fa parte di Premium.</p>",
     "disclaimer": {
      "h": "Un registro, non un parere medico",
-     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicine e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
     }
    },
    "src": "2bda2a5964"
+  },
+  "nursing-tracker": {
+   "slug": "it/allattamento-estrazione-latte",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App allattamento al seno con timer | Feed Flow!",
+   "description": "App allattamento per iPhone: cronometra ogni poppata con un tocco, segna sinistra e destra se vuoi, e metti in pausa quando si ferma il bambino. Gratis da scaricare.",
+   "crumb": "App allattamento",
+   "h1": "App allattamento al seno con timer a un tocco",
+   "hero": "Quale lato, e per quanto. Avvia il timer con un tocco e vedi minuti e poppate in un’unica cronologia, insieme a sonno e pannolini.",
+   "faq_h": "Domande sull’app allattamento",
+   "family_alt": "Una madre con il suo bambino sorridente in braccio sul divano",
+   "heroes": [
+    {
+     "caption": "Quale lato, e per quanto",
+     "alt": "Timer di allattamento con un anello per lato: 06:32 a sinistra, 04:10 a destra, totale 10:42, e i pulsanti Pausa e Termina allattamento."
+    },
+    {
+     "caption": "In pausa quando fa una pausa il bambino",
+     "alt": "Una poppata in pausa nel timer: un anello a 10:00, l’ora della pausa e i pulsanti Riprendi e Termina allattamento."
+    },
+    {
+     "caption": "I minuti al giorno, a sinistra e a destra",
+     "alt": "La scheda dell’allattamento nelle analisi di Maya: 42 minuti al giorno in 3 poppate, le barre degli ultimi sette giorni divise tra sinistra e destra e, sotto, una griglia con l’ora di ogni poppata."
+    },
+    {
+     "caption": "I genitori e la nonna, sullo stesso bambino",
+     "alt": "La schermata Famiglia di Maya con tre persone: Alex e Anna come co-genitori, Ingrid come nonna con accesso Registra e vedi, le poppate registrate da Alex e Anna questa settimana e il pulsante Invita qualcun altro."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "I lati, solo se ti servono",
+     "p": "Sinistra e destra sono facoltative. Cronometra la poppata tutta insieme, oppure segna i lati e cambia con un tocco."
+    },
+    {
+     "h": "Conta solo il tempo della poppata",
+     "p": "Un ruttino, un pannolino, il campanello. Metti in pausa il timer e poi riprendi da dove eri. Il tempo di pausa non viene contato."
+    },
+    {
+     "h": "Minuti e poppate, già sommati",
+     "p": "Vedi il totale di ogni giorno, con sinistra e destra se segni i lati. Un grafico mostra a che ora è stata ogni poppata."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Misura quanto latte ha preso il bambino?",
+     "a": "No. Feed Flow cronometra la poppata e non misura mai il latte. Se un totale giornaliero di latte comprende l’allattamento al seno, per quella parte usa una quantità tipica per l’età del bambino e la segna come stima."
+    },
+    {
+     "q": "È gratis?",
+     "a": "Registrare poppate, sonno e pannolini è gratis. Ogni poppata conserva i lati, le pause e i totali del giorno. Le tue registrazioni restano aperte in ogni giorno. Le analisi sono gratuite almeno per gli ultimi sette giorni; i totali e i confronti più vecchi fanno parte di Premium."
+    },
+    {
+     "q": "Il mio partner può vedere le poppate?",
+     "a": "Sì. Invita il partner o la famiglia, e tutti registrate le poppate dello stesso bambino. È gratis. Il registro condiviso è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino, non sui nostri server, e noi non possiamo accedervi."
+    },
+    {
+     "q": "Posso registrare una poppata che ho dimenticato di cronometrare?",
+     "a": "Sì. Scegli Registrazione rapida nel menu di registrazione, poi indica quando è finita la poppata e quanto è durata."
+    }
+   ],
+   "related": {
+    "/pumping-tracker": "Diario del tiralatte",
+    "/formula-feeding": "Biberon e latte artificiale",
+    "/sleep-tracker": "Registro del sonno"
+   },
+   "queries": [
+    "app allattamento",
+    "timer allattamento",
+    "app allattamento al seno timer",
+    "registrare poppate destra sinistra",
+    "cronometro poppate neonato",
+    "diario allattamento",
+    "app poppate neonato"
+   ]
+  },
+  "formula-feeding": {
+   "slug": "it/alimentazione-latte-artificiale",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App biberon con timer del latte | Feed Flow!",
+   "description": "App biberon per iPhone con conto alla rovescia: vedi quanto tempo resta e quanto ha bevuto il bambino, e registra ogni biberon con una mano. Gratis da scaricare.",
+   "crumb": "Biberon e latte artificiale",
+   "h1": "App biberon con conto alla rovescia",
+   "hero": "Vedi quanto tempo resta a questo biberon. Il conto alla rovescia parte quando avvii il biberon nell’app, e intanto l’app tiene il conto di quanto ha bevuto il bambino. Quando il tempo che hai impostato finisce, la schermata te lo dice e con un tocco registri quanto ha bevuto.",
+   "article_h": "Altro sull’app biberon",
+   "faq_h": "Domande sull’app biberon",
+   "family_alt": "Una madre che dà il biberon al suo bambino",
+   "heroes": [
+    {
+     "caption": "Da quanto è iniziato il biberon, e quanto ha bevuto",
+     "alt": "App biberon su iPhone: un biberon in corso con l’anello del conto alla rovescia, l’ora di inizio e di fine, quanto ha bevuto il bambino e quanto resta, e i pulsanti Registra · conserva e Registra · termina."
+    },
+    {
+     "caption": "Trascina fino a dove è rimasto il latte, l’app fa il conto",
+     "alt": "Lo stesso biberon con la quantità bevuta e quella rimasta, un cursore da trascinare e i pulsanti Registra · conserva e Registra · termina."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Un conto alla rovescia da quando avvii il biberon",
+     "p": "L’anello mostra il tempo che resta e, sotto, quanto ha bevuto finora il bambino. Un biberon di latte estratto ha un tempo tutto suo."
+    },
+    {
+     "h": "Quando il tempo finisce, lo vedi",
+     "p": "L’anello arriva a 0:00 e un pulsante registra quanto ha bevuto finora. Se ha bevuto di più o di meno, prima cambia la quantità."
+    },
+    {
+     "h": "Trascina fino a dove è rimasto il latte",
+     "p": "Porta la linea del latte dove si trova nel biberon, e l’app calcola quanto ha bevuto il bambino."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quanto tempo mi dà, e posso cambiarlo?",
+     "a": "Un’ora per il latte artificiale preparato e due per il latte estratto, contate da quando avvii il biberon nell’app. I CDC degli Stati Uniti dicono di usare il latte artificiale entro 2 ore dalla preparazione ed entro 1 ora dall’inizio della poppata. Puoi cambiare entrambi i tempi nelle Impostazioni, sotto Finestra del biberon. L’app non può controllare il latte. Decidi tu, con l’etichetta e il pediatra."
+    },
+    {
+     "q": "Funziona in millilitri?",
+     "a": "Sì. Scegli millilitri oppure once nelle Impostazioni. Il cursore del biberon e i totali seguono la stessa unità."
+    },
+    {
+     "q": "Funziona anche con i biberon di latte estratto?",
+     "a": "Sì. Un biberon di latte estratto ha un conto alla rovescia tutto suo. Allattamento, estrazione e pappe sono nello stesso menu."
+    },
+    {
+     "q": "Si ricorda quale latte artificiale uso?",
+     "a": "Sì. Scegli il tuo latte con il pulsante Prodotto, e ogni biberon registrato conserva il latte che hai scelto."
+    },
+    {
+     "q": "Anche il mio partner può registrare i biberon?",
+     "a": "Sì. Invita il partner o la famiglia, e tutti registrate le poppate dello stesso bambino. È gratis. Il registro condiviso è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino, non sui nostri server, e noi non possiamo accedervi."
+    },
+    {
+     "q": "Il conto alla rovescia del biberon è gratis?",
+     "a": "Sì. Registrare un biberon e il conto alla rovescia sono gratis."
+    }
+   ],
+   "article": {
+    "h": "Biberon e conto alla rovescia",
+    "html": "<p>Registra quanto latte hai preparato e quanto ne ha bevuto il bambino, in ml.</p><p>Il conto alla rovescia è un promemoria, non un sensore.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Preparare e conservare il latte artificiale ARROW</a>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/guides/how-much-formula-by-age": "Quanto latte artificiale per età",
+    "/pumping-tracker": "Diario del tiralatte",
+    "/nursing-tracker": "App allattamento",
+    "/bottle-countdown": "Conto alla rovescia del biberon"
+   },
+   "queries": [
+    "app biberon",
+    "app latte artificiale",
+    "timer biberon",
+    "app per segnare i biberon",
+    "registro biberon neonato",
+    "quanto latte ha bevuto neonato app",
+    "app poppate neonato iPhone"
+   ],
+   "en_benefits": [
+    {
+     "h": "Quanto latte oggi",
+     "p": "Oggi mostra quanto latte ha preso finora il bambino. Dopo qualche giorno di registrazioni vedi anche quanto è solito prenderne a quest’ora."
+    }
+   ]
+  },
+  "solids-allergens": {
+   "slug": "it/solidi-e-allergeni",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App svezzamento: alimenti e allergeni | Feed Flow!",
+   "description": "App svezzamento per iPhone: registra ogni pasto, alimento per alimento, vedi quanti dei nove allergeni principali ha provato il bambino e annota le reazioni.",
+   "crumb": "Svezzamento e allergeni",
+   "h1": "App svezzamento per alimenti e allergeni, pasto per pasto",
+   "hero": "Registra il pasto, alimento per alimento. L’app conta quanti dei nove allergeni principali ha già provato il bambino e ti fa annotare una reazione quando la vedi. Ogni pasto sta accanto alle poppate.",
+   "article_h": "Altro sull’app svezzamento",
+   "faq_h": "Domande sull’app svezzamento",
+   "family_alt": "Una madre e un padre sdraiati accanto al loro bambino sorridente",
+   "heroes": [
+    {
+     "caption": "Registra il pasto, alimento per alimento",
+     "alt": "Uno spuntino in corso con il timer a 12:00, con mela, avocado, patata dolce e banana aggiunti, e quanto in totale: un assaggio, un po’, media o tanto, con media scelta."
+    },
+    {
+     "caption": "Ogni allergene, con la prima data. La griglia completa è in Premium",
+     "alt": "La scheda degli allergeni, 6 di 9 introdotti: latte, uovo, arachidi, soia, grano e sesamo, ognuno con la prima data e il numero di assaggi; frutta a guscio, pesce e crostacei non ancora provati, e il pulsante Registra una reazione."
+    },
+    {
+     "caption": "Cosa ha provato finora il bambino",
+     "alt": "Una mappa dei 18 alimenti che Maya ha provato, con il mirtillo come ultimo arrivato il 24 dicembre e gli allergeni segnati, e l’elenco dei più mangiati con banana, pera, fiocchi d’avena, avocado e patata dolce e le loro prime date."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Gli alimenti che non sono nell’elenco",
+     "p": "Scrivi il tuo alimento e viene salvato con il pasto. Un alimento scritto da te non conta per gli allergeni."
+    },
+    {
+     "h": "Ogni allergene, con la sua storia",
+     "p": "Il numero di allergeni provati è gratis. L’elenco di quali sono, con le prime date e gli assaggi, fa parte di Premium. Le reazioni che hai annotato si possono sempre vedere gratis."
+    },
+    {
+     "h": "Aggiungi le foto di una reazione",
+     "p": "Annota quando è iniziata la reazione e quando è passata, e aggiungi fino a cinque foto alla volta. Restano sul telefono che le ha scattate."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Quali allergeni segue?",
+     "a": "Latte, uovo, arachidi, frutta a guscio, soia, grano, pesce, crostacei e sesamo. Sedano, senape, lupino, molluschi e solfiti hanno un elenco a parte, Meno comuni."
+    },
+    {
+     "q": "Mi dice quando iniziare un alimento?",
+     "a": "No. Non c’è un piano né un calendario. Registra cosa ha mangiato il bambino e le eventuali reazioni. Prima viene il consiglio del pediatra."
+    },
+    {
+     "q": "Mi avvisa di una reazione?",
+     "a": "Solo in un caso. Se mentre registri scegli gonfiore o difficoltà a respirare, l’app mostra un avviso che ti dice di cercare subito assistenza medica. Negli altri casi registra cosa hai visto e quando, e non fa mai diagnosi. In caso di emergenza chiama il 112 o il tuo numero di emergenza locale."
+    },
+    {
+     "q": "Posso segnare quanto ha mangiato il bambino?",
+     "a": "Sì. Quando registri un pasto, scegli quanto in totale: un assaggio, un po’, media o tanto."
+    }
+   ],
+   "article": {
+    "h": "Una reazione, messa per iscritto",
+    "html": "<p>Dopo un alimento nuovo scrivi cosa hai visto, quando è comparso, quando è passato e a quale alimento stai pensando. Ogni nota conserva la sua ora, così l’ordine è chiaro quando ne parli con il pediatra.</p><p>Una reazione dopo un alimento non significa che sia stato l’alimento a causarla. Nello stesso giorno il bambino può avere anche un raffreddore, la pelle secca o un altro alimento nuovo. Feed Flow tiene il diario; a leggerlo è il pediatra.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Come tenere un diario delle reazioni agli allergeni ARROW</a>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/guides/allergen-reaction-diary": "Diario delle reazioni agli allergeni",
+    "/baby-health": "Salute del bambino",
+    "/nursing-tracker": "App allattamento"
+   },
+   "queries": [
+    "app svezzamento",
+    "app svezzamento registro alimenti",
+    "app allergeni neonato",
+    "diario svezzamento",
+    "registro alimenti nuovi bambino",
+    "nove allergeni principali bambino",
+    "introduzione allergeni uovo arachidi"
+   ],
+   "en_benefits": [
+    {
+     "h": "Cosa ha provato finora il bambino",
+     "p": "Ogni alimento che registri viene contato. Analisi mostra gratis gli alimenti almeno degli ultimi sette giorni; quelli più vecchi fanno parte di Premium."
+    }
+   ]
+  },
+  "sleep-tracker": {
+   "slug": "it/registro-del-sonno",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App sonno neonato: pisolini e notti | Feed Flow!",
+   "description": "App per il sonno del neonato su iPhone: tocca Inizia la dormita quando si addormenta, segna ogni risveglio e vedi pisolini e notti accanto alle poppate.",
+   "crumb": "Registro del sonno",
+   "h1": "App per il sonno del neonato, pisolini e notti",
+   "hero": "Scegli Sonno nel menu di registrazione e tocca Inizia la dormita quando il bambino si addormenta. La schermata mostra da quanto dorme, e pisolini e notti stanno accanto a ogni poppata.",
+   "article_h": "Altro sull’app per il sonno del neonato",
+   "faq_h": "Domande sull’app per il sonno del neonato",
+   "family_alt": "Un padre con il suo bambino in braccio accanto a una finestra",
+   "heroes": [
+    {
+     "caption": "Il tempo di sonno, contato in diretta",
+     "alt": "Il sonno di notte: tempo di sonno 1 h 32 min, contato dalle 19:58, la notte disegnata come un arco e i pulsanti Si è svegliato e Termina notte."
+    },
+    {
+     "caption": "Un risveglio non chiude la notte",
+     "alt": "La stessa notte dopo un risveglio: 5 h 37 min dormite stanotte, 1 risveglio, 2 h 25 min in questo tratto, l’arco della notte e i pulsanti Si è svegliato e Termina notte."
+    },
+    {
+     "caption": "Il sonno di oggi, il tratto più lungo e l’ultima notte",
+     "alt": "La schermata Oggi di Maya con il latte preso finora, 4 poppate in totale e la scheda Sonno: 15 h, 3 dormite oggi, un tratto più lungo di 12 h e l’ultima notte dalle 18:30 alle 6:30 su una barra del giorno."
+    },
+    {
+     "caption": "I genitori e la nonna, sullo stesso bambino",
+     "alt": "La schermata Famiglia di Maya con tre persone: Alex e Anna come co-genitori, Ingrid come nonna con accesso Registra e vedi, le poppate registrate da Alex e Anna questa settimana e il pulsante Invita qualcun altro."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Pisolini e notti, distinti",
+     "p": "Non devi segnare un sonno come pisolino. Feed Flow distingue i pisolini dalle notti in base all’ora."
+    },
+    {
+     "h": "Una notte con risvegli resta una notte",
+     "p": "Scorri su Si è svegliato quando il bambino si sveglia e su Di nuovo addormentato quando si riaddormenta, tutte le volte che serve. Scorri su Termina notte quando la notte è finita. Hai dimenticato di chiuderla? Puoi correggere l’ora dopo."
+    },
+    {
+     "h": "Il sonno di oggi, in numeri",
+     "p": "Oggi mostra le ore dormite, il tratto più lungo e l’ultima notte disegnata su una linea lungo la giornata."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Prevede i pisolini o le finestre di veglia?",
+     "a": "No. Il sonno in Feed Flow è un registro di ciò che è successo: quando ha dormito il bambino, per quanto e com’è andata la notte. Nessun orario da seguire e nessun piano del sonno."
+    },
+    {
+     "q": "Entrambi i genitori possono terminare un sonno?",
+     "a": "Sì. Con la condivisione in famiglia, l’altro genitore vede sul suo telefono il sonno in corso e può segnare un risveglio o terminare la notte."
+    },
+    {
+     "q": "Ho dimenticato di avviarlo. Posso aggiungerlo dopo?",
+     "a": "Sì. Aggiungi un sonno passato con l’ora di inizio e quella del risveglio. Tocca un sonno per modificarlo. Le persone che inviti possono modificare quelli che hanno registrato loro per 48 ore."
+    },
+    {
+     "q": "E se dimentico di terminare la notte?",
+     "a": "Se hai segnato l’ultimo risveglio, l’app chiude la notte in quel momento, quando sono passati 90 minuti e mai prima delle 6:00. Se non l’hai segnato, il sonno continua finché non lo termini tu."
+    },
+    {
+     "q": "Quanto indietro posso guardare?",
+     "a": "Le tue registrazioni restano aperte in ogni giorno. Le analisi sono gratuite almeno per gli ultimi sette giorni; i totali e i confronti più vecchi fanno parte di Premium. Anche la vista settimanale di notti e pisolini fa parte di Premium."
+    },
+    {
+     "q": "Posso vedere quanto ci mette il bambino ad addormentarsi?",
+     "a": "Sì. Di solito l’app conta da quando il bambino si addormenta. Per contare da quando lo metti giù, vai in Impostazioni, poi Sonno, e scegli Sessione. Poi segna Si è addormentato quando prende sonno."
+    }
+   ],
+   "article": {
+    "h": "Per terminare un sonno si scorre",
+    "html": "<p>Nell’app un sonno si termina scorrendo, così un tocco per sbaglio non può chiudere la notte. Nella schermata di blocco tocchi Termina e poi tocchi di nuovo per confermare.</p>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/diaper-tracker": "Registro dei pannolini",
+    "/nursing-tracker": "App allattamento",
+    "/baby-health": "Salute del bambino"
+   },
+   "queries": [
+    "app sonno neonato",
+    "registro sonno neonato",
+    "app pisolini neonato",
+    "tracciare sonno bambino",
+    "risvegli notturni neonato app",
+    "app nanna neonato",
+    "diario sonno e poppate"
+   ]
+  },
+  "diaper-tracker": {
+   "slug": "it/tracker-pannolini",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App pannolini: bagnato o sporco, un tocco | Feed Flow!",
+   "description": "App pannolini per iPhone: registra bagnato, sporco, entrambi o asciutto con un tocco, aggiungi colore, consistenza o una foto se vuoi, e vedi i conteggi della settimana.",
+   "crumb": "Registro dei pannolini",
+   "h1": "App pannolini: bagnato o sporco, un tocco",
+   "hero": "Tocca bagnato, sporco, entrambi o asciutto ed è salvato. Quando una cacca sembra diversa, tocca Più opzioni per aggiungere il colore, la consistenza o una foto.",
+   "article_h": "Altro sull’app pannolini",
+   "faq_h": "Domande sull’app pannolini",
+   "family_alt": "Un padre con il suo bambino in braccio accanto a una finestra",
+   "heroes": [
+    {
+     "caption": "Bagnato, sporco, entrambi o asciutto",
+     "alt": "Il foglio del pannolino aperto sopra Oggi con i pulsanti Bagnato, Sporco ed Entrambi, il pulsante Asciutto, la riga Un tocco lo salva adesso e la riga Più opzioni."
+    },
+    {
+     "caption": "Colore, consistenza e quantità, se vuoi",
+     "alt": "I dettagli di una cacca: i colori dal nero al chiaro o bianco, la consistenza da dura a liquida, la quantità da traccia a tanta, e Notato anche con muco, sangue, perdita e arrossamento."
+    },
+    {
+     "caption": "Una settimana di pannolini, a colpo d’occhio",
+     "alt": "La scheda Pannolini di Maya in Bambino, sezione Salute: oggi 4 bagnati e 1 sporco, negli ultimi 7 giorni 43 bagnati e 12 sporchi, e un grafico di 7 giorni con i pannolini bagnati e sporchi sopra una fila di colori della cacca."
+    },
+    {
+     "caption": "I genitori e la nonna, sullo stesso bambino",
+     "alt": "La schermata Famiglia di Maya con tre persone: Alex e Anna come co-genitori, Ingrid come nonna con accesso Registra e vedi, le poppate registrate da Alex e Anna questa settimana e il pulsante Invita qualcun altro."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Salvato appena tocchi",
+     "p": "Apri Pannolino e tocca quello che hai trovato. Se quando hai controllato il pannolino era asciutto, registra anche quello."
+    },
+    {
+     "h": "Colore e consistenza, quando li vuoi",
+     "p": "In Più opzioni trovi colore, consistenza, quantità, cos’altro hai notato e una foto. È tutto facoltativo."
+    },
+    {
+     "h": "La settimana a colpo d’occhio",
+     "p": "In Bambino, poi Salute, vedi quanti erano bagnati e quanti sporchi, oggi e negli ultimi 7 giorni. Il grafico giorno per giorno fa parte di Premium."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Cosa posso registrare oltre a bagnato e sporco?",
+     "a": "Colore e consistenza, quantità e le cose che hai notato, come un arrossamento o una perdita, con una foto o una nota. La foto resta sul telefono che l’ha scattata. Il resto della registrazione si sincronizza con tutte le persone con cui condividi il bambino."
+    },
+    {
+     "q": "Mi dice se c’è qualcosa che non va?",
+     "a": "No. Mostra le tue registrazioni e non giudica mai un pannolino. Per alcuni colori, o se segni del sangue, una breve frase suggerisce di farlo vedere al pediatra. La sua fonte, l’American Academy of Pediatrics, è a un tocco."
+    },
+    {
+     "q": "Anche il mio partner può registrare i pannolini?",
+     "a": "Sì. Con la condivisione in famiglia, un pannolino registrato su un telefono compare sull’altro."
+    },
+    {
+     "q": "Quanto indietro posso guardare?",
+     "a": "Le tue registrazioni restano aperte in ogni giorno. Le analisi sono gratuite almeno per gli ultimi sette giorni; i totali e i confronti più vecchi fanno parte di Premium. Anche il grafico giorno per giorno fa parte di Premium."
+    }
+   ],
+   "article": {
+    "h": "Dove vedi i pannolini",
+    "html": "<ul><li><strong>Oggi:</strong> quanti bagnati e quanti sporchi, e l’ora dell’ultimo cambio.</li><li><strong>Cronologia:</strong> ogni cambio della giornata, accanto a poppate e sonno.</li></ul>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/sleep-tracker": "Registro del sonno",
+    "/baby-health": "Salute del bambino",
+    "/nursing-tracker": "App allattamento"
+   },
+   "queries": [
+    "app pannolini neonato",
+    "registro pannolini",
+    "app per contare i pannolini",
+    "pannolini bagnati e sporchi app",
+    "colore cacca neonato app",
+    "diario pannolini iPhone",
+    "contatore cambio pannolino"
+   ]
+  },
+  "growth-development": {
+   "slug": "it/crescita-sviluppo",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App crescita neonato: peso e percentili | Feed Flow!",
+   "description": "Registra peso, lunghezza e circonferenza cranica e vedi il peso del bambino sulla curva di crescita. Segna i traguardi quando arrivano, anche con le foto.",
+   "crumb": "Crescita e sviluppo",
+   "h1": "App per la crescita del bambino, con i percentili",
+   "hero": "Ogni pesata sulla curva di crescita. L’app segna il peso, insieme a lunghezza e circonferenza cranica, e mostra dove si trova il peso sulla curva di crescita. Segna i traguardi quando arrivano.",
+   "article_h": "Altro sull’app per la crescita",
+   "faq_h": "Domande sull’app per la crescita",
+   "family_alt": "Una madre e un padre sdraiati accanto al loro bambino sorridente",
+   "heroes": [
+    {
+     "caption": "Ogni pesata sulla curva di crescita",
+     "alt": "La scheda del peso di Maya in Crescita: l’ultima pesata del 23 dicembre al 54º percentile, le pesate sulla fascia di crescita dal 3º al 97º percentile e una tabella con le ultime tre pesate."
+    },
+    {
+     "caption": "Aggiungi una pesata fatta a casa o in ambulatorio",
+     "alt": "Il foglio per registrare il peso: la data, la scelta tra A casa e Ambulatorio, uno spazio per il commento, Aggiungi etichette e un peso con l’ultima pesata subito sotto."
+    },
+    {
+     "caption": "Le prime volte, segnate con la data",
+     "alt": "La sezione Traguardi: Benvenuto al mondo, il primo attacco al seno o primo biberon e Recuperato il peso alla nascita, poi Segue un volto con lo sguardo e Primo sorriso sociale con una nota, ognuno segnato con la data e un pulsante per le foto."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Le pesate sulla curva di crescita",
+     "p": "Ogni pesata compare sulla fascia di crescita, con l’ultimo percentile accanto."
+    },
+    {
+     "h": "Registra nelle unità che usi",
+     "p": "Inserisci il peso, la lunghezza e la circonferenza cranica. Segna ogni misura come fatta a casa o in ambulatorio. Quando hai entrambe, puoi filtrare il grafico per l’una o per l’altra."
+    },
+    {
+     "h": "Le prime volte, conservate quando succedono",
+     "p": "Segna un traguardo quando arriva. Aggiungi i tuoi momenti, con una nota e le foto."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Il grafico della crescita è gratis?",
+     "a": "Sì. Il grafico del peso e l’ultimo percentile sono gratis. Lunghezza e circonferenza cranica sulla curva di crescita fanno parte di Premium."
+    },
+    {
+     "q": "Cosa significa un percentile?",
+     "a": "Confronta il bambino con il riferimento dell’OMS. Il 25º percentile significa che circa 25 bambini su 100 della stessa età e dello stesso sesso pesano meno. Descrive la crescita del bambino, non la giudica."
+    },
+    {
+     "q": "Il mio bambino è nato prematuro. L’app usa l’età corretta?",
+     "a": "Sì. Se il bambino è nato prima di 37 settimane, aggiungi la data prevista del parto e le curve usano l’età corretta fino a 24 mesi."
+    },
+    {
+     "q": "Posso portarlo dal pediatra?",
+     "a": "Sì. Il report mette alimentazione, crescita e traguardi in un unico PDF da portare alla visita o da inviare prima. Il report fa parte di Premium."
+    },
+    {
+     "q": "I traguardi si sincronizzano con il telefono del mio partner?",
+     "a": "No. Restano sul telefono in cui li aggiungi."
+    }
+   ],
+   "article": {
+    "h": "Una sola pesata dall’ambulatorio",
+    "html": "<p>Hai una sola misura presa a una visita? Il <a href=\"/tools/baby-growth-percentile-calculator\">calcolatore dei percentili di crescita (in inglese)</a> la colloca sulla curva di crescita, senza salvare né inviare nulla.</p><p>Feed Flow usa gli <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">standard di crescita infantile dell’OMS</a>. Il pediatra può usare un grafico diverso, e legge una misura insieme alla visita e alla storia del bambino.</p>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/guides/who-growth-percentiles": "I percentili di crescita spiegati",
+    "/baby-report": "Report del bambino",
+    "/baby-health": "Salute del bambino",
+    "/solids-allergens": "Svezzamento e allergeni"
+   },
+   "queries": [
+    "app crescita neonato",
+    "curva di crescita neonato app",
+    "percentili peso neonato OMS",
+    "app peso neonato",
+    "circonferenza cranica neonato percentili",
+    "traguardi sviluppo neonato app",
+    "registrare peso e lunghezza bambino"
+   ]
+  },
+  "baby-health": {
+   "slug": "it/salute-del-bambino",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App salute del bambino: cosa chiedere | Feed Flow!",
+   "description": "Segna qualsiasi cosa registri e ritrovala alla visita. Vaccini, medicinali, reazioni e giorni di malattia, con le date, in un’unica app per iPhone.",
+   "crumb": "Salute del bambino",
+   "h1": "App salute del bambino: segna cosa chiedere al pediatra",
+   "hero": "Segna qualsiasi cosa registri e riprendila quando vedi il pediatra. Vaccini, medicinali e reazioni stanno nella stessa cronologia di poppate, pannolini e sonno.",
+   "article_h": "Altro sull’app salute del bambino",
+   "faq_h": "Domande sull’app salute del bambino",
+   "family_alt": "Una madre e un padre sdraiati accanto al loro bambino sorridente",
+   "heroes": [
+    {
+     "caption": "Segna una registrazione, con una nota e un argomento",
+     "alt": "Il foglio del commento su un pannolino con la nota “Chiedere alla prossima visita.”, gli argomenti da Sintomo ad Altro, Aggiungi etichette e il segno attivato."
+    },
+    {
+     "caption": "Scorri una riga per segnarla o commentarla",
+     "alt": "L’elenco di Oggi di Maya sotto la scheda della vitamina D, con una sessione di estrazione aperta che mostra il pulsante per segnare e quello per commentare, poi le poppate di oggi con l’intervallo più lungo e quello medio, e le voci pannolino bagnato, pisolino e allattamento."
+    },
+    {
+     "caption": "Porta il report alla visita. Fa parte di Premium",
+     "alt": "Il Report del bambino di Maya, un’anteprima del PDF con il pulsante Condividi PDF: un report sull’alimentazione dalla nascita a oggi, da 7 a 9 poppate al giorno, e una tabella con allattamento, latte artificiale, latte estratto e pasti."
+    }
+   ],
+   "benefits": [
+    {
+     "h": "Ricorda cosa chiedere",
+     "p": "Un arrossamento, una notte corta, un pannolino strano. Scorri la riga per segnarla e aggiungi la tua domanda come commento. Ti aspetta finché non vuoi riprenderla."
+    },
+    {
+     "h": "Filtra per argomento",
+     "p": "Ogni segno può dire di cosa si tratta, per esempio Sintomo, Alimentazione, Sonno o Pannolino. Alla visita filtra l’elenco per argomento."
+    },
+    {
+     "h": "Ogni data, conservata per te",
+     "p": "I giorni di malattia sono elencati in Bambino, poi Salute. Vaccini, medicinali e reazioni compaiono anche nella cronologia, nel giorno in cui li hai registrati. Le date sono lì quando il medico le chiede."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Feed Flow dà consigli medici?",
+     "a": "No. Tiene un registro chiaro di quello che scrivi. Non fa mai diagnosi e non suggerisce mai la dose di un medicinale; prima viene l’indicazione del pediatra. Se sei in pensiero per il bambino adesso, chiama il pediatra oppure, in caso di emergenza, il 112 o il tuo numero di emergenza locale."
+    },
+    {
+     "q": "Dove trovo le cose che ho segnato?",
+     "a": "In un unico elenco, in Bambino e poi Salute, con una bandierina sulla registrazione stessa."
+    },
+    {
+     "q": "Posso mostrare al medico quello che ho segnato?",
+     "a": "Sì. Apri l’elenco alla visita, oppure condividi il report in PDF, dove le cose segnate hanno una sezione a parte. Il report fa parte di Premium."
+    },
+    {
+     "q": "Posso tenere traccia dei medicinali e dei vaccini del bambino?",
+     "a": "Sì. Un vaccino si salva con la data, e un medicinale con il nome, l’ora in cui l’hai dato e la tua nota. È un registro. Non ti ricorda le dosi né le date dei vaccini."
+    }
+   ],
+   "article": {
+    "h": "Vitamina D",
+    "html": "<p>Il monitoraggio della vitamina D è incluso in Premium ed è disattivato finché non lo attivi nelle Impostazioni. Poi puoi spuntare le gocce ogni giorno e ricevere un promemoria la sera se te ne dimentichi. Puoi disattivare il promemoria.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Scopri il monitoraggio della vitamina D ARROW</a>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/vitamin-d-tracker": "Registro della vitamina D",
+    "/solids-allergens": "Svezzamento e allergeni",
+    "/baby-report": "Report del bambino",
+    "/growth-development": "Crescita e sviluppo"
+   },
+   "queries": [
+    "app salute neonato",
+    "diario salute bambino",
+    "registro vaccini bambino",
+    "segnare medicinali neonato",
+    "cosa chiedere al pediatra app",
+    "diario sintomi neonato",
+    "app giorni di malattia bambino"
+   ]
+  },
+  "baby-report": {
+   "slug": "it/report-del-bambino",
+   "eyebrow": "Report del bambino",
+   "title": "Diario del neonato per il pediatra | Feed Flow!",
+   "description": "Crea un report del bambino con poppate, pannolini, sonno, curve di crescita, allergeni e reazioni. Fa parte di Premium, e resta privato nel tuo iCloud.",
+   "h1": "Un report del bambino per il pediatra, dal tuo diario",
+   "hero": "Porta al medico il quadro completo, in un unico PDF chiaro. Il report fa parte di Premium. Il tuo diario resta privato, sul tuo telefono e nel tuo iCloud, finché non scegli di condividerlo. Le opzioni di acquisto attuali e i prezzi del tuo Paese sono nell’App Store.",
+   "crumb": "Report del bambino",
+   "article_h": "Altro sul Report del bambino",
+   "faq_h": "Domande sul Report del bambino",
+   "family_alt": "",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Scegli cosa serve al medico",
+     "p": "Scegli alimentazione, salute, sonno, crescita, sviluppo o commenti, oppure includi tutto."
+    },
+    {
+     "h": "Quello che hai segnato, in una sezione a parte",
+     "p": "Segna una registrazione e aggiungi un commento: la ritrovi quando sei dal medico."
+    },
+    {
+     "h": "Stampalo o invialo",
+     "p": "Apri il PDF durante la visita, stampalo o invialo prima."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Cosa include il Report del bambino?",
+     "a": "Totali e andamento dell’alimentazione, estrazione, vitamina D, pannolini bagnati e sporchi, sonno, pappe con allergeni e reazioni, curve di crescita e percentili per peso, lunghezza e circonferenza cranica, traguardi dello sviluppo, giorni di malattia, medicinali, vaccini e tutto quello che hai segnato, con i tuoi commenti."
+    },
+    {
+     "q": "Posso condividere il report con il pediatra o la consulente per l’allattamento?",
+     "a": "Sì. Sei tu a scegliere chi lo riceve."
+    },
+    {
+     "q": "Il report del mio bambino è salvato sui server di Feed Flow?",
+     "a": "No. Il diario è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino. Decidi tu quando esportare o condividere un report. Puoi scaricare i tuoi dati come file dalle Impostazioni, ed eliminarli in qualsiasi momento."
+    },
+    {
+     "q": "Mi serve Premium completo per i report?",
+     "a": "I report sono inclusi in Premium, ed è disponibile anche un Pass Report separato. L’App Store mostra opzioni e prezzi attuali."
+    }
+   ],
+   "article": {
+    "h": "Portalo alla visita",
+    "html": "<p>Un’infermiera, un pediatra o una consulente per l’allattamento può vedere le quantità, i minuti e le ore del giorno in cui mangia il bambino.</p><a class=\"text-link\" href=\"/privacy\">Leggi l’informativa sulla privacy (in inglese) ARROW</a>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/growth-development": "Crescita e sviluppo",
+    "/baby-health": "Salute del bambino",
+    "/for-professionals": "Per i professionisti",
+    "/newborn-tracker": "App per neonati",
+    "/guides/what-to-bring-to-pediatrician-visit": "Cosa portare alla visita dal pediatra"
+   },
+   "queries": [
+    "report pdf neonato per il pediatra",
+    "report crescita e alimentazione bambino",
+    "esportare dati neonato in pdf",
+    "curve di crescita oms neonato report",
+    "app neonato condividere dati con il pediatra"
+   ]
+  },
+  "share-feeding-log": {
+   "slug": "it/condividere-diario-poppate",
+   "eyebrow": "Feed Flow! Diario del bambino",
+   "title": "App neonato da condividere in coppia | Feed Flow!",
+   "description": "Condividi un solo diario del bambino con il partner: poppate, sonno e pannolini. Ognuno registra dal suo iPhone. È gratis, senza limite di persone.",
+   "h1": "Un diario del bambino condiviso, per te e il tuo partner",
+   "hero": "Un bambino, un solo diario condiviso. Invita tutti quelli che si occupano del tuo bambino. Ognuno registra dal proprio iPhone con il proprio iCloud, così basta guardare invece di chiedere “ha mangiato?”. La condivisione è gratuita e non c’è limite al numero di persone.",
+   "crumb": "Diario condiviso",
+   "article_h": "Altro sulla condivisione",
+   "faq_h": "Domande sulla condivisione",
+   "family_alt": "",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "A ognuno il suo ruolo",
+     "p": "Dai a ognuno un ruolo, come co-genitore, nonno o nonna, o tata, così tutti sanno chi è chi. Tutte le persone che inviti possono registrare e vedere la giornata. Con Premium, chi ha aggiunto il bambino può far vedere a qualcuno le poppate degli altri solo mentre ha il bambino con sé. Non c’è nessuna password condivisa."
+    },
+    {
+     "h": "Passa il turno fino a stasera",
+     "p": "Scegli chi ha il bambino e per quanto tempo. Puoi scegliere chiunque tu abbia invitato e abbia già registrato una poppata. I promemoria delle poppate arrivano a quella persona mentre tu riposi."
+    },
+    {
+     "h": "Tutti vedono la stessa giornata",
+     "p": "Registrato su un telefono, c’è anche sugli altri, con l’ora. Il conto alla rovescia di un biberon resta sul telefono che l’ha avviato."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Chi posso invitare?",
+     "a": "Le persone che ti aiutano a occuparti del bambino, come il partner, un nonno, una nonna o una tata."
+    },
+    {
+     "q": "C’è un limite al numero di persone che posso aggiungere?",
+     "a": "No. Puoi invitare tutti quelli che si occupano del tuo bambino."
+    },
+    {
+     "q": "Tutte le persone che invito hanno lo stesso accesso?",
+     "a": "Sì, all’inizio. Tutte possono modificare per 48 ore le poppate, il sonno e i pannolini che hanno registrato. Con Premium puoi far vedere a chi ti aiuta le poppate degli altri solo mentre ha il bambino con sé. Chi ha aggiunto il bambino può modificare tutto."
+    },
+    {
+     "q": "La condivisione costa di più?",
+     "a": "No. La condivisione in famiglia è gratuita. Premium aggiunge un registro attività dettagliato che mostra chi ha registrato cosa."
+    },
+    {
+     "q": "Serve un iPhone a tutti?",
+     "a": "Sì. Feed Flow è fatta per iPhone e richiede iOS 18 o successivo. Ne serve uno a chiunque registri."
+    },
+    {
+     "q": "Ricevo un avviso quando il mio partner registra una poppata?",
+     "a": "Sì, se consenti le notifiche. L’avviso può arrivare un po’ dopo la poppata. Puoi attivare o disattivare gli avvisi in Famiglia, sotto Avvisi poppata."
+    },
+    {
+     "q": "Cosa non viene condiviso con le altre persone?",
+     "a": "I traguardi, le combinazioni salvate delle pappe, le foto di una registrazione e i commenti che segni come privati. Una poppata o una sessione di estrazione compare quando è finita."
+    },
+    {
+     "q": "Come smetto di condividere?",
+     "a": "Se hai aggiunto tu il bambino, apri Famiglia e tocca Smetti di condividere questo bambino. Tutte le persone che hai invitato perdono l’accesso. Puoi condividere di nuovo quando vuoi."
+    }
+   ],
+   "article": {
+    "h": "Come funziona la condivisione",
+    "html": "<p>Invita il partner o un’altra persona dalla scheda Famiglia. Appena accetta, è dentro.</p><ul><li><strong>Nessun limite di persone.</strong> Aggiungi tutti quelli che si occupano del bambino.</li><li><strong>Gratis.</strong> La condivisione in famiglia fa parte della registrazione gratuita.</li></ul><p>Il turno di notte, la mattina dalla nonna, la babysitter la sera in cui uscite: il telefono di tutti mostra già quando ha mangiato il bambino l’ultima volta, e quanto. Pappe e allergeni si condividono allo stesso modo.</p><p>Il diario del bambino è sui vostri telefoni e nell’iCloud di chi ha aggiunto il bambino. Decidi tu chi invitare.</p><p>Le poppate del tuo partner non compaiono? <a href=\"/help/sharing-sync\">Ecco come sistemare condivisione e sincronizzazione (in inglese)</a>.</p>",
+    "disclaimer": {
+     "h": "Un registro, non un parere medico",
+     "p": "Feed Flow non fa diagnosi, non consiglia dosi di medicinali e non sostituisce il pediatra, l’infermiera o la consulente in allattamento."
+    }
+   },
+   "related": {
+    "/combo-feeding": "Allattamento misto",
+    "/bottle-countdown": "Conto alla rovescia del biberon",
+    "/baby-report": "Report del bambino",
+    "/guides/share-baby-log-with-partner": "Come condividere il diario del bambino con il partner"
+   },
+   "queries": [
+    "app neonato condivisa con il partner",
+    "condividere diario poppate neonato",
+    "app poppate per due genitori",
+    "diario neonato condiviso nonni babysitter",
+    "app per registrare poppate in famiglia"
+   ]
   }
  },
  "landing_ui": {
@@ -3106,5 +3849,110 @@
   "illustrative": "Immagine illustrativa",
   "og_alt": "{h1}: schermate di Feed Flow su iPhone",
   "offer": "Gratis da scaricare. Registrare è gratis, per sempre. Nell’App Store ci sono acquisti facoltativi."
+ },
+ "home": {
+  "title": "Feed Flow: app neonato, poppate, sonno e pannolini",
+  "description": "App per il bambino su iPhone: alimentazione, sonno, pannolini, crescita e salute. Veloce da usare, facile da condividere con chi ti aiuta. Senza pubblicità.",
+  "eyebrow": "Alimentazione · Sonno · Pannolini · Crescita · Salute",
+  "h1": "L’app completa per il tuo bambino, che non è mai troppo",
+  "intro": "Registra ogni poppata, pisolino e pannolino in un unico posto. Segui il tuo bambino sulle curve di crescita. Tieni accanto allergeni, giorni di malattia, medicinali e vaccini. Con Premium, porta tutto alla visita in un unico report. Registrare poppate, sonno e pannolini è gratis, e il diario del bambino resta nel tuo iCloud.",
+  "s1h": "Poppate, biberon e pappe",
+  "s1p": "Alimentazione, sonno, pannolini, medicinali, vaccini e reazioni stanno nella stessa cronologia, e la crescita ha la sua scheda. Usa le parti che ti servono e lascia stare il resto.",
+  "li": [
+   [
+    "Allattamento",
+    "avvia il timer con un tocco e mettilo in pausa quando si ferma il bambino. Segna sinistra e destra se vuoi. <a href=\"/it/allattamento-estrazione-latte\">Altro sull’allattamento</a>."
+   ],
+   [
+    "Estrazione",
+    "trascina il biberon o tocca per aggiungere la quantità. L’estrazione non conta mai come poppata. Conta il biberon che il bambino beve. <a href=\"/it/tracker-tiralatte\">Altro sull’estrazione</a>."
+   ],
+   [
+    "Prossima poppata",
+    "FlowCast impara il ritmo del tuo bambino da ogni poppata che registri, biberon, seno o pappe. L’ora della prossima poppata è gratis nella schermata Oggi quando registri i biberon. Vederla accanto alla foto del bambino in Home, e il resto della giornata, fanno parte di Premium. Se allatti solo al seno, anche la scheda FlowCast fa parte di Premium. <a href=\"/it/flowcast\">Altro su FlowCast</a>."
+   ],
+   [
+    "Come si registra",
+    "scegli cosa registrare, riempi il biberon, porta il livello del latte a quello che resta e tocca Registra · termina. Poi vedi tutta la giornata in un’unica cronologia."
+   ]
+  ],
+  "s1p2": "Un bambino in arrivo? <a href=\"/it/neonato-poppate-pannolini-sonno\">Scopri l’app per neonati</a>.",
+  "s2h": "Vedi quanto tempo resta al biberon",
+  "s2p": "Avvia un biberon e parte un conto alla rovescia, nell’app e sulla schermata di blocco. Trascina fino a dove è rimasto il latte, e l’app calcola quanto ha bevuto il bambino. All’inizio è un’ora per il latte artificiale e due ore per il latte materno estratto, e puoi cambiare entrambi i tempi nelle Impostazioni. <a href=\"/it/alimentazione-latte-artificiale\">Altro sul latte artificiale</a>.",
+  "s3h": "Condividi la giornata",
+  "s3p": "Invita le persone che ti aiutano. Dai a ognuno un ruolo, come co-genitore, nonno o nonna, o tata, così tutti sanno chi è chi. Tutte le persone che inviti possono registrare e vedere la giornata. Ognuno usa il proprio iPhone. La condivisione è gratuita. <a href=\"/it/condividere-diario-poppate\">Altro sulla condivisione</a>.",
+  "complete": [
+   "Tutto sul tuo bambino, in un unico posto",
+   "Ogni parte ha la sua pagina, con le schermate dell’app.",
+   [
+    [
+     "Sonno",
+     "tocca Inizia la dormita quando il bambino si addormenta e scorri su Termina pisolino o Termina notte quando si alza. Una notte con risvegli resta un solo sonno. <a href=\"/it/registro-del-sonno\">Altro sul sonno</a>."
+    ],
+    [
+     "Pannolini",
+     "registra un pannolino con un tocco, bagnato, sporco o entrambi, e vedi oggi e gli ultimi 7 giorni. <a href=\"/it/tracker-pannolini\">Altro sui pannolini</a>."
+    ],
+    [
+     "Crescita e sviluppo",
+     "aggiungi un peso, una lunghezza o una circonferenza cranica. La curva del peso è gratis; le curve di lunghezza e circonferenza cranica fanno parte di Premium. Conserva il primo sorriso e i primi passi, con le foto. <a href=\"/it/crescita-sviluppo\">Altro sulla crescita</a>."
+    ],
+    [
+     "Svezzamento e allergeni",
+     "aggiungi gli alimenti a un pasto, e Feed Flow conta quanti dei nove allergeni principali ha provato il bambino. Registrare alimenti e reazioni è gratis. L’elenco di quali sono, con le prime date e gli assaggi, fa parte di Premium. <a href=\"/it/solidi-e-allergeni\">Altro su svezzamento e allergeni</a>."
+    ],
+    [
+     "Malattia, sintomi, reazioni, medicinali e vaccini",
+     "registrali quando succedono. Scegli i sintomi che vedi e aggiungi una nota: ogni voce conserva la sua data per la prossima visita. Segna quello che vuoi chiedere, e alla visita lo ritrovi in un unico elenco. <a href=\"/it/salute-del-bambino\">Altro sulla salute</a>."
+    ],
+    [
+     "Vitamina D, con Premium",
+     "un tocco segna le gocce come date per oggi. <a href=\"/it/tracker-vitamina-d\">Altro sulla vitamina D</a>."
+    ],
+    [
+     "Il report, con Premium",
+     "alimentazione, sonno, pannolini, crescita, salute e i tuoi commenti in un unico report. Condividilo prima della visita o portalo con te. <a href=\"/it/report-del-bambino\">Altro sul Report del bambino</a>."
+    ],
+    [
+     "Quattro temi",
+     "Ocean, Forest, Aurora Sky e Midnight. Scegli quello adatto alle tue notti."
+    ]
+   ],
+   "Feed Flow è giocosa in superficie e accurata sotto. Ogni poppata, pisolino, alimento, pannolino, misura e voce sulla salute conserva la sua ora reale, così tutta la storia si può leggere insieme. Conta soprattutto alla visita: il report è fatto per essere dato a un pediatra, a un’infermiera o a un dietista.",
+   "Feed Flow registra, mostra e confronta con riferimenti pubblicati, come gli standard di crescita dell’OMS. Non fa diagnosi e non dà consigli medici."
+  ],
+  "s4p": "Registrare poppate, sonno e pannolini, il conto alla rovescia del biberon e la condivisione in famiglia sono gratis e senza pubblicità. Premium aggiunge:",
+  "li4": [
+   [
+    "FlowCast",
+    "il resto della giornata che ti aspetta, dal ritmo del tuo bambino. Un aiuto per organizzarti, non un orario."
+   ],
+   [
+    "Lunghezza e circonferenza cranica",
+    "ogni misura sulla curva di crescita, con i valori di riferimento."
+   ],
+   [
+    "Report del bambino",
+    "un PDF con alimentazione, pannolini, sonno, crescita e salute da mostrare al pediatra."
+   ],
+   [
+    "Allergeni e vitamina D",
+    "l’elenco degli allergeni provati, con le prime date, e le gocce di vitamina D giorno per giorno."
+   ]
+  ],
+  "ui": {
+   "related_info": "Informazioni correlate",
+   "breadcrumb": "Percorso di navigazione",
+   "nav_label": "Navigazione principale",
+   "mobile_label": "Menu mobile",
+   "theme_dark": "Usa il tema scuro",
+   "theme_light": "Usa il tema chiaro",
+   "menu_close": "Chiudi il menu",
+   "meta": "Registrare poppate, sonno e pannolini è gratis · Il diario del bambino resta nel tuo iCloud",
+   "lead": "Un diario tranquillo per alimentazione, sonno, pannolini, crescita e salute.",
+   "tiers": "Scarica Feed Flow e inizia a registrare oggi.",
+   "aside2p": "Feed Flow! serve a tenere un registro, non è un dispositivo medico. Non diagnostica reazioni, non consiglia dosi di medicinali e non sostituisce il parere del pediatra, dell’infermiera o della consulente per l’allattamento.",
+   "blurb": "Feed Flow! è l’app completa per il tuo bambino su iPhone, creata in Norvegia da Zeolite. Alimentazione, sonno, pannolini, crescita e salute in un’app tranquilla, con la privacy al primo posto."
+  }
  }
 }
