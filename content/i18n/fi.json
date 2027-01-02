@@ -555,7 +555,7 @@
     ],
     [
      "Voiko imetysohjaaja käyttää historiaa kanssani?",
-     "Kyllä. Voit jakaa omat kirjauksesi tai raportin vastaanotolla. Tieto on keskustelun apu, ei kliininen arvio."
+     "Kyllä. Voit jakaa vastaanotolla omat kirjauksesi tai Premiumilla raportin. Tieto on keskustelun apu, ei kliininen arvio."
     ],
     [
      "Voinko keskeyttää imetyksen tai pumppauksen ajastimen?",
@@ -584,12 +584,12 @@
    "slug": "fi/kasvu-ja-kehitys",
    "nav": "Kasvu ja kehitys",
    "title": "Vauvan kasvuseuranta ja kasvukäyrä | Feed Flow!",
-   "description": "Seuraa vauvan painoa, pituutta ja päänympärystä kasvukäyrillä. Katso persentiilit, seuraa merkkipaaluja ja jaa selkeä vauvaraportti.",
+   "description": "Seuraa vauvan painoa, pituutta ja päänympärystä WHO:n kasvukäyrillä. Katso persentiilit, seuraa merkkipaaluja ja jaa selkeä vauvaraportti.",
    "eyebrow": "Kasvu ja kehitys",
    "h1": "Muuta paino, pituus ja päänympärys tarinaksi, jota voit seurata.",
-   "intro": "Katso vauvasi mittaukset kasvukäyrillä, seuraa kehitystä ajan mittaan ja tallenna merkkipaalut päivämäärineen ja kuvineen. Ne pysyvät puhelimessasi.",
+   "intro": "Katso vauvasi mittaukset WHO:n kasvukäyrillä, seuraa kehitystä ajan mittaan ja tallenna merkkipaalut päivämäärineen ja kuvineen. Ne pysyvät puhelimessasi.",
    "alt": "Oikea Feed Flow'n raportti, jossa paino on 49. persentiilillä ja pituus 50. persentiilillä.",
-   "body": "\n<section id=\"weight\"><h2>Vauvan painonseuranta ja persentiilit</h2><p>Pelkkää painomittausta on vaikea tulkita. Feed Flow asettaa painon WHO:n kasvukäyrälle iän ja sukupuolen mukaan ja näyttää persentiilin sekä vauvasi kirjattujen mittausten muodostaman kuvion. Kirjaa paino, pituus ja päänympärys ja katso ne WHO:n vaihtelualueella, persentiili näkyvissä. Painokäyrä on ilmainen. Pituus ja päänympärys kasvukäyrällä kuuluvat Premiumiin.</p><p>Yllä oleva esimerkki on sovelluksen aito raportti, jossa <strong>7,4 kg:n paino on 49. persentiilillä</strong> ja <strong>66,3 cm:n pituus 50. persentiilillä</strong>. Persentiili on vertailukohta, ei arvosana. Suurempi luku ei tarkoita parempaa vauvaa, eikä yksittäinen mittaus osoita kasvuongelmaa.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Ymmärrä vauvan kasvupersentiilit <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Pituus ja päänympärys kuuluvat samaan kirjaukseen</h2><p>Seuraa painoa, pituutta ja päänympärystä yhdessä sen sijaan, että pitäisit erillisiä muistiinpanoja jokaisesta neuvolakäynnistä. Feed Flow näyttää mittaukset kasvukäyrillä ja pitää ne lapsesi laajemman kehityshistorian vieressä.</p><ul><li><strong>Paino iän mukaan:</strong> seuraa kirjattua painokuviota ja persentiiliä.</li><li><strong>Pituus:</strong> pidä kasvumittaukset yhdessä ajan mittaan.</li><li><strong>Päänympärys:</strong> säilytä toinen tärkeä käyntimittaus samassa paikassa.</li><li><strong>Kasvukäyrät:</strong> tutki pidempää historiaa ja suuntauksia päivittäisen kirjaamisen lisäksi.</li></ul><p>Maailman terveysjärjestö WHO julkaisee taustalla olevat <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO:n lasten kasvustandardit</a>. Terveydenhuollon ammattilaisesi voi käyttää toista kansallista kasvukäyrää tai tulkita mittauksia tutkimuksen ja esitietojen rinnalla.</p></section>\n<section id=\"development\"><h2>Kehitys on muutakin kuin kasvukäyrä</h2><p>Kirjaa kehityksen merkkipaalut päivämäärineen, muistiinpanoineen ja kuvineen. Pidä nämä hetket syöttö- ja terveyskirjausten vieressä, jotta käynnin tarina ei ala ja pääty painoon.</p><p>Feed Flow ei seulo kehityshäiriöitä eikä kerro, onko merkkipaalu myöhässä. Se auttaa muistamaan, mitä tapahtui, ja viemään kysymykset terveydenhoitajalle tai lastenlääkärille.</p></section>\n<section id=\"report\"><h2>Raportti valmiina seuraavaa keskustelua varten</h2><p>Vauvaraportti muuttaa itse kirjaamasi tiedot selkeäksi PDF:ksi, jonka voi tulostaa tai jakaa ennen käyntiä.</p><p>Käytä raporttia kehityksen läpikäymiseen, älä itsediagnoosiin. Mittaustekniikalla, ajoituksella, ennenaikaisuudella, terveyshistorialla ja kliinisellä tutkimuksella on kaikilla merkitystä.</p><div class=\"note\"><strong>Milloin kysyä neuvoa</strong><p>Ota yhteyttä lastenlääkäriin tai paikalliseen lastenneuvolaan, jos olet huolissasi syömisestä, kasvusta, nesteytyksestä, kehityksestä tai lapsesi tavallisessa rytmissä tapahtuvasta muutoksesta. Älä jää odottamaan, että sovellus kehottaa hakemaan apua.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Syökö vauvani tarpeeksi? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"weight\"><h2>Vauvan painonseuranta ja persentiilit</h2><p>Pelkkää painomittausta on vaikea tulkita. Feed Flow asettaa painon WHO:n kasvukäyrälle iän ja sukupuolen mukaan ja näyttää persentiilin sekä vauvasi kirjattujen mittausten muodostaman kuvion. Kirjaa paino, pituus ja päänympärys ja katso ne WHO:n vaihtelualueella, persentiili näkyvissä. Painokäyrä on ilmainen. Pituus ja päänympärys kasvukäyrällä kuuluvat Premiumiin.</p><p>Yllä oleva esimerkki on sovelluksen aito raportti, jossa <strong>7,4 kg:n paino on 49. persentiilillä</strong> ja <strong>66,3 cm:n pituus 50. persentiilillä</strong>. Persentiili on vertailukohta, ei arvosana. Suurempi luku ei tarkoita parempaa vauvaa, eikä yksittäinen mittaus osoita kasvuongelmaa.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Ymmärrä vauvan kasvupersentiilit <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Pituus ja päänympärys kuuluvat samaan kirjaukseen</h2><p>Seuraa painoa, pituutta ja päänympärystä yhdessä sen sijaan, että pitäisit erillisiä muistiinpanoja jokaisesta neuvolakäynnistä. Feed Flow näyttää mittaukset kasvukäyrillä ja pitää ne lapsesi laajemman kehityshistorian vieressä.</p><ul><li><strong>Paino iän mukaan:</strong> seuraa kirjattua painokuviota ja persentiiliä.</li><li><strong>Pituus:</strong> pidä kasvumittaukset yhdessä ajan mittaan.</li><li><strong>Päänympärys:</strong> säilytä toinen tärkeä käyntimittaus samassa paikassa.</li><li><strong>Kasvukäyrät:</strong> tutki pidempää historiaa ja suuntauksia päivittäisen kirjaamisen lisäksi.</li></ul><p>Maailman terveysjärjestö WHO julkaisee taustalla olevat <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO:n lasten kasvustandardit</a>. Terveydenhuollon ammattilaisesi voi käyttää toista kansallista kasvukäyrää tai tulkita mittauksia tutkimuksen ja esitietojen rinnalla.</p></section>\n<section id=\"development\"><h2>Kehitys on muutakin kuin kasvukäyrä</h2><p>Kirjaa kehityksen merkkipaalut päivämäärineen, muistiinpanoineen ja kuvineen. Pidä nämä hetket syöttö- ja terveyskirjausten vieressä, jotta käynnin tarina ei ala ja pääty painoon.</p><p>Feed Flow ei seulo kehityshäiriöitä eikä kerro, onko merkkipaalu myöhässä. Se auttaa muistamaan, mitä tapahtui, ja viemään kysymykset terveydenhoitajalle tai lastenlääkärille.</p></section>\n<section id=\"report\"><h2>Raportti valmiina seuraavaa keskustelua varten</h2><p>Vauvaraportti muuttaa itse kirjaamasi tiedot selkeäksi PDF:ksi, jonka voi tulostaa tai jakaa ennen käyntiä. Raportti kuuluu Premiumiin.</p><p>Käytä raporttia kehityksen läpikäymiseen, älä itsediagnoosiin. Mittaustekniikalla, ajoituksella, ennenaikaisuudella, terveyshistorialla ja kliinisellä tutkimuksella on kaikilla merkitystä.</p><div class=\"note\"><strong>Milloin kysyä neuvoa</strong><p>Ota yhteyttä lastenlääkäriin tai paikalliseen lastenneuvolaan, jos olet huolissasi syömisestä, kasvusta, nesteytyksestä, kehityksestä tai lapsesi tavallisessa rytmissä tapahtuvasta muutoksesta. Älä jää odottamaan, että sovellus kehottaa hakemaan apua.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Syökö vauvani tarpeeksi? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Käyttääkö Feed Flow WHO:n vauvojen kasvukäyriä?",
@@ -631,7 +631,7 @@
    "h1": "Selkeä ruokatarina, vaikka reaktio tulisi myöhemmin.",
    "intro": "Kirjaa ateriat ja allergeenien aloitukset niiden tapahtuessa. Lisää havaittu reaktio minuuttien, tuntien tai päivien kuluttua menettämättä alkuperäistä ruokaa ja ajoitusta.",
    "alt": "Feed Flow'n oikea allergeenimatka, jossa kuusi yhdeksästä pääallergeenista on aloitettu ja kananmunassa on lievä merkintä.",
-   "body": "\n<section id=\"solids\"><h2>Pidä kiinteät samassa päiväkuvassa</h2><p>Siirtyminen kiinteisiin tuo mukanaan raaka-aineita, aterioita, mieltymyksiä ja uusia kysymyksiä. Feed Flow pitää kiinteät maitosyöttöjen rinnalla, jolloin näet päivän kokonaisuutena etkä pidä ruoalle erillistä vihkoa.</p><p>Kirjauksen avulla muistat, mitä tarjottiin ja milloin, mitkä allergeenit ovat tulleet mukaan ja mitä havaitsit jälkeenpäin. Se on ruoka- ja terveyshistoria, ei ruokalista, jota vauvan pitäisi noudattaa.</p></section>\n<section id=\"allergens\"><h2>Seuraa yhdeksän pääallergeenin matkaa</h2><p>Allergeenimatka näyttää yhdellä silmäyksellä, mitkä yhdeksästä pääallergeeniryhmästä olet jo aloittanut. Kokeiltujen allergeenien määrä on ilmainen. Luettelo siitä, mitkä ne ovat, ensimmäisine päivämäärineen ja maisteluineen kuuluu Premiumiin. Kirjaamasi reaktiot näet aina ilmaiseksi. Allergeenirengas näyttää, kuinka monta yhdeksästä olet kokeillut. Jokainen allergeeni avautuu aterioineen, viimeisimpine kokeiluineen ja reaktiomerkintöineen, joten viime viikolla kokeiltu ruoka ei katoa päivittäiseen syöttölistaan.</p><ul><li>Pidä kananmuna-, maapähkinä-, puupähkinä-, lehmänmaito-, soija-, vehnä-, kala-, äyriäis- ja seesamikirjaukset yhdessä.</li><li>Näe, mitä ruokia on kokeiltu ja mitä ei.</li><li>Lisää reaktiomerkintä ja omat havaintomuistiinpanosi.</li><li>Vie ruoka- ja reaktioaikajana pätevälle terveydenhuollon ammattilaiselle.</li></ul><p>Feed Flow ei kerro, milloin allergeeni tulisi aloittaa tai onko ruoka turvallista lapsellesi. Noudata paikallisia ohjeita ja yksilöllisiä neuvoja, erityisesti jos vauvallasi on atooppinen ihottuma, olemassa oleva allergia tai aiempi reaktio.</p></section>\n<section id=\"later-reaction\"><h2>Esimerkki: kananmuna eilen, reaktiomuistiinpano tänään</h2><div class=\"data-example\"><span class=\"example-label\">Esimerkki, ei diagnoosi</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Eilen · 12:10</time><strong>Kananmuna kirjataan lounaan yhteyteen</strong><p>Ruoka ja aika säilyvät allergeenimatkalla.</p></div><div class=\"health-event\"><time>Tänään · 08:40</time><strong>Reaktiomuistiinpano lisätään</strong><p>Kirjaat, mitä havaitsit ja milloin se ilmaantui. Myöhempi muistiinpano pysyy yhteydessä ruokahistoriaan.</p></div></div></div><p>Pelkkä ajallinen yhteys ei todista, että ruoka aiheutti oireen. Muut ruoat, sairaus, ihoärsytys ja monet arkiset tekijät voivat mennä päällekkäin. Selkeä päiväkirja auttaa ammattilaista arvioimaan tilannetta, mutta ei korvaa arviota.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Näin pidät allergiareaktiopäiväkirjaa <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Tiedä, milloin päiväkirja ei ole seuraava askel</h2><p>Jos oireet ovat vakavia, pahenevat nopeasti tai liittyvät hengitykseen, hakeudu päivystykseen äläkä pysähdy kirjaamaan. Jos oireet jatkuvat tai huolestuttavat, ota yhteys lastenlääkäriin tai paikalliseen terveydenhuoltoon.</p><p>Näyttöön perustuvia kliinisiä lähteitä ruoka-allergiasta löydät <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">yhdysvaltalaisen National Institute of Allergy and Infectious Diseasesin ohjeista</a>. Perheille tarkoitetut ohjeet vaihtelevat maittain ja yksilöllisen tilanteen mukaan.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Milloin ja miten kiinteät aloitetaan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Milloin maapähkinä, kananmuna ja muut allergeenit aloitetaan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Milloin vauva voi juoda vettä <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"solids\"><h2>Pidä kiinteät mukana päivän kokonaiskuvassa</h2><p>Siirtyminen kiinteisiin tuo mukanaan raaka-aineita, aterioita, mieltymyksiä ja uusia kysymyksiä. Feed Flow pitää kiinteät maitosyöttöjen rinnalla, jolloin näet päivän kokonaisuutena etkä pidä ruoalle erillistä vihkoa.</p><p>Kirjauksen avulla muistat, mitä tarjottiin ja milloin, mitkä allergeenit ovat tulleet mukaan ja mitä havaitsit jälkeenpäin. Se on ruoka- ja terveyshistoria, ei ruokalista, jota vauvan pitäisi noudattaa.</p></section>\n<section id=\"allergens\"><h2>Seuraa yhdeksän pääallergeenin matkaa</h2><p>Allergeenimatka näyttää yhdellä silmäyksellä, mitkä yhdeksästä pääallergeeniryhmästä olet jo aloittanut. Kokeiltujen allergeenien määrä on ilmainen. Luettelo siitä, mitkä ne ovat, ensimmäisine päivämäärineen ja maisteluineen kuuluu Premiumiin. Kirjaamasi reaktiot näet aina ilmaiseksi. Allergeenirengas näyttää, kuinka monta yhdeksästä olet kokeillut. Jokainen allergeeni avautuu aterioineen, viimeisimpine kokeiluineen ja reaktiomerkintöineen, joten viime viikolla kokeiltu ruoka ei katoa päivittäiseen syöttölistaan.</p><ul><li>Pidä kananmuna-, maapähkinä-, puupähkinä-, lehmänmaito-, soija-, vehnä-, kala-, äyriäis- ja seesamikirjaukset yhdessä.</li><li>Näe, mitä ruokia on kokeiltu ja mitä ei.</li><li>Lisää reaktiomerkintä ja omat havaintomuistiinpanosi.</li><li>Vie ruoka- ja reaktioaikajana pätevälle terveydenhuollon ammattilaiselle.</li></ul><p>Feed Flow ei kerro, milloin allergeeni tulisi aloittaa tai onko ruoka turvallista lapsellesi. Noudata paikallisia ohjeita ja yksilöllisiä neuvoja, erityisesti jos vauvallasi on atooppinen ihottuma, olemassa oleva allergia tai aiempi reaktio.</p></section>\n<section id=\"later-reaction\"><h2>Esimerkki: kananmuna eilen, reaktiomuistiinpano tänään</h2><div class=\"data-example\"><span class=\"example-label\">Esimerkki, ei diagnoosi</span><div class=\"health-timeline\"><div class=\"health-event\"><time>Eilen · 12:10</time><strong>Kananmuna kirjataan lounaan yhteyteen</strong><p>Ruoka ja aika säilyvät allergeenimatkalla.</p></div><div class=\"health-event\"><time>Tänään · 08:40</time><strong>Reaktiomuistiinpano lisätään</strong><p>Kirjaat, mitä havaitsit ja milloin se ilmaantui. Myöhempi muistiinpano pysyy yhteydessä ruokahistoriaan.</p></div></div></div><p>Pelkkä ajallinen yhteys ei todista, että ruoka aiheutti oireen. Muut ruoat, sairaus, ihoärsytys ja monet arkiset tekijät voivat mennä päällekkäin. Selkeä päiväkirja auttaa ammattilaista arvioimaan tilannetta, mutta ei korvaa arviota.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Näin pidät allergiareaktiopäiväkirjaa <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Tiedä, milloin päiväkirja ei ole seuraava askel</h2><p>Jos oireet ovat vakavia, pahenevat nopeasti tai liittyvät hengitykseen, hakeudu päivystykseen äläkä pysähdy kirjaamaan. Jos oireet jatkuvat tai huolestuttavat, ota yhteys lastenlääkäriin tai paikalliseen terveydenhuoltoon.</p><p>Näyttöön perustuvia kliinisiä lähteitä ruoka-allergiasta löydät <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">yhdysvaltalaisen National Institute of Allergy and Infectious Diseasesin ohjeista</a>. Perheille tarkoitetut ohjeet vaihtelevat maittain ja yksilöllisen tilanteen mukaan.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Milloin ja miten kiinteät aloitetaan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Milloin maapähkinä, kananmuna ja muut allergeenit aloitetaan <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Milloin vauva voi juoda vettä <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Voinko kirjata reaktion sen jälkeen, kun ruoka on jo kirjattu?",
@@ -1407,7 +1407,7 @@
    "h1": "Miten pidän kirjaa märistä ja kakkaisista vaipoista?",
    "intro": "Feed Flow'ssa vaippa on yksi napautus: Märkä, Kakkainen, Molemmat tai Kuiva. Tänään-näkymä näyttää, montako märkää ja montako kakkaista vaippaa vauvallasi on ollut, aivan syöttöjen vieressä, ja vauvaraportti antaa päivittäiset määrät vauvaa seuraavalle ammattilaiselle.",
    "alt": "Feed Flow'n Vauva-näkymä Terveys-välilehdellä, Mayan tiedot: sairausjaksot, lääkkeet ja rokotukset sekä vaippamäärät.",
-   "body": "\n<section id=\"how-it-works\"><h2>Yksi napautus, yksityiskohdat vain kun haluat</h2><p>Avaa kirjausvalikko ja valitse <strong>Vaippa</strong>, napauta sitten <strong>Märkä</strong>, <strong>Kakkainen</strong>, <strong>Molemmat</strong> tai <strong>Kuiva</strong>. Siinä koko kirjaus, ja peruutus ilmestyy, jos peukalo lipsahti.</p><p>Kun jokin näyttää erilaiselta, napauta <strong>Lisää tietoja</strong>: väri, koostumus, määrä, muistiinpano, kuva tai merkintä limasta, verestä, vuodosta tai ihottumasta. Kaikki on vapaaehtoista. Tyhjä tarkoittaa vain, ettei sitä kirjattu.</p></section>\n<section id=\"why-count\"><h2>Miksi kätilöt ja imetysohjaajat kysyvät vaipoista</h2><p>Ensimmäisinä viikkoina kätilöt ja imetysohjaajat kysyvät usein ensin: “miten syöttö sujuu?” ja sitten: “montako märkää vaippaa päivässä?”. Ammattilaiset, joiden kanssa olemme puhuneet, sanoivat saman: syötöt ilman vaippoja ovat vain puolet kuvasta.</p><p>Feed Flow pitää nämä kaksi yhdessä. Tänään-kortti näyttää päivän märät ja kakkaiset määrät, ja muutaman päivän jälkeen myös oman vauvasi tavallisen vaihteluvälin.</p><div class=\"note\"><strong>Määrä, ei tuomio</strong><p>Feed Flow ei koskaan sano, että vauvallasi on ollut “tarpeeksi” vaippoja. Viitearvot ovat infopainikkeen takana lähteineen, ja kätilösi, terveydenhoitajasi tai lastenlääkärisi arvioi. Jos kirjaat vaalean, valkoisen tai punaisen ulosteen tai veren, sovellus näyttää yhden rauhallisen rivin siitä, että kannattaa näyttää lääkärille tai kätilölle.</p></div></section>\n<section id=\"where-you-see-it\"><h2>Missä vaipat näkyvät sovelluksessa</h2><ul><li><strong>Tänään:</strong> märät ja kakkaiset määrät erikseen sekä viimeisen vaihdon aika.</li><li><strong>Aikajana ja päiväkirja:</strong> jokainen päivän vaihto syöttöjen ja unien vieressä.</li><li><strong>Vauva, Terveys:</strong> tänään ja viimeiset seitsemän päivää. Historia näyttää päivät kaavioina, ulosteen värinauhan ja pisimmän jakson ilman märkää vaippaa.</li><li><strong>Raportti:</strong> Vaipat-osio, ja alle kaksiviikkoisella vauvalla päivittäiset määrät ensimmäisellä sivulla, mistä ammattilainen katsoo ensin.</li></ul><a class=\"text-link\" href=\"/baby-report\">Katso, mitä vauvaraportti sisältää <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Kuvat pysyvät puhelimessasi</h2><p>Vaippakuva säilyy puhelimessa, jolla se otettiin. Sitä ei lähetetä toisen hoitajan puhelimeen, eikä se kuulu tietojen vientiin. Itse kirjaus synkronoituu kaikille, joiden kanssa jaat vauvan, oman iCloudisi kautta.</p></section>\n",
+   "body": "\n<section id=\"how-it-works\"><h2>Yksi napautus, yksityiskohdat vain kun haluat</h2><p>Avaa kirjausvalikko ja valitse <strong>Vaippa</strong>, napauta sitten <strong>Märkä</strong>, <strong>Kakkainen</strong>, <strong>Molemmat</strong> tai <strong>Kuiva</strong>. Siinä koko kirjaus, ja peruutus ilmestyy, jos peukalo lipsahti.</p><p>Kun jokin näyttää erilaiselta, napauta <strong>Lisää tietoja</strong>: väri, koostumus, määrä, muistiinpano, kuva tai merkintä limasta, verestä, vuodosta tai ihottumasta. Kaikki on vapaaehtoista. Tyhjä tarkoittaa vain, ettei sitä kirjattu.</p></section>\n<section id=\"why-count\"><h2>Miksi kätilöt ja imetysohjaajat kysyvät vaipoista</h2><p>Ensimmäisinä viikkoina kätilöt ja imetysohjaajat kysyvät usein ensin: ”miten syöttö sujuu?” ja sitten: ”montako märkää vaippaa päivässä?”. Ammattilaiset, joiden kanssa olemme puhuneet, sanoivat saman: syötöt ilman vaippoja ovat vain puolet kuvasta.</p><p>Feed Flow pitää nämä kaksi yhdessä. Tänään-kortti näyttää päivän märät ja kakkaiset määrät, ja muutaman päivän jälkeen myös oman vauvasi tavallisen vaihteluvälin.</p><div class=\"note\"><strong>Määrä, ei tuomio</strong><p>Feed Flow ei koskaan sano, että vauvallasi on ollut ”tarpeeksi” vaippoja. Viitearvot ovat infopainikkeen takana lähteineen, ja kätilösi, terveydenhoitajasi tai lastenlääkärisi arvioi. Jos kirjaat vaalean, valkoisen tai punaisen ulosteen tai veren, sovellus näyttää yhden rauhallisen rivin siitä, että kannattaa näyttää lääkärille tai kätilölle.</p></div></section>\n<section id=\"where-you-see-it\"><h2>Missä vaipat näkyvät sovelluksessa</h2><ul><li><strong>Tänään:</strong> märät ja kakkaiset määrät erikseen sekä viimeisen vaihdon aika.</li><li><strong>Aikajana ja päiväkirja:</strong> jokainen päivän vaihto syöttöjen ja unien vieressä.</li><li><strong>Vauva, Terveys:</strong> tänään ja viimeiset seitsemän päivää. Historia näyttää päivät kaavioina, ulosteen värinauhan ja pisimmän jakson ilman märkää vaippaa.</li><li><strong>Raportti:</strong> Vaipat-osio, ja alle kaksiviikkoisella vauvalla päivittäiset määrät ensimmäisellä sivulla, mistä ammattilainen katsoo ensin.</li></ul><a class=\"text-link\" href=\"/baby-report\">Katso, mitä vauvaraportti sisältää <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Kuvat pysyvät puhelimessasi</h2><p>Vaippakuva säilyy puhelimessa, jolla se otettiin. Sitä ei lähetetä toisen hoitajan puhelimeen, eikä se kuulu tietojen vientiin. Itse kirjaus synkronoituu kaikille, joiden kanssa jaat vauvan, oman iCloudisi kautta.</p></section>\n",
    "faqs": [
     [
      "Seuraako Feed Flow vaippoja?",
@@ -1431,7 +1431,7 @@
     ],
     [
      "Voinko näyttää vaippamäärät kätilölleni tai imetysohjaajalleni?",
-     "Kyllä. Vauvaraportissa on Vaipat-osio, ja alle kaksiviikkoisella vauvalla päivittäiset määrät ovat ensimmäisellä sivulla."
+     "Kyllä. Vauvaraportissa, joka kuuluu Premiumiin, on Vaipat-osio, ja alle kaksiviikkoisella vauvalla päivittäiset määrät ovat ensimmäisellä sivulla."
     ],
     [
      "Jaetaanko vaippakuvat kumppanilleni?",
@@ -1465,7 +1465,7 @@
    "faqs": [
     [
      "Voinko seurata unta ja vaippoja Feed Flow'ssa?",
-     "Kyllä. Uni aloitetaan napauttamalla ja lopetetaan liu'uttamalla, ja vaippa kirjataan märäksi, kakkaiseksi, molemmiksi tai kuivaksi. Molemmat näkyvät Tänään-näkymässä, päiväkirjassa ja vauvaraportissa."
+     "Kyllä. Uni aloitetaan napauttamalla ja lopetetaan liu'uttamalla, ja vaippa kirjataan märäksi, kakkaiseksi, molemmiksi tai kuivaksi. Molemmat näkyvät Tänään-näkymässä, päiväkirjassa ja vauvaraportissa, joka kuuluu Premiumiin."
     ],
     [
      "Voiko Feed Flow muistuttaa, mikä lääkeannos annetaan?",
@@ -3684,6 +3684,153 @@
     "syöttöpäiväkirja"
    ],
    "src": "2bda2a5964"
+  },
+  "baby-report": {
+   "slug": "fi/vauvaraportti",
+   "eyebrow": "Vauvaraportti",
+   "title": "Vauvaraportti lääkärikäynnille | Feed Flow!",
+   "description": "Luo vauvaraportti: syötöt, vaipat, uni, kasvukäyrät, allergeenit ja reaktiot. Kuuluu Premiumiin ja pysyy yksityisenä omassa iCloudissasi.",
+   "h1": "Vauvaraportti lastenlääkärille omista kirjauksistasi",
+   "hero": "Vie lääkärille kokonaiskuva yhdessä selkeässä PDF:ssä. Lokisi pysyy yksityisenä, puhelimessasi ja omassa iCloudissasi, kunnes päätät jakaa sen. Näet nykyiset ostovaihtoehdot ja oman maasi hinnat App Storessa.",
+   "crumb": "Vauvaraportti",
+   "faq_h": "Kysymyksiä vauvaraportista",
+   "article_h": "Lisää vauvaraportista",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Valitse, mitä lääkäri tarvitsee",
+     "p": "Valitse syötöt, terveys, uni, kasvu, kehitys tai kommentit, tai ota kaikki mukaan."
+    },
+    {
+     "h": "Merkitsemäsi asiat omassa osiossaan",
+     "p": "Merkitse kirjaus ja lisää kommentti, niin se on valmiina, kun istut lääkärin vastaanotolla."
+    },
+    {
+     "h": "Tulosta tai lähetä",
+     "p": "Avaa PDF vastaanotolla, tulosta se tai lähetä se etukäteen."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Mitä vauvaraportti sisältää?",
+     "a": "Syöttöjen kokonaismäärät ja toistuvat rytmit, pumppauksen, D-vitamiinin, märät ja kakkaiset vaipat, unen, kiinteät ruoat allergeeneineen ja reaktioineen, kasvukäyrät ja persentiilit painolle, pituudelle ja päänympärykselle, kehityksen merkkipaalut, sairauspäivät, lääkkeet, rokotukset ja kaiken merkitsemäsi kommentteineen."
+    },
+    {
+     "q": "Voinko jakaa raportin lastenlääkärin tai imetysohjaajan kanssa?",
+     "a": "Kyllä. Sinä päätät, kuka sen saa."
+    },
+    {
+     "q": "Tallentuuko vauvani raportti Feed Flow'n palvelimille?",
+     "a": "Ei. Loki on puhelimissanne ja sen henkilön iCloudissa, joka lisäsi vauvan. Sinä päätät, milloin viet tai jaat raportin. Voit ladata tietosi tiedostoina asetuksista ja poistaa ne milloin tahansa."
+    },
+    {
+     "q": "Tarvitsenko täyden Premiumin raportteihin?",
+     "a": "Raportit kuuluvat Premiumiin, ja erillinen Raporttipassi on saatavilla. App Store näyttää nykyiset vaihtoehdot ja hinnat."
+    }
+   ],
+   "related": {
+    "/growth-development": "Kasvu ja kehitys",
+    "/baby-health": "Vauvan terveys",
+    "/for-professionals": "Ammattilaisille",
+    "/newborn-tracker": "Vastasyntyneen seuranta",
+    "/guides/what-to-bring-to-pediatrician-visit": "Mitä ottaa mukaan lastenlääkärille"
+   },
+   "article": {
+    "h": "Ota se mukaan käynnille",
+    "html": "<p>Terveydenhoitaja, lastenlääkäri tai imetysohjaaja näkee määrät, minuutit ja kellonajat, jolloin vauvasi syö.</p><a class=\"text-link\" href=\"/privacy\">Lue tietosuojakäytäntö (englanniksi) <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
+    "disclaimer": {
+     "h": "Kirjanpitoa, ei lääketieteellistä neuvontaa",
+     "p": "Feed Flow ei tee diagnooseja, ei suosittele lääkeannoksia eikä korvaa lääkäriä, terveydenhoitajaa tai imetysohjaajaa."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "vauvaraportti pdf",
+    "vauvaraportti neuvolaan",
+    "vauvan syöttöraportti lääkärille"
+   ],
+   "src": "9407f66ee7"
+  },
+  "share-feeding-log": {
+   "slug": "fi/jaa-syottoloki-kumppanin-kanssa",
+   "eyebrow": "Feed Flow! Vauvanseuranta",
+   "title": "Yhteinen vauvanseuranta kumppanin kanssa | Feed Flow!",
+   "description": "Jaa sama vauvanseuranta kumppanisi kanssa: syötöt, uni ja vaipat. Jokainen kirjaa omalla iPhonellaan. Jakaminen on ilmaista, eikä hoitajien määrää ole rajattu.",
+   "h1": "Yhteinen vauvanseuranta sinulle ja kumppanillesi",
+   "hero": "Yksi vauva, yksi yhteinen loki. Kutsu kaikki, jotka hoitavat vauvaasi. Jokainen kirjaa omalla iPhonellaan oman iCloudinsa kautta, joten voit katsoa sen sijaan, että kysyisit: ”Söikö vauva?” Jakaminen on ilmaista, eikä hoitajien määrää ole rajattu.",
+   "crumb": "Jaettu vauvaloki",
+   "faq_h": "Kysymyksiä jakamisesta",
+   "article_h": "Lisää jakamisesta",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Jokainen saa roolin",
+     "p": "Anna jokaiselle rooli, kuten toinen vanhempi, isovanhempi tai lastenhoitaja, niin kaikki tietävät, kuka on kuka. Jokainen kutsumasi voi kirjata ja nähdä päivän. Premiumilla vauvan lisännyt henkilö voi antaa jonkun nähdä muiden kirjaamat syötöt vain silloin, kun vauva on hänen hoidossaan. Yhteistä salasanaa ei ole."
+    },
+    {
+     "h": "Luovuta vuoro iltaan asti",
+     "p": "Valitse, kenen hoidossa vauva on ja kuinka kauan. Voit valita kenet tahansa kutsumasi henkilön, joka on jo kirjannut syötön. Hän saa syöttömuistutukset, kun sinä lepäät."
+    },
+    {
+     "h": "Kaikki näkevät saman päivän",
+     "p": "Yhdellä puhelimella kirjattu näkyy muilla kellonajan kanssa. Pullon ajastin pysyy siinä puhelimessa, joka sen käynnisti."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Kenet voin kutsua?",
+     "a": "Ihmiset, jotka auttavat sinua vauvan hoidossa, kuten kumppanin, isovanhemman tai lastenhoitajan."
+    },
+    {
+     "q": "Onko hoitajien määrällä rajaa?",
+     "a": "Ei. Voit kutsua kaikki, jotka hoitavat vauvaasi."
+    },
+    {
+     "q": "Saavatko kaikki kutsumani samat oikeudet?",
+     "a": "Kyllä, aluksi. Kaikki voivat muuttaa itse kirjaamiaan syöttöjä, unia ja vaippoja 48 tunnin ajan. Premiumilla voit antaa auttajan nähdä muiden kirjaamat syötöt vain silloin, kun vauva on hänen hoidossaan. Vauvan lisännyt henkilö voi muuttaa kaikkea."
+    },
+    {
+     "q": "Maksaako jakaminen erikseen?",
+     "a": "Ei. Jakaminen perheen kesken on ilmaista. Premium lisää yksityiskohtaisen tapahtumavirran, josta näkyy, kuka kirjasi mitä."
+    },
+    {
+     "q": "Tarvitseeko jokaisella olla iPhone?",
+     "a": "Kyllä. Feed Flow on tehty iPhonelle ja vaatii iOS 18:n tai uudemman. Jokainen kirjaaja tarvitsee oman."
+    },
+    {
+     "q": "Saanko tiedon, kun kumppanini kirjaa syötön?",
+     "a": "Kyllä, jos sallit ilmoitukset. Ilmoitus voi tulla hieman syötön jälkeen. Voit ottaa ilmoitukset käyttöön tai pois käytöstä Perhe-välilehden kohdassa Syöttöhälytykset."
+    },
+    {
+     "q": "Mitä muille hoitajille ei jaeta?",
+     "a": "Merkkipaaluja, kiinteiden ruokien tallennettuja pikavalintoja, kirjaukseen lisättyjä kuvia eikä kommentteja, jotka merkitset yksityisiksi. Imetys tai pumppaus tulee näkyviin, kun se on päättynyt."
+    },
+    {
+     "q": "Miten lopetan jakamisen?",
+     "a": "Jos sinä lisäsit vauvan, avaa Perhe ja napauta Lopeta tämän lapsen tietojen jakaminen. Kaikki kutsumasi menettävät pääsyn. Voit jakaa uudelleen milloin tahansa."
+    }
+   ],
+   "related": {
+    "/combo-feeding": "Yhdistelmäruokinnan seuranta",
+    "/bottle-countdown": "Pullon ajastin",
+    "/baby-report": "Vauvaraportti",
+    "/guides/share-baby-log-with-partner": "Näin jaat vauvan lokin kumppanin kanssa"
+   },
+   "article": {
+    "h": "Näin jakaminen toimii",
+    "html": "<p>Kutsu kumppanisi tai toinen hoitaja Perhe-välilehdeltä. Kun hän hyväksyy kutsun, hän on mukana.</p><ul><li><strong>Ei rajaa hoitajien määrälle.</strong> Lisää kaikki, jotka hoitavat vauvaasi.</li><li><strong>Ilmaista.</strong> Jakaminen perheen kesken kuuluu ilmaiseen kirjaamiseen.</li></ul><p>Yövuoro, aamu mummolassa, lastenhoitaja treffi-iltana: jokaisen puhelin näyttää jo, milloin vauva söi viimeksi ja kuinka paljon. Kiinteät ruoat ja allergeenit jaetaan samalla tavalla.</p><p>Vauvan loki on puhelimissanne ja sen henkilön iCloudissa, joka lisäsi vauvan. Sinä päätät, kenet kutsutaan.</p><p>Eivätkö kumppanisi syötöt näy? <a href=\"/help/sharing-sync\">Näin korjaat jakamisen ja synkronoinnin (englanniksi)</a>.</p>",
+    "disclaimer": {
+     "h": "Kirjanpitoa, ei lääketieteellistä neuvontaa",
+     "p": "Feed Flow ei tee diagnooseja, ei suosittele lääkeannoksia eikä korvaa lääkäriä, terveydenhoitajaa tai imetysohjaajaa."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "vauvanseuranta kumppanin kanssa",
+    "jaettu vauvaloki",
+    "vauvasovellus koko perheelle"
+   ],
+   "src": "bfd4eba250"
   }
  },
  "landing_ui": {
@@ -3696,5 +3843,217 @@
   "/fi/vertailu": "Vertaa vauvan seurantasovelluksia",
   "/help/sharing-sync": "Ohje jakamiseen ja synkronointiin (englanniksi)",
   "/fi/oppaat/korvikkeen-turvallisuus": "Opas: korvikkeen valmistus ja säilytys"
+ },
+ "home": {
+  "strings": {
+   "Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper": "Feed Flow! Vauvanseuranta: syötöt, uni ja vaipat",
+   "Baby tracker for iPhone: feeding, sleep, diapers, growth and health. Quick to log, easy to share with everyone who helps, and one full picture for the doctor.": "Vauvanseuranta iPhonelle: syötöt, uni, vaipat, kasvu ja terveys. Nopea kirjata, helppo jakaa kaikille auttajille ja yksi kokonaiskuva lääkärille.",
+   "Skip to content": "Siirry sisältöön",
+   "Bottles": "Pullot",
+   "Sleep": "Uni",
+   "Diapers": "Vaipat",
+   "Growth": "Kasvu",
+   "Health": "Terveys",
+   "Feeding · Sleep · Diapers · Growth · Health": "Syötöt · Uni · Vaipat · Kasvu · Terveys",
+   "The complete baby tracker that never feels like too much.": "Kattava vauvanseuranta, joka ei koskaan tunnu liialta.",
+   "Log every feed, nap and diaper in one place. Follow your baby on the growth curves. Keep allergens, sick days, medicine and vaccines beside them. With Premium, bring it all to the checkup in one report.": "Kirjaa jokainen syöttö, päiväunet ja vaippa yhteen paikkaan. Seuraa vauvaasi kasvukäyrillä. Pidä allergeenit, sairauspäivät, lääkkeet ja rokotukset niiden rinnalla. Premiumilla kokoat kaiken yhteen raporttiin neuvolakäynnille.",
+   "See how it works": "Katso, miten se toimii",
+   "Scan with your iPhone": "Skannaa iPhonellasi",
+   "Feeds, sleep and diapers are free to log · Your baby’s log stays in your own iCloud": "Syöttöjen, unen ja vaippojen kirjaaminen on ilmaista · Vauvasi loki pysyy omassa iCloudissasi",
+   "Log anything from one menu. Feeds, sleep, diapers and health": "Kirjaa kaikki yhdestä valikosta. Syötöt, uni, vaipat ja terveys",
+   "Share with everyone who helps. Parents, grandparents and nannies, each with a role": "Jaa kaikkien auttajien kanssa. Vanhemmat, isovanhemmat ja lastenhoitajat, jokaisella oma rooli",
+   "An example baby": "Esimerkkivauva",
+   "Simple and smart sleep tracking. How long your baby has slept tonight": "Yksinkertaista ja älykästä unen seurantaa. Kuinka kauan vauvasi on nukkunut tänä yönä",
+   "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place": "Vauvasi päivä yhdellä silmäyksellä. Syötöt, uni ja vaipat yhdessä rauhallisessa paikassa",
+   "See the pattern in your baby’s days. Clear charts from what you log": "Näe vauvasi päivien rytmi. Selkeät kaaviot siitä, mitä kirjaat",
+   "Watch your baby grow. Weight on the growth curve": "Katso vauvasi kasvavan. Paino kasvukäyrällä",
+   "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium": "Näe, milloin seuraava syöttö on todennäköinen. Päivä edellä vauvasi oman rytmin mukaan. Premium",
+   "Bring the full picture to the doctor. A clear report, ready to share. Premium": "Vie kokonaiskuva lääkärille. Selkeä raportti valmiina jaettavaksi. Premium",
+   "From the App Store": "App Storesta",
+   "Less mental load. More confidence.": "Vähemmän muistettavaa. Enemmän varmuutta.",
+   "Review language": "Arvostelujen kieli",
+   "Automatic": "Automaattinen",
+   "Ratings and reviews from the App Store": "Arviot ja arvostelut App Storesta",
+   "Norway": "Norja",
+   "United States": "Yhdysvallat",
+   "Sweden": "Ruotsi",
+   "Mexico": "Meksiko",
+   "France": "Ranska",
+   "Colombia": "Kolumbia",
+   "Finland": "Suomi",
+   "United Kingdom": "Iso-Britannia",
+   "South Africa": "Etelä-Afrikka",
+   "Review on the App Store": "Arvostelu App Storessa",
+   "Translated": "Käännetty",
+   "View original": "Näytä alkuperäinen",
+   "Reviews from the App Store": "Arvostelut App Storesta",
+   "Read all reviews on the App Store": "Lue kaikki arvostelut App Storessa",
+   "We show reviews in your language when we have a translation.": "Näytämme arvostelut omalla kielelläsi, kun meillä on käännös.",
+   "Some reviewers got Feed Flow! free through our giveaways.": "Osa arvostelijoista sai Feed Flow'n ilmaiseksi arvonnoissamme.",
+   "Real reviews from parents, quoted as written on the App Store. Translations are automatic, labeled, and never hide the original.": "Oikeita arvosteluja vanhemmilta, lainattuna sellaisina kuin ne ovat App Storessa. Käännökset ovat automaattisia ja merkittyjä, ja alkuperäisen näet aina.",
+   "Private by design": "Yksityisyys lähtökohtana",
+   "The whole picture": "Kokonaiskuva",
+   "Everything about your baby, in one place.": "Kaikki vauvastasi yhdessä paikassa.",
+   "Feeding, sleep, diapers, medicine, vaccines and reactions sit on the same timeline, and growth has its own tab. Use the parts you need and leave the rest alone.": "Syötöt, uni, vaipat, lääkkeet, rokotukset ja reaktiot ovat samalla aikajanalla, ja kasvulla on oma välilehtensä. Käytä niitä osia, joita tarvitset, ja jätä loput.",
+   "Getting ready for a newborn? See the newborn tracker": "Valmistaudutko vastasyntyneeseen? Tutustu vastasyntyneen seurantaan",
+   "See how much time the bottle has left": "Näe, kuinka paljon pullolla on aikaa jäljellä",
+   "Start a bottle and a countdown begins, in the app and on your Lock Screen. Drag to what is left, and the app works out the ounces taken.": "Aloita pullo, niin ajastin käynnistyy sovelluksessa ja lukitusnäytöllä. Vedä siihen, mitä on jäljellä, niin sovellus laskee juodut millilitrat.",
+   "More about formula feeding": "Lisää korvikeruokinnasta",
+   "See how much time the bottle has left. When the hour ends, and how many ounces remain": "Näe, kuinka paljon pullolla on aikaa jäljellä. Milloin tunti päättyy ja montako millilitraa on jäljellä",
+   "Nursing": "Imetys",
+   "Which side, and for how long": "Kumpi puoli ja kuinka kauan",
+   "Start the timer with one tap, and pause it when your baby does. Track left and right if you want to.": "Käynnistä ajastin yhdellä napautuksella ja keskeytä se, kun vauvasi pitää tauon. Seuraa vasenta ja oikeaa, jos haluat.",
+   "More about nursing": "Lisää imetyksestä",
+   "Which side, and for how long. Track left, right or both, if you want": "Kumpi puoli ja kuinka kauan. Seuraa vasenta, oikeaa tai molempia, jos haluat",
+   "Pumping": "Pumppaus",
+   "Every ounce you pump, no typing": "Jokainen pumppaamasi millilitra ilman näppäilyä",
+   "Drag the bottle or tap to add. Pumping is never counted as a feed. The bottle your baby drinks is.": "Vedä pulloa tai lisää napauttamalla. Pumppausta ei koskaan lasketa syötöksi. Vauvan juoma pullo lasketaan.",
+   "More about pumping": "Lisää pumppauksesta",
+   "Every ounce, no typing. Drag the bottle or tap to add": "Jokainen millilitra ilman näppäilyä. Vedä pulloa tai lisää napauttamalla",
+   "Feeding and nutrition": "Syöminen ja ravitsemus",
+   "Know when the next feed is likely": "Tiedä, milloin seuraava syöttö on todennäköinen",
+   "FlowCast learns your baby’s rhythm from every feed you log, bottle, breast or solids. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby’s picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too.": "FlowCast oppii vauvasi rytmin jokaisesta kirjaamastasi syötöstä: pullosta, rinnasta tai kiinteistä. Seuraavan syötön aika on ilmainen Tänään-näkymässä, kun kirjaat pulloja. Sen näyttäminen vauvan kuvan vieressä Koti-näkymässä ja loppupäivän ennuste kuuluvat Premiumiin. Jos vain imetät, myös FlowCast-kortti kuuluu Premiumiin.",
+   "More about FlowCast": "Lisää FlowCastista",
+   "The FlowCast screen with Maya’s next feed at about 5:10 PM and the feeds expected after it.": "FlowCast-näkymä, jossa Mayan seuraava syöttö on noin klo 17.10 ja sen jälkeen odotettavat syötöt.",
+   "Vitamin D, day by day": "D-vitamiini päivä päivältä",
+   "With Premium, one tap marks the drops as given for the day.": "Premiumilla merkitset päivän tipat annetuiksi yhdellä napautuksella.",
+   "More about vitamin D tracking": "Lisää D-vitamiinin seurannasta",
+   "The vitamin D card on the Today screen, ticked as given today at 3:02 PM.": "Tänään-näkymän D-vitamiinikortti, merkitty annetuksi tänään klo 15.02.",
+   "Naps and nights": "Päiväunet ja yöt",
+   "Tap Start sleep when your baby falls asleep, and slide to End nap or End night when they are up. A night with wakings stays one sleep.": "Napauta Aloita uni, kun vauvasi nukahtaa, ja liu'uta kohtaan Lopeta päiväunet tai Lopeta yö, kun vauva on hereillä. Yö heräämisineen pysyy yhtenä unena.",
+   "More about sleep tracking": "Lisää unen seurannasta",
+   "The whole night, wakings included. One waking, still one night": "Koko yö heräämisineen. Yksi herääminen, silti yksi yö",
+   "Wet, dirty or both": "Märkä, kakkainen tai molemmat",
+   "Log a diaper in one tap, and see today and the last 7 days.": "Kirjaa vaippa yhdellä napautuksella ja näe tämä päivä ja viimeiset 7 päivää.",
+   "More about diaper tracking": "Lisää vaippojen seurannasta",
+   "Diapers in one tap. Wet, dirty or both": "Vaipat yhdellä napautuksella. Märkä, kakkainen tai molemmat",
+   "Growth and development": "Kasvu ja kehitys",
+   "Follow growth and keep the firsts": "Seuraa kasvua ja tallenna ensimmäiset kerrat",
+   "Add a weight, length or head measurement. The weight curve is included; length and head curves come with Premium. Save the first smile and first steps, with photos.": "Lisää paino, pituus tai päänympärys. Painokäyrä on ilmainen; pituus- ja päänympäryskäyrät kuuluvat Premiumiin. Tallenna ensimmäinen hymy ja ensiaskeleet kuvien kanssa.",
+   "More about growth and firsts": "Lisää kasvusta ja ensimmäisistä kerroista",
+   "A smiling baby, the photo saved with the first social smile.": "Hymyilevä vauva, kuva tallennettuna ensimmäisen sosiaalisen hymyn yhteyteen.",
+   "First social smile": "Ensimmäinen sosiaalinen hymy",
+   "8 weeks": "8 viikkoa",
+   "Maya’s weight on the growth curve, at the 54th percentile at the latest weigh-in.": "Mayan paino kasvukäyrällä, viimeisimmässä punnituksessa 54. persentiilillä.",
+   "Solids and allergens": "Kiinteät ruoat ja allergeenit",
+   "Starting solid foods?": "Aloitatteko kiinteät ruoat?",
+   "Add the foods to a meal, and Feed Flow counts how many of the nine major allergens your baby has tried. Logging foods and reactions is free. The list of which ones, with first dates and tastings, comes with Premium.": "Lisää ruoat ateriaan, niin Feed Flow laskee, montako yhdeksästä tärkeimmästä allergeenista vauvasi on maistanut. Ruokien ja reaktioiden kirjaaminen on ilmaista. Luettelo siitä, mitkä ne ovat, ensimmäisine päivineen ja maisteluineen, kuuluu Premiumiin.",
+   "More about solids and allergens": "Lisää kiinteistä ruoista ja allergeeneista",
+   "The solids screen: the common allergens Maya has tasted, with first dates, and foods loved and refused.": "Kiinteiden ruokien näkymä: Mayan maistamat yleiset allergeenit ensimmäisine päivineen sekä ruoat, joista hän pitää tai joista hän kieltäytyy.",
+   "Sickness, symptoms, reactions, medicine and vaccines": "Sairaus, oireet, reaktiot, lääkkeet ja rokotukset",
+   "Log it when it happens. Pick the symptoms you see, add a note, and each entry keeps its date for the next appointment. Flag anything you want to ask about, and find it in one list at the visit.": "Kirjaa, kun jotain tapahtuu. Valitse näkemäsi oireet ja lisää muistiinpano, niin jokainen merkintä säilyttää päivämääränsä seuraavaa käyntiä varten. Merkitse se, mistä haluat kysyä, ja löydä kaikki vastaanotolla yhdestä luettelosta.",
+   "More about health tracking": "Lisää terveyden seurannasta",
+   "Unwell": "Sairas",
+   "Fever": "Kuume",
+   "Reaction": "Reaktio",
+   "Logged after lunch": "Kirjattu lounaan jälkeen",
+   "Symptoms": "Oireet",
+   "Rash · spit-up": "Ihottuma · pulauttelu",
+   "Medicine": "Lääke",
+   "Given 8:10 AM": "Annettu klo 8.10",
+   "Vaccine": "Rokote",
+   "6-month visit": "6 kuukauden neuvolakäynti",
+   "The report": "Raportti",
+   "Where it all comes together": "Tässä kaikki yhdistyy",
+   "Feeding, sleep, diapers, growth, health and your own comments in one report. Share it before the visit or bring it along. The report is part of Premium.": "Syötöt, uni, vaipat, kasvu, terveys ja omat kommenttisi yhdessä raportissa. Jaa se ennen käyntiä tai ota se mukaan. Raportti kuuluu Premiumiin.",
+   "More about the Baby Report": "Lisää vauvaraportista",
+   "Maya’s Baby Report with a typical day of feeding, totals and growth measurements.": "Mayan vauvaraportti, jossa on tyypillinen syöttöpäivä, kokonaismäärät ja kasvumittaukset.",
+   "Family": "Perhe",
+   "Share the day": "Jaa päivä",
+   "Invite the people who help. Give each person a role, such as co-parent, grandparent or nanny, so everyone knows who is who. Everyone you invite can log and see the day. Each person uses their own iPhone.": "Kutsu ihmiset, jotka auttavat. Anna jokaiselle rooli, kuten toinen vanhempi, isovanhempi tai lastenhoitaja, niin kaikki tietävät, kuka on kuka. Jokainen kutsumasi voi kirjata ja nähdä päivän. Jokainen käyttää omaa iPhoneaan.",
+   "More about sharing": "Lisää jakamisesta",
+   "The Family screen with Maya’s parents, grandparent and nanny, each with a role.": "Perhe-näkymä, jossa ovat Mayan vanhemmat, isovanhempi ja lastenhoitaja, jokaisella oma rooli.",
+   "Themes": "Teemat",
+   "Four themes": "Neljä teemaa",
+   "Pick the look that suits your nights.": "Valitse ulkoasu, joka sopii teidän öihinne.",
+   "The same bottle screen in the Ocean theme, teal.": "Sama pullonäkymä Meren elämä -teemassa, sinivihreä.",
+   "The same bottle screen in the Forest theme, green.": "Sama pullonäkymä Kevätmetsä-teemassa, vihreä.",
+   "The same bottle screen in the Aurora Sky theme, purple.": "Sama pullonäkymä Revontulitaivas-teemassa, violetti.",
+   "The same bottle screen in the Midnight theme, dark blue.": "Sama pullonäkymä Keskiyö-teemassa, tummansininen.",
+   "How logging works": "Näin kirjaaminen toimii",
+   "Pick, fill, log, done.": "Valitse, täytä, kirjaa, valmis.",
+   "Four steps for a bottle. We made it a little playful, so logging never turns into a chore.": "Neljä vaihetta pullolle. Teimme siitä vähän leikkisän, jotta kirjaaminen ei koskaan tuntuisi velvollisuudelta.",
+   "Pick what to log": "Valitse, mitä kirjaat",
+   "Tap what you want to log. Feeds, water, diapers, sleep and health are in one menu.": "Napauta sitä, minkä haluat kirjata. Syötöt, vesi, vaipat, uni ja terveys ovat yhdessä valikossa.",
+   "The log menu, What do you want to log?, with Diaper, Health, Sleep, Formula and Water, and Formula picked.": "Kirjausvalikko, Mitä haluat kirjata?, jossa ovat Vaippa, Terveys, Uni, Korvike ja Vesi, ja Korvike on valittuna.",
+   "Fill the bottle": "Täytä pullo",
+   "Tap a size or drag the slider and the bottle fills. Then press the big round button.": "Napauta kokoa tai vedä liukusäädintä, niin pullo täyttyy. Paina sitten isoa pyöreää painiketta.",
+   "The bottle step, How big is the bottle?, with 5.5 oz prepared and the big round button below.": "Pullovaihe, Kuinka iso pullo on?, jossa näkyy valmistettu määrä ja alla iso pyöreä painike.",
+   "Log what your baby eats": "Kirjaa, mitä vauvasi syö",
+   "Slide the milk level down to what is left, then tap Log · finish.": "Liu'uta maidon pinta siihen, mitä on jäljellä, ja napauta Kirjaa · lopeta.",
+   "The bottle screen with a ring showing the time left, the start and end times, 3 oz taken and 2.5 oz left in the bottle.": "Pullonäkymä, jossa rengas näyttää jäljellä olevan ajan, sekä alkamis- ja päättymisaika ja juotu ja jäljellä oleva määrä.",
+   "See the whole day": "Näe koko päivä",
+   "Every feed lands on one timeline, with one meter for the day.": "Jokainen syöttö tulee samalle aikajanalle, ja päivällä on yksi mittari.",
+   "The home screen after the feed: the 3 oz formula bottle on top of the timeline and the day meter at 19.5 oz so far.": "Koti-näkymä syötön jälkeen: korvikepullo aikajanan ylimpänä ja päivän mittarissa tähänastinen kokonaismäärä.",
+   "Why we built it": "Miksi teimme tämän",
+   "Easy every day. A complete picture when you need it.": "Helppo joka päivä. Kokonaiskuva, kun tarvitset sitä.",
+   "Feed Flow is playful on the surface and careful underneath. Every feed, nap, food, diaper, measurement and health entry is kept with its real time, so the whole story can be read together.": "Feed Flow on pinnalta leikkisä ja pinnan alla huolellinen. Jokainen syöttö, uni, ruoka, vaippa, mittaus ja terveysmerkintä säilyy oikean aikansa kanssa, joten koko tarinan voi lukea yhdessä.",
+   "That matters most at the checkup. The report is made to be handed to a pediatrician, a nurse or a dietitian.": "Eniten siitä on hyötyä neuvolassa. Raportti on tehty annettavaksi lastenlääkärille, terveydenhoitajalle tai ravitsemusterapeutille.",
+   "Feed Flow records and shows, and compares with published references such as the WHO growth standards. It does not diagnose or give medical advice.": "Feed Flow kirjaa ja näyttää sekä vertaa julkaistuihin viitearvoihin, kuten WHO:n kasvustandardeihin. Se ei tee diagnooseja eikä anna lääketieteellisiä neuvoja.",
+   "Do you work with babies and families? Tell us what you need:": "Työskenteletkö vauvojen ja perheiden kanssa? Kerro, mitä tarvitset:",
+   "One calm record for feeding, sleep, diapers, growth and health.": "Yksi rauhallinen loki syötöille, unelle, vaipoille, kasvulle ja terveydelle.",
+   "Download Feed Flow and start logging today.": "Lataa Feed Flow ja aloita kirjaaminen tänään.",
+   "Made by parents who know what tired is.": "Sovelluksen tekivät vanhemmat, jotka tietävät, mitä väsymys on.",
+   "Feed Flow! is a record-keeping app, not a medical device. It does not diagnose reactions, recommend medicine doses or replace advice from your pediatrician, nurse or lactation consultant.": "Feed Flow! on kirjaamiseen tarkoitettu sovellus, ei lääkinnällinen laite. Se ei diagnosoi reaktioita, suosittele lääkeannoksia eikä korvaa lääkärin, terveydenhoitajan tai imetysohjaajan neuvoja.",
+   "Feed Flow! is the baby tracker for iPhone, built in Norway by Zeolite. Feeding, sleep, diapers, growth and health in one calm, privacy-first app.": "Feed Flow! on vauvanseuranta iPhonelle. Sen on tehnyt Zeolite Norjassa. Syötöt, uni, vaipat, kasvu ja terveys yhdessä rauhallisessa sovelluksessa, yksityisyys edellä."
+  },
+  "fields": {
+   "description": "Vauvanseuranta iPhonelle kokonaan suomeksi: syötöt, uni, vaipat, kasvu ja terveys. Syöttöjen, unen ja vaippojen kirjaaminen on ilmaista, ei mainoksia.",
+   "title": "Vauvanseuranta iPhonelle: syötöt, uni, vaipat | Feed Flow!",
+   "eyebrow": "Vauvanseuranta suomeksi",
+   "h1": "Kattava vauvanseuranta iPhonelle: syötöt, uni, vaipat, kasvu ja terveys",
+   "intro": "Kirjaa jokainen syöttö, päiväunet ja vaippa yhteen paikkaan ja seuraa vauvaasi kasvukäyrillä, allergeenit, sairauspäivät, lääkkeet ja rokotukset niiden rinnalla. Sovellus on kokonaan suomeksi, ja se on tehty Norjassa. Syöttöjen, unen ja vaippojen kirjaaminen on ilmaista. Ei mainoksia, ja tiedot ovat omassa iCloudissasi.",
+   "s1h": "Kaikki vauvastasi yhdessä paikassa",
+   "li": [
+    [
+     "Imetys",
+     "kirjaa imetys muutamalla napautuksella."
+    ],
+    [
+     "Pumppaus",
+     "kirjaa pumppaamasi määrä sen rinnalle, mitä vauva todella joi."
+    ],
+    [
+     "Pullo",
+     "pumpattu maito tai korvike, valmistettu ja juotu määrä millilitroina."
+    ],
+    [
+     "Kiinteät ruoat ja vesi",
+     "samalla aikajanalla, maitomäärän ulkopuolella."
+    ]
+   ],
+   "s1p2": "Päivän maitomäärään lasketaan korvike, pumpattu maito ja imetys (imetys arviona, koska kukaan ei näe, paljonko vauva juo rinnalta).",
+   "s2h": "Ajastin käynnistyy, kun aloitat pullon sovelluksessa",
+   "s2p": "Kun aloitat pullon sovelluksessa, ajastin käynnistyy sovelluksessa ja lukitusnäytöllä. Oletus on tunti korvikkeelle ja kaksi tuntia pumpatulle maidolle, ja voit muuttaa molempia asetuksista.",
+   "alt2": "Feed Flow näyttää korvikepullon ajastimen.",
+   "s3p": "Kutsu kumppani, isovanhemmat tai lastenhoitaja. Jokainen kirjaa omalla iPhonellaan oman iCloudinsa kautta, ilman yhteistä salasanaa ja ilman rajaa hoitajien määrälle. Jakaminen on ilmaista.",
+   "s4p": "Syöttöjen, unen ja vaippojen kirjaaminen, pullon ajastin ja jakaminen perheen kanssa ovat ilmaisia, eikä mainoksia ole. Premium tuo lisäksi:",
+   "li4": [
+    [
+     "FlowCast",
+     "seuraava syöttö vauvan kuvan vieressä Koti-näkymässä ja loppupäivän ennuste noin neljän päivän kirjaamisen jälkeen. Seuraava syöttö on ilmainen Tänään-näkymässä, kun kirjaat pulloja. Loppupäivän ennuste kuuluu Premiumiin. Suunnittelun apu, ei aikataulu."
+    ],
+    [
+     "Pituus ja päänympärys",
+     "jokainen mittaus kasvukäyrällä viitekäyrien rinnalla."
+    ],
+    [
+     "Vauvaraportti",
+     "syötöt, uni, vaipat, kasvu ja terveys neuvolaan tai lääkäriin mukaan."
+    ],
+    [
+     "D-vitamiini",
+     "D-vitamiinin seuranta kuuluu Premiumiin."
+    ]
+   ],
+   "faq_free": "Kyllä. Syöttöjen, unen ja vaippojen kirjaaminen, pullon ajastin ja jakaminen perheen kanssa ovat ilmaisia, eikä mainoksia ole. Premium on valinnainen.",
+   "ui": {
+    "meta": "Syöttöjen, unen ja vaippojen kirjaaminen on ilmaista · iPhone · Tiedot omassa iCloudissasi",
+    "tiers": "Lataa Feed Flow ja aloita tänään. Syöttöjen, unen ja vaippojen kirjaaminen on ilmaista.",
+    "lead": "Yksi rauhallinen loki syötöille, unelle, vaipoille, kasvulle ja terveydelle.",
+    "aside1p": "Syötöt, uni, vaipat, kasvu ja terveys yhdessä rauhallisessa sovelluksessa, kokonaan suomeksi.",
+    "blurb": "Feed Flow! on vauvanseuranta iPhonelle. Sen on tehnyt Zeolite Norjassa. Syötöt, uni, vaipat, kasvu ja terveys yhdessä rauhallisessa sovelluksessa, yksityisyys edellä."
+   }
+  }
  }
 }

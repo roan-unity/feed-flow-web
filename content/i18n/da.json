@@ -458,7 +458,7 @@
     ],
     [
      "Kan en amningskonsulent bruge historikken sammen med mig?",
-     "Ja. Du kan dele din egen log eller en rapport under en samtale. Oplysningerne er en støtte i samtalen og ikke en klinisk vurdering."
+     "Ja. Du kan dele din egen log eller, med Premium, en rapport under en samtale. Oplysningerne er en støtte i samtalen og ikke en klinisk vurdering."
     ],
     [
      "Kan jeg sætte timeren for amning eller pumpning på pause?",
@@ -491,7 +491,7 @@
    "h1": "En tydelig madhistorie, også når reaktionen kommer senere.",
    "intro": "Log måltider og introduktion af allergener, mens de sker. Tilføj en observeret reaktion minutter, timer eller dage senere, uden at miste den oprindelige mad og tidspunktet.",
    "alt": "Feed Flows rigtige Allergenforløb, hvor seks af ni store allergener er introduceret, og æg har en mild markering.",
-   "body": "\n<section id=\"solids\"><h2>Se fast føde i det samme overblik over dagen</h2><p>Overgangen til fast føde bringer ingredienser, måltider, præferencer og nye spørgsmål med sig. Feed Flow har fast føde ved siden af mælkemåltiderne, så du kan se dagen som helhed i stedet for at lægge maden i en separat notesbog.</p><p>Brug loggen til at huske, hvad du har tilbudt og hvornår, hvilke allergener der er kommet på banen, og hvad du lagde mærke til bagefter. Det er en historik over mad og sundhed, ikke en menu, din baby skal følge.</p></section>\n<section id=\"allergens\"><h2>Følg rejsen gennem de store allergener</h2><p>Antallet af allergener, du har prøvet, er gratis. Listen over hvilke, med første dato og smagsprøver, er en del af Premium. De reaktioner, du har skrevet ned, er altid gratis at se. Allergenforløb giver dig en log over introduktioner på tværs af ni store allergengrupper, så du kan se status med et blik. Allergenringen viser, hvor mange af de ni du har prøvet. Hvert allergen åbner med sine måltider, det seneste forsøg og markeringer af reaktioner, så en fødevare, du prøvede i sidste uge, ikke forsvinder i en daglig liste over måltider.</p><ul><li>Hav en log over æg, jordnødder, trænødder, komælk, soja, hvede, fisk, skaldyr og sesam samlet.</li><li>Se, hvilke fødevarer der er prøvet, og hvilke der ikke er.</li><li>Tilføj en markering af en reaktion og dine egne noter om det, du har observeret.</li><li>Tag tidslinjen over mad og reaktioner med til en uddannet sundhedsperson.</li></ul><p>Feed Flow fortæller dig ikke, hvornår du skal introducere et allergen, eller om en fødevare er sikker for dit barn. Følg de lokale retningslinjer og individuel rådgivning, især hvis din baby har eksem, en allergi i forvejen eller har haft en reaktion før.</p></section>\n<section id=\"later-reaction\"><h2>Eksempel: æg i går, en note om en reaktion i dag</h2><div class=\"data-example\"><span class=\"example-label\">Eksempel, ikke en diagnose</span><div class=\"health-timeline\"><div class=\"health-event\"><time>I går · 12:10</time><strong>Æg bliver logget til frokost</strong><p>Maden og tidspunktet bliver i Allergenforløb.</p></div><div class=\"health-event\"><time>I dag · 08:40</time><strong>En note om en reaktion tilføjes</strong><p>Du noterer, hvad du observerede, og hvornår det viste sig. Den senere note hænger stadig sammen med historikken for maden.</p></div></div></div><p>Et tidsmæssigt sammenfald alene beviser ikke, at en fødevare forårsagede et symptom. Andre fødevarer, sygdom, hudirritation og mange hverdagsting kan overlappe. En tydelig dagbog hjælper en fagperson med at vurdere situationen; den erstatter ikke vurderingen.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Sådan fører du en dagbog over allergiske reaktioner <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Vid, hvornår dagbogen ikke er næste skridt</h2><p>Ved alvorlige symptomer, symptomer der hurtigt forværres, eller symptomer med vejrtrækningen skal du søge akut lægehjælp i stedet for at stoppe op og logge. Ved vedvarende eller bekymrende symptomer skal du kontakte din børnelæge eller din lokale sundhedstjeneste.</p><p>Evidensbaserede kliniske ressourcer om fødevareallergi finder du i <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">retningslinjerne fra det amerikanske National Institute of Allergy and Infectious Diseases</a>. Vejledningen til familier varierer fra land til land og efter den enkeltes situation.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Hvornår og hvordan du starter med fast føde <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Hvornår du skal introducere jordnød, æg og andre allergener <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Hvornår babyer kan drikke vand <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"solids\"><h2>Se fast føde i det samme overblik over dagen</h2><p>Overgangen til fast føde bringer ingredienser, måltider, præferencer og nye spørgsmål med sig. Feed Flow har fast føde ved siden af mælkemåltiderne, så du kan se dagen som helhed i stedet for at lægge maden i en separat notesbog.</p><p>Brug loggen til at huske, hvad du har tilbudt og hvornår, hvilke allergener der er kommet på banen, og hvad du lagde mærke til bagefter. Det er en historik over mad og sundhed, ikke en menu, din baby skal følge.</p></section>\n<section id=\"allergens\"><h2>Følg rejsen gennem de store allergener</h2><p>Allergenforløb giver dig en log over introduktioner på tværs af ni store allergengrupper, så du kan se status med et blik. Allergenringen viser, hvor mange af de ni du har prøvet. Hvert allergen åbner med sine måltider, det seneste forsøg og markeringer af reaktioner, så en fødevare, du prøvede i sidste uge, ikke forsvinder i en daglig liste over måltider. Antallet af allergener, du har prøvet, er gratis. Listen over hvilke, med første dato og smagsprøver, er en del af Premium. De reaktioner, du har skrevet ned, er altid gratis at se.</p><ul><li>Hav en log over æg, jordnødder, trænødder, komælk, soja, hvede, fisk, skaldyr og sesam samlet.</li><li>Se, hvilke fødevarer der er prøvet, og hvilke der ikke er.</li><li>Tilføj en markering af en reaktion og dine egne noter om det, du har observeret.</li><li>Tag tidslinjen over mad og reaktioner med til en uddannet sundhedsperson.</li></ul><p>Feed Flow fortæller dig ikke, hvornår du skal introducere et allergen, eller om en fødevare er sikker for dit barn. Følg de lokale retningslinjer og individuel rådgivning, især hvis din baby har eksem, en allergi i forvejen eller har haft en reaktion før.</p></section>\n<section id=\"later-reaction\"><h2>Eksempel: æg i går, en note om en reaktion i dag</h2><div class=\"data-example\"><span class=\"example-label\">Eksempel, ikke en diagnose</span><div class=\"health-timeline\"><div class=\"health-event\"><time>I går · 12:10</time><strong>Æg bliver logget til frokost</strong><p>Maden og tidspunktet bliver i Allergenforløb.</p></div><div class=\"health-event\"><time>I dag · 08:40</time><strong>En note om en reaktion tilføjes</strong><p>Du noterer, hvad du observerede, og hvornår det viste sig. Den senere note hænger stadig sammen med historikken for maden.</p></div></div></div><p>Et tidsmæssigt sammenfald alene beviser ikke, at en fødevare forårsagede et symptom. Andre fødevarer, sygdom, hudirritation og mange hverdagsting kan overlappe. En tydelig dagbog hjælper en fagperson med at vurdere situationen; den erstatter ikke vurderingen.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Sådan fører du en dagbog over allergiske reaktioner <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"reaction-support\"><h2>Vid, hvornår dagbogen ikke er næste skridt</h2><p>Ved alvorlige symptomer, symptomer der hurtigt forværres, eller symptomer med vejrtrækningen skal du søge akut lægehjælp i stedet for at stoppe op og logge. Ved vedvarende eller bekymrende symptomer skal du kontakte din børnelæge eller din lokale sundhedstjeneste.</p><p>Evidensbaserede kliniske ressourcer om fødevareallergi finder du i <a href=\"https://www.niaid.nih.gov/diseases-conditions/guidelines-clinicians-and-patients-food-allergy\" target=\"_blank\" rel=\"noopener\">retningslinjerne fra det amerikanske National Institute of Allergy and Infectious Diseases</a>. Vejledningen til familier varierer fra land til land og efter den enkeltes situation.</p><a class=\"text-link\" href=\"/guides/starting-solids\">Hvornår og hvordan du starter med fast føde <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/introducing-allergens\">Hvornår du skal introducere jordnød, æg og andre allergener <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><a class=\"text-link\" href=\"/guides/water-for-babies\">Hvornår babyer kan drikke vand <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Kan jeg logge en reaktion, efter at maden er blevet registreret?",
@@ -527,12 +527,12 @@
   "growth-development": {
    "slug": "da/vaekst-og-udvikling",
    "title": "Vækstlog og vækstkurve til baby | Feed Flow!",
-   "description": "Følg babys vægt, længde og hovedomfang på vækstkurven. Se percentiler, følg milepæle i udviklingen og del en tydelig babyrapport.",
+   "description": "Følg babys vægt, længde og hovedomfang på WHO's vækstkurver. Se percentiler, følg milepæle i udviklingen og del en tydelig babyrapport.",
    "eyebrow": "Vækst og udvikling",
    "h1": "Gør vægt, længde og hovedomfang til en historie, du kan følge.",
-   "intro": "Se din babys mål på vækstkurven, følg mønsteret over tid, og gem milepælene med dato og billeder. De bliver på din telefon.",
+   "intro": "Se din babys mål på WHO's vækstkurver, følg mønsteret over tid, og gem milepælene med dato og billeder. De bliver på din telefon.",
    "alt": "En rigtig rapport fra Feed Flow med vægt på 49. percentil og længde på 50. percentil.",
-   "body": "\n<section id=\"weight\"><h2>Følg babys vægt, og se percentilen</h2><p>En enkelt vejning er svær at tolke alene. Feed Flow sætter vægten på WHO's vækstkurve efter alder og køn og viser en percentil og det mønster, som din babys registrerede mål danner. Log vægt, længde og hovedomfang, og se dem mod WHO-båndet, med percentilen angivet. Vægtkurven er gratis. Længde og hoved på vækstkurven er en del af Premium.</p><p>Eksemplet ovenfor er en rigtig rapport fra appen: <strong>7,4 kg på 49. percentil for vægt</strong> og <strong>66,3 cm på 50. percentil for længde</strong>. Percentilen er ikke en karakter. Et højere tal betyder ikke en bedre baby, og et enkelt mål viser ikke, at der er et problem med væksten.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Forstå percentiler for babys vækst <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Længde og hovedomfang hører til i den samme log</h2><p>Følg vægt, længde og hovedomfang sammen i stedet for at have løse noter fra hver kontrol. Feed Flow viser målene på WHO's vækstkurve og har dem ved siden af din babys øvrige udvikling.</p><ul><li><strong>Vægt efter alder:</strong> følg mønsteret og percentilen for den registrerede vægt.</li><li><strong>Længde eller højde:</strong> hav vækstmålene samlet over tid.</li><li><strong>Hovedomfang:</strong> behold endnu et vigtigt mål fra kontrollerne i samme oversigt.</li><li><strong>Vækstkurver:</strong> udforsk længere historik og tendenser ud over den daglige logning.</li></ul><p>Verdenssundhedsorganisationen udgiver de <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO Child Growth Standards</a>, som det hele bygger på. Din sundhedsperson bruger måske en anden national vækstkurve eller tolker målene sammen med undersøgelsen og sygehistorien.</p></section>\n<section id=\"development\"><h2>Udvikling er mere end en vækstkurve</h2><p>Notér milepæle i udviklingen med datoer, noter og billeder. Saml de øjeblikke ved siden af loggen over måltider og sundhed, så historien om en kontrol ikke begynder og slutter med vægten.</p><p>Feed Flow screener ikke for udviklingsforstyrrelser og fortæller dig ikke, om en milepæl er forsinket. Appen hjælper dig med at huske, hvad der skete, og tage spørgsmål med til din sundhedsplejerske eller børnelæge.</p></section>\n<section id=\"report\"><h2>En rapport, der er klar til næste samtale</h2><p>En babyrapport gør de oplysninger, du selv har logget, til en tydelig PDF, som kan printes eller deles før et besøg.</p><p>Brug rapporten til at tale om et mønster, ikke til at stille din egen diagnose. Målemetode, tidspunkt, for tidlig fødsel, sygehistorie og klinisk undersøgelse betyder alt sammen noget.</p><div class=\"note\"><strong>Hvornår du skal søge råd</strong><p>Kontakt din børnelæge eller din lokale sundhedstjeneste for børn, hvis du er bekymret for fodring, vækst, væskebalance, udvikling eller en ændring i dit barns sædvanlige mønster. Vent ikke på en grænse i en app, før du søger hjælp.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Får min baby nok at spise? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"weight\"><h2>Følg babys vægt, og se percentilen</h2><p>En enkelt vejning er svær at tolke alene. Feed Flow sætter vægten på WHO's vækstkurve efter alder og køn og viser en percentil og det mønster, som din babys registrerede mål danner. Log vægt, længde og hovedomfang, og se dem mod WHO-båndet, med percentilen angivet. Vægtkurven er gratis. Længde og hoved på vækstkurven er en del af Premium.</p><p>Eksemplet ovenfor er en rigtig rapport fra appen: <strong>7,4 kg på 49. percentil for vægt</strong> og <strong>66,3 cm på 50. percentil for længde</strong>. Percentilen er ikke en karakter. Et højere tal betyder ikke en bedre baby, og et enkelt mål viser ikke, at der er et problem med væksten.</p><a class=\"text-link\" href=\"/guides/who-growth-percentiles\">Forstå percentiler for babys vækst <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"height-head\"><h2>Længde og hovedomfang hører til i den samme log</h2><p>Følg vægt, længde og hovedomfang sammen i stedet for at have løse noter fra hver kontrol. Feed Flow viser målene på WHO's vækstkurve og har dem ved siden af din babys øvrige udvikling.</p><ul><li><strong>Vægt efter alder:</strong> følg mønsteret og percentilen for den registrerede vægt.</li><li><strong>Længde eller højde:</strong> hav vækstmålene samlet over tid.</li><li><strong>Hovedomfang:</strong> behold endnu et vigtigt mål fra kontrollerne i samme oversigt.</li><li><strong>Vækstkurver:</strong> udforsk længere historik og tendenser ud over den daglige logning.</li></ul><p>Verdenssundhedsorganisationen udgiver de <a href=\"https://www.who.int/tools/child-growth-standards/standards\" target=\"_blank\" rel=\"noopener\">WHO Child Growth Standards</a>, som det hele bygger på. Din sundhedsperson bruger måske en anden national vækstkurve eller tolker målene sammen med undersøgelsen og sygehistorien.</p></section>\n<section id=\"development\"><h2>Udvikling er mere end en vækstkurve</h2><p>Notér milepæle i udviklingen med datoer, noter og billeder. Saml de øjeblikke ved siden af loggen over måltider og sundhed, så historien om en kontrol ikke begynder og slutter med vægten.</p><p>Feed Flow screener ikke for udviklingsforstyrrelser og fortæller dig ikke, om en milepæl er forsinket. Appen hjælper dig med at huske, hvad der skete, og tage spørgsmål med til din sundhedsplejerske eller børnelæge.</p></section>\n<section id=\"report\"><h2>En rapport, der er klar til næste samtale</h2><p>En babyrapport gør de oplysninger, du selv har logget, til en tydelig PDF, som kan printes eller deles før et besøg. Rapporten er en del af Premium.</p><p>Brug rapporten til at tale om et mønster, ikke til at stille din egen diagnose. Målemetode, tidspunkt, for tidlig fødsel, sygehistorie og klinisk undersøgelse betyder alt sammen noget.</p><div class=\"note\"><strong>Hvornår du skal søge råd</strong><p>Kontakt din børnelæge eller din lokale sundhedstjeneste for børn, hvis du er bekymret for fodring, vækst, væskebalance, udvikling eller en ændring i dit barns sædvanlige mønster. Vent ikke på en grænse i en app, før du søger hjælp.</p></div><a class=\"text-link\" href=\"/guides/is-my-baby-eating-enough\">Får min baby nok at spise? <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Bruger Feed Flow WHO's vækstkurver for babyer?",
@@ -544,7 +544,7 @@
     ],
     [
      "Kan jeg følge hovedomfang ud over vægt og længde?",
-     "Ja. Hovedomfang, vægt og længde kan ligge i den samme log over vækst med WHO’s vækstkurver."
+     "Ja. Hovedomfang, vægt og længde kan ligge i den samme log over vækst med WHO's vækstkurver."
     ],
     [
      "Er vækstkurverne gratis?",
@@ -570,14 +570,14 @@
    "title": "Tracker til babyens sundhed: søvn, bleer, medicin | Feed Flow",
    "description": "Log søvn, bleer, medicin, vacciner, D-vitamin, allergener, reaktioner og noter om sundhed på én tidslinje. Tag en tydeligere log med til børnelægen.",
    "eyebrow": "Log over babyens sundhed",
-   "h1": "De sundhedsdetaljer, du aldrig vil rekonstruere fra hukommelsen.",
+   "h1": "Alt det om sundhed, du aldrig skal skulle huske udenad.",
    "intro": "Saml søvn, bleer, medicin, datoer for vacciner, reaktioner, allergener, kosttilskud og noter ved siden af fodring og vækst. Feed Flow husker loggen; din sundhedsperson tager sig af den medicinske rådgivning.",
    "alt": "Feed Flows rigtige skærm for sundhed og allergener med prøvede fødevarer og status for reaktioner.",
    "body": "\n<section id=\"sleep-diapers\"><h2>Søvn og bleer ved siden af måltiderne</h2><p>Det, der går ind, det, der kommer ud, og hvordan din baby hviler sig, hører til i den samme dag. Start en søvn med ét tryk, og afslut den, når din baby vågner, også fra låseskærmen. En nat med opvågninger er stadig én søvn. Log en ble som våd, beskidt, begge dele eller tør, med farve og konsistens kun, hvis du har lyst.</p><p>Begge dele vises under I dag og i dagbogen, og begge er med i rapporten. Feed Flow registrerer søvn og bleer. Appen forudsiger ikke søvn, sætter ikke en tidsplan og bedømmer ikke en ble.</p><a class=\"text-link\" href=\"/sleep-tracker\">Sådan virker søvntracking <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><br><a class=\"text-link\" href=\"/diaper-tracker\">Sådan virker bletracking <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"medicines\"><h2>Log medicin uden gætværk om doser</h2><p>Log, hvornår en medicin blev givet, og gem navnet og dine egne noter på tidslinjen for sundhed. Det er især nyttigt, når flere omsorgspersoner deler ansvaret, eller en læge senere spørger, hvad der skete, og hvornår.</p><p>Feed Flow beregner ikke doser, tjekker ikke for interaktioner, anbefaler ikke medicin og siger ikke, hvornår næste dosis er sikker. Brug etiketten på medicinen og anvisningerne fra din børnelæge eller dit apotek.</p></section>\n<section id=\"vaccines\"><h2>Datoer for vacciner i den samme historik for babyen</h2><p>Notér vacciner og deres datoer ved siden af andre sundhedsnoter. I stedet for at lede i papirer før en aftale kan du have noten om vaccinationen sammen med resten af dit barns sundhedslog.</p><p>Vaccinationsprogrammer er forskellige fra land til land og efter den enkeltes situation. Feed Flow laver ikke en tidsplan og siger ikke, hvilken vaccine der er den næste; brug dit nationale program og din sundhedsperson til den vejledning.</p></section>\n<section id=\"reactions\"><h2>Allergener, symptomer og reaktioner over tid</h2><p>Introduktion af fødevarer og senere observationer hører hjemme på en tidslinje. Log æg i går, tilføj en note om en reaktion i dag, og behold begge begivenheder med de rigtige tidspunkter. Den samme log kan rumme andre noter om sundheden, som du vil tale om.</p><p>Skriv et tag som #udslæt i en vilkårlig kommentar, og vælg det igen, næste gang du skriver en, så det er nemt at finde den samme ting igen.</p><a class=\"text-link\" href=\"/solids-allergens\">Udforsk fast føde og allergener <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a><div class=\"note\"><strong>Tidspunkt er ikke årsag</strong><p>Et symptom, der er noteret efter en fødevare eller en medicin, beviser ikke, at den forårsagede symptomet. Feed Flow stiller ikke diagnose på allergier eller bivirkninger. Ved alvorlige symptomer eller symptomer, der hurtigt forværres, skal du søge akut hjælp i stedet for at stoppe op og logge.</p></div></section>\n<section id=\"vitamin-d\"><h2>D-vitamindråber og bidrag fra etiketten på modermælkserstatning</h2><p>Log tilskud af D-vitamin, og notér det D-vitamin, der står på etiketten på din modermælkserstatning. Når begge dele ligger samlet, er det lettere at tale om dit barns faktiske rutine med en sundhedsplejerske, en farmaceut eller en børnelæge. D-vitaminregistreringen følger med Premium.</p><p>Anbefalinger varierer efter måde at made på, indtag af modermælkserstatning, alder og land. Feed Flow lægger de dråber, du har logget, sammen med D-vitaminet i modermælkserstatningen, som det aflæses fra værdierne på etiketten. Appen anbefaler hverken et tilskud eller en dosis.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Læs guiden om at følge D-vitamin <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"visits\"><h2>Tag en sammenhængende log med til aftalen</h2><p>Fodring, bleer, søvn, vækst, medicin, vacciner og reaktioner kan alle få betydning i den samme samtale. Feed Flow samler dem, så du kan bruge mindre tid på at lede og mere tid på at fortælle, hvad du har lagt mærke til.</p><p>Rapporten er en del af Premium og indeholder fodring, bleer, søvn, vækst, milepæle, allergener og reaktioner. Du vælger, hvad du deler, og med hvem; din babys data bliver i din egen iCloud.</p></section>\n",
    "faqs": [
     [
      "Kan jeg følge søvn og bleer i Feed Flow?",
-     "Ja. Du starter søvnen med ét tryk og skubber for at afslutte den, og en ble logges som våd, beskidt, begge dele eller tør. Begge dele vises under I dag, i dagbogen og i babyrapporten."
+     "Ja. Du starter søvnen med ét tryk og skubber for at afslutte den, og en ble logges som våd, beskidt, begge dele eller tør. Begge dele vises under I dag, i dagbogen og i babyrapporten, som er en del af Premium."
     ],
     [
      "Kan Feed Flow minde mig om, hvilken dosis medicin jeg skal give?",
@@ -1491,7 +1491,7 @@
     "logge babys bleer",
     "tælle våde og beskidte bleer"
    ],
-   "body": "\n<section id=\"how-it-works\"><h2>Ét tryk, og detaljer kun når du vil</h2><p>Åbn logmenuen og vælg <strong>Ble</strong>, og tryk så på <strong>Våd</strong>, <strong>Beskidt</strong>, <strong>Begge</strong> eller <strong>Tør</strong>. Det var det hele, og en fortryd-knap dukker op, hvis tommelen gled.</p><p>Når noget ser anderledes ud, kan du trykke på <strong>Tilføj detaljer</strong>: farve, konsistens, mængde, en note, et foto eller et flag for slim, blod, en lækage eller udslæt. Alt er valgfrit. Tomt betyder bare, at det ikke er noteret.</p></section>\n<section id=\"why-count\"><h2>Hvorfor jordemødre og amningskonsulenter spørger til bleer</h2><p>I de første uger følger jordemødre og amningskonsulenter ofte »hvordan går det med måltiderne?« op med »hvor mange våde bleer om dagen?«. Fagfolk, vi taler med, har sagt det samme: måltider uden bleer er kun det halve billede.</p><p>Feed Flow holder de to samlet. I dag-kortet viser våde og beskidte bleer for dagen, og efter nogle dage også din egen babys sædvanlige interval.</p><div class=\"note\"><strong>Et tal, ikke en dom</strong><p>Feed Flow siger aldrig, at din baby har haft »nok« bleer. Referencetal ligger bag en info-knap med deres kilde, og det er din jordemoder, sundhedsplejerske eller børnelæge, der vurderer det. Hvis du logger en lys, hvid eller rød afføring, eller blod, viser appen én rolig linje om, at det er værd at vise til din læge eller jordemoder.</p></div></section>\n<section id=\"where-you-see-it\"><h2>Hvor bleerne dukker op i appen</h2><ul><li><strong>I dag:</strong> våde og beskidte bleer hver for sig og tidspunktet for sidste skift.</li><li><strong>Tidslinje og dagbog:</strong> hvert skift i løbet af dagen, ved siden af måltider og søvn.</li><li><strong>Baby, Sundhed:</strong> i dag og de sidste syv dage. Historikken viser dagene som diagrammer, med en farvestrimmel for afføring og den længste tid uden en våd ble.</li><li><strong>Rapporten:</strong> et afsnit om Bleer, og for en baby under to uger de daglige tal på første side, hvor en fagperson kigger først.</li></ul><a class=\"text-link\" href=\"/baby-report\">Se, hvad babyrapporten indeholder <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Fotos bliver på din telefon</h2><p>Et blefoto gemmes på den telefon, der tog det. Det sendes ikke til den anden omsorgspersons telefon og er ikke en del af dataeksporten. Selve loggen synkroniseres til alle, du deler babyen med, via din egen iCloud.</p></section>\n",
+   "body": "\n<section id=\"how-it-works\"><h2>Ét tryk, og detaljer kun når du vil</h2><p>Åbn logmenuen og vælg <strong>Ble</strong>, og tryk så på <strong>Våd</strong>, <strong>Beskidt</strong>, <strong>Begge</strong> eller <strong>Tør</strong>. Det var det hele, og en fortryd-knap dukker op, hvis tommelen gled.</p><p>Når noget ser anderledes ud, kan du trykke på <strong>Tilføj detaljer</strong>: farve, konsistens, mængde, en note, et foto eller en markering for slim, blod, en lækage eller udslæt. Alt er valgfrit. Tomt betyder bare, at det ikke er noteret.</p></section>\n<section id=\"why-count\"><h2>Hvorfor jordemødre og amningskonsulenter spørger til bleer</h2><p>I de første uger følger jordemødre og amningskonsulenter ofte »hvordan går det med måltiderne?« op med »hvor mange våde bleer om dagen?«. Fagfolk, vi taler med, har sagt det samme: måltider uden bleer er kun det halve billede.</p><p>Feed Flow holder de to samlet. I dag-kortet viser våde og beskidte bleer for dagen, og efter nogle dage også din egen babys sædvanlige interval.</p><div class=\"note\"><strong>Et tal, ikke en dom</strong><p>Feed Flow siger aldrig, at din baby har haft »nok« bleer. Referencetal ligger bag en info-knap med deres kilde, og det er din jordemoder, sundhedsplejerske eller børnelæge, der vurderer det. Hvis du logger en lys, hvid eller rød afføring, eller blod, viser appen én rolig linje om, at det er værd at vise til din læge eller jordemoder.</p></div></section>\n<section id=\"where-you-see-it\"><h2>Hvor bleerne dukker op i appen</h2><ul><li><strong>I dag:</strong> våde og beskidte bleer hver for sig og tidspunktet for sidste skift.</li><li><strong>Tidslinje og dagbog:</strong> hvert skift i løbet af dagen, ved siden af måltider og søvn.</li><li><strong>Baby, Sundhed:</strong> i dag og de sidste syv dage. Historikken viser dagene som diagrammer, med en farvestrimmel for afføring og den længste tid uden en våd ble.</li><li><strong>Rapporten:</strong> et afsnit om bleer, og for en baby under to uger de daglige tal på første side, hvor en fagperson kigger først.</li></ul><a class=\"text-link\" href=\"/baby-report\">Se, hvad babyrapporten indeholder <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n<section id=\"privacy\"><h2>Fotos bliver på din telefon</h2><p>Et blefoto gemmes på den telefon, der tog det. Det sendes ikke til den anden omsorgspersons telefon og er ikke en del af dataeksporten. Selve loggen synkroniseres til alle, du deler babyen med, via din egen iCloud.</p></section>\n",
    "faqs": [
     [
      "Kan Feed Flow følge bleer?",
@@ -1506,8 +1506,8 @@
      "Kun i få tilfælde. Hvis du logger en lys eller hvid afføring, en rød afføring, en markering for blod eller en sort afføring efter fjerde levedøgn, viser blearket én rolig linje om, at det er værd at vise til din læge eller jordemoder, med en info-knap, der nævner kilden. Det er ikke en alarm og ikke en diagnose."
     ],
     [
-     "Er blesporing gratis?",
-     "Ja. At logge bleer og se i dag og de sidste syv dage som tal er gratis. Diagrammer over 7 eller 30 dage og afsnittet om Bleer i rapporten hører til Premium."
+     "Er det gratis at registrere bleer?",
+     "Ja. At logge bleer og se i dag og de sidste syv dage som tal er gratis. Diagrammer over 7 eller 30 dage og afsnittet om bleer i rapporten hører til Premium."
     ],
     [
      "Fortæller appen mig, om min baby har nok våde bleer?",
@@ -1515,7 +1515,7 @@
     ],
     [
      "Kan jeg vise bletallene til min jordemoder eller amningskonsulent?",
-     "Ja. Babyrapporten har et afsnit om Bleer, og for en baby under to uger står de daglige tal på første side."
+     "Ja. Babyrapporten, som er en del af Premium, har et afsnit om bleer, og for en baby under to uger står de daglige tal på første side."
     ],
     [
      "Bliver blefotos delt med min partner?",
@@ -2011,7 +2011,7 @@
    "intro": "Når du er væk fra din baby eller kun pumper, så prøv at pumpe lige så ofte, som din baby drikker modermælk. Det siger den amerikanske sundhedsmyndighed Centers for Disease Control and Prevention (CDC). Hvis din baby er født for tidligt eller er syg og ikke kan ammes endnu, siger det britiske sundhedsvæsen National Health Service (NHS), at du skal pumpe ofte, helst 8 gange om dagen eller mere i begyndelsen, og mindst én af dem om natten. Personalet på hospitalet kan hjælpe dig i gang. Vil du lave mere mælk, siger American Academy of Pediatrics (AAP), at du skal pumpe oftere og i mindst 10 minutter hver gang.",
    "alt": "Feed Flows skærm I dag: seneste og næste måltid, dagens mælk indtil nu og en tidslinje med en ble, en pumpning, en lur og en amning, med logknappen nederst.",
    "hero_alt": "Illustration af en rolig køkkenbordplade med et enkelt udformet brystpumpesæt, to rene flasker, en plante og en tom notesbog.",
-   "body": "<section id=\"short-answer\"><h2>Hvor ofte skal du pumpe?</h2><p>Kilderne angiver forskellige tal, fordi de svarer på forskellige situationer. CDC tager udgangspunkt i din babys eget måltidsmønster.</p><table class=\"data-table\"><thead><tr><th>Din situation</th><th>Hvor ofte, hvor længe</th><th>Kilde</th></tr></thead><tbody><tr><td>Væk fra din baby, eller du pumper kun</td><td>Lige så ofte, som din baby drikker modermælk</td><td>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a></td></tr><tr><td>Svært at pumpe nok til den tid, du er væk</td><td>Prøv at lægge én ekstra pumpning ind</td><td>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a></td></tr><tr><td>Du vil amme mere og give færre flasker</td><td>Cirka 8 gange på 24 timer, og én af dem om natten</td><td>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/\" target=\"_blank\" rel=\"noopener\">at kombinere bryst og flaske</a></td></tr><tr><td>Din baby er født for tidligt eller er syg og kan ikke ammes endnu</td><td>Ofte, helst 8 gange om dagen eller mere i begyndelsen, og mindst én af dem om natten</td><td>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/premature-baby/\" target=\"_blank\" rel=\"noopener\">for tidligt fødte babyer</a></td></tr><tr><td>Du vil lave mere mælk</td><td>Oftere og i mindst 10 minutter pr. pumpning, også selv om mælken stopper før</td><td>AAP: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a></td></tr></tbody></table><p>Hvor ofte og hvor meget afhænger af, hvorfor du pumper, siger NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a>. Udmalkning betyder, at du får mælken ud med hånden eller med en pumpe.</p><p>Hvor ofte babyer spiser i forskellige aldre, kan du se i vores <a href=\"/guides/newborn-feeding-schedule\">guide til måltidsrytmen for nyfødte</a>.</p></section>\n<section id=\"working\"><h2>Hvad med en pumpeplan, når du går på arbejde igen?</h2><p>Planlæg nok pumpninger til at dække det, din baby drikker, mens I er fra hinanden. CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html\" target=\"_blank\" rel=\"noopener\">at vende tilbage til arbejdspladsen</a> foreslår, at du tænker over, hvor ofte du får brug for at pumpe på arbejdet. Den siger, at de pauser, du har brug for, kan ændre sig fra dag til dag og over tid.</p><p>Den foreslår også to ting, du kan øve, før du går i gang igen: at pumpe eller malke ud med hånden og, når amningen går godt, at give din baby en flaske med din mælk.</p><p>Hold øje med, hvor meget mælk du laver. AAP's side om <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a> siger, at for lidt mælk er almindeligt hos forældre i arbejde, oftest fordi pumpninger springes over eller er for korte.</p><p>Vores <a href=\"/guides/breast-milk-storage\">guide til opbevaring af modermælk</a> forklarer, hvor længe udmalket mælk kan holde sig.</p></section>\n<section id=\"how-much\"><h2>Hvor meget mælk skal du pumpe?</h2><p>Det er forskelligt fra baby til baby og ændrer sig, når babyer vokser, siger CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a>. Hvis du pumper lige så ofte, som din baby normalt drikker, burde det hjælpe din krop med at lave cirka det, din baby har brug for.</p><p>En pumpe får måske ikke lige så meget mælk ud som en baby, der dier godt, siger AAP's side om <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a>.</p><p>Hvis det er svært eller ubehageligt at pumpe, siger NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a>, at du skal bede en sundhedsperson eller en ammevejleder om hjælp. I USA kan det være din egen læge, babyens børnelæge eller en amningskonsulent. Til råd om at få pumpningen til at fungere for dig foreslår CDC en ammerådgiver.</p><p>Hvis smerter i brystet eller brystvorten ikke går væk, så kontakt din egen læge eller jordemoder, som NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/\" target=\"_blank\" rel=\"noopener\">almindelige ammeproblemer</a> siger. For din baby: <a href=\"#when-to-get-help\">se Hvornår du skal søge hjælp</a>.</p></section>\n\n<section id=\"session\"><h2>Tips til selve pumpningen</h2><ul><li><strong>Giv det tid.</strong> Det kan tage lidt tid, før mælken løber. NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a> foreslår et tidspunkt, hvor du er afslappet.</li><li><strong>Med hånden:</strong> Når mælken løber langsommere, så skift bryst. Bliv ved med at skifte, indtil mælken drypper meget langsomt eller stopper, siger NHS.</li><li><strong>Med en elektrisk pumpe:</strong> Skru langsomt op. En høj indstilling fra begyndelsen kan gøre ondt eller skade brystvorten, siger NHS.</li><li><strong>Lær at gøre det med hånden.</strong> CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a> siger, at det er godt for alle mødre at kunne. Det hjælper, når brysterne er meget fulde, eller du ikke har en pumpe.</li></ul></section>\n<section id=\"how-feed-flow-helps\"><h2>Sådan hjælper Feed Flow</h2><p>I Feed Flow logger du en pumpning med en timer, der kører, med eller uden opdeling i venstre og højre, eller som en hurtig total bagefter. Du kan sætte en pumpning på pause og fortsætte, tilføje en kommentar og rette eller slette den senere. Pumpning tælles ikke som et måltid, så den puster aldrig antallet af din babys måltider op. Hver pumpning vises med mængde og tidspunkt på dagen og med venstre og højre, hvis du logger dem. Det, du selv har logget, er åbent for alle dage. Indsigt er gratis for mindst de seneste syv dage, og ældre totaler og sammenligninger er en del af Premium. Kortet i Indsigt, der sammenligner udmalket mælk med måltider, er også en del af Premium. Appen holder ikke styr på et lager i fryseren og fortæller dig ikke, hvor meget mælk du bør få ud. <a href=\"/pumping-tracker\">Se, hvordan registrering af pumpning virker</a>.</p></section>\n<section id=\"sources\"><h2>Kilder</h2><ul><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">Pumping Breast Milk</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html\" target=\"_blank\" rel=\"noopener\">Breastfeeding and Returning to Your Workplace</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">Expressing Breast Milk at Work: Tips for Nursing Parents</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">Expressing and storing breast milk</a></li><li>NHS: <a href=\"https://www.nhs.uk/conditions/mastitis/\" target=\"_blank\" rel=\"noopener\">Mastitis</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/\" target=\"_blank\" rel=\"noopener\">How to combine breast and bottle feeding</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/\" target=\"_blank\" rel=\"noopener\">Common breastfeeding problems</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/premature-baby/\" target=\"_blank\" rel=\"noopener\">Breastfeeding your premature baby</a></li></ul><p>Tjekket 31. december 2026: siderne fra American Academy of Pediatrics og NHS.</p></section>\n",
+   "body": "<section id=\"short-answer\"><h2>Hvor ofte skal du pumpe?</h2><p>Kilderne angiver forskellige tal, fordi de svarer på forskellige situationer. CDC tager udgangspunkt i din babys eget måltidsmønster.</p><table class=\"data-table\"><thead><tr><th>Din situation</th><th>Hvor ofte, hvor længe</th><th>Kilde</th></tr></thead><tbody><tr><td>Væk fra din baby, eller du pumper kun</td><td>Lige så ofte, som din baby drikker modermælk</td><td>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a></td></tr><tr><td>Svært at pumpe nok til den tid, du er væk</td><td>Prøv at lægge én ekstra pumpning ind</td><td>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a></td></tr><tr><td>Du vil amme mere og give færre flasker</td><td>Cirka 8 gange på 24 timer, og én af dem om natten</td><td>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/\" target=\"_blank\" rel=\"noopener\">at kombinere bryst og flaske</a></td></tr><tr><td>Din baby er født for tidligt eller er syg og kan ikke ammes endnu</td><td>Ofte, helst 8 gange om dagen eller mere i begyndelsen, og mindst én af dem om natten</td><td>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/premature-baby/\" target=\"_blank\" rel=\"noopener\">for tidligt fødte babyer</a></td></tr><tr><td>Du vil lave mere mælk</td><td>Oftere og i mindst 10 minutter pr. pumpning, også selv om mælken stopper før</td><td>AAP: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a></td></tr></tbody></table><p>Hvor ofte og hvor meget afhænger af, hvorfor du pumper, siger NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a>. Udmalkning betyder, at du får mælken ud med hånden eller med en pumpe.</p><p>Hvor ofte babyer spiser i forskellige aldre, kan du se i vores <a href=\"/guides/newborn-feeding-schedule\">guide til måltidsrytmen for nyfødte</a>.</p></section>\n<section id=\"working\"><h2>Hvad med en pumpeplan, når du går på arbejde igen?</h2><p>Planlæg nok pumpninger til at dække det, din baby drikker, mens I er fra hinanden. CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html\" target=\"_blank\" rel=\"noopener\">at vende tilbage til arbejdspladsen</a> foreslår, at du tænker over, hvor ofte du får brug for at pumpe på arbejdet. Den siger, at de pauser, du har brug for, kan ændre sig fra dag til dag og over tid.</p><p>Den foreslår også to ting, du kan øve, før du går i gang igen: at pumpe eller malke ud med hånden og, når amningen går godt, at give din baby en flaske med din mælk.</p><p>Hold øje med, hvor meget mælk du laver. AAP's side om <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a> siger, at for lidt mælk er almindeligt hos forældre i arbejde, oftest fordi pumpninger springes over eller er for korte.</p><p>Vores <a href=\"/guides/breast-milk-storage\">guide til opbevaring af modermælk</a> forklarer, hvor længe udmalket mælk kan holde sig.</p></section>\n<section id=\"how-much\"><h2>Hvor meget mælk skal du pumpe?</h2><p>Det er forskelligt fra baby til baby og ændrer sig, når babyer vokser, siger CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a>. Hvis du pumper lige så ofte, som din baby normalt drikker, burde det hjælpe din krop med at lave cirka det, din baby har brug for.</p><p>En pumpe får måske ikke lige så meget mælk ud som en baby, der dier godt, siger AAP's side om <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">at pumpe på arbejdet</a>.</p><p>Hvis det er svært eller ubehageligt at pumpe, siger NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a>, at du skal bede en sundhedsperson eller en amningskonsulent om hjælp. I USA kan det være din egen læge, babyens børnelæge eller en amningskonsulent. Til råd om at få pumpningen til at fungere for dig foreslår CDC en amningskonsulent.</p><p>Hvis smerter i brystet eller brystvorten ikke går væk, så kontakt din egen læge eller jordemoder, som NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/\" target=\"_blank\" rel=\"noopener\">almindelige ammeproblemer</a> siger. For din baby: <a href=\"#when-to-get-help\">se Hvornår du skal søge hjælp</a>.</p></section>\n\n<section id=\"session\"><h2>Tips til selve pumpningen</h2><ul><li><strong>Giv det tid.</strong> Det kan tage lidt tid, før mælken løber. NHS' side om <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">udmalkning af modermælk</a> foreslår et tidspunkt, hvor du er afslappet.</li><li><strong>Med hånden:</strong> Når mælken løber langsommere, så skift bryst. Bliv ved med at skifte, indtil mælken drypper meget langsomt eller stopper, siger NHS.</li><li><strong>Med en elektrisk pumpe:</strong> Skru langsomt op. En høj indstilling fra begyndelsen kan gøre ondt eller skade brystvorten, siger NHS.</li><li><strong>Lær at gøre det med hånden.</strong> CDC's side om <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">at pumpe modermælk</a> siger, at det er godt for alle mødre at kunne. Det hjælper, når brysterne er meget fulde, eller du ikke har en pumpe.</li></ul></section>\n<section id=\"how-feed-flow-helps\"><h2>Sådan hjælper Feed Flow</h2><p>I Feed Flow logger du en pumpning med en timer, der kører, med eller uden opdeling i venstre og højre, eller som en hurtig total bagefter. Du kan sætte en pumpning på pause og fortsætte, tilføje en kommentar og rette eller slette den senere. Pumpning tælles ikke som et måltid, så den puster aldrig antallet af din babys måltider op. Hver pumpning vises med mængde og tidspunkt på dagen og med venstre og højre, hvis du logger dem. Det, du selv har logget, er åbent for alle dage. Indsigt er gratis for mindst de seneste syv dage, og ældre totaler og sammenligninger er en del af Premium. Kortet i Indsigt, der sammenligner udmalket mælk med måltider, er også en del af Premium. Appen holder ikke styr på et lager i fryseren og fortæller dig ikke, hvor meget mælk du bør få ud. <a href=\"/pumping-tracker\">Se, hvordan registrering af pumpning virker</a>.</p></section>\n<section id=\"sources\"><h2>Kilder</h2><ul><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html\" target=\"_blank\" rel=\"noopener\">Pumping Breast Milk</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html\" target=\"_blank\" rel=\"noopener\">Breastfeeding and Returning to Your Workplace</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/Expressing-Breastmilk-on-the-Job.aspx\" target=\"_blank\" rel=\"noopener\">Expressing Breast Milk at Work: Tips for Nursing Parents</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">Expressing and storing breast milk</a></li><li>NHS: <a href=\"https://www.nhs.uk/conditions/mastitis/\" target=\"_blank\" rel=\"noopener\">Mastitis</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/combine-breast-and-bottle/\" target=\"_blank\" rel=\"noopener\">How to combine breast and bottle feeding</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/common-problems/\" target=\"_blank\" rel=\"noopener\">Common breastfeeding problems</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/premature-baby/\" target=\"_blank\" rel=\"noopener\">Breastfeeding your premature baby</a></li></ul><p>Tjekket 31. december 2026: siderne fra American Academy of Pediatrics og NHS.</p></section>\n",
    "faqs": [],
    "related": {
     "/breastfeeding-pumping": "Registrering af amning og pumpning",
@@ -3108,7 +3108,7 @@
     "html": "<p>Log, hvor meget du lavede, og hvor meget din baby drak.</p><p>Nedtællingen er en huskehjælp, ikke en sensor.</p><a class=\"text-link\" href=\"/guides/formula-safety\">Tilberedning og opbevaring af modermælkserstatning ARROW</a>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "En mor giver sin baby flaske",
@@ -3189,7 +3189,7 @@
     "html": "<p>Efter en ny fødevare skriver du ned, hvad du så, hvornår det viste sig, hvornår det gik over, og hvilken fødevare du er i tvivl om. Hver note beholder sit eget tidspunkt, så rækkefølgen er tydelig, når du taler med lægen.</p><p>En reaktion efter en fødevare betyder ikke, at fødevaren var årsagen. Din baby kan også være forkølet, have tør hud eller have fået en anden ny fødevare samme dag. Feed Flow holder dagbogen, og lægen vurderer den.</p><a class=\"text-link\" href=\"/guides/allergen-reaction-diary\">Sådan fører du dagbog over allergiske reaktioner ARROW</a>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "En mor og en far ligger ved siden af deres smilende baby",
@@ -3282,7 +3282,7 @@
     "html": "<p>I appen skubber du for at afslutte en søvn, så et tilfældigt tryk ikke kan afslutte natten. På låseskærmen trykker du på Afslut og trykker så igen for at bekræfte.</p>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "",
@@ -3367,7 +3367,7 @@
     "html": "<ul><li><strong>I dag:</strong> antal våde og beskidte og tidspunktet for det seneste bleskift.</li><li><strong>Tidslinje:</strong> hvert bleskift på dagen, ved siden af måltider og søvn.</li></ul>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "En far holder sin baby ved et vindue",
@@ -3453,7 +3453,7 @@
     "html": "<p>Har du en enkelt måling fra en undersøgelse? <a href=\"/tools/baby-growth-percentile-calculator\">Beregneren til vækstpercentiler (på engelsk)</a> sætter den ind på vækstkurven, og intet bliver gemt eller sendt.</p><p>Feed Flow bruger <a href=\"https://www.who.int/tools/child-growth-standards/standards\" rel=\"noopener\">WHO's vækststandarder for børn</a>. Din læge eller sundhedsplejerske bruger måske en anden kurve og ser en måling sammen med undersøgelsen og din babys historik.</p>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "En mor og en far ligger ved siden af deres smilende baby",
@@ -3535,7 +3535,7 @@
     "html": "<p>Registrering af D-vitamin følger med Premium og er slået fra, til du slår den til i Indstillinger. Så kan du krydse dråberne af hver dag og få en påmindelse om aftenen, hvis du glemmer dem. Påmindelsen kan slås fra.</p><a class=\"text-link\" href=\"/vitamin-d-tracker\">Læs om registrering af D-vitamin ARROW</a>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "En mor og en far ligger ved siden af deres smilende baby",
@@ -3633,7 +3633,7 @@
     "html": "<p>Babyrapporten samler det, du har logget, i en PDF, du kan dele, med måltider og bleer ét sted. Rapporten er en del af Premium.</p>",
     "disclaimer": {
      "h": "En log, ikke lægefaglig rådgivning",
-     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller ammerådgiver."
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
     }
    },
    "family_alt": "",
@@ -3643,6 +3643,153 @@
     "spædbarn app"
    ],
    "src": "2bda2a5964"
+  },
+  "baby-report": {
+   "slug": "da/babyrapport",
+   "eyebrow": "Babyrapporten",
+   "title": "Babyrapport til lægebesøget | Feed Flow!",
+   "description": "Lav en babyrapport med måltider, bleer, søvn, vækstkurver, allergener og reaktioner. En del af Premium og privat i din egen iCloud.",
+   "h1": "En babyrapport til børnelægen, fra din egen log",
+   "hero": "Tag det samlede billede med til lægen i én overskuelig PDF. Din log forbliver privat, på din telefon og i din egen iCloud, indtil du vælger at dele. Se de aktuelle købsmuligheder og priser for dit land i App Store.",
+   "crumb": "Babyrapport",
+   "faq_h": "Spørgsmål om babyrapporten",
+   "article_h": "Mere om babyrapporten",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Vælg det, lægen har brug for",
+     "p": "Vælg måltider, sundhed, søvn, vækst, udvikling eller kommentarer, eller tag det hele med."
+    },
+    {
+     "h": "Det, du har markeret, i sit eget afsnit",
+     "p": "Markér en registrering, og tilføj en kommentar, så har du den klar, når du sidder hos lægen."
+    },
+    {
+     "h": "Print den, eller send den",
+     "p": "Åbn PDF'en ved besøget, print den, eller send den på forhånd."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Hvad er der med i babyrapporten?",
+     "a": "Totaler og mønstre for måltider, pumpning, D-vitamin, våde og beskidte bleer, søvn, fast føde med allergener og reaktioner, vækstkurver og percentiler for vægt, længde og hovedomfang, milepæle i udviklingen, sygedage, medicin, vacciner og alt det, du har markeret, med dine kommentarer."
+    },
+    {
+     "q": "Kan jeg dele rapporten med min børnelæge eller amningskonsulent?",
+     "a": "Ja. Du vælger, hvem der får den."
+    },
+    {
+     "q": "Bliver min babys rapport gemt på Feed Flows servere?",
+     "a": "Nej. Loggen ligger på jeres telefoner og i iCloud hos den, der har tilføjet babyen. Du bestemmer, hvornår du eksporterer eller deler en rapport. Du kan hente dine data som filer under Indstillinger og slette dem når som helst."
+    },
+    {
+     "q": "Skal jeg have det fulde Premium for at få rapporter?",
+     "a": "Rapporter er med i Premium, og der findes også et særskilt Rapportpas. App Store viser de aktuelle muligheder og priser."
+    }
+   ],
+   "related": {
+    "/growth-development": "Vækst og udvikling",
+    "/baby-health": "Babyens sundhed",
+    "/for-professionals": "Til fagfolk",
+    "/newborn-tracker": "Tracker til nyfødte",
+    "/guides/what-to-bring-to-pediatrician-visit": "Det skal du have med til børnelægen"
+   },
+   "article": {
+    "h": "Tag den med til besøget",
+    "html": "<p>En sundhedsplejerske, en børnelæge eller en amningskonsulent kan se mængderne, minutterne og de tidspunkter på dagen, hvor din baby spiser.</p><a class=\"text-link\" href=\"/privacy\">Læs privatlivspolitikken (på engelsk) <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a>",
+    "disclaimer": {
+     "h": "En log, ikke lægefaglig rådgivning",
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "babyrapport pdf",
+    "babyrapport til børnelægen",
+    "log til sundhedsplejersken"
+   ],
+   "src": "9407f66ee7"
+  },
+  "share-feeding-log": {
+   "slug": "da/delt-maaltidslog",
+   "eyebrow": "Feed Flow! Babytracker",
+   "title": "Babytracker, du deler med din partner | Feed Flow!",
+   "description": "Del én babytracker med din partner: måltider, søvn og bleer. Alle logger fra deres egen iPhone. Det er gratis at dele, og der er ingen grænse for antallet.",
+   "h1": "En fælles babytracker til dig og din partner",
+   "hero": "Én baby, én fælles log. Inviter alle, der passer din baby. Hver person logger fra sin egen iPhone gennem sin egen iCloud, så du kan kigge i stedet for at spørge: »Har babyen spist?« Det er gratis at dele, og der er ingen grænse for, hvor mange omsorgspersoner I er.",
+   "crumb": "Delt babylog",
+   "faq_h": "Spørgsmål om deling",
+   "article_h": "Mere om deling",
+   "heroes": [],
+   "benefits": [
+    {
+     "h": "Hver person får en rolle",
+     "p": "Giv hver person en rolle, for eksempel medforælder, bedsteforælder eller barnepige, så alle ved, hvem der er hvem. Alle, du inviterer, kan logge og se dagen. Med Premium kan den, der har tilføjet babyen, lade en person se andres måltider kun, mens personen har babyen. Der er ingen fælles adgangskode."
+    },
+    {
+     "h": "Giv vagten videre til i aften",
+     "p": "Vælg, hvem der har babyen, og hvor længe. Du kan vælge alle, du har inviteret, som allerede har logget et måltid. De får påmindelserne om måltider, mens du hviler dig."
+    },
+    {
+     "h": "Alle ser den samme dag",
+     "p": "Logget på én telefon, synligt på de andre, med tidspunktet. En flaskes nedtælling bliver på den telefon, der startede den."
+    }
+   ],
+   "faqs": [
+    {
+     "q": "Hvem kan jeg invitere?",
+     "a": "De personer, der hjælper dig med at passe din baby, for eksempel en partner, en bedsteforælder eller en barnepige."
+    },
+    {
+     "q": "Er der en grænse for, hvor mange omsorgspersoner jeg kan tilføje?",
+     "a": "Nej. Du kan invitere alle, der passer din baby."
+    },
+    {
+     "q": "Får alle, jeg inviterer, den samme adgang?",
+     "a": "Ja, til at begynde med. Alle kan ændre de måltider, den søvn og de bleer, de selv har logget, i 48 timer. Med Premium kan du lade en hjælper se andres måltider kun, mens hjælperen har babyen. Den, der har tilføjet babyen, kan ændre alt."
+    },
+    {
+     "q": "Koster det ekstra at dele?",
+     "a": "Nej. Deling i familien er gratis. Premium tilføjer et detaljeret aktivitetsfeed, der viser, hvem der har logget hvad."
+    },
+    {
+     "q": "Skal alle have en iPhone?",
+     "a": "Ja. Feed Flow er lavet til iPhone og kræver iOS 18 eller nyere. Alle, der logger, skal have en."
+    },
+    {
+     "q": "Får jeg besked, når min partner logger et måltid?",
+     "a": "Ja, hvis du tillader notifikationer. En besked kan komme lidt efter selve måltidet. Du kan slå beskederne til og fra under Måltidsvarsler i Familie."
+    },
+    {
+     "q": "Hvad bliver ikke delt med de andre omsorgspersoner?",
+     "a": "Milepæle, gemte forvalg til fast føde, billeder på en registrering og alle kommentarer, du markerer som private. En amning eller pumpning dukker op, når den er afsluttet."
+    },
+    {
+     "q": "Hvordan stopper jeg med at dele?",
+     "a": "Hvis det er dig, der har tilføjet babyen, så åbn Familie, og tryk på Stop deling af dette barn. Alle, du har inviteret, mister adgangen. Du kan dele igen når som helst."
+    }
+   ],
+   "related": {
+    "/combo-feeding": "Tracker til blandet fodring",
+    "/bottle-countdown": "Flaskenedtælling",
+    "/baby-report": "Babyrapport",
+    "/guides/share-baby-log-with-partner": "Sådan deler du babyloggen med din partner"
+   },
+   "article": {
+    "h": "Sådan fungerer deling",
+    "html": "<p>Inviter din partner eller en anden omsorgsperson fra fanen Familie. Når invitationen er accepteret, er de med.</p><ul><li><strong>Ingen grænse for antallet.</strong> Tilføj så mange, som der passer din baby.</li><li><strong>Gratis.</strong> Deling i familien er en del af den gratis logning.</li></ul><p>Nattevagten, formiddagen hos mormor, barnepigen på jeres aften ude: Alles telefon viser allerede, hvornår babyen sidst spiste, og hvor meget. Fast føde og allergener deles på samme måde.</p><p>Babyens log ligger på jeres telefoner og i iCloud hos den, der har tilføjet babyen. Du bestemmer, hvem der er inviteret.</p><p>Dukker din partners måltider ikke op? <a href=\"/help/sharing-sync\">Her kan du se, hvordan du løser problemer med deling og synkronisering (på engelsk)</a>.</p>",
+    "disclaimer": {
+     "h": "En log, ikke lægefaglig rådgivning",
+     "p": "Feed Flow stiller ikke diagnoser, anbefaler ikke medicindoser og erstatter ikke din læge, sundhedsplejerske eller amningskonsulent."
+    }
+   },
+   "family_alt": "",
+   "queries": [
+    "babytracker del med partner",
+    "fælles babylog",
+    "babyapp til hele familien"
+   ],
+   "src": "bfd4eba250"
   }
  },
  "landing_ui": {
@@ -3655,5 +3802,217 @@
   "/da/sammenlign": "Sammenlign babytrackere",
   "/help/sharing-sync": "Hjælp til deling og synkronisering (på engelsk)",
   "/da/guider/modermaelkserstatning-sikkerhed": "Guide: tilberedning og opbevaring af modermælkserstatning"
+ },
+ "home": {
+  "strings": {
+   "Feed Flow! Baby Tracker: Formula Feeding, Sleep, Diaper": "Feed Flow! Babytracker: måltider, søvn og bleer",
+   "Baby tracker for iPhone: feeding, sleep, diapers, growth and health. Quick to log, easy to share with everyone who helps, and one full picture for the doctor.": "Babytracker til iPhone: måltider, søvn, bleer, vækst og sundhed. Hurtig at logge i, nem at dele med alle, der hjælper, og ét samlet billede til lægen.",
+   "Skip to content": "Gå til indholdet",
+   "Bottles": "Flasker",
+   "Sleep": "Søvn",
+   "Diapers": "Bleer",
+   "Growth": "Vækst",
+   "Health": "Sundhed",
+   "Feeding · Sleep · Diapers · Growth · Health": "Måltider · Søvn · Bleer · Vækst · Sundhed",
+   "The complete baby tracker that never feels like too much.": "Den komplette babytracker, der aldrig føles som for meget.",
+   "Log every feed, nap and diaper in one place. Follow your baby on the growth curves. Keep allergens, sick days, medicine and vaccines beside them. With Premium, bring it all to the checkup in one report.": "Log hvert måltid, hver lur og hver ble ét sted. Følg din baby på vækstkurverne. Hav allergener, sygedage, medicin og vacciner lige ved siden af. Med Premium samler du det hele i én rapport til undersøgelsen.",
+   "See how it works": "Se, hvordan det fungerer",
+   "Scan with your iPhone": "Scan med din iPhone",
+   "Feeds, sleep and diapers are free to log · Your baby’s log stays in your own iCloud": "Det er gratis at logge måltider, søvn og bleer · Din babys log bliver i din egen iCloud",
+   "Log anything from one menu. Feeds, sleep, diapers and health": "Log alt fra én menu. Måltider, søvn, bleer og sundhed",
+   "Share with everyone who helps. Parents, grandparents and nannies, each with a role": "Del med alle, der hjælper. Forældre, bedsteforældre og barnepiger, hver med sin rolle",
+   "An example baby": "En eksempelbaby",
+   "Simple and smart sleep tracking. How long your baby has slept tonight": "Enkel og smart søvnregistrering. Hvor længe din baby har sovet i nat",
+   "Your baby’s day, at a glance. Feeds, sleep and diapers in one calm place": "Din babys dag på et øjeblik. Måltider, søvn og bleer samlet ét roligt sted",
+   "See the pattern in your baby’s days. Clear charts from what you log": "Se mønsteret i din babys dage. Tydelige grafer ud fra det, du logger",
+   "Watch your baby grow. Weight on the growth curve": "Se din baby vokse. Vægten på vækstkurven",
+   "See when the next feed is likely. The day ahead, from your baby’s own rhythm. Premium": "Se, hvornår næste måltid er sandsynligt. Dagen forude, ud fra din babys egen rytme. Premium",
+   "Bring the full picture to the doctor. A clear report, ready to share. Premium": "Tag det samlede billede med til lægen. En overskuelig rapport, klar til at dele. Premium",
+   "From the App Store": "Fra App Store",
+   "Less mental load. More confidence.": "Mindre at holde styr på. Mere ro i maven.",
+   "Review language": "Sprog for anmeldelser",
+   "Automatic": "Automatisk",
+   "Ratings and reviews from the App Store": "Bedømmelser og anmeldelser fra App Store",
+   "Norway": "Norge",
+   "United States": "USA",
+   "Sweden": "Sverige",
+   "Mexico": "Mexico",
+   "France": "Frankrig",
+   "Colombia": "Colombia",
+   "Finland": "Finland",
+   "United Kingdom": "Storbritannien",
+   "South Africa": "Sydafrika",
+   "Review on the App Store": "Anmeldelse i App Store",
+   "Translated": "Oversat",
+   "View original": "Vis original",
+   "Reviews from the App Store": "Anmeldelser fra App Store",
+   "Read all reviews on the App Store": "Læs alle anmeldelser i App Store",
+   "We show reviews in your language when we have a translation.": "Vi viser anmeldelser på dit sprog, når vi har en oversættelse.",
+   "Some reviewers got Feed Flow! free through our giveaways.": "Nogle af anmelderne har fået Feed Flow! gratis i en af vores giveaways.",
+   "Real reviews from parents, quoted as written on the App Store. Translations are automatic, labeled, and never hide the original.": "Ægte anmeldelser fra forældre, gengivet, som de står i App Store. Oversættelser er automatiske og mærket som oversat, og du kan altid se originalen.",
+   "Private by design": "Privat fra starten",
+   "The whole picture": "Hele billedet",
+   "Everything about your baby, in one place.": "Alt om din baby, samlet ét sted.",
+   "Feeding, sleep, diapers, medicine, vaccines and reactions sit on the same timeline, and growth has its own tab. Use the parts you need and leave the rest alone.": "Måltider, søvn, bleer, medicin, vacciner og reaktioner ligger på samme tidslinje, og vækst har sin egen fane. Brug det, du har brug for, og lad resten være.",
+   "Getting ready for a newborn? See the newborn tracker": "Venter I en nyfødt? Se trackeren til nyfødte",
+   "See how much time the bottle has left": "Se, hvor lang tid flasken har tilbage",
+   "Start a bottle and a countdown begins, in the app and on your Lock Screen. Drag to what is left, and the app works out the ounces taken.": "Start en flaske, og en nedtælling begynder, i appen og på din låseskærm. Træk ned til det, der er tilbage, så regner appen ud, hvor mange ml der er drukket.",
+   "More about formula feeding": "Mere om modermælkserstatning",
+   "See how much time the bottle has left. When the hour ends, and how many ounces remain": "Se, hvor lang tid flasken har tilbage. Hvornår timen er gået, og hvor mange ml der er tilbage",
+   "Nursing": "Amning",
+   "Which side, and for how long": "Hvilken side, og hvor længe",
+   "Start the timer with one tap, and pause it when your baby does. Track left and right if you want to.": "Start timeren med ét tryk, og sæt den på pause, når din baby holder pause. Registrer venstre og højre, hvis du vil.",
+   "More about nursing": "Mere om amning",
+   "Which side, and for how long. Track left, right or both, if you want": "Hvilken side, og hvor længe. Registrer venstre, højre eller begge, hvis du vil",
+   "Pumping": "Pumpning",
+   "Every ounce you pump, no typing": "Hver milliliter, du pumper, uden at taste",
+   "Drag the bottle or tap to add. Pumping is never counted as a feed. The bottle your baby drinks is.": "Træk i flasken, eller tryk for at lægge til. Pumpning tæller aldrig som et måltid. Det gør den flaske, din baby drikker.",
+   "More about pumping": "Mere om pumpning",
+   "Every ounce, no typing. Drag the bottle or tap to add": "Hver milliliter, uden at taste. Træk i flasken, eller tryk for at lægge til",
+   "Feeding and nutrition": "Måltider og ernæring",
+   "Know when the next feed is likely": "Vid, hvornår næste måltid er sandsynligt",
+   "FlowCast learns your baby’s rhythm from every feed you log, bottle, breast or solids. The time of the next feed is free on the Today screen when you log bottles. Showing it beside your baby’s picture on Home, and the rest of the day ahead, are part of Premium. If you only nurse, the FlowCast card is part of Premium too.": "FlowCast lærer din babys rytme af hvert måltid, du logger: flaske, bryst eller fast føde. Tidspunktet for næste måltid er gratis på skærmen I dag, når du logger flasker. At vise det ved siden af din babys billede på Hjem og resten af dagen forude er en del af Premium. Hvis du kun ammer, er FlowCast-kortet også en del af Premium.",
+   "More about FlowCast": "Mere om FlowCast",
+   "The FlowCast screen with Maya’s next feed at about 5:10 PM and the feeds expected after it.": "FlowCast-skærmen med Mayas næste måltid cirka kl. 17.10 og de måltider, der ventes efter det.",
+   "Vitamin D, day by day": "D-vitamin, dag for dag",
+   "With Premium, one tap marks the drops as given for the day.": "Med Premium markerer ét tryk, at dråberne er givet i dag.",
+   "More about vitamin D tracking": "Mere om registrering af D-vitamin",
+   "The vitamin D card on the Today screen, ticked as given today at 3:02 PM.": "D-vitaminkortet på skærmen I dag, markeret som givet i dag kl. 15.02.",
+   "Naps and nights": "Lure og nætter",
+   "Tap Start sleep when your baby falls asleep, and slide to End nap or End night when they are up. A night with wakings stays one sleep.": "Tryk på Start søvn, når din baby falder i søvn, og træk til Afslut lur eller Afslut natten, når din baby er vågen igen. En nat med opvågninger er stadig én søvn.",
+   "More about sleep tracking": "Mere om søvnregistrering",
+   "The whole night, wakings included. One waking, still one night": "Hele natten, også opvågningerne. Én opvågning, stadig én nat",
+   "Wet, dirty or both": "Våd, beskidt eller begge dele",
+   "Log a diaper in one tap, and see today and the last 7 days.": "Log en ble med ét tryk, og se i dag og de seneste 7 dage.",
+   "More about diaper tracking": "Mere om bleregistrering",
+   "Diapers in one tap. Wet, dirty or both": "Bleer med ét tryk. Våd, beskidt eller begge dele",
+   "Growth and development": "Vækst og udvikling",
+   "Follow growth and keep the firsts": "Følg væksten, og gem de første gange",
+   "Add a weight, length or head measurement. The weight curve is included; length and head curves come with Premium. Save the first smile and first steps, with photos.": "Tilføj en måling af vægt, længde eller hovedomfang. Vægtkurven er med gratis; kurverne for længde og hovedomfang følger med Premium. Gem det første smil og de første skridt med billeder.",
+   "More about growth and firsts": "Mere om vækst og de første gange",
+   "A smiling baby, the photo saved with the first social smile.": "En smilende baby, billedet gemt sammen med det første sociale smil.",
+   "First social smile": "Første sociale smil",
+   "8 weeks": "8 uger",
+   "Maya’s weight on the growth curve, at the 54th percentile at the latest weigh-in.": "Mayas vægt på vækstkurven, på 54. percentil ved den seneste vejning.",
+   "Solids and allergens": "Fast føde og allergener",
+   "Starting solid foods?": "Skal I i gang med fast føde?",
+   "Add the foods to a meal, and Feed Flow counts how many of the nine major allergens your baby has tried. Logging foods and reactions is free. The list of which ones, with first dates and tastings, comes with Premium.": "Tilføj fødevarerne til et måltid, så tæller Feed Flow, hvor mange af de ni store allergener din baby har prøvet. Det er gratis at logge mad og reaktioner. Listen over hvilke, med første datoer og smagninger, følger med Premium.",
+   "More about solids and allergens": "Mere om fast føde og allergener",
+   "The solids screen: the common allergens Maya has tasted, with first dates, and foods loved and refused.": "Skærmen for fast føde: de almindelige allergener, Maya har smagt, med første datoer, og mad, hun elsker eller afviser.",
+   "Sickness, symptoms, reactions, medicine and vaccines": "Sygdom, symptomer, reaktioner, medicin og vacciner",
+   "Log it when it happens. Pick the symptoms you see, add a note, and each entry keeps its date for the next appointment. Flag anything you want to ask about, and find it in one list at the visit.": "Log det, når det sker. Vælg de symptomer, du ser, og tilføj en note, så beholder hver registrering sin dato til næste aftale. Markér det, du vil spørge om, og find det på én liste ved besøget.",
+   "More about health tracking": "Mere om sundhedsloggen",
+   "Unwell": "Syg",
+   "Fever": "Feber",
+   "Reaction": "Reaktion",
+   "Logged after lunch": "Logget efter frokost",
+   "Symptoms": "Symptomer",
+   "Rash · spit-up": "Udslæt · gylp",
+   "Medicine": "Medicin",
+   "Given 8:10 AM": "Givet kl. 8.10",
+   "Vaccine": "Vaccine",
+   "6-month visit": "6-månedersundersøgelse",
+   "The report": "Rapporten",
+   "Where it all comes together": "Her samles det hele",
+   "Feeding, sleep, diapers, growth, health and your own comments in one report. Share it before the visit or bring it along. The report is part of Premium.": "Måltider, søvn, bleer, vækst, sundhed og dine egne kommentarer i én rapport. Del den før besøget, eller tag den med. Rapporten er en del af Premium.",
+   "More about the Baby Report": "Mere om babyrapporten",
+   "Maya’s Baby Report with a typical day of feeding, totals and growth measurements.": "Mayas babyrapport med en typisk dag med måltider, totaler og vækstmålinger.",
+   "Family": "Familie",
+   "Share the day": "Del dagen",
+   "Invite the people who help. Give each person a role, such as co-parent, grandparent or nanny, so everyone knows who is who. Everyone you invite can log and see the day. Each person uses their own iPhone.": "Inviter dem, der hjælper. Giv hver person en rolle, for eksempel medforælder, bedsteforælder eller barnepige, så alle ved, hvem der er hvem. Alle, du inviterer, kan logge og se dagen. Hver person bruger sin egen iPhone.",
+   "More about sharing": "Mere om deling",
+   "The Family screen with Maya’s parents, grandparent and nanny, each with a role.": "Familieskærmen med Mayas forældre, bedsteforælder og barnepige, hver med sin rolle.",
+   "Themes": "Temaer",
+   "Four themes": "Fire temaer",
+   "Pick the look that suits your nights.": "Vælg det udseende, der passer til jeres nætter.",
+   "The same bottle screen in the Ocean theme, teal.": "Den samme flaskeskærm i temaet Havets liv, blågrøn.",
+   "The same bottle screen in the Forest theme, green.": "Den samme flaskeskærm i temaet Forårsskov, grøn.",
+   "The same bottle screen in the Aurora Sky theme, purple.": "Den samme flaskeskærm i temaet Nordlyshimmel, lilla.",
+   "The same bottle screen in the Midnight theme, dark blue.": "Den samme flaskeskærm i temaet Midnat, mørkeblå.",
+   "How logging works": "Sådan logger du",
+   "Pick, fill, log, done.": "Vælg, fyld, log, færdig.",
+   "Four steps for a bottle. We made it a little playful, so logging never turns into a chore.": "Fire trin for en flaske. Vi har gjort det lidt legende, så det aldrig bliver en sur pligt at logge.",
+   "Pick what to log": "Vælg, hvad du vil logge",
+   "Tap what you want to log. Feeds, water, diapers, sleep and health are in one menu.": "Tryk på det, du vil logge. Måltider, vand, bleer, søvn og sundhed ligger i én menu.",
+   "The log menu, What do you want to log?, with Diaper, Health, Sleep, Formula and Water, and Formula picked.": "Logmenuen, Hvad vil du logge?, med Ble, Sundhed, Søvn, Erstatning og Vand, hvor Erstatning er valgt.",
+   "Fill the bottle": "Fyld flasken",
+   "Tap a size or drag the slider and the bottle fills. Then press the big round button.": "Tryk på en størrelse, eller træk i skyderen, så fyldes flasken. Tryk så på den store runde knap.",
+   "The bottle step, How big is the bottle?, with 5.5 oz prepared and the big round button below.": "Flasketrinnet, Hvor stor er flasken?, med den tilberedte mængde og den store runde knap nedenunder.",
+   "Log what your baby eats": "Log det, din baby spiser",
+   "Slide the milk level down to what is left, then tap Log · finish.": "Træk mælken ned til det, der er tilbage, og tryk så på Log · afslut.",
+   "The bottle screen with a ring showing the time left, the start and end times, 3 oz taken and 2.5 oz left in the bottle.": "Flaskeskærmen med en ring, der viser den resterende tid, start- og sluttidspunkt og mængderne, der er drukket og tilbage.",
+   "See the whole day": "Se hele dagen",
+   "Every feed lands on one timeline, with one meter for the day.": "Hvert måltid lander på én tidslinje, med én måler for dagen.",
+   "The home screen after the feed: the 3 oz formula bottle on top of the timeline and the day meter at 19.5 oz so far.": "Hjem-skærmen efter måltidet: flasken med modermælkserstatning øverst på tidslinjen og dagens måler med den samlede mængde indtil nu.",
+   "Why we built it": "Derfor lavede vi den",
+   "Easy every day. A complete picture when you need it.": "Let i hverdagen. Hele billedet, når du har brug for det.",
+   "Feed Flow is playful on the surface and careful underneath. Every feed, nap, food, diaper, measurement and health entry is kept with its real time, so the whole story can be read together.": "Feed Flow er legende på overfladen og grundig nedenunder. Hvert måltid, hver lur, fødevare, ble, måling og sundhedsregistrering gemmes med sit rigtige tidspunkt, så det hele kan læses i sammenhæng.",
+   "That matters most at the checkup. The report is made to be handed to a pediatrician, a nurse or a dietitian.": "Det betyder mest ved undersøgelsen. Rapporten er lavet til at give videre til en læge, en sundhedsplejerske eller en diætist.",
+   "Feed Flow records and shows, and compares with published references such as the WHO growth standards. It does not diagnose or give medical advice.": "Feed Flow registrerer og viser, og sammenligner med offentliggjorte referencer som WHO's vækststandarder. Den stiller ikke diagnoser og giver ikke lægelig rådgivning.",
+   "Do you work with babies and families? Tell us what you need:": "Arbejder du med babyer og familier? Fortæl os, hvad du har brug for:",
+   "One calm record for feeding, sleep, diapers, growth and health.": "Én rolig log for måltider, søvn, bleer, vækst og sundhed.",
+   "Download Feed Flow and start logging today.": "Hent Feed Flow, og begynd at logge i dag.",
+   "Made by parents who know what tired is.": "Lavet af forældre, der ved, hvad det vil sige at være træt.",
+   "Feed Flow! is a record-keeping app, not a medical device. It does not diagnose reactions, recommend medicine doses or replace advice from your pediatrician, nurse or lactation consultant.": "Feed Flow! er en app til at føre log, ikke medicinsk udstyr. Den diagnosticerer ikke reaktioner, anbefaler ikke medicindoser og erstatter ikke råd fra din læge, sundhedsplejerske eller amningskonsulent.",
+   "Feed Flow! is the baby tracker for iPhone, built in Norway by Zeolite. Feeding, sleep, diapers, growth and health in one calm, privacy-first app.": "Feed Flow! er babytrackeren til iPhone, lavet i Norge af Zeolite. Måltider, søvn, bleer, vækst og sundhed i én rolig app, hvor privatlivet kommer først."
+  },
+  "fields": {
+   "description": "Babytracker til iPhone, helt på dansk: måltider, søvn, bleer, vækst og sundhed. Det er gratis at logge måltider, søvn og bleer, uden reklamer.",
+   "title": "Babytracker til iPhone: måltider, søvn og bleer | Feed Flow!",
+   "eyebrow": "Babytracker på dansk",
+   "h1": "Den komplette babytracker til iPhone: måltider, søvn, bleer, vækst og sundhed",
+   "intro": "Log hvert måltid, hver lur og hver ble ét sted, og følg din baby på vækstkurverne, med allergener, sygedage, medicin og vacciner lige ved siden af. Appen er helt på dansk og lavet i Norge. Det er gratis at logge måltider, søvn og bleer. Ingen reklamer, og dataene ligger i din egen iCloud.",
+   "s1h": "Alt om din baby, samlet ét sted",
+   "li": [
+    [
+     "Amning",
+     "log en amning med få tryk."
+    ],
+    [
+     "Pumpning",
+     "log, hvor meget du har malket ud, ved siden af det, din baby faktisk drak."
+    ],
+    [
+     "Flaske",
+     "udmalket mælk eller modermælkserstatning, tilberedt og drukket mængde i ml."
+    ],
+    [
+     "Fast føde og vand",
+     "på samme tidslinje, holdt uden for den samlede mælkemængde."
+    ]
+   ],
+   "s1p2": "Dagens samlede mælkemængde tæller modermælkserstatning, udmalket mælk og amning med (amning som et skøn, for ingen kan se, hvor meget en baby drikker ved brystet).",
+   "s2h": "Nedtælling, når du starter flasken i appen",
+   "s2p": "Når du starter flasken i appen, begynder en nedtælling, i appen og på din låseskærm. Den er sat til én time for modermælkserstatning og to timer for udmalket mælk, og du kan ændre begge i Indstillinger.",
+   "alt2": "Feed Flow viser nedtællingen for en flaske med modermælkserstatning.",
+   "s3p": "Inviter din partner, bedsteforældre eller barnepigen. Alle logger fra deres egen iPhone via deres egen iCloud, uden fælles adgangskode og uden grænse for, hvor mange I er. Det er gratis at dele.",
+   "s4p": "Det er gratis og uden reklamer at logge måltider, søvn og bleer, at bruge flaskens nedtælling og at dele med familien. Med Premium får du også:",
+   "li4": [
+    [
+     "FlowCast",
+     "næste måltid ved siden af din babys billede på Hjem og resten af dagen forude, efter cirka fire dages logning. Næste måltid er gratis på I dag, når du logger flasker. Resten af dagen forude er en del af Premium. En hjælp til at planlægge, ikke et skema."
+    ],
+    [
+     "Længde og hovedomfang",
+     "hver måling på vækstkurven sammen med referencekurverne."
+    ],
+    [
+     "Babyrapport",
+     "med måltider, søvn, bleer, vækst og sundhed, klar til at tage med til sundhedsplejersken eller lægen."
+    ],
+    [
+     "D-vitamin",
+     "Registrering af D-vitamin følger med Premium."
+    ]
+   ],
+   "faq_free": "Ja. Det er gratis og uden reklamer at logge måltider, søvn og bleer, at bruge flaskens nedtælling og at dele med familien. Premium er valgfrit.",
+   "ui": {
+    "meta": "Gratis at logge måltider, søvn og bleer · iPhone · Data i din egen iCloud",
+    "tiers": "Hent Feed Flow, og begynd i dag. Det er gratis at logge måltider, søvn og bleer.",
+    "lead": "Én rolig log for måltider, søvn, bleer, vækst og sundhed.",
+    "aside1p": "Måltider, søvn, bleer, vækst og sundhed i én rolig app, helt på dansk.",
+    "blurb": "Feed Flow! er babytrackeren til iPhone, lavet i Norge af Zeolite. Måltider, søvn, bleer, vækst og sundhed i én rolig app, hvor privatlivet kommer først."
+   }
+  }
  }
 }
