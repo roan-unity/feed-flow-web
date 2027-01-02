@@ -220,7 +220,7 @@
      ]
     }
    },
-   "article_h": "What the NHS says about a started bottle",
+   "article_h": "What the official advice says about a started bottle",
    "article": {
     "html": "<p>The NHS says that once your baby has drunk from a bottle of breast milk, it should be used within 1 hour, and anything left over should be thrown away.</p><p>The countdown only measures the time you set. You decide, with the NHS advice and your health visitor or GP.</p><a class=\"text-link\" href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">NHS: expressing and storing breast milk ARROW</a>",
     "disclaimer": {
@@ -300,7 +300,7 @@
    ],
    "crumb": "Formula and bottle tracker",
    "article": {
-    "h": "The NHS pages on bottles",
+    "h": "The official pages on bottles",
     "html": "<a class=\"text-link\" href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/making-up-baby-formula/\" target=\"_blank\" rel=\"noopener\">NHS: how to make up baby formula ARROW</a><br><a class=\"text-link\" href=\"https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding/expressing-breast-milk/\" target=\"_blank\" rel=\"noopener\">NHS: expressing and storing breast milk ARROW</a>",
     "disclaimer": {
      "h": "A record, not medical advice",
@@ -1115,7 +1115,7 @@
    "title": "Baby Report for Your Health Visitor or GP | Feed Flow!",
    "description": "A baby report for your health visitor or GP: feeds, nappies, sleep, growth curves, allergens and reactions. Part of Premium, and private in your iCloud.",
    "h1": "A baby report for your health visitor, from your own log",
-   "hero": "Turn what you log into one clear PDF for your health visitor, GP or lactation consultant. Your log stays private, on your phone and in your own iCloud, until you choose to share. The report is part of Premium, and a Reports Pass opens the report alone.",
+   "hero": "Turn what you log into one clear PDF for your health visitor, GP or lactation consultant. Your log stays private, on your phone and in your own iCloud, until you choose to share. See the current purchase options and regional pricing in the App Store.",
    "heroes": [],
    "benefits": [
     {
@@ -1174,7 +1174,7 @@
    ],
    "en_slug": "baby-report",
    "use": "",
-   "src": "7909f4a87d",
+   "src": "9407f66ee7",
    "slides": {
     "en": {
      "og": "/screens/landing/p4-1690-gb/og-doctor-report.jpg",

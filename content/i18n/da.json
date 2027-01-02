@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Er Feed Flow gratis?",
-   "a": "Den daglige logning er gratis og uden reklamer: måltider, søvn, bleer og fast føde, og deling med de andre omsorgspersoner. Premium giver de dybere visninger, som resten af dagen i FlowCast, hele historikken, højde- og hovedomfangskurver og babyrapporten. Der er en gratis prøveperiode og en engangsbetaling, Livstid, hvis du hellere vil undgå et abonnement. Alt, der har med sikkerhed at gøre, som flaskenedtællingen, ligger aldrig bag en betalingsmur. Aktuelle priser vises i App Store for dit land.",
+   "a": "Den daglige logning er gratis og uden reklamer: måltider, søvn, bleer og fast føde, og deling med de andre omsorgspersoner. Premium giver de dybere visninger, som resten af dagen i FlowCast, ældre totaler og sammenligninger, sporing af D-vitamin, længde- og hovedomfangskurver og babyrapporten. Der er en gratis prøveperiode og en engangsbetaling, Livstid, hvis du hellere vil undgå et abonnement. Alt, der har med sikkerhed at gøre, som flaskenedtællingen, ligger aldrig bag en betalingsmur. Aktuelle priser vises i App Store for dit land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -548,7 +548,7 @@
     ],
     [
      "Er vækstkurverne gratis?",
-     "Det er gratis at logge milepæle i hverdagen. Premium giver fulde vækstkurver, ubegrænset historik og bredere analyser; de aktuelle muligheder står i App Store."
+     "Det er gratis at logge milepæle i hverdagen. Vægtkurven og den seneste percentil er gratis, og længde og hovedomfang på vækstkurven hører til Premium; de aktuelle muligheder står i App Store."
     ]
    ],
    "related": {
@@ -1316,7 +1316,7 @@
     ],
     [
      "Er det gratis at følge blandet fodring?",
-     "Ja. Det er gratis at logge alle slags måltider, uden reklamer. Premium tilføjer FlowCast, aktivitetsfeedet, hele historikken, vækstkurver og babyrapporter."
+     "Ja. Det er gratis at logge alle slags måltider, uden reklamer. Premium tilføjer dagen forude i FlowCast, aktivitetsfeedet, længde- og hovedomfangskurver og babyrapporter."
     ]
    ],
    "related": {
@@ -1382,7 +1382,7 @@
    "h1": "Findes der en gratis tracker til babyens måltider uden reklamer?",
    "intro": "Feed Flow er gratis at logge i og har ingen reklamer. Måltider, søvn og bleer, flaskenedtællingen på låseskærmen og deling med de andre omsorgspersoner er gratis. Premium er valgfrit.",
    "alt": "Feed Flows skærm til modermælkserstatning med en nedtællingsring og mængderne drukket og tilbage.",
-   "body": "\n<section id=\"free\"><h2>Hvad er gratis</h2><ul><li>At logge alle måltider: amning, pumpning, udmalket mælk, modermælkserstatning, vand og fast føde.</li><li>Søvn, som en nat med opvågninger eller en lur, og bleer: våde, beskidte, begge dele eller tørre.</li><li>Flaskenedtællingen på din låseskærm, fra det tidspunkt hver flaske blev lavet.</li><li>Deling i familien med alle, der giver din baby mad.</li><li>Allergenrejsen: introduktion af fødevarer og senere reaktioner.</li><li>D-vitamin-dråber og D-vitaminet på etiketten på din modermælkserstatning.</li><li>Vægt, længde og hovedomfang samt medicin og vacciner i Sundhed.</li><li>Ingen reklamer og ingen sponsorerede mærker af modermælkserstatning.</li></ul></section>\n<section id=\"premium\"><h2>Premium er valgfrit</h2><p>Premium tilføjer dybere visninger af den samme optegnelse, som resten af dagen i FlowCast, hele historikken og babyrapporten til din børnelæge eller amningskonsulent. Alt, der har med sikkerhed at gøre, som flaskenedtællingen, ligger aldrig bag en betalingsmur. Der er en gratis prøveperiode og en engangsbetaling, Livstid, og priserne vises i App Store for dit land. Se <a href=\"/questions\">spørgsmål og svar</a> for detaljer.</p></section>\n<section id=\"scope\"><h2>Hvad Feed Flow er, og hvad den ikke er</h2><p>Feed Flow! Baby Tracker til iPhone er bygget op om måltider først. Den logger også <a href=\"/sleep-tracker\">søvn</a> og <a href=\"/diaper-tracker\">bleer</a> på samme tidslinje, med helbred og vækst i samme app. Den er kun til iPhone i dag. Hvis det er måltiderne, du vil holde styr på, gør den det roligt og gratis.</p><a class=\"text-link\" href=\"/compare\">Sådan vælger du en babytracker <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"free\"><h2>Hvad er gratis</h2><ul><li>At logge alle måltider: amning, pumpning, udmalket mælk, modermælkserstatning, vand og fast føde.</li><li>Søvn, som en nat med opvågninger eller en lur, og bleer: våde, beskidte, begge dele eller tørre.</li><li>Flaskenedtællingen på din låseskærm, fra det tidspunkt hver flaske blev lavet.</li><li>Deling i familien med alle, der giver din baby mad.</li><li>Allergenrejsen: introduktion af fødevarer og senere reaktioner.</li><li>D-vitamin-dråber og D-vitaminet på etiketten på din modermælkserstatning.</li><li>Vægt, længde og hovedomfang samt medicin og vacciner i Sundhed.</li><li>Ingen reklamer og ingen sponsorerede mærker af modermælkserstatning.</li></ul></section>\n<section id=\"premium\"><h2>Premium er valgfrit</h2><p>Premium tilføjer dybere visninger af den samme optegnelse, som resten af dagen i FlowCast, ældre totaler og sammenligninger og babyrapporten til din børnelæge eller amningskonsulent. Alt, der har med sikkerhed at gøre, som flaskenedtællingen, ligger aldrig bag en betalingsmur. Der er en gratis prøveperiode og en engangsbetaling, Livstid, og priserne vises i App Store for dit land. Se <a href=\"/questions\">spørgsmål og svar</a> for detaljer.</p></section>\n<section id=\"scope\"><h2>Hvad Feed Flow er, og hvad den ikke er</h2><p>Feed Flow! Baby Tracker til iPhone er bygget op om måltider først. Den logger også <a href=\"/sleep-tracker\">søvn</a> og <a href=\"/diaper-tracker\">bleer</a> på samme tidslinje, med helbred og vækst i samme app. Den er kun til iPhone i dag. Hvis det er måltiderne, du vil holde styr på, gør den det roligt og gratis.</p><a class=\"text-link\" href=\"/compare\">Sådan vælger du en babytracker <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Er Feed Flow virkelig gratis?",

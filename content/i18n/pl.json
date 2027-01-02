@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Czy Feed Flow jest darmowy?",
-   "a": "Codzienny zapis jest darmowy i bez reklam: karmienia, sen, pieluszki i pokarmy stałe, a także dzielenie się z innymi opiekunami. Premium dodaje głębsze widoki, takie jak reszta dnia w FlowCast, pełna historia, wykresy wzrostu i obwodu głowy oraz raport dziecka. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, jeśli wolisz nie mieć subskrypcji. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie dla butelki, nigdy nie jest za paywallem. Aktualne ceny widzisz w App Store dla swojego kraju.",
+   "a": "Codzienny zapis jest darmowy i bez reklam: karmienia, sen, pieluszki i pokarmy stałe, a także dzielenie się z innymi opiekunami. Premium dodaje głębsze widoki, takie jak reszta dnia w FlowCast, starsze sumy i porównania, śledzenie witaminy D, wykresy wzrostu i obwodu głowy oraz raport dziecka. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, jeśli wolisz nie mieć subskrypcji. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie dla butelki, nigdy nie jest za paywallem. Aktualne ceny widzisz w App Store dla swojego kraju.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -549,7 +549,7 @@
     ],
     [
      "Czy krzywe wzrostu są bezpłatne?",
-     "Codzienne zapisywanie kamieni milowych jest bezpłatne. Premium obejmuje pełne krzywe wzrostu, nieograniczoną historię i szerszą analitykę. Aktualne opcje widać w App Store."
+     "Codzienne zapisywanie kamieni milowych jest bezpłatne. Krzywa wagi i najnowszy centyl są bezpłatne, a długość i obwód głowy na krzywej wzrostu należą do Premium. Aktualne opcje widać w App Store."
     ]
    ],
    "related": {
@@ -1256,7 +1256,7 @@
     ],
     [
      "Czy zapisywanie karmienia mieszanego jest bezpłatne?",
-     "Tak. Zapisywanie każdego rodzaju karmienia jest bezpłatne, bez reklam. Premium dodaje FlowCast, widok aktywności, pełną historię, krzywe wzrostu i Raporty dziecka."
+     "Tak. Zapisywanie każdego rodzaju karmienia jest bezpłatne, bez reklam. Premium dodaje resztę dnia w FlowCast, widok aktywności, krzywe długości i obwodu głowy oraz Raporty dziecka."
     ]
    ],
    "related": {
@@ -1322,7 +1322,7 @@
    "h1": "Czy jest bezpłatna aplikacja do karmienia niemowlaka bez reklam?",
    "intro": "Feed Flow jest bezpłatny w zapisywaniu i nie ma reklam. Karmienia, sen i pieluszki, odliczanie butelki na ekranie blokady i udostępnianie pozostałym opiekunom są bezpłatne. Premium jest opcjonalne.",
    "alt": "Ekran butelki z mlekiem modyfikowanym w Feed Flow z pierścieniem odliczania oraz ilościami wypitą i pozostałą.",
-   "body": "\n<section id=\"free\"><h2>Co jest za darmo</h2><ul><li>Zapisywanie każdego karmienia: karmienia piersią, odciągania, odciągniętego mleka, mleka modyfikowanego, wody i pokarmów stałych.</li><li>Sen, jako noc z przebudzeniami albo drzemka, oraz pieluszki: mokra, brudna, obie lub sucha.</li><li>Odliczanie butelki na ekranie blokady, od chwili przygotowania każdej butelki.</li><li>Udostępnianie rodzinie, każdemu, kto karmi twoje dziecko.</li><li>Wprowadzanie alergenów: pierwsze podania pokarmów i późniejsze reakcje.</li><li>Krople z witaminą D i witamina D podana na etykiecie mleka modyfikowanego.</li><li>Waga, długość i obwód głowy oraz leki i szczepienia w zapisie zdrowia.</li><li>Bez reklam i bez sponsorowanych marek mleka modyfikowanego.</li></ul></section>\n<section id=\"premium\"><h2>Premium jest opcjonalne</h2><p>Premium dodaje głębsze widoki tego samego zapisu, takie jak reszta dnia w FlowCast, pełna historia i Raport dziecka dla pediatry lub doradcy laktacyjnego. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie butelki, nigdy nie jest za paywallem. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, a ceny są pokazane w App Store dla twojego kraju. Szczegóły znajdziesz w <a href=\"/questions\">pytaniach i odpowiedziach</a>.</p></section>\n<section id=\"scope\"><h2>Czym Feed Flow jest, a czym nie jest</h2><p>Feed Flow! Baby Tracker na iPhone'a jest zbudowany wokół karmienia. Zapisuje też <a href=\"/sleep-tracker\">sen</a> i <a href=\"/diaper-tracker\">pieluszki</a> na tej samej osi czasu, a w tej samej aplikacji są zdrowie i wzrost. Dziś działa tylko na iPhonie. Jeśli to karmienie chcesz mieć pod kontrolą, robi to spokojnie i za darmo.</p><a class=\"text-link\" href=\"/compare\">Jak wybrać aplikację dla dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"free\"><h2>Co jest za darmo</h2><ul><li>Zapisywanie każdego karmienia: karmienia piersią, odciągania, odciągniętego mleka, mleka modyfikowanego, wody i pokarmów stałych.</li><li>Sen, jako noc z przebudzeniami albo drzemka, oraz pieluszki: mokra, brudna, obie lub sucha.</li><li>Odliczanie butelki na ekranie blokady, od chwili przygotowania każdej butelki.</li><li>Udostępnianie rodzinie, każdemu, kto karmi twoje dziecko.</li><li>Wprowadzanie alergenów: pierwsze podania pokarmów i późniejsze reakcje.</li><li>Krople z witaminą D i witamina D podana na etykiecie mleka modyfikowanego.</li><li>Waga, długość i obwód głowy oraz leki i szczepienia w zapisie zdrowia.</li><li>Bez reklam i bez sponsorowanych marek mleka modyfikowanego.</li></ul></section>\n<section id=\"premium\"><h2>Premium jest opcjonalne</h2><p>Premium dodaje głębsze widoki tego samego zapisu, takie jak reszta dnia w FlowCast, starsze sumy i porównania oraz Raport dziecka dla pediatry lub doradcy laktacyjnego. Wszystko, co dotyczy bezpieczeństwa, na przykład odliczanie butelki, nigdy nie jest za paywallem. Jest bezpłatny okres próbny i jednorazowa opcja Lifetime, a ceny są pokazane w App Store dla twojego kraju. Szczegóły znajdziesz w <a href=\"/questions\">pytaniach i odpowiedziach</a>.</p></section>\n<section id=\"scope\"><h2>Czym Feed Flow jest, a czym nie jest</h2><p>Feed Flow! Baby Tracker na iPhone'a jest zbudowany wokół karmienia. Zapisuje też <a href=\"/sleep-tracker\">sen</a> i <a href=\"/diaper-tracker\">pieluszki</a> na tej samej osi czasu, a w tej samej aplikacji są zdrowie i wzrost. Dziś działa tylko na iPhonie. Jeśli to karmienie chcesz mieć pod kontrolą, robi to spokojnie i za darmo.</p><a class=\"text-link\" href=\"/compare\">Jak wybrać aplikację dla dziecka <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Czy Feed Flow naprawdę jest bezpłatny?",

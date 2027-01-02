@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Feed Flow è gratis?",
-   "a": "La registrazione di ogni giorno è gratuita e senza pubblicità: poppate, sonno, pannolini e solidi, e la condivisione con chi si occupa del bambino. Premium aggiunge le viste più approfondite, come il resto della giornata in FlowCast, lo storico completo, i grafici di altezza e circonferenza cranica e il report del bambino. C'è una prova gratuita e un'opzione Lifetime una tantum, se preferisci non abbonarti. Tutto ciò che riguarda la sicurezza, come il conto alla rovescia del biberon, non è mai dietro un paywall. I prezzi attuali sono mostrati nell'App Store del tuo paese.",
+   "a": "La registrazione di ogni giorno è gratuita e senza pubblicità: poppate, sonno, pannolini e solidi, e la condivisione con chi si occupa del bambino. Premium aggiunge le viste più approfondite, come il resto della giornata in FlowCast, i totali e i confronti meno recenti, il monitoraggio della vitamina D, i grafici di lunghezza e circonferenza cranica e il report del bambino. C'è una prova gratuita e un'opzione Lifetime una tantum, se preferisci non abbonarti. Tutto ciò che riguarda la sicurezza, come il conto alla rovescia del biberon, non è mai dietro un paywall. I prezzi attuali sono mostrati nell'App Store del tuo paese.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -1234,7 +1234,7 @@
     ],
     [
      "Registrare l'allattamento misto è gratis?",
-     "Sì. Registrare ogni tipo di poppata è gratis, senza pubblicità. Premium aggiunge FlowCast, il registro delle attività, lo storico completo, le curve di crescita e i Report del bambino."
+     "Sì. Registrare ogni tipo di poppata è gratis, senza pubblicità. Premium aggiunge la giornata che ti aspetta in FlowCast, il registro delle attività, le curve di lunghezza e circonferenza cranica e i Report del bambino."
     ]
    ],
    "related": {
@@ -1260,7 +1260,7 @@
    "h1": "Esiste un'app gratuita per le poppate del neonato, senza pubblicità?",
    "intro": "Feed Flow è gratuito per registrare e non ha pubblicità. Poppate, sonno e pannolini, il conto alla rovescia del biberon sulla schermata di blocco e la condivisione con gli altri che si occupano del bambino sono gratuiti. Premium è facoltativo.",
    "alt": "La schermata del biberon di latte artificiale di Feed Flow con un anello del conto alla rovescia e le quantità bevute e rimaste.",
-   "body": "\n<section id=\"free\"><h2>Cosa è gratuito</h2><ul><li>Registrare ogni poppata: allattamento al seno, estrazione, latte estratto, latte artificiale, acqua e solidi.</li><li>Il sonno, come notte con i suoi risvegli o come pisolino, e i pannolini: bagnato, sporco, entrambi o asciutto.</li><li>Il conto alla rovescia del biberon sulla schermata di blocco, dal momento in cui ogni biberon viene preparato.</li><li>La condivisione con la famiglia, con tutti quelli che danno da mangiare al tuo bambino.</li><li>Il percorso degli allergeni: introduzione dei cibi e reazioni successive.</li><li>Le gocce di vitamina D e la vitamina D indicata sull'etichetta del latte artificiale.</li><li>Peso, lunghezza e circonferenza cranica, e medicinali e vaccini nel registro della salute.</li><li>Nessuna pubblicità e nessuna marca di latte artificiale sponsorizzata.</li></ul></section>\n<section id=\"premium\"><h2>Premium è facoltativo</h2><p>Premium aggiunge viste più approfondite dello stesso registro, come il resto della giornata in FlowCast, lo storico completo e il report del bambino per il tuo pediatra o la consulente per l'allattamento. Tutto ciò che riguarda la sicurezza, come il conto alla rovescia del biberon, non è mai dietro un paywall. C'è una prova gratuita e un'opzione Lifetime una tantum, e i prezzi sono mostrati nell'App Store per il tuo paese. Per i dettagli vedi <a href=\"/questions\">domande e risposte</a>.</p></section>\n<section id=\"scope\"><h2>Cos'è Feed Flow, e cosa non è</h2><p>Feed Flow! Baby Tracker per iPhone è pensato prima di tutto per le poppate. Registra anche il <a href=\"/sleep-tracker\">sonno</a> e i <a href=\"/diaper-tracker\">pannolini</a> nella stessa sequenza, con il monitoraggio di salute e crescita nella stessa app. Oggi è solo per iPhone. Se ciò che vuoi tenere sotto controllo sono le poppate, lo fa con calma e gratis.</p><a class=\"text-link\" href=\"/compare\">Come scegliere un'app per il neonato <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"free\"><h2>Cosa è gratuito</h2><ul><li>Registrare ogni poppata: allattamento al seno, estrazione, latte estratto, latte artificiale, acqua e solidi.</li><li>Il sonno, come notte con i suoi risvegli o come pisolino, e i pannolini: bagnato, sporco, entrambi o asciutto.</li><li>Il conto alla rovescia del biberon sulla schermata di blocco, dal momento in cui ogni biberon viene preparato.</li><li>La condivisione con la famiglia, con tutti quelli che danno da mangiare al tuo bambino.</li><li>Il percorso degli allergeni: introduzione dei cibi e reazioni successive.</li><li>Le gocce di vitamina D e la vitamina D indicata sull'etichetta del latte artificiale.</li><li>Peso, lunghezza e circonferenza cranica, e medicinali e vaccini nel registro della salute.</li><li>Nessuna pubblicità e nessuna marca di latte artificiale sponsorizzata.</li></ul></section>\n<section id=\"premium\"><h2>Premium è facoltativo</h2><p>Premium aggiunge viste più approfondite dello stesso registro, come il resto della giornata in FlowCast, i totali e i confronti meno recenti e il report del bambino per il tuo pediatra o la consulente per l'allattamento. Tutto ciò che riguarda la sicurezza, come il conto alla rovescia del biberon, non è mai dietro un paywall. C'è una prova gratuita e un'opzione Lifetime una tantum, e i prezzi sono mostrati nell'App Store per il tuo paese. Per i dettagli vedi <a href=\"/questions\">domande e risposte</a>.</p></section>\n<section id=\"scope\"><h2>Cos'è Feed Flow, e cosa non è</h2><p>Feed Flow! Baby Tracker per iPhone è pensato prima di tutto per le poppate. Registra anche il <a href=\"/sleep-tracker\">sonno</a> e i <a href=\"/diaper-tracker\">pannolini</a> nella stessa sequenza, con il monitoraggio di salute e crescita nella stessa app. Oggi è solo per iPhone. Se ciò che vuoi tenere sotto controllo sono le poppate, lo fa con calma e gratis.</p><a class=\"text-link\" href=\"/compare\">Come scegliere un'app per il neonato <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Feed Flow è davvero gratuito?",
@@ -1699,7 +1699,7 @@
     ],
     [
      "Le curve di crescita sono gratuite?",
-     "Registrare i traguardi di ogni giorno è gratis. Premium include le curve di crescita complete, la cronologia illimitata e analisi più ampie; le opzioni attuali sono mostrate sull'App Store."
+     "Registrare i traguardi di ogni giorno è gratis. La curva del peso e l'ultimo percentile sono gratis, mentre lunghezza e circonferenza cranica sulla curva di crescita fanno parte di Premium; le opzioni attuali sono mostrate sull'App Store."
     ]
    ],
    "related": {

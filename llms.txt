@@ -148,7 +148,7 @@ Feed Flow is a calm baby tracker made for iPhone, and it needs iOS 18 or later. 
 - Why Track Baby Diapers? Counts and Colors (Why a log of wet and dirty diapers helps in the first weeks: what the health sources say about counts and stool color, and what to show your doctor.): https://tryfeedflow.app/guides/why-track-baby-diapers
 - Should You Track Your Baby's Sleep? (What a baby sleep log can and cannot do: seeing naps and nights next to feeds, a night as one sleep with wakings, and what the health sources say.): https://tryfeedflow.app/guides/why-track-baby-sleep
 - Baby Growth Percentile Calculator (Enter your baby's weight, length or head size and age to see the percentile on the growth curve. Corrected age for early babies. Nothing leaves the page.): https://tryfeedflow.app/tools/baby-growth-percentile-calculator
-- Milk Timer: How Long Is This Milk Good For? (Three taps give you a use-by time for breast milk or formula from the CDC, with the NHS time beside it where there is one, and a link to each source.): https://tryfeedflow.app/tools/milk-timer
+- Milk Timer: How Long Is This Milk Good For? (Three taps give you a use-by time for breast milk or formula from official health advice, with a link to each source.): https://tryfeedflow.app/tools/milk-timer
 
 ## Ambassador program
 

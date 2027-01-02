@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Is Feed Flow gratis?",
-   "a": "Dagelijks loggen is gratis en zonder advertenties: voedingen, slaap, luiers en vaste voeding, en delen met de andere verzorgers. Premium voegt de uitgebreidere weergaven toe, zoals de rest van de dag in FlowCast, de volledige geschiedenis, de lengte- en hoofdomtrekgrafieken en het babyrapport. Er is een gratis proefperiode en een eenmalige Levenslang-optie als je liever geen abonnement neemt. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. De actuele prijzen zie je in de App Store voor jouw land.",
+   "a": "Dagelijks loggen is gratis en zonder advertenties: voedingen, slaap, luiers en vaste voeding, en delen met de andere verzorgers. Premium voegt de uitgebreidere weergaven toe, zoals de rest van de dag in FlowCast, oudere totalen en vergelijkingen, het bijhouden van vitamine D, de lengte- en hoofdomtrekgrafieken en het babyrapport. Er is een gratis proefperiode en een eenmalige Levenslang-optie als je liever geen abonnement neemt. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. De actuele prijzen zie je in de App Store voor jouw land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -788,7 +788,7 @@
     ],
     [
      "Zijn groeicurven gratis?",
-     "Het loggen van mijlpalen is gratis. Premium bevat volledige groeicurven, onbeperkte geschiedenis en uitgebreidere inzichten; de actuele opties staan in de App Store."
+     "Het loggen van mijlpalen is gratis. De gewichtscurve en het laatste percentiel zijn gratis, en lengte en hoofdomtrek op de groeicurve horen bij Premium; de actuele opties staan in de App Store."
     ]
    ],
    "related": {
@@ -1533,7 +1533,7 @@
     ],
     [
      "Is het bijhouden van combinatievoeding gratis?",
-     "Ja. Het loggen van elke soort voeding is gratis, zonder advertenties. Premium voegt FlowCast, het activiteitenoverzicht, de volledige geschiedenis, groeicurves en babyrapporten toe."
+     "Ja. Het loggen van elke soort voeding is gratis, zonder advertenties. Premium voegt de rest van de dag in FlowCast, het activiteitenoverzicht, de lengte- en hoofdomtrekcurves en babyrapporten toe."
     ]
    ],
    "related": {
@@ -2104,7 +2104,7 @@
    "h1": "Is er een gratis babytracker voor voedingen zonder advertenties?",
    "intro": "Feed Flow is gratis om te loggen en heeft geen advertenties. Voedingen, slaap en luiers, de flesaftelling op het vergrendelscherm en delen met de andere verzorgers zijn gratis. Premium is optioneel.",
    "alt": "Het flesvoedingsscherm van Feed Flow met een aftelring en de gedronken en resterende hoeveelheden.",
-   "body": "\n<section id=\"free\"><h2>Wat gratis is</h2><ul><li>Elke voeding loggen: borstvoeding, kolven, afgekolfde melk, flesvoeding, water en vaste voeding.</li><li>Slaap, als nacht met de keren dat je baby wakker werd of als dutje, en luiers: nat, vies, beide of droog.</li><li>De flesaftelling op je vergrendelscherm, vanaf het moment dat elk flesje is gemaakt.</li><li>Delen met het gezin en iedereen die je baby voedt.</li><li>Het allergenenoverzicht: kennismaken met voedingsmiddelen en latere reacties.</li><li>Vitamine D-druppels en de vitamine D op het etiket van je flesvoeding.</li><li>Gewicht, lengte en hoofdomtrek, en medicijnen en vaccinaties in het gezondheidsoverzicht.</li><li>Geen advertenties en geen gesponsorde merken flesvoeding.</li></ul></section>\n<section id=\"premium\"><h2>Premium is optioneel</h2><p>Premium voegt uitgebreidere weergaven van hetzelfde logboek toe, zoals de rest van de dag in FlowCast, de volledige geschiedenis en het babyrapport voor je kinderarts of lactatiekundige. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. Er is een gratis proefperiode en een eenmalige Levenslang-optie, en de prijzen staan voor jouw land in de App Store. Zie <a href=\"/questions\">de vragen en antwoorden</a> voor details.</p></section>\n<section id=\"scope\"><h2>Wat Feed Flow wel en niet is</h2><p>Feed Flow! Baby Tracker voor iPhone is gebouwd rond voeding. De app logt ook <a href=\"/sleep-tracker\">slaap</a> en <a href=\"/diaper-tracker\">luiers</a> in dezelfde tijdlijn, met gezondheid en groei in dezelfde app. Voorlopig alleen voor iPhone. Wil je vooral voedingen bijhouden, dan doet de app dat rustig en gratis.</p><a class=\"text-link\" href=\"/compare\">Zo kies je een babytracker <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "body": "\n<section id=\"free\"><h2>Wat gratis is</h2><ul><li>Elke voeding loggen: borstvoeding, kolven, afgekolfde melk, flesvoeding, water en vaste voeding.</li><li>Slaap, als nacht met de keren dat je baby wakker werd of als dutje, en luiers: nat, vies, beide of droog.</li><li>De flesaftelling op je vergrendelscherm, vanaf het moment dat elk flesje is gemaakt.</li><li>Delen met het gezin en iedereen die je baby voedt.</li><li>Het allergenenoverzicht: kennismaken met voedingsmiddelen en latere reacties.</li><li>Vitamine D-druppels en de vitamine D op het etiket van je flesvoeding.</li><li>Gewicht, lengte en hoofdomtrek, en medicijnen en vaccinaties in het gezondheidsoverzicht.</li><li>Geen advertenties en geen gesponsorde merken flesvoeding.</li></ul></section>\n<section id=\"premium\"><h2>Premium is optioneel</h2><p>Premium voegt uitgebreidere weergaven van hetzelfde logboek toe, zoals de rest van de dag in FlowCast, oudere totalen en vergelijkingen en het babyrapport voor je kinderarts of lactatiekundige. Alles wat met veiligheid te maken heeft, zoals de flesaftelling, zit nooit achter een betaalmuur. Er is een gratis proefperiode en een eenmalige Levenslang-optie, en de prijzen staan voor jouw land in de App Store. Zie <a href=\"/questions\">de vragen en antwoorden</a> voor details.</p></section>\n<section id=\"scope\"><h2>Wat Feed Flow wel en niet is</h2><p>Feed Flow! Baby Tracker voor iPhone is gebouwd rond voeding. De app logt ook <a href=\"/sleep-tracker\">slaap</a> en <a href=\"/diaper-tracker\">luiers</a> in dezelfde tijdlijn, met gezondheid en groei in dezelfde app. Voorlopig alleen voor iPhone. Wil je vooral voedingen bijhouden, dan doet de app dat rustig en gratis.</p><a class=\"text-link\" href=\"/compare\">Zo kies je een babytracker <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
    "faqs": [
     [
      "Is Feed Flow echt gratis?",

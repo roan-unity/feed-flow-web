@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "¿Feed Flow es gratis?",
-   "a": "Registrar a diario es gratis y no tiene anuncios: tomas, sueño, pañales y sólidos, y compartir con los demás cuidadores. Premium agrega las vistas más a fondo, como el resto del día por delante en FlowCast, el historial completo, las curvas de talla y perímetro de la cabeza y el informe del bebé. Hay una prueba gratis y, si prefieres no suscribirte, una opción de por vida de pago único. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Los precios actuales aparecen en la App Store de tu país.",
+   "a": "Registrar a diario es gratis y no tiene anuncios: tomas, sueño, pañales y sólidos, y compartir con los demás cuidadores. Premium agrega las vistas más a fondo, como el resto del día por delante en FlowCast, los totales y comparaciones anteriores, el seguimiento de la vitamina D, las curvas de talla y perímetro de la cabeza y el informe del bebé. Hay una prueba gratis y, si prefieres no suscribirte, una opción de por vida de pago único. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Los precios actuales aparecen en la App Store de tu país.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -614,7 +614,7 @@
     ],
     [
      "¿Registrar la lactancia mixta es gratis?",
-     "Sí. Registrar todo tipo de tomas es gratis, sin anuncios. Premium agrega FlowCast, el registro de actividad, el historial completo, las curvas de crecimiento y los Informes del bebé."
+     "Sí. Registrar todo tipo de tomas es gratis, sin anuncios. Premium agrega el día por delante en FlowCast, el registro de actividad, las curvas de talla y perímetro de la cabeza y los Informes del bebé."
     ]
    ],
    "related": {
@@ -680,7 +680,7 @@
    "h1": "¿Hay una app gratis para registrar las tomas del bebé, sin anuncios?",
    "intro": "Feed Flow es gratis para registrar y no tiene anuncios. Las tomas, el sueño y los pañales, la cuenta regresiva del biberón en la pantalla de bloqueo y compartir con los demás cuidadores son gratis. Premium es opcional.",
    "alt": "La pantalla de biberón de fórmula de Feed Flow, con un anillo de cuenta regresiva y las cantidades tomadas y restantes.",
-   "body": "<section id=\"free\"><h2>Lo que es gratis</h2><ul><li>Registrar todas las tomas: lactancia, extracción, leche extraída, fórmula, agua y sólidos.</li><li>El sueño, como una noche con sus despertares o como una siesta, y los pañales: mojado, sucio, ambos o seco.</li><li>La cuenta regresiva del biberón en tu pantalla de bloqueo, desde que se prepara cada uno.</li><li>Compartir con la familia, con todas las personas que dan de comer a tu bebé.</li><li>La ruta de alérgenos: los alimentos que se introducen y las reacciones que vienen después.</li><li>Las gotas de vitamina D y la vitamina D de la etiqueta de tu fórmula.</li><li>Peso, talla y perímetro cefálico, y medicamentos y vacunas en el registro de salud.</li><li>Sin anuncios y sin marcas de fórmula patrocinadas.</li></ul></section>\n<section id=\"premium\"><h2>Premium es opcional</h2><p>Premium agrega vistas más a fondo del mismo registro, como el resto del día por delante en FlowCast, el historial completo y el informe del bebé para tu pediatra o tu asesora de lactancia. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Hay una prueba gratis y una opción de por vida de pago único, y los precios aparecen en la App Store de tu país. Mira <a href=\"/questions\">las preguntas y respuestas</a> para más detalles.</p></section>\n<section id=\"scope\"><h2>Lo que Feed Flow es, y lo que no es</h2><p>Feed Flow! Baby Tracker para iPhone está pensada primero alrededor de la alimentación. También registra el <a href=\"/sleep-tracker\">sueño</a> y los <a href=\"/diaper-tracker\">pañales</a> en la misma línea de tiempo, con salud y crecimiento en la misma app. Hoy es solo para iPhone. Si lo que quieres es llevar la cuenta de las tomas, lo hace con calma y gratis.</p><a class=\"text-link\" href=\"/compare\">Cómo elegir una app para el bebé <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
+   "body": "<section id=\"free\"><h2>Lo que es gratis</h2><ul><li>Registrar todas las tomas: lactancia, extracción, leche extraída, fórmula, agua y sólidos.</li><li>El sueño, como una noche con sus despertares o como una siesta, y los pañales: mojado, sucio, ambos o seco.</li><li>La cuenta regresiva del biberón en tu pantalla de bloqueo, desde que se prepara cada uno.</li><li>Compartir con la familia, con todas las personas que dan de comer a tu bebé.</li><li>La ruta de alérgenos: los alimentos que se introducen y las reacciones que vienen después.</li><li>Las gotas de vitamina D y la vitamina D de la etiqueta de tu fórmula.</li><li>Peso, talla y perímetro cefálico, y medicamentos y vacunas en el registro de salud.</li><li>Sin anuncios y sin marcas de fórmula patrocinadas.</li></ul></section>\n<section id=\"premium\"><h2>Premium es opcional</h2><p>Premium agrega vistas más a fondo del mismo registro, como el resto del día por delante en FlowCast, los totales y comparaciones anteriores y el informe del bebé para tu pediatra o tu asesora de lactancia. Lo que tiene que ver con la seguridad, como la cuenta regresiva del biberón, nunca queda detrás de un pago. Hay una prueba gratis y una opción de por vida de pago único, y los precios aparecen en la App Store de tu país. Mira <a href=\"/questions\">las preguntas y respuestas</a> para más detalles.</p></section>\n<section id=\"scope\"><h2>Lo que Feed Flow es, y lo que no es</h2><p>Feed Flow! Baby Tracker para iPhone está pensada primero alrededor de la alimentación. También registra el <a href=\"/sleep-tracker\">sueño</a> y los <a href=\"/diaper-tracker\">pañales</a> en la misma línea de tiempo, con salud y crecimiento en la misma app. Hoy es solo para iPhone. Si lo que quieres es llevar la cuenta de las tomas, lo hace con calma y gratis.</p><a class=\"text-link\" href=\"/compare\">Cómo elegir una app para el bebé <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
    "faqs": [
     [
      "¿Feed Flow es de verdad gratis?",
@@ -910,7 +910,7 @@
     ],
     [
      "¿Las curvas de crecimiento son gratis?",
-     "Registrar los hitos del desarrollo del día a día es gratis. Premium incluye las curvas de crecimiento completas, historial ilimitado y análisis más amplios; la App Store muestra las opciones actuales."
+     "Registrar los hitos del desarrollo del día a día es gratis. La curva de peso y el percentil más reciente son gratis, y la talla y el perímetro cefálico en la curva de crecimiento son parte de Premium; la App Store muestra las opciones actuales."
     ]
    ],
    "related": {

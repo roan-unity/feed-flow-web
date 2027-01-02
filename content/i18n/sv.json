@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Är Feed Flow gratis?",
-   "a": "Den dagliga loggningen är gratis och utan reklam: måltider, sömn, blöjor och fast föda, och delning med de andra omsorgspersonerna. Premium lägger till de djupare vyerna, som resten av dagen i FlowCast, hela historiken, längd- och huvudomfångskurvor och bebisrapporten. Det finns en gratis provperiod, och ett engångsalternativ, Livstid, om du hellre inte vill prenumerera. Allt som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Aktuella priser visas i App Store för ditt land.",
+   "a": "Den dagliga loggningen är gratis och utan reklam: måltider, sömn, blöjor och fast föda, och delning med de andra omsorgspersonerna. Premium lägger till de djupare vyerna, som resten av dagen i FlowCast, äldre summor och jämförelser, spårning av D-vitamin, längd- och huvudomfångskurvor och bebisrapporten. Det finns en gratis provperiod, och ett engångsalternativ, Livstid, om du hellre inte vill prenumerera. Allt som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Aktuella priser visas i App Store för ditt land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -548,7 +548,7 @@
     ],
     [
      "Är tillväxtkurvorna gratis?",
-     "Att logga milstolpar i vardagen är gratis. Premium ger fullständiga tillväxtkurvor, obegränsad historik och bredare analyser. Aktuella alternativ visas i App Store."
+     "Att logga milstolpar i vardagen är gratis. Viktkurvan och den senaste percentilen är gratis, och längd och huvudomfång på tillväxtkurvan ingår i Premium. Aktuella alternativ visas i App Store."
     ]
    ],
    "queries": [
@@ -1317,7 +1317,7 @@
     ],
     [
      "Är det gratis att logga blandad matning?",
-     "Ja. Att logga alla sorters måltider är gratis, utan annonser. Premium lägger till FlowCast, aktivitetsflödet, hela historiken, tillväxtkurvor och Bebisrapporter."
+     "Ja. Att logga alla sorters måltider är gratis, utan annonser. Premium lägger till dagen framöver i FlowCast, aktivitetsflödet, längd- och huvudomfångskurvor och Bebisrapporter."
     ]
    ],
    "related": {
@@ -1383,7 +1383,7 @@
    "h1": "Finns det en gratis matningslogg för bebis utan annonser?",
    "intro": "Feed Flow är gratis att logga i och har inga annonser. Måltider, sömn och blöjor, flaskans nedräkning på låsskärmen och delning med de andra omsorgspersonerna är gratis. Premium är valfritt.",
    "alt": "Feed Flows skärm för ersättningsflaska med en nedräkningsring och mängderna som tagits och blivit kvar.",
-   "body": "<section id=\"free\"><h2>Det här är gratis</h2><ul><li>Att logga varje måltid: amning, pumpning, pumpad mjölk, ersättning, vatten och fast föda.</li><li>Sömn, som en natt med uppvaknanden eller en tupplur, och blöjor: blöta, bajs, båda eller torra.</li><li>Flaskans nedräkning på låsskärmen, från när varje flaska gjordes i ordning.</li><li>Delning med familjen, med alla som matar din bebis.</li><li>Allergenresan: introduktioner av mat och reaktioner efteråt.</li><li>D-vitamindroppar och D-vitaminet på ersättningens etikett.</li><li>Vikt, längd och huvudomfång, samt mediciner och vaccin i hälsoregistret.</li><li>Inga annonser, och inga sponsrade ersättningsmärken.</li></ul></section><section id=\"premium\"><h2>Premium är valfritt</h2><p>Premium ger djupare vyer av samma logg, som resten av dagen i FlowCast, hela historiken och bebisrapporten till barnläkaren eller amningsrådgivaren. Det som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Det finns en gratis provperiod och ett engångsköp, Livstid, och priserna visas i App Store för ditt land. Mer finns i <a href=\"/questions\">frågor och svar</a>.</p></section><section id=\"scope\"><h2>Vad Feed Flow är, och inte är</h2><p>Feed Flow! Baby Tracker för iPhone är byggd kring matning först. Appen loggar också <a href=\"/sleep-tracker\">sömn</a> och <a href=\"/diaper-tracker\">blöjor</a> på samma tidslinje, med hälsa och tillväxt i samma app. Den finns bara för iPhone idag. Är det matningen du vill ha koll på gör appen det lugnt och gratis.</p><a class=\"text-link\" href=\"/compare\">Så väljer du bebisapp <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
+   "body": "<section id=\"free\"><h2>Det här är gratis</h2><ul><li>Att logga varje måltid: amning, pumpning, pumpad mjölk, ersättning, vatten och fast föda.</li><li>Sömn, som en natt med uppvaknanden eller en tupplur, och blöjor: blöta, bajs, båda eller torra.</li><li>Flaskans nedräkning på låsskärmen, från när varje flaska gjordes i ordning.</li><li>Delning med familjen, med alla som matar din bebis.</li><li>Allergenresan: introduktioner av mat och reaktioner efteråt.</li><li>D-vitamindroppar och D-vitaminet på ersättningens etikett.</li><li>Vikt, längd och huvudomfång, samt mediciner och vaccin i hälsoregistret.</li><li>Inga annonser, och inga sponsrade ersättningsmärken.</li></ul></section><section id=\"premium\"><h2>Premium är valfritt</h2><p>Premium ger djupare vyer av samma logg, som resten av dagen i FlowCast, äldre summor och jämförelser och bebisrapporten till barnläkaren eller amningsrådgivaren. Det som rör säkerhet, som flaskans nedräkning, ligger aldrig bakom en betalvägg. Det finns en gratis provperiod och ett engångsköp, Livstid, och priserna visas i App Store för ditt land. Mer finns i <a href=\"/questions\">frågor och svar</a>.</p></section><section id=\"scope\"><h2>Vad Feed Flow är, och inte är</h2><p>Feed Flow! Baby Tracker för iPhone är byggd kring matning först. Appen loggar också <a href=\"/sleep-tracker\">sömn</a> och <a href=\"/diaper-tracker\">blöjor</a> på samma tidslinje, med hälsa och tillväxt i samma app. Den finns bara för iPhone idag. Är det matningen du vill ha koll på gör appen det lugnt och gratis.</p><a class=\"text-link\" href=\"/compare\">Så väljer du bebisapp <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>",
    "faqs": [
     [
      "Är Feed Flow verkligen gratis?",

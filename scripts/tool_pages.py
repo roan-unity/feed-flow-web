@@ -241,9 +241,9 @@ TOOLS = [
     {
         "slug": EN_SLUG, "file": EN_SLUG + ".html", "active": "resources", "guide": True, "tool": True, "date": DATE,
         "title": "Milk Timer: How Long Is This Milk Good For? | Feed Flow",
-        "description": "Three taps give you a use-by time for breast milk or formula from the CDC, with the NHS time beside it where there is one, and a link to each source.",
+        "description": "Three taps give you a use-by time for breast milk or formula from official health advice, with a link to each source.",
         "eyebrow": "Milk timer", "h1": "How long is this milk good for?",
-        "intro": "Three taps, and you get a use-by time or date from the CDC or the NHS, with a link to the page it comes from.",
+        "intro": "Three taps, and you get a use-by time or date from official health advice, with a link to the page it comes from.",
         **_IMAGE, "alt": "An iPhone Lock Screen showing Feed Flow's bottle countdown with 49:48 left, a 6.5 oz bottle, 4.5 oz taken and 2 oz left.",
         "tool_html": _tool_html("en"), "body": BODY["en"](), "faqs": FAQS["en"],
         "related": [("/guides/breast-milk-storage", "How long breast milk keeps"), ("/guides/formula-safety", "Formula preparation & storage"), ("/bottle-countdown", "Bottle countdown on the Lock Screen")],
@@ -253,9 +253,9 @@ TOOLS = [
     {
         "slug": ES_SLUG, "file": ES_SLUG + ".html", "active": "resources", "lang": "es", "ui": "es", "guide": True, "tool": True, "date": DATE,
         "title": "Cuánto dura la leche: calcula la hora límite | Feed Flow",
-        "description": "En tres toques ves hasta qué hora usar la leche materna o la fórmula, con los tiempos de los CDC y del NHS lado a lado y el enlace a cada fuente.",
+        "description": "En tres toques ves hasta qué hora usar la leche materna o la fórmula, según las recomendaciones oficiales de salud, con el enlace a cada fuente.",
         "eyebrow": "Cuánto dura la leche", "h1": "¿Cuánto dura esta leche?",
-        "intro": "Tres toques y tienes una hora límite de los CDC o del NHS, con el enlace a la página de donde sale.",
+        "intro": "Tres toques y tienes una hora límite según las recomendaciones oficiales, con el enlace a la página de donde sale.",
         **_IMAGE, "alt": "La pantalla bloqueada de un iPhone con la cuenta regresiva del biberón de Feed Flow: quedan 49:48, biberón de 6.5 oz, 4.5 oz tomadas y 2 oz restantes.",
         "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
         "related": [("/es/guias/cuanto-dura-la-leche-materna", "Cuánto dura la leche materna"), ("/es/guias/lactancia-mixta", "Lactancia mixta"), ("/es", "Feed Flow en español")],
