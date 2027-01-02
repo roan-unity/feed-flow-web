@@ -17,8 +17,8 @@
  "questions": {
   "android": {
    "q": "¿Feed Flow está disponible para Android?",
-   "a": "No. Hoy Feed Flow es una app para iPhone. Empezamos en iPhone por la privacidad: el registro de alimentación y salud de un bebé puede ser delicado, y en iPhone se queda en el teléfono y en el iCloud de la propia familia.",
-   "src": "15ba3e373d"
+   "a": "No. Feed Flow es una app para iPhone. Elegimos el iPhone por su privacidad y seguridad: el registro de alimentación y salud de un bebé puede ser delicado, y en iPhone se queda en el teléfono y en el iCloud de la propia familia.",
+   "src": "6e30269497"
   },
   "no-iphone-professional": {
    "q": "Soy profesional y no tengo iPhone. ¿Puedo usarla con las familias?",
@@ -28,27 +28,27 @@
   "free": {
    "q": "¿Feed Flow es gratis?",
    "a": "Registrar a diario es gratis y no tiene anuncios: tomas, sueño, pañales y sólidos, y compartir con los demás cuidadores. Premium agrega las vistas más detalladas, como el resto del día por delante en FlowCast, las comparaciones y los totales más antiguos, el seguimiento de la vitamina D, las curvas de talla y perímetro cefálico y el informe del bebé. Hay una prueba gratis y, si prefieres no suscribirte, una opción de por vida de pago único. La cuenta atrás del biberón es gratis. Los precios actuales aparecen en la App Store de tu país.",
-   "src": "ff44211071"
+   "src": "03a6e6b28b"
   },
   "real-app": {
    "q": "¿Es una app terminada o un prototipo?",
    "a": "Es una app real, disponible en la App Store, y se actualiza seguido.",
-   "src": "d50519c34a"
+   "src": "d50574960e"
   },
   "ipad-watch": {
    "q": "¿Funciona en iPad o en Apple Watch?",
-   "a": "Feed Flow está hecha para iPhone. Se abre en iPad, pero no está diseñada para la pantalla grande. Todavía no hay app para Apple Watch.",
-   "src": "fa7e1bf62e"
+   "a": "Feed Flow está hecha para iPhone y necesita iOS 18 o posterior. Se abre en iPad, pero no está diseñada para la pantalla grande. No hay app para Apple Watch ni widgets para la pantalla de inicio. En iPhone, la cuenta atrás del biberón también se ve en directo en la pantalla de bloqueo.",
+   "src": "2e1d9fbea9"
   },
   "languages": {
    "q": "¿En qué idiomas está la app?",
-   "a": "Inglés, noruego, sueco, danés, finlandés, alemán, español, francés, italiano, neerlandés, polaco y portugués. La app sigue el idioma de tu iPhone y puedes cambiarlo dentro de la app.",
-   "src": "54cd82a3c9"
+   "a": "Inglés, noruego, sueco, danés, finlandés, alemán, español, francés, italiano, neerlandés, polaco y portugués (Brasil). La app sigue el idioma de tu iPhone y puedes cambiarlo dentro de la app.",
+   "src": "5d1340e386"
   },
   "units": {
    "q": "¿Puedo usar onzas y mililitros?",
-   "a": "Sí. En Ajustes eliges onzas o mililitros, y reloj de 12 o de 24 horas. La energía se puede ver en kcal o en kJ (kJ desde la versión 1.68.0).",
-   "src": "5e2fd5e319"
+   "a": "Sí. En Ajustes eliges onzas o mililitros, y reloj de 12 o de 24 horas. La energía se puede ver en kcal o en kJ.",
+   "src": "a571eb10ea"
   },
   "code-country": {
    "q": "Mi código de regalo dice que no es válido. ¿Qué pasa?",
@@ -57,13 +57,13 @@
   },
   "numbers-stress": {
    "q": "¿Contar cada mililitro no vuelve estresante la alimentación?",
-   "a": "Puede pasar, y lo tomamos en serio. A algunas familias les va mejor sin registrar nada, y una buena app tiene que ser fácil de dejar. En Feed Flow la lactancia es un cronómetro, sin cantidad que escribir. Tú eliges qué registrar, y la app nunca te dice que tu bebé tomó suficiente o muy poco.",
-   "src": "878b11dff0"
+   "a": "Puede pasar, y lo tomamos en serio. A algunas familias les va mejor sin registrar nada, y una buena app tiene que ser fácil de dejar. En Feed Flow la lactancia es un cronómetro y no pide ninguna cantidad. Si quieres, puedes activar una valoración aproximada, desde probar hasta mucho. Tú eliges qué registrar. La app no puede saber si tu bebé ha tomado suficiente.",
+   "src": "034cda913a"
   },
   "will-parents-log": {
    "q": "¿De verdad van a seguir registrando unos papás cansados?",
-   "a": "Solo si toma segundos. Una toma es un toque para empezar, un pañal es un toque, y Despierto se puede tocar desde la pantalla de bloqueo. Cuando dos personas cuidan al bebé, las dos registran en el mismo historial, así que nadie tiene que acordarse por la otra.",
-   "src": "785bc874a6"
+   "a": "Solo si toma segundos. Una toma es un toque para empezar, para un pañal eliges Pañal y un toque lo guarda, y el sueño se puede terminar desde la pantalla de bloqueo. Cuando dos personas cuidan al bebé, las dos registran en el mismo historial, así que nadie tiene que acordarse por la otra.",
+   "src": "2339d56e46"
   },
   "outgrow": {
    "q": "¿Tenemos que registrar para siempre?",
@@ -72,28 +72,28 @@
   },
   "nursing-amount": {
    "q": "¿Por qué la app muestra una cantidad para la lactancia si nadie puede medirla?",
-   "a": "Tienes razón, nadie puede medirla. Cuando das pecho, solo registras el tiempo. En el total de leche del día, cada sesión de pecho se suma como una cantidad típica para tu bebé, nunca calculada a partir de los minutos, y aparece marcada como estimación. Está ahí para que el día cuadre en las familias que combinan pecho y biberón. Si ese número te preocupa más de lo que te ayuda, puedes dejar la lactancia fuera de lo que registras, y seguimos trabajando en cómo se muestra.",
-   "src": "fbf1e78a27"
+   "a": "Tienes razón, nadie puede medirla. Cuando das pecho, registras el tiempo, y una valoración aproximada si la activas. Cuando el total de leche del día incluye la lactancia, cada sesión cuenta como una cantidad típica para la edad de tu bebé, nunca calculada a partir de los minutos, y aparece marcada como estimación. Está ahí para que el día cuadre en las familias que combinan pecho y biberón. Si ese número te preocupa más de lo que te ayuda, puedes dejar la lactancia fuera de lo que registras.",
+   "src": "6ec4c0c9be"
   },
   "just-another": {
    "q": "¿No es solo otra app de alimentación?",
-   "a": "Registra mucho más que tomas. El historial reúne alimentación, sueño, pañales, sólidos con alérgenos y reacciones, medicamentos, vacunas, vitamina D, crecimiento en las curvas de la OMS y hitos, y todo se junta en un informe. La alimentación es donde empezamos y lo que mejor conocemos, y lo demás se sumó porque las mamás y los papás pedían una sola app en lugar de varias.",
-   "src": "afb23cad1a"
+   "a": "Registra mucho más que tomas. El historial reúne alimentación, sueño, pañales, sólidos con alérgenos y reacciones, medicamentos, vacunas, curvas de crecimiento e hitos. Con Premium, además, suma la vitamina D y lo reúne todo en un informe. La alimentación es donde empezamos y lo que mejor conocemos, y lo demás se sumó porque las mamás y los papás pedían una sola app en lugar de varias.",
+   "src": "d49b888aac"
   },
   "vs-others": {
    "q": "¿En qué se diferencia de Huckleberry, Nara o Baby Tracker?",
-   "a": "Son buenas apps. Huckleberry se centra en planes de sueño y horarios de siestas. Feed Flow se centra en la alimentación, con el registro de salud y el informe al lado, y no arma horarios de sueño. Si lo que necesitas es guía para dormir, elige una app de sueño. Si quieres ver cómo encajan la comida, los pañales, el crecimiento y las reacciones, eso es lo que construimos. Las páginas de comparación explican cada app de forma justa.",
-   "src": "b9480922f7"
+   "a": "Son buenas apps. Huckleberry se centra en planes de sueño y horarios de siestas. Feed Flow reúne alimentación, sueño, pañales, crecimiento y salud en un solo historial, y no arma horarios de sueño. Si lo que necesitas es guía para dormir, elige una app de sueño. Si quieres ver cómo encajan la comida, los pañales, el crecimiento y las reacciones, eso es lo que construimos. Nuestras páginas de comparación explican cada app de forma justa: https://tryfeedflow.app/compare",
+   "src": "da656ee004"
   },
   "already-notes": {
    "q": "Las familias ya usan la app de notas. ¿Para qué cambiar?",
    "a": "Las notas funcionan, hasta que alguien pregunta cómo fueron los últimos cinco días. Entonces te toca subir y subir por la pantalla. Feed Flow es tan rápida como escribir una nota, y además te suma los días: tomas, pañales mojados y sucios, peso, y un informe que puedes entregar en la consulta.",
-   "src": "ebae036d68"
+   "src": "5583bae563"
   },
   "where-data": {
    "q": "¿Dónde se guardan los datos de mi bebé?",
-   "a": "En tu iPhone y en tu propio iCloud. La app no tiene anuncios ni rastreadores publicitarios, y no tenemos un servidor que guarde el historial de tu bebé. Tú decides a quién invitas y qué compartes.",
-   "src": "7ba634ebb4"
+   "a": "En tus teléfonos y en el iCloud de la persona que agregó al bebé. La app no tiene anuncios ni rastreadores publicitarios, y no tenemos un servidor que guarde el historial de tu bebé. Tú decides a quién invitas y qué compartes.",
+   "src": "fbc1155ea6"
   },
   "who-sees": {
    "q": "¿Feed Flow o un profesional pueden ver el historial de mi bebé?",
@@ -102,8 +102,8 @@
   },
   "export": {
    "q": "¿Puedo sacar mis datos de la app?",
-   "a": "Sí. Puedes descargar tus propios datos gratis. Premium incluye el informe del bebé en PDF.",
-   "src": "0e2bb05934"
+   "a": "Sí. Abre Ajustes, luego Datos, y toca Descargar mis datos. Recibes un archivo JSON con todo lo que escribiste, una cronología en CSV por cada hijo y un README que los explica. Las fotos no se incluyen. El informe del bebé en PDF forma parte de Premium.",
+   "src": "63e2ee44c0"
   },
   "delete-data": {
    "q": "¿Cómo borro mis datos?",
@@ -112,18 +112,18 @@
   },
   "reinstall": {
    "q": "¿Pierdo mis datos si reinstalo la app?",
-   "a": "No, mientras la sincronización con iCloud esté activada. Tus datos vuelven cuando reinstalas e inicias sesión con el mismo Apple ID. Si guardabas los datos solo en el teléfono, con iCloud apagado, al reinstalar empiezas desde cero, así que deja la sincronización activada como red de seguridad.",
-   "src": "a9475703ea"
+   "a": "La mayor parte vuelve. Con la sincronización de iCloud activada, tus registros de tomas, sueño, pañales, crecimiento y salud regresan al iniciar sesión con la misma cuenta de Apple. Los hitos, las fotos de los registros y tus preajustes de sólidos guardados se quedan solo en este teléfono, así que no vuelven. Con iCloud apagado, no vuelve nada. Descargar mis datos, en Ajustes, te da un archivo con lo que escribiste, pero la app no puede volver a leer ese archivo.",
+   "src": "556690ed7c"
   },
   "log-a-feed": {
    "q": "¿Cómo registro una toma?",
-   "a": "Toca el tipo que está sobre el botón grande de registrar y elige qué registrar: fórmula, leche extraída, lactancia, sólidos o agua, y también pañales, sueño y salud. Para un biberón, ajusta la cantidad con el control deslizante o con los botones de tamaño y toca para registrar. La lactancia y los biberones pueden correr como cronómetro en vivo, puedes ajustar la hora de inicio, y cualquier registro se puede editar o eliminar después. Todo se hace con una mano.",
-   "src": "3969c60e96"
+   "a": "Toca el tipo que está sobre el botón grande de registrar y elige qué registrar: fórmula, leche extraída, lactancia, sólidos o agua, y también pañales, sueño y salud. Para un biberón, ajusta la cantidad con el control deslizante o con los botones de tamaño y toca para registrar. La lactancia y los biberones pueden correr como cronómetro en vivo, puedes ajustar la hora de inicio, y los registros de un bebé que tú agregaste se pueden editar o eliminar después. Las personas que invitas pueden cambiar durante 48 horas las tomas, los sueños y los pañales que registraron. Todo se hace con una mano.",
+   "src": "2e05d0397e"
   },
   "smart-sizes": {
    "q": "¿Qué son los Smart sizes?",
-   "a": "En lugar de pedirte que configures tamaños de biberón, Feed Flow aprende las cantidades que sueles servir. Después de unos biberones las ofrece como botones de un toque sobre el control deslizante, y se van ajustando a medida que tu bebé crece. Puedes apagarlo cuando quieras en Ajustes.",
-   "src": "70ee4ff79f"
+   "a": "En lugar de pedirte que configures tamaños de biberón, Feed Flow aprende las cantidades que sueles servir. Cuando hayas registrado al menos cinco biberones en al menos tres días distintos, las ofrece como botones de un toque sobre el control deslizante. Se van ajustando a medida que tu bebé crece. Puedes apagarlo cuando quieras en Ajustes, en Registro, con el interruptor Smart Tap.",
+   "src": "261d0f1da0"
   },
   "offline": {
    "q": "¿Funciona sin internet?",
@@ -132,18 +132,18 @@
   },
   "only-feeding": {
    "q": "¿Feed Flow es solo para la alimentación?",
-   "a": "No. La alimentación es su centro, y a su lado puedes registrar sueño, pañales, sólidos y alérgenos, vitamina D, crecimiento, hitos, periodos de enfermedad, medicamentos y vacunas. Todo está en una sola línea de tiempo y se puede reunir en un informe. Usa lo que necesites y deja el resto.",
-   "src": "f478377df9"
+   "a": "No. Puedes registrar alimentación, sueño, pañales, sólidos y alérgenos, crecimiento, hitos, días de enfermedad, medicamentos y vacunas, y la vitamina D con Premium. Todo se guarda en un mismo historial. Las tomas, el sueño, los pañales, los medicamentos, las vacunas y las reacciones comparten una sola línea de tiempo, y el informe, incluido en Premium, reúne lo que registraste. Usa lo que necesites y deja el resto.",
+   "src": "53b9560331"
   },
   "typical-range": {
    "q": "¿Qué es el rango habitual que aparece en mi pantalla?",
-   "a": "Feed Flow muestra un rango habitual para tu bebé, aprendido de tus propios registros, como una guía suave y nunca como una calificación ni un diagnóstico. Cada bebé es distinto, y un día fuera de la banda es una invitación a mirar con más calma, no una alarma. Para cualquier cosa que te preocupe, sigue lo que te diga tu pediatra o tu enfermera.",
-   "src": "8ba7719a1b"
+   "a": "Feed Flow muestra un rango habitual para tu bebé, aprendido de tus propios registros. Los Análisis también pueden comparar las cantidades registradas con el rango habitual para la edad de tu bebé. Eso compara números. La app no puede saber si tu bebé ha tomado suficiente. No es un objetivo. Un día fuera del rango solo significa que fue distinto de lo normal. Para cualquier cosa que te preocupe, sigue lo que te diga tu pediatra o tu enfermera.",
+   "src": "59cb3f0ceb"
   },
   "new-home": {
    "q": "¿Qué muestra la pantalla de Inicio?",
-   "a": "Los conteos de hoy rodean la foto de tu bebé, con la última y la próxima toma en las esquinas, así que de un vistazo sabes cómo va el día. El botón de registrar está abajo, y el tipo que está encima abre el menú de registro para tomas, sueño, pañales y salud. Un nuevo Inicio llegó en la versión 1.68.0.",
-   "src": "a1ca9d6fea"
+   "a": "Los conteos de hoy rodean la foto de tu bebé, con la última toma en la esquina y, con Premium, también la próxima, así que de un vistazo sabes cómo va el día. El botón de registrar está abajo, y el tipo que está encima abre el menú de registro para tomas, sueño, pañales y salud.",
+   "src": "218a1d1deb"
   },
   "tags": {
    "q": "¿Puedo etiquetar mis registros, por ejemplo #sarpullido?",
@@ -157,13 +157,13 @@
   },
   "both-parents": {
    "q": "¿Pueden registrar al mismo bebé los dos papás y una niñera?",
-   "a": "Sí. Invita a todos los que cuidan a tu bebé. Cada persona registra desde su propio iPhone, y compartir es gratis. No hay que crear otra cuenta: compartir pasa por tu propio iCloud, y cada quien ve las mismas tomas en su teléfono.",
-   "src": "a864bd88c2"
+   "a": "Sí. Invita a todos los que cuidan a tu bebé. Cada persona registra desde su propio iPhone, y compartir es gratis. No hay que crear otra cuenta: compartir pasa por tu propio iCloud, y cada quien ve las mismas tomas en su teléfono. Con Premium, puedes hacer que un ayudante vea las tomas de otras personas solo mientras tiene al bebé.",
+   "src": "a4fec5f461"
   },
   "sync-problem": {
    "q": "Los registros de mi pareja no aparecen en mi teléfono. ¿Qué hago?",
-   "a": "Casi siempre es iCloud poniéndose al día o un teléfono que cerró sesión en iCloud. La app tiene una página de Solución de problemas en Ajustes, y nuestro artículo de ayuda sobre sincronización lo explica paso a paso. Si eso no lo resuelve, escribe a soporte y te ayudamos.",
-   "src": "ed0c4206f3"
+   "a": "Casi siempre es que tu pareja está registrando en su propia copia del bebé, no en la compartida. Después, revisa la invitación y iCloud en los dos teléfonos. Nuestro artículo de ayuda lo explica paso a paso: https://tryfeedflow.app/help/sharing-sync. Si eso no lo resuelve, escribe a soporte y te ayudamos.",
+   "src": "411e9c7d1e"
   },
   "nursing-sides": {
    "q": "¿Puedo cronometrar cada pecho por separado?",
@@ -172,43 +172,43 @@
   },
   "twins": {
    "q": "¿Puedo registrar a gemelos?",
-   "a": "Sí, cada bebé tiene su propio historial y puedes cambiar de uno a otro. Agregar un segundo bebé requiere Premium. Registrar una sola sesión de lactancia para los dos bebés a la vez todavía no existe; lo anotamos como un deseo.",
-   "src": "82b571d8fe"
+   "a": "Sí, cada bebé tiene su propio historial y puedes cambiar de uno a otro. Agregar un segundo bebé requiere Premium. Una sesión de lactancia se registra para un solo bebé a la vez.",
+   "src": "5681e8c2bf"
   },
   "formula-promo": {
    "q": "¿Feed Flow promueve la fórmula?",
-   "a": "No. No hay anuncios, ni lugares patrocinados, ni posiciones pagadas, y no tenemos ningún acuerdo comercial con fabricantes de fórmula, biberones o chupones. La lactancia, la leche extraída, la fórmula y los sólidos se tratan igual. La lista de productos existe para que registres lo que toma tu bebé y para que la app pueda contar nutrientes como la vitamina D a partir de ese producto. Feed Flow no fabrica ni vende fórmula, biberones ni chupones, así que el Código Internacional de Comercialización de Sucedáneos de la Leche Materna de la OMS no le aplica formalmente. Aun así nos importa para qué existe el código: las familias deben recibir información, no publicidad.",
-   "src": "63816997db"
+   "a": "No. No hay anuncios, ni lugares patrocinados, ni posiciones pagadas, y no tenemos ningún acuerdo comercial con fabricantes de fórmula, biberones o chupones. La lactancia, la leche extraída, la fórmula y los sólidos se tratan igual. La lista de productos existe para que registres lo que toma tu bebé y para que la app pueda contar nutrientes como la vitamina D a partir de ese producto. Feed Flow no tiene ninguna certificación de la OMS ni de ninguna organización de lactancia materna, y no afirma tenerla.",
+   "src": "5c909f8deb"
   },
   "pause-nursing": {
    "q": "¿Puedo pausar el cronómetro de lactancia o de extracción?",
-   "a": "Sí. Pausa cuando le saques el eructo, cambies de lado o necesites un descanso, y reanuda cuando sigas. Sigue siendo una sola sesión, y cada lado conserva su propio tiempo. Esto llegó en la versión 1.68.0.",
-   "src": "4355ac9d93"
+   "a": "Sí. Pausa cuando le saques el eructo, cambies de lado o necesites un descanso, y reanuda cuando sigas. Sigue siendo una sola sesión, y cada lado conserva su propio tiempo.",
+   "src": "661aa78aab"
   },
   "formula-own-values": {
    "q": "¿Puedo cambiar los valores nutricionales de una fórmula?",
-   "a": "Sí. Cambia las cifras de una fórmula de la lista y guárdalas como propias, por ejemplo cuando la etiqueta de tu lata dice otra cosa. También puedes agregar tu propio producto con los valores de la etiqueta. Cada biberón de ese producto usa entonces tus valores. Feed Flow muestra lo que dice la etiqueta y no juzga qué fórmula es la adecuada para tu bebé. Esto llegó en la versión 1.68.0.",
-   "src": "b91b8e0060"
+   "a": "Sí. Cambia las cifras de una fórmula de la lista y guárdalas como propias, por ejemplo cuando la etiqueta de tu lata dice otra cosa. También puedes agregar tu propio producto con los valores de la etiqueta. Cada biberón de ese producto usa entonces tus valores. Feed Flow muestra lo que dice la etiqueta y no juzga qué fórmula es la adecuada para tu bebé.",
+   "src": "979030dddd"
   },
   "kj": {
    "q": "¿Puedo ver la energía en kJ en lugar de kcal?",
-   "a": "Sí, desde la versión 1.68.0. En Ajustes hay una opción de Energía, kcal o kJ, junto a las de unidades y reloj. La app elige una por defecto según tu región y puedes cambiarla cuando quieras.",
-   "src": "dc21fdc76e"
+   "a": "Sí. En Ajustes hay una opción de Energía, kcal o kJ, junto a las de unidades y reloj. La app elige una por defecto según tu región y puedes cambiarla cuando quieras.",
+   "src": "4001f1f08f"
   },
   "flowcast-next": {
    "q": "¿Cómo predice la app la próxima toma?",
-   "a": "FlowCast aprende el ritmo reciente de tu bebé y muestra cuándo es probable que toquen las próximas tomas, como ventanas suaves y no como promesas exactas. Cuando el patrón está cambiando, lo dice. Es una guía para organizarte, nunca un horario que tengas que cumplir.",
-   "src": "4f06ece753"
+   "a": "FlowCast aprende el ritmo reciente de tu bebé y muestra cuándo es probable que toquen las próximas tomas, como ventanas suaves y no como promesas exactas. Cuando el patrón está cambiando, lo dice. Es una guía para organizarte, nunca un horario que tengas que cumplir. La hora de la próxima toma es gratis en la pantalla Hoy cuando registras biberones. Verla junto a la foto de tu bebé en Inicio, y el resto del día por delante, forman parte de Premium. Si solo das pecho, la tarjeta de FlowCast también es de Premium.",
+   "src": "8da9ab1646"
   },
   "flowcast-accuracy": {
    "q": "¿Qué tan acertado es FlowCast?",
-   "a": "Suele acertar bastante, y depende de dos cosas. Primero, qué tan completo es tu registro: FlowCast aprende de las tomas que registras. Segundo, qué tan estable es el patrón de tu bebé. Los bebés cambian mucho de ritmo: hay brotes de crecimiento, cambios de etapa y días en que no se sienten bien. En esos días FlowCast acierta menos y se va ajustando con lo que registres después. Cuando tu bebé se asienta en un patrón bastante constante, es una forma muy buena de prepararte para las tomas y saber qué esperar.",
-   "src": "04cf4371c5"
+   "a": "Es una estimación a partir del ritmo de tu propio bebé, no una promesa, porque los bebés no son relojes. Se acerca más cuanto más regular es el ritmo y cuantas más tomas registras. Es menos fiable los primeros días y en los días de enfermedad, de brote de crecimiento o de tomas agrupadas. Tú siempre decides cuándo alimentar.",
+   "src": "0c7f37095f"
   },
   "save-money": {
    "q": "¿Feed Flow me ahorra dinero?",
-   "a": "No lo prometemos. Los Smart sizes, la cuenta atrás del biberón y los totales del día son herramientas que te ayudan a servir y preparar más cerca de lo que toma tu bebé, y menos leche o fórmula tirada en la tarja puede sumar con el tiempo. Cuánto depende por completo de cómo alimentes, así que la app muestra una estimación de leche que no se desperdició, nunca un ahorro garantizado.",
-   "src": "158ce69e08"
+   "a": "No lo prometemos. Los Smart sizes, la cuenta atrás del biberón y los totales del día te ayudan a servir más cerca de lo que toma tu bebé, así se tira menos por la tarja. Cuánto depende de cómo alimentes. La app muestra la leche que sobró y, con Premium, cómo cambió respecto a la semana anterior.",
+   "src": "9a8012604b"
   },
   "waste-ok": {
    "q": "¿Está bien que desperdicie un poco de fórmula o de leche?",
@@ -217,8 +217,8 @@
   },
   "bottle-countdown": {
    "q": "¿Qué es la cuenta atrás de un biberón preparado?",
-   "a": "La fórmula preparada y la leche extraída duran solo un tiempo limitado. Feed Flow inicia una cuenta atrás tranquila cuando preparas un biberón, de una hora para la fórmula y dos para la leche extraída por defecto, y puedes cambiarla en Ajustes. Es una ayuda para la memoria basada en el tiempo, no examina la leche: sigue la etiqueta y las indicaciones de salud de tu zona.",
-   "src": "818aee2cad"
+   "a": "Cuando empiezas un biberón en la app, Feed Flow inicia una cuenta atrás, de una hora para la fórmula y dos para la leche extraída por defecto, y puedes cambiarla en Ajustes. Es una ayuda para la memoria basada en el tiempo, no un sensor de seguridad. Decides tú, con la etiqueta y tu pediatra. Nuestra guía explica cuánto dura la fórmula y de dónde sale ese dato: https://tryfeedflow.app/guides/formula-safety.",
+   "src": "b8ebf8c643"
   },
   "formula-order": {
    "q": "¿En qué orden aparecen las fórmulas en la app y a dónde llevan los enlaces?",
@@ -227,58 +227,58 @@
   },
   "allergens": {
    "q": "¿Cómo funciona el seguimiento de alérgenos?",
-   "a": "Cuando registras un alimento, la app reconoce los alérgenos principales que contiene y los suma sola a el seguimiento de alérgenos de tu bebé. Si después pasa algo, registras una reacción y la ligas al alimento que sospechas. La app registra los tiempos. No diagnostica una alergia.",
-   "src": "63a29aeccb"
+   "a": "Cuando registras un alimento, la app reconoce los alérgenos principales que contiene y cuenta cuántos de los nueve ya probó tu bebé. La lista de cuáles son, con las primeras fechas, viene con Premium. Si después pasa algo, registras una reacción y la ligas al alimento que sospechas. La app registra los tiempos. No diagnostica una alergia.",
+   "src": "58294ed0c0"
   },
   "texture": {
    "q": "¿Puedo registrar la textura, como puré, machacado o trozos suaves?",
-   "a": "Todavía no. Terapeutas de alimentación y nutriólogas lo han pedido y está en nuestra lista. No damos fecha para lo que aún no está en la app.",
-   "src": "61decaf582"
+   "a": "No hay un campo aparte para la textura. Puedes agregar un comentario a la comida, como puré, machacado o trozos suaves.",
+   "src": "bc1577eda1"
   },
   "sleep": {
    "q": "¿Feed Flow registra el sueño?",
-   "a": "Sí. Toca Iniciar cuando tu bebé se acueste y Despierto cuando se despierte, también desde la pantalla de bloqueo. Una noche con despertares sigue siendo un solo sueño: toca Se despertó y Se durmió de nuevo, y la noche se dibuja como un arco con sus tomas. La app distingue sola las siestas del sueño nocturno. Es un registro del sueño; no predice siestas ni arma horarios.",
-   "src": "1448ce965c"
+   "a": "Sí. Toca Empezar el sueño cuando tu bebé se duerma y desliza hasta Terminar siesta o Terminar noche cuando se levante. También puedes terminarlo desde la pantalla de bloqueo. Una noche con despertares sigue siendo un solo sueño. La app distingue sola las siestas del sueño nocturno. Es un registro del sueño; no predice siestas ni arma horarios.",
+   "src": "e623092a01"
   },
   "diapers": {
    "q": "¿Feed Flow registra los pañales?",
-   "a": "Sí. Mojado, Sucio, Ambos o Seco con un toque, con color, consistencia y una foto cuando quieras. Hoy muestra los conteos de mojados y sucios, y el informe muestra los conteos diarios para quien atiende a tu bebé.",
-   "src": "cfdc962062"
+   "a": "Sí. Mojado, Sucio, Ambos o Seco con un toque, con color, consistencia y una foto cuando quieras. Hoy muestra los conteos de mojados y sucios, y el informe, incluido en Premium, muestra los conteos diarios para tu pediatra.",
+   "src": "73afa74309"
   },
   "enough": {
    "q": "¿La app me puede decir si mi bebé está comiendo lo suficiente?",
-   "a": "No, y creemos que esa es la respuesta honesta. La app muestra lo que registraste: tomas, pañales mojados y sucios, el peso en la curva de la OMS. Decidir si es suficiente le toca a tu enfermera, tu asesora de lactancia o tu pediatra, y el historial hace más fácil esa conversación.",
-   "src": "929b6627f7"
+   "a": "No, y creemos que esa es la respuesta honesta. La app muestra lo que registraste: tomas, pañales mojados y sucios, el peso en la curva de crecimiento. Decidir si es suficiente le toca a tu pediatra, tu enfermera o tu asesora de lactancia, y el historial hace más fácil esa conversación.",
+   "src": "6bdbebc1e1"
   },
   "night-wakings": {
    "q": "¿Qué pasa cuando mi bebé se despierta de noche?",
-   "a": "Toca Se despertó cuando tu bebé se despierte y Se durmió de nuevo cuando se calme. La noche sigue siendo un solo sueño hasta que la termines, así que tres despertares siguen siendo una sola noche, no cuatro sueños separados. La noche se dibuja como un arco con sus despertares y sus tomas, y después puedes abrir cualquier noche anterior. Esto llegó en la versión 1.68.0.",
-   "src": "055d345992"
+   "a": "Desliza hasta Se despertó cuando tu bebé se despierte y hasta Se durmió de nuevo cuando se calme. La noche sigue siendo un solo sueño hasta que la termines, así que una noche con tres despertares es una noche con tres despertares, no cuatro sueños separados. Si deslizaste hasta Se despertó por la mañana y olvidaste terminar la noche, la app la termina por ti, con ese despertar como final.",
+   "src": "bf55ce8f0f"
   },
   "night-look-back": {
    "q": "¿Puedo revisar cómo fue una noche?",
-   "a": "Sí. Cada noche se guarda con sus despertares y las tomas que hubo en ella, y después puedes abrir cualquiera. Es un registro de lo que pasó, así que nada en él dice que la noche fue buena o mala.",
-   "src": "09d4780456"
+   "a": "Sí. Abre cualquier noche para verla como un arco con sus despertares y sus tomas. Nada en ella dice que la noche fue buena o mala. Tus propios registros siguen abiertos en todos los días. Los análisis son gratis al menos para los últimos siete días, y los totales y comparaciones más antiguos forman parte de Premium.",
+   "src": "806bc6136c"
   },
   "stool-doctor": {
    "q": "¿La app avisa cuándo vale la pena enseñarle un pañal al médico?",
-   "a": "En unos pocos casos, sí, y solo entonces. Si registras un caca pálido o blanco, un caca rojo, una marca de sangre, o un caca negro después del cuarto día de vida, la hoja del pañal muestra una línea tranquila: vale la pena enseñárselo a tu médico o enfermera. Un botón de información pequeño indica la fuente, la Academia Estadounidense de Pediatría. No es una alarma ni un diagnóstico. Para todo lo demás, la app muestra tus conteos y deja el juicio al profesional que conoce a tu bebé.",
-   "src": "b4ea92fc7b"
+   "a": "En unos pocos casos, sí, y solo entonces. Si registras una caca pálida o blanca, una caca roja, una marca de sangre o una caca negra después del cuarto día de vida, la hoja del pañal muestra una línea: vale la pena enseñárselo a tu médico o enfermera. Un botón de información pequeño indica la fuente, la Academia Estadounidense de Pediatría. No es una alarma ni un diagnóstico. Para todo lo demás, la app muestra tus conteos y deja el juicio al profesional que conoce a tu bebé.",
+   "src": "1ba59761fd"
   },
   "report-share": {
    "q": "¿Puedo compartir el historial con mi médico o mi asesora de lactancia?",
-   "a": "Sí. El informe del bebé reúne alimentación, sueño, pañales, crecimiento, sólidos, alérgenos, reacciones y tus propios comentarios en un solo PDF que puedes enviar o mostrar en la consulta. El informe es parte de Premium.",
-   "src": "ffe0857d59"
+   "a": "Sí. El informe del bebé es un solo PDF que puedes enviar antes o mostrar en la consulta. El informe es parte de Premium.",
+   "src": "5d8eeedf1d"
   },
   "medical-advice": {
    "q": "¿Feed Flow da consejo médico?",
-   "a": "No. Feed Flow es un registro. Los rangos de referencia se muestran con su fuente, y cada valor de salud es algo para revisar con tu propio profesional. La app nunca diagnostica, recomienda una dosis ni te dice qué hacer.",
-   "src": "3bc16883bd"
+   "a": "No. Feed Flow es un registro. Los rangos de referencia se muestran con su fuente, y cada valor de salud es algo para revisar con tu propio profesional. La app nunca diagnostica, recomienda una dosis de medicamento ni te dice qué hacer.",
+   "src": "911bfb428c"
   },
   "report-look": {
    "q": "¿Cómo se ve el informe?",
-   "a": "Es un PDF de dieciséis a veinte páginas para la consulta: tomas, leche por día, pecho, fórmula y extracción, sólidos y alérgenos, vitamina D, periodos de enfermedad, medicamentos, vacunas, crecimiento en las curvas de la OMS y hitos. Aquí hay dos informes de ejemplo, hechos con el botón de compartir de la propia app a partir de bebés de ejemplo y no de familias reales: Theo, en inglés, de 3 meses, https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf y Maya, en español, de 6 meses, https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf",
-   "src": "e9f87f0154"
+   "a": "Es un PDF hecho para la consulta: tomas, leche por día, pecho, fórmula y extracción, sólidos y alérgenos, vitamina D, sueño, pañales, días de enfermedad, medicamentos, vacunas, curvas de crecimiento, hitos y tus comentarios. Los bebés de ejemplo en Ajustes te permiten ver uno antes de registrar nada.",
+   "src": "433d7c13c1"
   },
   "see-first": {
    "q": "¿Puedo ver la app antes de recomendarla?",
@@ -288,12 +288,12 @@
   "pro-edition": {
    "q": "¿Hay una edición para profesionales?",
    "a": "No. Hoy las familias comparten su informe contigo en PDF.",
-   "src": "4414b64f35"
+   "src": "58d5c3d2a5"
   },
   "clinic-data": {
    "q": "¿Mi clínica puede reunir datos de muchas familias?",
-   "a": "Hoy no. Cada familia es dueña de su historial y comparte el informe contigo si quiere.",
-   "src": "25ad4e8681"
+   "a": "No. Cada familia es dueña de su historial y comparte el informe contigo si quiere.",
+   "src": "085eece2cc"
   },
   "licenses": {
    "q": "¿Puedo regalar la app a las familias con las que trabajo?",

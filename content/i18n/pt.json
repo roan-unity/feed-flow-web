@@ -17,8 +17,8 @@
  "questions": {
   "android": {
    "q": "O Feed Flow tem versão para Android?",
-   "a": "Não. Hoje o Feed Flow é um app para iPhone. Começamos pelo iPhone por causa da privacidade: o registro de alimentação e saúde de um bebê pode ser sensível, e no iPhone ele fica no aparelho e no iCloud da própria família.",
-   "src": "15ba3e373d"
+   "a": "Não. O Feed Flow é um app para iPhone. Escolhemos o iPhone pela privacidade e segurança: o registro de alimentação e saúde de um bebê pode ser sensível, e no iPhone ele fica no aparelho e no iCloud da própria família.",
+   "src": "6e30269497"
   },
   "no-iphone-professional": {
    "q": "Sou profissional e não tenho iPhone. Ainda posso usar com as famílias?",
@@ -28,27 +28,27 @@
   "free": {
    "q": "O Feed Flow é grátis?",
    "a": "O registro do dia a dia é grátis e sem anúncios: mamadas, sono, fraldas e sólidos, além de compartilhar com os outros cuidadores. O Premium libera análises mais aprofundadas, como o resto do dia no FlowCast, os totais e comparações mais antigos, o acompanhamento da vitamina D, os gráficos de comprimento e perímetro cefálico e o relatório do bebê. Há um período de teste grátis e uma opção Vitalício, paga uma única vez, para quem prefere não assinar. A contagem regressiva da mamadeira é grátis. Os preços atuais aparecem na App Store do seu país.",
-   "src": "ff44211071"
+   "src": "03a6e6b28b"
   },
   "real-app": {
    "q": "Este é um app pronto ou um protótipo?",
    "a": "É um app no ar na App Store e é atualizado com frequência.",
-   "src": "d50519c34a"
+   "src": "d50574960e"
   },
   "ipad-watch": {
    "q": "Funciona no iPad ou no Apple Watch?",
-   "a": "O Feed Flow foi feito para iPhone. Ele roda no iPad, mas não foi pensado para a tela maior. Ainda não existe app para Apple Watch.",
-   "src": "fa7e1bf62e"
+   "a": "O Feed Flow foi feito para iPhone e precisa do iOS 18 ou posterior. Ele roda no iPad, mas não foi pensado para a tela maior. Não há app para Apple Watch nem widgets para a Tela de Início. No iPhone, a contagem regressiva da mamadeira também aparece ao vivo na Tela de Bloqueio.",
+   "src": "2e1d9fbea9"
   },
   "languages": {
    "q": "Em quais idiomas o app está disponível?",
-   "a": "Inglês, norueguês, sueco, dinamarquês, finlandês, alemão, espanhol, francês, italiano, holandês, polonês e português. O app segue o idioma do seu iPhone, e você pode trocar dentro do app.",
-   "src": "54cd82a3c9"
+   "a": "Inglês, norueguês, sueco, dinamarquês, finlandês, alemão, espanhol, francês, italiano, holandês, polonês e português (Brasil). O app segue o idioma do seu iPhone, e você pode trocar dentro do app.",
+   "src": "5d1340e386"
   },
   "units": {
    "q": "Ele aceita onças e mililitros?",
-   "a": "Aceita. Em Configurações você escolhe onças ou mililitros, e relógio de 12 ou 24 horas. A energia pode aparecer em kcal ou kJ (kJ desde a versão 1.68.0).",
-   "src": "5e2fd5e319"
+   "a": "Aceita. Em Configurações você escolhe onças ou mililitros, e relógio de 12 ou 24 horas. A energia pode aparecer em kcal ou kJ.",
+   "src": "a571eb10ea"
   },
   "code-country": {
    "q": "Meu código de presente diz que não é válido. O que houve?",
@@ -57,13 +57,13 @@
   },
   "numbers-stress": {
    "q": "Contar cada mililitro não deixa a alimentação estressante?",
-   "a": "Pode deixar, e levamos isso a sério. Algumas famílias se dão melhor sem acompanhar nada, e um bom app deve ser fácil de largar. No Feed Flow a amamentação é um cronômetro, sem quantidade para digitar. Você escolhe o que acompanhar, e o app nunca diz que seu bebê comeu o suficiente ou de menos.",
-   "src": "878b11dff0"
+   "a": "Pode deixar, e levamos isso a sério. Algumas famílias se dão melhor sem acompanhar nada, e um bom app deve ser fácil de largar. No Feed Flow a amamentação é um cronômetro e não pede nenhuma quantidade. Se quiser, você pode ativar uma avaliação aproximada, de só provar até muito. Você escolhe o que acompanhar. O app não tem como saber se o seu bebê comeu o suficiente.",
+   "src": "034cda913a"
   },
   "will-parents-log": {
    "q": "Pais cansados vão mesmo continuar registrando?",
-   "a": "Só se levar segundos. Uma mamada começa com um toque, uma fralda é um toque, e dá para tocar em Acordou direto na Tela de Bloqueio. Quando duas pessoas cuidam do bebê, as duas registram no mesmo histórico, então ninguém precisa lembrar pela outra.",
-   "src": "785bc874a6"
+   "a": "Só se levar segundos. Uma mamada começa com um toque, para uma fralda você escolhe Fralda e um toque salva, e o sono pode ser encerrado na Tela de Bloqueio. Quando duas pessoas cuidam do bebê, as duas registram no mesmo histórico, então ninguém precisa lembrar pela outra.",
+   "src": "2339d56e46"
   },
   "outgrow": {
    "q": "Precisamos acompanhar para sempre?",
@@ -72,28 +72,28 @@
   },
   "nursing-amount": {
    "q": "Por que o app mostra uma quantidade para a amamentação se ninguém consegue medir?",
-   "a": "Você tem razão: ninguém consegue medir. Ao amamentar, você registra só o tempo. Quando o total de leite do dia inclui a amamentação, cada mamada conta como uma quantidade típica para o seu bebê, nunca convertida a partir dos minutos, e aparece marcada como estimativa. Ela existe para que o dia some para as famílias que combinam peito e mamadeira. Se esse número preocupa mais do que ajuda, você pode deixar a amamentação fora do que acompanha, e ainda estamos trabalhando na forma de mostrar isso.",
-   "src": "fbf1e78a27"
+   "a": "Você tem razão: ninguém consegue medir. Ao amamentar, você registra o tempo, e uma avaliação aproximada se ativar essa opção. Quando o total de leite do dia inclui a amamentação, cada mamada conta como uma quantidade típica para a idade do seu bebê, nunca convertida a partir dos minutos, e aparece marcada como estimativa. Ela existe para que o dia some para as famílias que combinam peito e mamadeira. Se esse número preocupa mais do que ajuda, você pode deixar a amamentação fora do que acompanha.",
+   "src": "6ec4c0c9be"
   },
   "just-another": {
    "q": "Não é só mais um app de alimentação?",
-   "a": "Ele acompanha muito mais do que mamadas. O histórico reúne alimentação, sono, fraldas, sólidos com alérgenos e reações, remédios, vacinas, vitamina D, crescimento nas curvas da OMS e marcos do desenvolvimento, tudo junto em um único relatório. A alimentação é onde começamos e o que conhecemos melhor, e o resto entrou porque os pais pediram um app no lugar de vários.",
-   "src": "afb23cad1a"
+   "a": "Ele acompanha muito mais do que mamadas. O histórico reúne alimentação, sono, fraldas, sólidos com alérgenos e reações, remédios, vacinas, curvas de crescimento e marcos do desenvolvimento. Com o Premium, ele também soma a vitamina D e reúne tudo em um único relatório. A alimentação é onde começamos e o que conhecemos melhor, e o resto entrou porque os pais pediram um app no lugar de vários.",
+   "src": "d49b888aac"
   },
   "vs-others": {
    "q": "Qual a diferença para o Huckleberry, o Nara ou o Baby Tracker?",
-   "a": "São bons apps. O Huckleberry é construído em torno de planos de sono e horários de soneca. O Feed Flow é construído em torno da alimentação, com o registro de saúde e o relatório ao lado, e não monta rotinas de sono. Se o que você precisa é de orientação para o sono, escolha um app de sono. Se quer ver como alimentação, fraldas, crescimento e reações se encaixam, foi isso que construímos. As páginas de comparação analisam cada app com justiça.",
-   "src": "b9480922f7"
+   "a": "São bons apps. O Huckleberry é construído em torno de planos de sono e horários de soneca. O Feed Flow reúne alimentação, sono, fraldas, crescimento e saúde em um único histórico, e não monta rotinas de sono. Se o que você precisa é de orientação para o sono, escolha um app de sono. Se quer ver como alimentação, fraldas, crescimento e reações se encaixam, foi isso que construímos. Nossas páginas de comparação analisam cada app com justiça: https://tryfeedflow.app/compare",
+   "src": "da656ee004"
   },
   "already-notes": {
    "q": "As famílias já usam o app de notas. Por que mudar?",
    "a": "Notas funcionam, até alguém perguntar como foram os últimos cinco dias. Aí você rola a tela. O Feed Flow é tão rápido quanto uma nota para escrever, e ainda soma os dias por você: mamadas, fraldas de xixi e de cocô, peso, e um relatório que você pode entregar na consulta.",
-   "src": "ebae036d68"
+   "src": "5583bae563"
   },
   "where-data": {
    "q": "Onde ficam os dados do meu bebê?",
-   "a": "No seu iPhone e no seu próprio iCloud. Não há anúncios nem rastreadores de publicidade no app, e não mantemos um servidor com o registro do seu bebê. Você decide quem convida e o que compartilha.",
-   "src": "7ba634ebb4"
+   "a": "Nos telefones de vocês e no iCloud de quem adicionou o bebê. Não há anúncios nem rastreadores de publicidade no app, e não mantemos um servidor com o registro do seu bebê. Você decide quem convida e o que compartilha.",
+   "src": "fbc1155ea6"
   },
   "who-sees": {
    "q": "O Feed Flow ou um profissional podem ver o registro do meu bebê?",
@@ -102,8 +102,8 @@
   },
   "export": {
    "q": "Posso tirar meus dados do app?",
-   "a": "Pode. Você pode baixar seus próprios dados de graça. O Premium inclui o relatório do bebê em PDF.",
-   "src": "0e2bb05934"
+   "a": "Pode. Abra Configurações, depois Dados, e toque em Baixar meus dados. Você recebe um arquivo JSON com tudo o que digitou, uma linha do tempo em CSV para cada criança e um README que explica os arquivos. As fotos não vão junto. O relatório do bebê em PDF faz parte do Premium.",
+   "src": "63e2ee44c0"
   },
   "delete-data": {
    "q": "Como excluo meus dados?",
@@ -112,18 +112,18 @@
   },
   "reinstall": {
    "q": "Vou perder meus dados se eu reinstalar o app?",
-   "a": "Não, desde que a sincronização do iCloud esteja ativada. Seus dados voltam quando você reinstala e entra com o mesmo Apple ID. Se você manteve os dados só no telefone, com o iCloud desligado, reinstalar começa do zero, então mantenha a sincronização ativada como rede de segurança.",
-   "src": "a9475703ea"
+   "a": "A maior parte volta. Com a sincronização do iCloud ativada, seus registros de mamadas, sono, fraldas, crescimento e saúde voltam quando você entra com a mesma Conta Apple. Os marcos, as fotos dos registros e suas predefinições de sólidos salvas ficam só neste telefone, então não voltam. Com o iCloud desligado, nada volta. Baixar meus dados, em Configurações, gera um arquivo com o que você digitou, mas o app não consegue ler esse arquivo de volta.",
+   "src": "556690ed7c"
   },
   "log-a-feed": {
    "q": "Como registro uma mamada?",
-   "a": "Toque no tipo acima do botão grande de registro para escolher o que registrar: fórmula, leite extraído, amamentação, sólidos ou água, e também fraldas, sono e saúde. Para uma mamadeira, defina a quantidade com o controle deslizante ou com os botões de tamanho e toque para registrar. A amamentação e as mamadeiras podem rodar como um cronômetro ao vivo, você pode ajustar o horário de início, e qualquer registro pode ser editado ou excluído depois. Tudo funciona com uma mão só.",
-   "src": "3969c60e96"
+   "a": "Toque no tipo acima do botão grande de registro para escolher o que registrar: fórmula, leite extraído, amamentação, sólidos ou água, e também fraldas, sono e saúde. Para uma mamadeira, defina a quantidade com o controle deslizante ou com os botões de tamanho e toque para registrar. A amamentação e as mamadeiras podem rodar como um cronômetro ao vivo, você pode ajustar o horário de início, e os registros de um bebê que você adicionou podem ser editados ou excluídos depois. Quem você convida pode alterar, por 48 horas, as mamadas, os sonos e as fraldas que registrou. Tudo funciona com uma mão só.",
+   "src": "2e05d0397e"
   },
   "smart-sizes": {
    "q": "O que são os tamanhos inteligentes?",
-   "a": "Em vez de pedir que você configure tamanhos de mamadeira, o Feed Flow aprende as quantidades que você costuma preparar. Depois de algumas mamadeiras, ele as oferece como botões de um toque acima do controle deslizante, e eles acompanham o crescimento do bebê. Você pode desativar quando quiser em Configurações.",
-   "src": "70ee4ff79f"
+   "a": "Em vez de pedir que você configure tamanhos de mamadeira, o Feed Flow aprende as quantidades que você costuma preparar. Depois de você registrar pelo menos cinco mamadeiras em pelo menos três dias, ele as oferece como botões de um toque acima do controle deslizante. Eles acompanham o crescimento do bebê. Você pode desativar quando quiser em Configurações, em Registro, no botão Smart Tap.",
+   "src": "261d0f1da0"
   },
   "offline": {
    "q": "Funciona offline?",
@@ -132,18 +132,18 @@
   },
   "only-feeding": {
    "q": "O Feed Flow é só para alimentação?",
-   "a": "Não. A alimentação é o centro do app, e ao lado dela você pode registrar sono, fraldas, sólidos e alérgenos, vitamina D, crescimento, marcos, dias de doença, remédios e vacinas. Tudo fica numa única linha do tempo e pode ser reunido em um relatório. Use as partes de que precisa e deixe o resto de lado.",
-   "src": "f478377df9"
+   "a": "Não. Você pode registrar alimentação, sono, fraldas, sólidos e alérgenos, crescimento, marcos, dias de doença, remédios e vacinas, e a vitamina D com o Premium. Tudo fica num único histórico. Mamadas, sono, fraldas, remédios, vacinas e reações compartilham a mesma linha do tempo, e o relatório, parte do Premium, reúne o que você registrou. Use as partes de que precisa e deixe o resto de lado.",
+   "src": "53b9560331"
   },
   "typical-range": {
    "q": "O que é a faixa típica que aparece na minha tela?",
-   "a": "O Feed Flow mostra uma faixa típica para o seu bebê, aprendida com os seus próprios registros, como uma orientação suave e nunca como nota ou diagnóstico. Cada bebê é diferente, e um dia fora da faixa é um convite para olhar com mais atenção, não um alarme. Para qualquer coisa que preocupe você, siga a orientação do seu pediatra ou da sua enfermeira da puericultura.",
-   "src": "8ba7719a1b"
+   "a": "O Feed Flow mostra uma faixa típica para o seu bebê, aprendida com os seus próprios registros. As Análises também podem comparar as quantidades registradas com a faixa típica para a idade do seu bebê. Isso compara números. O app não tem como saber se o seu bebê comeu o suficiente. Não é uma meta. Um dia fora da faixa só quer dizer que foi diferente do normal. Para qualquer coisa que preocupe você, siga a orientação do seu pediatra ou da sua enfermeira da puericultura.",
+   "src": "59cb3f0ceb"
   },
   "new-home": {
    "q": "O que a tela Início mostra?",
-   "a": "As contagens de hoje ficam em volta da foto do seu bebê, com a última e a próxima mamada nos cantos, então um olhar já diz como o dia está indo. O botão de registro fica embaixo, e o tipo acima dele abre o menu de registro para mamadas, sono, fraldas e saúde. Uma nova tela Início chegou na versão 1.68.0.",
-   "src": "a1ca9d6fea"
+   "a": "As contagens de hoje ficam em volta da foto do seu bebê, com a última mamada no canto e, com o Premium, a próxima também, então um olhar já diz como o dia está indo. O botão de registro fica embaixo, e o tipo acima dele abre o menu de registro para mamadas, sono, fraldas e saúde.",
+   "src": "218a1d1deb"
   },
   "tags": {
    "q": "Posso marcar meus registros com tags, por exemplo #assadura?",
@@ -157,13 +157,13 @@
   },
   "both-parents": {
    "q": "O pai, a mãe e uma babá podem registrar o mesmo bebê?",
-   "a": "Podem. Convide todos que cuidam do seu bebê. Cada pessoa registra do próprio iPhone, e o compartilhamento é grátis. Não há conta extra para criar: o compartilhamento passa pelo seu próprio iCloud, e cada pessoa vê as mesmas mamadas no próprio telefone.",
-   "src": "a864bd88c2"
+   "a": "Podem. Convide todos que cuidam do seu bebê. Cada pessoa registra do próprio iPhone, e o compartilhamento é grátis. Não há conta extra para criar: o compartilhamento passa pelo seu próprio iCloud, e cada pessoa vê as mesmas mamadas no próprio telefone. Com o Premium, você pode deixar um ajudante ver as mamadas das outras pessoas só enquanto está com o bebê.",
+   "src": "a4fec5f461"
   },
   "sync-problem": {
    "q": "Os registros do meu parceiro não aparecem no meu telefone. O que faço?",
-   "a": "Quase sempre é o iCloud se atualizando ou um dos telefones desconectado do iCloud. O app tem uma página de Solução de problemas em Configurações, e nosso artigo de ajuda sobre sincronização explica o passo a passo. Se isso não resolver, escreva para o suporte e vamos ajudar você.",
-   "src": "ed0c4206f3"
+   "a": "Na maioria das vezes, seu parceiro está registrando na própria cópia do bebê, e não na compartilhada. Depois, confira o convite e o iCloud nos dois telefones. Nosso artigo de ajuda explica o passo a passo: https://tryfeedflow.app/help/sharing-sync. Se isso não resolver, escreva para o suporte e vamos ajudar você.",
+   "src": "411e9c7d1e"
   },
   "nursing-sides": {
    "q": "Posso cronometrar cada seio separadamente?",
@@ -172,43 +172,43 @@
   },
   "twins": {
    "q": "Posso acompanhar gêmeos?",
-   "a": "Pode, cada bebê tem o próprio registro e você alterna entre eles. Cadastrar um segundo bebê exige o Premium. Registrar uma sessão de amamentação para os dois bebês ao mesmo tempo ainda não existe; anotamos isso como um desejo.",
-   "src": "82b571d8fe"
+   "a": "Pode, cada bebê tem o próprio registro e você alterna entre eles. Cadastrar um segundo bebê exige o Premium. Uma sessão de amamentação é registrada para um bebê por vez.",
+   "src": "5681e8c2bf"
   },
   "formula-promo": {
    "q": "O Feed Flow promove fórmula?",
-   "a": "Não. Não há anúncios, nem posicionamentos patrocinados, nem ranking pago, e não temos nenhum acordo comercial com fabricantes de fórmula, mamadeiras ou bicos. Amamentação, leite extraído, fórmula e sólidos são tratados do mesmo jeito. A lista de produtos existe para que você registre o que o seu bebê toma e para que o app possa contar nutrientes como a vitamina D a partir desse produto. O Feed Flow não fabrica nem vende fórmula, mamadeiras ou bicos, então o Código Internacional de Comercialização de Substitutos do Leite Materno da OMS não se aplica formalmente a ele. Mesmo assim, nos importamos com o propósito do código: os pais devem receber informação, não marketing.",
-   "src": "63816997db"
+   "a": "Não. Não há anúncios, nem posicionamentos patrocinados, nem ranking pago, e não temos nenhum acordo comercial com fabricantes de fórmula, mamadeiras ou bicos. Amamentação, leite extraído, fórmula e sólidos são tratados do mesmo jeito. A lista de produtos existe para que você registre o que o seu bebê toma e para que o app possa contar nutrientes como a vitamina D a partir desse produto. O Feed Flow não tem certificação da OMS nem de nenhuma organização de amamentação, e não afirma ter.",
+   "src": "5c909f8deb"
   },
   "pause-nursing": {
    "q": "Posso pausar o cronômetro de amamentação ou de extração?",
-   "a": "Pode. Pause quando for fazer o bebê arrotar, trocar de lado ou precisar de um intervalo, e retome quando continuar. Continua sendo uma única sessão, e cada lado mantém o próprio tempo. Isso chegou na versão 1.68.0.",
-   "src": "4355ac9d93"
+   "a": "Pode. Pause quando for fazer o bebê arrotar, trocar de lado ou precisar de um intervalo, e retome quando continuar. Continua sendo uma única sessão, e cada lado mantém o próprio tempo.",
+   "src": "661aa78aab"
   },
   "formula-own-values": {
    "q": "Posso mudar os valores nutricionais de uma fórmula?",
-   "a": "Pode. Mude os números de uma fórmula da lista e guarde-os como seus, por exemplo quando o rótulo da sua lata diz algo diferente. Você também pode adicionar um produto seu com os valores do rótulo. Todas as mamadeiras desse produto passam a usar os seus valores. O Feed Flow mostra o que o rótulo diz e não julga qual fórmula é a certa para o seu bebê. Isso chegou na versão 1.68.0.",
-   "src": "b91b8e0060"
+   "a": "Pode. Mude os números de uma fórmula da lista e guarde-os como seus, por exemplo quando o rótulo da sua lata diz algo diferente. Você também pode adicionar um produto seu com os valores do rótulo. Todas as mamadeiras desse produto passam a usar os seus valores. O Feed Flow mostra o que o rótulo diz e não julga qual fórmula é a certa para o seu bebê.",
+   "src": "979030dddd"
   },
   "kj": {
    "q": "Posso ver a energia em kJ em vez de kcal?",
-   "a": "Pode, desde a versão 1.68.0. Configurações tem uma opção Energia, kcal ou kJ, ao lado das opções de unidade e relógio. O app escolhe um padrão para a sua região e você pode mudar quando quiser.",
-   "src": "dc21fdc76e"
+   "a": "Pode. Configurações tem uma opção Energia, kcal ou kJ, ao lado das opções de unidade e relógio. O app escolhe um padrão para a sua região e você pode mudar quando quiser.",
+   "src": "4001f1f08f"
   },
   "flowcast-next": {
    "q": "Como o app prevê a próxima mamada?",
-   "a": "O FlowCast aprende o ritmo recente do seu bebê e mostra quando as próximas mamadas devem acontecer, como janelas suaves e não como promessas exatas. Quando o padrão está mudando, ele avisa. É um guia de planejamento, nunca uma agenda que você precisa cumprir.",
-   "src": "4f06ece753"
+   "a": "O FlowCast aprende o ritmo recente do seu bebê e mostra quando as próximas mamadas devem acontecer, como janelas suaves e não como promessas exatas. Quando o padrão está mudando, ele avisa. É um guia de planejamento, nunca uma agenda que você precisa cumprir. O horário da próxima mamada é grátis na tela Hoje quando você registra mamadeiras. Mostrá-lo ao lado da foto do seu bebê na tela Início, e o resto do dia pela frente, fazem parte do Premium. Se você só amamenta, o cartão do FlowCast também é do Premium.",
+   "src": "8da9ab1646"
   },
   "flowcast-accuracy": {
    "q": "Qual a precisão do FlowCast?",
-   "a": "Depende de duas coisas, e depende de duas coisas. Primeiro, de quão completos são os seus registros: as mamadas que você registra são o que o FlowCast aprende. Segundo, de quão estável é o padrão do seu bebê. Os bebês mudam muito de ritmo, com estirões de crescimento, transições e dias em que estão mal ou prestes a ficar doentes. Nessas horas o FlowCast fica menos seguro, mas continua tentando, dando outro peso aos padrões anteriores. Quando o bebê se assenta num padrão mais estável, vira um jeito muito bom de se preparar para as refeições e saber o que esperar.",
-   "src": "04cf4371c5"
+   "a": "É uma estimativa a partir do ritmo do seu próprio bebê, não uma promessa, porque bebês não são relógios. Ela se aproxima mais quanto mais regular for o ritmo e quanto mais mamadas você registrar. É mais fraca nos primeiros dias e em dias de doença, de estirão de crescimento ou de mamadas em sequência. É sempre você quem decide quando alimentar.",
+   "src": "0c7f37095f"
   },
   "save-money": {
    "q": "O Feed Flow vai me fazer economizar?",
-   "a": "Não prometemos isso. Os tamanhos inteligentes, a contagem regressiva da mamadeira e os totais do dia são ferramentas que ajudam a preparar mais perto do que o seu bebê toma, e menos leite ou fórmula na pia pode somar ao longo do tempo. Quanto, depende inteiramente da sua alimentação, então o app mostra uma estimativa de leite não desperdiçado, nunca uma economia a que você tenha direito.",
-   "src": "158ce69e08"
+   "a": "Não prometemos isso. Os tamanhos inteligentes, a contagem regressiva da mamadeira e os totais do dia ajudam você a preparar mais perto do que o seu bebê toma, então menos vai para o ralo. Quanto, depende da sua alimentação. O app mostra o leite que sobrou e, com o Premium, como isso mudou em relação à semana anterior.",
+   "src": "9a8012604b"
   },
   "waste-ok": {
    "q": "Tudo bem eu desperdiçar um pouco de fórmula ou leite?",
@@ -217,8 +217,8 @@
   },
   "bottle-countdown": {
    "q": "O que é a contagem regressiva de uma mamadeira preparada?",
-   "a": "Fórmula preparada e leite extraído só servem por um tempo limitado. O Feed Flow inicia uma contagem regressiva tranquila quando você faz uma mamadeira, por padrão uma hora para a fórmula e duas para o leite extraído, e você pode mudar isso em Configurações. É um lembrete baseado em tempo, ele não examina o leite: siga o rótulo e as orientações de saúde do seu país.",
-   "src": "818aee2cad"
+   "a": "Quando você começa uma mamadeira no app, o Feed Flow inicia uma contagem regressiva, por padrão uma hora para a fórmula e duas para o leite extraído, e você pode mudar isso em Configurações. É um lembrete baseado em tempo, não um sensor de segurança. Você decide, com o rótulo e o seu pediatra. Nosso guia explica quanto tempo a fórmula dura e de onde vem essa informação: https://tryfeedflow.app/guides/formula-safety.",
+   "src": "b8ebf8c643"
   },
   "formula-order": {
    "q": "Como os produtos de fórmula são ordenados no app, e para onde vão os links?",
@@ -227,58 +227,58 @@
   },
   "allergens": {
    "q": "Como funciona o acompanhamento de alérgenos?",
-   "a": "Quando você registra um alimento, o app reconhece os principais alérgenos que ele contém e os adiciona sozinho à jornada de alérgenos do seu bebê. Se algo acontecer depois, você registra uma reação e a liga ao alimento que suspeita. O app registra o momento. Ele não diagnostica alergia.",
-   "src": "63a29aeccb"
+   "a": "Quando você registra um alimento, o app reconhece os principais alérgenos que ele contém e conta quantos dos nove o seu bebê já provou. A lista de quais são, com as primeiras datas, vem com o Premium. Se algo acontecer depois, você registra uma reação e a liga ao alimento que suspeita. O app registra o momento. Ele não diagnostica alergia.",
+   "src": "58294ed0c0"
   },
   "texture": {
    "q": "Posso registrar a consistência, como purê, amassado ou pedaços macios?",
-   "a": "Ainda não. Terapeutas de alimentação e nutricionistas pediram, e está na nossa lista. Não damos data para o que ainda não está no app.",
-   "src": "61decaf582"
+   "a": "Não há um campo separado para a consistência. Você pode adicionar um comentário à refeição, como purê, amassado ou pedaços macios.",
+   "src": "bc1577eda1"
   },
   "sleep": {
    "q": "O Feed Flow acompanha o sono?",
-   "a": "Acompanha. Toque em Iniciar quando o bebê for dormir e em Acordou quando ele acordar, também pela Tela de Bloqueio. Uma noite com despertares continua sendo um único sono: toque em Acordou e em Voltou a dormir, e a noite é desenhada como um arco com as suas mamadas. O app distingue sonecas e sono noturno sozinho. É um registro do sono; ele não prevê sonecas nem monta rotinas.",
-   "src": "1448ce965c"
+   "a": "Acompanha. Toque em Iniciar sono quando o bebê adormecer e deslize até Encerrar soneca ou Encerrar noite quando ele levantar. Você também pode encerrar pela Tela de Bloqueio. Uma noite com despertares continua sendo um único sono. O app distingue sonecas e sono noturno sozinho. É um registro do sono; ele não prevê sonecas nem monta rotinas.",
+   "src": "e623092a01"
   },
   "diapers": {
    "q": "O Feed Flow acompanha fraldas?",
-   "a": "Acompanha. Molhada, Suja, Ambos ou Seca com um toque, com cor, consistência e uma foto quando você quiser. O Hoje mostra as contagens de xixi e cocô, e o relatório mostra as contagens diárias para quem acompanha o seu bebê.",
-   "src": "cfdc962062"
+   "a": "Acompanha. Molhada, Suja, Ambos ou Seca com um toque, com cor, consistência e uma foto quando você quiser. O Hoje mostra as contagens de xixi e cocô, e o relatório, parte do Premium, mostra as contagens diárias para o seu pediatra.",
+   "src": "73afa74309"
   },
   "enough": {
    "q": "O app consegue me dizer se meu bebê está comendo o suficiente?",
-   "a": "Não, e achamos que essa é a resposta honesta. O app mostra o que você registrou: mamadas, fraldas de xixi e de cocô, peso na curva da OMS. Saber se é suficiente é um julgamento da sua enfermeira da puericultura, consultora de amamentação ou pediatra, e o registro facilita essa conversa.",
-   "src": "929b6627f7"
+   "a": "Não, e achamos que essa é a resposta honesta. O app mostra o que você registrou: mamadas, fraldas de xixi e de cocô, peso na curva de crescimento. Saber se é suficiente é um julgamento do seu pediatra, da sua enfermeira ou da sua consultora de amamentação, e o registro facilita essa conversa.",
+   "src": "6bdbebc1e1"
   },
   "night-wakings": {
    "q": "O que acontece quando meu bebê acorda durante a noite?",
-   "a": "Toque em Acordou quando o bebê acordar e em Voltou a dormir quando ele se acalmar. A noite continua sendo um único sono até você encerrar, então uma noite com três despertares é uma noite com três despertares, não quatro sonos separados. A noite é desenhada como um arco com os despertares e as mamadas, e você pode abrir qualquer noite anterior depois. Isso chegou na versão 1.68.0.",
-   "src": "055d345992"
+   "a": "Deslize até Acordou quando o bebê acordar e até Voltou a dormir quando ele se acalmar. A noite continua sendo um único sono até você encerrar, então uma noite com três despertares é uma noite com três despertares, não quatro sonos separados. Se você deslizou até Acordou de manhã e esqueceu de encerrar a noite, o app encerra para você, com esse despertar como fim.",
+   "src": "bf55ce8f0f"
   },
   "night-look-back": {
    "q": "Posso rever como foi uma noite?",
-   "a": "Pode. Cada noite é guardada com os seus despertares e as mamadas que aconteceram nela, e você pode abrir qualquer noite depois. É um registro do que aconteceu, então nada nele diz que a noite foi boa ou ruim.",
-   "src": "09d4780456"
+   "a": "Pode. Abra qualquer noite para vê-la como um arco com os despertares e as mamadas. Nada nela diz que a noite foi boa ou ruim. Os seus próprios registros continuam abertos em todos os dias. As análises são grátis pelo menos para os últimos sete dias, e os totais e comparações mais antigos fazem parte do Premium.",
+   "src": "806bc6136c"
   },
   "stool-doctor": {
    "q": "O app avisa quando uma fralda vale a pena mostrar ao médico?",
-   "a": "Em poucos casos, sim, e só nesses. Se você registrar um cocô claro ou branco, um cocô vermelho, uma marcação de sangue, ou um cocô preto depois do quarto dia de vida, a folha da fralda mostra uma frase tranquila: vale mostrar ao seu pediatra. Um pequeno botão de informação cita a fonte, a Academia Americana de Pediatria. Não é um alarme nem um diagnóstico. Para todo o resto, o app mostra suas contagens e deixa o julgamento para o profissional que conhece o seu bebê.",
-   "src": "b4ea92fc7b"
+   "a": "Em poucos casos, sim, e só nesses. Se você registrar um cocô claro ou branco, um cocô vermelho, uma marcação de sangue, ou um cocô preto depois do quarto dia de vida, a folha da fralda mostra uma frase: vale mostrar ao seu pediatra. Um pequeno botão de informação cita a fonte, a Academia Americana de Pediatria. Não é um alarme nem um diagnóstico. Para todo o resto, o app mostra suas contagens e deixa o julgamento para o profissional que conhece o seu bebê.",
+   "src": "1ba59761fd"
   },
   "report-share": {
    "q": "Posso compartilhar o registro com meu médico ou consultora de amamentação?",
-   "a": "Pode. O relatório do bebê reúne alimentação, sono, fraldas, crescimento, sólidos, alérgenos, reações e seus próprios comentários em um único PDF que você pode enviar ou mostrar na consulta. O relatório faz parte do Premium.",
-   "src": "ffe0857d59"
+   "a": "Pode. O relatório do bebê é um único PDF que você pode enviar antes ou mostrar na consulta. O relatório faz parte do Premium.",
+   "src": "5d8eeedf1d"
   },
   "medical-advice": {
    "q": "O Feed Flow é aconselhamento médico?",
-   "a": "Não. O Feed Flow é um registro. As faixas de referência aparecem com a fonte, e todo valor de saúde é algo para conferir com o seu próprio profissional. O app nunca diagnostica, recomenda dose ou diz o que fazer.",
-   "src": "3bc16883bd"
+   "a": "Não. O Feed Flow é um registro. As faixas de referência aparecem com a fonte, e todo valor de saúde é algo para conferir com o seu próprio profissional. O app nunca diagnostica, recomenda dose de remédio ou diz o que fazer.",
+   "src": "911bfb428c"
   },
   "report-look": {
    "q": "Como é o relatório?",
-   "a": "É um PDF de dezesseis a vinte páginas para a consulta: mamadas, leite por dia, peito, fórmula e extração, sólidos e alérgenos, vitamina D, dias de doença, remédios, vacinas, crescimento nas curvas da OMS e marcos. Dois relatórios de exemplo, feitos com o botão de compartilhar do próprio app a partir de bebês de exemplo e não de famílias reais, estão aqui: Theo, inglês, 3 meses, https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf e Maya, espanhol, 6 meses, https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf",
-   "src": "e9f87f0154"
+   "a": "É um PDF feito para a consulta: mamadas, leite por dia, peito, fórmula e extração, sólidos e alérgenos, vitamina D, sono, fraldas, dias de doença, remédios, vacinas, curvas de crescimento, marcos e os seus comentários. Os bebês de exemplo em Configurações permitem ver um antes de registrar qualquer coisa.",
+   "src": "433d7c13c1"
   },
   "see-first": {
    "q": "Posso ver o app antes de recomendá-lo?",
@@ -288,12 +288,12 @@
   "pro-edition": {
    "q": "Existe uma edição para profissionais?",
    "a": "Não. Hoje as famílias compartilham o relatório com você em PDF.",
-   "src": "4414b64f35"
+   "src": "58d5c3d2a5"
   },
   "clinic-data": {
    "q": "Minha clínica pode reunir dados de várias famílias?",
-   "a": "Hoje não. Cada família é dona do seu registro e compartilha o relatório com você por escolha.",
-   "src": "25ad4e8681"
+   "a": "Não. Cada família é dona do seu registro e compartilha o relatório com você por escolha.",
+   "src": "085eece2cc"
   },
   "licenses": {
    "q": "Posso dar o app para as famílias com quem trabalho?",

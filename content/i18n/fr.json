@@ -17,8 +17,8 @@
  "questions": {
   "android": {
    "q": "Feed Flow existe-t-elle sur Android ?",
-   "a": "Non. Aujourd’hui, Feed Flow est une appli pour iPhone. Nous avons commencé par l’iPhone pour la confidentialité : le dossier d’alimentation et de santé d’un bébé peut être sensible, et sur iPhone il reste sur le téléphone et dans votre propre iCloud.",
-   "src": "15ba3e373d"
+   "a": "Non. Feed Flow est une appli pour iPhone. Nous avons choisi l’iPhone pour sa confidentialité et sa sécurité : le dossier d’alimentation et de santé d’un bébé peut être sensible, et sur iPhone il reste sur le téléphone et dans l’iCloud de la famille.",
+   "src": "6e30269497"
   },
   "no-iphone-professional": {
    "q": "Je suis professionnel(le) et je n’ai pas d’iPhone. Puis-je quand même l’utiliser avec les familles ?",
@@ -28,27 +28,27 @@
   "free": {
    "q": "Feed Flow est-elle gratuite ?",
    "a": "La saisie de tous les jours est gratuite et sans publicité : repas, sommeil, couches et solides, ainsi que le partage avec les autres personnes qui s’occupent du bébé. Premium ajoute les vues plus poussées, comme le reste de la journée dans FlowCast, les totaux et comparaisons plus anciens, le suivi de la vitamine D, les courbes de taille et de périmètre crânien et le rapport du bébé. Il y a un essai gratuit, et une option À vie, à payer une seule fois si vous préférez ne pas vous abonner. Le compte à rebours du biberon est gratuit. Les tarifs en vigueur s’affichent dans l’App Store de votre pays.",
-   "src": "ff44211071"
+   "src": "03a6e6b28b"
   },
   "real-app": {
    "q": "Est-ce une appli finie ou un prototype ?",
    "a": "C’est une appli bien réelle, disponible dans l’App Store, et mise à jour souvent.",
-   "src": "d50519c34a"
+   "src": "d50574960e"
   },
   "ipad-watch": {
    "q": "Fonctionne-t-elle sur iPad ou Apple Watch ?",
-   "a": "Feed Flow est conçue pour l’iPhone. Elle fonctionne sur iPad, mais n’est pas pensée pour un écran plus grand. Il n’y a pas encore d’appli Apple Watch.",
-   "src": "fa7e1bf62e"
+   "a": "Feed Flow est conçue pour l’iPhone et nécessite iOS 18 ou une version ultérieure. Elle fonctionne sur iPad, mais n’est pas pensée pour un écran plus grand. Il n’y a ni appli Apple Watch ni widgets pour l’écran d’accueil. Sur iPhone, le compte à rebours du biberon s’affiche aussi en direct sur l’écran verrouillé.",
+   "src": "2e1d9fbea9"
   },
   "languages": {
    "q": "Dans quelles langues l’appli est-elle disponible ?",
-   "a": "Anglais, norvégien, suédois, danois, finnois, allemand, espagnol, français, italien, néerlandais, polonais et portugais. L’appli suit la langue de votre iPhone, et vous pouvez en changer dans l’appli.",
-   "src": "54cd82a3c9"
+   "a": "Anglais, norvégien, suédois, danois, finnois, allemand, espagnol, français, italien, néerlandais, polonais et portugais (Brésil). L’appli suit la langue de votre iPhone, et vous pouvez en changer dans l’appli.",
+   "src": "5d1340e386"
   },
   "units": {
    "q": "Peut-on utiliser les onces et les millilitres ?",
-   "a": "Oui. Dans les Réglages, vous choisissez les onces ou les millilitres, et l’horloge sur 12 ou 24 heures. L’énergie peut s’afficher en kcal ou en kJ (kJ depuis la version 1.68.0).",
-   "src": "5e2fd5e319"
+   "a": "Oui. Dans les Réglages, vous choisissez les onces ou les millilitres, et l’horloge sur 12 ou 24 heures. L’énergie peut s’afficher en kcal ou en kJ.",
+   "src": "a571eb10ea"
   },
   "code-country": {
    "q": "Mon code cadeau est refusé. Qu’est-ce qui ne va pas ?",
@@ -57,13 +57,13 @@
   },
   "numbers-stress": {
    "q": "Compter chaque millilitre ne rend-il pas les repas stressants ?",
-   "a": "Cela peut arriver, et nous le prenons au sérieux. Certaines familles se sentent mieux sans aucun suivi, et une bonne appli doit se laisser poser facilement. Dans Feed Flow, l’allaitement est un minuteur, sans quantité à saisir. Vous choisissez ce que vous suivez, et l’appli ne vous dit jamais que votre bébé a assez mangé ou pas assez.",
-   "src": "878b11dff0"
+   "a": "Cela peut arriver, et nous le prenons au sérieux. Certaines familles se sentent mieux sans aucun suivi, et une bonne appli doit se laisser poser facilement. Dans Feed Flow, l’allaitement est un minuteur et ne demande aucune quantité. Si vous le souhaitez, vous pouvez activer une appréciation approximative, d’une simple bouchée à beaucoup. Vous choisissez ce que vous suivez. L’appli ne peut pas savoir si votre bébé a assez mangé.",
+   "src": "034cda913a"
   },
   "will-parents-log": {
    "q": "Des parents fatigués vont-ils vraiment continuer à noter ?",
-   "a": "Seulement si cela prend quelques secondes. Un repas, un geste pour démarrer ; une couche, un geste ; et Réveillé s’active depuis l’écran verrouillé. Quand deux personnes s’occupent du bébé, elles notent toutes les deux dans le même dossier, donc personne n’a à penser pour l’autre.",
-   "src": "785bc874a6"
+   "a": "Seulement si cela prend quelques secondes. Un repas démarre d’un geste ; pour une couche, vous choisissez Couche, puis un geste l’enregistre ; et un sommeil peut se terminer depuis l’écran verrouillé. Quand deux personnes s’occupent du bébé, elles notent toutes les deux dans le même dossier, donc personne n’a à penser pour l’autre.",
+   "src": "2339d56e46"
   },
   "outgrow": {
    "q": "Faut-il suivre tout cela indéfiniment ?",
@@ -72,28 +72,28 @@
   },
   "nursing-amount": {
    "q": "Pourquoi l’appli affiche-t-elle une quantité pour l’allaitement alors que personne ne peut la mesurer ?",
-   "a": "Vous avez raison, personne ne peut la mesurer. Quand vous allaitez, vous ne notez que la durée. Là où le total de lait de la journée inclut l’allaitement, chaque séance compte pour une quantité typique pour votre bébé, jamais calculée à partir des minutes, et elle est signalée comme une estimation. Elle est là pour que la journée s’additionne pour les familles qui combinent sein et biberon. Si ce chiffre vous inquiète plus qu’il ne vous aide, vous pouvez laisser l’allaitement en dehors de ce que vous suivez, et nous travaillons encore sur la façon de l’afficher.",
-   "src": "fbf1e78a27"
+   "a": "Vous avez raison, personne ne peut la mesurer. Quand vous allaitez, vous notez la durée, et une appréciation approximative si vous l’activez. Là où le total de lait de la journée inclut l’allaitement, chaque séance compte pour une quantité typique pour l’âge de votre bébé, jamais calculée à partir des minutes, et elle est signalée comme une estimation. Elle est là pour que la journée s’additionne pour les familles qui combinent sein et biberon. Si ce chiffre vous inquiète plus qu’il ne vous aide, vous pouvez laisser l’allaitement en dehors de ce que vous suivez.",
+   "src": "6ec4c0c9be"
   },
   "just-another": {
    "q": "N’est-ce pas juste une appli de plus pour les repas ?",
-   "a": "Elle suit bien plus que les repas. Le dossier réunit l’alimentation, le sommeil, les couches, les solides avec allergènes et réactions, les médicaments, les vaccins, la vitamine D, la croissance sur les courbes de l’OMS et les étapes du développement, et tout se retrouve dans un seul rapport. L’alimentation est le point de départ et ce que nous connaissons le mieux, et le reste est venu parce que des parents voulaient une seule appli plutôt que plusieurs.",
-   "src": "afb23cad1a"
+   "a": "Elle suit bien plus que les repas. Le dossier réunit l’alimentation, le sommeil, les couches, les solides avec allergènes et réactions, les médicaments, les vaccins, les courbes de croissance et les étapes du développement. Avec Premium, elle additionne aussi la vitamine D et rassemble le tout dans un seul rapport. L’alimentation est le point de départ et ce que nous connaissons le mieux, et le reste est venu parce que des parents voulaient une seule appli plutôt que plusieurs.",
+   "src": "d49b888aac"
   },
   "vs-others": {
    "q": "En quoi est-elle différente de Huckleberry, Nara ou Baby Tracker ?",
-   "a": "Ce sont de bonnes applis. Huckleberry est construite autour des plans de sommeil et du moment des siestes. Feed Flow est construite autour de l’alimentation, avec le dossier de santé et le rapport à côté, et elle ne construit pas d’horaires de sommeil. Si c’est un accompagnement du sommeil qu’il vous faut, choisissez une appli de sommeil. Si vous voulez voir comment les repas, les couches, la croissance et les réactions s’articulent, c’est ce que nous avons construit. Les pages de comparaison passent chaque appli en revue en toute honnêteté.",
-   "src": "b9480922f7"
+   "a": "Ce sont de bonnes applis. Huckleberry est construite autour des plans de sommeil et du moment des siestes. Feed Flow réunit l’alimentation, le sommeil, les couches, la croissance et la santé dans un seul dossier, et elle ne construit pas d’horaires de sommeil. Si c’est un accompagnement du sommeil qu’il vous faut, choisissez une appli de sommeil. Si vous voulez voir comment les repas, les couches, la croissance et les réactions s’articulent, c’est ce que nous avons construit. Nos pages de comparaison passent chaque appli en revue en toute honnêteté : https://tryfeedflow.app/compare",
+   "src": "da656ee004"
   },
   "already-notes": {
    "q": "Des familles utilisent déjà l’appli Notes. Pourquoi changer ?",
    "a": "Les notes fonctionnent, jusqu’à ce que quelqu’un demande comment se sont passés les cinq derniers jours. Là, il faut faire défiler. Feed Flow est aussi rapide qu’une note à écrire, et elle additionne les journées pour vous : repas, couches mouillées et sales, poids, et un rapport que vous pouvez remettre pendant une consultation.",
-   "src": "ebae036d68"
+   "src": "5583bae563"
   },
   "where-data": {
    "q": "Où sont stockées les données de mon bébé ?",
-   "a": "Sur votre iPhone et dans votre propre iCloud. Il n’y a ni publicité ni traceur publicitaire dans l’appli, et nous n’avons pas de serveur qui conserve le dossier de votre bébé. Vous décidez qui vous invitez et ce que vous partagez.",
-   "src": "7ba634ebb4"
+   "a": "Sur vos téléphones et dans l’iCloud de la personne qui a ajouté le bébé. Il n’y a ni publicité ni traceur publicitaire dans l’appli, et nous n’avons pas de serveur qui conserve le dossier de votre bébé. Vous décidez qui vous invitez et ce que vous partagez.",
+   "src": "fbc1155ea6"
   },
   "who-sees": {
    "q": "Feed Flow ou un professionnel peut-il voir le dossier de mon bébé ?",
@@ -102,8 +102,8 @@
   },
   "export": {
    "q": "Puis-je récupérer mes données ?",
-   "a": "Oui. Vous pouvez télécharger gratuitement vos propres données. Premium comprend le rapport du bébé en PDF.",
-   "src": "0e2bb05934"
+   "a": "Oui. Ouvrez les Réglages, puis Données, et touchez Télécharger mes données. Vous obtenez un fichier JSON avec tout ce que vous avez saisi, une chronologie CSV pour chaque enfant et un fichier README qui les explique. Les photos ne sont pas incluses. Le rapport du bébé en PDF fait partie de Premium.",
+   "src": "63e2ee44c0"
   },
   "delete-data": {
    "q": "Comment supprimer mes données ?",
@@ -112,18 +112,18 @@
   },
   "reinstall": {
    "q": "Vais-je perdre mes données si je réinstalle l’appli ?",
-   "a": "Non, tant que la synchronisation iCloud est activée. Vos données reviennent quand vous réinstallez l’appli et vous connectez avec le même identifiant Apple. Si vos données ne sont que sur le téléphone, iCloud désactivé, une réinstallation repart de zéro : gardez donc la synchronisation activée, c’est le filet de sécurité.",
-   "src": "a9475703ea"
+   "a": "La plupart reviennent. Avec la synchronisation iCloud activée, vos repas, sommeils, couches, mesures de croissance et notes de santé reviennent quand vous vous connectez avec le même compte Apple. Les étapes du développement, les photos des entrées et vos préréglages de solides enregistrés ne sont gardés que sur ce téléphone, ils ne reviennent donc pas. Avec iCloud désactivé, rien ne revient. Télécharger mes données, dans les Réglages, vous donne un fichier avec ce que vous avez saisi, mais l’appli ne peut pas relire ce fichier.",
+   "src": "556690ed7c"
   },
   "log-a-feed": {
    "q": "Comment enregistrer un repas ?",
-   "a": "Touchez le type au-dessus du grand bouton d’enregistrement pour choisir ce que vous notez : lait infantile, lait tiré, allaitement, solides ou eau, mais aussi couches, sommeil et santé. Pour un biberon, réglez la quantité avec le curseur ou les boutons de taille, puis touchez pour enregistrer. L’allaitement et les biberons peuvent se dérouler avec un minuteur en direct, vous pouvez ajuster l’heure de début, et toute entrée peut ensuite être modifiée ou supprimée. Tout se fait d’une seule main.",
-   "src": "3969c60e96"
+   "a": "Touchez le type au-dessus du grand bouton d’enregistrement pour choisir ce que vous notez : lait infantile, lait tiré, allaitement, solides ou eau, mais aussi couches, sommeil et santé. Pour un biberon, réglez la quantité avec le curseur ou les boutons de taille, puis touchez pour enregistrer. L’allaitement et les biberons peuvent se dérouler avec un minuteur en direct, vous pouvez ajuster l’heure de début, et les entrées d’un bébé que vous avez ajouté peuvent ensuite être modifiées ou supprimées. Les personnes que vous invitez peuvent modifier pendant 48 heures les repas, les sommeils et les couches qu’elles ont notés. Tout se fait d’une seule main.",
+   "src": "2e05d0397e"
   },
   "smart-sizes": {
    "q": "Que sont les tailles intelligentes ?",
-   "a": "Plutôt que de vous demander de régler des tailles de biberon, Feed Flow apprend les quantités que vous servez d’habitude. Après quelques biberons, elle les propose sous forme de boutons à toucher une seule fois, au-dessus du curseur, et ils suivent la croissance de votre bébé. Vous pouvez le désactiver à tout moment dans les Réglages.",
-   "src": "70ee4ff79f"
+   "a": "Plutôt que de vous demander de régler des tailles de biberon, Feed Flow apprend les quantités que vous servez d’habitude. Une fois au moins cinq biberons notés sur au moins trois jours, elle les propose sous forme de boutons à toucher une seule fois, au-dessus du curseur. Ils suivent la croissance de votre bébé. Vous pouvez désactiver cela à tout moment dans les Réglages, sous Enregistrement, avec l’interrupteur Smart Tap.",
+   "src": "261d0f1da0"
   },
   "offline": {
    "q": "Fonctionne-t-elle sans connexion ?",
@@ -132,18 +132,18 @@
   },
   "only-feeding": {
    "q": "Feed Flow sert-elle seulement pour l’alimentation ?",
-   "a": "Non. L’alimentation est ce autour de quoi elle est construite, et à côté vous pouvez noter le sommeil, les couches, les solides et les allergènes, la vitamine D, la croissance, les étapes du développement, les jours de maladie, les médicaments et les vaccins. Tout se retrouve sur une seule chronologie et peut être réuni dans un seul rapport. Utilisez les parties dont vous avez besoin et laissez le reste de côté.",
-   "src": "f478377df9"
+   "a": "Non. Vous pouvez noter l’alimentation, le sommeil, les couches, les solides et les allergènes, la croissance, les étapes du développement, les jours de maladie, les médicaments et les vaccins, ainsi que la vitamine D avec Premium. Tout est conservé dans un seul dossier. Les repas, le sommeil, les couches, les médicaments, les vaccins et les réactions partagent une même chronologie, et le rapport, inclus dans Premium, rassemble ce que vous avez noté. Utilisez les parties dont vous avez besoin et laissez le reste de côté.",
+   "src": "53b9560331"
   },
   "typical-range": {
    "q": "Que signifie la plage habituelle sur mon écran ?",
-   "a": "Feed Flow affiche une plage habituelle pour votre bébé, apprise à partir de vos propres notes, comme un repère doux, jamais une note ni un diagnostic. Chaque bébé est différent, et une journée hors de la plage est une invitation à regarder de plus près, pas une alarme. Pour tout ce qui vous inquiète, suivez l’avis de votre pédiatre ou de votre sage-femme.",
-   "src": "8ba7719a1b"
+   "a": "Feed Flow affiche une plage habituelle pour votre bébé, apprise à partir de vos propres notes. Les Analyses peuvent aussi comparer les quantités notées avec la plage habituelle pour l’âge de votre bébé. C’est une comparaison de chiffres. L’appli ne peut pas savoir si votre bébé a assez mangé. Ce n’est pas un objectif. Une journée hors de la plage signifie seulement qu’elle a été différente de d’habitude. Pour tout ce qui vous inquiète, suivez l’avis de votre pédiatre ou de votre sage-femme.",
+   "src": "59cb3f0ceb"
   },
   "new-home": {
    "q": "Que montre l’écran d’accueil ?",
-   "a": "Les compteurs du jour entourent la photo de votre bébé, avec le dernier et le prochain repas dans les coins, pour qu’un coup d’œil suffise à savoir comment se passe la journée. Le bouton d’enregistrement est en bas, et le type au-dessus ouvre le menu pour les repas, le sommeil, les couches et la santé. Un nouvel accueil est arrivé avec la version 1.68.0.",
-   "src": "a1ca9d6fea"
+   "a": "Les compteurs du jour entourent la photo de votre bébé, avec le dernier repas dans le coin et, avec Premium, le prochain aussi, pour qu’un coup d’œil suffise à savoir comment se passe la journée. Le bouton d’enregistrement est en bas, et le type au-dessus ouvre le menu pour les repas, le sommeil, les couches et la santé.",
+   "src": "218a1d1deb"
   },
   "tags": {
    "q": "Puis-je ajouter des étiquettes à mes entrées, par exemple #rougeurs ?",
@@ -157,13 +157,13 @@
   },
   "both-parents": {
    "q": "Les deux parents et une nounou peuvent-ils noter pour le même bébé ?",
-   "a": "Oui. Invitez toutes les personnes qui s’occupent de votre bébé. Chacune note depuis son propre iPhone, et le partage est gratuit. Il n’y a aucun compte supplémentaire à créer : le partage passe par votre propre iCloud, et chacun voit les mêmes repas sur son téléphone.",
-   "src": "a864bd88c2"
+   "a": "Oui. Invitez toutes les personnes qui s’occupent de votre bébé. Chacune note depuis son propre iPhone, et le partage est gratuit. Il n’y a aucun compte supplémentaire à créer : le partage passe par votre propre iCloud, et chacun voit les mêmes repas sur son téléphone. Avec Premium, vous pouvez faire en sorte qu’une personne qui vous aide ne voie les repas des autres que pendant qu’elle a le bébé.",
+   "src": "a4fec5f461"
   },
   "sync-problem": {
    "q": "Les saisies de mon conjoint ou de ma conjointe n’apparaissent pas sur mon téléphone. Que faire ?",
-   "a": "C’est presque toujours iCloud qui rattrape son retard, ou un téléphone déconnecté d’iCloud. L’appli a une page Dépannage dans les Réglages, et notre article d’aide sur la synchronisation vous guide pas à pas. Si cela ne règle pas le problème, écrivez au support et nous vous aiderons.",
-   "src": "ed0c4206f3"
+   "a": "Le plus souvent, votre conjoint ou conjointe note sur sa propre copie du bébé, et non sur la copie partagée. Ensuite, vérifiez l’invitation et iCloud sur les deux téléphones. Notre article d’aide vous guide pas à pas : https://tryfeedflow.app/help/sharing-sync. Si cela ne règle pas le problème, écrivez au support et nous vous aiderons.",
+   "src": "411e9c7d1e"
   },
   "nursing-sides": {
    "q": "Puis-je chronométrer chaque sein séparément ?",
@@ -172,43 +172,43 @@
   },
   "twins": {
    "q": "Puis-je suivre des jumeaux ?",
-   "a": "Oui, chaque bébé a son propre dossier et vous passez de l’un à l’autre. Un deuxième bébé nécessite Premium. Il n’est pas encore possible de noter une seule séance d’allaitement pour les deux bébés à la fois ; nous l’avons ajouté à la liste des demandes.",
-   "src": "82b571d8fe"
+   "a": "Oui, chaque bébé a son propre dossier et vous passez de l’un à l’autre. Un deuxième bébé nécessite Premium. Une séance d’allaitement se note pour un seul bébé à la fois.",
+   "src": "5681e8c2bf"
   },
   "formula-promo": {
    "q": "Feed Flow fait-elle la promotion du lait infantile ?",
-   "a": "Non. Il n’y a ni publicité, ni placement sponsorisé, ni classement payant, et nous n’avons aucun accord commercial avec un fabricant de lait infantile, de biberons ou de tétines. L’allaitement, le lait tiré, le lait infantile et les solides sont traités de la même façon. La liste de produits existe pour que vous puissiez noter ce que prend votre propre bébé et pour que l’appli puisse compter des nutriments comme la vitamine D à partir de ce produit. Feed Flow ne fabrique ni ne vend de lait infantile, de biberons ou de tétines, donc le Code international de commercialisation des substituts du lait maternel de l’OMS ne s’applique pas formellement à elle. Nous tenons quand même à ce pour quoi ce code existe : les parents doivent recevoir de l’information, pas du marketing.",
-   "src": "63816997db"
+   "a": "Non. Il n’y a ni publicité, ni placement sponsorisé, ni classement payant, et nous n’avons aucun accord commercial avec un fabricant de lait infantile, de biberons ou de tétines. L’allaitement, le lait tiré, le lait infantile et les solides sont traités de la même façon. La liste de produits existe pour que vous puissiez noter ce que prend votre propre bébé et pour que l’appli puisse compter des nutriments comme la vitamine D à partir de ce produit. Feed Flow n’a aucune certification de l’OMS ni d’une organisation de soutien à l’allaitement, et n’en revendique aucune.",
+   "src": "5c909f8deb"
   },
   "pause-nursing": {
    "q": "Puis-je mettre en pause le minuteur d’allaitement ou de tirage ?",
-   "a": "Oui. Mettez en pause quand vous faites roter bébé, changez de côté ou avez besoin d’une pause, et reprenez quand vous continuez. Cela reste une seule séance, et chaque côté garde son propre temps. C’est arrivé avec la version 1.68.0.",
-   "src": "4355ac9d93"
+   "a": "Oui. Mettez en pause quand vous faites roter bébé, changez de côté ou avez besoin d’une pause, et reprenez quand vous continuez. Cela reste une seule séance, et chaque côté garde son propre temps.",
+   "src": "661aa78aab"
   },
   "formula-own-values": {
    "q": "Puis-je modifier les valeurs nutritionnelles d’un lait infantile ?",
-   "a": "Oui. Modifiez les chiffres d’un lait infantile de la liste et gardez-les comme les vôtres, par exemple quand l’étiquette de votre boîte indique autre chose. Vous pouvez aussi ajouter votre propre produit avec les valeurs de l’étiquette. Chaque biberon de ce produit utilise alors vos valeurs. Feed Flow affiche ce que dit l’étiquette et ne juge pas quel lait infantile convient à votre bébé. C’est arrivé avec la version 1.68.0.",
-   "src": "b91b8e0060"
+   "a": "Oui. Modifiez les chiffres d’un lait infantile de la liste et gardez-les comme les vôtres, par exemple quand l’étiquette de votre boîte indique autre chose. Vous pouvez aussi ajouter votre propre produit avec les valeurs de l’étiquette. Chaque biberon de ce produit utilise alors vos valeurs. Feed Flow affiche ce que dit l’étiquette et ne juge pas quel lait infantile convient à votre bébé.",
+   "src": "979030dddd"
   },
   "kj": {
    "q": "Puis-je voir l’énergie en kJ plutôt qu’en kcal ?",
-   "a": "Oui, depuis la version 1.68.0. Les Réglages proposent un choix Énergie, kcal ou kJ, à côté des choix d’unité et d’horloge. L’appli choisit une valeur par défaut pour votre région, et vous pouvez la changer à tout moment.",
-   "src": "dc21fdc76e"
+   "a": "Oui. Les Réglages proposent un choix Énergie, kcal ou kJ, à côté des choix d’unité et d’horloge. L’appli choisit une valeur par défaut pour votre région, et vous pouvez la changer à tout moment.",
+   "src": "4001f1f08f"
   },
   "flowcast-next": {
    "q": "Comment l’appli prévoit-elle le prochain repas ?",
-   "a": "FlowCast apprend le rythme récent de votre bébé et montre quand les prochains repas sont probables, sous forme de fenêtres douces et non de promesses exactes. Quand le rythme est en train de changer, il le dit. C’est un repère pour s’organiser, jamais un horaire à tenir.",
-   "src": "4f06ece753"
+   "a": "FlowCast apprend le rythme récent de votre bébé et montre quand les prochains repas sont probables, sous forme de fenêtres douces et non de promesses exactes. Quand le rythme est en train de changer, il le dit. C’est un repère pour s’organiser, jamais un horaire à tenir. L’heure du prochain repas est gratuite sur l’écran Aujourd’hui quand vous notez des biberons. L’afficher à côté de la photo de votre bébé sur l’accueil, ainsi que le reste de la journée, fait partie de Premium. Si vous allaitez uniquement, la carte FlowCast fait aussi partie de Premium.",
+   "src": "8da9ab1646"
   },
   "flowcast-accuracy": {
    "q": "Quelle est la précision de FlowCast ?",
-   "a": "En général plutôt bonne, et cela dépend de deux choses. D’abord, de la régularité de vos saisies : ce sont vos repas notés qui servent de base à FlowCast. Ensuite, de la stabilité du rythme de votre bébé. Les bébés changent beaucoup de rythme, avec les poussées de croissance, les transitions et les jours où ils ne vont pas bien ou couvent quelque chose. FlowCast est alors moins sûr, mais il essaie quand même, en pondérant autrement les rythmes précédents. Une fois que votre bébé a trouvé un rythme assez stable, c’est une très bonne façon de préparer les repas et de savoir à quoi s’attendre.",
-   "src": "04cf4371c5"
+   "a": "C’est une estimation tirée du rythme de votre propre bébé, pas une promesse, car les bébés ne sont pas des horloges. Elle se rapproche d’autant plus que le rythme est régulier et que vous notez de repas. Elle est moins fiable les premiers jours, ainsi que les jours de maladie, de poussée de croissance ou de tétées groupées. C’est toujours vous qui décidez quand nourrir.",
+   "src": "0c7f37095f"
   },
   "save-money": {
    "q": "Feed Flow me fera-t-elle économiser de l’argent ?",
-   "a": "Nous ne le promettons pas. Les tailles intelligentes, le compte à rebours du biberon et les totaux de la journée sont des outils qui aident à servir et à préparer au plus près de ce que prend votre bébé, et moins de lait ou de lait infantile jeté dans l’évier peut finir par compter. Le montant dépend entièrement de votre façon de nourrir, donc l’appli affiche une estimation du lait non gaspillé, jamais une économie garantie.",
-   "src": "158ce69e08"
+   "a": "Nous ne le promettons pas. Les tailles intelligentes, le compte à rebours du biberon et les totaux de la journée vous aident à servir au plus près de ce que prend votre bébé, donc moins finit dans l’évier. Le montant dépend de votre façon de nourrir. L’appli affiche le lait restant et, avec Premium, son évolution par rapport à la semaine précédente.",
+   "src": "9a8012604b"
   },
   "waste-ok": {
    "q": "Est-ce grave si je gaspille un peu de lait infantile ou de lait ?",
@@ -217,8 +217,8 @@
   },
   "bottle-countdown": {
    "q": "À quoi sert le compte à rebours sur un biberon préparé ?",
-   "a": "Le lait infantile préparé et le lait tiré ne se conservent que pendant un temps limité. Feed Flow lance un compte à rebours discret quand vous préparez un biberon, une heure pour le lait infantile et deux pour le lait tiré par défaut, et vous pouvez le changer dans les Réglages. C’est un aide-mémoire fondé sur le temps, il n’examine pas le lait : suivez l’étiquette et les consignes de santé de votre pays.",
-   "src": "818aee2cad"
+   "a": "Quand vous commencez un biberon dans l’appli, Feed Flow lance un compte à rebours, une heure pour le lait infantile et deux pour le lait tiré par défaut, et vous pouvez le changer dans les Réglages. C’est un aide-mémoire fondé sur le temps, pas un capteur de sécurité. C’est vous qui décidez, avec l’étiquette et votre pédiatre. Notre guide indique combien de temps le lait infantile se conserve, et d’où vient cette information : https://tryfeedflow.app/guides/formula-safety.",
+   "src": "b8ebf8c643"
   },
   "formula-order": {
    "q": "Comment les laits infantiles sont-ils classés dans l’appli, et où mènent les liens ?",
@@ -227,58 +227,58 @@
   },
   "allergens": {
    "q": "Comment fonctionne le suivi des allergènes ?",
-   "a": "Quand vous notez un aliment, l’appli reconnaît les principaux allergènes qu’il contient et les ajoute d’elle-même au parcours des allergènes de votre bébé. Si quelque chose se produit plus tard, vous notez une réaction et la liez à l’aliment que vous soupçonnez. L’appli enregistre le moment. Elle ne diagnostique pas d’allergie.",
-   "src": "63a29aeccb"
+   "a": "Quand vous notez un aliment, l’appli reconnaît les principaux allergènes qu’il contient et compte combien des neuf votre bébé a déjà goûtés. La liste de ceux-ci, avec les premières dates, est incluse dans Premium. Si quelque chose se produit plus tard, vous notez une réaction et la liez à l’aliment que vous soupçonnez. L’appli enregistre le moment. Elle ne diagnostique pas d’allergie.",
+   "src": "58294ed0c0"
   },
   "texture": {
    "q": "Puis-je noter la texture, comme purée, écrasé ou petits morceaux ?",
-   "a": "Pas encore. Des spécialistes de l’alimentation du jeune enfant et des nutritionnistes l’ont demandé et c’est sur notre liste. Nous ne donnons pas de date pour ce qui n’est pas dans l’appli.",
-   "src": "61decaf582"
+   "a": "Il n’y a pas de champ séparé pour la texture. Vous pouvez ajouter un commentaire au repas, par exemple purée, écrasé ou petits morceaux.",
+   "src": "bc1577eda1"
   },
   "sleep": {
    "q": "Feed Flow suit-elle le sommeil ?",
-   "a": "Oui. Touchez Démarrer quand votre bébé est couché et Réveillé quand il se réveille, y compris depuis l’écran verrouillé. Une nuit avec des réveils reste un seul sommeil : touchez S’est réveillé et Rendormi, et la nuit est dessinée comme un arc avec ses repas. L’appli distingue seule les siestes du sommeil de nuit. C’est un relevé du sommeil ; elle ne prédit pas les siestes et ne construit pas d’horaires.",
-   "src": "1448ce965c"
+   "a": "Oui. Touchez Commencer le sommeil quand votre bébé s’endort et faites glisser jusqu’à Finir la sieste ou Finir la nuit quand il est levé. Vous pouvez aussi le terminer depuis l’écran verrouillé. Une nuit avec des réveils reste un seul sommeil. L’appli distingue seule les siestes du sommeil de nuit. C’est un relevé du sommeil ; elle ne prédit pas les siestes et ne construit pas d’horaires.",
+   "src": "e623092a01"
   },
   "diapers": {
    "q": "Feed Flow suit-elle les couches ?",
-   "a": "Oui. Mouillée, Sale, Les deux ou Sèche en un geste, avec la couleur, la consistance et une photo si vous le souhaitez. Aujourd’hui montre les compteurs de couches mouillées et sales, et le rapport présente les compteurs quotidiens pour la personne qui suit votre bébé.",
-   "src": "cfdc962062"
+   "a": "Oui. Mouillée, Sale, Les deux ou Sèche en un geste, avec la couleur, la consistance et une photo si vous le souhaitez. Aujourd’hui montre les compteurs de couches mouillées et sales, et le rapport, inclus dans Premium, présente les compteurs quotidiens pour votre pédiatre.",
+   "src": "73afa74309"
   },
   "enough": {
    "q": "L’appli peut-elle me dire si mon bébé mange assez ?",
-   "a": "Non, et nous pensons que c’est la réponse honnête. L’appli montre ce que vous avez noté : repas, couches mouillées et sales, poids sur la courbe de l’OMS. Savoir si c’est suffisant relève du jugement de votre sage-femme, de votre infirmière puéricultrice, de votre consultante en lactation ou de votre pédiatre, et le dossier facilite cette conversation.",
-   "src": "929b6627f7"
+   "a": "Non, et nous pensons que c’est la réponse honnête. L’appli montre ce que vous avez noté : repas, couches mouillées et sales, poids sur la courbe de croissance. Savoir si c’est suffisant relève du jugement de votre pédiatre, de votre sage-femme ou de votre consultante en lactation, et le dossier facilite cette conversation.",
+   "src": "6bdbebc1e1"
   },
   "night-wakings": {
    "q": "Que se passe-t-il quand mon bébé se réveille la nuit ?",
-   "a": "Touchez S’est réveillé quand votre bébé se réveille et Rendormi quand il se rendort. La nuit reste un seul sommeil jusqu’à ce que vous la terminiez : une nuit avec trois réveils, c’est une nuit avec trois réveils, pas quatre sommeils séparés. La nuit est dessinée comme un arc avec ses réveils et ses repas, et vous pouvez ouvrir n’importe quelle nuit passée ensuite. C’est arrivé avec la version 1.68.0.",
-   "src": "055d345992"
+   "a": "Faites glisser jusqu’à S’est réveillé quand votre bébé se réveille, puis jusqu’à Rendormi quand il se rendort. La nuit reste un seul sommeil jusqu’à ce que vous la terminiez : une nuit avec trois réveils, c’est une nuit avec trois réveils, pas quatre sommeils séparés. Si vous avez glissé jusqu’à S’est réveillé le matin et oublié de finir la nuit, l’appli la termine pour vous, avec ce réveil comme fin.",
+   "src": "bf55ce8f0f"
   },
   "night-look-back": {
    "q": "Puis-je revoir comment s’est passée une nuit ?",
-   "a": "Oui. Chaque nuit est conservée avec ses réveils et les repas qui y ont eu lieu, et vous pouvez ouvrir n’importe quelle nuit ensuite. C’est un relevé de ce qui s’est passé : rien n’y dit que la nuit était bonne ou mauvaise.",
-   "src": "09d4780456"
+   "a": "Oui. Ouvrez n’importe quelle nuit pour la voir sous forme d’arc avec ses réveils et ses repas. Rien n’y dit que la nuit était bonne ou mauvaise. Vos propres entrées restent accessibles pour chaque jour. Les analyses sont gratuites au moins pour les sept derniers jours, et les totaux et comparaisons plus anciens font partie de Premium.",
+   "src": "806bc6136c"
   },
   "stool-doctor": {
    "q": "L’appli dit-elle quand une couche mérite d’être montrée à un médecin ?",
-   "a": "Dans quelques cas, oui, et seulement alors. Si vous notez des selles pâles ou blanches, des selles rouges, un signe de sang, ou des selles noires après le quatrième jour de vie, la fiche de la couche affiche une seule ligne calme : à montrer à votre médecin ou à votre sage-femme. Un petit bouton d’information nomme la source, l’Académie américaine de pédiatrie. Ce n’est ni une alarme ni un diagnostic. Pour tout le reste, l’appli montre vos compteurs et laisse le jugement au professionnel qui connaît votre bébé.",
-   "src": "b4ea92fc7b"
+   "a": "Dans quelques cas, oui, et seulement alors. Si vous notez des selles pâles ou blanches, des selles rouges, un signe de sang, ou des selles noires après le quatrième jour de vie, la fiche de la couche affiche une seule ligne : à montrer à votre médecin ou à votre sage-femme. Un petit bouton d’information nomme la source, l’Académie américaine de pédiatrie. Ce n’est ni une alarme ni un diagnostic. Pour tout le reste, l’appli montre vos compteurs et laisse le jugement au professionnel qui connaît votre bébé.",
+   "src": "1ba59761fd"
   },
   "report-share": {
    "q": "Puis-je partager le dossier avec mon médecin ou ma consultante en lactation ?",
-   "a": "Oui. Le rapport du bébé réunit l’alimentation, le sommeil, les couches, la croissance, les solides, les allergènes, les réactions et vos propres commentaires dans un seul PDF que vous pouvez envoyer ou montrer pendant la consultation. Le rapport fait partie de Premium.",
-   "src": "ffe0857d59"
+   "a": "Oui. Le rapport du bébé est un seul PDF que vous pouvez envoyer à l’avance ou montrer pendant la consultation. Le rapport fait partie de Premium.",
+   "src": "5d8eeedf1d"
   },
   "medical-advice": {
    "q": "Feed Flow donne-t-elle des conseils médicaux ?",
-   "a": "Non. Feed Flow est un dossier. Les plages de référence sont affichées avec leur source, et chaque valeur de santé est à vérifier avec votre propre professionnel. L’appli ne pose jamais de diagnostic, ne recommande jamais de dose et ne vous dit jamais quoi faire.",
-   "src": "3bc16883bd"
+   "a": "Non. Feed Flow est un dossier. Les plages de référence sont affichées avec leur source, et chaque valeur de santé est à vérifier avec votre propre professionnel. L’appli ne pose jamais de diagnostic, ne recommande jamais de dose de médicament et ne vous dit jamais quoi faire.",
+   "src": "911bfb428c"
   },
   "report-look": {
    "q": "À quoi ressemble le rapport ?",
-   "a": "C’est un PDF de seize à vingt pages pour la consultation : repas, lait par jour, sein, lait infantile et tirage, solides et allergènes, vitamine D, jours de maladie, médicaments, vaccins, croissance sur les courbes de l’OMS et étapes du développement. Deux exemples de rapports, faits avec le bouton de partage de l’appli à partir de bébés d’exemple et non de vraies familles, sont ici : Theo (3 mois, en anglais) : https://tryfeedflow.app/examples/FeedFlow-Baby-Report-example-Theo.pdf et Maya (6 mois, en espagnol) : https://tryfeedflow.app/examples/FeedFlow-Informe-ejemplo-Maya-es.pdf",
-   "src": "e9f87f0154"
+   "a": "C’est un PDF conçu pour la consultation : repas, lait par jour, sein, lait infantile et tirage, solides et allergènes, vitamine D, sommeil, couches, jours de maladie, médicaments, vaccins, courbes de croissance, étapes du développement et vos commentaires. Les bébés d’exemple dans les Réglages vous permettent d’en voir un avant de noter quoi que ce soit.",
+   "src": "433d7c13c1"
   },
   "see-first": {
    "q": "Puis-je regarder l’appli avant de la recommander ?",
@@ -288,12 +288,12 @@
   "pro-edition": {
    "q": "Existe-t-il une édition pour les professionnels ?",
    "a": "Non. Aujourd’hui, les familles partagent leur rapport avec vous en PDF.",
-   "src": "4414b64f35"
+   "src": "58d5c3d2a5"
   },
   "clinic-data": {
    "q": "Mon cabinet peut-il recueillir les données de nombreuses familles ?",
-   "a": "Pas aujourd’hui. Chaque famille possède son dossier et partage le rapport avec vous si elle le choisit.",
-   "src": "25ad4e8681"
+   "a": "Non. Chaque famille possède son dossier et partage le rapport avec vous si elle le choisit.",
+   "src": "085eece2cc"
   },
   "licenses": {
    "q": "Puis-je offrir l’appli aux familles que j’accompagne ?",
