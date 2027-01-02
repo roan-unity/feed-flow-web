@@ -588,9 +588,9 @@
     "nl": "Ziekteperiode",
     "pl": "Okres choroby",
     "sv": "Sjukperiod",
-    "nb": "Sykeperiode",
+    "nb": "Sykdomsperiode",
     "da": "Sygdomsperiode",
-    "fi": "Sairasjakso"
+    "fi": "Sairausjakso"
    },
    "wrong": {
     "es": [
@@ -627,7 +627,7 @@
      "sjukdomsperiod"
     ],
     "nb": [
-     "sykdomsperiode",
+     "sykeperiode",
      "sykdomstid"
     ],
     "da": [
@@ -635,7 +635,7 @@
      "sygdomsforløb"
     ],
     "fi": [
-     "sairausjakso",
+     "sairasjakso",
      "sairausaika"
     ]
    }

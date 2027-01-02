@@ -51,7 +51,7 @@ ALT = {
  "The real Feed Flow activity feed showing feeds logged by You, Anna and Alex, each with the amount and time.": "Den ekte aktivitetsstrømmen i Feed Flow med måltider logget av deg, Anna og Alex, hver med mengde og klokkeslett.",
  "A smiling baby, the photo saved with the first social smile.": "Illustrasjonsbilde av en smilende baby, lagret som en milepæl.",
  "The real Feed Flow Family screen: Theo shared with Alex and Anna, feeds logged by each this week, and the Invite someone else button.": "Den ekte aktivitetsstrømmen i Feed Flow med måltider logget av deg, Anna og Alex, hver med mengde og klokkeslett.",
- "The real Feed Flow vitamin D card: about 400 IU today from drops, shown on a meter against the day’s limit.": "Det ekte D-vitamin-kortet i Feed Flow: omtrent 10 µg fra dråper i dag, vist mot dagens grense på 35 µg.",
+ "The real Feed Flow vitamin D card: today’s vitamin D from drops, shown on a meter against the day’s limit.": "Det ekte D-vitamin-kortet i Feed Flow: dagens D-vitamin fra dråper, vist mot dagens grense.",
  "The real FlowCast screen showing Theo's next feed, a bottle of about 5 oz at about 5:30 PM, and the feeds predicted after it.": "Den ekte FlowCast-skjermen med Theos neste måltid, en flaske på omtrent 190 ml rundt 17:30, og måltidene som er forventet etterpå.",
  "The same bottle screen in the Ocean theme, teal.": "Samme flaskeskjerm i temaet Ocean, blågrønn.",
  "The same bottle screen in the Forest theme, green.": "Samme flaskeskjerm i temaet Forest, grønn.",
@@ -78,7 +78,7 @@ HEAD = {
 SCREENSHOT_CAPTIONS = [
  "Flaskeskjermen med nedtellingsring, 45 ml tatt og 75 ml igjen",
  "FlowCast med neste måltid, en flaske rundt 17:30, og måltidene som er forventet etterpå",
- "D-vitamin-kortet som viser omtrent 10 µg fra dråper i dag mot dagens grense på 35 µg",
+ "D-vitamin-kortet som viser dagens D-vitamin fra dråper mot dagens grense",
  "En ekte babyrapport som viser vekt og lengde på 49. persentil",
  "En detaljside i rapporten med flaskestørrelser og vekstkurver",
  "Allergenoversikten i appen: 6 av 9 viktige allergener er introdusert, med matvarer og reaksjoner",

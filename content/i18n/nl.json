@@ -177,8 +177,8 @@
   },
   "formula-promo": {
    "q": "Maakt Feed Flow reclame voor flesvoeding?",
-   "a": "Nee. Er zijn geen advertenties, geen gesponsorde plaatsingen en geen betaalde ranking, en we hebben geen commerciële afspraak met een fabrikant van flesvoeding, flessen of spenen. Borstvoeding, afgekolfde melk, flesvoeding en vaste voeding worden gelijk behandeld. De productlijst bestaat zodat je kunt vastleggen wat je eigen baby krijgt en zodat de app voedingsstoffen zoals vitamine D uit dat product kan tellen. Feed Flow heeft geen certificering van de WHO of een borstvoedingsorganisatie en beweert dat ook niet.",
-   "src": "5c909f8deb"
+   "a": "Nee. Er zijn geen advertenties, geen gesponsorde plaatsingen en geen betaalde ranking, en we hebben geen commerciële afspraak met een fabrikant van flesvoeding, flessen of spenen. Borstvoeding, afgekolfde melk, flesvoeding en vaste voeding worden gelijk behandeld. De productlijst bestaat zodat je kunt vastleggen wat je eigen baby krijgt en zodat de app voedingsstoffen zoals vitamine D uit dat product kan tellen, met Premium. Feed Flow heeft geen certificering van de WHO of een borstvoedingsorganisatie en beweert dat ook niet.",
+   "src": "67d01949c3"
   },
   "pause-nursing": {
    "q": "Kan ik de timer voor borstvoeding of kolven pauzeren?",
@@ -451,7 +451,7 @@
     "voedingsoverzicht baby voor kinderarts",
     "babytracker met pdf export"
    ],
-   "src": "d68b54453d"
+   "src": "4cace89089"
   },
   "compare/baby-daybook": {
    "slug": "nl/vergelijken/baby-daybook",
@@ -780,7 +780,7 @@
     ],
     [
      "Zijn groeicurven gratis?",
-     "Het loggen van mijlpalen is gratis. De gewichtscurve en het laatste percentiel zijn gratis, en lengte en hoofdomtrek op de groeicurve horen bij Premium; de actuele opties staan in de App Store."
+     "Mijlpalen loggen is gratis, net als de gewichtscurve en het laatste gewichtspercentiel. Premium voegt daar de curven voor lengte en hoofdomtrek aan toe, het percentiel bij elke weging, onbeperkte geschiedenis en uitgebreidere statistieken; de actuele opties staan in de App Store."
     ]
    ],
    "related": {
@@ -795,7 +795,7 @@
     "hoofdomtrek baby volgen",
     "mijlpalen baby bijhouden app"
    ],
-   "src": "5db08fb378"
+   "src": "454a30209b"
   },
   "guides/baby-poop-color-chart": {
    "slug": "nl/gidsen/babypoep-kleuren",
@@ -820,7 +820,7 @@
     "rode poep baby bloed"
    ],
    "hero_alt": "Illustratie van een verschoonmat met een schone, dichtgeplakte luier, twee rijen effen gekleurde stippen, een zacht doekje en een klein plantje.",
-   "src": "6b34dfbe29",
+   "src": "b12a7385f5",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/Pages/The-Many-Colors-of-Poop.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-First-Days-Bowel-Movements-and-Urination.aspx",
@@ -857,7 +857,7 @@
     "moedermelk bewaren kamertemperatuur"
    ],
    "hero_alt": "Illustratie van een open koelkastplank met drie flesjes moedermelk en twee bewaarzakjes voor melk.",
-   "src": "07bedeece2",
+   "src": "88938bd9af",
    "citations": [
     "https://www.cdc.gov/breastfeeding/breast-milk-preparation-and-storage/handling-breastmilk.html",
     "https://www.bfmed.org/assets/DOCUMENTS/PROTOCOLS/8-human-milk-storage-protocol-english.pdf",
@@ -896,7 +896,7 @@
     "groeispurt baby borstvoeding"
    ],
    "hero_alt": "Illustratie van een ouder die bij schemering op bed zit en een baby de borst geeft, met een glas water, een klein kommetje en opgevouwen doeken op het bed.",
-   "src": "6ab7403d7e",
+   "src": "c5755338e0",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -936,7 +936,7 @@
     "flesvoeding bereiden veilig",
     "timer voor babyfles"
    ],
-   "src": "d72fa180a2",
+   "src": "4672f33f84",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/preparation-and-storage.html",
     "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/powdered-infant-formula.html",
@@ -971,7 +971,7 @@
     "aantal luiers per dag baby week 1"
    ],
    "hero_alt": "Illustratie van de handen van een ouder die een schone luier opvouwt naast een raam met zacht ochtendlicht.",
-   "src": "4de07821e5",
+   "src": "5ae8c54aef",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
     "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
@@ -1011,7 +1011,7 @@
     "veilig slapen baby"
    ],
    "hero_alt": "Illustratie van een ouder die naast een leeg ledikant staat met een hand op de rand, met een brandende lamp en de maan voor het raam.",
-   "src": "8476629803",
+   "src": "df3aced683",
    "citations": [
     "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
     "https://www.nhs.uk/baby/caring-for-a-newborn/sudden-infant-death-syndrome-sids/",
@@ -1060,7 +1060,7 @@
     "flesvoeding schema pasgeborene"
    ],
    "hero_alt": "Illustratie van vier babyflessen op een rij op een keukenblad, elk iets voller dan de vorige, naast een blik flesvoeding en een maatschepje.",
-   "src": "704804d53b",
+   "src": "f6b8795197",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/mealtime/signs-your-child-is-hungry-or-full.html",
@@ -1116,7 +1116,7 @@
     "tekenen uitdroging baby"
    ],
    "hero_alt": "Illustratie van een ouder in een leunstoel met een tevreden baby die na een voeding tegen de schouder rust.",
-   "src": "bd97c650ef",
+   "src": "d26249e082",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
@@ -1177,7 +1177,7 @@
     "nachtvoeding pasgeborene"
    ],
    "hero_alt": "Illustratie van een ouder die 's nachts in een leunstoel een ingebakerde pasgeborene vasthoudt, met een lamp en een fles op het bijzettafeltje.",
-   "src": "dc3f4f9492",
+   "src": "c95673dcd8",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html",
@@ -1242,7 +1242,7 @@
     "beste manier voedingen bijhouden baby"
    ],
    "hero_alt": "Illustratie van een ouder in een leunstoel met een ingebakerde baby in één hand en een telefoon in de andere, met een fles en een doek op het bijzettafeltje en een brandende lamp erachter.",
-   "src": "47c9076627",
+   "src": "0475b2802e",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
     "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
@@ -1306,7 +1306,7 @@
     "slaperige baby laten drinken"
    ],
    "hero_alt": "Illustratie van een ouder die 's nachts in een leunstoel zit en een baby de fles geeft, met een brandend lampje en een raam met sterren erachter.",
-   "src": "707df5887d",
+   "src": "0a5e937207",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-Often-to-Breastfeed.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/Amount-and-Schedule-of-Formula-Feedings.aspx",
@@ -1371,7 +1371,7 @@
     "waarom geen honing baby"
    ],
    "hero_alt": "Illustratie van een baby die rechtop in een kinderstoel zit en naar een lepeltje puree leunt dat een volwassene vasthoudt.",
-   "src": "0b03144203",
+   "src": "56b6ac4157",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Starting-Solid-Foods.aspx",
@@ -1434,7 +1434,7 @@
     "baby sap geven vanaf wanneer"
    ],
    "hero_alt": "Illustratie van een babyhandje dat naar een klein open bekertje water reikt op het blad van een kinderstoel, met een beker met twee handvatten erachter.",
-   "src": "dcb31dd19c",
+   "src": "9dbd9aedb4",
    "citations": [
     "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Choose-Water-for-Healthy-Hydration.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/formula-feeding/Pages/How-to-Safely-Prepare-Formula-with-Water.aspx",
@@ -1608,7 +1608,7 @@
     "allergische reactie baby voeding tekenen"
    ],
    "hero_alt": "Illustratie van een babybord met vakjes met roerei, yoghurt en vlokken vis, een lepel pindakaas ernaast en een babyhandje dat ernaar reikt.",
-   "src": "0fb17020e7",
+   "src": "f30259e97b",
    "citations": [
     "https://www.realfood.gov/documents/DGA.pdf",
     "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/when-what-and-how-to-introduce-solid-foods.html",
@@ -1645,7 +1645,7 @@
     "baby voedselallergie logboek",
     "wat noteren bij allergische reactie baby"
    ],
-   "src": "a6ae75c421",
+   "src": "0de078c55f",
    "citations": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5226648/",
     "https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx",
@@ -1682,7 +1682,7 @@
     "baby spugen of overgeven verschil"
    ],
    "hero_alt": "Illustratie van een ouder, van achteren gezien, die een baby rechtop tegen de schouder houdt met een spuugdoekje en op de rug klopt, in zacht licht van het raam.",
-   "src": "156bfdfd15",
+   "src": "1c912a83df",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Why-Babies-Spit-Up.aspx",
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-burping-hiccups-and-spit-up.aspx",
@@ -1722,7 +1722,7 @@
     "melkproductie flesvoeding erbij"
    ],
    "hero_alt": "Illustratie van een voedingsstoel met een voedingskussen, naast een tafeltje met een fles en een borstkolf.",
-   "src": "537f7c4362",
+   "src": "4299962a9d",
    "citations": [
     "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/",
     "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
@@ -1785,7 +1785,7 @@
     "baby drinkt fles niet leeg"
    ],
    "hero_alt": "Illustratie van een ouder die een baby vrij rechtop op schoot houdt en een fles aanbiedt die bijna horizontaal wordt gehouden.",
-   "src": "314c3e0a07",
+   "src": "63decd1b0b",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/bottle-feeding/index.html",
     "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/bottle-feeding/advice/",
@@ -1826,7 +1826,7 @@
     "moet ik van borst wisselen bij het voeden"
    ],
    "hero_alt": "Illustratie van een ouder die op de bank een baby de borst geeft, met een zandloper en een glas water op een bijzettafeltje.",
-   "src": "c8b5bde1f3",
+   "src": "1bc9d6ba60",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -1874,7 +1874,7 @@
     "baby voedingsritme app"
    ],
    "hero_alt": "Illustratie van een wandklok boven een ladekast met een babyfles, een opgevouwen doek en een plant, in een rustige, zonnige kamer.",
-   "src": "d3d2321847",
+   "src": "b0705db55a",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -1908,7 +1908,7 @@
     "uitsluitend kolven hoe vaak"
    ],
    "hero_alt": "Illustratie van een rustig keukenblad met een eenvoudige kolfset, twee schone flessen, een plant en een leeg notitieboekje.",
-   "src": "4b058a7d74",
+   "src": "9f46c36afd",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/pumping-breast-milk.html",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/returning-to-your-workplace.html",
@@ -1964,7 +1964,7 @@
     "tekort aan flesvoeding wat nu"
    ],
    "hero_alt": "Illustratie van twee verschillende blikken flesvoeding op een keukenblad, met een klaargemaakte fles en een maatschepje ertussen.",
-   "src": "e5d3e0a11b",
+   "src": "128fc2966b",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/choosing-a-formula.html",
     "https://www.healthychildren.org/English/tips-tools/ask-the-pediatrician/Pages/What-should-I-know-about-the-infant-formula-recall.aspx",
@@ -1994,7 +1994,7 @@
    "intro": "Veel baby's wel. In de VS raadt de American Academy of Pediatrics (AAP) een vitamine D-supplement aan voor alle baby's, tenzij ze meer dan ongeveer 800 ml per dag drinken van flesvoeding waaraan vitamine D is toegevoegd. Je kinderarts kan je vertellen wat bij jouw baby past.",
    "alt": "Het scherm Vandaag van Feed Flow: de laatste en volgende maaltijd, het melktotaal tot nu toe en op één tijdlijn een natte luier, een kolfsessie, een dutje en een borstvoeding, met onderaan het paneel om een fles te loggen.",
    "hero_alt": "Illustratie van een klein druppelflesje en een babylepel op een hydrofiele doek op een vensterbank, met het handje van een baby dat van rechts reikt.",
-   "body": "<section id=\"varies\"><h2>Waarom er niet één antwoord is voor elke baby</h2><p>Het advies hangt af van wat je baby drinkt. Aan flesvoeding is al vitamine D toegevoegd, dus het maakt uit hoeveel flesvoeding je baby drinkt.</p><p>Voor de AAP-pagina over <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">vitamine- en ijzersupplementen</a> ligt de grens op meer dan 800 ml flesvoeding per dag.</p><p>De pagina van de Amerikaanse Centers for Disease Control and Prevention (CDC) over <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">vitamine D</a> zegt dat baby's vanaf kort na de geboorte elke dag een supplement nodig hebben als ze alleen moedermelk krijgen, of moedermelk en flesvoeding. Voor baby's die alleen flesvoeding krijgen, zegt de CDC dat een supplement niet nodig is als ze 950 ml of meer per dag drinken. Drinken ze minder dan dat, dan hebben ze extra vitamine D nodig, zegt de pagina over <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">hoeveel en hoe vaak je flesvoeding geeft</a>. De twee Amerikaanse cijfers verschillen, dus vraag je kinderarts welk cijfer je aanhoudt.</p><p>In het Verenigd Koninkrijk zegt de National Health Service (NHS) dat baby's die borstvoeding krijgen vanaf de geboorte dagelijks een vitamine D-supplement horen te krijgen, en dat baby's die meer dan ongeveer 500 ml flesvoeding per dag drinken er geen horen te krijgen, omdat aan flesvoeding al vitamine D is toegevoegd. Zie de pagina over <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">vitamines voor kinderen</a>.</p></section><section id=\"track\"><h2>Wat Feed Flow kan bijhouden</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"De vitamine D-kaart van Feed Flow met een vinkje, vandaag gegeven om 15:02.\"></figure><ul><li>De druppels, met de tijd waarop je ze logde.</li><li>De vitamine D die op het etiket van de flesvoeding staat.</li><li>Hoeveel flesvoeding je baby heeft gedronken.</li><li>Een geschiedenis die je aan je kinderarts of apotheker kunt laten zien.</li></ul><p>Vandaag heeft een vitamine D-kaart die een vinkje krijgt zodra de druppels zijn gelogd. Vitamine D bijhouden telt ook op wat je vandaag hebt gelogd, en zet dat naast de dagelijkse referentie van de American Academy of Pediatrics. Vitamine D bijhouden hoort bij Premium. De app weet alleen wat je invoert. Die kan geen etiket voor je controleren en niet zeggen hoeveel je baby heeft binnengekregen. <a href=\"/vitamin-d-tracker\">Bekijk de vitamine D-tracker</a>.</p></section><section id=\"not-dose\"><h2>Wat Feed Flow bewust niet doet</h2><p>Feed Flow raadt geen supplement aan, berekent geen dosis, zoekt niet naar een tekort en beslist niet of je baby druppels nodig heeft. Het controleert ook niet of twee supplementen samengaan.</p><p>Volg het etiket van het supplement en het advies van je kinderarts. De NHS-pagina over <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">vitamines voor kinderen</a> zegt dat te veel van sommige vitamines schadelijk kan zijn. Houd je volgens die pagina aan de dosis op het etiket en let op dat je geen 2 supplementen tegelijk geeft. Weet je niet zeker wat er in een product zit, vraag het dan eerst aan een apotheker of je kinderarts.</p></section><section id=\"appointment\"><h2>Een simpele routine voor een betere afspraak</h2><ol><li>Zet de naam van het supplement en de tijden waarop je het geeft bij Gezondheid.</li><li>Voer de vitamine D precies in zoals die op het etiket van de flesvoeding staat.</li><li>Log ook de flessen, zodat je logboek laat zien hoe een gewone dag eruitziet.</li><li>Neem de producten of hun etiketten en je geschiedenis in Feed Flow mee naar de afspraak.</li></ol><p>Dan heb je een antwoord als iemand vraagt: ‘Wat krijgt je baby meestal?’</p></section><section id=\"sources\"><h2>Bronnen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Gecontroleerd op 31 december 2026: de pagina's van de American Academy of Pediatrics en de NHS.</p></section>",
+   "body": "<section id=\"varies\"><h2>Waarom er niet één antwoord is voor elke baby</h2><p>Het advies hangt af van wat je baby drinkt. Aan flesvoeding is al vitamine D toegevoegd, dus het maakt uit hoeveel flesvoeding je baby drinkt.</p><p>Voor de AAP-pagina over <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">vitamine- en ijzersupplementen</a> ligt de grens op meer dan 800 ml flesvoeding per dag.</p><p>De pagina van de Amerikaanse Centers for Disease Control and Prevention (CDC) over <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">vitamine D</a> zegt dat baby's vanaf kort na de geboorte elke dag een supplement nodig hebben als ze alleen moedermelk krijgen, of moedermelk en flesvoeding. Voor baby's die alleen flesvoeding krijgen, zegt de CDC dat een supplement niet nodig is als ze 950 ml of meer per dag drinken. Drinken ze minder dan dat, dan hebben ze extra vitamine D nodig, zegt de pagina over <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">hoeveel en hoe vaak je flesvoeding geeft</a>. De twee Amerikaanse cijfers verschillen, dus vraag je kinderarts welk cijfer je aanhoudt.</p><p>In het Verenigd Koninkrijk zegt de National Health Service (NHS) dat baby's die borstvoeding krijgen vanaf de geboorte dagelijks een vitamine D-supplement horen te krijgen, en dat baby's die meer dan ongeveer 500 ml flesvoeding per dag drinken er geen horen te krijgen, omdat aan flesvoeding al vitamine D is toegevoegd. Zie de pagina over <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">vitamines voor kinderen</a>.</p></section><section id=\"track\"><h2>Wat Feed Flow kan bijhouden</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"De vitamine D-kaart van Feed Flow met een vinkje, vandaag gegeven om 15:02.\"></figure><ul><li>De druppels, met de tijd waarop je ze logde.</li><li>De vitamine D die op het etiket van de flesvoeding staat.</li><li>Hoeveel flesvoeding je baby heeft gedronken.</li><li>Een geschiedenis die je aan je kinderarts of apotheker kunt laten zien.</li></ul><p>Vandaag heeft een vitamine D-kaart die een vinkje krijgt zodra de druppels zijn gelogd. Vitamine D bijhouden telt ook op wat je vandaag hebt gelogd, en zet dat naast de dagelijkse referentie van een gezondheidsinstantie. Vitamine D bijhouden hoort bij Premium. De app weet alleen wat je invoert. Die kan geen etiket voor je controleren en niet zeggen hoeveel je baby heeft binnengekregen. <a href=\"/vitamin-d-tracker\">Bekijk de vitamine D-tracker</a>.</p></section><section id=\"not-dose\"><h2>Wat Feed Flow bewust niet doet</h2><p>Feed Flow raadt geen supplement aan, berekent geen dosis, zoekt niet naar een tekort en beslist niet of je baby druppels nodig heeft. Het controleert ook niet of twee supplementen samengaan.</p><p>Volg het etiket van het supplement en het advies van je kinderarts. De NHS-pagina over <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">vitamines voor kinderen</a> zegt dat te veel van sommige vitamines schadelijk kan zijn. Houd je volgens die pagina aan de dosis op het etiket en let op dat je geen 2 supplementen tegelijk geeft. Weet je niet zeker wat er in een product zit, vraag het dan eerst aan een apotheker of je kinderarts.</p></section><section id=\"appointment\"><h2>Een simpele routine voor een betere afspraak</h2><ol><li>Zet de naam van het supplement en de tijden waarop je het geeft bij Gezondheid.</li><li>Voer de vitamine D precies in zoals die op het etiket van de flesvoeding staat.</li><li>Log ook de flessen, zodat je logboek laat zien hoe een gewone dag eruitziet.</li><li>Neem de producten of hun etiketten en je geschiedenis in Feed Flow mee naar de afspraak.</li></ol><p>Dan heb je een antwoord als iemand vraagt: ‘Wat krijgt je baby meestal?’</p></section><section id=\"sources\"><h2>Bronnen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Gecontroleerd op 31 december 2026: de pagina's van de American Academy of Pediatrics en de NHS.</p></section>",
    "faqs": [
     [
      "Vertelt Feed Flow me hoeveel vitamine D ik moet geven?",
@@ -2021,7 +2021,7 @@
     "vitamine D druppels vergeten baby",
     "hoeveel vitamine D baby"
    ],
-   "src": "4605555557",
+   "src": "11329e1b0c",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx",
     "https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html",
@@ -2359,21 +2359,8 @@
    "h1": "Vitamine D uit druppels en flesvoeding, bij elkaar opgeteld",
    "intro": "Log de druppels met één tik. Feed Flow telt de vitamine D uit de flesvoeding van vandaag erbij. Vitamine D bijhouden hoort bij Premium.",
    "alt": "De vitamine D-kaart op het scherm Vandaag van Feed Flow, om 15:02 afgevinkt als vandaag gegeven.",
-   "body": "\n<section id=\"calculation\"><h2>Wat meetelt in het totaal</h2><ul><li>Druppels tellen mee met de dosis die je hebt gelogd.</li><li>Flesvoeding telt mee op basis van hoeveel je baby heeft gedronken en de vitamine D op het etiket. Bij producten die we kennen, vult de app die in. Controleer het met je blik.</li><li>De kaart toont flesvoeding en druppels apart, zodat je ziet waar het totaal vandaan komt.</li><li>Weet de app niet hoeveel vitamine D een product bevat, dan zegt hij dat en telt hij het niet mee.</li></ul><p>Moedermelk wordt niet meegeteld, omdat de app geen etiket heeft om af te lezen.</p></section>\n<section id=\"remaining\"><h2>Wat het scherm je vertelt</h2><p>Bij een baby jonger dan een jaar vergelijkt het vitamine D-scherm de flesvoeding en druppels die je die dag hebt gelogd met het advies van de <a href=\"https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx\" target=\"_blank\" rel=\"noopener\">American Academy of Pediatrics</a> waarnaar het linkt.</p><p>De dosis die bij elke tik wordt opgeslagen is 400 IE, totdat je in Instellingen een andere kiest.</p><div class=\"note\"><strong>Je kinderarts bepaalt het plan, niet de app</strong><p>De app telt alleen op wat je hebt gelogd. Hij kan niet zeggen of je baby de juiste hoeveelheid krijgt. Overleg met je kinderarts en volg het etiket van je druppels.</p></div></section>\n<section id=\"habit\"><h2>Eén tik per dag en een herinnering</h2><p>Vink de druppels van vandaag met één tik af en zie wanneer ze zijn gelogd. Het vitamine D-scherm toont op hoeveel van de laatste 14 dagen druppels zijn gelogd.</p><p>Vitamine D bijhouden staat uit totdat je in Instellingen <strong>Vitamine D bijhouden</strong> aanzet. Daarna komt er ’s avonds een herinnering op dagen zonder gelogde druppels. Je kunt de tijd aanpassen of de herinnering uitzetten.</p><p>De druppels die je logt staan in het gedeelde babylogboek. Verzorgers die ook Premium hebben, kunnen zien dat ze zijn gegeven.</p></section>\n<section id=\"sources\"><h2>Lees het advies zelf</h2><p>De CDC legt vitamine D uit voor baby’s die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">moedermelk, flesvoeding of beide</a> krijgen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Lees de gids over vitamine D bijhouden <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
-   "faqs": [
-    [
-     "Berekent Feed Flow vitamine D uit flesvoeding?",
-     "Ja, met Premium. De app gebruikt de hoeveelheid die je baby heeft gedronken en de vitamine D op het etiket van de flesvoeding."
-    ],
-    [
-     "Wat toont het vitamine D-scherm?",
-     "De vitamine D die vandaag tot nu toe is meegeteld, uit flesvoeding en druppels, naast het advies van de American Academy of Pediatrics."
-    ],
-    [
-     "Beslist de app of mijn baby een supplement nodig heeft?",
-     "Nee. De app telt op wat je hebt gelogd en toont daarnaast het advies van de American Academy of Pediatrics."
-    ]
-   ],
+   "body": "\n<section id=\"calculation\"><h2>Wat meetelt in het totaal</h2><ul><li>Druppels tellen mee met de dosis die je hebt gelogd.</li><li>Flesvoeding telt mee op basis van hoeveel je baby heeft gedronken en de vitamine D op het etiket. Bij producten die we kennen, vult de app die in. Controleer het met je blik.</li><li>De kaart toont flesvoeding en druppels apart, zodat je ziet waar het totaal vandaan komt.</li><li>Weet de app niet hoeveel vitamine D een product bevat, dan zegt hij dat en telt hij het niet mee.</li></ul><p>Moedermelk wordt niet meegeteld, omdat de app geen etiket heeft om af te lezen.</p></section>\n<section id=\"remaining\"><h2>Wat het scherm je vertelt</h2><p>Bij een baby jonger dan een jaar toont het vitamine D-scherm de flesvoeding en druppels die je die dag hebt gelogd naast het gepubliceerde advies van een gezondheidsinstantie, met een link om het te lezen.</p><p>Elke tik op de druppels slaat je dosis op, en die kun je in Instellingen aanpassen.</p><div class=\"note\"><strong>Je kinderarts bepaalt het plan, niet de app</strong><p>De app telt alleen op wat je hebt gelogd. Hij kan niet zeggen of je baby de juiste hoeveelheid krijgt. Overleg met je kinderarts en volg het etiket van je druppels.</p></div></section>\n<section id=\"habit\"><h2>Eén tik per dag en een herinnering</h2><p>Vink de druppels van vandaag met één tik af en zie wanneer ze zijn gelogd. Het vitamine D-scherm toont op hoeveel van de laatste 14 dagen druppels zijn gelogd.</p><p>Vitamine D bijhouden staat uit totdat je in Instellingen <strong>Vitamine D bijhouden</strong> aanzet. Daarna komt er ’s avonds een herinnering op dagen zonder gelogde druppels. Je kunt de tijd aanpassen of de herinnering uitzetten.</p><p>De druppels die je logt staan in het gedeelde babylogboek. Verzorgers die ook Premium hebben, kunnen zien dat ze zijn gegeven.</p></section>\n<section id=\"sources\"><h2>Lees het advies zelf</h2><p>De CDC legt vitamine D uit voor baby’s die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">moedermelk, flesvoeding of beide</a> krijgen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Lees de gids over vitamine D bijhouden <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "faqs": [],
    "related": {
     "/guides/vitamin-d-for-babies": "Gids vitamine D bijhouden",
     "/formula-feeding": "Flesvoedingsmerken en voeding",
@@ -2386,7 +2373,7 @@
     "vitamine D tracker baby",
     "hoeveel vitamine D baby app"
    ],
-   "src": "bd9b838b69",
+   "src": "eae2985ab9",
    "meta": "Gratis te downloaden · iPhone · Gegevens in je eigen iCloud",
    "tiers": "Download Feed Flow en begin vandaag. Voedingen, slaap en luiers loggen is gratis."
   },
@@ -2615,7 +2602,7 @@
     "waarom kleur babypoep noteren"
    ],
    "hero_alt": "Illustratie van een commode bij een raam met een opgevouwen stapel stoffen luiers, een klein notitieboekje en potlood, een kop thee en een slaperige teddybeer op een plank.",
-   "src": "9bbe3c2f3e",
+   "src": "215022d6e4",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/How-to-Tell-if-Baby-is-Getting-Enough-Milk.aspx",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -2676,7 +2663,7 @@
     "slaaptracker baby zonder schema"
    ],
    "hero_alt": "Illustratie van het raam van een babykamer in de schemering, met een leeg ledikant, een effen hoeslaken, een zacht nachtlampje en een hydrofiele doek over een schommelstoel.",
-   "src": "cf290b9111",
+   "src": "3b2832c02c",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/default.aspx",
     "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/",
@@ -2735,7 +2722,7 @@
     "voedingslogboek baby voor de arts"
    ],
    "hero_alt": "Illustratie van een stoffen tas op een houten stoel bij een raam, met opgevouwen notities, een potlood, een etuitje en een telefoon die eruit steken.",
-   "src": "41888a14aa",
+   "src": "14a1dc0b0f",
    "citations": [
     "https://www.nhs.uk/conditions/jaundice-in-babies/",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",
@@ -2791,7 +2778,7 @@
     "heeft ze gegeten babytracker"
    ],
    "hero_alt": "Illustratie van een keukenblad aan het eind van de dag met twee mokken, een babyfles op een afdruiprek en twee telefoons die tegen elkaar leunen en dezelfde lijst tonen.",
-   "src": "3257bca837",
+   "src": "a0ea1b1297",
    "citations": [
     "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions",
     "https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions",
@@ -2823,7 +2810,7 @@
     "moet ik stoppen met de voedingen van mijn baby bijhouden"
    ],
    "hero_alt": "Illustratie van een ouder in een zachte stoel bij een lamp, met een baby tegen de borst, en op het bijzettafeltje een telefoon en een dampende kop.",
-   "src": "ae0ef86f89",
+   "src": "2fde277513",
    "citations": [
     "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
     "https://www.who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding",
@@ -2880,7 +2867,7 @@
     "babytracker voor de eerste weken"
    ],
    "hero_alt": "Illustratie van een nachtkastje met een klein notitieboekje en een potlood, een opgevouwen hydrofiele doek, een glas water, een paar piepkleine sokjes en een plant in een pot.",
-   "src": "38a8d76d73",
+   "src": "0256e298e3",
    "citations": [
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/how-much-and-how-often.html",
     "https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html",

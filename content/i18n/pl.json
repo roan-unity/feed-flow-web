@@ -177,8 +177,8 @@
   },
   "formula-promo": {
    "q": "Czy Feed Flow promuje mleko modyfikowane?",
-   "a": "Nie. Nie ma reklam, miejsc sponsorowanych ani płatnych pozycji w rankingu, a my nie mamy umowy handlowej z żadnym producentem mleka modyfikowanego, butelek ani smoczków. Karmienie piersią, odciągnięte mleko, mleko modyfikowane i pokarmy stałe są traktowane tak samo. Lista produktów jest po to, żeby można było zapisać, co dostaje twoje dziecko, i żeby aplikacja mogła z tego produktu policzyć składniki, takie jak witamina D. Feed Flow nie ma certyfikatu WHO ani żadnej organizacji wspierającej karmienie piersią i go nie deklaruje.",
-   "src": "5c909f8deb"
+   "a": "Nie. Nie ma reklam, miejsc sponsorowanych ani płatnych pozycji w rankingu, a my nie mamy umowy handlowej z żadnym producentem mleka modyfikowanego, butelek ani smoczków. Karmienie piersią, odciągnięte mleko, mleko modyfikowane i pokarmy stałe są traktowane tak samo. Lista produktów jest po to, żeby można było zapisać, co dostaje twoje dziecko, i żeby aplikacja mogła z tego produktu policzyć składniki, takie jak witamina D (w Premium). Feed Flow nie ma certyfikatu WHO ani żadnej organizacji wspierającej karmienie piersią i go nie deklaruje.",
+   "src": "67d01949c3"
   },
   "pause-nursing": {
    "q": "Czy mogę wstrzymać stoper karmienia piersią albo odciągania?",
@@ -549,7 +549,7 @@
     ],
     [
      "Czy krzywe wzrostu są bezpłatne?",
-     "Codzienne zapisywanie kamieni milowych jest bezpłatne. Krzywa wagi i najnowszy centyl są bezpłatne, a długość i obwód głowy na siatce centylowej należą do Premium. Aktualne opcje widać w App Store."
+     "Codzienne zapisywanie kamieni milowych jest bezpłatne, tak samo jak krzywa wagi i najnowszy centyl wagi. Premium dodaje krzywe długości i obwodu głowy, centyl przy każdym ważeniu, nieograniczoną historię i szersze analizy. Aktualne opcje widać w App Store."
     ]
    ],
    "related": {
@@ -563,7 +563,7 @@
     "aplikacja do zapisywania wagi dziecka",
     "obwód głowy niemowlaka centyl"
    ],
-   "src": "5db08fb378"
+   "src": "454a30209b"
   },
   "baby-health": {
    "slug": "pl/zdrowie-dziecka",
@@ -660,21 +660,8 @@
    "h1": "Witamina D z kropli i mleka, zsumowana",
    "intro": "Zapisz krople jednym dotknięciem. Feed Flow dodaje witaminę D z dzisiejszego mleka modyfikowanego. Śledzenie witaminy D jest częścią Premium.",
    "alt": "Karta witaminy D na ekranie Dzisiaj w Feed Flow, oznaczona jako podana dzisiaj o 15:02.",
-   "body": "\n<section id=\"calculation\"><h2>Co wlicza się do sumy</h2><ul><li>Krople liczą się z dawką, którą zapisano.</li><li>Mleko modyfikowane liczy się według tego, ile dziecko wypiło, i witaminy D na etykiecie. Dla znanych produktów aplikacja sama ją wpisuje. Porównaj ją z puszką.</li><li>Karta pokazuje mleko i krople osobno, więc widać, skąd bierze się suma.</li><li>Jeśli aplikacja nie zna zawartości witaminy D w produkcie, mówi o tym i jej nie wlicza.</li></ul><p>Mleko mamy nie jest wliczane, bo aplikacja nie ma etykiety, z której mogłaby to odczytać.</p></section>\n<section id=\"remaining\"><h2>Co mówi ci ekran</h2><p>U dziecka poniżej roku ekran witaminy D zestawia mleko modyfikowane i krople zapisane danego dnia z zaleceniem <a href=\"https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx\" target=\"_blank\" rel=\"noopener\">American Academy of Pediatrics</a>, do którego prowadzi link.</p><p>Dawka zapisywana przy każdym dotknięciu to 400 j.m., dopóki nie wybierzesz innej w Ustawieniach.</p><div class=\"note\"><strong>Plan ustala pediatra, nie aplikacja</strong><p>Aplikacja tylko sumuje to, co zapisano. Nie powie ci, czy dziecko dostaje właściwą ilość. Skonsultuj to z pediatrą i stosuj się do etykiety kropli.</p></div></section>\n<section id=\"habit\"><h2>Jedno dotknięcie dziennie i przypomnienie</h2><p>Oznacz dzisiejsze krople jednym dotknięciem i zobacz, kiedy je zapisano. Ekran witaminy D pokazuje, w ilu z ostatnich 14 dni zapisano krople.</p><p>Śledzenie witaminy D jest wyłączone, dopóki nie włączysz w Ustawieniach opcji <strong>Śledź witaminę D</strong>. Potem wieczorem przychodzi przypomnienie w dni, w które nie zapisano kropli. Możesz zmienić godzinę albo je wyłączyć.</p><p>Zapisane krople trafiają do wspólnego dziennika dziecka. Opiekunowie, którzy też mają Premium, widzą, że zostały podane.</p></section>\n<section id=\"sources\"><h2>Przeczytaj zalecenia samodzielnie</h2><p>CDC wyjaśnia, jak wygląda sprawa witaminy D u niemowląt karmionych <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">mlekiem mamy, mlekiem modyfikowanym lub oboma</a>.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Przeczytaj poradnik o śledzeniu witaminy D <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
-   "faqs": [
-    [
-     "Czy Feed Flow liczy witaminę D z mleka modyfikowanego?",
-     "Tak, w wersji Premium. Korzysta z ilości wypitej przez dziecko i witaminy D z etykiety mleka."
-    ],
-    [
-     "Co pokazuje ekran witaminy D?",
-     "Witaminę D policzoną dotąd dzisiaj, z mleka i kropli, obok zalecenia American Academy of Pediatrics."
-    ],
-    [
-     "Czy aplikacja decyduje, czy moje dziecko potrzebuje suplementu?",
-     "Nie. Sumuje to, co zapisano, i pokazuje obok zalecenie American Academy of Pediatrics."
-    ]
-   ],
+   "body": "\n<section id=\"calculation\"><h2>Co wlicza się do sumy</h2><ul><li>Krople liczą się z dawką, którą zapisano.</li><li>Mleko modyfikowane liczy się według tego, ile dziecko wypiło, i witaminy D na etykiecie. Dla znanych produktów aplikacja sama ją wpisuje. Porównaj ją z puszką.</li><li>Karta pokazuje mleko i krople osobno, więc widać, skąd bierze się suma.</li><li>Jeśli aplikacja nie zna zawartości witaminy D w produkcie, mówi o tym i jej nie wlicza.</li></ul><p>Mleko mamy nie jest wliczane, bo aplikacja nie ma etykiety, z której mogłaby to odczytać.</p></section>\n<section id=\"remaining\"><h2>Co mówi ci ekran</h2><p>U dziecka poniżej roku ekran witaminy D pokazuje mleko modyfikowane i krople zapisane danego dnia obok opublikowanych zaleceń instytucji zdrowotnej, z linkiem do ich przeczytania.</p><p>Każde dotknięcie kropli zapisuje twoją dawkę, a możesz ją zmienić w Ustawieniach.</p><div class=\"note\"><strong>Plan ustala pediatra, nie aplikacja</strong><p>Aplikacja tylko sumuje to, co zapisano. Nie powie ci, czy dziecko dostaje właściwą ilość. Skonsultuj to z pediatrą i stosuj się do etykiety kropli.</p></div></section>\n<section id=\"habit\"><h2>Jedno dotknięcie dziennie i przypomnienie</h2><p>Oznacz dzisiejsze krople jednym dotknięciem i zobacz, kiedy je zapisano. Ekran witaminy D pokazuje, w ilu z ostatnich 14 dni zapisano krople.</p><p>Śledzenie witaminy D jest wyłączone, dopóki nie włączysz w Ustawieniach opcji <strong>Śledź witaminę D</strong>. Potem wieczorem przychodzi przypomnienie w dni, w które nie zapisano kropli. Możesz zmienić godzinę albo je wyłączyć.</p><p>Zapisane krople trafiają do wspólnego dziennika dziecka. Opiekunowie, którzy też mają Premium, widzą, że zostały podane.</p></section>\n<section id=\"sources\"><h2>Przeczytaj zalecenia samodzielnie</h2><p>CDC wyjaśnia, jak wygląda sprawa witaminy D u niemowląt karmionych <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">mlekiem mamy, mlekiem modyfikowanym lub oboma</a>.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Przeczytaj poradnik o śledzeniu witaminy D <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "faqs": [],
    "related": {
     "/guides/vitamin-d-for-babies": "Poradnik o śledzeniu witaminy D",
     "/formula-feeding": "Marki mleka i wartości odżywcze",
@@ -686,7 +673,7 @@
     "witamina D w mleku modyfikowanym ile",
     "przypomnienie o witaminie D dziecko"
    ],
-   "src": "bd9b838b69",
+   "src": "eae2985ab9",
    "meta": "Pobierz za darmo · iPhone · Dane w twoim iCloud",
    "tiers": "Pobierz Feed Flow i zacznij zapisywać już dziś. Zapisywanie karmień, snu i pieluszek jest darmowe."
   },
@@ -729,7 +716,7 @@
     "raport wzrostu i karmienia dziecka",
     "co zabrać na wizytę kontrolną niemowlaka"
    ],
-   "src": "d68b54453d"
+   "src": "4cace89089"
   },
   "guides/formula-safety": {
    "slug": "pl/poradniki/bezpieczenstwo-mleka-modyfikowanego",
@@ -753,7 +740,7 @@
     "czy można podać resztki mleka modyfikowanego",
     "przechowywanie mleka modyfikowanego w lodówce"
    ],
-   "src": "d72fa180a2"
+   "src": "4672f33f84"
   },
   "guides/who-growth-percentiles": {
    "slug": "pl/poradniki/centyle-wzrostu-who",
@@ -814,7 +801,7 @@
     "co zapisać przy wprowadzaniu alergenów",
     "jak prowadzić dziennik pokarmów dziecka"
    ],
-   "src": "a6ae75c421"
+   "src": "0de078c55f"
   },
   "guides/vitamin-d-for-babies": {
    "slug": "pl/poradniki/witamina-d-dla-niemowlat",
@@ -825,7 +812,7 @@
    "intro": "Wiele dzieci tak. W Stanach Zjednoczonych Amerykańska Akademia Pediatrii (AAP) zaleca suplement witaminy D wszystkim niemowlętom, chyba że wypijają ponad 800 ml dziennie mleka modyfikowanego z dodatkiem witaminy D. Pediatra powie ci, co pasuje do twojego dziecka.",
    "alt": "Ekran Dzisiaj w Feed Flow: ostatni i następny posiłek, 125 ml mleka do tej pory, a na osi czasu mokra pieluszka, odciąganie, drzemka i karmienie piersią, z przyciskiem zapisu na dole.",
    "hero_alt": "Ilustracja małej buteleczki z zakraplaczem i łyżeczki dla niemowlęcia na muślinowej pieluszce na parapecie, z rączką dziecka sięgającą z prawej strony.",
-   "body": "<section id=\"varies\"><h2>Dlaczego nie ma jednej odpowiedzi dla każdego dziecka</h2><p>Zalecenia zależą od tego, co dziecko pije. Mleko modyfikowane ma już dodaną witaminę D, więc liczy się to, ile go wypija.</p><p>Na stronie AAP o <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">suplementach witamin i żelaza</a> granicą jest ponad 800 ml mleka modyfikowanego dziennie.</p><p>Strona amerykańskich Centrów Kontroli i Zapobiegania Chorobom (CDC) o <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">witaminie D</a> podaje, że dzieci potrzebują suplementu codziennie, zaczynając wkrótce po urodzeniu, jeśli dostają tylko mleko mamy albo i mleko mamy, i mleko modyfikowane. Dzieciom karmionym tylko mlekiem modyfikowanym według CDC suplement nie jest potrzebny, jeśli wypijają 950 ml lub więcej dziennie. Jeśli wypijają mniej, potrzebują dodatkowej witaminy D, podaje strona CDC o tym, <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">ile i jak często podawać mleko modyfikowane</a>. Te dwie amerykańskie liczby się różnią, więc zapytaj pediatrę, której się trzymać.</p><p>W Wielkiej Brytanii publiczna służba zdrowia (NHS) podaje, że dzieci karmione piersią powinny od urodzenia codziennie dostawać suplement witaminy D, a dzieciom, które wypijają ponad około 500 ml mleka modyfikowanego dziennie, nie należy go podawać, bo mleko ma już dodaną witaminę D. Zobacz <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">stronę NHS o witaminach dla dzieci</a>.</p></section><section id=\"track\"><h2>Co Feed Flow może zapisywać</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"Karta witaminy D w Feed Flow po angielsku ze znakiem wyboru: podano dzisiaj o 15:02.\"></figure><ul><li>Krople, z godziną zapisu.</li><li>Witaminę D podaną na etykiecie mleka modyfikowanego.</li><li>Ile mleka modyfikowanego dziecko wypiło.</li><li>Historię, którą możesz pokazać pediatrze lub farmaceucie.</li></ul><p>Na ekranie Dzisiaj jest karta witaminy D, na której po zapisaniu kropli pojawia się znak wyboru. Śledzenie witaminy D sumuje też to, co zapisano dzisiaj, i pokazuje to obok dziennej wartości odniesienia Amerykańskiej Akademii Pediatrii. Śledzenie witaminy D jest częścią Premium. Aplikacja wie tylko to, co wpiszesz. Nie sprawdzi za ciebie etykiety i nie powie, ile dziecko przyjęło. <a href=\"/vitamin-d-tracker\">Zobacz dziennik witaminy D</a>.</p></section><section id=\"not-dose\"><h2>Czego Feed Flow celowo nie robi</h2><p>Feed Flow nie zaleca suplementu, nie oblicza dawki, nie szuka niedoborów i nie decyduje, czy dziecko potrzebuje kropli. Nie sprawdza też, czy dwa suplementy można łączyć.</p><p>Trzymaj się etykiety suplementu i zaleceń pediatry. Strona NHS o <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">witaminach dla dzieci</a> podaje, że zbyt duża ilość niektórych witamin może być szkodliwa. Mówi, żeby trzymać się dawki z etykiety i uważać, by nie podawać 2 suplementów naraz. Jeśli nie wiesz, co zawiera dany produkt, najpierw zapytaj farmaceutę lub pediatrę.</p></section><section id=\"appointment\"><h2>Prosty sposób na lepszą wizytę</h2><ol><li>Trzymaj nazwę suplementu i godziny podania w zapisie zdrowia.</li><li>Wpisz witaminę D dokładnie tak, jak jest wydrukowana na etykiecie mleka.</li><li>Zapisuj też butelki, żeby zapis pokazywał, jak wygląda zwykły dzień.</li><li>Zabierz na wizytę produkty lub ich etykiety i historię z Feed Flow.</li></ol><p>Wtedy masz gotową odpowiedź, gdy ktoś zapyta: „Co dziecko zwykle dostaje?”</p></section><section id=\"sources\"><h2>Źródła</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Sprawdzono 31 grudnia 2026: strony Amerykańskiej Akademii Pediatrii i NHS.</p></section>",
+   "body": "<section id=\"varies\"><h2>Dlaczego nie ma jednej odpowiedzi dla każdego dziecka</h2><p>Zalecenia zależą od tego, co dziecko pije. Mleko modyfikowane ma już dodaną witaminę D, więc liczy się to, ile go wypija.</p><p>Na stronie AAP o <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">suplementach witamin i żelaza</a> granicą jest ponad 800 ml mleka modyfikowanego dziennie.</p><p>Strona amerykańskich Centrów Kontroli i Zapobiegania Chorobom (CDC) o <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">witaminie D</a> podaje, że dzieci potrzebują suplementu codziennie, zaczynając wkrótce po urodzeniu, jeśli dostają tylko mleko mamy albo i mleko mamy, i mleko modyfikowane. Dzieciom karmionym tylko mlekiem modyfikowanym według CDC suplement nie jest potrzebny, jeśli wypijają 950 ml lub więcej dziennie. Jeśli wypijają mniej, potrzebują dodatkowej witaminy D, podaje strona CDC o tym, <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">ile i jak często podawać mleko modyfikowane</a>. Te dwie amerykańskie liczby się różnią, więc zapytaj pediatrę, której się trzymać.</p><p>W Wielkiej Brytanii publiczna służba zdrowia (NHS) podaje, że dzieci karmione piersią powinny od urodzenia codziennie dostawać suplement witaminy D, a dzieciom, które wypijają ponad około 500 ml mleka modyfikowanego dziennie, nie należy go podawać, bo mleko ma już dodaną witaminę D. Zobacz <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">stronę NHS o witaminach dla dzieci</a>.</p></section><section id=\"track\"><h2>Co Feed Flow może zapisywać</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"Karta witaminy D w Feed Flow po angielsku ze znakiem wyboru: podano dzisiaj o 15:02.\"></figure><ul><li>Krople, z godziną zapisu.</li><li>Witaminę D podaną na etykiecie mleka modyfikowanego.</li><li>Ile mleka modyfikowanego dziecko wypiło.</li><li>Historię, którą możesz pokazać pediatrze lub farmaceucie.</li></ul><p>Na ekranie Dzisiaj jest karta witaminy D, na której po zapisaniu kropli pojawia się znak wyboru. Śledzenie witaminy D sumuje też to, co zapisano dzisiaj, i pokazuje to obok dziennej wartości odniesienia instytucji zdrowotnej. Śledzenie witaminy D jest częścią Premium. Aplikacja wie tylko to, co wpiszesz. Nie sprawdzi za ciebie etykiety i nie powie, ile dziecko przyjęło. <a href=\"/vitamin-d-tracker\">Zobacz dziennik witaminy D</a>.</p></section><section id=\"not-dose\"><h2>Czego Feed Flow celowo nie robi</h2><p>Feed Flow nie zaleca suplementu, nie oblicza dawki, nie szuka niedoborów i nie decyduje, czy dziecko potrzebuje kropli. Nie sprawdza też, czy dwa suplementy można łączyć.</p><p>Trzymaj się etykiety suplementu i zaleceń pediatry. Strona NHS o <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">witaminach dla dzieci</a> podaje, że zbyt duża ilość niektórych witamin może być szkodliwa. Mówi, żeby trzymać się dawki z etykiety i uważać, by nie podawać 2 suplementów naraz. Jeśli nie wiesz, co zawiera dany produkt, najpierw zapytaj farmaceutę lub pediatrę.</p></section><section id=\"appointment\"><h2>Prosty sposób na lepszą wizytę</h2><ol><li>Trzymaj nazwę suplementu i godziny podania w zapisie zdrowia.</li><li>Wpisz witaminę D dokładnie tak, jak jest wydrukowana na etykiecie mleka.</li><li>Zapisuj też butelki, żeby zapis pokazywał, jak wygląda zwykły dzień.</li><li>Zabierz na wizytę produkty lub ich etykiety i historię z Feed Flow.</li></ol><p>Wtedy masz gotową odpowiedź, gdy ktoś zapyta: „Co dziecko zwykle dostaje?”</p></section><section id=\"sources\"><h2>Źródła</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Sprawdzono 31 grudnia 2026: strony Amerykańskiej Akademii Pediatrii i NHS.</p></section>",
    "faqs": [
     [
      "Czy Feed Flow mówi mi, ile witaminy D podać?",
@@ -851,7 +838,7 @@
     "ile witaminy D ma mleko modyfikowane",
     "zapisywanie suplementów niemowlaka"
    ],
-   "src": "4605555557"
+   "src": "11329e1b0c"
   },
   "guides/should-you-use-a-feeding-tracker": {
    "slug": "pl/poradniki/czy-warto-zapisywac-karmienia",
@@ -896,7 +883,7 @@
     "czy zapisywanie karmień zwiększa niepokój",
     "jak często jedzą noworodki"
    ],
-   "src": "47c9076627"
+   "src": "0475b2802e"
   },
   "compare": {
    "slug": "pl/porownanie",
@@ -1575,7 +1562,7 @@
     "czarna kupka noworodka smółka",
     "biała kupka niemowlaka co oznacza"
    ],
-   "src": "6b34dfbe29"
+   "src": "b12a7385f5"
   },
   "guides/baby-spit-up-or-reflux": {
    "slug": "pl/poradniki/ulewanie-i-refluks-u-niemowlat",
@@ -1604,7 +1591,7 @@
     "jak odbijać niemowlę po karmieniu",
     "jak długo trzymać dziecko w pionie po karmieniu"
    ],
-   "src": "156bfdfd15"
+   "src": "1c912a83df"
   },
   "guides/breast-milk-storage": {
    "slug": "pl/poradniki/przechowywanie-mleka-mamy",
@@ -1628,7 +1615,7 @@
     "jak długo mleko mamy w zamrażarce",
     "czy można ponownie zamrozić rozmrożone mleko mamy"
    ],
-   "src": "07bedeece2"
+   "src": "88938bd9af"
   },
   "guides/cluster-feeding": {
    "slug": "pl/poradniki/karmienie-klastrowe",
@@ -1657,7 +1644,7 @@
     "dziecko chce jeść co godzinę noworodek",
     "skok wzrostu u niemowlaka karmienie"
    ],
-   "src": "6ab7403d7e"
+   "src": "c5755338e0"
   },
   "guides/combination-feeding": {
    "slug": "pl/poradniki/karmienie-mieszane-piers-i-mleko-modyfikowane",
@@ -1686,7 +1673,7 @@
     "dokarmianie mlekiem modyfikowanym a laktacja",
     "czy można mieszać mleko mamy z modyfikowanym w butelce"
    ],
-   "src": "537f7c4362"
+   "src": "4299962a9d"
   },
   "guides/how-accurate-is-flowcast": {
    "slug": "pl/poradniki/jak-dokladny-jest-flowcast",
@@ -1719,7 +1706,7 @@
     "aplikacja przewidująca karmienia dziecka",
     "kiedy dziecko będzie głodne aplikacja"
    ],
-   "src": "d3d2321847"
+   "src": "b0705db55a"
   },
   "guides/how-long-should-a-baby-nurse": {
    "slug": "pl/poradniki/jak-dlugo-karmic-piersia-noworodka",
@@ -1743,7 +1730,7 @@
     "ile minut karmić z jednej piersi",
     "czy zmieniać pierś w trakcie karmienia"
    ],
-   "src": "c8b5bde1f3"
+   "src": "1bc9d6ba60"
   },
   "guides/how-many-wet-and-dirty-diapers": {
    "slug": "pl/poradniki/ile-pieluszek-mokrych-i-brudnych",
@@ -1767,7 +1754,7 @@
     "ile razy dziennie noworodek robi kupkę",
     "mało mokrych pieluszek odwodnienie noworodek"
    ],
-   "src": "4de07821e5"
+   "src": "5ae8c54aef"
   },
   "guides/how-much-do-babies-sleep": {
    "slug": "pl/poradniki/ile-spia-niemowleta",
@@ -1791,7 +1778,7 @@
     "ile powinno drzemać 3-miesięczne dziecko",
     "bezpieczny sen niemowlęcia"
    ],
-   "src": "8476629803"
+   "src": "df3aced683"
   },
   "guides/how-much-formula-by-age": {
    "slug": "pl/poradniki/ile-mleka-modyfikowanego-wedlug-wieku",
@@ -1824,7 +1811,7 @@
     "ile mleka modyfikowanego na dobę",
     "tabela ilości mleka modyfikowanego według wieku"
    ],
-   "src": "704804d53b"
+   "src": "f6b8795197"
   },
   "guides/how-often-to-pump": {
    "slug": "pl/poradniki/jak-czesto-odciagac-mleko",
@@ -1848,7 +1835,7 @@
     "jak długo odciągać mleko laktatorem",
     "harmonogram odciągania mleka po powrocie do pracy"
    ],
-   "src": "4b058a7d74"
+   "src": "9f46c36afd"
   },
   "guides/introducing-allergens": {
    "slug": "pl/poradniki/wprowadzanie-alergenow",
@@ -1877,7 +1864,7 @@
     "jajko u niemowlaka od kiedy",
     "objawy alergii pokarmowej u niemowlaka"
    ],
-   "src": "0fb17020e7"
+   "src": "f30259e97b"
   },
   "guides/is-my-baby-eating-enough": {
    "slug": "pl/poradniki/czy-dziecko-sie-najada",
@@ -1918,7 +1905,7 @@
     "jak sprawdzić czy niemowlę je wystarczająco",
     "kiedy noworodek wraca do wagi urodzeniowej"
    ],
-   "src": "bd97c650ef"
+   "src": "d26249e082"
   },
   "guides/newborn-feeding-schedule": {
    "slug": "pl/poradniki/jak-czesto-karmic-noworodka",
@@ -1959,7 +1946,7 @@
     "ile razy dziennie je noworodek",
     "noworodek chce jeść co godzinę"
    ],
-   "src": "dc3f4f9492"
+   "src": "c95673dcd8"
   },
   "guides/paced-bottle-feeding": {
    "slug": "pl/poradniki/karmienie-butelka-w-tempie-dziecka",
@@ -2004,7 +1991,7 @@
     "jak karmić niemowlę butelką",
     "czy zmuszać dziecko do dopicia butelki"
    ],
-   "src": "314c3e0a07"
+   "src": "63decd1b0b"
   },
   "guides/should-you-wake-a-sleeping-baby-to-feed": {
    "slug": "pl/poradniki/budzic-spiace-dziecko-do-karmienia",
@@ -2045,7 +2032,7 @@
     "ile noworodek może spać bez jedzenia",
     "jak obudzić noworodka do karmienia"
    ],
-   "src": "707df5887d"
+   "src": "0a5e937207"
   },
   "guides/starting-solids": {
    "slug": "pl/poradniki/rozszerzanie-diety",
@@ -2090,7 +2077,7 @@
     "oznaki gotowości na rozszerzanie diety",
     "czy dziecko może jeść miód"
    ],
-   "src": "0b03144203"
+   "src": "56b6ac4157"
   },
   "guides/switching-formula": {
    "slug": "pl/poradniki/zmiana-mleka-modyfikowanego",
@@ -2131,7 +2118,7 @@
     "zmiana mleka dla niemowlaka objawy",
     "mleko modyfikowane marka sklepowa"
    ],
-   "src": "e5d3e0a11b"
+   "src": "128fc2966b"
   },
   "guides/water-for-babies": {
    "slug": "pl/poradniki/woda-dla-niemowlat",
@@ -2176,7 +2163,7 @@
     "ile wody dla niemowlęcia",
     "czy noworodek może pić wodę"
    ],
-   "src": "dcb31dd19c"
+   "src": "9dbd9aedb4"
   },
   "guides/why-track-baby-diapers": {
    "slug": "pl/poradniki/po-co-zapisywac-pieluszki",
@@ -2222,7 +2209,7 @@
     "po co zapisywać kolor kupki dziecka"
    ],
    "hero_alt": "Ilustracja przewijaka przy oknie ze złożonym stosikiem pieluch tetrowych, małym notesem z ołówkiem, filiżanką herbaty i sennym misiem na półce.",
-   "src": "9bbe3c2f3e"
+   "src": "215022d6e4"
   },
   "guides/why-track-baby-sleep": {
    "slug": "pl/poradniki/czy-sledzic-sen-dziecka",
@@ -2268,7 +2255,7 @@
     "zapisywanie snu dziecka bez planu dnia"
    ],
    "hero_alt": "Ilustracja okna pokoju dziecięcego o zmierzchu, z pustym łóżeczkiem z gładkim prześcieradłem z gumką, miękką lampką nocną i tetrową pieluszką na bujanym fotelu.",
-   "src": "cf290b9111"
+   "src": "3b2832c02c"
   },
   "guides/what-to-bring-to-pediatrician-visit": {
    "slug": "pl/poradniki/co-zabrac-na-wizyte-u-pediatry",
@@ -2314,7 +2301,7 @@
     "dziennik karmienia dla lekarza"
    ],
    "hero_alt": "Ilustracja materiałowej torby na drewnianym krześle przy oknie, z której wystają złożone notatki, ołówek, mała saszetka i telefon.",
-   "src": "41888a14aa"
+   "src": "14a1dc0b0f"
   },
   "guides/share-baby-log-with-partner": {
    "slug": "pl/poradniki/wspolny-dziennik-dziecka-z-partnerem",
@@ -2360,7 +2347,7 @@
     "czy dziecko jadło aplikacja"
    ],
    "hero_alt": "Ilustracja: kuchenny blat pod koniec dnia z dwoma kubkami, butelką na suszarce i dwoma telefonami opartymi o siebie, które pokazują tę samą listę.",
-   "src": "3257bca837"
+   "src": "a0ea1b1297"
   },
   "guides/baby-tracking-without-anxiety": {
    "slug": "pl/poradniki/zapisywanie-dziecka-bez-leku",
@@ -2385,7 +2372,7 @@
     "czy przestać zapisywać karmienia dziecka"
    ],
    "hero_alt": "Ilustracja rodzica w miękkim fotelu przy lampie, który trzyma dziecko przy piersi, a na stoliku obok leży telefon i stoi parujący kubek.",
-   "src": "ae0ef86f89"
+   "src": "2fde277513"
   },
   "guides/what-to-track-newborn-first-weeks": {
    "slug": "pl/poradniki/co-zapisywac-pierwsze-tygodnie-noworodka",
@@ -2431,7 +2418,7 @@
     "aplikacja dla noworodka pierwsze tygodnie"
    ],
    "hero_alt": "Ilustracja stolika przy łóżku z małym notesem i ołówkiem, złożoną tetrową pieluszką, szklanką wody, parą malutkich skarpetek i rośliną w doniczce.",
-   "src": "38a8d76d73"
+   "src": "0256e298e3"
   }
  },
  "roadmap": {

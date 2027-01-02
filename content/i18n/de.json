@@ -177,8 +177,8 @@
   },
   "formula-promo": {
    "q": "Wirbt Feed Flow für Milchnahrung?",
-   "a": "Nein. Es gibt keine Werbung, keine bezahlten Platzierungen und kein bezahltes Ranking, und wir haben keine geschäftliche Vereinbarung mit Herstellern von Milchnahrung, Flaschen oder Saugern. Stillen, abgepumpte Milch, Milchnahrung und Beikost werden gleich behandelt. Die Produktliste gibt es, damit du erfassen kannst, was dein eigenes Baby bekommt, und damit die App daraus Nährstoffe wie Vitamin D zählen kann. Feed Flow hat keine Zertifizierung der WHO oder einer Stillorganisation und beansprucht keine.",
-   "src": "5c909f8deb"
+   "a": "Nein. Es gibt keine Werbung, keine bezahlten Platzierungen und kein bezahltes Ranking, und wir haben keine geschäftliche Vereinbarung mit Herstellern von Milchnahrung, Flaschen oder Saugern. Stillen, abgepumpte Milch, Milchnahrung und Beikost werden gleich behandelt. Die Produktliste gibt es, damit du erfassen kannst, was dein eigenes Baby bekommt, und damit die App daraus Nährstoffe wie Vitamin D zählen kann, mit Premium. Feed Flow hat keine Zertifizierung der WHO oder einer Stillorganisation und beansprucht keine.",
+   "src": "67d01949c3"
   },
   "pause-nursing": {
    "q": "Kann ich den Still- oder Abpump-Timer pausieren?",
@@ -455,7 +455,7 @@
     "Stillprotokoll für Hebamme PDF",
     "Baby App Bericht für Arzt"
    ],
-   "src": "d68b54453d"
+   "src": "4cace89089"
   },
   "baby-health": {
    "slug": "de/baby-gesundheit-tracker",
@@ -875,7 +875,7 @@
     "würgen oder ersticken baby beikost"
    ],
    "hero_alt": "Illustration eines Babys, das aufrecht in einem Hochstuhl sitzt und sich zu einem kleinen Löffel Brei vorbeugt, den eine erwachsene Person hält.",
-   "src": "0b03144203"
+   "src": "56b6ac4157"
   },
   "guides/allergen-reaction-diary": {
    "title": "Allergen- und Reaktionstagebuch: Was notieren? | Feed Flow",
@@ -899,7 +899,7 @@
     "allergie tagebuch baby vorlage"
    ],
    "slug": "de/ratgeber/allergen-reaktionen-tagebuch",
-   "src": "a6ae75c421"
+   "src": "0de078c55f"
   },
   "guides/should-you-use-a-feeding-tracker": {
    "slug": "de/ratgeber/fuetter-tracker-sinnvoll",
@@ -945,7 +945,7 @@
     "trinkprotokoll baby app"
    ],
    "hero_alt": "Illustration eines Elternteils im Sessel, das mit einer Hand ein gepucktes Baby hält und in der anderen ein Handy, auf dem Beistelltisch ein Fläschchen und ein Tuch, dahinter eine leuchtende Lampe.",
-   "src": "47c9076627"
+   "src": "0475b2802e"
   },
   "guides/is-my-baby-eating-enough": {
    "slug": "de/ratgeber/isst-mein-baby-genug",
@@ -987,7 +987,7 @@
     "geburtsgewicht wieder erreicht wann",
     "anzeichen austrocknung baby"
    ],
-   "src": "bd97c650ef"
+   "src": "d26249e082"
   },
   "guides/formula-safety": {
    "slug": "de/ratgeber/milchnahrung-sicherheit",
@@ -1011,7 +1011,7 @@
     "Pre-Nahrung Zubereitung Sicherheit",
     "Baby Fläschchen Timer"
    ],
-   "src": "d72fa180a2"
+   "src": "4672f33f84"
   },
   "guides/baby-poop-color-chart": {
    "slug": "de/ratgeber/stuhlfarbe-baby",
@@ -1036,7 +1036,7 @@
     "welche farbe hat babykacke"
    ],
    "hero_alt": "Illustration einer Wickelauflage mit einer sauberen, geschlossenen Windel, zwei Reihen einfacher farbiger Punkte, einem weichen Tuch und einer kleinen Pflanze.",
-   "src": "6b34dfbe29"
+   "src": "b12a7385f5"
   },
   "guides/vitamin-d-for-babies": {
    "title": "Braucht mein Baby Vitamin-D-Tropfen? | Feed Flow",
@@ -1045,7 +1045,7 @@
    "h1": "Braucht mein Baby Vitamin-D-Tropfen?",
    "intro": "Viele Babys ja. In den USA empfiehlt die American Academy of Pediatrics (AAP) allen Säuglingen ein Vitamin-D-Präparat, außer sie trinken am Tag mehr als etwa 800 ml Milchnahrung mit zugesetztem Vitamin D. In der Kinderarztpraxis kann man dir sagen, was für dein Baby passt.",
    "alt": "Der Startbildschirm von Feed Flow: letzte und nächste Mahlzeit, die bisherige Milchmenge und Fläschchen mit Milchnahrung, eine Windel und ein Nickerchen in einer Zeitleiste, unten der Button zum Erfassen.",
-   "body": "\n<section id=\"varies\"><h2>Warum es nicht eine Antwort für jedes Baby gibt</h2><p>Der Rat hängt davon ab, was dein Baby trinkt. Milchnahrung enthält schon zugesetztes Vitamin D, deshalb macht es einen Unterschied, wie viel Milchnahrung dein Baby trinkt.</p><p>Die AAP-Seite zu <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin- und Eisenpräparaten</a> zieht die Grenze bei mehr als etwa 800 ml Milchnahrung am Tag.</p><p>Die Seite der US-Gesundheitsbehörde Centers for Disease Control and Prevention (CDC) zu <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a> sagt, dass Babys von kurz nach der Geburt an jeden Tag ein Präparat brauchen, wenn sie nur Muttermilch oder Muttermilch und Milchnahrung bekommen. Babys, die nur Milchnahrung bekommen, brauchen laut CDC kein Präparat, wenn sie etwa 950 ml oder mehr am Tag trinken. Trinken sie weniger, brauchen sie zusätzliches Vitamin D, sagt die Seite dazu, <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">wie viel und wie oft du Milchnahrung gibst</a>. Die beiden US-Werte unterscheiden sich, frag also in der Kinderarztpraxis, welcher für euch gilt.</p><p>In Großbritannien sagt der National Health Service (NHS), dass gestillte Babys ab der Geburt jeden Tag ein Vitamin-D-Präparat bekommen sollten. Babys, die mehr als etwa 500 ml Milchnahrung am Tag trinken, sollten keines bekommen, weil Milchnahrung schon zugesetztes Vitamin D enthält. Siehe die <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">NHS-Seite zu Vitaminen für Kinder</a>.</p></section>\n<section id=\"track\"><h2>Was Feed Flow festhalten kann</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"Die Vitamin-D-Karte von Feed Flow mit einem Häkchen, heute um 15:02 Uhr gegeben.\"></figure><ul><li>Die Tropfen, mit der Uhrzeit, zu der du sie erfasst hast.</li><li>Das Vitamin D, das auf dem Etikett der Milchnahrung steht.</li><li>Wie viel Milchnahrung dein Baby getrunken hat.</li><li>Einen Verlauf, den du in der Kinderarztpraxis oder Apotheke zeigen kannst.</li></ul><p>Auf „Heute“ gibt es eine Vitamin-D-Karte, die ein Häkchen bekommt, sobald die Tropfen erfasst sind. Die Vitamin-D-Erfassung zählt auch zusammen, was du heute erfasst hast, und zeigt es neben dem Richtwert für den Tag der American Academy of Pediatrics. Die Vitamin-D-Erfassung gehört zu Premium. Die App weiß nur, was du eingibst. Sie kann kein Etikett für dich prüfen und nicht sagen, wie viel dein Baby aufgenommen hat. <a href=\"/vitamin-d-tracker\">Zum Vitamin-D-Tracker</a>.</p></section>\n<section id=\"not-dose\"><h2>Was Feed Flow bewusst nicht tut</h2><p>Feed Flow empfiehlt kein Präparat, berechnet keine Dosis, sucht nicht nach einem Mangel und entscheidet nicht, ob dein Baby Tropfen braucht. Es prüft auch nicht, ob zwei Präparate zusammenpassen.</p><p>Halte dich an das Etikett des Präparats und an den Rat deiner Kinderarztpraxis. Die NHS-Seite zu <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitaminen für Kinder</a> sagt, dass zu viel von manchen Vitaminen schaden kann. Du sollst bei der Dosis auf dem Etikett bleiben und darauf achten, nicht 2 Präparate gleichzeitig zu geben. Wenn du nicht sicher bist, was ein Produkt enthält, frag vorher in der Apotheke oder Kinderarztpraxis.</p></section>\n<section id=\"appointment\"><h2>Eine einfache Routine für einen besseren Termin</h2><ol><li>Halte den Namen des Präparats und die Uhrzeiten, zu denen du es gibst, bei den Gesundheitseinträgen fest.</li><li>Gib das Vitamin D genau so ein, wie es auf dem Etikett der Milchnahrung steht.</li><li>Erfasse auch die Fläschchen, damit deine Aufzeichnung zeigt, wie ein normaler Tag aussieht.</li><li>Bring die Produkte oder ihre Etiketten und deinen Verlauf aus Feed Flow zum Termin mit.</li></ol><p>Dann hast du eine Antwort, wenn jemand fragt: „Was bekommt dein Baby normalerweise?“</p></section>\n<section id=\"sources\"><h2>Quellen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Geprüft am 31. Dezember 2026: die Seiten der American Academy of Pediatrics und des NHS.</p></section>\n",
+   "body": "\n<section id=\"varies\"><h2>Warum es nicht eine Antwort für jedes Baby gibt</h2><p>Der Rat hängt davon ab, was dein Baby trinkt. Milchnahrung enthält schon zugesetztes Vitamin D, deshalb macht es einen Unterschied, wie viel Milchnahrung dein Baby trinkt.</p><p>Die AAP-Seite zu <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin- und Eisenpräparaten</a> zieht die Grenze bei mehr als etwa 800 ml Milchnahrung am Tag.</p><p>Die Seite der US-Gesundheitsbehörde Centers for Disease Control and Prevention (CDC) zu <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a> sagt, dass Babys von kurz nach der Geburt an jeden Tag ein Präparat brauchen, wenn sie nur Muttermilch oder Muttermilch und Milchnahrung bekommen. Babys, die nur Milchnahrung bekommen, brauchen laut CDC kein Präparat, wenn sie etwa 950 ml oder mehr am Tag trinken. Trinken sie weniger, brauchen sie zusätzliches Vitamin D, sagt die Seite dazu, <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">wie viel und wie oft du Milchnahrung gibst</a>. Die beiden US-Werte unterscheiden sich, frag also in der Kinderarztpraxis, welcher für euch gilt.</p><p>In Großbritannien sagt der National Health Service (NHS), dass gestillte Babys ab der Geburt jeden Tag ein Vitamin-D-Präparat bekommen sollten. Babys, die mehr als etwa 500 ml Milchnahrung am Tag trinken, sollten keines bekommen, weil Milchnahrung schon zugesetztes Vitamin D enthält. Siehe die <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">NHS-Seite zu Vitaminen für Kinder</a>.</p></section>\n<section id=\"track\"><h2>Was Feed Flow festhalten kann</h2><figure class=\"shot guide-shot\" style=\"float:none;width:min(100%,360px);margin:14px 0 18px\"><img src=\"/screens/how/vitamin-d-card-450.webp\" srcset=\"/screens/how/vitamin-d-card-450.webp 1x, /screens/how/vitamin-d-card-900.webp 2x\" width=\"450\" height=\"92\" loading=\"lazy\" decoding=\"async\" alt=\"Die Vitamin-D-Karte von Feed Flow mit einem Häkchen, heute um 15:02 Uhr gegeben.\"></figure><ul><li>Die Tropfen, mit der Uhrzeit, zu der du sie erfasst hast.</li><li>Das Vitamin D, das auf dem Etikett der Milchnahrung steht.</li><li>Wie viel Milchnahrung dein Baby getrunken hat.</li><li>Einen Verlauf, den du in der Kinderarztpraxis oder Apotheke zeigen kannst.</li></ul><p>Auf „Heute“ gibt es eine Vitamin-D-Karte, die ein Häkchen bekommt, sobald die Tropfen erfasst sind. Die Vitamin-D-Erfassung zählt auch zusammen, was du heute erfasst hast, und zeigt es neben dem Richtwert für den Tag einer Gesundheitsbehörde. Die Vitamin-D-Erfassung gehört zu Premium. Die App weiß nur, was du eingibst. Sie kann kein Etikett für dich prüfen und nicht sagen, wie viel dein Baby aufgenommen hat. <a href=\"/vitamin-d-tracker\">Zum Vitamin-D-Tracker</a>.</p></section>\n<section id=\"not-dose\"><h2>Was Feed Flow bewusst nicht tut</h2><p>Feed Flow empfiehlt kein Präparat, berechnet keine Dosis, sucht nicht nach einem Mangel und entscheidet nicht, ob dein Baby Tropfen braucht. Es prüft auch nicht, ob zwei Präparate zusammenpassen.</p><p>Halte dich an das Etikett des Präparats und an den Rat deiner Kinderarztpraxis. Die NHS-Seite zu <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitaminen für Kinder</a> sagt, dass zu viel von manchen Vitaminen schaden kann. Du sollst bei der Dosis auf dem Etikett bleiben und darauf achten, nicht 2 Präparate gleichzeitig zu geben. Wenn du nicht sicher bist, was ein Produkt enthält, frag vorher in der Apotheke oder Kinderarztpraxis.</p></section>\n<section id=\"appointment\"><h2>Eine einfache Routine für einen besseren Termin</h2><ol><li>Halte den Namen des Präparats und die Uhrzeiten, zu denen du es gibst, bei den Gesundheitseinträgen fest.</li><li>Gib das Vitamin D genau so ein, wie es auf dem Etikett der Milchnahrung steht.</li><li>Erfasse auch die Fläschchen, damit deine Aufzeichnung zeigt, wie ein normaler Tag aussieht.</li><li>Bring die Produkte oder ihre Etiketten und deinen Verlauf aus Feed Flow zum Termin mit.</li></ol><p>Dann hast du eine Antwort, wenn jemand fragt: „Was bekommt dein Baby normalerweise?“</p></section>\n<section id=\"sources\"><h2>Quellen</h2><ul><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx\" target=\"_blank\" rel=\"noopener\">Vitamin and iron supplements</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Vitamin D</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/\" target=\"_blank\" rel=\"noopener\">Vitamins for children</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Breast-Feeding+Questions\" target=\"_blank\" rel=\"noopener\">Breast-Feeding Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/tips-tools/symptom-checker/Pages/symptomviewer.aspx?symptom=Bottle-Feeding+%28Formula%29+Questions\" target=\"_blank\" rel=\"noopener\">Bottle-Feeding (Formula) Questions symptom checker</a></li><li>American Academy of Pediatrics, HealthyChildren.org: <a href=\"https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/When-Your-Child-Needs-Emergency-Medical-Services.aspx\" target=\"_blank\" rel=\"noopener\">When Your Child Needs Emergency Medical Services</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/breastfeeding/newborn-basics.html\" target=\"_blank\" rel=\"noopener\">Newborn Breastfeeding Basics</a></li><li>NHS: <a href=\"https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/\" target=\"_blank\" rel=\"noopener\">When to get urgent medical help for babies and children under 5</a></li><li>CDC: <a href=\"https://www.cdc.gov/infant-toddler-nutrition/formula-feeding/how-much-and-how-often.html\" target=\"_blank\" rel=\"noopener\">How Much and How Often to Feed Infant Formula</a></li></ul><p>Geprüft am 31. Dezember 2026: die Seiten der American Academy of Pediatrics und des NHS.</p></section>\n",
    "faqs": [
     [
      "Sagt mir Feed Flow, wie viel Vitamin D ich geben soll?",
@@ -1073,7 +1073,7 @@
     "vitamin d prophylaxe baby erfassen"
    ],
    "slug": "de/ratgeber/vitamin-d-baby",
-   "src": "4605555557"
+   "src": "11329e1b0c"
   },
   "guides/water-for-babies": {
    "slug": "de/ratgeber/wasser-fuer-babys",
@@ -1119,7 +1119,7 @@
     "wasser für babys beikost",
     "baby saft vor 12 monaten"
    ],
-   "src": "dcb31dd19c"
+   "src": "9dbd9aedb4"
   },
   "guides/how-many-wet-and-dirty-diapers": {
    "slug": "de/ratgeber/wie-viele-windeln-neugeborenes",
@@ -1144,7 +1144,7 @@
     "zu wenig nasse windeln baby"
    ],
    "hero_alt": "Illustration der Hände eines Elternteils, die in weichem Morgenlicht neben einem Fenster eine saubere Windel falten.",
-   "src": "4de07821e5"
+   "src": "5ae8c54aef"
   },
   "roadmap": {
    "slug": "de/roadmap",
@@ -1550,21 +1550,8 @@
    "h1": "Vitamin D aus Tropfen und Milchnahrung, zusammengezählt",
    "intro": "Erfasse die Tropfen mit einem Tipp. Feed Flow rechnet das Vitamin D aus der Milchnahrung von heute dazu. Die Vitamin-D-Erfassung gehört zu Premium.",
    "alt": "Die Vitamin-D-Karte auf dem Bildschirm „Heute“ von Feed Flow, heute um 15:02 als gegeben abgehakt.",
-   "body": "\n<section id=\"calculation\"><h2>Was in die Summe zählt</h2><ul><li>Erfasste Tropfen zählen mit der Dosis, die du eingetragen hast.</li><li>Milchnahrung zählt danach, wie viel dein Baby getrunken hat, und nach dem Vitamin D auf dem Etikett. Bei Produkten, die wir kennen, trägt die App den Wert ein. Vergleiche ihn mit deiner Dose.</li><li>Die Karte zeigt Milchnahrung und Tropfen getrennt, damit du siehst, woher die Summe kommt.</li><li>Kennt die App das Vitamin D eines Produkts nicht, sagt sie das und lässt es weg.</li></ul><p>Muttermilch wird nicht mitgezählt, weil die App kein Etikett zum Ablesen hat.</p></section>\n<section id=\"remaining\"><h2>Was der Bildschirm dir zeigt</h2><p>Bei Babys unter einem Jahr stellt der Vitamin-D-Bildschirm die Milchnahrung und die Tropfen, die du an diesem Tag erfasst hast, neben die verlinkte Empfehlung der <a href=\"https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Vitamin-D-On-the-Double.aspx\" target=\"_blank\" rel=\"noopener\">American Academy of Pediatrics</a>.</p><p>Mit jedem Tipp wird eine Dosis von 400 IE gespeichert, bis du in den Einstellungen eine andere wählst.</p><div class=\"note\"><strong>Dein Kinderarzt legt den Plan fest, nicht die App</strong><p>Die App zählt nur zusammen, was du erfasst hast. Sie kann dir nicht sagen, ob dein Baby die richtige Menge bekommt. Sprich mit deiner Kinderärztin oder deinem Kinderarzt und halte dich an das Etikett deiner Tropfen.</p></div></section>\n<section id=\"habit\"><h2>Ein Tipp am Tag und eine Erinnerung</h2><p>Hake die Tropfen von heute mit einem Tipp ab und sieh, wann sie erfasst wurden. Der Vitamin-D-Bildschirm zeigt, an wie vielen der letzten 14 Tage Tropfen erfasst wurden.</p><p>Die Vitamin-D-Erfassung ist ausgeschaltet, bis du in den Einstellungen <strong>Vitamin D erfassen</strong> einschaltest. Dann kommt abends eine Erinnerung an Tagen, an denen keine Tropfen erfasst sind. Du kannst die Uhrzeit ändern oder die Erinnerung ausschalten.</p><p>Die erfassten Tropfen gehören zum geteilten Baby-Protokoll. Betreuungspersonen, die ebenfalls Premium haben, sehen, dass sie gegeben wurden.</p></section>\n<section id=\"sources\"><h2>Lies die Empfehlungen selbst</h2><p>Die CDC erklärt Vitamin D für Babys, die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Muttermilch, Milchnahrung oder beides</a> bekommen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Zum Ratgeber Vitamin D erfassen <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
-   "faqs": [
-    [
-     "Berechnet Feed Flow Vitamin D aus Milchnahrung?",
-     "Ja, mit Premium. Die App nutzt die Menge, die dein Baby getrunken hat, und das Vitamin D auf dem Etikett der Milchnahrung."
-    ],
-    [
-     "Was zeigt der Vitamin-D-Bildschirm?",
-     "Das heute bisher gezählte Vitamin D aus Milchnahrung und Tropfen, neben der Empfehlung der American Academy of Pediatrics."
-    ],
-    [
-     "Entscheidet die App, ob mein Baby ein Präparat braucht?",
-     "Nein. Sie zählt zusammen, was du erfasst hast, und zeigt daneben die Empfehlung der American Academy of Pediatrics."
-    ]
-   ],
+   "body": "\n<section id=\"calculation\"><h2>Was in die Summe zählt</h2><ul><li>Erfasste Tropfen zählen mit der Dosis, die du eingetragen hast.</li><li>Milchnahrung zählt danach, wie viel dein Baby getrunken hat, und nach dem Vitamin D auf dem Etikett. Bei Produkten, die wir kennen, trägt die App den Wert ein. Vergleiche ihn mit deiner Dose.</li><li>Die Karte zeigt Milchnahrung und Tropfen getrennt, damit du siehst, woher die Summe kommt.</li><li>Kennt die App das Vitamin D eines Produkts nicht, sagt sie das und lässt es weg.</li></ul><p>Muttermilch wird nicht mitgezählt, weil die App kein Etikett zum Ablesen hat.</p></section>\n<section id=\"remaining\"><h2>Was der Bildschirm dir zeigt</h2><p>Bei Babys unter einem Jahr zeigt der Vitamin-D-Bildschirm die Milchnahrung und die Tropfen, die du an diesem Tag erfasst hast, neben der veröffentlichten Empfehlung einer Gesundheitsbehörde, mit einem Link zum Nachlesen.</p><p>Mit jedem Tipp auf die Tropfen wird deine Dosis gespeichert, und du kannst sie in den Einstellungen ändern.</p><div class=\"note\"><strong>Dein Kinderarzt legt den Plan fest, nicht die App</strong><p>Die App zählt nur zusammen, was du erfasst hast. Sie kann dir nicht sagen, ob dein Baby die richtige Menge bekommt. Sprich mit deiner Kinderärztin oder deinem Kinderarzt und halte dich an das Etikett deiner Tropfen.</p></div></section>\n<section id=\"habit\"><h2>Ein Tipp am Tag und eine Erinnerung</h2><p>Hake die Tropfen von heute mit einem Tipp ab und sieh, wann sie erfasst wurden. Der Vitamin-D-Bildschirm zeigt, an wie vielen der letzten 14 Tage Tropfen erfasst wurden.</p><p>Die Vitamin-D-Erfassung ist ausgeschaltet, bis du in den Einstellungen <strong>Vitamin D erfassen</strong> einschaltest. Dann kommt abends eine Erinnerung an Tagen, an denen keine Tropfen erfasst sind. Du kannst die Uhrzeit ändern oder die Erinnerung ausschalten.</p><p>Die erfassten Tropfen gehören zum geteilten Baby-Protokoll. Betreuungspersonen, die ebenfalls Premium haben, sehen, dass sie gegeben wurden.</p></section>\n<section id=\"sources\"><h2>Lies die Empfehlungen selbst</h2><p>Die CDC erklärt Vitamin D für Babys, die <a href=\"https://www.cdc.gov/infant-toddler-nutrition/vitamins-minerals/vitamin-d.html\" target=\"_blank\" rel=\"noopener\">Muttermilch, Milchnahrung oder beides</a> bekommen.</p><a class=\"text-link\" href=\"/guides/vitamin-d-for-babies\">Zum Ratgeber Vitamin D erfassen <svg class=\"icon\" aria-hidden=\"true\"><use href=\"/assets/icons.svg#arrow\"/></svg></a></section>\n",
+   "faqs": [],
    "related": {
     "/guides/vitamin-d-for-babies": "Ratgeber Vitamin D erfassen",
     "/formula-feeding": "Milchnahrung & Nährwerte",
@@ -1573,11 +1560,10 @@
    "queries": [
     "vitamin d tropfen baby app",
     "vitamin d baby erinnerung app",
-    "vitamin d milchnahrung berechnen",
-    "vitamin d 400 ie baby tracker"
+    "vitamin d milchnahrung berechnen"
    ],
    "slug": "de/vitamin-d-tracker",
-   "src": "bd9b838b69",
+   "src": "eae2985ab9",
    "meta": "Kostenlos laden · iPhone · Daten in deiner eigenen iCloud",
    "tiers": "Lade Feed Flow und fang heute an. Mahlzeiten, Schlaf und Windeln zu erfassen ist kostenlos."
   },
@@ -1606,7 +1592,7 @@
     ],
     [
      "Sind die Wachstumskurven kostenlos?",
-     "Das tägliche Erfassen von Meilensteinen ist kostenlos. Die Gewichtskurve und die neueste Perzentile sind kostenlos, und Länge und Kopfumfang auf der Wachstumskurve gehören zu Premium; die aktuellen Optionen zeigt der App Store."
+     "Das tägliche Erfassen von Meilensteinen ist kostenlos, ebenso die Gewichtskurve und die neueste Gewichtsperzentile. Premium bietet zusätzlich die Kurven für Länge und Kopfumfang, die Perzentile bei jedem Wiegen, unbegrenzten Verlauf und umfassendere Auswertungen; die aktuellen Optionen zeigt der App Store."
     ]
    ],
    "related": {
@@ -1620,7 +1606,7 @@
     "Wachstumskurve Baby Kopfumfang",
     "Baby Entwicklung Meilensteine festhalten"
    ],
-   "src": "5db08fb378"
+   "src": "454a30209b"
   },
   "diaper-tracker": {
    "slug": "de/windel-tracker",
@@ -1741,7 +1727,7 @@
     "wann baby spucken arzt"
    ],
    "hero_alt": "Illustration eines Elternteils von hinten, das ein Baby aufrecht an der Schulter mit einem Spucktuch hält und ihm in weichem Fensterlicht den Rücken klopft.",
-   "src": "156bfdfd15"
+   "src": "1c912a83df"
   },
   "guides/breast-milk-storage": {
    "slug": "de/ratgeber/muttermilch-aufbewahren",
@@ -1766,7 +1752,7 @@
     "muttermilch reste flasche"
    ],
    "hero_alt": "Illustration eines offenen Kühlschrankfachs mit drei Fläschchen Muttermilch und zwei Milchbeuteln.",
-   "src": "07bedeece2"
+   "src": "88938bd9af"
   },
   "guides/cluster-feeding": {
    "slug": "de/ratgeber/clusterfeeding-baby",
@@ -1796,7 +1782,7 @@
     "wachstumsschub baby stillen"
    ],
    "hero_alt": "Illustration eines Elternteils, das in der Dämmerung auf einem Bett sitzt und ein Baby stillt, mit einem Glas Wasser, einer kleinen Schale und gefalteten Tüchern auf dem Bett.",
-   "src": "6ab7403d7e"
+   "src": "c5755338e0"
   },
   "guides/combination-feeding": {
    "slug": "de/ratgeber/stillen-und-flasche-kombinieren",
@@ -1826,7 +1812,7 @@
     "stillen und fläschchen im wechsel"
    ],
    "hero_alt": "Illustration eines Stillsessels mit einem Stillkissen, daneben ein kleiner Tisch mit einem Fläschchen und einer Milchpumpe.",
-   "src": "537f7c4362"
+   "src": "4299962a9d"
   },
   "guides/how-accurate-is-flowcast": {
    "slug": "de/ratgeber/wie-genau-ist-flowcast",
@@ -1859,7 +1845,7 @@
     "stillen zeitplan app vorhersage"
    ],
    "hero_alt": "Illustration einer Wanduhr über einer Kommode mit einem Fläschchen, einem gefalteten Tuch und einer Pflanze in einem ruhigen, sonnigen Zimmer.",
-   "src": "d3d2321847"
+   "src": "b0705db55a"
   },
   "guides/how-long-should-a-baby-nurse": {
    "slug": "de/ratgeber/wie-lange-stillen",
@@ -1884,7 +1870,7 @@
     "stillabstände neugeborenes"
    ],
    "hero_alt": "Illustration eines Elternteils, das auf einem Sofa ein Baby stillt, auf dem Beistelltisch eine Sanduhr und ein Glas Wasser.",
-   "src": "c8b5bde1f3"
+   "src": "1bc9d6ba60"
   },
   "guides/how-much-do-babies-sleep": {
    "slug": "de/ratgeber/wie-viel-schlafen-babys",
@@ -1909,7 +1895,7 @@
     "baby schläft zu wenig normal"
    ],
    "hero_alt": "Illustration eines Elternteils neben einem leeren Babybett, eine Hand am Gitter, mit einer leuchtenden Lampe und dem Mond im Fenster.",
-   "src": "8476629803"
+   "src": "df3aced683"
   },
   "guides/how-much-formula-by-age": {
    "slug": "de/ratgeber/wie-viel-milchnahrung-nach-alter",
@@ -1943,7 +1929,7 @@
     "wie viel pre nahrung pro mahlzeit"
    ],
    "hero_alt": "Illustration von vier Fläschchen nebeneinander auf einer Küchenarbeitsplatte, jedes etwas voller als das vorige, daneben eine Dose Milchnahrung und ein Messlöffel.",
-   "src": "704804d53b"
+   "src": "f6b8795197"
   },
   "guides/how-often-to-pump": {
    "slug": "de/ratgeber/wie-oft-abpumpen",
@@ -1968,7 +1954,7 @@
     "ausschließlich abpumpen wie oft"
    ],
    "hero_alt": "Illustration einer aufgeräumten Küchenarbeitsplatte mit einem einfachen Milchpumpen-Set, zwei sauberen Fläschchen, einer Pflanze und einem leeren Notizbuch.",
-   "src": "4b058a7d74"
+   "src": "9f46c36afd"
   },
   "guides/introducing-allergens": {
    "slug": "de/ratgeber/allergene-einfuehren",
@@ -1998,7 +1984,7 @@
     "erdnussbutter baby 6 monate"
    ],
    "hero_alt": "Illustration eines unterteilten Babytellers mit Rührei, Joghurt und zerpflücktem Fisch, daneben ein Löffel Erdnussmus, und eine Babyhand greift hinein.",
-   "src": "0fb17020e7"
+   "src": "f30259e97b"
   },
   "guides/newborn-feeding-schedule": {
    "slug": "de/ratgeber/wie-oft-trinken-neugeborene",
@@ -2040,7 +2026,7 @@
     "wie oft stillen neugeborenes nachts"
    ],
    "hero_alt": "Illustration eines Elternteils, das nachts in einem Sessel ein gepucktes Neugeborenes hält, auf dem Beistelltisch eine Lampe und ein Fläschchen.",
-   "src": "dc3f4f9492"
+   "src": "c95673dcd8"
   },
   "guides/paced-bottle-feeding": {
    "slug": "de/ratgeber/paced-bottle-feeding",
@@ -2086,7 +2072,7 @@
     "sättigungszeichen baby flasche"
    ],
    "hero_alt": "Illustration eines Elternteils, das ein Baby recht aufrecht auf dem Schoß hält und ihm ein fast waagerecht gehaltenes Fläschchen anbietet.",
-   "src": "314c3e0a07"
+   "src": "63decd1b0b"
   },
   "guides/should-you-wake-a-sleeping-baby-to-feed": {
    "slug": "de/ratgeber/baby-zum-trinken-wecken",
@@ -2128,7 +2114,7 @@
     "schlafendes baby wecken zum stillen"
    ],
    "hero_alt": "Illustration eines Elternteils, das nachts in einem Sessel sitzt und einem Baby das Fläschchen gibt, mit einer kleinen leuchtenden Lampe und einem Fenster mit Sternenhimmel dahinter.",
-   "src": "707df5887d"
+   "src": "0a5e937207"
   },
   "guides/switching-formula": {
    "slug": "de/ratgeber/milchnahrung-wechseln",
@@ -2170,7 +2156,7 @@
     "babynahrung nicht lieferbar was tun"
    ],
    "hero_alt": "Illustration von zwei verschiedenen Dosen Milchnahrung auf einer Küchenarbeitsplatte, dazwischen ein zubereitetes Fläschchen und ein Messlöffel.",
-   "src": "e5d3e0a11b"
+   "src": "128fc2966b"
   },
   "guides/who-growth-percentiles": {
    "slug": "de/ratgeber/who-perzentilen-baby",
@@ -2254,7 +2240,7 @@
     "warum stuhlfarbe baby aufschreiben"
    ],
    "hero_alt": "Illustration eines Wickeltischs am Fenster mit einem Stapel gefalteter Stoffwindeln, einem kleinen Notizbuch und Bleistift, einer Tasse Tee und einem schläfrigen Teddybären auf einem Regal.",
-   "src": "9bbe3c2f3e"
+   "src": "215022d6e4"
   },
   "guides/why-track-baby-sleep": {
    "slug": "de/ratgeber/baby-schlaf-aufschreiben",
@@ -2300,7 +2286,7 @@
     "baby schlaf tracker ohne zeitplan"
    ],
    "hero_alt": "Illustration eines Kinderzimmerfensters in der Dämmerung mit einem leeren Babybett, einem schlichten Spannbettlaken, einem sanften Nachtlicht und einem Mulltuch über einem Schaukelstuhl.",
-   "src": "cf290b9111"
+   "src": "3b2832c02c"
   },
   "guides/what-to-bring-to-pediatrician-visit": {
    "slug": "de/ratgeber/was-zum-kinderarzt-mitbringen",
@@ -2346,7 +2332,7 @@
     "baby trinkprotokoll für den arzt"
    ],
    "hero_alt": "Illustration einer Stofftasche auf einem Holzstuhl am Fenster, aus der gefaltete Notizen, ein Bleistift, ein kleines Täschchen und ein Handy herausschauen.",
-   "src": "41888a14aa"
+   "src": "14a1dc0b0f"
   },
   "guides/share-baby-log-with-partner": {
    "slug": "de/ratgeber/babyprotokoll-mit-partner-teilen",
@@ -2392,7 +2378,7 @@
     "hat sie schon gegessen baby tracker"
    ],
    "hero_alt": "Illustration einer Küchenarbeitsplatte am Ende des Tages mit zwei Tassen, einem Fläschchen auf einem Abtropfgestell und zwei aneinandergelehnten Handys, die dieselbe Liste zeigen.",
-   "src": "3257bca837"
+   "src": "a0ea1b1297"
   },
   "guides/baby-tracking-without-anxiety": {
    "slug": "de/ratgeber/baby-tracking-ohne-stress",
@@ -2417,7 +2403,7 @@
     "soll ich aufhören die mahlzeiten meines babys aufzuschreiben"
    ],
    "hero_alt": "Illustration eines Elternteils in einem weichen Sessel neben einer Lampe, das ein Baby an der Brust hält, auf dem Beistelltisch ein Handy und eine dampfende Tasse.",
-   "src": "ae0ef86f89"
+   "src": "2fde277513"
   },
   "guides/what-to-track-newborn-first-weeks": {
    "slug": "de/ratgeber/was-notieren-erste-wochen-neugeborenes",
@@ -2463,7 +2449,7 @@
     "baby tracker für die ersten wochen"
    ],
    "hero_alt": "Illustration eines Nachttischs mit einem kleinen Notizbuch und Bleistift, einem gefalteten Mulltuch, einem Glas Wasser, einem Paar winziger Socken und einer Topfpflanze.",
-   "src": "38a8d76d73"
+   "src": "0256e298e3"
   }
  },
  "roadmap": {
