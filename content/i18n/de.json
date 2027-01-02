@@ -27,7 +27,7 @@
   },
   "free": {
    "q": "Ist Feed Flow kostenlos?",
-   "a": "Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium bringt die tieferen Ansichten dazu, etwa den Rest des Tages in FlowCast, ältere Summen und Vergleiche, die Vitamin-D-Übersicht, Längen- und Kopfumfangskurven und den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Lebenslang-Option, falls du lieber kein Abo möchtest. Alles, was mit Sicherheit zu tun hat, etwa der Countdown für das Fläschchen, steht nie hinter einer Bezahlschranke. Die aktuellen Preise siehst du im App Store für dein Land.",
+   "a": "Das tägliche Erfassen ist kostenlos und ohne Werbung: Mahlzeiten, Schlaf, Windeln und Beikost sowie das Teilen mit den anderen Bezugspersonen. Premium schaltet die tieferen Ansichten frei, etwa den Rest des Tages in FlowCast, ältere Summen und Vergleiche, die Vitamin-D-Übersicht, Längen- und Kopfumfangskurven sowie den Baby-Bericht. Es gibt eine kostenlose Testphase und eine einmalige Lebenslang-Option, falls du lieber kein Abo möchtest. Alles, was mit Sicherheit zu tun hat, etwa der Countdown für das Fläschchen, steht nie hinter einer Bezahlschranke. Die aktuellen Preise siehst du im App Store für dein Land.",
    "src": "ff44211071"
   },
   "real-app": {
@@ -3070,9 +3070,9 @@
    "slug": "de/wachstum-entwicklung",
    "eyebrow": "Wachstum, Mahlzeiten und Gesundheit",
    "title": "Wachstumskurve und Perzentile fürs Baby | Feed Flow!",
-   "description": "Erfasse Gewicht, Größe und Kopfumfang und sieh das Gewicht deines Babys auf der Wachstumskurve. Hake Meilensteine ab und füge Fotos hinzu.",
+   "description": "Erfasse Gewicht, Länge und Kopfumfang und sieh das Gewicht deines Babys auf der Wachstumskurve. Hake Meilensteine ab und füge Fotos hinzu.",
    "h1": "Wachstumskurve und Perzentile fürs Baby",
-   "hero": "Jede Wiegung auf der Wachstumskurve. Dieser Baby-Wachstumstracker trägt das Gewicht ein, dazu Größe und Kopfumfang, und zeigt, wo das Gewicht auf der Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
+   "hero": "Jede Wiegung auf der Wachstumskurve. Dieser Baby-Wachstumstracker erfasst Gewicht, Länge und Kopfumfang und zeigt, wo das Gewicht auf der Kurve liegt. Hake Meilensteine ab, sobald sie kommen.",
    "crumb": "Wachstums- und Entwicklungs-Tracker",
    "faq_h": "Fragen zum Baby-Wachstumstracker",
    "article_h": "Mehr zum Baby-Wachstumstracker",
@@ -3097,7 +3097,7 @@
     },
     {
      "h": "In den Einheiten, die du nutzt",
-     "p": "Trage Gewicht, Größe und Kopfumfang ein. Markiere jede Messung als zu Hause oder in der Praxis gemessen."
+     "p": "Trage Gewicht, Länge und Kopfumfang ein. Markiere jede Messung als zu Hause oder in der Praxis gemessen."
     },
     {
      "h": "Das erste Mal, festgehalten, wenn es passiert",
@@ -3107,7 +3107,7 @@
    "faqs": [
     {
      "q": "Ist die Wachstumskurve kostenlos?",
-     "a": "Ja. Die Gewichtskurve und das letzte Perzentil sind kostenlos. Größe und Kopfumfang auf der WHO-Kurve gehören zu Premium."
+     "a": "Ja. Die Gewichtskurve und das letzte Perzentil sind kostenlos. Länge und Kopfumfang auf der WHO-Kurve gehören zu Premium."
     },
     {
      "q": "Was bedeutet ein Perzentil?",

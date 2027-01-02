@@ -255,7 +255,7 @@ TOOLS = [
         "title": "Cuánto dura la leche: calcula la hora límite | Feed Flow",
         "description": "En tres toques ves hasta qué hora usar la leche materna o la fórmula, según las recomendaciones oficiales de salud, con el enlace a cada fuente.",
         "eyebrow": "Cuánto dura la leche", "h1": "¿Cuánto dura esta leche?",
-        "intro": "Tres toques y tienes una hora o fecha límite según las recomendaciones oficiales, con el enlace a la página de donde sale.",
+        "intro": "En tres toques obtienes una hora o fecha límite según las recomendaciones oficiales, con el enlace a la página de donde sale.",
         **_IMAGE, "alt": "La pantalla bloqueada de un iPhone con la cuenta regresiva del biberón de Feed Flow: quedan 49:48, biberón de 6.5 oz, 4.5 oz tomadas y 2 oz restantes.",
         "tool_html": _tool_html("es"), "body": BODY["es"](), "faqs": FAQS["es"],
         "related": [("/es/guias/cuanto-dura-la-leche-materna", "Cuánto dura la leche materna"), ("/es/guias/lactancia-mixta", "Lactancia mixta"), ("/es", "Feed Flow en español")],
