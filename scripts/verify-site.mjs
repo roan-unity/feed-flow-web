@@ -91,7 +91,7 @@ try {
 
   // Desktop navigation and theme.
   await page.setViewportSize({ width: 1440, height: 900 });
-  for (const item of [{ text: "Feeding", path: "/formula-feeding" }, { text: "Growth", path: "/growth-development" }, { text: "Health", path: "/baby-health" }]) {
+  for (const item of [{ text: "Bottles", path: "/formula-feeding" }, { text: "Growth", path: "/growth-development" }, { text: "Health", path: "/baby-health" }]) {
     await page.goto(origin, { waitUntil: "domcontentloaded" });
     await page.locator(".desktop-nav").getByRole("link", { name: item.text, exact: true }).click();
     check(new URL(page.url()).pathname === item.path, `Desktop ${item.text} navigation`);
@@ -114,7 +114,11 @@ try {
   await page.keyboard.press("Escape");
   check(await page.locator("#mobileNav").isHidden(), "Escape closes mobile menu");
 
-  // Automatic and manual review localization.
+  // Automatic and manual review localization. The weekly review job reorders reviews.json, so cards are found by review id.
+  const reviewList = JSON.parse(await readFile(path.join(root, "reviews.json"), "utf8")).reviews;
+  const cardFor = (idPart) => `[data-review-index="${reviewList.findIndex((review) => review.id.includes(idPart))}"]`;
+  const usefulCard = cardFor("609e-e11f"); // "Very useful app", written in English
+  const swedishCard = cardFor("62aa-bd8e"); // written in Swedish
   const locales = [
     { locale: "sv-SE", option: "sv", first: "Mycket användbar app", label: "Svenska" },
     { locale: "no-NO", option: "nb", first: "Veldig nyttig app", label: "Norsk" },
@@ -125,7 +129,7 @@ try {
     const localPage = await localContext.newPage();
     await localPage.route(/(plausible\.io|static\.cloudflareinsights\.com)/, (route) => route.fulfill({ status: 200, contentType: "application/javascript", body: "" }));
     await localPage.goto(origin, { waitUntil: "networkidle" });
-    const quote = await localPage.locator('[data-review-index="0"] blockquote').textContent();
+    const quote = await localPage.locator(`${usefulCard} blockquote`).textContent();
     check(quote.startsWith(item.first), `Automatic review translation for ${item.locale}`, quote);
     check((await localPage.locator("#reviewLanguage").inputValue()) === "auto", `Automatic option selected for ${item.locale}`);
     check((await localPage.locator("#reviewLanguageStatus").textContent()).includes(item.label), `Review status names ${item.label}`);
@@ -134,14 +138,14 @@ try {
   await page.setViewportSize({ width: 1024, height: 800 });
   await page.goto(origin, { waitUntil: "networkidle" });
   await page.locator("#reviewLanguage").selectOption("nb");
-  check((await page.locator('[data-review-index="0"] blockquote').textContent()).startsWith("Veldig nyttig app"), "Manual Norwegian review translation");
+  check((await page.locator(`${usefulCard} blockquote`).textContent()).startsWith("Veldig nyttig app"), "Manual Norwegian review translation");
   await page.reload({ waitUntil: "networkidle" });
   check((await page.locator("#reviewLanguage").inputValue()) === "nb", "Review language persists after reload");
   const originalSwedish = "Super enkel app och har hjälpt mig att få koll på min amning.";
-  await page.locator('[data-review-index="2"] .review-toggle').click();
-  check((await page.locator('[data-review-index="2"] blockquote').textContent()).startsWith(originalSwedish), "Original Swedish review remains available");
-  await page.locator('[data-review-index="2"] .review-toggle').click();
-  check((await page.locator('[data-review-index="2"] blockquote').getAttribute("lang")) === "nb", "Translated review can be restored");
+  await page.locator(`${swedishCard} .review-toggle`).click();
+  check((await page.locator(`${swedishCard} blockquote`).textContent()).startsWith(originalSwedish), "Original Swedish review remains available");
+  await page.locator(`${swedishCard} .review-toggle`).click();
+  check((await page.locator(`${swedishCard} blockquote`).getAttribute("lang")) === "nb", "Translated review can be restored");
 
   // Ambassador validation and successful form submission. The function is stubbed, so no email is sent.
   await page.setViewportSize({ width: 1440, height: 900 });
@@ -161,7 +165,7 @@ try {
   });
   await page.locator("#amb-submit").click();
   await page.locator("#formCard .done-card").waitFor();
-  check((await page.locator("#formCard").textContent()).includes("We have your application"), "Ambassador form shows successful submission");
+  check((await page.locator("#formCard").textContent()).includes("Your application is in"), "Ambassador form shows successful submission");
   const posted = JSON.parse(postedBody || "{}");
   check(posted.name === "Test Applicant" && posted.email === "test@example.com" && posted.work === "https://example.com/practice" && posted.agree === true && posted.company === "", "Ambassador form submits expected fields", postedBody);
   await page.locator(".faq-list summary").first().click();
